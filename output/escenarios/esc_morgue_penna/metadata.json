@@ -1,0 +1,28 @@
+{
+  "escenario_id": "esc_morgue_penna",
+  "nombre": "Morgue del Hospital Penna",
+  "capitulo": "demo",
+  "puzzle_id": "pz_el_silencio",
+  "puzzle_ids": [
+    "pz_leer_la_planilla",
+    "pz_cambio_de_etiqueta",
+    "pz_los_zapatos",
+    "pz_el_silencio",
+    "pz_ponerse_frio"
+  ],
+  "variante": "base",
+  "prompt": "/imagine Argentine public-hospital morgue, warped hand-drawn 2D background, refrigerator drawers left, empty gurney center, transfer desk and breaker right, office window rear, thick irregular ink, flat two-tone shading, cold teal fluorescents, dirty bone and rust palette, wide establishing shot, eye-level slightly elevated camera, open walkable foreground --ar 16:9 --stylize 180 --chaos 8 --v 7 --no people, characters, humans, figures, text, watermark, signature, ui, hud, photorealism, 3d",
+  "parametros": {
+    "ar": "16:9",
+    "sref": null,
+    "sw": null,
+    "stylize": 180,
+    "chaos": 8,
+    "no": "people, characters, humans, figures, text, watermark, signature, ui, hud, photorealism, 3d",
+    "version": "7"
+  },
+  "seed": null,
+  "guia_arte": "gdd/historia_macro.md section 9, Estilo visual V1",
+  "agente": "agente-escenarios",
+  "notas_produccion": "Separar cuerpo cubierto, etiquetas, zapatos, planilla, reloj y gaveta como overlays; mantener libre el 30% inferior; no hay fotos locales del interior del Hospital Penna."
+}
