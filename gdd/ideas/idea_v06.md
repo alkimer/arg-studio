@@ -148,7 +148,7 @@ Fichas en **`gdd/personajes/`**. La Babosa: **5 miembros, 3 rescates** 🟢 (R1)
 
 | id | Nombre | Rol | Vida actual | Estado |
 |----|--------|-----|-------------|--------|
-| `npc_tocho` | Cristian "Tocho" | Voz y 1ª guitarra | Oficinista | 🟢 |
+| `npc_tocho` | Cristian Gutiérrez "Tocho" | Voz y 1ª guitarra | Oficinista | 🟢 |
 | `npc_kelin_duma` | Axel Kirchof | 2ª guitarra | Dueño del modelo | 🔴 rediseño |
 | `npc_maira` | Maira Menduca | Batería | Enfermera del Penna | 🟡 rescate 1 |
 | `npc_bajista` | 🔴 sin nombre | Bajo | ¿Programador? | 🟡 rescate 2 |

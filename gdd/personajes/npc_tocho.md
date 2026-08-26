@@ -1,4 +1,4 @@
-# `npc_tocho` — Cristian "Tocho"
+# `npc_tocho` — Cristian Gutiérrez, "Tocho"
 
 | | |
 |---|---|
@@ -40,6 +40,12 @@
 
 ## 4. Trasfondo
 
+- **Nombre completo** 📗 *(R11)* — **Cristian Gutiérrez**, alias **Tocho**. 44 años.
+  - 🟡 *Nota de tono:* es un nombre deliberadamente común, el más intercambiable de Peronia — y
+    **"Tocho" es lo único propio que tuvo**. Cuando alguien lo llama Cristian lo está llamando por
+    el nombre del oficinista; cuando lo llaman Tocho, por el del músico.
+  - **Dónde aparece escrito:** la etiqueta del pie en la morgue, la planilla de traslado de óbitos, y
+    —si a Juan Pérez lo entierran en su lugar— **una lápida en Bahía Blanca**.
 - **Origen** 📗 *(R5)* — Vivió en **Felipe Solá hasta los 18 años** (`esc_casa_infancia`). Hoy vive en **Bahía Blanca**.
   - 🟡 *Consecuencia:* si tiene 44 y La Babosa fue hace 20 años, la banda se armó en **Bahía Blanca**, no en el pueblo. **La Sede** (`esc_la_sede`) es su adolescencia: donde aprendió a tocar y donde vio a alguien tocar por primera vez, no donde nació la banda. Es una locación de recuerdo, no de historia de la banda.
 - **Pasado** 📗 — Voz y **primera guitarra** de **La Babosa**, banda de **rock barrial** conocida en Peronia hasta hace 20 años. *"Trasnoche, mujeres, fiestas, giras, drogas y alcohol."* Referentes declarados: **Juanse (Ratones Paranoicos)** y **Mick Jagger**.
