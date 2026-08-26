@@ -119,7 +119,10 @@ Pendiente de calibrar:
 
 ## 7. Arco principal (3 actos)
 
-**Detonante** 🟢 — un piano confiscado por la policía del rock se les escapa cuesta abajo y mata a Cristian, que iba cabeza gacha tarareando reggaetón. **El rock literalmente lo mata**, y ese detalle es después el tecnicismo que le da jurisdicción al BAR 27.
+**Detonante** 🟢 — la policía del rock está sacando instrumentos confiscados de un edificio. Un **piano confiscado se suelta mientras lo bajan desde un piso alto** —grúa o aparejo— y le cae en la cabeza a Cristian, que iba por la calle cabeza gacha tarareando reggaetón. **El rock literalmente lo mata**, y ese detalle es después el tecnicismo que le da jurisdicción al BAR 27.
+> *Corrección posterior:* el guion original tenía el piano **rodando cuesta abajo**. Se cambió a
+> caída vertical porque **Bahía Blanca es plana** y las locaciones son reales (`gdd/locaciones.md`).
+> No afecta a la historia, y coincide con la decisión de R1: *"le cae un piano en la cabeza"*.
 
 **Acto I — el trato** 🟢 *(estructura cerrada en R3)*
 Cristian llega al cielo de las muertes prematuras y lo pasea como turista: el Centro Celestial Automovilístico con Senna vs Villeneuve, la nueva de Van Gogh, Poe recitando en la calle. Pasa por delante de un bar sucio y sin luz al final de la calle y decide que no se atreve a entrar. Mientras escucha a Poe, **el captador del BAR 27 lo noquea de un palazo, lo embolsa y lo arrastra adentro**: tienen que meterlo antes de que el expediente lo mande al cielo de los oficinistas, y lo reclaman porque murió por un piano confiscado.
@@ -245,6 +248,7 @@ si se guarda como material de un juego distinto. Hasta entonces, **v04 es la lí
 ## Resuelto — no volver a abrir
 
 - **Muerte real por piano confiscado.** El cielo es literal. *(R1)*
+- **El piano cae, no rueda.** Se suelta mientras lo bajan de un piso alto; la calle no es empinada, porque Bahía Blanca es plana y las locaciones son reales. *(R4)*
 - **Presente con tecnología atrofiada.** *(R1)*
 - **5 miembros de La Babosa, 3 a rescatar.** *(R1)*
 - **El trato se ofrece de frente, sin motivo oculto.** Una sola revelación, y es la personal. *(R2)*

@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:en.wikipedia.org)",
+      "WebFetch(domain:grumpygamer.com)",
+      "WebFetch(domain:blog.thimbleweedpark.com)",
+      "WebFetch(domain:thimbleweedpark.com)",
+      "WebFetch(domain:gamefaqs.gamespot.com)",
+      "WebFetch(domain:www.gamefaqs.gamespot.com)",
+      "WebFetch(domain:adventuregamers.com)",
+      "WebFetch(domain:www.adventuregamers.com)",
+      "WebFetch(domain:mixnmojo.com)",
+      "WebFetch(domain:www.mobygames.com)",
+      "WebFetch(domain:scummvm.org)",
+      "WebFetch(domain:wiki.scummvm.org)",
+      "WebFetch(domain:www.gdcvault.com)",
+      "WebFetch(domain:uhsapp.com)"
+    ]
+  }
+}

@@ -23,8 +23,9 @@ Origen del skill: `https://awesomeskill.ai/skill/claude-vibes-midjourney-prompti
 ## Contexto obligatorio
 
 1. `gdd/historia_macro.md` **§9 Guía de arte** — es el contrato de estilo. Si no existe o está vaga, pide al usuario cerrarla antes de producir (o propón tú una y pide aprobación).
-2. El JSON del puzzle aprobado: `output/capitulo_XX/puzzles/<puzzle_id>.json` → campos `escenarios_requeridos`, `hotspots_requeridos`.
-3. Los escenarios ya producidos en `output/escenarios/` — la coherencia manda sobre la originalidad.
+2. **`gdd/locaciones.md`** — catálogo de locaciones reales de Bahía Blanca y su zona de influencia. **Si el `esc_*` que te piden está en ese catálogo, es un lugar que existe:** mira `docs/referencias/locaciones/<id>/` y usa las fotos como `--sref` o como descripción de la arquitectura real (fachada, material, escala, entorno). Si la carpeta está vacía, **dilo en vez de inventar el lugar**.
+3. El JSON del puzzle aprobado: `output/capitulo_XX/puzzles/<puzzle_id>.json` → campos `escenarios_requeridos`, `hotspots_requeridos`.
+4. Los escenarios ya producidos en `output/escenarios/` — la coherencia manda sobre la originalidad.
 
 ## Reglas de composición para fondos Point & Click
 

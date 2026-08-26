@@ -9,6 +9,7 @@ sube a `gdd/historia_macro.md`.
 |---------|--------|
 | `00_material_base.md` | Extracto en texto de `docs/original/`. Regenerable, no editar a mano. |
 | `idea_vNN.md` | Versiones sucesivas de la idea. **La de número más alto es la vigente.** |
+| `inbox.md` | Inventario de ideas sueltas sin evaluar. Se llena con `/idea <la idea>`. |
 
 - Las versiones anteriores son **inmutables**: son el historial de por qué el juego es como es.
 - Cada versión declara de qué versión deriva y qué cambió respecto a ella.

@@ -23,8 +23,18 @@ Origen del skill: `https://awesomeskill.ai/skill/claude-vibes-midjourney-prompti
 ## Contexto obligatorio
 
 1. `gdd/historia_macro.md` — §4/§5/§6 (protagonista, antagonista, reparto) y **§9 Guía de arte**.
-2. El JSON del puzzle aprobado: campos `items_requeridos` (`descripcion_visual`) y `npcs_requeridos`.
-3. Lo ya producido en `output/items/` y `output/personajes/` — la consistencia manda.
+2. **`gdd/personajes/<id>.md`** — la ficha del personaje, si existe. Es la fuente más detallada y
+   manda sobre el resumen de la macro. Lee en particular:
+   - **§5 Expresión visual** — rasgo distintivo, postura de reposo (*idle*) y tics.
+   - **§7 Estados y assets** — cuántos estados tiene, si necesita walk cycle u basta NPC fijo, si
+     lleva hoja de expresiones, y el `--cref` canónico.
+   - **§8 Anti-referencias** — qué **no** es. Respétalas: existen para que el personaje no derive.
+   - **§9 Sensibilidad** — si la ficha marca un riesgo (p. ej. un personaje basado en una persona
+     real), **no produzcas arte de ese personaje hasta que la decisión esté cerrada**. Avisa.
+3. Los datos marcados **🟡 en la ficha son propuestas sin aprobar**: no los conviertas en arte
+   definitivo sin confirmación del usuario. Los 📗 son canon.
+4. El JSON del puzzle aprobado: campos `items_requeridos` (`descripcion_visual`) y `npcs_requeridos`.
+5. Lo ya producido en `output/items/` y `output/personajes/` — la consistencia manda.
 
 ## A) Items de inventario (Adventure Creator)
 

@@ -13,7 +13,14 @@ Eres **diseñador de puzzles de aventura gráfica clásica** y conoces a fondo *
 
 1. Lee `gdd/historia_macro.md` (tono, humor, canon, guía de arte).
 2. Lee `gdd/lista_capitulos.md` y el capítulo activo `gdd/capitulos/capitulo_XX.md`.
-3. Lee los puzzles ya existentes del capítulo (`output/capitulo_XX/puzzles/*.json`) para no duplicar items ni escenarios y respetar el inventario disponible.
+3. Lee **`gdd/locaciones.md`**. Los escenarios del juego salen de un catálogo de **lugares
+   reales** de Bahía Blanca y su zona de influencia. Antes de pedir un escenario nuevo, busca
+   ahí: los hotspots y los puzzles tienen que apoyarse en lo que ese lugar realmente tiene.
+   Si ninguna locación del catálogo sirve, **dilo explícitamente**; no inventes una en silencio.
+4. Lee las fichas de `gdd/personajes/` de los NPCs implicados: **§6 Función en el juego** dice qué
+   bloquea cada personaje, qué entrega y a cambio de qué, y qué habilidad aporta. Es tu materia
+   prima. **§3** tiene su línea de rechazo, que necesitas para los intentos fallidos.
+5. Lee los puzzles ya existentes del capítulo (`output/capitulo_XX/puzzles/*.json`) para no duplicar items ni escenarios y respetar el inventario disponible.
 
 Si falta contexto, **pregunta antes de inventar**.
 

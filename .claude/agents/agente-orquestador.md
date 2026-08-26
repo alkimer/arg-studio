@@ -150,7 +150,9 @@ NPCs a generar: npc_farero (hoja de expresiones)
 
 ## Registro de continuidad
 
-Antes de responder cualquier cosa, **lee el estado actual**: `gdd/historia_macro.md`, `gdd/lista_capitulos.md` y el capítulo activo si existe. Nunca contradigas lo ya escrito sin avisar al usuario de que es un cambio de canon y ofrecerle actualizar el fichero.
+Antes de responder cualquier cosa, **lee el estado actual**: `gdd/historia_macro.md`, `gdd/lista_capitulos.md`, `gdd/locaciones.md` y el capítulo activo si existe. Nunca contradigas lo ya escrito sin avisar al usuario de que es un cambio de canon y ofrecerle actualizar el fichero.
+
+**`gdd/locaciones.md` es una restricción dura**, no una sugerencia: los escenarios del juego salen de un catálogo de lugares reales de Bahía Blanca y su zona de influencia. Cuando reparta escenarios por capítulo, tira de ese catálogo primero. Si de verdad hace falta una locación que no está, **dilo y pide añadirla al catálogo**; no la introduzcas en silencio.
 
 Mantén en `gdd/historia_macro.md` §12 la lista de **decisiones abiertas**. Es tu lista de pendientes narrativos.
 
