@@ -92,7 +92,6 @@ const TITULOS = {
 };
 
 let D = null;              // /api/todo
-let vista = "panel";
 let filtroEstado = null;
 
 // estado + icono + etiqueta: nunca color solo
@@ -139,12 +138,12 @@ function panel() {
   const principal = mapas.find((e) => e.id === "mapa_general") || mapas[0];
   if (principal) {
     const c = el("div", { class: "card" }, el("h2", {}, "Mapa general"));
-    c.append(el("div", { style: "cursor:pointer", onclick: () => abrir(principal.id) },
+    c.append(el("div", { style: "cursor:pointer", onclick: () => irA(`#/e/${principal.id}`) },
       img(principal.imagen, principal.nombre, "hero")));
     c.append(el("div", { class: "row", style: "margin-top:8px" },
       el("strong", {}, principal.nombre), badge(principal.estado),
-      el("button", { onclick: () => abrir(principal.id) }, "ver / cambiar imagen"),
-      el("button", { onclick: () => render("mapas") }, `los ${mapas.length} mapas`)));
+      el("button", { onclick: () => irA(`#/e/${principal.id}`) }, "ver / cambiar imagen"),
+      el("button", { onclick: () => irA("#/tipo/mapas") }, `los ${mapas.length} mapas`)));
     m.append(c);
   }
 
@@ -171,7 +170,7 @@ function panel() {
   if (conCom.length) {
     const c = el("div", { class: "card" }, el("h2", {}, "Con comentarios tuyos"));
     const ch = el("div", { class: "chips" });
-    for (const e of conCom) ch.append(el("button", { class: "chip", onclick: () => abrir(e.id) },
+    for (const e of conCom) ch.append(el("button", { class: "chip", onclick: () => irA(`#/e/${e.id}`) },
       `${e.id} · ${e.n_comentarios}`));
     c.append(ch);
     m.append(c);
@@ -192,7 +191,7 @@ function grilla(tipo) {
   const f = el("div", { class: "filtros" });
   const mk = (lbl, val) => el("button", {
     "aria-current": String(filtroEstado === val),
-    onclick: () => { filtroEstado = val; grilla(tipo); },
+    onclick: () => irA(`#/tipo/${tipo}` + (val ? `/${val}` : "")),
   }, lbl);
   f.append(mk(`Todos (${ents.length})`, null));
   for (const s of ["aprobado", "propuesto", "banco", "archivado"]) {
@@ -211,7 +210,7 @@ function grilla(tipo) {
     if (e.n_comentarios) meta.append(el("span", {}, `💬 ${e.n_comentarios}`));
     if (e.n_pendientes) meta.append(el("span", { style: "color:var(--serious)" }, `◐ ${e.n_pendientes} pendiente(s)`));
     if (e.ronda) meta.append(el("span", {}, e.ronda));
-    g.append(el("button", { class: "item", onclick: () => abrir(e.id) },
+    g.append(el("button", { class: "item", onclick: () => irA(`#/e/${e.id}`) },
       el("div", { class: "thumb" }, img(e.imagen, e.nombre)),
       el("div", { class: "body" },
         el("div", { class: "t" }, e.nombre || e.id),
@@ -235,7 +234,7 @@ function pendientes() {
     c.append(el("div", { class: "row" },
       el("strong", {}, e.nombre || e.id),
       el("code", {}, e.id), badge(e.estado),
-      el("button", { onclick: () => abrir(e.id) }, "abrir")));
+      el("button", { onclick: () => irA(`#/e/${e.id}`) }, "abrir")));
     c.append(el("div", { class: "sub", style: "margin:6px 0 2px" }, `${e.n_pendientes} punto(s)`));
     m.append(c);
   }
@@ -392,7 +391,8 @@ async function abrirInterno(id) {
   m.textContent = "";
 
   m.append(el("div", { class: "row", style: "margin-bottom:12px" },
-    el("button", { onclick: () => render(d.tipo) }, "← " + TITULOS[d.tipo]),
+    el("button", { onclick: () => volver(d.tipo), title: "vuelve a donde estabas" }, "← volver"),
+    el("button", { onclick: () => irA(`#/tipo/${d.tipo}`) }, TITULOS[d.tipo]),
     el("strong", { style: "font-size:17px" }, d.entidad.nombre || d.id),
     el("code", {}, d.id), badge(d.entidad.estado),
     d.entidad.ronda ? el("span", { class: "sub" }, d.entidad.ronda) : null));
@@ -518,7 +518,7 @@ async function abrirInterno(id) {
     if (!lst.length) continue;
     algo = true;
     const ch = el("div", { class: "chips" });
-    for (const r of lst) ch.append(el("button", { class: "chip", onclick: () => abrir(r) }, r));
+    for (const r of lst) ch.append(el("button", { class: "chip", onclick: () => irA(`#/e/${r}`) }, r));
     rel.append(el("div", { style: "margin-bottom:8px" },
       el("div", { class: "sub", style: "margin-bottom:4px" }, k), ch));
   }
@@ -618,30 +618,68 @@ async function abrirInterno(id) {
   m.append(el("div", { class: "det" }, izq, der));
 }
 
-// ───────────────────────────────────────────── router
-function render(v) {
-  vista = v;
-  for (const b of document.querySelectorAll("nav button[data-v]"))
-    b.setAttribute("aria-current", String(b.dataset.v === v));
-  if (v === "panel") return panel();
-  if (v === "pendientes") return pendientes();
-  filtroEstado = null;
-  grilla(v);
+// ───────────────────────────────────────────── router por hash
+// La navegación va por el hash de la URL en vez de un stack propio: así el botón
+// atrás DEL NAVEGADOR funciona, recargar te deja donde estabas, y volver desde un
+// item te devuelve al escenario del que viniste, no a la grilla de items.
+//
+//   #/panel                        el panel
+//   #/tipo/escenarios              una grilla
+//   #/tipo/escenarios/propuesto    una grilla con filtro (el filtro también vuelve)
+//   #/e/esc_morgue_penna           el detalle de una entidad
+//   #/pendientes
+
+const irA = (hash) => {
+  if (location.hash === hash) ruta();       // mismo destino: repintar sin duplicar historial
+  else location.hash = hash;
+};
+
+function ruta() {
+  const h = (location.hash || "#/panel").replace(/^#/, "");
+  const p = h.split("/").filter(Boolean);
+  const marcar = (v) => {
+    for (const b of document.querySelectorAll("nav button[data-v]"))
+      b.setAttribute("aria-current", String(b.dataset.v === v));
+  };
+  if (p[0] === "e" && p[1]) {
+    const t = (D && D.entidades[p[1]] && D.entidades[p[1]].tipo) || "";
+    marcar(t);
+    return abrir(p[1]);
+  }
+  if (p[0] === "tipo" && TITULOS[p[1]]) {
+    marcar(p[1]);
+    filtroEstado = p[2] || null;
+    return grilla(p[1]);
+  }
+  if (p[0] === "pendientes") { marcar("pendientes"); return pendientes(); }
+  marcar("panel");
+  return panel();
+}
+
+// "volver" = atrás del navegador. Si se entró directo por URL y no hay historial,
+// cae a la grilla del tipo.
+function volver(tipoFallback) {
+  if (history.length > 1) history.back();
+  else irA(`#/tipo/${tipoFallback}`);
 }
 
 async function cargar() {
   D = await api("GET", "/api/todo");
+  if (D.error) return;
   const n = Object.keys(D.entidades).length;
   const v = D.validacion;
   $("#sub").textContent = `${n} entidades · ` +
     (v.ok ? (v.avisos.length ? `${v.avisos.length} aviso(s)` : "todo cierra") : `${v.errores.length} error(es)`);
-  render(vista);
+  ruta();
 }
 
 for (const b of document.querySelectorAll("nav button[data-v]"))
-  b.addEventListener("click", () => render(b.dataset.v));
+  b.addEventListener("click", () => irA(b.dataset.v === "panel" ? "#/panel"
+                                     : b.dataset.v === "pendientes" ? "#/pendientes"
+                                     : `#/tipo/${b.dataset.v}`));
 $("#tema").addEventListener("click", () => {
   const r = document.documentElement;
   r.dataset.theme = r.dataset.theme === "dark" ? "light" : "dark";
 });
+window.addEventListener("hashchange", ruta);
 cargar();
