@@ -1,6 +1,6 @@
 # Idea — v02
 
-> Deriva de: v01 · Ronda: 2 · Estado: **vigente**
+> Deriva de: v01 · Ronda: 2 · Estado: **superada** — vigente: `idea_v06.md`
 > Canon promovido a `gdd/historia_macro.md`: **no**
 
 ## Cambios respecto a v01

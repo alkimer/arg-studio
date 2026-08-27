@@ -7,12 +7,15 @@
 *.pem
 
 # ── Material de referencia descargado ──────────────────────────────────────────
-# Capturas de otros juegos y frames de video: material con derechos, pesado y
-# regenerable con scripts/refimg.sh. Si querés versionarlo, borrá estas líneas.
-docs/referencias/imagenes/
+# Las imágenes de referencia SÍ se versionan: son material de trabajo del proyecto
+# y las carpetas de cada entidad tienen que viajar con el repo.
+# Solo se ignoran los volcados de debug del scraper y la caché de deduplicado.
 **/_pagina.html
 **/_candidatas.txt
 **/.hashes
+
+# Log de errores del visor web: es diagnóstico local, no historia del proyecto.
+gdd/.errores_web.log
 
 # ── Python ─────────────────────────────────────────────────────────────────────
 .venv/

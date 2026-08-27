@@ -14,7 +14,23 @@
       "WebFetch(domain:scummvm.org)",
       "WebFetch(domain:wiki.scummvm.org)",
       "WebFetch(domain:www.gdcvault.com)",
-      "WebFetch(domain:uhsapp.com)"
+      "WebFetch(domain:uhsapp.com)",
+      "Bash(python3 scripts/validar.py:*)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "statusMessage": "Validando integridad del GDD…",
+            "timeout": 30,
+            "command": "jq -r \".tool_input.file_path // .tool_response.filePath // empty\" | { read -r f || true; case \"$f\" in */gdd/*|*/output/*) R=\"$(git rev-parse --show-toplevel 2>/dev/null || echo .)\"; out=$(cd \"$R\" && python3 scripts/validar.py --check 2>&1); if [ $? -ne 0 ]; then printf \"{\\\"systemMessage\\\":\\\"Integridad del GDD rota: revisar gdd/entidades.json\\\",\\\"hookSpecificOutput\\\":{\\\"hookEventName\\\":\\\"PostToolUse\\\",\\\"additionalContext\\\":%s}}\\n\" \"$(printf \"%s\" \"$out\" | jq -Rs .)\"; fi ;; esac; }"
+          }
+        ]
+      }
     ]
   }
 }

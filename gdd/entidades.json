@@ -1,0 +1,692 @@
+{
+  "meta": {
+    "_": "REGISTRO DE ENTIDADES — única fuente de verdad de ids, estados y relaciones. Los .md son la fuente de verdad del contenido. gdd/RELACIONES.md y gdd/ESTADO.md se GENERAN desde acá con scripts/validar.py: no se editan a mano.",
+    "estados": "aprobado = lo decidió el autor · propuesto = propuesta sin votar · banco = creado sin usar · archivado = de una rama descartada · descartado",
+    "version_idea_vigente": "idea_v06.md",
+    "actualizado": "2026-08-27",
+    "bloqueantes": [
+      "`gdd/historia_macro.md §9 Guía de arte` está vacía. Bloquea la producción de los 9 escenarios del demo.",
+      "Los cinco del BAR 27 son personas reales. Sin decisión sobre nombre y cara, no se puede producir su arte.",
+      "`gdd/historia_macro.md` completo sigue con los placeholders originales: el canon formal no existe, lo que hay es `idea_v06.md`.",
+      "Cómo se ingresa un ritmo y una melodía en la interfaz. Bloquea 4 puzzles.",
+      "El defecto interno de Tocho."
+    ]
+  },
+  "escenarios": {
+    "esc_bar_27": {
+      "nombre": "BAR 27 — el bar de los muertos a los 27",
+      "estado": "aprobado",
+      "ronda": "R2",
+      "en_demo": true,
+      "nota": "Hub visitable con 4 estados. El demo usa el estado 0."
+    },
+    "esc_calle_cielo": {
+      "nombre": "Calle principal del cielo de las muertes prematuras",
+      "estado": "propuesto",
+      "en_demo": true,
+      "nota": "De Inicio.pdf. En el demo es cinemática; si se hace jugable, es un escenario más."
+    },
+    "esc_morgue_penna": {
+      "nombre": "Morgue del Hospital Penna",
+      "estado": "aprobado",
+      "ronda": "R9",
+      "en_demo": true,
+      "ficha": "output/escenarios/esc_morgue_penna.md",
+      "locacion_real": true
+    },
+    "esc_hospital_penna": {
+      "nombre": "Hospital Penna — terapia intensiva",
+      "estado": "propuesto",
+      "en_demo": false,
+      "locacion_real": true,
+      "nota": "Quedó fuera del demo cuando la apertura pasó a la morgue (R9). Se conserva para el juego completo."
+    },
+    "esc_ambulancia": {
+      "nombre": "Interior de la ambulancia de traslado",
+      "estado": "propuesto",
+      "en_demo": true,
+      "nota": "Sin votar: puede ser escena jugable o transición."
+    },
+    "esc_lopez_lecube": {
+      "nombre": "López Lecube — camino y parada de combustible",
+      "estado": "aprobado",
+      "ronda": "R10",
+      "en_demo": true,
+      "locacion_real": true
+    },
+    "esc_iglesia_lopez_lecube": {
+      "nombre": "Iglesia de López Lecube — el portal",
+      "estado": "propuesto",
+      "en_demo": true,
+      "locacion_real": true,
+      "nota": "Órgano + tablilla de himnos como portal al BAR 27. Sin votar."
+    },
+    "esc_la_tapera": {
+      "nombre": "La tapera de Palito",
+      "estado": "aprobado",
+      "en_demo": true,
+      "locacion_real": true
+    },
+    "esc_la_sede": {
+      "nombre": "La Sede — club de Felipe Solá",
+      "estado": "aprobado",
+      "ronda": "R7",
+      "en_demo": true,
+      "locacion_real": true
+    },
+    "esc_casa_infancia": {
+      "nombre": "Casa de la infancia de Tocho — Felipe Solá",
+      "estado": "propuesto",
+      "en_demo": true,
+      "locacion_real": true,
+      "nota": "Candidata a cortar si hay que bajar presupuesto de arte."
+    },
+    "esc_cementerio_felipe_sola": {
+      "nombre": "Cementerio de Felipe Solá",
+      "estado": "aprobado",
+      "ronda": "R6",
+      "en_demo": true,
+      "locacion_real": true
+    },
+    "esc_impacto_fm": {
+      "nombre": "IMPACTO FM — la antena y el modelo",
+      "estado": "aprobado",
+      "en_demo": false,
+      "locacion_real": true
+    },
+    "esc_sierra_ventana": {
+      "nombre": "Sierra de la Ventana — el debut mundial",
+      "estado": "propuesto",
+      "en_demo": false,
+      "locacion_real": true
+    },
+    "esc_teatro_municipal": {
+      "nombre": "Teatro Municipal de Bahía Blanca",
+      "estado": "propuesto",
+      "en_demo": false,
+      "locacion_real": true
+    },
+    "esc_uns": {
+      "nombre": "Universidad Nacional del Sur",
+      "estado": "propuesto",
+      "en_demo": false,
+      "locacion_real": true
+    }
+  },
+  "personajes": {
+    "npc_tocho": {
+      "nombre": "Cristian Gutiérrez, \"Tocho\"",
+      "estado": "aprobado",
+      "ronda": "R5",
+      "ficha": "gdd/personajes/npc_tocho.md",
+      "escenarios": [
+        "esc_bar_27",
+        "esc_morgue_penna",
+        "esc_ambulancia",
+        "esc_lopez_lecube",
+        "esc_iglesia_lopez_lecube",
+        "esc_la_tapera",
+        "esc_la_sede",
+        "esc_casa_infancia",
+        "esc_cementerio_felipe_sola"
+      ]
+    },
+    "npc_kelin_duma": {
+      "nombre": "Axel Kirchof / \"Kelin Duma\"",
+      "estado": "aprobado",
+      "ronda": "R6",
+      "ficha": "gdd/personajes/npc_kelin_duma.md",
+      "alias": [
+        "npc_axel"
+      ],
+      "escenarios": [
+        "esc_impacto_fm",
+        "esc_sierra_ventana"
+      ],
+      "nota": "Un solo cuerpo, dos sets de vestuario. `npc_axel` es el estado revelado."
+    },
+    "npc_maira": {
+      "nombre": "Maira Menduca",
+      "estado": "aprobado",
+      "ficha": "gdd/personajes/npc_maira.md",
+      "escenarios": [
+        "esc_morgue_penna"
+      ]
+    },
+    "npc_palito": {
+      "nombre": "Palito — el REMEMORANTE",
+      "estado": "aprobado",
+      "ficha": "gdd/personajes/npc_palito.md",
+      "escenarios": [
+        "esc_la_tapera"
+      ]
+    },
+    "npc_kurt": {
+      "nombre": "Kurt",
+      "estado": "aprobado",
+      "ficha": "gdd/personajes/npc_kurt.md",
+      "escenarios": [
+        "esc_bar_27"
+      ]
+    },
+    "npc_el_cabeza": {
+      "nombre": "El Cabeza — dueño de La Sede",
+      "estado": "aprobado",
+      "ronda": "R7",
+      "ficha": "gdd/personajes/npc_el_cabeza.md",
+      "escenarios": [
+        "esc_la_sede"
+      ]
+    },
+    "npc_captador": {
+      "nombre": "El captador del BAR 27",
+      "estado": "aprobado",
+      "ronda": "R3",
+      "ficha": "gdd/personajes/secundarios.md",
+      "escenarios": [
+        "esc_calle_cielo"
+      ]
+    },
+    "npc_camillero": {
+      "nombre": "El camillero de la morgue",
+      "estado": "propuesto",
+      "escenarios": [
+        "esc_morgue_penna"
+      ],
+      "nota": "Obstáculo blando de la morgue: está en la oficina de al lado con la radio. Sin ficha."
+    },
+    "npc_hombre_del_piano": {
+      "nombre": "El hombre de la camisa de fuerza",
+      "estado": "propuesto",
+      "escenarios": [
+        "esc_morgue_penna",
+        "esc_ambulancia"
+      ],
+      "nota": "De Inicio.pdf, dueño del piano que mató a Tocho. Sin ficha propia."
+    },
+    "npc_camilleros_ambulancia": {
+      "nombre": "Los dos camilleros del traslado",
+      "estado": "propuesto",
+      "escenarios": [
+        "esc_ambulancia",
+        "esc_cementerio_felipe_sola"
+      ],
+      "nota": "Exposición del mundo en la ambulancia y obstáculo en el cementerio."
+    },
+    "npc_bajista": {
+      "nombre": "(sin nombre) — bajista de La Babosa",
+      "estado": "propuesto",
+      "ficha": "gdd/personajes/npc_bajista.md",
+      "nota": "🔴 sin nombre. Rescate 2 del juego completo."
+    },
+    "npc_quinto": {
+      "nombre": "(sin definir) — 5º miembro de La Babosa",
+      "estado": "propuesto",
+      "ficha": "gdd/personajes/banco.md",
+      "nota": "🔴 vacío. Es un rescate entero del juego completo."
+    },
+    "npc_melo": {
+      "nombre": "MELO — el asistente",
+      "estado": "propuesto",
+      "nota": "Interfaz del modelo. Solo voz. Nace de la línea 1 de Inicio.pdf."
+    },
+    "npc_wason": {
+      "nombre": "Wason — 2º REMEMORANTE cumbiero",
+      "estado": "banco",
+      "ficha": "gdd/personajes/banco.md"
+    },
+    "npc_albacea": {
+      "nombre": "El albacea del BAR 27",
+      "estado": "archivado",
+      "nota": "De la rama idea_v05, incompatible con el canon vigente."
+    }
+  },
+  "items": {
+    "item_servilleta": {
+      "nombre": "Servilleta del BAR 27 — el diario de misión",
+      "estado": "propuesto",
+      "alias": [
+        "item_servilleta_contrato"
+      ],
+      "inicial": true,
+      "nota": "Despierta con ella en el bolsillo. Lleva la misión y el nombre de Palito."
+    },
+    "item_etiqueta_cristian": {
+      "nombre": "Etiqueta de óbito — CRISTIAN GUTIÉRREZ",
+      "estado": "propuesto",
+      "inicial": true,
+      "nota": "Primer objeto que lee el jugador en todo el juego."
+    },
+    "item_etiqueta_juan_perez": {
+      "nombre": "Etiqueta de óbito — Juan Pérez",
+      "estado": "propuesto",
+      "terminal": true
+    },
+    "item_zapatos_muerto": {
+      "nombre": "Zapatos de un difunto",
+      "estado": "propuesto",
+      "terminal": true
+    },
+    "item_llaves_casa": {
+      "nombre": "Llaves de la casa de los padres",
+      "estado": "propuesto",
+      "inicial": true,
+      "nota": "Las tiene en el bolsillo del traje: nunca lo internaron como paciente, así que nadie lo cambió de ropa (R9). ⚠️ Confirmar que es verosímil que cargue las llaves de la casa de Felipe Solá."
+    },
+    "item_material_babosa": {
+      "nombre": "Material de La Babosa — pósters, fotos, créditos",
+      "estado": "propuesto"
+    },
+    "item_disco_la_babosa": {
+      "nombre": "Disco de La Babosa con las letras impresas",
+      "estado": "propuesto",
+      "nota": "El objeto con el que se coteja el epitafio."
+    },
+    "item_mp4": {
+      "nombre": "MP4 con una sola canción cargada",
+      "estado": "propuesto",
+      "terminal": true
+    },
+    "item_ropa_rockero": {
+      "nombre": "Ropa de rockero — remeras del archivo de Palito",
+      "estado": "propuesto",
+      "terminal": true,
+      "nota": "Acá pasa el cambio de voz de Tocho (R10)."
+    },
+    "item_gibson": {
+      "nombre": "Gibson Les Paul de Tocho",
+      "estado": "propuesto",
+      "terminal": true,
+      "nota": "Los instrumentos de Palito son de otros; esta es la suya."
+    },
+    "item_ouija": {
+      "nombre": "La ouija — generador jailbreakeado",
+      "estado": "archivado"
+    },
+    "item_barra_busqueda": {
+      "nombre": "Barra de búsqueda como objeto físico",
+      "estado": "archivado"
+    },
+    "item_contrato_2019": {
+      "nombre": "El contrato de cesión de voz",
+      "estado": "archivado"
+    },
+    "item_gallo": {
+      "nombre": "Un gallo en el agudo",
+      "estado": "archivado"
+    },
+    "item_silla_cruje": {
+      "nombre": "La silla que cruje",
+      "estado": "archivado"
+    },
+    "item_tos": {
+      "nombre": "La tos de Palito",
+      "estado": "archivado"
+    },
+    "item_toma_falsa": {
+      "nombre": "Un arranque en falso",
+      "estado": "archivado"
+    },
+    "item_cuerda_cortada": {
+      "nombre": "Una cuerda cortada",
+      "estado": "archivado"
+    }
+  },
+  "puzzles": {
+    "pz_prueba_de_kurt": {
+      "nombre": "Completá la estrofa",
+      "estado": "propuesto",
+      "escenario": "esc_bar_27",
+      "dificultad": "tutorial",
+      "cadena": 2,
+      "npcs": [
+        "npc_kurt"
+      ],
+      "items_otorgados": [
+        "item_servilleta"
+      ],
+      "desbloquea": [
+        "pz_leer_la_planilla"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_leer_la_planilla": {
+      "nombre": "8:10, Juan Pérez",
+      "estado": "propuesto",
+      "escenario": "esc_morgue_penna",
+      "dificultad": "facil",
+      "cadena": 1,
+      "items_requeridos": [
+        "item_servilleta"
+      ],
+      "desbloquea": [
+        "pz_cambio_de_etiqueta"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_cambio_de_etiqueta": {
+      "nombre": "Dejar de ser Cristian",
+      "estado": "propuesto",
+      "escenario": "esc_morgue_penna",
+      "dificultad": "facil",
+      "cadena": 2,
+      "items_requeridos": [
+        "item_etiqueta_cristian"
+      ],
+      "items_otorgados": [
+        "item_etiqueta_juan_perez"
+      ],
+      "desbloquea": [
+        "pz_el_silencio"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_el_silencio": {
+      "nombre": "Nadie escuchó silencio en diez años",
+      "estado": "propuesto",
+      "escenario": "esc_morgue_penna",
+      "dificultad": "media",
+      "cadena": 2,
+      "npcs": [
+        "npc_camillero"
+      ],
+      "desbloquea": [
+        "pz_los_zapatos",
+        "pz_ponerse_frio"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_los_zapatos": {
+      "nombre": "Los zapatos de un muerto",
+      "estado": "propuesto",
+      "escenario": "esc_morgue_penna",
+      "dificultad": "facil",
+      "cadena": 2,
+      "items_otorgados": [
+        "item_zapatos_muerto"
+      ],
+      "desbloquea": [
+        "pz_el_traslado"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_ponerse_frio": {
+      "nombre": "Estás tibio",
+      "estado": "propuesto",
+      "escenario": "esc_morgue_penna",
+      "dificultad": "media",
+      "cadena": 2,
+      "desbloquea": [
+        "pz_el_traslado"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_el_hombre_del_piano": {
+      "nombre": "El único cuerdo del pabellón",
+      "estado": "propuesto",
+      "escenario": "esc_morgue_penna",
+      "dificultad": "media",
+      "cadena": 3,
+      "npcs": [
+        "npc_hombre_del_piano"
+      ],
+      "desbloquea": [
+        "pz_el_traslado"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_el_traslado": {
+      "nombre": "Subirse al viaje",
+      "estado": "propuesto",
+      "escenario": "esc_morgue_penna",
+      "dificultad": "media_alta",
+      "cadena": 4,
+      "items_requeridos": [
+        "item_etiqueta_juan_perez",
+        "item_zapatos_muerto"
+      ],
+      "npcs": [
+        "npc_maira"
+      ],
+      "desbloquea": [
+        "pz_seguir_muerto"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_seguir_muerto": {
+      "nombre": "Seguir haciéndose el muerto",
+      "estado": "propuesto",
+      "escenario": "esc_ambulancia",
+      "dificultad": "media",
+      "cadena": 2,
+      "npcs": [
+        "npc_camilleros_ambulancia"
+      ],
+      "desbloquea": [
+        "pz_bajarse_en_lopez_lecube"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_bajarse_en_lopez_lecube": {
+      "nombre": "Bajarse en la parada de combustible",
+      "estado": "propuesto",
+      "escenario": "esc_ambulancia",
+      "dificultad": "media",
+      "cadena": 3,
+      "npcs": [
+        "npc_camilleros_ambulancia"
+      ],
+      "desbloquea": [
+        "pz_la_tablilla"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_la_tablilla": {
+      "nombre": "Números que son música",
+      "estado": "propuesto",
+      "escenario": "esc_iglesia_lopez_lecube",
+      "dificultad": "media_alta",
+      "cadena": 3,
+      "desbloquea": [
+        "pz_el_portal"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_el_portal": {
+      "nombre": "Todavía no",
+      "estado": "propuesto",
+      "escenario": "esc_iglesia_lopez_lecube",
+      "dificultad": "facil",
+      "cadena": 1,
+      "desbloquea": [
+        "pz_el_golpe_ritmico"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_el_golpe_ritmico": {
+      "nombre": "La puerta que solo abre a tiempo",
+      "estado": "propuesto",
+      "escenario": "esc_la_tapera",
+      "dificultad": "media",
+      "cadena": 2,
+      "npcs": [
+        "npc_palito"
+      ],
+      "desbloquea": [
+        "pz_la_prueba_de_palito"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_la_prueba_de_palito": {
+      "nombre": "¿Y vos qué sabés de rock?",
+      "estado": "propuesto",
+      "escenario": "esc_la_tapera",
+      "dificultad": "dificil",
+      "cadena": 3,
+      "npcs": [
+        "npc_palito"
+      ],
+      "desbloquea": [
+        "pz_la_pared_secreta"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_la_pared_secreta": {
+      "nombre": "La pared secreta",
+      "estado": "propuesto",
+      "escenario": "esc_la_tapera",
+      "dificultad": "facil",
+      "cadena": 1,
+      "npcs": [
+        "npc_palito"
+      ],
+      "items_otorgados": [
+        "item_ropa_rockero",
+        "item_mp4",
+        "item_material_babosa",
+        "item_disco_la_babosa"
+      ],
+      "desbloquea": [
+        "pz_la_camioneta"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_la_camioneta": {
+      "nombre": "La Kelin",
+      "estado": "propuesto",
+      "escenario": "esc_la_tapera",
+      "dificultad": "media",
+      "cadena": 3,
+      "npcs": [
+        "npc_palito"
+      ],
+      "desbloquea": [
+        "pz_el_apellido"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_el_apellido": {
+      "nombre": "El pibe de los Kirchof",
+      "estado": "propuesto",
+      "escenario": "esc_la_sede",
+      "dificultad": "media",
+      "cadena": 2,
+      "npcs": [
+        "npc_el_cabeza"
+      ],
+      "items_requeridos": [
+        "item_material_babosa"
+      ],
+      "desbloquea": [
+        "pz_el_tablado",
+        "pz_entrar_a_la_casa"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_el_tablado": {
+      "nombre": "Para qué es esa madera",
+      "estado": "propuesto",
+      "escenario": "esc_la_sede",
+      "dificultad": "media",
+      "cadena": 2,
+      "npcs": [
+        "npc_el_cabeza"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_entrar_a_la_casa": {
+      "nombre": "Entrar a la casa",
+      "estado": "propuesto",
+      "escenario": "esc_casa_infancia",
+      "dificultad": "facil",
+      "cadena": 2,
+      "items_requeridos": [
+        "item_llaves_casa"
+      ],
+      "desbloquea": [
+        "pz_la_tablatura"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_la_tablatura": {
+      "nombre": "El código es un riff",
+      "estado": "propuesto",
+      "escenario": "esc_casa_infancia",
+      "dificultad": "dificil",
+      "cadena": 3,
+      "items_otorgados": [
+        "item_gibson"
+      ],
+      "desbloquea": [
+        "pz_los_camilleros"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_los_camilleros": {
+      "nombre": "¿No vio pasar un óbito?",
+      "estado": "propuesto",
+      "escenario": "esc_cementerio_felipe_sola",
+      "dificultad": "media",
+      "cadena": 2,
+      "npcs": [
+        "npc_camilleros_ambulancia"
+      ],
+      "desbloquea": [
+        "pz_la_tumba_cuidada"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_la_tumba_cuidada": {
+      "nombre": "El único con flores",
+      "estado": "propuesto",
+      "escenario": "esc_cementerio_felipe_sola",
+      "dificultad": "facil",
+      "cadena": 2,
+      "items_requeridos": [
+        "item_disco_la_babosa"
+      ],
+      "ficha": "gdd/demo_puzzles.md"
+    }
+  },
+  "mapas": {
+    "mapa_general": {
+      "nombre": "Mapa general — Bahía Blanca y zona de influencia",
+      "estado": "aprobado",
+      "nota": "Arte v1 entregado por el autor. 📗 El material ya lo pedía: «al salir del hospital se muestra el mapa de la ciudad, sólo puede ir a la casa de sus padres» (A ROCK GAME VER 2). Confirma la geografía: la tapera está junto a López Lecube, y el cementerio está separado del pueblo de Felipe Solá.",
+      "imagen": "output/mapas/mapa_general/mapa_general_v1.jpg",
+      "escenarios": [
+        "esc_morgue_penna",
+        "esc_lopez_lecube",
+        "esc_iglesia_lopez_lecube",
+        "esc_la_tapera",
+        "esc_la_sede",
+        "esc_casa_infancia",
+        "esc_cementerio_felipe_sola",
+        "esc_impacto_fm",
+        "esc_sierra_ventana"
+      ],
+      "ronda": "R12"
+    },
+    "mapa_felipe_sola": {
+      "nombre": "Mapa de Felipe Solá",
+      "estado": "propuesto",
+      "nota": "🔴 Sin decidir si hace falta. Felipe Solá tiene cuatro escenarios (La Sede, la casa, el cementerio, IMPACTO FM): si moverse entre ellos necesita un mapa propio o se resuelve con salidas laterales, es una decisión de producción sin tomar.",
+      "escenarios": [
+        "esc_la_sede",
+        "esc_casa_infancia",
+        "esc_cementerio_felipe_sola",
+        "esc_impacto_fm"
+      ]
+    },
+    "mapa_bahia_blanca": {
+      "nombre": "Mapa de Bahía Blanca",
+      "estado": "propuesto",
+      "nota": "🔴 Fuera del demo. Haría falta cuando entren el Teatro Municipal, la UNS y la oficina de Tocho.",
+      "escenarios": [
+        "esc_morgue_penna",
+        "esc_teatro_municipal",
+        "esc_uns"
+      ]
+    }
+  }
+}

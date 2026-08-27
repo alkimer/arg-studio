@@ -5,7 +5,7 @@
 | **id** | `npc_tocho` |
 | **Estado** | 🟢 activo |
 | **Rol** | Protagonista / jugador |
-| **Aparece en** | Todas. Arranca en `esc_hospital_penna` |
+| **Aparece en** | Todas. Arranca en `esc_morgue_penna` |
 
 ## 1. Perfil conceptual
 

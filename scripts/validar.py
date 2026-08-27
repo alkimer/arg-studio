@@ -1,0 +1,536 @@
+#!/usr/bin/env python3
+"""
+validar.py — integridad referencial del GDD de ARG.
+
+El registro `gdd/entidades.json` es la única fuente de verdad de ids, estados y
+relaciones. Los .md son la fuente de verdad del *contenido*. Este script:
+
+  1. Valida que todo cierre: ids inexistentes, huérfanos, ciclos, cadenas de
+     inventario abiertas, estados incoherentes, convención de nombres.
+  2. Genera `gdd/RELACIONES.md` y `gdd/ESTADO.md`. Esos dos archivos NO se
+     editan a mano: se regeneran.
+
+  python3 scripts/validar.py            valida y regenera
+  python3 scripts/validar.py --check     solo valida (para hooks)
+  python3 scripts/validar.py --strict    los avisos también fallan
+
+Códigos de salida: 0 ok · 1 errores · 2 avisos en modo --strict
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+import unicodedata
+from collections import defaultdict
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+REGISTRO = REPO / "gdd" / "entidades.json"
+
+# tipo -> (clave en el json, prefijo de id)
+TIPOS = {
+    "escenario": ("escenarios", "esc_"),
+    "personaje": ("personajes", "npc_"),
+    "item": ("items", "item_"),
+    "puzzle": ("puzzles", "pz_"),
+    "mapa": ("mapas", "mapa_"),
+}
+ESTADOS = {"aprobado", "propuesto", "descartado", "archivado", "banco"}
+# Un aprobado no puede depender de algo que no lo esté.
+ESTADOS_SOLIDOS = {"aprobado"}
+
+# Dónde buscar ids mencionados en prosa, para detectar los que nadie registró.
+DIRS_PROSA = ["gdd", "output"]
+EXCLUIR_PROSA = re.compile(
+    r"(gdd/(RELACIONES|ESTADO)\.md|gdd/entidades\.json|gdd/ideas/idea_v0[1-5]\.md"
+    r"|gdd/referencias/|gdd/debates/|gdd/opiniones/|_plantilla\.md)"
+)
+
+errores: list[str] = []
+avisos: list[str] = []
+
+
+def err(msg: str) -> None:
+    errores.append(msg)
+
+
+def avi(msg: str) -> None:
+    avisos.append(msg)
+
+
+def sin_acentos(s: str) -> bool:
+    return not any(unicodedata.combining(c) for c in unicodedata.normalize("NFD", s))
+
+
+# ─────────────────────────────────────────────────────────── carga
+def cargar() -> dict:
+    if not REGISTRO.exists():
+        print(f"No existe {REGISTRO.relative_to(REPO)}", file=sys.stderr)
+        sys.exit(1)
+    try:
+        return json.loads(REGISTRO.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        print(f"{REGISTRO.name} no es JSON válido: {e}", file=sys.stderr)
+        sys.exit(1)
+
+
+def indice(reg: dict) -> dict[str, dict]:
+    """id -> entidad, con 'tipo' inyectado. Detecta duplicados entre tipos."""
+    idx: dict[str, dict] = {}
+    for tipo, (clave, _pref) in TIPOS.items():
+        for eid, ent in (reg.get(clave) or {}).items():
+            if eid in idx:
+                err(f"id duplicado en dos tipos: `{eid}` ({idx[eid]['tipo']} y {tipo})")
+            ent = dict(ent)
+            ent["tipo"] = tipo
+            idx[eid] = ent
+    # alias -> apunta a la entidad principal
+    for eid, ent in list(idx.items()):
+        for alias in ent.get("alias", []):
+            if alias in idx:
+                err(f"alias `{alias}` de `{eid}` choca con una entidad existente")
+            else:
+                idx[alias] = {**ent, "_alias_de": eid}
+    return idx
+
+
+# ─────────────────────────────────────────────────────────── validaciones
+def val_convencion(reg: dict) -> None:
+    for tipo, (clave, pref) in TIPOS.items():
+        for eid, ent in (reg.get(clave) or {}).items():
+            if not eid.startswith(pref):
+                err(f"`{eid}` es un {tipo} y debería empezar con `{pref}`")
+            if not re.fullmatch(r"[a-z0-9_]+", eid):
+                err(f"`{eid}` debe ser snake_case, minúsculas, sin espacios ni guiones")
+            if not sin_acentos(eid):
+                err(f"`{eid}` tiene acentos; los ids no llevan")
+            est = ent.get("estado")
+            if est not in ESTADOS:
+                err(f"`{eid}` tiene estado inválido: {est!r}. Válidos: {sorted(ESTADOS)}")
+            if not ent.get("nombre"):
+                avi(f"`{eid}` no tiene `nombre` legible")
+            ficha = ent.get("ficha")
+            if ficha and not (REPO / ficha).exists():
+                err(f"`{eid}` apunta a una ficha que no existe: {ficha}")
+
+
+def val_referencias(reg: dict, idx: dict) -> None:
+    """Todo id referenciado tiene que existir, y con el tipo correcto."""
+    campos = {
+        "escenario": "escenario",
+        "escenarios": "escenario",
+        "items_requeridos": "item",
+        "items_otorgados": "item",
+        "npcs": "personaje",
+        "desbloquea": "puzzle",
+        "requiere": "puzzle",
+        "puzzles": "puzzle",
+    }
+    for tipo, (clave, _p) in TIPOS.items():
+        for eid, ent in (reg.get(clave) or {}).items():
+            for campo, tipo_esp in campos.items():
+                val = ent.get(campo)
+                if val is None:
+                    continue
+                for ref in [val] if isinstance(val, str) else val:
+                    if ref not in idx:
+                        err(f"`{eid}`.{campo} apunta a `{ref}`, que no está en el registro")
+                    elif idx[ref]["tipo"] != tipo_esp:
+                        err(
+                            f"`{eid}`.{campo} apunta a `{ref}`, que es "
+                            f"{idx[ref]['tipo']} y debería ser {tipo_esp}"
+                        )
+
+
+def val_estados(reg: dict, idx: dict) -> None:
+    """Una entidad aprobada no puede depender de una que no lo esté."""
+    for eid, ent in (reg.get("puzzles") or {}).items():
+        if ent.get("estado") not in ESTADOS_SOLIDOS:
+            continue
+        deps = []
+        if ent.get("escenario"):
+            deps.append(ent["escenario"])
+        for c in ("items_requeridos", "items_otorgados", "npcs"):
+            deps += ent.get(c) or []
+        for d in deps:
+            e = idx.get(d)
+            if e and e.get("estado") not in ESTADOS_SOLIDOS:
+                err(
+                    f"`{eid}` está **aprobado** pero depende de `{d}`, que está "
+                    f"*{e.get('estado')}*. Un aprobado no puede colgar de un propuesto."
+                )
+
+
+def val_ciclos(reg: dict) -> None:
+    g = {k: list(v.get("desbloquea") or []) for k, v in (reg.get("puzzles") or {}).items()}
+    estado: dict[str, int] = {}
+
+    def dfs(n: str, camino: list[str]) -> None:
+        estado[n] = 1
+        for m in g.get(n, []):
+            if estado.get(m) == 1:
+                err("ciclo de puzzles: " + " → ".join(camino + [m]))
+            elif estado.get(m, 0) == 0:
+                dfs(m, camino + [m])
+        estado[n] = 2
+
+    for n in g:
+        if estado.get(n, 0) == 0:
+            dfs(n, [n])
+
+
+def val_inventario(reg: dict, idx: dict) -> None:
+    """Todo item pedido tiene que tener origen, y todo item entregado, uso."""
+    puzzles = reg.get("puzzles") or {}
+    otorgados: dict[str, list[str]] = defaultdict(list)
+    requeridos: dict[str, list[str]] = defaultdict(list)
+    for pid, p in puzzles.items():
+        for it in p.get("items_otorgados") or []:
+            otorgados[it].append(pid)
+        for it in p.get("items_requeridos") or []:
+            requeridos[it].append(pid)
+
+    for it, pids in requeridos.items():
+        ent = idx.get(it) or {}
+        if it not in otorgados and not ent.get("inicial"):
+            err(
+                f"`{it}` lo piden {', '.join(pids)} y **nadie lo entrega**. "
+                f"O algún puzzle lo tiene que otorgar, o marcalo `\"inicial\": true`."
+            )
+    for it, pids in otorgados.items():
+        if it not in requeridos and not (idx.get(it) or {}).get("terminal"):
+            avi(f"`{it}` lo entrega {', '.join(pids)} y no lo pide nadie. ¿Sobra?")
+
+
+def val_huerfanos(reg: dict, idx: dict) -> None:
+    """Huérfano = nadie lo referencia Y él no referencia a nadie. Un personaje que
+    declara sus escenarios está cableado aunque ningún puzzle lo mencione."""
+    CAMPOS = ("escenario", "escenarios", "items_requeridos", "items_otorgados",
+              "npcs", "desbloquea", "requiere", "puzzles")
+    usados: set[str] = set()
+    for tipo, (clave, _p) in TIPOS.items():
+        for _eid, ent in (reg.get(clave) or {}).items():
+            for campo in CAMPOS:
+                v = ent.get(campo)
+                if v:
+                    usados.update([v] if isinstance(v, str) else v)
+    for eid, ent in idx.items():
+        if ent.get("_alias_de") or ent.get("tipo") == "puzzle":
+            continue
+        if ent.get("estado") in ("descartado", "archivado", "banco"):
+            continue
+        tiene_salientes = any(ent.get(c) for c in CAMPOS)
+        if eid not in usados and not tiene_salientes:
+            avi(f"`{eid}` ({ent['tipo']}, {ent.get('estado')}) no está cableado a nada todavía")
+
+
+def val_prosa(idx: dict) -> None:
+    """Ids que aparecen en los .md y nadie registró. Es la fuga más común."""
+    pat = re.compile(r"\b(?:esc|npc|item|pz|mapa)_[a-z0-9_]+")
+    sueltos: dict[str, set[str]] = defaultdict(set)
+    for d in DIRS_PROSA:
+        for f in sorted((REPO / d).rglob("*.md")):
+            rel = str(f.relative_to(REPO))
+            if EXCLUIR_PROSA.search(rel):
+                continue
+            for m in pat.findall(f.read_text(encoding="utf-8", errors="ignore")):
+                if m not in idx and m != "npc_x":
+                    sueltos[m].add(rel)
+    for eid, files in sorted(sueltos.items()):
+        err(f"`{eid}` se usa en {', '.join(sorted(files))} y **no está en el registro**")
+
+
+def val_json_produccion(reg: dict, idx: dict) -> None:
+    """Cruza el registro de diseño con los JSON de producción de Adventure Creator.
+
+    `gdd/entidades.json` es el registro de DISEÑO. `output/capitulo_XX/puzzles/*.json`
+    son los artefactos de PRODUCCIÓN que consume `scripts/grafo_puzzles.py` y que
+    llevan hotspots, logica_ac y pasos_solucion. Son dos capas distintas a propósito,
+    pero si divergen nadie se entera: este cruce lo impide.
+
+    Equivalencias de campo entre las dos capas:
+        puzzle_id            → la clave del puzzle en el registro
+        titulo               → nombre
+        escenario_principal  → escenario
+        npcs_requeridos      → npcs
+    """
+    out = REPO / "output"
+    jsons = sorted(out.glob("capitulo_*/puzzles/*.json")) if out.exists() else []
+    if not jsons:
+        return  # todavía no hay capa de producción: nada que cruzar
+
+    puzzles = reg.get("puzzles") or {}
+    for f in jsons:
+        rel = str(f.relative_to(REPO))
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as e:
+            err(f"{rel} no es JSON válido: {e}")
+            continue
+
+        pid = d.get("puzzle_id")
+        if not pid:
+            err(f"{rel} no tiene `puzzle_id`")
+            continue
+        if pid not in puzzles:
+            err(f"{rel} define `{pid}`, que **no está en gdd/entidades.json**. "
+                f"Todo puzzle de producción tiene que existir primero en el registro de diseño.")
+            continue
+
+        p = puzzles[pid]
+        esc_json = d.get("escenario_principal")
+        if esc_json and p.get("escenario") and esc_json != p["escenario"]:
+            err(f"`{pid}` divergió: el registro dice escenario `{p['escenario']}` y "
+                f"{rel} dice `{esc_json}`")
+
+        for campo_json, campo_reg in (("items_requeridos", "items_requeridos"),
+                                      ("items_otorgados", "items_otorgados"),
+                                      ("npcs_requeridos", "npcs")):
+            a = set(d.get(campo_json) or [])
+            b = set(p.get(campo_reg) or [])
+            if a != b:
+                solo_json = ", ".join(f"`{x}`" for x in sorted(a - b)) or "—"
+                solo_reg = ", ".join(f"`{x}`" for x in sorted(b - a)) or "—"
+                avi(f"`{pid}`.{campo_json} divergió entre las capas. "
+                    f"Solo en {rel}: {solo_json}. Solo en el registro: {solo_reg}.")
+
+        for ref in (d.get("items_requeridos") or []) + (d.get("items_otorgados") or []) \
+                 + (d.get("npcs_requeridos") or []) + (d.get("escenarios_requeridos") or []):
+            if ref not in idx:
+                err(f"{rel} referencia `{ref}`, que no está en el registro")
+
+
+def val_meta(reg: dict) -> None:
+    meta = reg.get("meta") or {}
+    vig = meta.get("version_idea_vigente")
+    if not vig:
+        err("falta `meta.version_idea_vigente`")
+        return
+    if not (REPO / "gdd" / "ideas" / vig).exists():
+        err(f"`meta.version_idea_vigente` apunta a {vig}, que no existe")
+    # Solo un archivo de ideas puede declararse vigente.
+    declaran = [
+        p.name for p in sorted((REPO / "gdd" / "ideas").glob("idea_v*.md"))
+        if "Estado: **vigente**" in p.read_text(encoding="utf-8", errors="ignore")
+    ]
+    if len(declaran) > 1:
+        err(
+            "varios archivos de `gdd/ideas/` se declaran vigentes: "
+            + ", ".join(declaran)
+            + f". Solo {vig} puede. Los demás tienen que decir 'archivada' o 'superada'."
+        )
+
+
+# ─────────────────────────────────────────────────────────── generadores
+MARCA = {"aprobado": "🟢", "propuesto": "🟡", "descartado": "⚫",
+         "archivado": "⚫", "banco": "🔵"}
+
+
+def gen_relaciones(reg: dict, idx: dict) -> str:
+    puzzles = reg.get("puzzles") or {}
+    por_esc: dict[str, list[str]] = defaultdict(list)
+    for pid, p in puzzles.items():
+        if p.get("escenario"):
+            por_esc[p["escenario"]].append(pid)
+
+    npcs_esc: dict[str, list[str]] = defaultdict(list)
+    for nid, n in (reg.get("personajes") or {}).items():
+        for e in n.get("escenarios") or []:
+            npcs_esc[e].append(nid)
+
+    items_esc: dict[str, set[str]] = defaultdict(set)
+    for pid, p in puzzles.items():
+        e = p.get("escenario")
+        if e:
+            items_esc[e].update((p.get("items_otorgados") or []) + (p.get("items_requeridos") or []))
+
+    out = [
+        "# RELACIONES — índice cruzado",
+        "",
+        "> ⚙️ **Archivo generado por `scripts/validar.py`. No editar a mano:** se sobrescribe.",
+        "> La fuente de verdad de ids y relaciones es `gdd/entidades.json`.",
+        "",
+        "## Por escenario",
+        "",
+    ]
+    for eid, e in sorted((reg.get("escenarios") or {}).items()):
+        out.append(f"### `{eid}` — {e.get('nombre','')} {MARCA.get(e.get('estado'),'')}")
+        out.append("")
+        out.append(f"- **Puzzles:** {', '.join(f'`{p}`' for p in sorted(por_esc.get(eid, []))) or '—'}")
+        out.append(f"- **NPCs:** {', '.join(f'`{n}`' for n in sorted(npcs_esc.get(eid, []))) or '—'}")
+        out.append(f"- **Items en juego:** {', '.join(f'`{i}`' for i in sorted(items_esc.get(eid, set()))) or '—'}")
+        if e.get("ficha"):
+            out.append(f"- **Ficha:** `{e['ficha']}`")
+        out.append("")
+
+    out += ["## Por item", "",
+            "| item | estado | lo entrega | lo pide |", "|---|---|---|---|"]
+    da: dict[str, list[str]] = defaultdict(list)
+    pide: dict[str, list[str]] = defaultdict(list)
+    for pid, p in puzzles.items():
+        for i in p.get("items_otorgados") or []:
+            da[i].append(pid)
+        for i in p.get("items_requeridos") or []:
+            pide[i].append(pid)
+    for iid, i in sorted((reg.get("items") or {}).items()):
+        origen = ", ".join(f"`{x}`" for x in sorted(da.get(iid, []))) or ("*inicial*" if i.get("inicial") else "—")
+        out.append(f"| `{iid}` | {MARCA.get(i.get('estado'),'')} | {origen} | "
+                   f"{', '.join(f'`{x}`' for x in sorted(pide.get(iid, []))) or '—'} |")
+    out.append("")
+
+    out += ["## Por personaje", "",
+            "| personaje | estado | escenarios | puzzles donde interviene |", "|---|---|---|---|"]
+    pz_npc: dict[str, list[str]] = defaultdict(list)
+    for pid, p in puzzles.items():
+        for n in p.get("npcs") or []:
+            pz_npc[n].append(pid)
+    for nid, n in sorted((reg.get("personajes") or {}).items()):
+        out.append(
+            f"| `{nid}` | {MARCA.get(n.get('estado'),'')} | "
+            f"{', '.join(f'`{e}`' for e in sorted(n.get('escenarios') or [])) or '—'} | "
+            f"{', '.join(f'`{p}`' for p in sorted(pz_npc.get(nid, []))) or '—'} |"
+        )
+    out.append("")
+
+    out += ["## Por mapa", "",
+            "Los mapas son la **capa de viaje**: qué escenarios se alcanzan desde cada uno.", "",
+            "| mapa | estado | escenarios que conecta |", "|---|---|---|"]
+    for mid, mp in sorted((reg.get("mapas") or {}).items()):
+        escs = ", ".join(f"`{e}`" for e in sorted(mp.get("escenarios") or [])) or "—"
+        out.append(f"| `{mid}` | {MARCA.get(mp.get('estado'),'')} | {escs} |")
+    out.append("")
+
+    out += ["## Cadena de puzzles", "", "```mermaid", "graph LR"]
+    for pid, p in sorted(puzzles.items()):
+        etiq = (p.get("nombre") or pid).replace('"', "'")
+        out.append(f'  {pid}["{etiq}"]')
+    for pid, p in sorted(puzzles.items()):
+        for d in p.get("desbloquea") or []:
+            out.append(f"  {pid} --> {d}")
+    out += ["```", ""]
+    return "\n".join(out)
+
+
+def gen_estado(reg: dict) -> str:
+    meta = reg.get("meta") or {}
+    out = [
+        "# ESTADO — qué está aprobado y qué se está discutiendo",
+        "",
+        "> ⚙️ **Archivo generado por `scripts/validar.py`. No editar a mano.**",
+        "",
+        f"- **Versión vigente de la idea:** `gdd/ideas/{meta.get('version_idea_vigente','?')}`",
+        f"- **Última actualización del registro:** {meta.get('actualizado','?')}",
+        "",
+        "🟢 aprobado · 🟡 propuesto · 🔵 banco · ⚫ descartado o archivado",
+        "",
+        "## Resumen",
+        "",
+        "| Dominio | 🟢 | 🟡 | 🔵 | ⚫ | total |",
+        "|---|---|---|---|---|---|",
+    ]
+    for tipo, (clave, _p) in TIPOS.items():
+        ents = reg.get(clave) or {}
+        c = defaultdict(int)
+        for e in ents.values():
+            c[e.get("estado")] += 1
+        out.append(
+            f"| {clave} | {c['aprobado']} | {c['propuesto']} | {c['banco']} | "
+            f"{c['descartado'] + c['archivado']} | {len(ents)} |"
+        )
+    out.append("")
+
+    for tipo, (clave, _p) in TIPOS.items():
+        ents = reg.get(clave) or {}
+        aprob = {k: v for k, v in ents.items() if v.get("estado") == "aprobado"}
+        prop = {k: v for k, v in ents.items() if v.get("estado") == "propuesto"}
+        out.append(f"## {clave.capitalize()}")
+        out.append("")
+        out.append("**🟢 Aprobado — la última versión aprobada**")
+        out.append("")
+        for k, v in sorted(aprob.items()):
+            out.append(f"- `{k}` — {v.get('nombre','')}" + (f" · *{v['ronda']}*" if v.get("ronda") else ""))
+        if not aprob:
+            out.append("- *(nada aprobado todavía)*")
+        out.append("")
+        out.append("**🟡 En discusión — estado actual según la última charla**")
+        out.append("")
+        for k, v in sorted(prop.items()):
+            nota = f" · {v['nota']}" if v.get("nota") else ""
+            out.append(f"- `{k}` — {v.get('nombre','')}{nota}")
+        if not prop:
+            out.append("- *(nada en discusión)*")
+        out.append("")
+
+    bloq = meta.get("bloqueantes") or []
+    if bloq:
+        out += ["## 🔥 Bloqueantes", ""]
+        out += [f"{i}. {b}" for i, b in enumerate(bloq, 1)]
+        out.append("")
+
+    # Comentarios del autor hechos desde la web. Van acá para que cualquier agente
+    # que lea ESTADO.md los vea sin que nadie tenga que acordarse de mencionarlos.
+    com = {}
+    fcom = REPO / "gdd" / "comentarios.json"
+    if fcom.exists():
+        try:
+            com = json.loads(fcom.read_text(encoding="utf-8")) or {}
+        except json.JSONDecodeError:
+            avi("gdd/comentarios.json no es JSON válido")
+    if com:
+        out += ["## 💬 Comentarios del autor", "",
+                "Escritos desde el visor web (`scripts/gdd_web.py`). **Son instrucciones del autor:**",
+                "leelos antes de trabajar sobre esa entidad.", ""]
+        for eid in sorted(com):
+            for c in com[eid]:
+                out.append(f"- **`{eid}`** · {c.get('fecha','')} — {c.get('texto','').strip()}")
+        out.append("")
+    return "\n".join(out)
+
+
+# ─────────────────────────────────────────────────────────── main
+def main() -> int:
+    ap = argparse.ArgumentParser(description="Valida el GDD y regenera los índices.")
+    ap.add_argument("--check", action="store_true", help="solo valida, no escribe")
+    ap.add_argument("--strict", action="store_true", help="los avisos también fallan")
+    args = ap.parse_args()
+
+    reg = cargar()
+    idx = indice(reg)
+
+    val_convencion(reg)
+    val_referencias(reg, idx)
+    val_estados(reg, idx)
+    val_ciclos(reg)
+    val_inventario(reg, idx)
+    val_huerfanos(reg, idx)
+    val_prosa(idx)
+    val_json_produccion(reg, idx)
+    val_meta(reg)
+
+    if errores:
+        print(f"\n❌ {len(errores)} ERROR(ES)\n")
+        for e in errores:
+            print(f"  • {e}")
+    if avisos:
+        print(f"\n⚠️  {len(avisos)} AVISO(S)\n")
+        for a in avisos:
+            print(f"  • {a}")
+
+    if not errores and not args.check:
+        (REPO / "gdd" / "RELACIONES.md").write_text(gen_relaciones(reg, idx), encoding="utf-8")
+        (REPO / "gdd" / "ESTADO.md").write_text(gen_estado(reg), encoding="utf-8")
+        print("\n⚙️  Regenerados gdd/RELACIONES.md y gdd/ESTADO.md")
+
+    if errores:
+        return 1
+    if avisos and args.strict:
+        return 2
+    if not avisos:
+        print("\n✅ Todo cierra.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

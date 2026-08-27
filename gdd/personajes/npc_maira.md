@@ -5,7 +5,7 @@
 | **id** | `npc_maira` |
 | **Estado** | 🟢 activo |
 | **Rol** | Deuteragonista · primer rescate |
-| **Aparece en** | `esc_hospital_penna` (terapia intensiva) |
+| **Aparece en** | `esc_morgue_penna` — baja a firmar el papeleo del difunto |
 
 ## 1. Perfil conceptual
 

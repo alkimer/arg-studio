@@ -1,6 +1,6 @@
 # Idea — v05
 
-> Deriva de: **v04 + v03 (votada)** · Ronda: 4 · Estado: **vigente**
+> Deriva de: **v04 + v03 (votada)** · Ronda: 4 · Estado: **archivada** — rama paralela incompatible; vigente: `idea_v06.md`
 > Canon promovido a `gdd/historia_macro.md`: **no**
 
 > ⚠️ **Sobre la numeración y las sesiones en paralelo.** Hubo dos ramas abiertas a la vez:

@@ -22,6 +22,12 @@ Origen del skill: `https://awesomeskill.ai/skill/claude-vibes-midjourney-prompti
 
 ## Contexto obligatorio
 
+> 💬 **Antes de trabajar sobre una entidad, leé `gdd/ESTADO.md`.** Ahí está qué está
+> aprobado, qué se está discutiendo, y la sección **Comentarios del autor** — escritos por él
+> desde el visor web. **Son instrucciones, no sugerencias.** Y `gdd/RELACIONES.md` te dice qué
+> puzzles, items y NPCs toca cada escenario. Los dos se generan con `scripts/validar.py`.
+
+
 1. `gdd/historia_macro.md` — §4/§5/§6 (protagonista, antagonista, reparto) y **§9 Guía de arte**.
 2. **`gdd/personajes/<id>.md`** — la ficha del personaje, si existe. Es la fuente más detallada y
    manda sobre el resumen de la macro. Lee en particular:

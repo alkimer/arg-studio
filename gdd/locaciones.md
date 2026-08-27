@@ -98,6 +98,19 @@ Simuladores reparte a los cinco entre los dos sitios: unos en el escenario, otro
 - [ ] **Locaciones que faltan por cubrir:** la oficina de Tocho, su casa de adulto, el cielo de
       las muertes prematuras (que es ficticio y no sale de este catálogo).
 
+## Escenarios que no son locaciones reales
+
+No salen del catálogo de Bahía Blanca porque no existen en el mundo real, pero **están en el
+registro** (`gdd/entidades.json`) y por tanto en `gdd/RELACIONES.md`:
+
+| id | Qué es |
+|----|--------|
+| `esc_bar_27` | El bar de los muertos a los 27, en el más allá. Hub de 4 estados |
+| `esc_calle_cielo` | Calle principal del cielo de las muertes prematuras |
+| `esc_ambulancia` | Interior del traslado de óbitos |
+| `esc_morgue_penna` | Morgue del Penna. Es un interior del hospital real, no una locación propia |
+| `esc_lopez_lecube` | El camino y la parada de combustible. La **iglesia** sí es locación real |
+
 ## Referencias visuales
 
 Para que el arte se parezca a los lugares de verdad y no a una versión genérica, las fotos de

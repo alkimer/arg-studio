@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARG · GDD</title>
+<style>
+/* Paleta: surfaces e ink de la guía de dataviz del proyecto. Los colores de
+   ESTADO son la paleta de estado reservada (good/warning/serious/critical) y
+   nunca van solos: siempre con icono y etiqueta. */
+:root {
+  color-scheme: light;
+  --plane:        #f9f9f7;
+  --surface:      #fcfcfb;
+  --surface-2:    #f0efec;
+  --ink:          #0b0b0b;
+  --ink-2:        #52514e;
+  --ink-3:        #8a8983;
+  --line:         #e2e1dc;
+  --good:         #0ca30c;
+  --warning:      #fab219;
+  --serious:      #ec835a;
+  --critical:     #d03b3b;
+  --accent:       #2a78d6;
+  --radius: 10px;
+  --mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --plane: #0d0d0d; --surface: #1a1a19; --surface-2: #232322;
+    --ink: #ffffff; --ink-2: #c3c2b7; --ink-3: #8a8983; --line: #333331;
+    --accent: #3987e5;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --plane: #0d0d0d; --surface: #1a1a19; --surface-2: #232322;
+  --ink: #ffffff; --ink-2: #c3c2b7; --ink-3: #8a8983; --line: #333331;
+  --accent: #3987e5;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--plane); color: var(--ink);
+  font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+a { color: var(--accent); }
+code, .mono { font-family: var(--mono); font-size: .88em; }
+
+header {
+  position: sticky; top: 0; z-index: 20; background: var(--surface);
+  border-bottom: 1px solid var(--line); padding: 10px 18px;
+  display: flex; gap: 14px; align-items: center; flex-wrap: wrap;
+}
+header h1 { font-size: 15px; margin: 0; font-weight: 650; letter-spacing: .01em; }
+header .sub { color: var(--ink-3); font-size: 13px; }
+nav { display: flex; gap: 4px; margin-left: auto; flex-wrap: wrap; }
+button, .btn {
+  font: inherit; font-size: 13px; padding: 5px 11px; border-radius: 7px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  cursor: pointer;
+}
+button:hover { background: var(--surface-2); }
+button[aria-current="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+button.primary { background: var(--accent); color: #fff; border-color: transparent; }
+button.danger  { color: var(--critical); }
+
+main { padding: 18px; max-width: 1500px; margin: 0 auto; }
+.hidden { display: none !important; }
+
+/* ── stat tiles: la respuesta acá NO es un gráfico, son números ── */
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+.tile {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 14px 16px;
+}
+.tile .k { color: var(--ink-2); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
+.tile .v { font-size: 30px; font-weight: 640; line-height: 1.1; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.tile .n { color: var(--ink-3); font-size: 12.5px; margin-top: 3px; }
+.bar { display: flex; height: 6px; border-radius: 3px; overflow: hidden; margin-top: 10px; gap: 2px; }
+.bar > i { display: block; }
+
+.card {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 14px 16px; margin-top: 14px;
+}
+.card h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em;
+           color: var(--ink-2); margin: 0 0 10px; font-weight: 600; }
+
+/* estado: color + icono + etiqueta, nunca color solo */
+.est { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--ink-2); white-space: nowrap; }
+.est i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.e-aprobado i  { background: var(--good); }
+.e-propuesto i { background: var(--warning); }
+.e-banco i     { background: var(--accent); }
+.e-archivado i, .e-descartado i { background: var(--ink-3); }
+
+.msg { display: flex; gap: 8px; padding: 8px 10px; border-radius: 8px;
+       background: var(--surface-2); font-size: 13.5px; margin-bottom: 6px; align-items: flex-start; }
+.msg.err  { border-left: 3px solid var(--critical); }
+.msg.warn { border-left: 3px solid var(--warning); }
+.msg.ok   { border-left: 3px solid var(--good); }
+
+/* ── grilla de entidades ── */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 12px; }
+.item {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  overflow: hidden; cursor: pointer; text-align: left; padding: 0; display: flex; flex-direction: column;
+}
+.item:hover { border-color: var(--accent); }
+.thumb { aspect-ratio: 16/9; background: var(--surface-2); display: grid; place-items: center; overflow: hidden; }
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumb .none { color: var(--ink-3); font-size: 12px; }
+.item .body { padding: 9px 11px 11px; }
+.item .t { font-weight: 600; font-size: 14px; }
+.item .id { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); margin-top: 1px; }
+.item .meta { display: flex; gap: 9px; flex-wrap: wrap; margin-top: 7px; font-size: 11.5px; color: var(--ink-3); }
+
+/* ── detalle ── */
+.det { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); gap: 14px; align-items: start; }
+@media (max-width: 1000px) { .det { grid-template-columns: 1fr; } }
+.hero { width: 100%; border-radius: 8px; border: 1px solid var(--line); background: var(--surface-2); display: block; }
+.strip { display: flex; gap: 7px; overflow-x: auto; padding: 8px 0 2px; }
+.strip button { padding: 0; border-radius: 7px; overflow: hidden; flex: 0 0 96px; height: 60px; }
+.strip button[aria-current="true"] { outline: 2px solid var(--accent); outline-offset: 1px; }
+.strip img { width: 100%; height: 100%; object-fit: cover; display: block; }
+pre.md, textarea {
+  width: 100%; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px;
+  padding: 11px; font-family: var(--mono); font-size: 12.5px; line-height: 1.5;
+  white-space: pre-wrap; word-break: break-word; color: var(--ink); margin: 0;
+}
+textarea { min-height: 420px; resize: vertical; }
+textarea.chico { min-height: 74px; }
+pre.md { max-height: 460px; overflow: auto; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { font-family: var(--mono); font-size: 11.5px; padding: 3px 8px; border-radius: 999px;
+        background: var(--surface-2); border: 1px solid var(--line); cursor: pointer; color: var(--ink); }
+.chip:hover { border-color: var(--accent); }
+ul.plain { margin: 0; padding-left: 18px; }
+ul.plain li { margin: 3px 0; font-size: 13.5px; }
+.com { border: 1px solid var(--line); border-radius: 8px; padding: 9px 11px; margin-bottom: 8px; background: var(--surface-2); }
+.com .h { display: flex; gap: 8px; align-items: center; font-size: 11.5px; color: var(--ink-3); margin-bottom: 4px; }
+.com .h .sp { margin-left: auto; display: flex; gap: 4px; }
+.com p { margin: 0; white-space: pre-wrap; font-size: 14px; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.saved { color: var(--good); font-size: 12.5px; }
+.filtros { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>ARG · A Rock Game</h1>
+  <span class="sub" id="sub">cargando…</span>
+  <nav>
+    <button data-v="panel" aria-current="true">Panel</button>
+    <button data-v="mapas">Mapas</button>
+    <button data-v="escenarios">Escenarios</button>
+    <button data-v="personajes">Personajes</button>
+    <button data-v="items">Items</button>
+    <button data-v="puzzles">Puzzles</button>
+    <button data-v="pendientes">Pendientes</button>
+    <button id="tema" title="Tema claro/oscuro">◐</button>
+  </nav>
+</header>
+<main id="main">cargando…</main>
+<script src="/app.js" type="module"></script>
+</body>
+</html>

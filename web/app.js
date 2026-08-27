@@ -1,0 +1,509 @@
+// app.js — visor/editor del GDD de ARG.
+// Todo lo que se edita acá se escribe en los archivos del repo vía la API.
+
+const $ = (s, r = document) => r.querySelector(s);
+const el = (t, a = {}, ...kids) => {
+  const n = document.createElement(t);
+  for (const [k, v] of Object.entries(a)) {
+    if (k === "class") n.className = v;
+    else if (k === "html") n.innerHTML = v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else if (v !== null && v !== undefined) n.setAttribute(k, v);
+  }
+  for (const c of kids.flat()) if (c != null) n.append(c.nodeType ? c : String(c));
+  return n;
+};
+// ── Errores visibles. Una promesa rechazada sin catch falla en silencio y la UI
+// "no hace nada": eso es indepurable. Todo error se muestra y se manda al server,
+// que lo escribe en gdd/.errores_web.log.
+function mostrarError(msg, detalle) {
+  let b = document.getElementById("errbanner");
+  if (!b) {
+    b = el("div", { id: "errbanner", class: "msg err",
+      style: "position:fixed;left:12px;right:12px;bottom:12px;z-index:99;box-shadow:0 4px 18px #0004;background:var(--surface)" });
+    document.body.append(b);
+  }
+  b.textContent = "";
+  b.append(el("div", { style: "flex:1" },
+    el("strong", {}, "Se rompió algo: "), String(msg),
+    detalle ? el("pre", { class: "md", style: "margin-top:6px;max-height:160px" }, String(detalle)) : null));
+  b.append(el("button", { onclick: () => b.remove() }, "cerrar"));
+  try {
+    fetch("/api/log", { method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ mensaje: String(msg), detalle: String(detalle || ""),
+                             url: location.hash, fecha: new Date().toISOString() }) });
+  } catch (_) { /* si no se puede loguear, al menos ya se ve en pantalla */ }
+}
+window.addEventListener("error", (e) => mostrarError(e.message, e.error && e.error.stack));
+window.addEventListener("unhandledrejection", (e) =>
+  mostrarError("promesa rechazada: " + (e.reason && e.reason.message || e.reason),
+               e.reason && e.reason.stack));
+
+const api = async (m, ruta, body) => {
+  let r;
+  try {
+    r = await fetch(ruta, {
+      method: m,
+      headers: body ? { "Content-Type": "application/json" } : undefined,
+      body: body ? JSON.stringify(body) : undefined,
+    });
+  } catch (e) {
+    mostrarError(`no pude hablar con el servidor (${m} ${ruta})`, e.message);
+    return { error: "sin conexión con el servidor" };
+  }
+  const txt = await r.text();
+  try {
+    return JSON.parse(txt);
+  } catch (_) {
+    // El servidor devolvió algo que no es JSON — típicamente un traceback.
+    mostrarError(`${m} ${ruta} → HTTP ${r.status}, respuesta no-JSON`, txt.slice(0, 1200));
+    return { error: `respuesta inválida del servidor (HTTP ${r.status})` };
+  }
+};
+
+const ESTADOS = {
+  aprobado:   { icono: "●", txt: "aprobado" },
+  propuesto:  { icono: "◐", txt: "propuesto" },
+  banco:      { icono: "○", txt: "en banco" },
+  archivado:  { icono: "✕", txt: "archivado" },
+  descartado: { icono: "✕", txt: "descartado" },
+};
+const TITULOS = {
+  mapas: "Mapas", escenarios: "Escenarios", personajes: "Personajes",
+  items: "Items", puzzles: "Puzzles",
+};
+
+let D = null;              // /api/todo
+let vista = "panel";
+let filtroEstado = null;
+
+// estado + icono + etiqueta: nunca color solo
+const badge = (e) => {
+  const s = ESTADOS[e] || { icono: "?", txt: e || "?" };
+  return el("span", { class: `est e-${e}` }, el("i", {}), `${s.icono} ${s.txt}`);
+};
+
+const img = (path, alt, cls) =>
+  path ? el("img", { src: `/file?path=${encodeURIComponent(path)}`, alt: alt || "", class: cls || "", loading: "lazy" })
+       : el("span", { class: "none" }, "sin imagen");
+
+// ───────────────────────────────────────────── panel
+function panel() {
+  const m = $("#main");
+  m.textContent = "";
+  const ents = Object.values(D.entidades);
+  const v = D.validacion;
+
+  // tiles por dominio: aprobado vs en discusión
+  const tiles = el("div", { class: "tiles" });
+  for (const tipo of Object.keys(TITULOS)) {
+    const g = ents.filter((e) => e.tipo === tipo);
+    const c = (s) => g.filter((e) => e.estado === s).length;
+    const ap = c("aprobado"), pr = c("propuesto"), ba = c("banco"), ar = c("archivado") + c("descartado");
+    const total = ap + pr + ba + ar || 1;
+    tiles.append(el("div", { class: "tile" },
+      el("div", { class: "k" }, TITULOS[tipo]),
+      el("div", { class: "v" }, `${ap}`),
+      el("div", { class: "n" }, `aprobados de ${g.length} · ${pr} en discusión`),
+      el("div", { class: "bar" },
+        ap ? el("i", { style: `flex:${ap};background:var(--good)` }) : null,
+        pr ? el("i", { style: `flex:${pr};background:var(--warning)` }) : null,
+        ba ? el("i", { style: `flex:${ba};background:var(--accent)` }) : null,
+        ar ? el("i", { style: `flex:${ar};background:var(--ink-3)` }) : null),
+    ));
+  }
+  m.append(tiles);
+
+  // El mapa general va primero: es la vista de conjunto del juego.
+  const mapas = ents.filter((e) => e.tipo === "mapas");
+  const principal = mapas.find((e) => e.id === "mapa_general") || mapas[0];
+  if (principal) {
+    const c = el("div", { class: "card" }, el("h2", {}, "Mapa general"));
+    c.append(el("div", { style: "cursor:pointer", onclick: () => abrir(principal.id) },
+      img(principal.imagen, principal.nombre, "hero")));
+    c.append(el("div", { class: "row", style: "margin-top:8px" },
+      el("strong", {}, principal.nombre), badge(principal.estado),
+      el("button", { onclick: () => abrir(principal.id) }, "ver / cambiar imagen"),
+      el("button", { onclick: () => render("mapas") }, `los ${mapas.length} mapas`)));
+    m.append(c);
+  }
+
+  // integridad
+  const integ = el("div", { class: "card" }, el("h2", {}, "Integridad referencial"));
+  if (v.ok && !v.avisos.length) integ.append(el("div", { class: "msg ok" }, "✓ Todo cierra."));
+  if (!v.ok) integ.append(el("div", { class: "msg err" }, `✕ ${v.errores.length} error(es) — el commit está bloqueado`));
+  for (const e of v.errores) integ.append(el("div", { class: "msg err" }, e));
+  for (const a of v.avisos) integ.append(el("div", { class: "msg warn" }, `◐ ${a}`));
+  m.append(integ);
+
+  // bloqueantes del registro
+  const bl = D.meta.bloqueantes || [];
+  if (bl.length) {
+    const c = el("div", { class: "card" }, el("h2", {}, `Bloqueantes (${bl.length})`));
+    const ul = el("ul", { class: "plain" });
+    for (const b of bl) ul.append(el("li", { html: mdInline(b) }));
+    c.append(ul);
+    m.append(c);
+  }
+
+  // lo que tiene comentarios míos
+  const conCom = ents.filter((e) => e.n_comentarios).sort((a, b) => b.n_comentarios - a.n_comentarios);
+  if (conCom.length) {
+    const c = el("div", { class: "card" }, el("h2", {}, "Con comentarios tuyos"));
+    const ch = el("div", { class: "chips" });
+    for (const e of conCom) ch.append(el("button", { class: "chip", onclick: () => abrir(e.id) },
+      `${e.id} · ${e.n_comentarios}`));
+    c.append(ch);
+    m.append(c);
+  }
+
+  m.append(el("div", { class: "card" }, el("h2", {}, "Versión vigente"),
+    el("div", { class: "row" },
+      el("code", {}, `gdd/ideas/${D.meta.version_idea_vigente || "?"}`),
+      el("span", { class: "sub" }, `registro actualizado ${D.meta.actualizado || "?"}`))));
+}
+
+// ───────────────────────────────────────────── grilla
+function grilla(tipo) {
+  const m = $("#main");
+  m.textContent = "";
+  let ents = Object.values(D.entidades).filter((e) => e.tipo === tipo);
+
+  const f = el("div", { class: "filtros" });
+  const mk = (lbl, val) => el("button", {
+    "aria-current": String(filtroEstado === val),
+    onclick: () => { filtroEstado = val; grilla(tipo); },
+  }, lbl);
+  f.append(mk(`Todos (${ents.length})`, null));
+  for (const s of ["aprobado", "propuesto", "banco", "archivado"]) {
+    const n = ents.filter((e) => e.estado === s).length;
+    if (n) f.append(mk(`${ESTADOS[s].icono} ${ESTADOS[s].txt} (${n})`, s));
+  }
+  m.append(f);
+
+  if (filtroEstado) ents = ents.filter((e) => e.estado === filtroEstado);
+  ents.sort((a, b) => a.id.localeCompare(b.id));
+
+  const g = el("div", { class: "grid" });
+  for (const e of ents) {
+    const meta = el("div", { class: "meta" }, badge(e.estado));
+    if (e.n_imagenes) meta.append(el("span", {}, `🖼 ${e.n_imagenes}`));
+    if (e.n_comentarios) meta.append(el("span", {}, `💬 ${e.n_comentarios}`));
+    if (e.n_pendientes) meta.append(el("span", { style: "color:var(--serious)" }, `◐ ${e.n_pendientes} pendiente(s)`));
+    if (e.ronda) meta.append(el("span", {}, e.ronda));
+    g.append(el("button", { class: "item", onclick: () => abrir(e.id) },
+      el("div", { class: "thumb" }, img(e.imagen, e.nombre)),
+      el("div", { class: "body" },
+        el("div", { class: "t" }, e.nombre || e.id),
+        el("div", { class: "id" }, e.id),
+        meta)));
+  }
+  m.append(ents.length ? g : el("div", { class: "card" }, "Nada con ese filtro."));
+}
+
+// ───────────────────────────────────────────── pendientes
+function pendientes() {
+  const m = $("#main");
+  m.textContent = "";
+  const ents = Object.values(D.entidades).filter((e) => e.n_pendientes).sort((a, b) => b.n_pendientes - a.n_pendientes);
+  m.append(el("div", { class: "card" },
+    el("h2", {}, "Qué falta definir"),
+    el("div", { class: "sub" },
+      "Sale de los 🔴 y de las secciones «Abierto» de cada ficha. Entrá a la entidad para editarla.")));
+  for (const e of ents) {
+    const c = el("div", { class: "card" });
+    c.append(el("div", { class: "row" },
+      el("strong", {}, e.nombre || e.id),
+      el("code", {}, e.id), badge(e.estado),
+      el("button", { onclick: () => abrir(e.id) }, "abrir")));
+    c.append(el("div", { class: "sub", style: "margin:6px 0 2px" }, `${e.n_pendientes} punto(s)`));
+    m.append(c);
+  }
+  if (!ents.length) m.append(el("div", { class: "card" }, "No hay pendientes marcados en las fichas."));
+}
+
+// ───────────────────────────────────────────── detalle
+const mdInline = (s) => String(s)
+  .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+  .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+  .replace(/`([^`]+)`/g, "<code>$1</code>")
+  .replace(/\*(.+?)\*/g, "<em>$1</em>");
+
+async function abrir(id) {
+  try { await abrirInterno(id); }
+  catch (e) { mostrarError(`al abrir ${id}: ${e.message}`, e.stack); }
+}
+
+// Panel de una imagen: prompt (del archivo o tuyo) + comentarios.
+function panelImagen(d, i) {
+  const cont = el("div", { class: "card" });
+  cont.append(el("h2", {}, `Imagen · ${i.nombre}`));
+  cont.append(el("div", { class: "sub", style: "margin-bottom:8px" },
+    `${i.grupo}/` + (i.origen ? ` · ${i.origen}` : "") + (i.fecha ? ` · ${i.fecha}` : "")));
+
+  // ── prompt
+  const etiqueta = i.origen_prompt
+    ? `Prompt (leído de ${i.origen_prompt})`
+    : "Prompt — esta imagen no trae ninguno, escribilo vos";
+  cont.append(el("div", { class: "sub", style: "margin-bottom:4px" }, etiqueta));
+  const tp = el("textarea", { class: "chico", placeholder: "Prompt que generó esta imagen…" });
+  tp.value = i.prompt || "";
+  const okp = el("span", { class: "saved" });
+  cont.append(tp, el("div", { class: "row", style: "margin:6px 0 12px" },
+    el("button", { class: "primary", onclick: async () => {
+      const r = await api("PUT", "/api/imagen_prompt", { path: i.path, prompt: tp.value });
+      if (r.error) return;
+      okp.textContent = "✓ guardado y embebido en el archivo";
+      i.prompt = r.meta.prompt; i.origen_prompt = r.meta.origen_prompt;
+    } }, "guardar prompt"),
+    i.prompt ? el("button", { onclick: () => navigator.clipboard.writeText(i.prompt) }, "copiar") : null,
+    okp));
+
+  // ── comentarios de la imagen
+  cont.append(el("div", { class: "sub", style: "margin-bottom:4px" },
+    `Comentarios de esta imagen (${(i.comentarios || []).length})`));
+  const lst = el("div");
+  const pintar = (arr) => {
+    lst.textContent = "";
+    arr.forEach((c, k) => {
+      const box = el("div", { class: "com" });
+      const p = el("p", {}, c.texto);
+      box.append(el("div", { class: "h" }, c.fecha, c.editado ? `· editado ${c.editado}` : "",
+        el("span", { class: "sp" },
+          el("button", { onclick: () => {
+            const ta = el("textarea", { class: "chico" }); ta.value = c.texto;
+            p.replaceWith(ta);
+            box.querySelector(".sp").replaceWith(el("span", { class: "sp" },
+              el("button", { class: "primary", onclick: async () => {
+                const r = await api("PUT", "/api/imagen_comentario", { path: i.path, i: k, texto: ta.value });
+                if (!r.error) pintar(r.comentarios);
+              } }, "guardar")));
+          } }, "editar"),
+          el("button", { class: "danger", onclick: async () => {
+            if (!confirm("¿Borrar?")) return;
+            const r = await api("DELETE", `/api/imagen_comentario?path=${encodeURIComponent(i.path)}&i=${k}`);
+            if (!r.error) pintar(r.comentarios);
+          } }, "borrar"))));
+      box.append(p);
+      lst.append(box);
+    });
+    if (!arr.length) lst.append(el("div", { class: "sub" }, "Sin comentarios."));
+  };
+  pintar(i.comentarios || []);
+  const tc = el("textarea", { class: "chico", placeholder: "Qué te parece esta imagen…" });
+  cont.append(lst, tc, el("div", { class: "row", style: "margin-top:6px" },
+    el("button", { onclick: async () => {
+      if (!tc.value.trim()) return;
+      const r = await api("POST", "/api/imagen_comentario", { path: i.path, texto: tc.value });
+      if (r.error) return;
+      tc.value = ""; pintar(r.comentarios);
+    } }, "comentar imagen")));
+  return cont;
+}
+
+async function abrirInterno(id) {
+  const d = await api("GET", `/api/entidad?id=${encodeURIComponent(id)}`);
+  if (d.error) return mostrarError(`no pude abrir ${id}: ${d.error}`);
+  const m = $("#main");
+  m.textContent = "";
+
+  m.append(el("div", { class: "row", style: "margin-bottom:12px" },
+    el("button", { onclick: () => render(d.tipo) }, "← " + TITULOS[d.tipo]),
+    el("strong", { style: "font-size:17px" }, d.entidad.nombre || d.id),
+    el("code", {}, d.id), badge(d.entidad.estado),
+    d.entidad.ronda ? el("span", { class: "sub" }, d.entidad.ronda) : null));
+
+  const izq = el("div"), der = el("div");
+
+  // ── imágenes: elegida, tira de candidatas, subida
+  const cImg = el("div", { class: "card" }, el("h2", {}, "Imagen tentativa"));
+  cImg.append(el("div", {}, img(d.imagen, d.id, "hero")));
+
+  let sel = d.imagenes.find((x) => x.path === d.imagen) || d.imagenes[0] || null;
+  const detalleImg = el("div");
+  const repintarDetalle = () => {
+    detalleImg.textContent = "";
+    if (sel) detalleImg.append(panelImagen(d, sel));
+  };
+
+  if (d.imagenes.length) {
+    const strip = el("div", { class: "strip" });
+    for (const i of d.imagenes) {
+      strip.append(el("button", {
+        "aria-current": String(i.path === (sel && sel.path)),
+        title: `${i.nombre}${i.prompt ? " · tiene prompt" : " · sin prompt"}`,
+        onclick: () => {
+          sel = i;
+          for (const b of strip.children) b.setAttribute("aria-current", "false");
+          strip.children[d.imagenes.indexOf(i)].setAttribute("aria-current", "true");
+          repintarDetalle();
+        },
+      }, img(i.path, i.nombre)));
+    }
+    cImg.append(strip);
+    cImg.append(el("div", { class: "row", style: "margin-top:8px" },
+      el("button", { class: "primary", onclick: async () => {
+        if (!sel) return;
+        const r = await api("PUT", "/api/imagen", { id: d.id, path: sel.path });
+        if (!r.error) abrir(d.id);
+      } }, "usar esta como imagen de la entidad"),
+      el("span", { class: "sub" }, `${d.imagenes.length} en el histórico`)));
+  }
+
+  // subida
+  const file = el("input", { type: "file", accept: "image/*" });
+  const tprompt = el("textarea", { class: "chico",
+    placeholder: "Prompt que la generó (opcional). Si la imagen ya lo trae en los metadatos, se lee de ahí." });
+  const estado = el("span", { class: "saved" });
+  cImg.append(el("div", { style: "margin-top:12px;border-top:1px solid var(--line);padding-top:10px" },
+    el("div", { class: "sub", style: "margin-bottom:6px" }, "Subir una imagen nueva"),
+    file, tprompt,
+    el("div", { class: "row", style: "margin-top:6px" },
+      el("button", { class: "primary", onclick: async () => {
+        const f = file.files && file.files[0];
+        if (!f) return mostrarError("elegí un archivo primero");
+        estado.textContent = "subiendo…";
+        const data = await new Promise((res, rej) => {
+          const fr = new FileReader();
+          fr.onload = () => res(fr.result);
+          fr.onerror = () => rej(new Error("no pude leer el archivo"));
+          fr.readAsDataURL(f);
+        });
+        const r = await api("POST", "/api/subir",
+          { id: d.id, nombre: f.name, data, prompt: tprompt.value });
+        if (r.error) { estado.textContent = ""; return; }
+        estado.textContent = "✓ " + r.path;
+        setTimeout(() => abrir(d.id), 600);
+      } }, "subir"), estado)));
+
+  if (!d.imagenes.length) {
+    cImg.append(el("div", { class: "sub", style: "margin-top:8px" },
+      "Todavía no hay ninguna. También podés dejar archivos a mano en " +
+      (d.tipo === "escenarios"
+        ? `output/escenarios/${d.id}/ o docs/referencias/locaciones/${d.id}/`
+        : `output/${d.tipo}/${d.id}/`) + "."));
+  }
+  izq.append(cImg);
+  repintarDetalle();
+  izq.append(detalleImg);
+
+  // ── prompt de la ficha (el del .md, distinto del de cada imagen)
+  if (d.prompt) {
+    izq.append(el("div", { class: "card" }, el("h2", {}, "Prompt base de la ficha"),
+      el("pre", { class: "md" }, d.prompt),
+      el("button", { onclick: () => navigator.clipboard.writeText(d.prompt) }, "copiar")));
+  }
+
+  // ---- relaciones
+  const rel = el("div", { class: "card" }, el("h2", {}, "Relaciones"));
+  let algo = false;
+  for (const [k, lst] of Object.entries(d.relaciones)) {
+    if (!lst.length) continue;
+    algo = true;
+    const ch = el("div", { class: "chips" });
+    for (const r of lst) ch.append(el("button", { class: "chip", onclick: () => abrir(r) }, r));
+    rel.append(el("div", { style: "margin-bottom:8px" },
+      el("div", { class: "sub", style: "margin-bottom:4px" }, k), ch));
+  }
+  rel.append(algo ? "" : el("div", { class: "sub" }, "Sin relaciones registradas."));
+  izq.append(rel);
+
+  // ---- pendientes
+  if (d.pendientes.length) {
+    const c = el("div", { class: "card" }, el("h2", {}, `Pendiente en esta ficha (${d.pendientes.length})`));
+    const ul = el("ul", { class: "plain" });
+    for (const p of d.pendientes) ul.append(el("li", { html: mdInline(p) }));
+    c.append(ul);
+    izq.append(c);
+  }
+
+  // ---- comentarios
+  const cCom = el("div", { class: "card" }, el("h2", {}, `Tus comentarios (${d.comentarios.length})`));
+  const lista = el("div");
+  const pintarCom = (arr) => {
+    lista.textContent = "";
+    arr.forEach((c, i) => {
+      const box = el("div", { class: "com" });
+      const p = el("p", {}, c.texto);
+      box.append(el("div", { class: "h" }, c.fecha, c.editado ? `· editado ${c.editado}` : "",
+        el("span", { class: "sp" },
+          el("button", { onclick: () => {
+            const ta = el("textarea", { class: "chico" }); ta.value = c.texto;
+            p.replaceWith(ta);
+            box.querySelector(".sp").replaceWith(el("span", { class: "sp" },
+              el("button", { class: "primary", onclick: async () => {
+                const r = await api("PUT", "/api/comentario", { id: d.id, i, texto: ta.value });
+                pintarCom(r.comentarios);
+              } }, "guardar")));
+          } }, "editar"),
+          el("button", { class: "danger", onclick: async () => {
+            if (!confirm("¿Borrar este comentario?")) return;
+            const r = await api("DELETE", `/api/comentario?id=${encodeURIComponent(d.id)}&i=${i}`);
+            pintarCom(r.comentarios);
+          } }, "borrar"))));
+      box.append(p);
+      lista.append(box);
+    });
+    if (!arr.length) lista.append(el("div", { class: "sub" }, "Todavía no comentaste nada acá."));
+  };
+  pintarCom(d.comentarios);
+  const ta = el("textarea", { class: "chico", placeholder: "Escribí un comentario… se guarda en gdd/comentarios.json y el agente lo lee." });
+  cCom.append(lista, ta, el("div", { class: "row", style: "margin-top:8px" },
+    el("button", { class: "primary", onclick: async () => {
+      if (!ta.value.trim()) return;
+      const r = await api("POST", "/api/comentario", { id: d.id, texto: ta.value });
+      ta.value = ""; pintarCom(r.comentarios);
+    } }, "agregar comentario")));
+  der.append(cCom);
+
+  // ---- ficha
+  const cF = el("div", { class: "card" }, el("h2", {}, "Ficha" + (d.ficha_path ? ` · ${d.ficha_path}` : " (sin archivo)")));
+  const pre = el("pre", { class: "md" }, d.ficha_md || "(vacía)");
+  const aviso = el("span", { class: "saved" });
+  const acciones = el("div", { class: "row", style: "margin-top:8px" });
+  acciones.append(el("button", { onclick: () => {
+    const t = el("textarea"); t.value = d.ficha_md;
+    pre.replaceWith(t);
+    acciones.textContent = "";
+    acciones.append(
+      el("button", { class: "primary", onclick: async () => {
+        const r = await api("PUT", "/api/ficha", { id: d.id, markdown: t.value });
+        if (r.error) return alert(r.error);
+        aviso.textContent = `✓ guardado en ${r.path}`;
+        setTimeout(() => abrir(d.id), 700);
+      } }, "guardar"),
+      el("button", { onclick: () => abrir(d.id) }, "cancelar"), aviso);
+  } }, "editar"), aviso);
+  cF.append(pre, acciones);
+  der.append(cF);
+
+  m.append(el("div", { class: "det" }, izq, der));
+}
+
+// ───────────────────────────────────────────── router
+function render(v) {
+  vista = v;
+  for (const b of document.querySelectorAll("nav button[data-v]"))
+    b.setAttribute("aria-current", String(b.dataset.v === v));
+  if (v === "panel") return panel();
+  if (v === "pendientes") return pendientes();
+  filtroEstado = null;
+  grilla(v);
+}
+
+async function cargar() {
+  D = await api("GET", "/api/todo");
+  const n = Object.keys(D.entidades).length;
+  const v = D.validacion;
+  $("#sub").textContent = `${n} entidades · ` +
+    (v.ok ? (v.avisos.length ? `${v.avisos.length} aviso(s)` : "todo cierra") : `${v.errores.length} error(es)`);
+  render(vista);
+}
+
+for (const b of document.querySelectorAll("nav button[data-v]"))
+  b.addEventListener("click", () => render(b.dataset.v));
+$("#tema").addEventListener("click", () => {
+  const r = document.documentElement;
+  r.dataset.theme = r.dataset.theme === "dark" ? "light" : "dark";
+});
+cargar();

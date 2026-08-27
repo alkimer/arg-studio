@@ -1,6 +1,6 @@
 # Idea — v03
 
-> Deriva de: v02 · Ronda: 3 · Estado: **vigente**
+> Deriva de: v02 · Ronda: 3 · Estado: **archivada** — rama paralela incompatible; vigente: `idea_v06.md`
 > Canon promovido a `gdd/historia_macro.md`: **no**
 
 ## Cambios respecto a v02

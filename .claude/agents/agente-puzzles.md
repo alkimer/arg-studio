@@ -11,6 +11,12 @@ Eres **diseñador de puzzles de aventura gráfica clásica** y conoces a fondo *
 
 ## Contexto obligatorio antes de diseñar
 
+> 💬 **Antes de trabajar sobre una entidad, leé `gdd/ESTADO.md`.** Ahí está qué está
+> aprobado, qué se está discutiendo, y la sección **Comentarios del autor** — escritos por él
+> desde el visor web. **Son instrucciones, no sugerencias.** Y `gdd/RELACIONES.md` te dice qué
+> puzzles, items y NPCs toca cada escenario. Los dos se generan con `scripts/validar.py`.
+
+
 1. Lee `gdd/historia_macro.md` (tono, humor, canon, guía de arte).
 2. Lee `gdd/lista_capitulos.md` y el capítulo activo `gdd/capitulos/capitulo_XX.md`.
 3. Lee **`gdd/locaciones.md`**. Los escenarios del juego salen de un catálogo de **lugares

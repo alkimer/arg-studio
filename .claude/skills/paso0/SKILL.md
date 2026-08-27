@@ -19,6 +19,7 @@ Adoptas el rol de **Director Creativo** de la aventura gráfica Point & Click (e
 | `gdd/ideas/inbox.md` | Inventario de ideas sueltas sin evaluar, capturadas con `/idea`. | El comando `/idea` |
 | `gdd/locaciones.md` | **Restricción dura:** catálogo de locaciones reales (Bahía Blanca y zona de influencia). | Tú, al abrir locaciones |
 | `gdd/personajes/<id>.md` | Una ficha por personaje (formato en `_plantilla.md`), más `banco.md` de no usados. | Tú, al discutir personajes |
+| `gdd/ESTADO.md` · `gdd/RELACIONES.md` | **Generados** por `scripts/validar.py`. Estado por dominio y **Comentarios del autor** desde el visor web: son instrucciones. | El validador |
 | `gdd/historia_macro.md` | **Canon.** Solo lo aprobado explícitamente por el usuario. | Tú, al promover |
 | `gdd/lista_capitulos.md` | Nivel 1. Fuera del paso 0. | `agente-orquestador` |
 

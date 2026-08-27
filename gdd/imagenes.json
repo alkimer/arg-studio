@@ -1,0 +1,26 @@
+{
+  "docs/referencias/mapas/mapa_general/ref_monkey_island_mapa.png": {
+    "origen": "referencia aportada por el autor",
+    "fecha": "2026-08-27",
+    "prompt": "",
+    "prompt_origen": "",
+    "comentarios": [
+      {
+        "fecha": "2026-08-27",
+        "texto": "REFERENCIA DE ESTILO, no arte del juego: es el mapa de Monkey Island (LucasArts, material con derechos). Sirve para fijar el registro — mapa pintado a mano, marco ornamentado, rosa de los vientos, iconos por locación — y hay que reemplazarla por arte propio antes de publicar nada."
+      }
+    ]
+  },
+  "output/mapas/mapa_general/mapa_general_v1.jpg": {
+    "origen": "arte entregado por el autor",
+    "fecha": "2026-08-27",
+    "prompt": "",
+    "prompt_origen": "",
+    "comentarios": [
+      {
+        "fecha": "2026-08-27",
+        "texto": "v1 del mapa general. Marca Felipe Solá, cementerio de Felipe Solá, López Lecube (la iglesia), la tapera, Sierra de la Ventana y Bahía Blanca con su puerto e industria. Falta IMPACTO FM, que es la locación del clímax."
+      }
+    ]
+  }
+}

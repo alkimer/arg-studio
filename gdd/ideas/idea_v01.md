@@ -1,6 +1,6 @@
 # Idea — v01
 
-> Deriva de: `00_material_base.md` · Ronda: 1 · Estado: **vigente**
+> Deriva de: `00_material_base.md` · Ronda: 1 · Estado: **superada** — vigente: `idea_v06.md`
 > Canon promovido a `gdd/historia_macro.md`: **no**
 
 Primera consolidación del material original + las decisiones cerradas en la ronda 1.

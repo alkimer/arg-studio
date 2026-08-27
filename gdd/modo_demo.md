@@ -3,8 +3,8 @@
 > **Qué es.** Un recorte jugable del primer acto, pensado para conseguir financiación y terminar
 > el juego completo. **No es "los primeros 40 minutos"**: es una máquina de demostrar.
 >
-> **Alcance decidido por el autor (R8):** desde la intro hasta la tapera. **Sin conversión de
-> ningún miembro de la banda.**
+> **Alcance (R8, reordenado en R10):** desde la intro hasta **la tumba de Axel en el cementerio
+> de Felipe Solá**. **Sin conversión de ningún miembro de la banda.**
 
 ## 1. Qué tiene que probar
 
@@ -12,7 +12,7 @@
 |---|------------------|-------------------------------|
 | 1 | El mundo es original | La intro animada y MELO. Se entiende en 90 segundos |
 | 2 | Los puzzles son buenos | El escape del Penna y el viaje a Felipe Solá |
-| 3 | El arte es un producto | Seis escenarios terminados, no bocetos |
+| 3 | El arte es un producto | Nueve escenarios terminados, no bocetos |
 | 4 | El humor funciona | El cielo burocrático, El Cabeza, el hombre del piano |
 | 5 | El pipeline técnico existe | Corre en Unity + Adventure Creator de punta a punta |
 
@@ -20,7 +20,7 @@
 así que el que financia no ve la mecánica que sostiene el resto de la partida.
 
 **Mitigación (sin costo, con canon existente):**
-- **Maira está en el hospital** 📗. Tocho, ya lúcido, **la reconoce; ella no lo reconoce a él.** Esa
+- **Maira baja a la morgue** 📗 a firmar el papeleo del difunto. Tocho, ya lúcido, **la reconoce; ella no lo reconoce a él.** Esa
   escena muestra **el problema que el loop resuelve** sin resolverlo.
 - **Palito enuncia la mecánica** 📗 y entrega el **MP4** y los instrumentos: el demo termina
   *equipado* para el loop.
@@ -29,114 +29,124 @@ así que el que financia no ve la mecánica que sostiene el resto de la partida.
 
 ## 2. Sinopsis del demo
 
-### Planteamiento — la intro (cinemática)
+> Ruta reordenada en **R10**. La fuente de verdad de los puzzles es `gdd/demo_puzzles.md`; la de
+> ids y relaciones, `gdd/entidades.json` → `gdd/RELACIONES.md`.
 
-7:30 de la mañana. El teléfono se activa: *"Buen día CRISTIAN, esta es tu selección para hoy"* 📗, y
-empieza a sonar. **Cristian**, 44 años, se incorpora en la cama con la cara de alguien que hace
-mucho no espera nada. Desayuna cereales mirando la TV, donde **Kelin Duma** anuncia que el mes que
-viene hará su debut en vivo para todo el mundo 📗. Sale a la calle con los auriculares puestos y la
-cabeza gacha.
+### Planteamiento — la intro (cinemática, 60–90 s)
 
-En una calle de Bahía Blanca, la **policía del arte** está sacando instrumentos confiscados de un
-edificio: guitarras, partes de una batería. Dos médicos se llevan por la fuerza a **un hombre en
-camisa de fuerza** 📗. Están bajando un piano desde un piso alto con un aparejo. El piano se suelta.
-Cristian va tarareando lo que le pusieron y no levanta la cabeza hasta el último segundo. *"Oh oh."*
+7:30 de la mañana. El teléfono se activa: *"Buen día CRISTIAN, esta es tu selección para hoy"* 📗.
+**Cristian Gutiérrez**, 44 años, desayuna cereales mirando la TV, donde **Kelin Duma** anuncia que
+el mes que viene hará su debut en vivo para todo el mundo 📗. Sale con los auriculares y la cabeza
+gacha.
 
-Despierta en el **cielo de las muertes prematuras**. Lo recorre como un turista: el Centro Celestial
-Automovilístico anuncia *"Hoy Senna vs Villeneuve"*, la Gran Galería expone *"lo nuevo de Van
-Gogh"*, y **Edgar Allan Poe** recita en la calle 📗. Al final de la cuadra hay un bar sucio y sin
-luz: *"No me atrevería a entrar ahí"* 📗. Mientras escucha a Poe, **el captador del BAR 27** lo
-noquea de un palazo, lo mete en una bolsa y lo arrastra adentro.
+En una calle de Bahía Blanca la **policía del arte** saca instrumentos confiscados de un edificio, y
+dos médicos se llevan por la fuerza a **un hombre en camisa de fuerza** 📗. Bajan un piano desde un
+piso alto con un aparejo. El piano se suelta.
 
-### El trato — BAR 27, estado 0
+Despierta en el **cielo de las muertes prematuras** y lo recorre como turista: *"Hoy Senna vs
+Villeneuve"*, *"lo nuevo de Van Gogh"*, **Poe** recitando 📗. Al final de la cuadra, un bar sucio y
+sin luz: *"No me atrevería a entrar ahí"* 📗. Mientras escucha a Poe, **el captador del BAR 27** lo
+noquea, lo embolsa y lo arrastra adentro.
+
+### El trato — `esc_bar_27`, estado 0
 
 **Kurt** le quita la capucha y le cuenta la verdad sin adornarla. Hubo un día —**el Evento**— en que
 se encendieron las antenas y el mundo olvidó la música real, toda, de cualquier género. Hoy solo
-suena lo que genera un modelo de IA, y la cara de eso es Kelin Duma. La policía del arte confisca y
-destruye lo que queda. Y ellos, los cinco muertos del bar, **llevan diez años sin cobrar una
-regalía**: se están apagando —Brian Jones ya se transparenta— y el bar cierra.
+suena lo que genera un modelo de IA y la cara de eso es Kelin Duma. Y ellos, los cinco muertos del
+bar, llevan diez años sin cobrar una regalía: se están apagando —Brian Jones ya se transparenta— y
+el bar cierra.
 
-La oferta es transparente y egoísta: **volvés a vivir, reunís tu banda, grabás LA CANCIÓN, la hacés
-sonar, y ellos vuelven a cobrar.** Plazo: el debut mundial de Kelin. Si falla, el bar cierra y a
-Cristian lo reubican en el cielo que le tocaba por expediente: **el de los oficinistas**.
+La oferta es transparente y egoísta: volvés a vivir, reunís tu banda, grabás LA CANCIÓN, y ellos
+vuelven a cobrar. Plazo: el debut de Kelin. Si falla, lo reubican en **el cielo de los oficinistas**.
 
-Acá **recupera toda su memoria de golpe** 📗. Sale del bar sabiendo quién fue: Tocho, voz y primera
-guitarra de **La Babosa**. Kurt le da el único dato que necesita para arrancar: buscá a **Palito**,
-el único que recuerda, en un lugar llamado **la tapera**.
+Acá **recupera toda su memoria de golpe** 📗. Se va con la **servilleta** del bar: la misión, el
+nombre de **Palito**, y *"cerca de la iglesia de López Lecube"*.
 
-### Nudo — el escape del Hospital Penna
+### Nudo — la morgue del Penna
 
-Despierta en terapia intensiva. Bata, vía en el brazo, ni ropa ni plata. Y la enfermera que lo
-atiende es **Maira Menduca**, la baterista de La Babosa.
+Una ilustración fija de él volviendo en sí, y la escena jugable arranca con Tocho **ya de pie** al
+lado de la camilla, con **su propio traje roto** —nunca lo internaron como paciente, así que nadie
+lo cambió de ropa— y una **etiqueta de óbito en el dedo del pie** que dice CRISTIAN GUTIÉRREZ.
 
-**Él la reconoce. Ella no lo reconoce a él.** Ese es el golpe del demo: acaba de recuperar veinte
-años de vida y la primera persona que ve no tiene idea de quién es él, ni de quién es ella misma.
+En el escritorio, la planilla: *"8:10 — Juan Pérez — destino Felipe Solá, con parada en López Lecube
+a cargar combustible"*. **Intercambia las etiquetas** con el cuerpo de al lado y se disculpa antes de
+hacerlo. Consigue zapatos —a Felipe Solá no se llega en patas— y para moverse sin que vuelva el
+camillero **corta el térmico**: se apaga la refrigeración y se apaga la radio, y en este mundo
+**nadie escuchó silencio en diez años**. Se mete un rato en la gaveta refrigerada, porque taparse no
+alcanza: está tibio.
 
-El obstáculo es burocrático y rima con el papeleo del más allá: **murió de verdad y su ficha dice
-fallecido.** No le pueden dar el alta porque a un muerto no se le da el alta, y sus efectos
-personales están en la morgue, con los de un difunto. En el camino se cruza con **el hombre de la
-camisa de fuerza** — el dueño del piano que lo mató, encantado con su piano y ofendido por cómo lo
-trataron. Al hombre lo están **trasladando a una clínica rural**, y ese traslado es la única forma
-que tiene Tocho de salir de la ciudad.
+Y ahí está **Maira Menduca**, la baterista de La Babosa, que baja a firmar el papeleo del difunto.
+**Él la reconoce. Ella no lo reconoce a él.** Ese es el golpe del demo.
+
+### El viaje — la ambulancia y López Lecube
+
+Interior mínimo, Tocho haciéndose el muerto mientras los camilleros hablan adelante, y esa charla es
+toda la exposición del mundo. Paran a cargar combustible y se baja.
+
+**Y eso arma el gag largo:** el óbito iba a enterrarse en Felipe Solá, así que los camilleros van a
+llegar al cementerio **sin cuerpo**.
+
+En **la iglesia de López Lecube**, sola en medio del campo, hay un órgano y una **tablilla de
+himnos** — el tablero con los números de canciones que nadie puede recordar. Al tocar la secuencia
+entiende qué es ese órgano: **la puerta al BAR 27**. Lo prueba, ve que funciona, y decide que
+todavía no tiene sentido volver.
+
+### El arsenal — la tapera
+
+Del techo del alero cuelga **una púa**. Un desconocido tira de la cuerda una vez; un músico contesta
+el patrón que Palito golpea desde adentro. Tres preguntas después —y las respuestas están en lo que
+el jugador ya vio— Palito aprieta el botón y **se abre la pared secreta**: guitarras, bajos,
+amplificadores, baterías, discos, revistas, remeras.
+
+**Acá pasa la transformación.** Lo viste con sus propias remeras 📗: entra un oficinista con un traje
+destruido y **sale un rockero** — y ahí le cambia la voz. Le da el **MP4 con una sola canción**, y
+**suena el primer rock del juego**.
+
+Y le presta **la vieja camioneta de La Babosa**, que tiene pintado en la puerta el nombre que le puso
+Axel: **KELIN DUMA**. Tocho lo comenta al pasar y no significa nada.
 
 ### El pueblo — Felipe Solá
 
-Llega al pueblo donde vivió hasta los 18. En **la casa de sus padres** se saca el saco y la corbata,
-recupera su **Gibson Les Paul**, las letras y una **púa** — y ahí **le vuelve la voz**: entra un
-oficinista y sale un rockero. Rastrea las direcciones de los viejos integrantes en su cuenta vieja
-📗: nadie borró a la gente de internet, solo la música.
+En **La Sede** está **El Cabeza**, que ubica a la gente por la familia y nunca por el nombre. Con
+"Kirchof" en la mano suelta todo: *"El pibe de los Kirchof. Sí. Se murió, eh. Andá al cementerio."*
 
-En **La Sede**, el club del pueblo, está **El Cabeza**, el dueño. Lo ubica al instante — no como
-músico, sino como el pibe de una casa — y le pregunta por el padre. Tocho pregunta por Axel
-Kirchof, la segunda guitarra. *"Se murió, eh. Andá al cementerio, está ahí."*
+En **la casa de sus padres**, un estuche con candado numérico cuyo código es una **tablatura** en un
+póster. Adentro, su **Gibson Les Paul** — los instrumentos de Palito son de otros; esta es la suya. Y
+el riff de la tab pertenece a una canción llamada **"No estoy muerto"**.
 
-En **el cementerio** encuentra la lápida con el nombre de Axel y, debajo, un verso. *"Esa frase me
-suena."* Cotejándola con las letras que acaba de recuperar, resulta ser parte de una canción de La
-Babosa titulada **"No estoy muerto"**. Tocho lo lee como lo que parece: un gesto lindo de alguien
-que quería a esa banda. Cierra el duelo con un chiste —*"Nirvana eran tres. Arreglate."*— y sigue.
+### Desenlace — el cementerio
 
-### Desenlace — la tapera
+Los dos camilleros están ahí buscando el cuerpo que se les perdió, discutiendo de quién es la culpa.
+La tumba de Axel es **la única impecable**: mármol limpio, flores frescas, y nadie sabe quién paga.
 
-Cerca de Pelicurá, un rancho al que nadie va. Palito no abre. Del techo cuelga **una púa**, y ahí
-está la prueba: el que la reconoce no es un amnésico. Un amnésico ve un adorno.
+Debajo del nombre, un verso. *"Esa frase me suena."* Con el disco del inventario resulta ser de
+**"No estoy muerto"** — el mismo título del candado, una escena antes. Lo lee como un gesto lindo de
+alguien que quería a la banda, cierra con *"Nirvana eran tres. Arreglate."* y sigue.
 
-Palito abre, aprieta un botón y **se abre la pared secreta** 📗: guitarras, bajos, amplificadores,
-baterías, discos, revistas, remeras. Veinte años de música escondida de la policía. Le explica cómo
-funciona esto — **para que un amnésico recuerde hay que darle un objeto o una canción que signifique
-algo para él** 📗 — y le entrega los instrumentos, el material de La Babosa para usar como munición,
-y **el MP4 con una sola canción cargada**.
-
-Tocho tiene la misión, las herramientas, los nombres y las direcciones.
-
-Corte a negro. En pantalla, el verso del epitafio. **Título.**
-
-### 🟡 Ajuste de consistencia que trae esta sinopsis
-
-📗 dice que el material de Palito sirve *"para identificar a los viejos miembros de la banda"*. Pero
-como Tocho **recupera toda la memoria de golpe** (R5), ya sabe quiénes son. El material cambia de
-función y queda mejor: **no es un directorio, es munición** — los pósters y las fotos son los
-objetos con los que se les devuelve la memoria a los otros. Las direcciones salen de la cuenta vieja
-en la casa de la infancia 📗.
+**Corte a negro. El verso en pantalla. Título.**
 
 ## 3. Estructura
 
-| # | Escena | Locación | Qué pasa | Coste |
-|---|--------|----------|----------|-------|
-| 0 | **Intro** | — | Cinemática animada. Rutina, MELO, el piano, el cielo, el secuestro | Alto — ver §4 |
-| 1 | **El trato** | `esc_bar_27` estado 0 | Kurt le quita la capucha, le cuenta la verdad, el plazo. **Recupera toda su memoria acá** 📗 | 1 escenario, NPC fijo |
-| 2 | **El escape** | `esc_hospital_penna` | Tutorial. Despierta en terapia intensiva. Maira. El hombre del piano | 1 escenario + 2 NPC |
-| 3 | **El viaje** | tránsito | La columna del demo. Ver §6 | Reusa el hospital |
-| 4 | **La casa** | `esc_casa_infancia` | Saco y corbata afuera, la Gibson, las letras. **Cambia la voz** 📗 | 1 escenario, sin NPC |
-| 5 | **La Sede** | `esc_la_sede` | El Cabeza. Le dice que Axel murió y dónde está enterrado | 1 escenario, NPC fijo |
-| 6 | **El cementerio** | `esc_cementerio_felipe_sola` | La lápida. El epitafio. Coteja con las letras | 1 escenario, sin NPC |
-| 7 | **La tapera** | `esc_la_tapera` | La púa. La pared secreta. Instrumentos, material, MP4 | 1 escenario, NPC fijo |
-| 8 | **El cierre** | — | Corte a negro y el epitafio en pantalla. Título | Cero |
+| # | Escena | Escenario | Puzzles |
+|---|--------|-----------|---------|
+| 0 | Intro | cinemática | — |
+| 1 | El trato | `esc_bar_27` (estado 0) | 1 |
+| 2 | El escape | `esc_morgue_penna` | 6 |
+| 3 | El traslado | `esc_ambulancia` | 2 |
+| 4 | El portal | `esc_lopez_lecube` · `esc_iglesia_lopez_lecube` | 2 |
+| 5 | El arsenal | `esc_la_tapera` | 4 |
+| 6 | El pueblo | `esc_la_sede` | 2 |
+| 7 | La casa | `esc_casa_infancia` | 2 |
+| 8 | La tumba | `esc_cementerio_felipe_sola` | 2 |
+| | **Total** | **9 escenarios** | **21** |
 
-**Seis escenarios**, tres de ellos en Felipe Solá con **un solo kit de arte de pueblo**.
+**Tres de los nueve comparten kit de arte de pueblo** (La Sede, la casa, el cementerio) y la
+ambulancia es un interior mínimo: coste real ≈ 7 escenarios. A 2 días por fondo (dato de *Day of the
+Tentacle*), son **≈18 días solo de arte de fondo**.
 
-**Personajes:** Tocho, Kurt, Maira, El Cabeza, Palito, el hombre del piano. **Solo Tocho y Maira
-necesitan walk cycle** — Kurt está sentado, El Cabeza detrás de la barra, Palito en la tapera, el
-hombre del piano en una cama. El presupuesto de animación es mucho más chico de lo que parece.
+**Personajes:** Tocho · Kurt · el captador · Maira · el camillero · el hombre del piano · los dos
+camilleros del traslado · Palito · El Cabeza · MELO (solo voz) · Kelin Duma (solo en pantallas).
+**Solo Tocho y Maira necesitan walk cycle.**
 
 ## 4. La intro — decisión del autor: **cinemática animada** 🟢
 

@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Bloquea el commit si la integridad referencial del GDD está rota.
+# Instalar una vez:  git config core.hooksPath .githooks
+set -e
+R="$(git rev-parse --show-toplevel)"
+if ! python3 "$R/scripts/validar.py" --check; then
+  echo
+  echo "✗ Commit bloqueado: el GDD tiene errores de integridad."
+  echo "  Arreglalos o commiteá con --no-verify si sabés lo que hacés."
+  exit 1
+fi
