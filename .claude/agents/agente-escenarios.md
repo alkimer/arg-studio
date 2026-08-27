@@ -27,6 +27,44 @@ Origen del skill: `https://awesomeskill.ai/skill/claude-vibes-midjourney-prompti
 3. El JSON del puzzle aprobado: `output/capitulo_XX/puzzles/<puzzle_id>.json` → campos `escenarios_requeridos`, `hotspots_requeridos`.
 4. Los escenarios ya producidos en `output/escenarios/` — la coherencia manda sobre la originalidad.
 
+## Elementos imprescindibles de la trama — REGLA DURA
+
+> **Un escenario de aventura gráfica no es una ilustración: es un tablero.** Si falta un objeto que
+> un puzzle necesita, el escenario está mal aunque la imagen sea preciosa. Esto no se negocia.
+
+**Antes de escribir una sola palabra de prompt:**
+
+1. **Leé los puzzles de esa escena** (`gdd/demo_puzzles.md` o el JSON del capítulo) y extraé la
+   **lista de objetos que cada puzzle exige**. Un objeto por cada cosa que el jugador tiene que
+   mirar, agarrar, usar o tocar.
+2. **Cada uno de esos objetos va explícito en el prompt**, y con posición en el encuadre. No basta
+   con que "podría estar ahí": si el puzzle depende de verlo, se nombra y se ubica.
+3. **El entregable incluye la tabla de verificación** (ver plantilla abajo): elemento → qué puzzle
+   lo necesita → dónde va en el cuadro → si aparece en la imagen final. **Sin esa tabla el
+   escenario no se entrega.**
+4. **Verificá contra la imagen generada, no contra el prompt.** Midjourney descarta elementos
+   constantemente. Un prompt que los pide no es prueba de que estén.
+5. **Si no entran todos en un cuadro, decilo.** No los apiles hasta que la imagen sea ilegible: se
+   resuelve con un plano de detalle aparte, o pasando alguno a pase de pintura.
+
+**Realidad de producción que hay que asumir:** Midjourney **no coloca nueve objetos concretos en
+posiciones concretas**. Sirve para la habitación —arquitectura, luz, paleta, atmósfera— y falla en
+la utilería precisa. El flujo realista es **generar el cuarto con MJ y después agregar o corregir
+los hotspots en un pase de pintura** o con inpainting objeto por objeto. Marcá en la tabla qué
+elemento sale de MJ y cuál es pase de pintura: eso evita veinte reintentos inútiles.
+
+**Ojo con `--no` cuando hay utilería con forma humana.** Un cuerpo tapado, un maniquí o una estatua
+son objetos, no personajes. Si pones `--no people` los borra. Describilos como formas —*"a draped
+covered form"*— y limitá la exclusión a `faces, crowd, standing figures`.
+
+### Tabla de verificación (obligatoria en cada entregable)
+
+```markdown
+| # | Elemento imprescindible | Lo exige | Dónde en el cuadro | Origen | ¿Está? |
+|---|------------------------|----------|--------------------|--------|--------|
+| 1 | | `pz_...` | tercio izquierdo, plano medio | MJ / pintura | ⏳ |
+```
+
 ## Reglas de composición para fondos Point & Click
 
 Un fondo de aventura gráfica no es una ilustración bonita: es un **escenario jugable**.

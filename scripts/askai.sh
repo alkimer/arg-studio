@@ -1,0 +1,256 @@
+#!/usr/bin/env bash
+#
+# askai.sh — pedir opinión a otras IA sobre el diseño del juego.
+#
+# Solo para OPINIÓN: la respuesta se guarda en gdd/opiniones/ marcada como
+# externa y no aprobada. Nunca entra al canon sin que el autor la apruebe.
+#
+# Configuración: .claude/ai_providers.json  (ignorado por git — lleva claves)
+# Plantilla:     .claude/ai_providers.example.json
+#
+set -euo pipefail
+
+REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+CONF="$REPO/.claude/ai_providers.json"
+OUTBASE="$REPO/gdd/opiniones"
+
+PROVIDER=""
+QUESTION=""
+CONTEXT_FILES=()
+TEMA=""
+SAVE=1
+SHOW_MODELS=0
+
+usage() {
+  cat <<'EOF'
+askai.sh — pedir opinión a otras IA
+
+USO
+  scripts/askai.sh --list
+  scripts/askai.sh --modelos <ia>
+  scripts/askai.sh <ia> "pregunta" [-c archivo]... [-t tema] [--no-save]
+
+OPCIONES
+  --list            lista las IA configuradas y si tienen clave
+  --modelos <ia>    pregunta a la API qué modelos hay disponibles
+  -c ARCHIVO        archivo de contexto (se puede repetir)
+  -t TEMA           slug para el nombre del archivo de salida
+  --no-save         no guarda la respuesta, solo la imprime
+  -h                esta ayuda
+
+EJEMPLOS
+  scripts/askai.sh --list
+  scripts/askai.sh --modelos gemini
+  scripts/askai.sh gemini "¿El puzzle del ritmo se entiende sin tutorial?" \
+      -c gdd/demo_puzzles.md -t puzzle_ritmo
+
+NOTA
+  Esto pide OPINIÓN, no verdad. La respuesta queda en gdd/opiniones/ marcada
+  como 🟡 externa. Que una IA diga algo no lo vuelve canon.
+EOF
+}
+
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --list) PROVIDER="__list__"; shift ;;
+    --modelos) SHOW_MODELS=1; PROVIDER="$2"; shift 2 ;;
+    -c) CONTEXT_FILES+=("$2"); shift 2 ;;
+    -t) TEMA="$2"; shift 2 ;;
+    --no-save) SAVE=0; shift ;;
+    -h|--help) usage; exit 0 ;;
+    -*) echo "opción desconocida: $1" >&2; exit 2 ;;
+    *) if [ -z "$PROVIDER" ]; then PROVIDER="$1"; else QUESTION="${QUESTION}${QUESTION:+ }$1"; fi; shift ;;
+  esac
+done
+
+command -v jq   >/dev/null || { echo "falta jq" >&2; exit 1; }
+command -v curl >/dev/null || { echo "falta curl" >&2; exit 1; }
+
+if [ ! -f "$CONF" ]; then
+  echo "No existe $CONF" >&2
+  echo "Copiá .claude/ai_providers.example.json y poné las claves." >&2
+  exit 1
+fi
+
+# ------------------------------------------------------------------ --list
+if [ "$PROVIDER" = "__list__" ]; then
+  echo "IA configuradas:"
+  echo
+  printf "  %-12s %-22s %-24s %s\n" "ID" "NOMBRE" "MODELO" "ESTADO"
+  printf "  %-12s %-22s %-24s %s\n" "------------" "----------------------" "------------------------" "----------"
+  jq -r '.proveedores | to_entries[] | [.key, .value.nombre, .value.modelo, (if (.value.key // "") | length > 10 then "disponible" else "sin clave" end)] | @tsv' "$CONF" \
+    | while IFS=$'\t' read -r id nombre modelo estado; do
+        printf "  %-12s %-22s %-24s %s\n" "$id" "$nombre" "$modelo" "$estado"
+      done
+  echo
+  echo "Uso: scripts/askai.sh <id> \"tu pregunta\" -c archivo_de_contexto.md"
+  exit 0
+fi
+
+[ -z "$PROVIDER" ] && { usage >&2; exit 2; }
+
+# ------------------------------------------------------------------ proveedor
+P=$(jq -r --arg p "$PROVIDER" '.proveedores[$p] // empty' "$CONF")
+[ -z "$P" ] && { echo "IA desconocida: $PROVIDER  (probá --list)" >&2; exit 1; }
+
+NOMBRE=$(printf '%s' "$P" | jq -r '.nombre')
+MODELO=$(printf '%s' "$P" | jq -r '.modelo')
+BASE=$(printf   '%s' "$P" | jq -r '.base')
+FORMATO=$(printf '%s' "$P" | jq -r '.formato')
+AUTH=$(printf   '%s' "$P" | jq -r '.auth')
+KEY=$(printf    '%s' "$P" | jq -r '.key // ""')
+
+[ ${#KEY} -lt 10 ] && { echo "'$PROVIDER' no tiene clave configurada en $CONF" >&2; exit 1; }
+
+# Arma los argumentos de auth de curl en un ARRAY. No se puede pasar un header
+# con espacios por sustitución de comandos: el shell lo parte en palabras y curl
+# termina tomando la clave como URL de destino.
+AUTH_ARGS=()
+build_auth() {
+  case "$1" in
+    header_key) AUTH_ARGS=(-H "x-goog-api-key: $KEY") ;;
+    bearer)     AUTH_ARGS=(-H "Authorization: Bearer $KEY") ;;
+    query)      AUTH_ARGS=(-H "X-Auth-Mode: query") ;;
+    *)          AUTH_ARGS=(-H "X-Auth-Mode: none") ;;
+  esac
+}
+
+# ------------------------------------------------------------------ --modelos
+if [ "$SHOW_MODELS" = 1 ]; then
+  echo "Modelos disponibles en $NOMBRE:"
+  case "$FORMATO" in
+    gemini) url="$BASE/models" ;;
+    openai) url="$BASE/models" ;;
+  esac
+  for m in "$AUTH" bearer header_key; do
+    build_auth "$m"
+    resp=$(curl -sS --max-time 30 "${AUTH_ARGS[@]}" "$url" 2>&1 || true)
+    if printf '%s' "$resp" | jq -e '.models // .data' >/dev/null 2>&1; then
+      printf '%s' "$resp" | jq -r '(.models // .data)[] | (.name // .id)' | sed 's|^models/||' | sort
+      exit 0
+    fi
+  done
+  echo "  ✗ no pude listar modelos. Respuesta cruda:" >&2
+  printf '%s\n' "${resp:-(vacía)}" | head -20 >&2
+  exit 1
+fi
+
+[ -z "$QUESTION" ] && { echo "falta la pregunta" >&2; usage >&2; exit 2; }
+
+# ------------------------------------------------------------------ contexto
+CTX=""
+for f in "${CONTEXT_FILES[@]:-}"; do
+  [ -z "$f" ] && continue
+  if [ ! -f "$f" ]; then echo "no existe el contexto: $f" >&2; exit 1; fi
+  CTX="${CTX}
+
+===== ARCHIVO: $f =====
+$(cat "$f")"
+done
+
+SYSTEM='Sos un consultor de diseño de aventuras gráficas Point & Click. Te van a
+mostrar material de diseño de un juego en producción y una pregunta concreta.
+
+Reglas de tu respuesta:
+- Das OPINIÓN de diseño, no reescribís el juego. No propongas cambiar la premisa.
+- Sé concreto y breve. Nada de listas genéricas de buenas prácticas.
+- Si algo te parece que no funciona, decilo derecho y explicá por qué falla,
+  con el caso concreto en que falla.
+- Si te falta información para opinar, decí qué te falta en vez de suponer.
+- Respondé en español rioplatense.'
+
+FULL_PROMPT="$SYSTEM
+
+# PREGUNTA
+$QUESTION
+
+# MATERIAL DE DISEÑO$CTX"
+
+# ------------------------------------------------------------------ request
+build_body() {
+  case "$FORMATO" in
+    gemini)
+      jq -n --arg t "$FULL_PROMPT" \
+        '{contents:[{role:"user",parts:[{text:$t}]}],generationConfig:{temperature:0.7}}' ;;
+    openai)
+      jq -n --arg t "$FULL_PROMPT" --arg m "$MODELO" \
+        '{model:$m,messages:[{role:"user",content:$t}]}' ;;
+    anthropic)
+      jq -n --arg t "$FULL_PROMPT" --arg m "$MODELO" \
+        '{model:$m,max_tokens:4096,messages:[{role:"user",content:$t}]}' ;;
+  esac
+}
+
+endpoint() {
+  case "$FORMATO" in
+    gemini)    printf '%s/models/%s:generateContent' "$BASE" "$MODELO" ;;
+    openai)    printf '%s/chat/completions' "$BASE" ;;
+    anthropic) printf '%s/messages' "$BASE" ;;
+  esac
+}
+
+extract_text() {
+  case "$FORMATO" in
+    gemini)    jq -r '.candidates[0].content.parts[]?.text // empty' ;;
+    openai)    jq -r '.choices[0].message.content // empty' ;;
+    anthropic) jq -r '.content[]?.text // empty' ;;
+  esac
+}
+
+BODY=$(build_body)
+URL=$(endpoint)
+echo "▸ $NOMBRE ($MODELO)" >&2
+[ -n "$CTX" ] && echo "  contexto: ${#CONTEXT_FILES[@]} archivo(s), $(printf '%s' "$FULL_PROMPT" | wc -c | tr -d ' ') caracteres" >&2
+
+ANSWER=""
+for m in "$AUTH" bearer header_key; do
+  build_auth "$m"
+  RESP=$(curl -sS --max-time 180 -X POST "$URL" \
+          -H 'Content-Type: application/json' \
+          "${AUTH_ARGS[@]}" \
+          -d "$BODY" 2>&1 || true)
+  ANSWER=$(printf '%s' "$RESP" | extract_text 2>/dev/null || true)
+  [ -n "$ANSWER" ] && { USED_AUTH="$m"; break; }
+done
+
+if [ -z "$ANSWER" ]; then
+  echo "  ✗ sin respuesta. Crudo:" >&2
+  printf '%s\n' "${RESP:-(vacía)}" | head -30 >&2
+  echo >&2
+  echo "  Pistas: si dice API_KEY_INVALID, la clave no sirve para este endpoint." >&2
+  echo "  Si dice model not found, corré: scripts/askai.sh --modelos $PROVIDER" >&2
+  exit 1
+fi
+
+# ------------------------------------------------------------------ salida
+if [ "$SAVE" = 1 ]; then
+  mkdir -p "$OUTBASE"
+  [ -z "$TEMA" ] && TEMA=$(printf '%s' "$QUESTION" | tr '[:upper:]' '[:lower:]' \
+      | perl -pe 's{[^a-z0-9áéíóúñ]+}{_}g; s{^_+|_+$}{}g' | cut -c1-40)
+  OUT="$OUTBASE/$(date +%F)_${TEMA}_${PROVIDER}.md"
+  {
+    echo "# Opinión externa · $NOMBRE"
+    echo
+    echo "> 🟡 **Opinión de una IA externa. No es canon.** No se incorpora a"
+    echo "> \`gdd/\` sin que el autor la apruebe explícitamente."
+    echo
+    echo "| | |"
+    echo "|---|---|"
+    echo "| **IA** | $NOMBRE |"
+    echo "| **Modelo** | \`$MODELO\` |"
+    echo "| **Fecha** | $(date +%F) |"
+    echo "| **Contexto enviado** | ${CONTEXT_FILES[*]:-(ninguno)} |"
+    echo
+    echo "## Pregunta"
+    echo
+    echo "$QUESTION"
+    echo
+    echo "## Respuesta"
+    echo
+    echo "$ANSWER"
+  } > "$OUT"
+  echo "  ✓ guardado en ${OUT#$REPO/}" >&2
+  echo >&2
+fi
+
+printf '%s\n' "$ANSWER"
