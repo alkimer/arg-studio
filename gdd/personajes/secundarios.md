@@ -56,7 +56,7 @@ a los cinco y hay que tomarla antes de producir su arte.
 - **Rol dramático** 🟡 — Amenaza ambiental constante, no un personaje. Su presencia justifica que Palito esté escondido y que llevar un instrumento por la calle sea peligroso: eso es **presión de puzzle** en cada escena de exterior.
 - **Voz** 🟡 — Burocrática y aburrida. No son fanáticos ideológicos, son empleados con una lista. Nunca gritan consignas: piden documentación.
 - **Assets** 🟡 — Dos o tres sprites genéricos reutilizables + el camión. Uniforme reconocible de silueta a distancia, porque el jugador tiene que poder evitarlos.
-- **Abierto** — 🟡 el hombre en camisa de fuerza de `Inicio.pdf`: ¿qué le pasó exactamente? Está sin explicar y es un gancho.
+- **Abierto** — el hombre en camisa de fuerza de `Inicio.pdf` aparece en la cinemática de intro como parte del decorado 📗, pero **no es personaje ni puzzle** (decisión del autor, R13): no tiene id ni ficha.
 
 ---
 

@@ -42,10 +42,15 @@ ESTADOS = {"aprobado", "propuesto", "descartado", "archivado", "banco"}
 ESTADOS_SOLIDOS = {"aprobado"}
 
 # Dónde buscar ids mencionados en prosa, para detectar los que nadie registró.
+# Se excluyen los espacios donde nombrar un id NO registrado es legítimo:
+#   - índices generados y el propio registro
+#   - ideas superadas
+#   - debates, opiniones y walkthroughs: describen PROPUESTAS, y una propuesta
+#     estrena ids que todavía no existen. Es su trabajo.
 DIRS_PROSA = ["gdd", "output"]
 EXCLUIR_PROSA = re.compile(
     r"(gdd/(RELACIONES|ESTADO)\.md|gdd/entidades\.json|gdd/ideas/idea_v0[1-5]\.md"
-    r"|gdd/referencias/|gdd/debates/|gdd/opiniones/|_plantilla\.md)"
+    r"|gdd/referencias/|gdd/debates/|gdd/opiniones/|gdd/walkthroughs/|_plantilla\.md)"
 )
 
 errores: list[str] = []

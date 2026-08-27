@@ -8,7 +8,7 @@
       "`gdd/historia_macro.md §9 Guía de arte` está vacía. Bloquea la producción de los 9 escenarios del demo.",
       "Los cinco del BAR 27 son personas reales. Sin decisión sobre nombre y cara, no se puede producir su arte.",
       "`gdd/historia_macro.md` completo sigue con los placeholders originales: el canon formal no existe, lo que hay es `idea_v06.md`.",
-      "Cómo se ingresa un ritmo y una melodía en la interfaz. Bloquea 4 puzzles.",
+      "Las dos interfaces de ritmo y melodía, por dentro: cuántos golpes, con qué se golpea, cómo se muestra el patrón a imitar. Bloquea 4 puzzles. Ya resuelto por R15/R16/R17: el punto de entrada es un verbo y la barra se convierte en el instrumento (modo Loom).",
       "El defecto interno de Tocho."
     ]
   },
@@ -111,6 +111,13 @@
       "estado": "propuesto",
       "en_demo": false,
       "locacion_real": true
+    },
+    "esc_playon_penna": {
+      "nombre": "Playón de servicio del Hospital Penna",
+      "estado": "aprobado",
+      "capitulo": "demo",
+      "nota": "Subsuelo, afuera de la puerta por donde sacan las camillas. La ambulancia de traslado con las puertas de atrás abiertas, el chofer fumando al lado. PRIMER EXTERIOR DEL JUEGO. En el piso, del lado de adentro de la puerta, la PLACA DE PESO. APROBADO por el autor 2026-08-27 (R21).",
+      "ficha": "gdd/walkthroughs/morgue_v4.md"
     }
   },
   "personajes": {
@@ -193,16 +200,7 @@
       "escenarios": [
         "esc_morgue_penna"
       ],
-      "nota": "Obstáculo blando de la morgue: está en la oficina de al lado con la radio. Sin ficha."
-    },
-    "npc_hombre_del_piano": {
-      "nombre": "El hombre de la camisa de fuerza",
-      "estado": "propuesto",
-      "escenarios": [
-        "esc_morgue_penna",
-        "esc_ambulancia"
-      ],
-      "nota": "De Inicio.pdf, dueño del piano que mató a Tocho. Sin ficha propia."
+      "nota": "R21: NO ESTÁ EN LA MORGUE, y no por un puzzle: está peleado con el chofer y la placa de peso existe justamente para que no se cruce con él. Su ausencia es procedimental. Eso resolvió el problema que hundió doce versiones del escenario."
     },
     "npc_camilleros_ambulancia": {
       "nombre": "Los dos camilleros del traslado",
@@ -239,39 +237,51 @@
       "nombre": "El albacea del BAR 27",
       "estado": "archivado",
       "nota": "De la rama idea_v05, incompatible con el canon vigente."
+    },
+    "npc_chofer_ambulancia": {
+      "nombre": "El chofer de la ambulancia",
+      "estado": "aprobado",
+      "escenarios": [
+        "esc_playon_penna",
+        "esc_ambulancia"
+      ],
+      "nota": "Maneja el traslado de las 8:10. No lleva pasajeros: reglamento, seguro, la lista. ESTÁ PELEADO CON EL CAMILLERO y por eso montó la placa de peso conectada a su smartwatch: el camillero deja la camilla en la puerta y se va, él entra después y la busca, y no se tienen que ver nunca. Verifica el nombre del papel contra su lista. NO NECESITA WALK CYCLE: todo lo que hace del lado de adentro pasa con el jugador tapado por la sábana, a ciegas. APROBADO por el autor 2026-08-27 (R21).",
+      "ficha": "gdd/walkthroughs/morgue_v4.md"
     }
   },
   "items": {
     "item_servilleta": {
       "nombre": "Servilleta del BAR 27 — el diario de misión",
-      "estado": "propuesto",
+      "estado": "aprobado",
       "alias": [
         "item_servilleta_contrato"
       ],
-      "inicial": true,
-      "nota": "Despierta con ella en el bolsillo. Lleva la misión y el nombre de Palito."
+      "inicial": false,
+      "nota": "R21: ESTÁ EN EL PANTALÓN DE CRISTIAN. Aparece al vestirse, en pz_la_ropa — un solo puzzle le devuelve la ropa, las llaves y la misión. Y como el pantalón estuvo guardado en el cajón 14 del hospital, la servilleta no debería estar ahí: ES LA PRUEBA FÍSICA DE QUE EL BAR 27 PASÓ DE VERDAD y no fue una alucinación de agonía. 🟡 Pide una línea de Tocho al encontrarla."
     },
     "item_etiqueta_cristian": {
       "nombre": "Etiqueta de óbito — CRISTIAN GUTIÉRREZ",
-      "estado": "propuesto",
+      "estado": "aprobado",
       "inicial": true,
-      "nota": "Primer objeto que lee el jugador en todo el juego."
+      "nota": "Atada a su dedo gordo. Primer objeto que lee el jugador en todo el juego, y lleva el número del cajón de pertenencias. No se coge: se mira. R19/R21: se le sale al calzarse —nadie se pone un zapato sobre una etiqueta atada al dedo gordo—, así que muere sola la contradicción de los zapatos."
     },
     "item_etiqueta_juan_perez": {
       "nombre": "Etiqueta de óbito — Juan Pérez",
-      "estado": "propuesto",
-      "terminal": true
+      "estado": "descartado",
+      "terminal": true,
+      "nota": "La identificación pasó al papel de camilla (R19)."
     },
     "item_zapatos_muerto": {
       "nombre": "Zapatos de un difunto",
-      "estado": "propuesto",
-      "terminal": true
+      "estado": "descartado",
+      "terminal": true,
+      "nota": "Cayó con pz_los_zapatos: va vestido (R19)."
     },
     "item_llaves_casa": {
       "nombre": "Llaves de la casa de los padres",
-      "estado": "propuesto",
-      "inicial": true,
-      "nota": "Las tiene en el bolsillo del traje: nunca lo internaron como paciente, así que nadie lo cambió de ropa (R9). ⚠️ Confirmar que es verosímil que cargue las llaves de la casa de Felipe Solá."
+      "estado": "aprobado",
+      "inicial": false,
+      "nota": "Salen del cajón de pertenencias 14, no del bolsillo: la justificación R9 murió cuando R14 estableció que despierta desnudo. Abren la casa de Felipe Solá."
     },
     "item_material_babosa": {
       "nombre": "Material de La Babosa — pósters, fotos, créditos",
@@ -352,7 +362,7 @@
     },
     "pz_leer_la_planilla": {
       "nombre": "8:10, Juan Pérez",
-      "estado": "propuesto",
+      "estado": "aprobado",
       "escenario": "esc_morgue_penna",
       "dificultad": "facil",
       "cadena": 1,
@@ -360,13 +370,14 @@
         "item_servilleta"
       ],
       "desbloquea": [
-        "pz_cambio_de_etiqueta"
+        "pz_hacerse_cargo"
       ],
-      "ficha": "gdd/demo_puzzles.md"
+      "ficha": "gdd/walkthroughs/morgue_v2.md",
+      "nota": "Mirar la planilla + Mirar la servilleta = aparece el objetivo 'subirse al traslado de las 8:10'. El reloj parado da la hora y mata la expectativa de cronómetro. APROBADO por el autor 2026-08-27 (R18)."
     },
     "pz_cambio_de_etiqueta": {
       "nombre": "Dejar de ser Cristian",
-      "estado": "propuesto",
+      "estado": "descartado",
       "escenario": "esc_morgue_penna",
       "dificultad": "facil",
       "cadena": 2,
@@ -376,82 +387,61 @@
       "items_otorgados": [
         "item_etiqueta_juan_perez"
       ],
-      "desbloquea": [
-        "pz_el_silencio"
-      ],
-      "ficha": "gdd/demo_puzzles.md"
+      "desbloquea": [],
+      "ficha": "gdd/demo_puzzles.md",
+      "nota": "R14 movió el cambio de identidad al papel de la camilla; y el autor rechazó también esa versión (R18)."
     },
     "pz_el_silencio": {
       "nombre": "Nadie escuchó silencio en diez años",
-      "estado": "propuesto",
+      "estado": "descartado",
       "escenario": "esc_morgue_penna",
       "dificultad": "media",
       "cadena": 2,
       "npcs": [
         "npc_camillero"
       ],
-      "desbloquea": [
-        "pz_los_zapatos",
-        "pz_ponerse_frio"
-      ],
-      "ficha": "gdd/demo_puzzles.md"
+      "desbloquea": [],
+      "ficha": "gdd/demo_puzzles.md",
+      "nota": "Rechazado por el autor (R18): cortar la térmica TRAE al camillero al tablero en vez de alejarlo, y los cuerpos descongelándose son una emergencia que suma gente."
     },
     "pz_los_zapatos": {
       "nombre": "Los zapatos de un muerto",
-      "estado": "propuesto",
+      "estado": "descartado",
       "escenario": "esc_morgue_penna",
       "dificultad": "facil",
       "cadena": 2,
       "items_otorgados": [
         "item_zapatos_muerto"
       ],
-      "desbloquea": [
-        "pz_el_traslado"
-      ],
-      "ficha": "gdd/demo_puzzles.md"
+      "desbloquea": [],
+      "ficha": "gdd/demo_puzzles.md",
+      "nota": "Rechazado por el autor (R18) junto con el nodo que lo contenía."
     },
     "pz_ponerse_frio": {
       "nombre": "Estás tibio",
-      "estado": "propuesto",
+      "estado": "descartado",
       "escenario": "esc_morgue_penna",
       "dificultad": "media",
       "cadena": 2,
-      "desbloquea": [
-        "pz_el_traslado"
-      ],
-      "ficha": "gdd/demo_puzzles.md"
-    },
-    "pz_el_hombre_del_piano": {
-      "nombre": "El único cuerdo del pabellón",
-      "estado": "propuesto",
-      "escenario": "esc_morgue_penna",
-      "dificultad": "media",
-      "cadena": 3,
-      "npcs": [
-        "npc_hombre_del_piano"
-      ],
-      "desbloquea": [
-        "pz_el_traslado"
-      ],
-      "ficha": "gdd/demo_puzzles.md"
+      "desbloquea": [],
+      "ficha": "gdd/demo_puzzles.md",
+      "nota": "Rechazado por el autor (R18)."
     },
     "pz_el_traslado": {
       "nombre": "Subirse al viaje",
-      "estado": "propuesto",
+      "estado": "aprobado",
       "escenario": "esc_morgue_penna",
       "dificultad": "media_alta",
       "cadena": 4,
-      "items_requeridos": [
-        "item_etiqueta_juan_perez",
-        "item_zapatos_muerto"
-      ],
+      "items_requeridos": [],
       "npcs": [
         "npc_maira"
       ],
       "desbloquea": [
         "pz_seguir_muerto"
       ],
-      "ficha": "gdd/demo_puzzles.md"
+      "ficha": "gdd/demo_puzzles.md",
+      "nota": "La puerta de salida: no se interactúa, es la recompensa. Con el papel correcto la placa dispara, suena el smartwatch, el nombre coincide, y lo cargan. Todo a ciegas bajo la sábana: cero animación de NPC. Sin cronómetro — lo dispara el jugador al estar listo. APROBADO por el autor 2026-08-27 (R21)."
     },
     "pz_seguir_muerto": {
       "nombre": "Seguir haciéndose el muerto",
@@ -646,6 +636,51 @@
         "item_disco_la_babosa"
       ],
       "ficha": "gdd/demo_puzzles.md"
+    },
+    "pz_la_ropa": {
+      "nombre": "La ropa — el bloqueante de apertura",
+      "estado": "aprobado",
+      "escenario": "esc_morgue_penna",
+      "dificultad": "facil",
+      "cadena": 2,
+      "items_requeridos": [
+        "item_etiqueta_cristian"
+      ],
+      "items_otorgados": [
+        "item_llaves_casa",
+        "item_servilleta"
+      ],
+      "desbloquea": [
+        "pz_la_placa"
+      ],
+      "ficha": "gdd/walkthroughs/morgue_v2.md",
+      "nota": "Bloqueante duro: desnudo no hace nada. El número del cajón de pertenencias está en su propia etiqueta de óbito. Enseña Mirar, Abrir y Usar sin un cartel de tutorial. En el cajón, como color sin id: la billetera vacía y el celular sin batería. APROBADO por el autor 2026-08-27 (R18). La ropa no es item de inventario sino un cambio de estado (hay techo de 10 items en el demo)."
+    },
+    "pz_la_placa": {
+      "nombre": "La placa de peso",
+      "estado": "aprobado",
+      "escenario": "esc_playon_penna",
+      "dificultad": "facil",
+      "cadena": 1,
+      "items_requeridos": [],
+      "desbloquea": [
+        "pz_hacerse_cargo"
+      ],
+      "nota": "Mirar el desnivel del piso: 'esa parte se nota distinta, como si hubiera un mecanismo abajo'. Hablar con el chofer lo explica: placa de peso que pide CAMILLA + PESO —las dos cosas, lo que cierra el atajo de pararse encima— y le avisa al smartwatch. Nodo de información puro: el chofer da el mecanismo y la regla de la lista sin resolver nada. APROBADO por el autor 2026-08-27 (R21).",
+      "ficha": "gdd/walkthroughs/morgue_v4.md"
+    },
+    "pz_hacerse_cargo": {
+      "nombre": "Hacerse cargo — hacerse pasar por Juan Pérez",
+      "estado": "aprobado",
+      "escenario": "esc_morgue_penna",
+      "dificultad": "media",
+      "cadena": 2,
+      "items_requeridos": [],
+      "desbloquea": [
+        "pz_el_traslado"
+      ],
+      "nota": "Los DOS PAPELES DE CAMILLA son props de la escena, no items de inventario: se cogen y se usan dentro del mismo puzzle y no salen del cuarto (hay techo de 10 items). La identificación en la carga es EL PAPEL, no la etiqueta del dedo. Cambiar los papeles de las dos camillas, Tirar el freno, Empujar la camilla hasta la placa, Usar la camilla (VESTIDO, R19), Usar la sábana. TIENE RED DE SEGURIDAD: si se sube sin cambiar el papel, el chofer entra, lee 'Cristian Gutiérrez', dice que no le figura en la lista, putea al camillero y DEVUELVE LA CAMILLA a su lugar. Cero dead end, y la regla se aprende viéndola en vez de deduciéndola. El jugador atento la saltea entera porque ya leyó el nombre en la planilla: el atento cobra, el distraído aprende. APROBADO por el autor 2026-08-27 (R21).",
+      "ficha": "gdd/walkthroughs/morgue_v4.md"
     }
   },
   "mapas": {

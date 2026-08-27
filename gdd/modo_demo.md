@@ -13,7 +13,7 @@
 | 1 | El mundo es original | La intro animada y MELO. Se entiende en 90 segundos |
 | 2 | Los puzzles son buenos | El escape del Penna y el viaje a Felipe Solá |
 | 3 | El arte es un producto | Nueve escenarios terminados, no bocetos |
-| 4 | El humor funciona | El cielo burocrático, El Cabeza, el hombre del piano |
+| 4 | El humor funciona | El cielo burocrático, El Cabeza, el camillero de la morgue |
 | 5 | El pipeline técnico existe | Corre en Unity + Adventure Creator de punta a punta |
 
 ⚠️ **Lo que este recorte NO prueba: el loop central del juego.** No hay conversión de un amnésico,
@@ -144,8 +144,7 @@ alguien que quería a la banda, cierra con *"Nirvana eran tres. Arreglate."* y s
 ambulancia es un interior mínimo: coste real ≈ 7 escenarios. A 2 días por fondo (dato de *Day of the
 Tentacle*), son **≈18 días solo de arte de fondo**.
 
-**Personajes:** Tocho · Kurt · el captador · Maira · el camillero · el hombre del piano · los dos
-camilleros del traslado · Palito · El Cabeza · MELO (solo voz) · Kelin Duma (solo en pantallas).
+**Personajes:** Tocho · Kurt · el captador · Maira · el camillero · los dos camilleros del traslado · Palito · El Cabeza · MELO (solo voz) · Kelin Duma (solo en pantallas).
 **Solo Tocho y Maira necesitan walk cycle.**
 
 ## 4. La intro — decisión del autor: **cinemática animada** 🟢
@@ -212,32 +211,21 @@ De ahí salen los obstáculos naturales:
 - 🟡 **Plant gratis:** Maira usa las baquetas de lapicera sin darse cuenta (`npc_maira.md` §5). El
   jugador lo ve y no significa nada — hasta el juego completo.
 
-🟡 **El hombre de la camisa de fuerza** — `npc_hombre_del_piano`
-Está en `Inicio.pdf` 📗: cuando la policía saca los instrumentos, **dos médicos se llevan por la
-fuerza a un tipo en camisa de fuerza**. Ese tipo termina en el Penna, y **es el dueño del piano que
-mató a Tocho**.
-
-- La escena se escribe sola: conocer al hombre cuyo instrumento te asesinó, y que además está
-  encantado con el piano y ofendido por cómo lo trataron.
-- **Es un personaje que ya estaba en tu material y no tenía función.** Cero invención.
-- Le da al demo su mejor NPC cómico y, sobre todo, le da a Tocho **el vehículo** (§6).
-
 ## 6. El viaje — decisión del autor: **es la columna del demo** 🟢
 
 **El problema:** ¿cómo llega un tipo en bata, sin plata y recién resucitado, de **Bahía Blanca** a
 **Felipe Solá**? Es distancia real y no está resuelto en ningún documento.
 
-🟡 **Propuesta: el traslado de paciente.** El hospital traslada al **hombre del piano** a una
-clínica rural, y Tocho se sube a ese traslado.
+🟢 **El vehículo es el traslado de óbito** (R10). La planilla de la morgue anuncia la salida de
+las 8:10 con el cuerpo de Juan Pérez rumbo a Felipe Solá, con parada en López Lecube a cargar
+combustible. Tocho se cambia la etiqueta, ocupa el lugar del cuerpo y **se va por donde salen los
+muertos**.
 
-Por qué es la mejor opción disponible:
-- **Reusa el hospital**, que ya está construido: el tramo más largo del demo cuesta un escenario y
-  medio, no cinco.
-- **Obliga a resolver ropa e identidad**, que es exactamente lo que el jugador ya quería.
-- **Involucra a Maira**, que es la que firma o acompaña traslados.
-- **Lo deja en el campo**, que es donde tienen que estar el pueblo y la tapera.
-- Y cierra un círculo sin decir una palabra: **el tipo cuyo piano lo mató es el que lo lleva al
-  pueblo.**
+Por qué funciona:
+- **Reusa la morgue**, que ya está construida: el tramo más largo del demo no cuesta escenarios nuevos.
+- **Obliga a resolver identidad, zapatos y temperatura**, que es exactamente lo que el jugador ya quería.
+- **Involucra a Maira**, que baja a firmar el papeleo del difunto.
+- Y **arma el gag largo del demo**: los camilleros llegan al cementerio sin cuerpo.
 
 🟡 Alternativas descartables si esa no cuaja: el camión de la policía del arte · un tren de carga ·
 conseguir plata para un colectivo (pide una terminal, o sea un escenario más).
@@ -284,6 +272,5 @@ quince a cinco**. Todo lo que pasa después de la tapera puede esperar.
 - [ ] Diseñar la cadena completa del escape del Penna (§4).
 - [ ] Confirmar el traslado como mecanismo del viaje (§5), y si Maira colabora o lo persigue.
 - [ ] Duración objetivo de partida del demo. 🟡 Referencia razonable: **20–30 minutos**.
-- [ ] Si el hombre del piano entra como personaje con ficha propia.
 - [ ] Si La Sede muestra el tablado en el demo (`npc_el_cabeza.md`) — es plant para el juego completo.
 - [ ] Qué se le dice al jugador al terminar: pantalla de "el juego completo incluye…", o solo el título.

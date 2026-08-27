@@ -220,14 +220,26 @@ echo "▸ $NOMBRE ($MODELO)" >&2
 [ -n "$CTX" ] && echo "  contexto: ${#CONTEXT_FILES[@]} archivo(s), $(printf '%s' "$FULL_PROMPT" | wc -c | tr -d ' ') caracteres" >&2
 
 ANSWER=""
-for m in "$AUTH" bearer header_key; do
-  build_auth "$m"
-  RESP=$(curl -sS --max-time 180 -X POST "$URL" \
-          -H 'Content-Type: application/json' \
-          "${AUTH_ARGS[@]}" \
-          -d "$BODY" 2>&1 || true)
-  ANSWER=$(printf '%s' "$RESP" | extract_text 2>/dev/null || true)
-  [ -n "$ANSWER" ] && { USED_AUTH="$m"; break; }
+# 429 (cuota) y 503 (demanda alta) son transitorios: vale reintentar con espera
+# creciente antes de darse por vencido.
+for intento in 1 2 3 4; do
+  for m in "$AUTH" bearer header_key; do
+    build_auth "$m"
+    RESP=$(curl -sS --max-time 180 -X POST "$URL" \
+            -H 'Content-Type: application/json' \
+            "${AUTH_ARGS[@]}" \
+            -d "$BODY" 2>&1 || true)
+    ANSWER=$(printf '%s' "$RESP" | extract_text 2>/dev/null || true)
+    [ -n "$ANSWER" ] && { USED_AUTH="$m"; break; }
+  done
+  [ -n "$ANSWER" ] && break
+  if printf '%s' "$RESP" | grep -qE '"code": (429|503)|UNAVAILABLE|RESOURCE_EXHAUSTED'; then
+    ESPERA=$((intento * 15))
+    echo "  ⏳ el modelo está saturado o sin cuota; reintento en ${ESPERA}s (intento $intento/4)" >&2
+    sleep "$ESPERA"
+  else
+    break   # error no transitorio: no tiene sentido insistir
+  fi
 done
 
 if [ -z "$ANSWER" ]; then

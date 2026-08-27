@@ -116,9 +116,12 @@ que meterse un rato en la gaveta refrigerada.
 
 **Es el beat más incómodo del demo y el que la gente va a contar cuando hable del juego.**
 
-### 🟡 Descubrimiento opcional que planta el quinto verbo
-`TOCAR` sobre la fila de gavetas metálicas da una nota. Tocho lo comenta. Es gratis, es audio, y
-cuando haya que golpear un ritmo más adelante el jugador ya sabe que puede.
+### 🟡 Descubrimiento opcional en la fila de gavetas
+`Golpear` sobre la fila de gavetas metálicas da una nota. Tocho lo comenta. Es gratis y es audio.
+
+⚠️ **R17 le quitó la función de tutorial.** `Golpear` es un verbo **efímero**: no existe fuera de la
+morgue, así que esto ya **no prepara** los puzzles de ritmo posteriores. Sigue siendo color, no
+pedagogía. Ver `historia_macro.md` §10, ley 2.
 
 ---
 
@@ -302,7 +305,7 @@ jugador lo racionaliza sin esfuerzo.
 | Profundidad máxima | 4 | **3** | ✅ mejor que el objetivo |
 | Cadenas de 1–2 | mayoría | 13 de 20 | ✅ curva de MI1: corta-corta-corta-larga |
 | Items | 10 | 🟡 por contar | ⏳ |
-| Verbos | 5 | Mirar · Hablar · Usar/Agarrar · Dar · **Tocar** | ✅ |
+| Verbos | 9 | **9 base** (R15) + **`Golpear`** efímero (R17) | ✅ |
 | Dead ends · muertes | 0 · 0 | 0 · 0 | ✅ |
 | Proporción audio/ritmo | ≤25% | **4 de 20 = 20%** | ✅ |
 | Duración | 20–30 min | 🟠 **35–45 min** | ⚠️ |
@@ -342,4 +345,8 @@ tomar vos con el número de días a la vista.
 - [ ] **Cómo se ingresa un ritmo y una melodía en la interfaz.** Bloquea cuatro puzzles: el golpe de
       la tapera, la tablilla, el órgano y el descubrimiento de las gavetas. **Es la decisión técnica
       más importante del demo.**
+      - **R15/R16/R17 lo achicaron a lo mínimo.** Resuelto: el punto de entrada es un verbo
+        (`Golpear` para ritmo, `Usar` para el órgano) y **la barra se convierte en el instrumento**
+        (modo Loom). Abierto: cómo son esas dos interfaces por dentro — cuántos golpes, con qué se
+        golpea, cómo se ve el patrón a imitar.
 - [ ] Si la tapera está cerca de **Pelicurá** o de **López Lecube** — `locaciones.md` dice Pelicurá.

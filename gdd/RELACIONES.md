@@ -8,7 +8,7 @@
 ### `esc_ambulancia` — Interior de la ambulancia de traslado 🟡
 
 - **Puzzles:** `pz_bajarse_en_lopez_lecube`, `pz_seguir_muerto`
-- **NPCs:** `npc_camilleros_ambulancia`, `npc_hombre_del_piano`, `npc_tocho`
+- **NPCs:** `npc_camilleros_ambulancia`, `npc_chofer_ambulancia`, `npc_tocho`
 - **Items en juego:** —
 
 ### `esc_bar_27` — BAR 27 — el bar de los muertos a los 27 🟢
@@ -73,10 +73,17 @@
 
 ### `esc_morgue_penna` — Morgue del Hospital Penna 🟢
 
-- **Puzzles:** `pz_cambio_de_etiqueta`, `pz_el_hombre_del_piano`, `pz_el_silencio`, `pz_el_traslado`, `pz_leer_la_planilla`, `pz_los_zapatos`, `pz_ponerse_frio`
-- **NPCs:** `npc_camillero`, `npc_hombre_del_piano`, `npc_maira`, `npc_tocho`
-- **Items en juego:** `item_etiqueta_cristian`, `item_etiqueta_juan_perez`, `item_servilleta`, `item_zapatos_muerto`
+- **Puzzles:** `pz_cambio_de_etiqueta`, `pz_el_silencio`, `pz_el_traslado`, `pz_hacerse_cargo`, `pz_la_ropa`, `pz_leer_la_planilla`, `pz_los_zapatos`, `pz_ponerse_frio`
+- **NPCs:** `npc_camillero`, `npc_maira`, `npc_tocho`
+- **Items en juego:** `item_etiqueta_cristian`, `item_etiqueta_juan_perez`, `item_llaves_casa`, `item_servilleta`, `item_zapatos_muerto`
 - **Ficha:** `output/escenarios/esc_morgue_penna.md`
+
+### `esc_playon_penna` — Playón de servicio del Hospital Penna 🟢
+
+- **Puzzles:** `pz_la_placa`
+- **NPCs:** `npc_chofer_ambulancia`
+- **Items en juego:** —
+- **Ficha:** `gdd/walkthroughs/morgue_v4.md`
 
 ### `esc_sierra_ventana` — Sierra de la Ventana — el debut mundial 🟡
 
@@ -104,20 +111,20 @@
 | `item_contrato_2019` | ⚫ | — | — |
 | `item_cuerda_cortada` | ⚫ | — | — |
 | `item_disco_la_babosa` | 🟡 | `pz_la_pared_secreta` | `pz_la_tumba_cuidada` |
-| `item_etiqueta_cristian` | 🟡 | *inicial* | `pz_cambio_de_etiqueta` |
-| `item_etiqueta_juan_perez` | 🟡 | `pz_cambio_de_etiqueta` | `pz_el_traslado` |
+| `item_etiqueta_cristian` | 🟢 | *inicial* | `pz_cambio_de_etiqueta`, `pz_la_ropa` |
+| `item_etiqueta_juan_perez` | ⚫ | `pz_cambio_de_etiqueta` | — |
 | `item_gallo` | ⚫ | — | — |
 | `item_gibson` | 🟡 | `pz_la_tablatura` | — |
-| `item_llaves_casa` | 🟡 | *inicial* | `pz_entrar_a_la_casa` |
+| `item_llaves_casa` | 🟢 | `pz_la_ropa` | `pz_entrar_a_la_casa` |
 | `item_material_babosa` | 🟡 | `pz_la_pared_secreta` | `pz_el_apellido` |
 | `item_mp4` | 🟡 | `pz_la_pared_secreta` | — |
 | `item_ouija` | ⚫ | — | — |
 | `item_ropa_rockero` | 🟡 | `pz_la_pared_secreta` | — |
-| `item_servilleta` | 🟡 | `pz_prueba_de_kurt` | `pz_leer_la_planilla` |
+| `item_servilleta` | 🟢 | `pz_la_ropa`, `pz_prueba_de_kurt` | `pz_leer_la_planilla` |
 | `item_silla_cruje` | ⚫ | — | — |
 | `item_toma_falsa` | ⚫ | — | — |
 | `item_tos` | ⚫ | — | — |
-| `item_zapatos_muerto` | 🟡 | `pz_los_zapatos` | `pz_el_traslado` |
+| `item_zapatos_muerto` | ⚫ | `pz_los_zapatos` | — |
 
 ## Por personaje
 
@@ -128,8 +135,8 @@
 | `npc_camillero` | 🟡 | `esc_morgue_penna` | `pz_el_silencio` |
 | `npc_camilleros_ambulancia` | 🟡 | `esc_ambulancia`, `esc_cementerio_felipe_sola` | `pz_bajarse_en_lopez_lecube`, `pz_los_camilleros`, `pz_seguir_muerto` |
 | `npc_captador` | 🟢 | `esc_calle_cielo` | — |
+| `npc_chofer_ambulancia` | 🟢 | `esc_ambulancia`, `esc_playon_penna` | — |
 | `npc_el_cabeza` | 🟢 | `esc_la_sede` | `pz_el_apellido`, `pz_el_tablado` |
-| `npc_hombre_del_piano` | 🟡 | `esc_ambulancia`, `esc_morgue_penna` | `pz_el_hombre_del_piano` |
 | `npc_kelin_duma` | 🟢 | `esc_impacto_fm`, `esc_sierra_ventana` | — |
 | `npc_kurt` | 🟢 | `esc_bar_27` | `pz_prueba_de_kurt` |
 | `npc_maira` | 🟢 | `esc_morgue_penna` | `pz_el_traslado` |
@@ -157,15 +164,17 @@ graph LR
   pz_cambio_de_etiqueta["Dejar de ser Cristian"]
   pz_el_apellido["El pibe de los Kirchof"]
   pz_el_golpe_ritmico["La puerta que solo abre a tiempo"]
-  pz_el_hombre_del_piano["El único cuerdo del pabellón"]
   pz_el_portal["Todavía no"]
   pz_el_silencio["Nadie escuchó silencio en diez años"]
   pz_el_tablado["Para qué es esa madera"]
   pz_el_traslado["Subirse al viaje"]
   pz_entrar_a_la_casa["Entrar a la casa"]
+  pz_hacerse_cargo["Hacerse cargo — hacerse pasar por Juan Pérez"]
   pz_la_camioneta["La Kelin"]
   pz_la_pared_secreta["La pared secreta"]
+  pz_la_placa["La placa de peso"]
   pz_la_prueba_de_palito["¿Y vos qué sabés de rock?"]
+  pz_la_ropa["La ropa — el bloqueante de apertura"]
   pz_la_tablatura["El código es un riff"]
   pz_la_tablilla["Números que son música"]
   pz_la_tumba_cuidada["El único con flores"]
@@ -176,25 +185,22 @@ graph LR
   pz_prueba_de_kurt["Completá la estrofa"]
   pz_seguir_muerto["Seguir haciéndose el muerto"]
   pz_bajarse_en_lopez_lecube --> pz_la_tablilla
-  pz_cambio_de_etiqueta --> pz_el_silencio
   pz_el_apellido --> pz_el_tablado
   pz_el_apellido --> pz_entrar_a_la_casa
   pz_el_golpe_ritmico --> pz_la_prueba_de_palito
-  pz_el_hombre_del_piano --> pz_el_traslado
   pz_el_portal --> pz_el_golpe_ritmico
-  pz_el_silencio --> pz_los_zapatos
-  pz_el_silencio --> pz_ponerse_frio
   pz_el_traslado --> pz_seguir_muerto
   pz_entrar_a_la_casa --> pz_la_tablatura
+  pz_hacerse_cargo --> pz_el_traslado
   pz_la_camioneta --> pz_el_apellido
   pz_la_pared_secreta --> pz_la_camioneta
+  pz_la_placa --> pz_hacerse_cargo
   pz_la_prueba_de_palito --> pz_la_pared_secreta
+  pz_la_ropa --> pz_la_placa
   pz_la_tablatura --> pz_los_camilleros
   pz_la_tablilla --> pz_el_portal
-  pz_leer_la_planilla --> pz_cambio_de_etiqueta
+  pz_leer_la_planilla --> pz_hacerse_cargo
   pz_los_camilleros --> pz_la_tumba_cuidada
-  pz_los_zapatos --> pz_el_traslado
-  pz_ponerse_frio --> pz_el_traslado
   pz_prueba_de_kurt --> pz_leer_la_planilla
   pz_seguir_muerto --> pz_bajarse_en_lopez_lecube
 ```

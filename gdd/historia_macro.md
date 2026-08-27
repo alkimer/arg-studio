@@ -97,7 +97,104 @@
 - Nº aproximado de escenarios:
 - Nº aproximado de puzzles:
 - Duración objetivo de partida:
-- Sistema de interacción (barra de verbos LucasArts / cursor contextual / dos clics):
+### Sistema de interacción: BARRA DE VERBOS · 9 verbos
+
+🟢 **Decidido por el autor (R15).** Reemplaza la decisión R13 de cursor contextual.
+
+| Verbo | Función principal |
+|-------|-------------------|
+| **Abrir** | Puertas, cajones, cajas, paquetes |
+| **Cerrar** | Recipientes, accesos o elementos abiertos |
+| **Dar** | Entrega un objeto del inventario a otro personaje |
+| **Coger** | Recoge un objeto del escenario y lo suma al inventario |
+| **Mirar** | Examina un objeto o personaje para obtener información |
+| **Empujar** | Mueve objetos pesados o acciona mecanismos hacia adelante/abajo |
+| **Tirar** | Arrastra objetos hacia uno o acciona palancas |
+| **Hablar con** | Inicia conversaciones |
+| **Usar** | Interactúa con mecanismos, o **combina** un objeto del inventario con otro del mapa |
+
+Es el set de **Thimbleweed Park** (ver `gdd/referencias/benchmark.md`): un set probado, no un invento.
+MI2 y DOTT usaban nueve; MI1 usaba doce.
+
+**Reglas que se derivan:**
+
+1. **Los verbos están siempre en pantalla.** Ningún puzzle puede fallar porque el jugador no sepa que
+   un verbo existe: los nueve se leen desde el primer frame. **Esto anula el problema que R13 creía
+   estar resolviendo**, y anula el hallazgo H2 del debate de la morgue.
+2. **Muere la restricción "un hotspot = una acción"** que imponía R13. Un hotspot acepta los nueve
+   verbos con nueve respuestas distintas, y **eso abarata el arte**: la pared de gavetas y las gavetas
+   pueden ser un solo hotspot.
+3. **Caminar es clic sin verbo** sobre el piso, como en Thimbleweed. No hay verbo `Ir a`. 🟡 *asumido,
+   no dicho por el autor.*
+4. **`Usar` es el verbo de combinación:** `Usar <item del inventario> con <objeto del mapa>`. Es el
+   único de los nueve que toma dos objetos.
+5. **Todo verbo necesita respuesta.** Nueve verbos por hotspot es nueve líneas de diálogo posibles;
+   los clásicos las escriben. Presupuestar escritura, no solo arte.
+
+#### Los verbos cambian según la circunstancia
+
+🟢 **Decidido por el autor (R16 y R17).** La barra no es fija: hay **nueve verbos base siempre
+presentes** y **verbos efímeros** que aparecen solo donde hacen falta.
+
+🟢 **R17 — `Golpear` es efímero y aparece solo en las gavetas de la morgue.** Decisión del autor.
+Se descarta `Tocar` como décimo verbo permanente.
+
+**Consecuencia buena que esto trae:** **no hace falta ningún verbo permanente nuevo.** `pz_el_golpe_ritmico`
+de la tapera también es golpear, así que `Golpear` tiene dos casas posibles; y el órgano se resuelve con
+`Usar` sin quedar ambiguo, porque un órgano **es** un mecanismo y `Usar` es el verbo de mecanismos.
+El set base se queda en nueve.
+
+##### Las dos leyes del verbo efímero
+
+Un verbo que aparece solo donde hace falta **es un cartel que dice "acá hay un puzzle"**. Eso no es
+malo por sí mismo, pero hay que gastarlo donde no rompa nada. Dos reglas:
+
+1. **Un verbo efímero solo es legal cuando lo que revela NO es la solución.** En las gavetas es legal:
+   el puzzle es **cuál** gaveta está vacía, no **si** se puede golpear. El botón regala el "si" y el
+   jugador todavía tiene que hacer el "cuál".
+   - ⚠️ **Por eso mismo, `Golpear` efímero en la puerta de la tapera sería ilegal:** ahí el puzzle
+     *es* darse cuenta de que la cuerda tensada es un timbre para músicos. Un botón que aparezca
+     resuelve el puzzle antes de empezar. Si `Golpear` va a servir en los dos lugares, en la tapera
+     tiene que estar disponible **desde antes de llegar**.
+2. **Un verbo efímero nunca puede ser el único tutorial de una mecánica posterior.** Lo que se aprende
+   con un verbo que después no existe, **muere en esa habitación**. Cualquier mecánica que se use más
+   adelante tiene que enseñarse con los nueve base.
+
+##### Apagado por estado — el uso gratis
+
+Los nueve base pueden **apagarse en gris, nunca borrarse**: un verbo que desaparece hace dudar al
+jugador de si perdió algo.
+
+**Acostado en la camilla y tapado, la barra queda casi vacía.** No se puede Hablar, ni Coger, ni
+caminar. **La interfaz dice que sos carga y no persona, sin una línea de diálogo.** Cuando entra el
+camillero y el jugador está a ciegas bajo la sábana, lo único encendido es `Mirar`, y no hay nada que
+mirar. Cuesta cero assets.
+
+##### La barra se convierte en el instrumento
+
+Al tocar un instrumento, **los verbos se reemplazan por el instrumento**: `Usar` el órgano cambia la
+barra por sus teclas; `Golpear` la pared de gavetas la cambia por la interfaz de ritmo.
+
+**Esto es Loom**, el único clásico que es *sobre* música: su interfaz entera es la rueca, sin verbos.
+Y es la respuesta al bloqueante técnico del proyecto:
+
+- **La barra ya es donde el jugador mira para saber qué puede hacer.** El instrumento aparece donde los
+  ojos ya están: cero UI nueva, cero ventana modal tapando el arte.
+- Es construible en Adventure Creator sin inventar un sistema.
+- **Y es el tema del juego dicho por la interfaz:** mientras se toca música, los verbos de la vida
+  normal no existen.
+
+Hacen falta **dos modos**, no uno:
+
+| Modo | Qué se ingresa | Se abre con | Puzzles |
+|------|----------------|-------------|---------|
+| **Ritmo** | cuándo golpear | `Golpear` | la gaveta hueca (en debate), `pz_el_golpe_ritmico` |
+| **Melodía** | qué nota | `Usar` | `pz_la_tablilla`, `pz_el_portal` |
+
+*(`pz_la_tablatura` no ejecuta nada: es lectura de notación, se resuelve con `Mirar`.)*
+
+🟡 **Lo que falta:** cómo son esas dos interfaces por dentro — cuántos golpes, con qué se golpea, cómo
+se muestra el patrón a imitar.
 
 ## 11. Glosario y nombres propios
 | Término | Significado | Notas de uso |
@@ -105,7 +202,33 @@
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-08-27 (R15) — **Barra de verbos con los 9 verbos de Thimbleweed Park**: Abrir, Cerrar, Dar,
+  Coger, Mirar, Empujar, Tirar, Hablar con, Usar. Reemplaza el cursor contextual de R13. Ver §10.
+  - **Deroga** la regla "un hotspot = una acción", que era una restricción de R13.
+  - **Cierra** el hallazgo H2 del debate de la morgue: con los verbos en pantalla, ningún puzzle puede
+    fallar porque el jugador no sepa que un verbo existe.
+- 2026-08-27 (R16) — **La barra de verbos no es fija: cambia según la circunstancia.** Habilita el
+  **modo instrumento** — la barra se convierte en el órgano o en la interfaz de ritmo —, que es la
+  respuesta al bloqueante técnico del demo. Ver §10.
+- 2026-08-27 (R17) — **`Golpear` es un verbo efímero que aparece solo en las gavetas de la morgue.**
+  Se descarta `Tocar` como décimo verbo permanente. **El set base se queda en nueve** y no hace falta
+  ningún verbo permanente nuevo: la tapera también es golpear, y el órgano se resuelve con `Usar`.
+  - **Deroga** la ley propuesta de "los verbos se quitan, nunca se agregan"; la reemplazan las **dos
+    leyes del verbo efímero** de §10.
+  - **Consecuencia:** el puzzle de la gaveta hueca **deja de ser tutorial de nada**. Ver §Abiertas.
 - <fecha> —
 
 ### Abiertas (pendientes de decidir con el usuario)
+- [ ] 🟡 **¿`Golpear` sirve también en la puerta de la tapera?** Si sí, ahí **no puede ser efímero**:
+      el puzzle de la tapera *es* darse cuenta de que la cuerda es un timbre para músicos, y un botón
+      que aparece lo resuelve antes de empezar. Tendría que estar disponible desde antes de llegar.
+      Ver §10, ley 1.
+- [ ] 🟡 **Las dos interfaces de ritmo y melodía**: cuántos golpes, con qué se golpea, cómo se muestra
+      el patrón a imitar. R16 decidió *dónde* van (la barra se convierte en el instrumento); falta
+      *cómo* son por dentro.
+- [ ] 🟡 **¿Sigue el puzzle de la gaveta hueca?** R17 le quitó su justificación: era el tutorial
+      obligatorio de una mecánica posterior, y con un verbo efímero lo que enseña muere en esa
+      habitación. Ahora se defiende solo como puzzle. **Es el mejor candidato de recorte** si se baja
+      de 7 nodos. Ver `gdd/debates/2026-08-27_morgue_puzzles_v2_propuesta.md` H5.
+- [ ] 🟡 **¿Caminar es clic sin verbo?** Asumido de Thimbleweed, no decidido.
 - [ ]
