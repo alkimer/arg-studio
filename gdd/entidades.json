@@ -653,7 +653,6 @@
       "nombre": "Mapa general — Bahía Blanca y zona de influencia",
       "estado": "aprobado",
       "nota": "Arte v1 entregado por el autor. 📗 El material ya lo pedía: «al salir del hospital se muestra el mapa de la ciudad, sólo puede ir a la casa de sus padres» (A ROCK GAME VER 2). Confirma la geografía: la tapera está junto a López Lecube, y el cementerio está separado del pueblo de Felipe Solá.",
-      "imagen": "output/mapas/mapa_general/mapa_general_v1.jpg",
       "escenarios": [
         "esc_morgue_penna",
         "esc_lopez_lecube",
@@ -665,7 +664,8 @@
         "esc_impacto_fm",
         "esc_sierra_ventana"
       ],
-      "ronda": "R12"
+      "ronda": "R12",
+      "imagen": "output/mapas/mapa_general/mapa_general_v1.jpg"
     },
     "mapa_felipe_sola": {
       "nombre": "Mapa de Felipe Solá",

@@ -22,5 +22,12 @@
         "texto": "v1 del mapa general. Marca Felipe Solá, cementerio de Felipe Solá, López Lecube (la iglesia), la tapera, Sierra de la Ventana y Bahía Blanca con su puerto e industria. Falta IMPACTO FM, que es la locación del clímax."
       }
     ]
+  },
+  "output/escenarios/esc_morgue_penna/Alkimer_Basement_morgue_of_an_old_Argentine_public.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-08-27",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
   }
 }

@@ -146,6 +146,48 @@ ul.plain li { margin: 3px 0; font-size: 13.5px; }
 .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .saved { color: var(--good); font-size: 12.5px; }
 .filtros { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+
+/* ── visor a pantalla completa ── */
+.lightbox {
+  position: fixed; inset: 0; z-index: 200; background: #000000e8;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 44px 16px 16px;
+}
+.lightbox img { max-width: 100%; max-height: calc(100vh - 80px); object-fit: contain; border-radius: 6px; }
+.lb-barra {
+  position: absolute; top: 0; left: 0; right: 0; padding: 9px 14px;
+  display: flex; gap: 12px; align-items: center; justify-content: space-between;
+  background: #0009; color: #fff; font-size: 13px; font-family: var(--mono);
+}
+.hero, .thumb img, .strip img { cursor: zoom-in; }
+
+/* la imagen elegida para la entidad se marca, aparte de la que estás mirando */
+.strip button { position: relative; }
+.strip .marca {
+  position: absolute; top: 2px; left: 2px; background: var(--good); color: #fff;
+  font-size: 10px; line-height: 1; padding: 2px 4px; border-radius: 4px; font-weight: 700;
+}
+
+/* ── markdown renderizado ── */
+.md-render { font-size: 14px; line-height: 1.6; max-height: 460px; overflow: auto;
+             background: var(--surface-2); border: 1px solid var(--line);
+             border-radius: 8px; padding: 12px 14px; }
+.md-render h1 { font-size: 19px; margin: 4px 0 8px; }
+.md-render h2 { font-size: 15px; margin: 16px 0 6px; text-transform: none; letter-spacing: 0;
+                color: var(--ink); border-bottom: 1px solid var(--line); padding-bottom: 3px; }
+.md-render h3 { font-size: 14px; margin: 13px 0 5px; }
+.md-render p { margin: 7px 0; }
+.md-render ul, .md-render ol { margin: 6px 0; padding-left: 20px; }
+.md-render li { margin: 3px 0; }
+.md-render code { background: var(--plane); padding: 1px 4px; border-radius: 4px; }
+.md-render pre { background: var(--plane); padding: 9px 11px; border-radius: 7px; overflow: auto; }
+.md-render pre code { background: none; padding: 0; }
+.md-render blockquote { margin: 8px 0; padding: 2px 0 2px 11px;
+                        border-left: 3px solid var(--accent); color: var(--ink-2); }
+.md-render table { border-collapse: collapse; margin: 9px 0; font-size: 13px; display: block; overflow-x: auto; }
+.md-render th, .md-render td { border: 1px solid var(--line); padding: 5px 8px; text-align: left; vertical-align: top; }
+.md-render th { background: var(--plane); font-weight: 600; }
+.md-render hr { border: 0; border-top: 1px solid var(--line); margin: 14px 0; }
+.md-render a { color: var(--accent); }
 </style>
 </head>
 <body>

@@ -52,14 +52,32 @@ const api = async (m, ruta, body) => {
     return { error: "sin conexión con el servidor" };
   }
   const txt = await r.text();
+  let j;
   try {
-    return JSON.parse(txt);
+    j = JSON.parse(txt);
   } catch (_) {
     // El servidor devolvió algo que no es JSON — típicamente un traceback.
     mostrarError(`${m} ${ruta} → HTTP ${r.status}, respuesta no-JSON`, txt.slice(0, 1200));
     return { error: `respuesta inválida del servidor (HTTP ${r.status})` };
   }
+  // Todo {error: …} se muestra acá y no en cada llamador: si no, un error de la
+  // API se traga en silencio y la UI parece que "no hace nada".
+  if (j && j.error) mostrarError(`${m} ${ruta}: ${j.error}`, j.traceback || "");
+  return j;
 };
+
+// ── Visor a pantalla completa. Clic en cualquier imagen para agrandarla.
+function lightbox(path, titulo) {
+  const cerrar = () => { ov.remove(); document.removeEventListener("keydown", alTeclado); };
+  const alTeclado = (e) => { if (e.key === "Escape") cerrar(); };
+  const ov = el("div", { class: "lightbox", onclick: (e) => { if (e.target === ov) cerrar(); } },
+    el("div", { class: "lb-barra" },
+      el("span", {}, titulo || path),
+      el("button", { onclick: cerrar }, "cerrar ✕")),
+    el("img", { src: `/file?path=${encodeURIComponent(path)}`, alt: titulo || "" }));
+  document.addEventListener("keydown", alTeclado);
+  document.body.append(ov);
+}
 
 const ESTADOS = {
   aprobado:   { icono: "●", txt: "aprobado" },
@@ -84,7 +102,9 @@ const badge = (e) => {
 };
 
 const img = (path, alt, cls) =>
-  path ? el("img", { src: `/file?path=${encodeURIComponent(path)}`, alt: alt || "", class: cls || "", loading: "lazy" })
+  path ? el("img", { src: `/file?path=${encodeURIComponent(path)}`, alt: alt || "",
+                     class: cls || "", loading: "lazy", title: "clic para ver a pantalla completa",
+                     onclick: (e) => { e.stopPropagation(); lightbox(path, alt); } })
        : el("span", { class: "none" }, "sin imagen");
 
 // ───────────────────────────────────────────── panel
@@ -222,12 +242,76 @@ function pendientes() {
   if (!ents.length) m.append(el("div", { class: "card" }, "No hay pendientes marcados en las fichas."));
 }
 
-// ───────────────────────────────────────────── detalle
-const mdInline = (s) => String(s)
-  .replace(/&/g, "&amp;").replace(/</g, "&lt;")
-  .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+// ───────────────────────────────────────────── markdown
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const mdInline = (s) => esc(s)
   .replace(/`([^`]+)`/g, "<code>$1</code>")
-  .replace(/\*(.+?)\*/g, "<em>$1</em>");
+  .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+  .replace(/(^|[^*])\*([^*]+)\*/g, "$1<em>$2</em>")
+  .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" target="_blank" rel="noreferrer">$1</a>');
+
+// Renderizador mínimo, sin dependencias. Cubre lo que usan las fichas:
+// encabezados, tablas, listas, citas, bloques de código, hr y énfasis.
+function mdRender(texto) {
+  const L = String(texto).replace(/\r/g, "").split("\n");
+  const out = [];
+  let i = 0, enLista = null;
+  const cerrarLista = () => { if (enLista) { out.push(`</${enLista}>`); enLista = null; } };
+
+  while (i < L.length) {
+    const l = L[i];
+
+    if (/^```/.test(l)) {                                  // bloque de código
+      cerrarLista();
+      const buf = [];
+      i++;
+      while (i < L.length && !/^```/.test(L[i])) buf.push(L[i++]);
+      i++;
+      out.push(`<pre><code>${esc(buf.join("\n"))}</code></pre>`);
+      continue;
+    }
+    if (/^\s*\|.*\|\s*$/.test(l) && i + 1 < L.length && /^\s*\|[\s:|-]+\|\s*$/.test(L[i + 1])) {
+      cerrarLista();                                        // tabla
+      const celdas = (fila) => fila.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+      const cab = celdas(l);
+      i += 2;
+      const filas = [];
+      while (i < L.length && /^\s*\|.*\|\s*$/.test(L[i])) filas.push(celdas(L[i++]));
+      out.push("<table><thead><tr>" + cab.map((c) => `<th>${mdInline(c)}</th>`).join("") +
+        "</tr></thead><tbody>" +
+        filas.map((f) => "<tr>" + f.map((c) => `<td>${mdInline(c)}</td>`).join("") + "</tr>").join("") +
+        "</tbody></table>");
+      continue;
+    }
+    let m;
+    if ((m = l.match(/^(#{1,6})\s+(.*)$/))) {
+      cerrarLista();
+      out.push(`<h${m[1].length}>${mdInline(m[2])}</h${m[1].length}>`);
+    } else if (/^\s*(---+|\*\*\*+)\s*$/.test(l)) {
+      cerrarLista(); out.push("<hr>");
+    } else if ((m = l.match(/^>\s?(.*)$/))) {
+      cerrarLista();
+      const buf = [m[1]];
+      while (i + 1 < L.length && /^>\s?/.test(L[i + 1])) buf.push(L[++i].replace(/^>\s?/, ""));
+      out.push(`<blockquote>${mdInline(buf.join(" "))}</blockquote>`);
+    } else if ((m = l.match(/^\s*[-*]\s+(?:\[( |x)\]\s+)?(.*)$/))) {
+      if (enLista !== "ul") { cerrarLista(); out.push("<ul>"); enLista = "ul"; }
+      const caja = m[1] === undefined ? "" : (m[1] === "x" ? "☑ " : "☐ ");
+      out.push(`<li>${caja}${mdInline(m[2])}</li>`);
+    } else if ((m = l.match(/^\s*\d+\.\s+(.*)$/))) {
+      if (enLista !== "ol") { cerrarLista(); out.push("<ol>"); enLista = "ol"; }
+      out.push(`<li>${mdInline(m[1])}</li>`);
+    } else if (l.trim() === "") {
+      cerrarLista();
+    } else {
+      cerrarLista();
+      out.push(`<p>${mdInline(l)}</p>`);
+    }
+    i++;
+  }
+  cerrarLista();
+  return out.join("\n");
+}
 
 async function abrir(id) {
   try { await abrirInterno(id); }
@@ -328,26 +412,40 @@ async function abrirInterno(id) {
 
   if (d.imagenes.length) {
     const strip = el("div", { class: "strip" });
-    for (const i of d.imagenes) {
-      strip.append(el("button", {
-        "aria-current": String(i.path === (sel && sel.path)),
-        title: `${i.nombre}${i.prompt ? " · tiene prompt" : " · sin prompt"}`,
-        onclick: () => {
-          sel = i;
-          for (const b of strip.children) b.setAttribute("aria-current", "false");
-          strip.children[d.imagenes.indexOf(i)].setAttribute("aria-current", "true");
-          repintarDetalle();
-        },
-      }, img(i.path, i.nombre)));
-    }
+    const pintarStrip = () => {
+      strip.textContent = "";
+      d.imagenes.forEach((i) => {
+        const esLaDeLaEntidad = i.path === d.imagen;
+        const b = el("button", {
+          "aria-current": String(i.path === (sel && sel.path)),
+          title: `${i.nombre}${esLaDeLaEntidad ? " · ES la imagen de la entidad" : ""}` +
+                 `${i.prompt ? " · tiene prompt" : " · sin prompt"}`,
+          onclick: () => { sel = i; pintarStrip(); repintarDetalle(); },
+        }, img(i.path, i.nombre));
+        if (esLaDeLaEntidad) b.append(el("span", { class: "marca" }, "EN USO"));
+        strip.append(b);
+      });
+    };
+    pintarStrip();
     cImg.append(strip);
-    cImg.append(el("div", { class: "row", style: "margin-top:8px" },
-      el("button", { class: "primary", onclick: async () => {
-        if (!sel) return;
-        const r = await api("PUT", "/api/imagen", { id: d.id, path: sel.path });
-        if (!r.error) abrir(d.id);
-      } }, "usar esta como imagen de la entidad"),
-      el("span", { class: "sub" }, `${d.imagenes.length} en el histórico`)));
+
+    // El botón tiene que decir qué pasó. Si la seleccionada ya es la de la entidad,
+    // guardarla no cambia nada en pantalla — y sin este aviso parece que no funciona.
+    const avisoSel = el("span", { class: "saved" });
+    const btnUsar = el("button", { class: "primary", onclick: async () => {
+      if (!sel) return mostrarError("elegí una imagen de la tira primero");
+      if (sel.path === d.imagen) {
+        avisoSel.textContent = "✓ ya era la imagen de esta entidad, no cambió nada";
+        return;
+      }
+      const r = await api("PUT", "/api/imagen", { id: d.id, path: sel.path });
+      if (r.error) return;
+      avisoSel.textContent = "✓ guardado en entidades.json";
+      setTimeout(() => abrir(d.id), 500);
+    } }, "usar esta como imagen de la entidad");
+    cImg.append(el("div", { class: "row", style: "margin-top:8px" }, btnUsar,
+      el("span", { class: "sub" }, `${d.imagenes.length} en el histórico · la marcada EN USO es la de la entidad`),
+      avisoSel));
   }
 
   // subida
@@ -355,6 +453,7 @@ async function abrirInterno(id) {
   const tprompt = el("textarea", { class: "chico",
     placeholder: "Prompt que la generó (opcional). Si la imagen ya lo trae en los metadatos, se lee de ahí." });
   const estado = el("span", { class: "saved" });
+  const infoSubida = el("div", { class: "msg", style: "display:none;margin-top:8px" });
   cImg.append(el("div", { style: "margin-top:12px;border-top:1px solid var(--line);padding-top:10px" },
     el("div", { class: "sub", style: "margin-bottom:6px" }, "Subir una imagen nueva"),
     file, tprompt,
@@ -373,8 +472,26 @@ async function abrirInterno(id) {
           { id: d.id, nombre: f.name, data, prompt: tprompt.value });
         if (r.error) { estado.textContent = ""; return; }
         estado.textContent = "✓ " + r.path;
-        setTimeout(() => abrir(d.id), 600);
-      } }, "subir"), estado)));
+        // Decir de dónde salió el prompt, o que hay que escribirlo a mano.
+        infoSubida.style.display = "flex";
+        infoSubida.textContent = "";
+        if (r.meta.prompt && r.meta.origen_prompt === "los metadatos de la imagen") {
+          infoSubida.className = "msg ok";
+          infoSubida.append(el("div", {}, el("strong", {}, "✓ Prompt encontrado en los metadatos de la imagen. "),
+            "No hace falta escribirlo: ", el("code", {}, r.meta.prompt.slice(0, 110) +
+              (r.meta.prompt.length > 110 ? "…" : ""))));
+        } else if (r.meta.prompt) {
+          infoSubida.className = "msg ok";
+          infoSubida.append(el("div", {}, el("strong", {}, "✓ Prompt guardado y embebido en el archivo. "),
+            "Ahora viaja con la imagen."));
+        } else {
+          infoSubida.className = "msg warn";
+          infoSubida.append(el("div", {}, el("strong", {}, "◐ Esta imagen no trae prompt en sus metadatos. "),
+            "Cargalo a mano en el panel de la imagen, abajo — y se le va a embeber al archivo."));
+        }
+        setTimeout(() => abrir(d.id), 1800);
+      } }, "subir"), estado),
+    infoSubida));
 
   if (!d.imagenes.length) {
     cImg.append(el("div", { class: "sub", style: "margin-top:8px" },
@@ -456,25 +573,46 @@ async function abrirInterno(id) {
     } }, "agregar comentario")));
   der.append(cCom);
 
-  // ---- ficha
-  const cF = el("div", { class: "card" }, el("h2", {}, "Ficha" + (d.ficha_path ? ` · ${d.ficha_path}` : " (sin archivo)")));
-  const pre = el("pre", { class: "md" }, d.ficha_md || "(vacía)");
+  // ── ficha: renderizada / texto / editar
+  const cF = el("div", { class: "card" },
+    el("h2", {}, "Ficha" + (d.ficha_path ? ` · ${d.ficha_path}` : " (sin archivo)")));
+  const cuerpo = el("div");
   const aviso = el("span", { class: "saved" });
-  const acciones = el("div", { class: "row", style: "margin-top:8px" });
-  acciones.append(el("button", { onclick: () => {
-    const t = el("textarea"); t.value = d.ficha_md;
-    pre.replaceWith(t);
-    acciones.textContent = "";
-    acciones.append(
-      el("button", { class: "primary", onclick: async () => {
-        const r = await api("PUT", "/api/ficha", { id: d.id, markdown: t.value });
-        if (r.error) return alert(r.error);
-        aviso.textContent = `✓ guardado en ${r.path}`;
-        setTimeout(() => abrir(d.id), 700);
-      } }, "guardar"),
-      el("button", { onclick: () => abrir(d.id) }, "cancelar"), aviso);
-  } }, "editar"), aviso);
-  cF.append(pre, acciones);
+  const barra = el("div", { class: "row", style: "margin-bottom:9px" });
+  let modo = "render";                       // render | texto | editar
+
+  const pintarFicha = () => {
+    cuerpo.textContent = "";
+    barra.textContent = "";
+    const tab = (id, lbl) => el("button", {
+      "aria-current": String(modo === id),
+      onclick: () => { modo = id; pintarFicha(); },
+    }, lbl);
+    barra.append(tab("render", "Renderizado"), tab("texto", "Texto"), tab("editar", "Editar"));
+
+    if (modo === "render") {
+      cuerpo.append(el("div", { class: "md-render", html: mdRender(d.ficha_md || "*(vacía)*") }));
+    } else if (modo === "texto") {
+      cuerpo.append(el("pre", { class: "md" }, d.ficha_md || "(vacía)"));
+      barra.append(el("button", { onclick: () => navigator.clipboard.writeText(d.ficha_md) }, "copiar"));
+    } else {
+      const t = el("textarea");
+      t.value = d.ficha_md;
+      cuerpo.append(t);
+      barra.append(
+        el("button", { class: "primary", onclick: async () => {
+          const r = await api("PUT", "/api/ficha", { id: d.id, markdown: t.value });
+          if (r.error) return;
+          d.ficha_md = t.value;
+          aviso.textContent = `✓ guardado en ${r.path}`;
+          modo = "render"; pintarFicha();
+        } }, "guardar"),
+        el("button", { onclick: () => { modo = "render"; pintarFicha(); } }, "cancelar"));
+    }
+    barra.append(aviso);
+  };
+  pintarFicha();
+  cF.append(barra, cuerpo);
   der.append(cF);
 
   m.append(el("div", { class: "det" }, izq, der));
