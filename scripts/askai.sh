@@ -18,6 +18,7 @@ PROVIDER=""
 QUESTION=""
 CONTEXT_FILES=()
 TEMA=""
+ROL=""
 SAVE=1
 SHOW_MODELS=0
 
@@ -35,6 +36,9 @@ OPCIONES
   --modelos <ia>    pregunta a la API qué modelos hay disponibles
   -c ARCHIVO        archivo de contexto (se puede repetir)
   -t TEMA           slug para el nombre del archivo de salida
+  -r ARCHIVO        rol: usa ese archivo como system prompt en vez del default.
+                    Sirve para reutilizar los críticos: -r .claude/agents/critico-puzzles.md
+                    (el frontmatter YAML se descarta solo)
   --no-save         no guarda la respuesta, solo la imprime
   -h                esta ayuda
 
@@ -56,6 +60,7 @@ while [ $# -gt 0 ]; do
     --modelos) SHOW_MODELS=1; PROVIDER="$2"; shift 2 ;;
     -c) CONTEXT_FILES+=("$2"); shift 2 ;;
     -t) TEMA="$2"; shift 2 ;;
+    -r) ROL="$2"; shift 2 ;;
     --no-save) SAVE=0; shift ;;
     -h|--help) usage; exit 0 ;;
     -*) echo "opción desconocida: $1" >&2; exit 2 ;;
@@ -158,6 +163,18 @@ Reglas de tu respuesta:
   con el caso concreto en que falla.
 - Si te falta información para opinar, decí qué te falta en vez de suponer.
 - Respondé en español rioplatense.'
+
+# -r permite reutilizar como system prompt cualquier archivo del repo, en
+# particular las definiciones de .claude/agents/critico-*.md, para que el criterio
+# de crítica viva en un solo lugar y no duplicado. Se descarta el frontmatter YAML.
+if [ -n "$ROL" ]; then
+  [ -f "$ROL" ] || { echo "no existe el rol: $ROL" >&2; exit 1; }
+  SYSTEM=$(perl -0777 -pe 's{\A---.*?\n---\s*\n}{}s' "$ROL")
+  SYSTEM="$SYSTEM
+
+Respondé en español rioplatense. Seguí exactamente el formato de salida que pide
+tu definición de rol."
+fi
 
 FULL_PROMPT="$SYSTEM
 
