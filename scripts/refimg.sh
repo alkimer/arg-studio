@@ -116,12 +116,49 @@ is_youtube() {
   printf '%s' "$1" | grep -qE '^(https?://)?(www\.|m\.)?(youtube\.com/(watch|shorts|live)|youtu\.be/)'
 }
 
+# Estado del último fetch, para poder distinguir "no bajé la página" de
+# "bajé la página y no tenía imágenes". Sin esto el error es una adivinanza.
+LAST_HTTP=""
+LAST_BYTES=0
+LAST_ERR=""
+
 fetch_html() {
+  local tmp code err
+  tmp=$(mktemp); err=$(mktemp)
   # Cookies de age gate de Steam: sin esto las fichas +18 devuelven la pantalla de edad.
-  curl -sSL --max-time 45 -A "$UA" \
+  code=$(curl -sSL --max-time 45 -A "$UA" \
     -H 'Accept-Language: es-AR,es;q=0.9,en;q=0.8' \
     -b 'birthtime=283996801; lastagecheckage=1-January-1980; mature_content=1; wants_mature_content=1' \
-    "$1" 2>/dev/null || true
+    -o "$tmp" -w '%{http_code}' "$1" 2>"$err") || code="000"
+  LAST_HTTP="${code:-000}"
+  LAST_BYTES=$(wc -c < "$tmp" | tr -d ' ')
+  LAST_ERR=$(head -3 "$err" | tr '\n' ' ')
+  cat "$tmp"
+  rm -f "$tmp" "$err"
+}
+
+# ─────────────────────────────── ArtStation
+# Es una SPA: el HTML no trae las imágenes, las pide por API. El endpoint público sí.
+is_artstation() {
+  printf '%s' "$1" | grep -qE '(^|//|\.)artstation\.com/(projects|artwork)/'
+}
+
+artstation_hash() {
+  printf '%s' "$1" | perl -ne 'print $1 if m{artstation\.com/(?:projects|artwork)/([A-Za-z0-9_-]+)}'
+}
+
+fetch_artstation() {
+  local h
+  h=$(artstation_hash "$1")
+  [ -z "$h" ] && return 0
+  echo "  ⚙ ArtStation: uso la API del proyecto $h en vez del HTML" >&2
+  fetch_html "https://www.artstation.com/projects/$h.json" \
+    | perl -0777 -ne '
+        while (m{"image_url"\s*:\s*"([^"]+)"}g) {
+          $u = $1; $u =~ s{\\/}{/}g;
+          next unless $u =~ m{^https?://};
+          print "$u\n";
+        }'
 }
 
 absolutize() {
@@ -390,9 +427,14 @@ for arg in "${ARGS[@]}"; do
         fi
         # `|| true` obligatorio: grep devuelve 1 sin coincidencias y con set -e
         # eso mataría el script en silencio en vez de avisar.
-        list=$(printf '%s' "$html" | extract_images \
-               | while IFS= read -r u; do absolutize "$arg" "$u"; echo; done \
-               | grep -E '^https?://' || true)
+        if is_artstation "$arg"; then
+          # La API devuelve las URLs directas ya absolutas: no hay HTML que raspar.
+          list=$(fetch_artstation "$arg" || true)
+        else
+          list=$(printf '%s' "$html" | extract_images \
+                 | while IFS= read -r u; do absolutize "$arg" "$u"; echo; done \
+                 | grep -E '^https?://' || true)
+        fi
         list=$(printf '%s\n' "$list" | awk 'NF && !seen[$0]++')
         appid=$(printf '%s' "$arg" | perl -ne 'print $1 if m{store\.steampowered\.com/app/(\d+)}')
         [ -n "${appid:-}" ] && list=$(printf '%s\n' "$list" | steam_rank "$appid")
@@ -402,9 +444,26 @@ for arg in "${ARGS[@]}"; do
           echo "  ⚙ $(printf '%s\n' "$list" | grep -c . || true) URL(s) candidata(s) en $dest/_candidatas.txt"
         fi
         if [ -z "$list" ]; then
-          echo "  ✗ no encontré imágenes. Puede ser que la página cargue el carrusel"
-          echo "    por JavaScript, o que no haya salida a internet desde acá."
-          echo "    Probá con --debug para ver qué devolvió el sitio."
+          if [ "${LAST_HTTP:-000}" = "000" ]; then
+            echo "  ✗ NO LLEGUÉ A LA PÁGINA. curl no pudo conectarse."
+            echo "    No es que la página no tenga imágenes: no la bajé."
+            [ -n "${LAST_ERR:-}" ] && echo "    curl dijo: $LAST_ERR"
+            echo "    Causas típicas: sin internet, dominio bloqueado por un proxy o sandbox,"
+            echo "    o DNS. Probá:  curl -sS -o /dev/null -w '%{http_code}\n' \"$arg\""
+          elif [ "${LAST_HTTP}" != "200" ]; then
+            echo "  ✗ EL SITIO RESPONDIÓ HTTP $LAST_HTTP (${LAST_BYTES} bytes)."
+            echo "    403/429 = te bloqueó. 404 = la URL no existe. 5xx = problema del sitio."
+          elif [ "${LAST_BYTES:-0}" -lt 2000 ]; then
+            echo "  ✗ BAJÉ ALGO PERO ES DEMASIADO CHICO: $LAST_BYTES bytes con HTTP 200."
+            echo "    Suele ser una página de consentimiento, un captcha o un redirect vacío."
+          else
+            echo "  ✗ BAJÉ LA PÁGINA (HTTP $LAST_HTTP, $LAST_BYTES bytes) pero no había imágenes en el HTML."
+            echo "    La página carga las imágenes por JavaScript. Opciones:"
+            echo "      • Si es ArtStation, Behance o similar, buscá su API JSON."
+            echo "      • Abrí la imagen en una pestaña y pasame la URL directa del archivo."
+            echo "      • Guardá la página completa y pasame la ruta del .html local."
+            echo "    Con --debug te dejo el HTML crudo para mirarlo."
+          fi
           continue
         fi
         n=$(printf '%s\n' "$list" | download_list "$dest" "$arg" || true)
