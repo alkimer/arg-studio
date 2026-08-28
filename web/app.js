@@ -100,10 +100,15 @@ const badge = (e) => {
   return el("span", { class: `est e-${e}` }, el("i", {}), `${s.icono} ${s.txt}`);
 };
 
-const img = (path, alt, cls) =>
+// `zoom: false` para las imágenes que viven dentro de un control clickeable (la tira
+// de candidatas): ahí el clic es "seleccionar", y si además abriera el lightbox se
+// comería el clic del botón con stopPropagation y no seleccionaría nunca.
+const img = (path, alt, cls, zoom = true) =>
   path ? el("img", { src: `/file?path=${encodeURIComponent(path)}`, alt: alt || "",
-                     class: cls || "", loading: "lazy", title: "clic para ver a pantalla completa",
-                     onclick: (e) => { e.stopPropagation(); lightbox(path, alt); } })
+                     class: cls || "", loading: "lazy",
+                     ...(zoom ? { title: "clic para ver a pantalla completa",
+                                  onclick: (e) => { e.stopPropagation(); lightbox(path, alt); } }
+                              : {}) })
        : el("span", { class: "none" }, "sin imagen");
 
 // ───────────────────────────────────────────── panel
@@ -401,9 +406,19 @@ async function abrirInterno(id) {
 
   // ── imágenes: elegida, tira de candidatas, subida
   const cImg = el("div", { class: "card" }, el("h2", {}, "Imagen tentativa"));
-  cImg.append(el("div", {}, img(d.imagen, d.id, "hero")));
 
   let sel = d.imagenes.find((x) => x.path === d.imagen) || d.imagenes[0] || null;
+
+  // La previsualización muestra la imagen SELECCIONADA en la tira, no la de la entidad:
+  // así se comparan candidatas antes de decidir cuál se usa. Ampliar es clic acá.
+  const preview = el("div");
+  const pintarPreview = () => {
+    preview.textContent = "";
+    preview.append(sel ? img(sel.path, sel.nombre, "hero") : img(d.imagen, d.id, "hero"));
+  };
+  pintarPreview();
+  cImg.append(preview);
+
   const detalleImg = el("div");
   const repintarDetalle = () => {
     detalleImg.textContent = "";
@@ -419,9 +434,9 @@ async function abrirInterno(id) {
         const b = el("button", {
           "aria-current": String(i.path === (sel && sel.path)),
           title: `${i.nombre}${esLaDeLaEntidad ? " · ES la imagen de la entidad" : ""}` +
-                 `${i.prompt ? " · tiene prompt" : " · sin prompt"}`,
-          onclick: () => { sel = i; pintarStrip(); repintarDetalle(); },
-        }, img(i.path, i.nombre));
+                 `${i.prompt ? " · tiene prompt" : " · sin prompt"} · clic para previsualizarla`,
+          onclick: () => { sel = i; pintarStrip(); pintarPreview(); repintarDetalle(); },
+        }, img(i.path, i.nombre, "", false));
         if (esLaDeLaEntidad) b.append(el("span", { class: "marca" }, "EN USO"));
         strip.append(b);
       });

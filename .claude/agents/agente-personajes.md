@@ -98,6 +98,45 @@ neutral standing pose, front view, hand-painted 2D adventure game character desi
 
 Y para cada imagen derivada, la misma base **+** `--cref <URL imagen madre> --cw 100`.
 
+## Versionado de prompts — REGLA DURA
+
+**Un prompt NUNCA se sobrescribe.** Los prompts son el trabajo, no un borrador: cuando uno se
+reemplaza, hay que poder ver el anterior **y por qué se cayó**, o se repiten los mismos errores.
+
+### Estructura obligatoria del archivo
+
+```markdown
+## Prompt vigente — v3 · 2026-08-27
+
+<prompt completo con parámetros>
+
+## Versiones anteriores
+
+### v2 · 2026-08-15 — 🟡 superada
+**Por qué se reemplazó:** el estilo visual V1 se aprobó después y este prompt pedía
+`soft outlines`, que §9 prohíbe.
+**Imágenes que salieron de esta versión:** `esc_x/Alkimer_Basement_morgue....png` — **no sirven**.
+
+<prompt viejo, completo>
+
+### v1 · 2026-08-02 — 🟡 superada
+**Por qué se reemplazó:** ...
+```
+
+### Las cuatro reglas
+
+1. **Nunca borres un prompt.** Baja a `## Versiones anteriores`, con su número y su fecha.
+2. **Cada versión superada dice POR QUÉ se cayó.** Es la parte que más sirve: sin el motivo, alguien
+   vuelve a escribir el mismo prompt en tres semanas. Si cambió por una decisión del autor, citá la
+   ronda (`R21`).
+3. **Solo una versión dice "vigente".** Igual que las ideas en `gdd/ideas/`.
+4. **Anotá qué imágenes salieron de cada versión.** Una carpeta con renders y sin esa trazabilidad es
+   una carpeta donde no se sabe cuál está obsoleto. Si la versión se cayó, **decí que esas imágenes no
+   sirven.**
+
+⚠️ **No alcanza con que la versión anterior esté en git.** El agente que lea la ficha dentro de tres
+semanas no va a mirar el historial de git: va a mirar el archivo. **El archivo es la memoria.**
+
 ## Entregables
 
 Items → `output/items/<item_id>/`

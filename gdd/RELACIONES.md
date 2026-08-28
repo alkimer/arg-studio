@@ -5,7 +5,7 @@
 
 ## Por escenario
 
-### `esc_ambulancia` — Interior de la ambulancia de traslado 🟡
+### `esc_ambulancia` — Interior de la ambulancia de traslado 🟢
 
 - **Puzzles:** `pz_bajarse_en_lopez_lecube`, `pz_seguir_muerto`
 - **NPCs:** `npc_camilleros_ambulancia`, `npc_chofer_ambulancia`, `npc_tocho`
@@ -38,7 +38,7 @@
 ### `esc_hospital_penna` — Hospital Penna — terapia intensiva 🟡
 
 - **Puzzles:** —
-- **NPCs:** —
+- **NPCs:** `npc_maira`
 - **Items en juego:** —
 
 ### `esc_iglesia_lopez_lecube` — Iglesia de López Lecube — el portal 🟡
@@ -74,7 +74,7 @@
 ### `esc_morgue_penna` — Morgue del Hospital Penna 🟢
 
 - **Puzzles:** `pz_cambio_de_etiqueta`, `pz_el_silencio`, `pz_el_traslado`, `pz_hacerse_cargo`, `pz_la_ropa`, `pz_leer_la_planilla`, `pz_los_zapatos`, `pz_ponerse_frio`
-- **NPCs:** `npc_camillero`, `npc_maira`, `npc_tocho`
+- **NPCs:** `npc_juan_perez`, `npc_tocho`
 - **Items en juego:** `item_etiqueta_cristian`, `item_etiqueta_juan_perez`, `item_llaves_casa`, `item_servilleta`, `item_zapatos_muerto`
 - **Ficha:** `output/escenarios/esc_morgue_penna.md`
 
@@ -83,7 +83,7 @@
 - **Puzzles:** `pz_la_placa`
 - **NPCs:** `npc_chofer_ambulancia`
 - **Items en juego:** —
-- **Ficha:** `gdd/walkthroughs/morgue_v4.md`
+- **Ficha:** `output/escenarios/esc_playon_penna.md`
 
 ### `esc_sierra_ventana` — Sierra de la Ventana — el debut mundial 🟡
 
@@ -132,14 +132,15 @@
 |---|---|---|---|
 | `npc_albacea` | ⚫ | — | — |
 | `npc_bajista` | 🟡 | — | — |
-| `npc_camillero` | 🟡 | `esc_morgue_penna` | `pz_el_silencio` |
+| `npc_camillero` | 🟢 | — | `pz_el_silencio` |
 | `npc_camilleros_ambulancia` | 🟡 | `esc_ambulancia`, `esc_cementerio_felipe_sola` | `pz_bajarse_en_lopez_lecube`, `pz_los_camilleros`, `pz_seguir_muerto` |
 | `npc_captador` | 🟢 | `esc_calle_cielo` | — |
 | `npc_chofer_ambulancia` | 🟢 | `esc_ambulancia`, `esc_playon_penna` | — |
 | `npc_el_cabeza` | 🟢 | `esc_la_sede` | `pz_el_apellido`, `pz_el_tablado` |
+| `npc_juan_perez` | 🟢 | `esc_morgue_penna` | — |
 | `npc_kelin_duma` | 🟢 | `esc_impacto_fm`, `esc_sierra_ventana` | — |
 | `npc_kurt` | 🟢 | `esc_bar_27` | `pz_prueba_de_kurt` |
-| `npc_maira` | 🟢 | `esc_morgue_penna` | `pz_el_traslado` |
+| `npc_maira` | 🟢 | `esc_hospital_penna` | `pz_el_traslado` |
 | `npc_melo` | 🟡 | — | — |
 | `npc_palito` | 🟢 | `esc_la_tapera` | `pz_el_golpe_ritmico`, `pz_la_camioneta`, `pz_la_pared_secreta`, `pz_la_prueba_de_palito` |
 | `npc_quinto` | 🟡 | — | — |

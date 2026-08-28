@@ -307,6 +307,32 @@ def val_json_produccion(reg: dict, idx: dict) -> None:
                 err(f"{rel} referencia `{ref}`, que no está en el registro")
 
 
+def val_versionado_prompts() -> None:
+    """11. Los prompts de Midjourney se versionan, no se sobrescriben.
+
+    Regla del autor: cuando un prompt se reemplaza hay que poder ver el anterior y por qué
+    se cayó, o se repiten los mismos errores. Definida en .claude/agents/agente-escenarios.md
+    y agente-personajes.md.
+    """
+    for f in sorted(REPO.glob("output/**/*.md")):
+        try:
+            txt = f.read_text(encoding="utf-8")
+        except Exception:
+            continue
+        # ¿Tiene un prompt de Midjourney? Se reconoce por los parámetros.
+        if not re.search(r"--ar \d+:\d+|--stylize \d+", txt):
+            continue
+        rel = f.relative_to(REPO)
+        if not re.search(r"^##\s*Prompt vigente\s*—\s*v\d+", txt, re.M):
+            avi(f"{rel} tiene un prompt de Midjourney y **no está versionado**. "
+                f"Falta un encabezado `## Prompt vigente — vN · <fecha>`")
+        if len(re.findall(r"^##\s*Prompt vigente", txt, re.M)) > 1:
+            avi(f"{rel} declara **más de un prompt vigente**. Solo uno puede estarlo")
+        if not re.search(r"^##\s*Versiones anteriores", txt, re.M):
+            avi(f"{rel} no tiene sección `## Versiones anteriores`. "
+                f"Si es la v1, poné la sección vacía: sirve de recordatorio de que no se sobrescribe")
+
+
 def val_meta(reg: dict) -> None:
     meta = reg.get("meta") or {}
     vig = meta.get("version_idea_vigente")
@@ -513,6 +539,7 @@ def main() -> int:
     val_prosa(idx)
     val_json_produccion(reg, idx)
     val_meta(reg)
+    val_versionado_prompts()
 
     if errores:
         print(f"\n❌ {len(errores)} ERROR(ES)\n")

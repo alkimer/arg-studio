@@ -32,7 +32,29 @@
       "ronda": "R9",
       "en_demo": true,
       "ficha": "output/escenarios/esc_morgue_penna.md",
-      "locacion_real": true
+      "locacion_real": true,
+      "personajes": [
+        "npc_tocho",
+        "npc_juan_perez"
+      ],
+      "puzzles": [
+        "pz_la_ropa",
+        "pz_leer_la_planilla",
+        "pz_hacerse_cargo"
+      ],
+      "hotspots": [
+        "la etiqueta del dedo de Cristian (Mirar → número 14)",
+        "pared de 10 cajones de pertenencias numerados (Abrir el 14)",
+        "escritorio con la planilla de salida de óbitos (Mirar)",
+        "reloj de pared parado en las 8:00 (Mirar)",
+        "camilla de Cristian + su papel pegado + freno (Coger / Tirar / Empujar / Usar)",
+        "camilla de Juan Pérez + su papel pegado (Coger)",
+        "sábana (Usar)",
+        "puerta de servicio (Abrir → esc_playon_penna)",
+        "desnivel/marca en el piso junto a la puerta: la PLACA DE PESO (Mirar)"
+      ],
+      "nota": "⚠️ EL PROMPT DE ARTE ESTÁ DESACTUALIZADO: fue escrito para el diseño descartado. Ver output/escenarios/esc_morgue_penna.md.",
+      "imagen": "output/escenarios/esc_morgue_penna/Alkimer_Basement_morgue_of_an_old_Argentine_public_2.png"
     },
     "esc_hospital_penna": {
       "nombre": "Hospital Penna — terapia intensiva",
@@ -43,9 +65,9 @@
     },
     "esc_ambulancia": {
       "nombre": "Interior de la ambulancia de traslado",
-      "estado": "propuesto",
+      "estado": "aprobado",
       "en_demo": true,
-      "nota": "Sin votar: puede ser escena jugable o transición."
+      "nota": "pz_el_traslado (aprobado) desemboca acá, así que no puede seguir propuesto. Cristian llega tapado con la sábana. APROBADO por el autor 2026-08-27 (R21)."
     },
     "esc_lopez_lecube": {
       "nombre": "López Lecube — camino y parada de combustible",
@@ -117,7 +139,22 @@
       "estado": "aprobado",
       "capitulo": "demo",
       "nota": "Subsuelo, afuera de la puerta por donde sacan las camillas. La ambulancia de traslado con las puertas de atrás abiertas, el chofer fumando al lado. PRIMER EXTERIOR DEL JUEGO. En el piso, del lado de adentro de la puerta, la PLACA DE PESO. APROBADO por el autor 2026-08-27 (R21).",
-      "ficha": "gdd/walkthroughs/morgue_v4.md"
+      "ficha": "output/escenarios/esc_playon_penna.md",
+      "personajes": [
+        "npc_tocho",
+        "npc_chofer_ambulancia"
+      ],
+      "puzzles": [
+        "pz_la_placa"
+      ],
+      "hotspots": [
+        "el chofer, fumando junto a la ambulancia (Hablar con)",
+        "la ambulancia con las puertas de atrás abiertas (Mirar)",
+        "la puerta de servicio (Abrir → esc_morgue_penna)",
+        "rampa de carga a la ambulancia (necesaria para pz_el_traslado)"
+      ],
+      "locacion_real": true,
+      "en_demo": true
     }
   },
   "personajes": {
@@ -157,8 +194,9 @@
       "estado": "aprobado",
       "ficha": "gdd/personajes/npc_maira.md",
       "escenarios": [
-        "esc_morgue_penna"
-      ]
+        "esc_hospital_penna"
+      ],
+      "nota": "R21: NO BAJA A LA MORGUE. Con la placa de peso y la lista del chofer no hace falta para ningún puzzle, y el beat emocional no vale el minuto del tutorial. SU REENCUENTRO CON TOCHO QUEDA ENTERO PARA DESPUÉS, que es mejor: no se gasta en la primera habitación. ⚠️ Su ficha dice que es 'la enfermera que vamos a encontrar cuando nos despertamos' — eso ahora pasa en esc_hospital_penna, no en la morgue."
     },
     "npc_palito": {
       "nombre": "Palito — el REMEMORANTE",
@@ -196,11 +234,9 @@
     },
     "npc_camillero": {
       "nombre": "El camillero de la morgue",
-      "estado": "propuesto",
-      "escenarios": [
-        "esc_morgue_penna"
-      ],
-      "nota": "R21: NO ESTÁ EN LA MORGUE, y no por un puzzle: está peleado con el chofer y la placa de peso existe justamente para que no se cruce con él. Su ausencia es procedimental. Eso resolvió el problema que hundió doce versiones del escenario."
+      "estado": "aprobado",
+      "escenarios": [],
+      "nota": "MENCIONADO, NO APARECE EN CÁMARA. Cero arte, cero animación, cero diálogo: existe solo en boca del chofer. Y su ausencia es PROCEDIMENTAL, no un puzzle: están peleados, y la placa de peso existe justamente para no cruzarse. ⛔ NO VOLVER A DISEÑAR PUZZLES PARA SACARLO DE LA MORGUE: doce versiones del escenario se cayeron intentándolo. No está porque nunca estuvo. APROBADO por el autor 2026-08-27 (R21)."
     },
     "npc_camilleros_ambulancia": {
       "nombre": "Los dos camilleros del traslado",
@@ -209,7 +245,7 @@
         "esc_ambulancia",
         "esc_cementerio_felipe_sola"
       ],
-      "nota": "Exposición del mundo en la ambulancia y obstáculo en el cementerio."
+      "nota": "⚠️ REVISAR REDUNDANCIA: ahora existe npc_chofer_ambulancia, que es un personaje concreto con función de puzzle. Este entry en plural puede sobrar en el demo."
     },
     "npc_bajista": {
       "nombre": "(sin nombre) — bajista de La Babosa",
@@ -246,6 +282,15 @@
         "esc_ambulancia"
       ],
       "nota": "Maneja el traslado de las 8:10. No lleva pasajeros: reglamento, seguro, la lista. ESTÁ PELEADO CON EL CAMILLERO y por eso montó la placa de peso conectada a su smartwatch: el camillero deja la camilla en la puerta y se va, él entra después y la busca, y no se tienen que ver nunca. Verifica el nombre del papel contra su lista. NO NECESITA WALK CYCLE: todo lo que hace del lado de adentro pasa con el jugador tapado por la sábana, a ciegas. APROBADO por el autor 2026-08-27 (R21).",
+      "ficha": "gdd/walkthroughs/morgue_v4.md"
+    },
+    "npc_juan_perez": {
+      "nombre": "Juan Pérez — el cuerpo de la camilla de al lado",
+      "estado": "aprobado",
+      "escenarios": [
+        "esc_morgue_penna"
+      ],
+      "nota": "Cadáver, desnudo, tapado con sábana, con etiqueta en el dedo y un papel pegado a su camilla. CERO animación, cero diálogo, cero walk cycle: es un prop con nombre. TRES FUNCIONES: (1) es la identidad que Cristian toma; (2) su papel es lo que el chofer verifica contra la lista; (3) SALE DEL HOSPITAL SIENDO CRISTIAN GUTIÉRREZ, lo que planta la lápida con el nombre de Tocho en esc_cementerio_felipe_sola. 🟡 'Juan Pérez' es el nombre genérico argentino, el equivalente a un NN. Si eso es deliberado —un cuerpo sin identificar al que el hospital le puso el nombre por defecto— entonces NADIE va a reclamarlo nunca, y con eso se cierra solo el agujero de que alguien descubra el cambio. Vale decidirlo. APROBADO por el autor 2026-08-27 (R21).",
       "ficha": "gdd/walkthroughs/morgue_v4.md"
     }
   },

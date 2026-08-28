@@ -158,7 +158,9 @@ ul.plain li { margin: 3px 0; font-size: 13.5px; }
   display: flex; gap: 12px; align-items: center; justify-content: space-between;
   background: #0009; color: #fff; font-size: 13px; font-family: var(--mono);
 }
-.hero, .thumb img, .strip img { cursor: zoom-in; }
+.hero, .thumb img { cursor: zoom-in; }
+/* en la tira el clic selecciona, no amplía: el cursor no debe prometer zoom */
+.strip button { cursor: pointer; }
 
 /* la imagen elegida para la entidad se marca, aparte de la que estás mirando */
 .strip button { position: relative; }

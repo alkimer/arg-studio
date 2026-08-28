@@ -11,8 +11,8 @@
 
 | Dominio | 🟢 | 🟡 | 🔵 | ⚫ | total |
 |---|---|---|---|---|---|
-| escenarios | 8 | 8 | 0 | 0 | 16 |
-| personajes | 8 | 5 | 1 | 1 | 15 |
+| escenarios | 9 | 7 | 0 | 0 | 16 |
+| personajes | 10 | 4 | 1 | 1 | 16 |
 | items | 3 | 5 | 0 | 10 | 18 |
 | puzzles | 5 | 15 | 0 | 4 | 24 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
@@ -21,6 +21,7 @@
 
 **🟢 Aprobado — la última versión aprobada**
 
+- `esc_ambulancia` — Interior de la ambulancia de traslado
 - `esc_bar_27` — BAR 27 — el bar de los muertos a los 27 · *R2*
 - `esc_cementerio_felipe_sola` — Cementerio de Felipe Solá · *R6*
 - `esc_impacto_fm` — IMPACTO FM — la antena y el modelo
@@ -32,7 +33,6 @@
 
 **🟡 En discusión — estado actual según la última charla**
 
-- `esc_ambulancia` — Interior de la ambulancia de traslado · Sin votar: puede ser escena jugable o transición.
 - `esc_calle_cielo` — Calle principal del cielo de las muertes prematuras · De Inicio.pdf. En el demo es cinemática; si se hace jugable, es un escenario más.
 - `esc_casa_infancia` — Casa de la infancia de Tocho — Felipe Solá · Candidata a cortar si hay que bajar presupuesto de arte.
 - `esc_hospital_penna` — Hospital Penna — terapia intensiva · Quedó fuera del demo cuando la apertura pasó a la morgue (R9). Se conserva para el juego completo.
@@ -45,9 +45,11 @@
 
 **🟢 Aprobado — la última versión aprobada**
 
+- `npc_camillero` — El camillero de la morgue
 - `npc_captador` — El captador del BAR 27 · *R3*
 - `npc_chofer_ambulancia` — El chofer de la ambulancia
 - `npc_el_cabeza` — El Cabeza — dueño de La Sede · *R7*
+- `npc_juan_perez` — Juan Pérez — el cuerpo de la camilla de al lado
 - `npc_kelin_duma` — Axel Kirchof / "Kelin Duma" · *R6*
 - `npc_kurt` — Kurt
 - `npc_maira` — Maira Menduca
@@ -57,8 +59,7 @@
 **🟡 En discusión — estado actual según la última charla**
 
 - `npc_bajista` — (sin nombre) — bajista de La Babosa · 🔴 sin nombre. Rescate 2 del juego completo.
-- `npc_camillero` — El camillero de la morgue · R21: NO ESTÁ EN LA MORGUE, y no por un puzzle: está peleado con el chofer y la placa de peso existe justamente para que no se cruce con él. Su ausencia es procedimental. Eso resolvió el problema que hundió doce versiones del escenario.
-- `npc_camilleros_ambulancia` — Los dos camilleros del traslado · Exposición del mundo en la ambulancia y obstáculo en el cementerio.
+- `npc_camilleros_ambulancia` — Los dos camilleros del traslado · ⚠️ REVISAR REDUNDANCIA: ahora existe npc_chofer_ambulancia, que es un personaje concreto con función de puzzle. Este entry en plural puede sobrar en el demo.
 - `npc_melo` — MELO — el asistente · Interfaz del modelo. Solo voz. Nace de la línea 1 de Inicio.pdf.
 - `npc_quinto` — (sin definir) — 5º miembro de La Babosa · 🔴 vacío. Es un rescate entero del juego completo.
 
