@@ -52,3 +52,33 @@ esto: una IA externa sin contexto opina genérico y no sirve para nada.
 **Una opinión externa no es autoridad.** Que una IA diga algo no lo vuelve canon, y el proyecto
 tiene una disciplina de procedencia (📗 canon / 🟡 propuesta) que esto no puede saltarse. Todo lo
 que venga de acá entra como 🟡 y necesita el visto bueno del autor.
+
+## Paso 0 obligatorio · declarar el alcance
+
+**Antes de mandar nada a nadie, armá el bloque de alcance y pegalo al principio del encargo.**
+Sin este bloque, el encargo no sale.
+
+```markdown
+## ALCANCE DE ESTE ENCARGO
+- **En alcance:** <ids concretos: esc_*, npc_*, pz_*, item_*>
+- **Fuera de alcance:** todo lo demás del juego.
+- **Ya descartado, NO lo propongas:** <lista, con el motivo de cada uno>
+- **Constitución que siempre aplica:** historia_macro §9 (arte), §10 (verbos), y las leyes de
+  diseño — cero cronómetro, cero muertes, cero dead ends.
+```
+
+**De dónde sale cada línea, sin inventar:**
+
+| Línea | De dónde |
+|-------|----------|
+| En alcance | los `hotspots`, `personajes` y `puzzles` que declara el escenario en `gdd/entidades.json` |
+| Ya descartado | las entidades con `estado: descartado` que toquen el alcance, **con su campo `nota`, que dice el motivo** |
+| | y las `## Versiones anteriores` de las fichas de `output/`, si el encargo es de arte |
+
+⚠️ **La línea de "ya descartado" es la que más ahorra y la que es más fácil de saltear.** Sin ella el
+experto propone lo que ya se cayó. Pasó: **doce diseños de puzzle de la morgue murieron**, varios por lo
+mismo, y la segunda ronda a la IA externa solo mejoró cuando el encargo llevó la tabla de rechazados con
+sus motivos.
+
+⚠️ **Y no le pases el proyecto entero.** `gdd/ESTADO.md` y `gdd/RELACIONES.md` son índices globales:
+sacá de ahí lo que toca el alcance y mandá eso, no el archivo.
