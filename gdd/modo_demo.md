@@ -208,7 +208,7 @@ De ahí salen los obstáculos naturales:
 - **Sus efectos personales**, archivados con los de un difunto. Ir a buscar tus propias cosas al
   cajón de un muerto es una escena de aventura gráfica perfecta.
 - **Maira no lo deja salir** sin alta. Primer obstáculo y primera aliada.
-- 🟡 **Plant gratis:** Maira usa las baquetas de lapicera sin darse cuenta (`npc_maira.md` §5). El
+- 🟡 **Plant gratis:** Maira usa las baquetas de lapicera sin darse cuenta (`npc_maira.md` sección 5). El
   jugador lo ve y no significa nada — hasta el juego completo.
 
 ## 6. El viaje — decisión del autor: **es la columna del demo** 🟢
@@ -257,9 +257,9 @@ que convierte la escena 4 en el requisito de la escena 7.
 
 | Prioridad | Decisión | Por qué el demo la arrastra |
 |-----------|----------|----------------------------|
-| 🔥🔥 | **La guía de arte** (`§9` de la idea, en rojo desde R1) | Ya no es un bloque pendiente: **es el blocker**. Sin ella no se produce un solo escenario de los seis |
-| 🔥🔥 | **¿Los cinco del BAR 27 son personas reales identificables?** | El demo incluye el bar y a **Kurt**. Afecta a cinco personajes y tiene capa legal. Ver `npc_kurt.md` §9 |
-| 🔥 | **Maira:** el blanco del chiste (§9 de su ficha) y enfermera vs policía | Está en el hospital, o sea en el demo |
+| 🔥🔥 | **La guía de arte** (`la Guía de arte` de la idea, en rojo desde R1) | Ya no es un bloque pendiente: **es el blocker**. Sin ella no se produce un solo escenario de los seis |
+| 🔥🔥 | **¿Los cinco del BAR 27 son personas reales identificables?** | El demo incluye el bar y a **Kurt**. Afecta a cinco personajes y tiene capa legal. Ver `npc_kurt.md` la Guía de arte |
+| 🔥 | **Maira:** el blanco del chiste (la Guía de arte de su ficha) y enfermera vs policía | Está en el hospital, o sea en el demo |
 | 🔥 | **Palito:** por qué él no olvidó 🔴 | Cierra el demo |
 | 🔥 | **El defecto interno de Tocho** 🔴 | Es el protagonista del demo |
 | ⚪ | El nombre del bajista, el 5º miembro, Wason, el punto medio, el clímax | **Fuera del demo.** Se pueden dejar abiertos sin bloquear nada |
@@ -269,8 +269,8 @@ quince a cinco**. Todo lo que pasa después de la tapera puede esperar.
 
 ## 10. Abierto
 
-- [ ] Diseñar la cadena completa del escape del Penna (§4).
-- [ ] Confirmar el traslado como mecanismo del viaje (§5), y si Maira colabora o lo persigue.
+- [ ] Diseñar la cadena completa del escape del Penna (sección 4).
+- [ ] Confirmar el traslado como mecanismo del viaje (sección 5), y si Maira colabora o lo persigue.
 - [ ] Duración objetivo de partida del demo. 🟡 Referencia razonable: **20–30 minutos**.
 - [ ] Si La Sede muestra el tablado en el demo (`npc_el_cabeza.md`) — es plant para el juego completo.
 - [ ] Qué se le dice al jugador al terminar: pantalla de "el juego completo incluye…", o solo el título.

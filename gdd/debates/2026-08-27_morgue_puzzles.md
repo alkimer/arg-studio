@@ -9,7 +9,7 @@
 | **Alcance** | Diseño de puzzles. **Sin arte**: el crítico no vio imágenes, por pedido del autor humano |
 
 > **Nota.** El registro del debate anterior sobre el **escenario** de la morgue se escribió y
-> desapareció del disco. Su hallazgo grave se arrastra acá en §Heredado, porque sigue esperando
+> desapareció del disco. Su hallazgo grave se arrastra acá en sección Heredado, porque sigue esperando
 > decisión.
 
 ## Lo que las dos partes defienden
@@ -25,7 +25,7 @@
 |---|----------|---------|-------|------------|
 | **A1** | **`pz_el_silencio` rompe `pz_ponerse_frio`, y el grafo obliga a ese orden** | no lo vio | lo encontró | 🔥 ✅ **aplicar** — verificado |
 | **A2** | **Arista falsa: `pz_cambio_de_etiqueta` → `pz_el_silencio`** | no la vio | la encontró | ✅ **aplicar** — verificado |
-| H1 | El tutorial no enseña los verbos | verb-check en la etiqueta del pie | premisa sin resolver (§10 vacío) **y caso factualmente errado**; pero hay un bug mayor debajo | ⚖️ **bloqueado por §10** · ✅ el bug real sí se arregla |
+| H1 | El tutorial no enseña los verbos | verb-check en la etiqueta del pie | premisa sin resolver (el Sistema de interacción vacío) **y caso factualmente errado**; pero hay un bug mayor debajo | ⚖️ **bloqueado por el Sistema de interacción** · ✅ el bug real sí se arregla |
 | H2 | Cuello de botella de la información | *"tengo diez minutos"* | acepta el problema, **rechaza la línea: promete un timer que el diseño prohíbe** | ✅ **aplicar** con las 3 piezas del autor |
 | H3 | Moon logic en el cambio de identidad | el camillero entra y confirma | no es moon logic; y meter al camillero **desarma `pz_el_silencio`** | ✅ **aplicar** la contrapropuesta: **la que confirma es Maira** |
 | H4 | Pixel hunting en la ventana | comentario al acercarse | **premisa falsa** (game over prohibido) y **fuera de alcance** (composición) | ✅ aviso automático, con **otro disparador** |
@@ -72,13 +72,13 @@ Y con esa arista la morgue es una **fila india estricta** —planilla → etique
 desde el minuto uno**, y una habitación con dos frentes se siente más chica que una con seis tareas
 en orden fijo. Es, exactamente, por qué los 26 puzzles de Monkey Island se sienten livianos.
 
-## H1 · ⚖️ Bloqueado por §10, con un bug real debajo
+## H1 · ⚖️ Bloqueado por el Sistema de interacción, con un bug real debajo
 
 **El caso del crítico es factualmente errado:** `pz_ponerse_frio` no usa `TOCAR` — la gaveta se abre
 con `USAR`. `TOCAR` sobre las gavetas es el descubrimiento *opcional*, y la pista de la temperatura
 es que **taparse no alcanza porque está caliente**. Nadie se traba ahí por no conocer `TOCAR`.
 
-**Y su premisa no se puede resolver:** `historia_macro.md` §10 *"Sistema de interacción"* **está
+**Y su premisa no se puede resolver:** el **Sistema de interacción** de `historia_macro.md` *"Sistema de interacción"* **está
 vacío** (verificado). Los cuatro juegos del benchmark muestran los verbos en pantalla siempre; si ARG
 tiene barra de verbos, "el jugador no sabe que `TOCAR` existe" es imposible por construcción.
 
@@ -102,7 +102,7 @@ quedaría leído como *palpar para inspeccionar*, sinónimo de `MIRAR`. En este 
 ## H2 · ✅ El problema es real, la solución del crítico lo empeora
 
 El diagnóstico invoca un mecanismo prohibido: *"el tiempo es un disparador de eventos"*. **El tiempo
-no dispara nada** — `demo_puzzles.md` §2 lo veta: *"Que el reloj NO sea un cronómetro real. Un timer
+no dispara nada** — `demo_puzzles.md` sección 2 lo veta: *"Que el reloj NO sea un cronómetro real. Un timer
 en el puzzle tutorial es cruel."* Su línea —*"tengo diez minutos"*— **promete una cuenta atrás que no
 existe**: el que la cree juega mal el tutorial, y cuando descubre que no había reloj, el juego le
 mintió en su primera habitación.
@@ -181,11 +181,11 @@ puerta, un item menos, y el beat de corazón se agranda.
 ## Heredado del debate del escenario · ⚖️ sigue esperando decisión
 
 **El GDD se contradice sobre cuántos puzzles tiene la morgue:** el registro dice **7**,
-`demo_puzzles.md` §2 dice **5**, `modo_demo.md` dice **6**. Origen: el reordenamiento de R10.
+`demo_puzzles.md` sección 2 dice **5**, `modo_demo.md` dice **6**. Origen: el reordenamiento de R10.
 
 **Este debate lo resuelve para abajo**, y el autor aporta el argumento que faltaba:
 
-- **`pz_el_hombre_del_piano` no va en la morgue.** El hombre está vivo, `modo_demo.md` §6 lo usa como
+- **`pz_el_hombre_del_piano` no va en la morgue.** El hombre está vivo, `modo_demo.md` sección 6 lo usa como
   **el vehículo del viaje**, y su NPC figura también en `esc_ambulancia`. Parece **error de registro**,
   no decisión de guion.
 - **`pz_el_traslado` es la puerta de salida**, cadena 4: la acción de subirse, no una tarea del cuarto.
@@ -195,7 +195,7 @@ de H5, **4 más la puerta**.
 
 ## Lo que necesita decidir el autor humano
 
-1. ⚖️ **`historia_macro.md` §10 — sistema de interacción.** Barra de verbos, cursor contextual o dos
+1. ⚖️ **el **Sistema de interacción** de `historia_macro.md` — sistema de interacción.** Barra de verbos, cursor contextual o dos
    clics. **Sin eso H1 no se cierra**, y condiciona los cuatro puzzles de ritmo.
 2. ⚖️ **¿`pz_el_hombre_del_piano` sale de la morgue?** Si sale, se corrige el registro y la
    contradicción del conteo desaparece.

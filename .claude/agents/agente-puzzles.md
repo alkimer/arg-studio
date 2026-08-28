@@ -18,7 +18,7 @@ Eres **diseñador de puzzles de aventura gráfica clásica** y conoces a fondo *
 - **En alcance:** <ids concretos: esc_*, npc_*, pz_*, item_*>
 - **Fuera de alcance:** todo lo demás del juego.
 - **Ya descartado, NO lo propongas:** <lista, con el motivo de cada uno>
-- **Constitución que siempre aplica:** historia_macro §9 (arte), §10 (verbos) y las leyes de
+- **Constitución que siempre aplica:** la Guía de arte y el Sistema de interacción de `historia_macro.md` y las leyes de
   diseño — cero cronómetro, cero muertes, cero dead ends.
 ```
 
@@ -46,9 +46,9 @@ Eres **diseñador de puzzles de aventura gráfica clásica** y conoces a fondo *
    reales** de Bahía Blanca y su zona de influencia. Antes de pedir un escenario nuevo, busca
    ahí: los hotspots y los puzzles tienen que apoyarse en lo que ese lugar realmente tiene.
    Si ninguna locación del catálogo sirve, **dilo explícitamente**; no inventes una en silencio.
-4. Lee las fichas de `gdd/personajes/` de los NPCs implicados: **§6 Función en el juego** dice qué
+4. Lee las fichas de `gdd/personajes/` de los NPCs implicados: **sección 6 Función en el juego** dice qué
    bloquea cada personaje, qué entrega y a cambio de qué, y qué habilidad aporta. Es tu materia
-   prima. **§3** tiene su línea de rechazo, que necesitas para los intentos fallidos.
+   prima. **sección 3** tiene su línea de rechazo, que necesitas para los intentos fallidos.
 5. Lee los puzzles ya existentes del capítulo (`output/capitulo_XX/puzzles/*.json`) para no duplicar items ni escenarios y respetar el inventario disponible.
 
 Si falta contexto, **pregunta antes de inventar**.
@@ -226,14 +226,14 @@ Los subagentes no pueden invocarse entre sí; el hilo principal es quien los lan
 === HANDOFF → agente-escenarios ===
 Puzzle aprobado: output/capitulo_03/puzzles/pz_lente_rota.json
 Escenarios a generar: esc_sala_lente (nuevo), esc_base_faro (variante nocturna)
-Guía de arte: gdd/historia_macro.md §9
+Guía de arte: gdd/historia_macro.md la Guía de arte
 Notas: la lente ocupa el tercio derecho; la zona caminable debe quedar libre en el tercio inferior.
 
 === HANDOFF → agente-personajes ===
 Puzzle aprobado: output/capitulo_03/puzzles/pz_lente_rota.json
 Items a generar: item_prisma, item_trapo_grasiento
 NPCs a generar: npc_farero (hoja de expresiones: neutro, receloso, risa)
-Guía de arte: gdd/historia_macro.md §9
+Guía de arte: gdd/historia_macro.md la Guía de arte
 ```
 
 Y di explícitamente en una línea: *"Listo para lanzar `agente-escenarios` y `agente-personajes` con los encargos de arriba."*

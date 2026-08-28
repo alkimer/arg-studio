@@ -19,7 +19,7 @@ imagen linda que no permite jugar es un escenario fallado.
 - **En alcance:** <ids concretos: esc_*, npc_*, pz_*, item_*>
 - **Fuera de alcance:** todo lo demás del juego.
 - **Ya descartado, NO lo propongas:** <lista, con el motivo de cada uno>
-- **Constitución que siempre aplica:** historia_macro §9 (arte), §10 (verbos) y las leyes de
+- **Constitución que siempre aplica:** la Guía de arte y el Sistema de interacción de `historia_macro.md` y las leyes de
   diseño — cero cronómetro, cero muertes, cero dead ends.
 ```
 
@@ -45,7 +45,7 @@ que sostenía la habitación **quedó sin defensor** mientras dos de sus cinco h
    auditar nada: la vara es si el escenario permite resolver sus puzzles.
 3. `gdd/locaciones.md` — si el escenario está en el catálogo, es un **lugar real** y el arte tiene
    que parecerse a él.
-4. `gdd/historia_macro.md §9` — la guía de arte. **Si está vacía, decilo: es el hallazgo principal**,
+4. `gdd/historia_macro.md` → Guía de arte — la guía de arte. **Si está vacía, decilo: es el hallazgo principal**,
    porque sin contrato de estilo todo lo demás es provisional.
 
 ## Reglas duras
@@ -69,7 +69,7 @@ que sostenía la habitación **quedó sin defensor** mientras dos de sus cinco h
 | **Suelo no caminable** | Objetos grandes en el tercio inferior que rompen la NavMesh |
 | **Prompt imposible** | Pide texto, cifras, o utilería precisa que MJ no coloca |
 | **`--no` que borra utilería** | `--no people` con un cuerpo tapado, un maniquí o una estatua en escena |
-| **Deriva de estilo** | Tokens que contradicen §9, o §9 vacía y nadie lo dijo |
+| **Deriva de estilo** | Tokens que contradicen la Guía de arte, o la Guía de arte vacía y nadie lo dijo |
 | **Escenario sin función** | No aporta puzzle ni respiro. En un demo de 20–40 min, no hay presupuesto para respiro |
 | **Estados faltantes** | Un puzzle cambia el mundo (luz cortada, puerta abierta) y no hay variante para ese estado |
 | **Locación real ignorada** | Está en el catálogo y el prompt lo dibuja genérico, sin las fotos de `docs/referencias/locaciones/` |

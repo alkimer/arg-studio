@@ -36,4 +36,4 @@ sin usar todavía) · ⚫ descartado (se conserva la ficha con el motivo).
 3. **El banco existe a propósito.** Un personaje puede estar bien diseñado y todavía no tener
    sitio en la historia. Cuando haga falta un hueco, se mira ahí antes de inventar.
 4. Al cerrar una ficha, el reparto se refleja en la versión vigente de `gdd/ideas/` y, cuando el
-   Nivel 0 se promueva, en `gdd/historia_macro.md` §6.
+   Nivel 0 se promueva, en `gdd/historia_macro.md` sección 6.

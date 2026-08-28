@@ -62,13 +62,13 @@
   - 🟡 **Requisito de diseño:** el disfraz tiene que ser **suficiente para engañar y honesto a la vez**. Que al revelarse el jugador diga "estaba ahí", no "esto es tramposo". Regla práctica: **la silueta de Axel debe ser reconocible en al menos un plano temprano** — un gesto, una postura, la mano izquierda.
   - 🟡 **Y sale gratis por el mundo del juego:** Axel no necesita engañar a nadie más. Todos olvidaron que La Babosa existió, así que su cara no le significa nada a nadie. **El disfraz existe para engañar a una sola persona: Tocho.**
 - **Lenguaje corporal y postura** 🟡 — Kelin ocupa espacio: brazos abiertos, mentón alto, poses de escenario. Axel, sin el disfraz, se hace chico.
-- **Tics / gestos característicos** 🟡 — Se toca la mano izquierda como quien busca un mástil que no está. **Es la pista plantada de la revelación**, y se puede ver en un videoclip de la TV en el primer acto. Es el mismo gesto que hace Tocho cuando piensa (`npc_tocho.md` §5): los dos fueron guitarristas de la misma banda, y el cuerpo se acuerda aunque la cabeza no.
+- **Tics / gestos característicos** 🟡 — Se toca la mano izquierda como quien busca un mástil que no está. **Es la pista plantada de la revelación**, y se puede ver en un videoclip de la TV en el primer acto. Es el mismo gesto que hace Tocho cuando piensa (`npc_tocho.md` sección 5): los dos fueron guitarristas de la misma banda, y el cuerpo se acuerda aunque la cabeza no.
 
 ## 6. Función en el juego
 
 - **Qué bloquea** 📗 — El acceso al modelo y a la emisión: `esc_impacto_fm`.
 - **Qué entrega** — Nada voluntariamente.
-- **Habilidad que aporta** 🟡 — Era la **segunda guitarra**. Ver §7 y la pregunta abierta sobre el agujero en LA CANCIÓN.
+- **Habilidad que aporta** 🟡 — Era la **segunda guitarra**. Ver sección 7 y la pregunta abierta sobre el agujero en LA CANCIÓN.
 - **Qué le devuelve la memoria** 📗 — **Nada: nunca olvidó.** Es el único lúcido del planeta junto a Palito y, tras el BAR 27, Tocho. Y a diferencia de ellos, lo eligió.
 
 ## 7. Estados y assets
@@ -81,7 +81,7 @@
 
 - **Sprites necesarios** — El mismo esqueleto con dos vestuarios: **más barato de lo que parece**, porque el cuerpo es el mismo. Walk cycle solo en el clímax; antes basta material de pantalla.
 - **Hoja de expresiones** — Sí, para el estado Axel: es donde el personaje se rompe.
-- **Referencia canónica** 🔴 — pendiente de la guía de arte. ⚠️ Las referencias son **personas reales vivas** (Lali Espósito, Madonna): sirven para orientar el registro visual, **no para replicar sus caras**. Ver §9.
+- **Referencia canónica** 🔴 — pendiente de la guía de arte. ⚠️ Las referencias son **personas reales vivas** (Lali Espósito, Madonna): sirven para orientar el registro visual, **no para replicar sus caras**. Ver la Guía de arte.
 
 ## 8. Anti-referencias
 
@@ -168,13 +168,13 @@ inventario, una que empuje la trama, una barata de fondo y una de oído por un m
 - **Cerradas antes:** el enemigo es la música generada, no el reggaetón (R5) · modelo único de la deep web, y modelo = Amnesia Soundwave (R5) · una sola revelación y es la personal (R2) · el plazo es su debut mundial (R2) · la máquina está en IMPACTO FM, Felipe Solá.
 
 > ⚠️ **Consecuencia de revelar en el clímax: el juego se queda sin ironía dramática, así que la
-> revelación tiene que ser *justa*.** Las pistas y sus reglas están en **§10**.
+> revelación tiene que ser *justa*.** Las pistas y sus reglas están en **el Sistema de interacción**.
 
-- **Cerradas en R7:** **el epitafio es un verso de la canción "No estoy muerto"** de La Babosa, cotejable en el disco del inventario · **una canción de Kelin repite un verso de otra de La Babosa**, y Tocho lo descarta con el chiste de que el rock repite frases (ver §10) · **nació en Felipe Solá**, igual que Tocho, y por eso su lápida está ahí.
+- **Cerradas en R7:** **el epitafio es un verso de la canción "No estoy muerto"** de La Babosa, cotejable en el disco del inventario · **una canción de Kelin repite un verso de otra de La Babosa**, y Tocho lo descarta con el chiste de que el rock repite frases (ver el Sistema de interacción) · **nació en Felipe Solá**, igual que Tocho, y por eso su lápida está ahí.
 - **Abierto:**
-  - **Qué tres pistas más entran** de las candidatas de §10, hasta un tope de cinco.
-  - 🟡 Si se adopta **"Axel prompteá el modelo con sus propios recuerdos"** como causa común de las pistas de texto (§10).
+  - **Qué tres pistas más entran** de las candidatas de el Sistema de interacción, hasta un tope de cinco.
+  - 🟡 Si se adopta **"Axel prompteá el modelo con sus propios recuerdos"** como causa común de las pistas de texto (el Sistema de interacción).
   - Si aparece en persona en Felipe Solá o solo por pantalla hasta el clímax.
-  - Si MELO entra como interfaz del modelo (`idea_v06.md` §5).
+  - Si MELO entra como interfaz del modelo (`idea_v06.md` sección 5).
   - 🟡 Quién puso la lápida y quién la mantiene — hilo menor, pero es una pista posible.
-  - 🔴 El **verso del epitafio** y el **verso genérico** hay que escribirlos, con requisitos opuestos (§10).
+  - 🔴 El **verso del epitafio** y el **verso genérico** hay que escribirlos, con requisitos opuestos (el Sistema de interacción).

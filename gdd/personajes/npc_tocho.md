@@ -77,7 +77,7 @@
 
 - **Sprites necesarios** — Walk cycle completo en los tres estados. Es el personaje jugable: el asset más caro del juego.
 - **Hoja de expresiones** — Sí, la más completa: neutro, sorpresa, vergüenza, cansancio, decisión, y una de "se está acordando" para la escena del BAR 27.
-- **Referencia canónica** 🔴 — pendiente de la guía de arte (`§9`).
+- **Referencia canónica** 🔴 — pendiente de la guía de arte (`la Guía de arte`).
 
 ## 8. Anti-referencias
 
@@ -93,4 +93,4 @@ El chiste es **con** él, nunca a costa de él. Lo ridículo no es que quiera vo
 - **Cerradas en R5 (esta ronda):** la herida es un **duelo sin objeto**, la banda se disolvió sin conflicto · **la memoria vuelve de golpe en el BAR 27** · la voz cambia por **interruptor en la vieja habitación** · vivió en **Felipe Solá hasta los 18**, hoy en Bahía Blanca · **look rollinga** y **rock barrial** como descriptores canónicos · **el bajista le tenía envidia**, sin ser causa de la separación · existe **el día del Evento**.
 - **Cerradas antes:** muerte real por piano confiscado que cae (R1, R4) · condena = cielo de los oficinistas (R2) · tres sprites por los cambios de ropa.
 - **Abierto:** 🔴 **su defecto interno** — es el único hueco de peso que le queda · el `--cref` canónico, pendiente de la guía de arte · si sobrevive la mitigación de los restos de oficinista.
-- ⚠️ **Dependencia externa:** la respuesta de esta ronda introdujo cambios de mundo (música generada por IA, policía del arte, el día del Evento) que **afectan al juego entero, no solo a Tocho**. Ver `gdd/ideas/idea_v04.md` §Ronda 4 — pendiente de confirmar el alcance.
+- ⚠️ **Dependencia externa:** la respuesta de esta ronda introdujo cambios de mundo (música generada por IA, policía del arte, el día del Evento) que **afectan al juego entero, no solo a Tocho**. Ver `gdd/ideas/idea_v04.md` sección Ronda 4 — pendiente de confirmar el alcance.

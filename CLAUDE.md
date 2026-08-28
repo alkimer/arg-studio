@@ -12,7 +12,7 @@ experto lee el proyecto entero y trabaja sobre lo que no le pedí.
 - **En alcance:** <ids concretos: esc_*, npc_*, pz_*, item_*>
 - **Fuera de alcance:** todo lo demás del juego.
 - **Ya descartado, NO lo propongas:** <lista, con el motivo de cada uno>
-- **Constitución que siempre aplica:** historia_macro §9 (arte), §10 (verbos), y las leyes de
+- **Constitución que siempre aplica:** la Guía de arte y el Sistema de interacción de `historia_macro.md`, y las leyes de
   diseño — cero cronómetro, cero muertes, cero dead ends.
 ```
 
@@ -31,6 +31,20 @@ fichas de `output/` si el encargo es de arte.
 **Y no le mandes el proyecto entero.** `gdd/ESTADO.md` y `gdd/RELACIONES.md` son índices globales: sacá
 de ahí lo que toca el alcance y mandá eso, no el archivo. Los nueve agentes de `.claude/agents/` tienen
 la contraparte de esta regla: **si el encargo llega sin el bloque, lo piden antes de trabajar.**
+
+## Cómo se cita un documento
+
+**No uses `§`.** Es jerga tipográfica y además es frágil: un número de sección se rompe si alguna vez se
+reordenan las secciones, y el nombre no. Se cita **por nombre**:
+
+| Mal | Bien |
+|-----|------|
+| `§9` | **La Guía de arte** de `historia_macro.md` |
+| `§10` | **el Sistema de interacción** de `historia_macro.md` |
+| `npc_tocho.md §3` | `npc_tocho.md` sección 3 |
+
+📌 Ojo con el caso que más confunde: **la sección 10 de `historia_macro.md` se llama "Alcance del
+proyecto"**, y los verbos viven en una subsección adentro. `§10` obligaba a buscar dos veces.
 
 ## Antes de tocar `gdd/` o `output/`
 

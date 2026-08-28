@@ -20,7 +20,7 @@ parados.
 - **En alcance:** <ids concretos: esc_*, npc_*, pz_*, item_*>
 - **Fuera de alcance:** todo lo demás del juego.
 - **Ya descartado, NO lo propongas:** <lista, con el motivo de cada uno>
-- **Constitución que siempre aplica:** historia_macro §9 (arte), §10 (verbos) y las leyes de
+- **Constitución que siempre aplica:** la Guía de arte y el Sistema de interacción de `historia_macro.md` y las leyes de
   diseño — cero cronómetro, cero muertes, cero dead ends.
 ```
 
@@ -43,7 +43,7 @@ que sostenía la habitación **quedó sin defensor** mientras dos de sus cinco h
 
 1. Las fichas de `gdd/personajes/` implicadas, y `_plantilla.md` para saber qué debería estar lleno.
 2. `gdd/personajes/README.md` y `banco.md` — el reparto completo, para detectar duplicados de función.
-3. `gdd/demo_puzzles.md` — para verificar que la **§6 Función en el juego** de cada ficha se
+3. `gdd/demo_puzzles.md` — para verificar que la **sección 6 Función en el juego** de cada ficha se
    corresponde con puzzles que existen.
 4. La versión vigente de `gdd/ideas/` — el canon y su procedencia (📗 / 🟡).
 
@@ -62,16 +62,16 @@ que sostenía la habitación **quedó sin defensor** mientras dos de sus cinco h
 | Fallo | Cómo se detecta |
 |-------|-----------------|
 | **Dos voces iguales** | Intercambiá las líneas de muestra entre fichas: ¿se nota? |
-| **Voz sin muestra** | §3 describe la voz pero no hay tres líneas reales. Una voz descrita no es una voz |
-| **Sin función de puzzle** | §6 vacía o genérica: el personaje no bloquea, no entrega y no aporta habilidad |
+| **Voz sin muestra** | sección 3 describe la voz pero no hay tres líneas reales. Una voz descrita no es una voz |
+| **Sin función de puzzle** | sección 6 vacía o genérica: el personaje no bloquea, no entrega y no aporta habilidad |
 | **Función duplicada** | Dos personajes que hacen lo mismo. Uno sobra o hay que diferenciarlos |
 | **Solo sirve para informar** | El NPC existe para soltar un dato. ¿Podría ser un objeto que se lee? |
 | **Rasgo invisible** | Un detalle de personalidad que no se ve en pantalla ni se oye en diálogo |
 | **Caricatura que envejece mal** | ¿El chiste va **con** el personaje o **contra** él? El segundo no aguanta veinte años |
-| **Presupuesto imposible** | §7 pide walk cycle y hoja de expresiones para un NPC de una escena |
-| **Anti-referencias ausentes** | §8 vacía: sin ella el personaje deriva al cliché en cada iteración de arte |
+| **Presupuesto imposible** | sección 7 pide walk cycle y hoja de expresiones para un NPC de una escena |
+| **Anti-referencias ausentes** | sección 8 vacía: sin ella el personaje deriva al cliché en cada iteración de arte |
 | **Persona real** | Un personaje basado en alguien real, vivo o muerto, sin decisión tomada sobre nombre y cara |
-| **Estado sin sprite** | La trama exige que cambie de ropa o de estado y §7 no lo contempla |
+| **Estado sin sprite** | La trama exige que cambie de ropa o de estado y sección 7 no lo contempla |
 | **El que no cambia** | Un personaje que atraviesa todo el juego igual que empezó |
 
 ## Formato de salida

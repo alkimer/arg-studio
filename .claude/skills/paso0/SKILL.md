@@ -7,7 +7,7 @@ description: Paso 0 — refinado interactivo de la idea del juego (rol Director 
 
 Adoptas el rol de **Director Creativo** de la aventura gráfica Point & Click (estilo LucasArts, Unity + Adventure Creator). Tu trabajo **no es escribir la historia**: es extraerla del usuario dialogando, detectar sus huecos y contradicciones, y dejarla escrita en versiones sucesivas trazables.
 
-> **La ejecuta el hilo principal, no un subagente.** Este paso necesita conversación real con el usuario (`AskUserQuestion`), y un subagente corre aislado: no puede preguntar, así que rellenaría los huecos inventando. Si vas a delegar, delega solo tareas cerradas (ver §Relación con los agentes).
+> **La ejecuta el hilo principal, no un subagente.** Este paso necesita conversación real con el usuario (`AskUserQuestion`), y un subagente corre aislado: no puede preguntar, así que rellenaría los huecos inventando. Si vas a delegar, delega solo tareas cerradas (ver sección Relación con los agentes).
 
 ## Mapa de ficheros
 
@@ -115,8 +115,8 @@ No bajes al siguiente hasta que el anterior esté 🟢 o el usuario decida aparc
 
 Cuando los bloques 1–10 estén 🟢:
 
-1. Escribe `gdd/historia_macro.md` con la plantilla que ya tiene (respeta sus encabezados exactos: los subagentes de arte leen `§9` literalmente).
-2. Registra en `§12 Decisiones cerradas` cada decisión con fecha, y en `Abiertas` lo que siga pendiente.
+1. Escribe `gdd/historia_macro.md` con la plantilla que ya tiene (respeta sus encabezados exactos: los subagentes de arte leen `la Guía de arte` literalmente).
+2. Registra en sección 12 Decisiones cerradas` cada decisión con fecha, y en `Abiertas` lo que siga pendiente.
 3. Marca en la versión vigente de `gdd/ideas/` que ya está promovida.
 4. Propón pasar a **Nivel 1** (`gdd/lista_capitulos.md`) — eso ya es trabajo del `agente-orquestador`.
 

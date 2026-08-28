@@ -39,7 +39,7 @@ entrecortados y malos**: el sistema de ayuda mejora conforme avanza el juego.
 | Morrison | Provocación, distracción, entrar donde no se puede | Grandilocuente e insoportable; recita |
 | Brian Jones | Sabotaje, lo que nadie mira | Frases a medio terminar — **porque está borroso**, y se completan a medida que se lo recuerda |
 
-⚠️ **Ver `npc_kurt.md` §9:** son personas reales. La decisión sobre nombres y caras reales afecta
+⚠️ **Ver `npc_kurt.md` la Guía de arte:** son personas reales. La decisión sobre nombres y caras reales afecta
 a los cinco y hay que tomarla antes de producir su arte.
 
 - **Assets** — Cuatro NPCs fijos sentados, sin walk cycle. Cada uno con **estados de nitidez**

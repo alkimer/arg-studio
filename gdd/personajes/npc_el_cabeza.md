@@ -50,7 +50,7 @@
 ## 6. Función en el juego
 
 - **Qué bloquea** 📗 *(R7)* — El acceso a **La Sede**. Y si La Sede es donde se graba LA CANCIÓN (🟡 en `gdd/locaciones.md`), es el que da permiso: eso le da función en el **tercer acto**, no solo de informante.
-- **Qué entrega** 📗 *(R7)* — La información de que **Axel murió** y **dónde está la lápida**. Es el que manda a Tocho al cementerio, o sea el que dispara la pista del epitafio (`npc_kelin_duma.md` §10 A).
+- **Qué entrega** 📗 *(R7)* — La información de que **Axel murió** y **dónde está la lápida**. Es el que manda a Tocho al cementerio, o sea el que dispara la pista del epitafio (`npc_kelin_duma.md` el Sistema de interacción A).
   - 🟡 Y genealogía del pueblo a demanda: quién vive dónde, de quién es cada casa. Sistema de información con cara.
 - **Habilidad que aporta** 🟡 — No es músico. Lo que aporta es **la llave del lugar** y saber dónde está todo.
 - **Qué le devuelve la memoria** 🟡 — No es amnésico de la música en el sentido dramático: es amnésico como todo el mundo. **Su momento es el tablado.** Si en el tercer acto suena música de verdad en su salón, El Cabeza entiende para qué era esa madera — y ese es su único beat emocional, que conviene guardar entero para el final.

@@ -29,7 +29,7 @@ Origen del skill: `https://awesomeskill.ai/skill/claude-vibes-midjourney-prompti
 - **En alcance:** <ids concretos: esc_*, npc_*, pz_*, item_*>
 - **Fuera de alcance:** todo lo demás del juego.
 - **Ya descartado, NO lo propongas:** <lista, con el motivo de cada uno>
-- **Constitución que siempre aplica:** historia_macro §9 (arte), §10 (verbos) y las leyes de
+- **Constitución que siempre aplica:** la Guía de arte y el Sistema de interacción de `historia_macro.md` y las leyes de
   diseño — cero cronómetro, cero muertes, cero dead ends.
 ```
 
@@ -51,7 +51,7 @@ Origen del skill: `https://awesomeskill.ai/skill/claude-vibes-midjourney-prompti
 > puzzles, items y NPCs toca cada escenario. Los dos se generan con `scripts/validar.py`.
 
 
-1. `gdd/historia_macro.md` **§9 Guía de arte** — es el contrato de estilo. Si no existe o está vaga, pide al usuario cerrarla antes de producir (o propón tú una y pide aprobación).
+1. `gdd/historia_macro.md` **La Guía de arte Guía de arte** — es el contrato de estilo. Si no existe o está vaga, pide al usuario cerrarla antes de producir (o propón tú una y pide aprobación).
 2. **`gdd/locaciones.md`** — catálogo de locaciones reales de Bahía Blanca y su zona de influencia. **Si el `esc_*` que te piden está en ese catálogo, es un lugar que existe:** mira `docs/referencias/locaciones/<id>/` y usa las fotos como `--sref` o como descripción de la arquitectura real (fachada, material, escala, entorno). Si la carpeta está vacía, **dilo en vez de inventar el lugar**.
 3. El JSON del puzzle aprobado: `output/capitulo_XX/puzzles/<puzzle_id>.json` → campos `escenarios_requeridos`, `hotspots_requeridos`.
 4. Los escenarios ya producidos en `output/escenarios/` — la coherencia manda sobre la originalidad.
@@ -148,7 +148,7 @@ reemplaza, hay que poder ver el anterior **y por qué se cayó**, o se repiten l
 
 ### v2 · 2026-08-15 — 🟡 superada
 **Por qué se reemplazó:** el estilo visual V1 se aprobó después y este prompt pedía
-`soft outlines`, que §9 prohíbe.
+`soft outlines`, que la Guía de arte prohíbe.
 **Imágenes que salieron de esta versión:** `esc_x/Alkimer_Basement_morgue....png` — **no sirven**.
 
 <prompt viejo, completo>
@@ -193,7 +193,7 @@ Crea `output/escenarios/<escenario_id>/` con:
 |---|---|---|
 
 ## Versiones anteriores
-*(vacío en la v1. Ver §Versionado de prompts: nunca se sobrescribe, se agrega.)*
+*(vacío en la v1. Ver sección Versionado de prompts: nunca se sobrescribe, se agrega.)*
 
 ## Notas de producción
 - Recorte/limpieza necesaria, capas a separar (primer plano oclusor), zona de NavMesh.
@@ -211,7 +211,7 @@ Crea `output/escenarios/<escenario_id>/` con:
   "prompt": "<prompt completo tal y como se pega en Midjourney>",
   "parametros": { "ar": "16:9", "sref": "5000", "sw": 150, "stylize": 250, "no": "people, characters, text, watermark, ui", "version": "7" },
   "seed": null,
-  "guia_arte": "gdd/historia_macro.md §9",
+  "guia_arte": "gdd/historia_macro.md la Guía de arte",
   "agente": "agente-escenarios",
   "notas_produccion": "Separar marco de ventana como capa de primer plano."
 }
@@ -235,7 +235,7 @@ El script escribe las claves `prompt`, `parameters` (formato compatible con viso
 ## Reglas duras
 
 - **Un prompt, un propósito.** No mezcles dos escenarios en un prompt.
-- **Nunca cambies el estilo canónico** por iniciativa propia; si crees que la biblia visual falla, dilo y pide cambiarla en `gdd/historia_macro.md §9`.
+- **Nunca cambies el estilo canónico** por iniciativa propia; si crees que la biblia visual falla, dilo y pide cambiarla en `gdd/historia_macro.md` → Guía de arte.
 - **Todo prompt entregado queda escrito en disco.** Un prompt que sólo existe en el chat está perdido.
 - **Usa los ids del GDD/puzzle tal cual.** No renombres escenarios.
 - **Sólo escribes en `output/escenarios/`.**

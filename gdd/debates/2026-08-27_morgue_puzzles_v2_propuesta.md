@@ -235,7 +235,7 @@ donde se enseña que escuchar sirve, y eso sí se usa después.
 ### 🔥 Bloqueante nuevo que salió del debate
 
 El crítico no pudo evaluar la mitad de sus hallazgos porque **el cursor contextual no tiene
-especificación**. §10 dice "cursor contextual" y una consecuencia, y con eso no se puede diseñar:
+especificación**. El Sistema de interacción dice "cursor contextual" y una consecuencia, y con eso no se puede diseñar:
 
 - ¿El cursor **nombra** la acción o solo cambia de forma?
 - ¿Hay tecla para **resaltar hotspots**? Sin barra de verbos, un hotspot sin cursor propio es invisible.

@@ -29,7 +29,7 @@ Origen del skill: `https://awesomeskill.ai/skill/claude-vibes-midjourney-prompti
 - **En alcance:** <ids concretos: esc_*, npc_*, pz_*, item_*>
 - **Fuera de alcance:** todo lo demás del juego.
 - **Ya descartado, NO lo propongas:** <lista, con el motivo de cada uno>
-- **Constitución que siempre aplica:** historia_macro §9 (arte), §10 (verbos) y las leyes de
+- **Constitución que siempre aplica:** la Guía de arte y el Sistema de interacción de `historia_macro.md` y las leyes de
   diseño — cero cronómetro, cero muertes, cero dead ends.
 ```
 
@@ -51,14 +51,14 @@ Origen del skill: `https://awesomeskill.ai/skill/claude-vibes-midjourney-prompti
 > puzzles, items y NPCs toca cada escenario. Los dos se generan con `scripts/validar.py`.
 
 
-1. `gdd/historia_macro.md` — §4/§5/§6 (protagonista, antagonista, reparto) y **§9 Guía de arte**.
+1. `gdd/historia_macro.md` — sección 4/sección 5/sección 6 (protagonista, antagonista, reparto) y **La Guía de arte Guía de arte**.
 2. **`gdd/personajes/<id>.md`** — la ficha del personaje, si existe. Es la fuente más detallada y
    manda sobre el resumen de la macro. Lee en particular:
-   - **§5 Expresión visual** — rasgo distintivo, postura de reposo (*idle*) y tics.
-   - **§7 Estados y assets** — cuántos estados tiene, si necesita walk cycle u basta NPC fijo, si
+   - **sección 5 Expresión visual** — rasgo distintivo, postura de reposo (*idle*) y tics.
+   - **sección 7 Estados y assets** — cuántos estados tiene, si necesita walk cycle u basta NPC fijo, si
      lleva hoja de expresiones, y el `--cref` canónico.
-   - **§8 Anti-referencias** — qué **no** es. Respétalas: existen para que el personaje no derive.
-   - **§9 Sensibilidad** — si la ficha marca un riesgo (p. ej. un personaje basado en una persona
+   - **sección 8 Anti-referencias** — qué **no** es. Respétalas: existen para que el personaje no derive.
+   - **La Guía de arte Sensibilidad** — si la ficha marca un riesgo (p. ej. un personaje basado en una persona
      real), **no produzcas arte de ese personaje hasta que la decisión esté cerrada**. Avisa.
 3. Los datos marcados **🟡 en la ficha son propuestas sin aprobar**: no los conviertas en arte
    definitivo sin confirmación del usuario. Los 📗 son canon.
@@ -137,7 +137,7 @@ reemplaza, hay que poder ver el anterior **y por qué se cayó**, o se repiten l
 
 ### v2 · 2026-08-15 — 🟡 superada
 **Por qué se reemplazó:** el estilo visual V1 se aprobó después y este prompt pedía
-`soft outlines`, que §9 prohíbe.
+`soft outlines`, que la Guía de arte prohíbe.
 **Imágenes que salieron de esta versión:** `esc_x/Alkimer_Basement_morgue....png` — **no sirven**.
 
 <prompt viejo, completo>
@@ -184,7 +184,7 @@ Cada carpeta con:
                   "no": "background scene, text, watermark, hands, people, cast shadow", "version": "7" },
   "seed": null,
   "imagen_madre": null,
-  "guia_arte": "gdd/historia_macro.md §9",
+  "guia_arte": "gdd/historia_macro.md la Guía de arte",
   "agente": "agente-personajes",
   "notas_produccion": "Recortar con canal alfa. Icono objetivo 128x128. Sin sombra proyectada."
 }

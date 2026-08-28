@@ -1,164 +1,372 @@
 # `esc_morgue_penna` — Morgue del Hospital Penna
 
-> Primera escena jugable del MODO DEMO. Es el puzzle tutorial y **la habitación más densa del
-> juego**: sostiene 5 puzzles.
->
-> ⚠️ **Estilo provisional.** `gdd/historia_macro.md §9 Guía de arte` está **vacía**, así que los
-> tokens de estilo de abajo son **propuesta mía**, no contrato. Cuando §9 se cierre hay que
-> regenerar este prompt con el `--sref` canónico. Lo que **sí** es definitivo es el contenido: los
-> elementos imprescindibles y la composición.
-
-## Elementos imprescindibles — verificación obligatoria
-
-> ⚠️ **Lista REESCRITA el 2026-08-27 (R21).** La anterior se derivaba de `demo_puzzles.md` §2, que
-> quedó descartado: **cinco de sus diez elementos servían a puzzles que ya no existen** (el tablero
-> eléctrico, la ventana a la oficina del camillero, la pared de gavetas refrigeradas, el estante de
-> efectos con zapatos, la etiqueta de la segunda camilla), **y los tres más importantes del diseño
-> aprobado no estaban** (los cajones de pertenencias, los papeles de las camillas, la placa del piso).
->
-> **La imagen que hay en `esc_morgue_penna/` se generó contra la lista vieja y no sirve.**
->
-> Fuente única de esta lista: `gdd/walkthroughs/morgue_v4.md`. **Si falta uno, el escenario no sirve.**
-
-| # | Elemento | Lo exige | Dónde en el cuadro | Origen | ¿Está? |
-|---|----------|----------|--------------------|--------|--------|
-| 1 | **Pared de ~10 cajones de pertenencias, con números legibles** | `pz_la_ropa` — **el bloqueante de apertura** | pared del fondo | MJ + **pintura** *(los números)* | ⏳ |
-| 2 | **Camilla de Cristian** con **ruedas y chasis visibles**, sábana revuelta, **papel pegado al costado** | apertura · `pz_hacerse_cargo` — se le `Tirar` el freno y se `Empujar` | centro, plano medio | MJ + **pintura** *(el papel)* | ⏳ |
-| 3 | **Camilla de Juan Pérez**, cuerpo tapado, pies asomando con etiqueta, **con su papel pegado** | `pz_hacerse_cargo` | centro-derecha, junto a la 1 | MJ + **pintura** | ⏳ |
-| 4 | **Escritorio con portapapeles** (planilla de salida de óbitos) | `pz_leer_la_planilla` | primer plano derecha | MJ + **pintura** *(el texto)* | ⏳ |
-| 5 | **Reloj de pared** legible, parado en las 8:00 | `pz_leer_la_planilla` | encima del escritorio | **pintura** | ⏳ |
-| 6 | **Puerta de servicio** por donde salen las camillas | `pz_la_placa` — salida a `esc_playon_penna` | derecha del fondo | MJ | ⏳ |
-| 7 | **Desnivel / marca cuadrada en el piso** delante de la puerta de servicio | `pz_la_placa` — **la placa de peso** | piso, delante del 6 | MJ + **pintura** *(el borde)* | ⏳ |
-| 8 | **Puerta al pasillo del hospital** | tránsito | izquierda | MJ | ⏳ |
-
-**Ocho, no diez.** Y dos de los que se fueron eran los más difíciles de colocar.
-
-### 🔴 Los dos muebles que NO pueden parecerse
-
-**Los cajones de pertenencias (1) y las gavetas de cadáveres son cosas distintas y el jugador tiene que
-verlo de un vistazo.** Si la pared de cajones numerados se lee como una pared de gavetas de morgue,
-**en el primer puzzle del juego el jugador va a creer que está abriendo un cadáver.**
-
-| | Cómo se lee |
+| | |
 |---|---|
-| **Cajones de pertenencias** ✅ obligatorio | **Chicos**, tipo casilleros o consigna de guardarropa. Caben una bolsa de ropa, no un cuerpo. Con número. Muchos y apretados |
-| **Gavetas de cadáveres** 🟡 opcional | **Grandes**, del largo de una persona. Pocas y espaciadas |
+| **Estado** | 📗 **aprobado** (R9) · locación real |
+| **Puzzles** | `pz_la_ropa` · `pz_leer_la_planilla` · `pz_hacerse_cargo` |
+| **Personajes** | `npc_tocho` · `npc_juan_perez` |
+| **Conecta con** | `esc_playon_penna` (puerta de servicio) |
+| **Diseño** | `gdd/walkthroughs/morgue_v4.md` |
 
-**Recomendación: que las gavetas no entren en el cuadro.** No las pide ningún puzzle, y el riesgo de
-confusión es mayor que lo que aportan de ambiente — la habitación ya se lee como morgue por las dos
-camillas y el azulejo. Si entran, **ninguna entreabierta**, y en la pared opuesta a los cajones.
+> **Primera habitación del juego.** Tiene que enseñar a jugar sin un cartel de tutorial.
 
-### El freno, y por qué importa el dibujo de la camilla
+## Cómo se produce este escenario — tres capas, y son también el orden
 
-`Tirar` el freno es un paso del puzzle. Un pedal de freno en un plano general es de tres píxeles, así
-que **no hace falta que se vea el pedal: hace falta que la camilla se lea como una camilla con ruedas**
-—chasis metálico, patas, ruedas giratorias— y no como una mesa con una sábana encima. Si se lee como
-mesa, el jugador no va a pensar en frenos ni en empujar.
+| Capa | Qué | Técnica | Se puede prescindir |
+|------|-----|---------|---------------------|
+| **1 · Fondo base** | arquitectura fija: paredes, piso, techo, luz, los lockers, las puertas, profundidad | MJ, plano general `--ar 16:9` | ❌ no |
+| **2 · Assets obligatorios** | lo que los puzzles necesitan como objeto suelto o con estados | MJ aislado con `--sref` del fondo, + pase de pintura | ❌ no |
+| **3 · Decorativos** | detalle que mejora la escena | MJ aislado, o pintura | ✅ **sí** |
 
-### Lo que NO va, y hay que vigilar que Midjourney no lo meta solo
+🔴 **La capa 2 NO se genera antes de la 1.** El prompt de cada asset lleva `--sref <url del fondo
+aprobado>`: es lo único que hace que un prop dibujado aparte pertenezca a esta habitación y no a otra.
+**Sin el fondo aprobado primero, los assets salen de otro juego.**
 
-| Se fue | Por qué |
-|--------|---------|
-| **Tablero eléctrico** | `pz_el_silencio` descartado. Un tablero en cuadro **invita al jugador a un puzzle que no existe** |
-| **Ventana a la oficina del camillero** | El camillero **no está** y su ausencia es el mecanismo del escenario. Una ventana con luz cálida sugiere que hay alguien ahí |
-| **Pared de gavetas refrigeradas** | `pz_ponerse_frio` y el golpeo descartados. 🟡 **Puede quedar como fondo mudo** —es una morgue— pero **ninguna entreabierta**, porque eso es una invitación |
-| **Estante de efectos con zapatos** | `pz_los_zapatos` descartado: va vestido |
+---
 
-⚠️ **La regla que esto deja:** en una habitación tutorial, **un objeto llamativo que no hace nada es
-peor que un objeto que falta.** El jugador todavía no sabe qué es interactivo en este juego, así que
-cada prop grande que no responde le enseña a desconfiar del cuadro.
+# 1 · FONDO BASE
 
-### Lo que va a pase de pintura, sí o sí
+## Prompt vigente — v3 · 2026-08-28
 
-**Los números de los cajones, los dos papeles de camilla, la planilla y el reloj.** Midjourney no
-escribe un número legible ni una planilla creíble. **Y los cuatro son los que sostienen los puzzles**,
-así que el plano general de MJ sirve para el cuarto —arquitectura, luz, azulejo, atmósfera— y toda la
-utilería que se lee se pinta encima.
+### 1.a · Exploración — empezá por acá
 
-Si la habitación queda ilegible, **lo primero que se saca del cuadro es la puerta al pasillo (8)**: es
-el único elemento sin función de puzzle.
-
-## Prompt vigente — v2 · 2026-08-27
-
-Sigue `historia_macro.md` §9 al pie: contorno de tinta grueso e irregular, color plano con sombreado en
-dos tonos, arquitectura elástica sin ángulos rectos, fluorescente frío desde arriba, tercio inferior
-libre, tres planos.
+Resolver **el cuarto** antes de pelear con la utilería. MJ es bueno en arquitectura, azulejo, luz y
+atmósfera; es malo colocando props.
 
 ```
 Basement morgue of an old Argentine public hospital, hand-painted 2D adventure game
 background, wide establishing shot, eye level raised 15 degrees, thick irregular dark
-ink outlines, flat colour with two-tone shading, dry brush texture, leaning verticals
-and sagging curves, almost no true right angles,
-two wheeled steel gurneys in the middle plane with visible frames and castors, one
-with a rumpled sheet, the other with a sheet-covered shape and bare feet, back wall
-of many small numbered metal personal-effects lockers, metal desk with a clipboard in
-the right foreground, plain round wall clock above the desk, wide service door at the
-far right with a square recessed metal plate set into the floor in front of it, cracked
-pale green wall tiles, worn linoleum, cold overhead fluorescent light, charcoal ink,
-petrol blue, dull hospital green and dirty bone palette, empty walkable floor across
-the lower third, three depth planes, dark occluding foreground frame
---ar 16:9 --stylize 180 --chaos 8 --no text, lettering, signage, watermark, signature, ui, faces, crowd, gore, blood
+ink outlines, flat colour, two-tone shading, dry brush texture, exaggerated forced
+perspective, wide angle lens distortion, walls leaning inward, no straight lines, cracked
+pale green tiles, worn linoleum, cold overhead fluorescent light, charcoal ink and
+petrol blue and dirty bone palette, empty floor across the lower third
+--ar 16:9 --stylize 180 --chaos 8 --no text, watermark, ui, faces, crowd, gore, blood, melted, drooping, soft gradients, photographic perspective
 ```
 
-**`--no` explicado**, porque cada palabra está por un motivo:
+📌 **De este lote sale la semilla de estilo de todo el juego.** La Guía de arte la tiene como *"pendiente
+de elegir tras la primera exploración de la morgue"*, y esta es esa exploración. Cuando haya un render
+que la cumpla, **guardá su `--seed` y su `--sref` en la Guía de arte** y usalos en los otros nueve
+escenarios y en todos los assets. Es la decisión más barata ahora y la más cara tarde.
+
+### 1.b · Fondo base completo
+
+```
+Basement morgue of an old Argentine public hospital, hand-painted 2D adventure game
+background, wide establishing shot, eye level raised 15 degrees, thick irregular dark
+ink outlines, flat colour with two-tone shading, dry brush texture, exaggerated forced
+perspective, wide angle lens distortion, no straight lines anywhere, walls leaning
+inward, skewed doorways, aggressively tapering furniture, massive foreground shrinking
+rapidly to a small background, bold graphic silhouettes, hard edged triangular shadows,
+solid heavy volumes, back wall covered by a grid of small closed metal personal-effects
+lockers, a plain metal desk against the right wall, a wide heavy service door at the far
+right, a plain swinging door on the left, a square
+recessed metal plate set into the floor in front of the service door, cracked pale
+green wall tiles, worn linoleum, cold overhead fluorescent tubes, charcoal ink, petrol
+blue, dull hospital green and dirty bone palette, empty walkable floor across the lower
+third, three depth planes, dark occluding foreground frame
+--ar 16:9 --stylize 180 --chaos 8 --no text, lettering, signage, watermark, signature, ui, faces, crowd, gore, blood, gurney, trolley, bed, melted, drooping, soft gradients, photographic perspective
+```
+
+### 1.c · A/B de paleta — la desaturada contra la saturada
+
+**La Guía de arte tiene una decisión abierta:** la paleta base es deliberadamente apagada, y el aporte del autor en
+R22 pide *"toxic greens, deep purples, fiery oranges"*. Se decide mirando, no discutiendo.
+
+🔬 **Cómo hacer que la comparación sirva de algo — aislá la variable:**
+
+1. Generá **1.b** (desaturada) y anotá el `--seed` del render que más te guste.
+2. Volvé a correr **con ese mismo `--seed`**, cambiando **únicamente las palabras de paleta**.
+3. Todo lo demás idéntico: misma arquitectura, misma luz, misma composición.
+
+**Sin el mismo seed no estás comparando paletas: estás comparando dos imágenes distintas.**
+
+```
+Basement morgue of an old Argentine public hospital, hand-painted 2D adventure game
+background, wide establishing shot, eye level raised 15 degrees, thick irregular dark
+ink outlines, flat colour with two-tone shading, dry brush texture, exaggerated forced
+perspective, wide angle lens distortion, no straight lines anywhere, walls leaning
+inward, skewed doorways, aggressively tapering furniture, massive foreground shrinking
+rapidly to a small background, bold graphic silhouettes, hard edged triangular shadows,
+solid heavy volumes, back wall covered by a grid of small closed metal personal-effects
+lockers, a plain metal desk against the right wall, a wide heavy service door at the far
+right, a plain swinging door on the left, a square recessed metal plate set into the
+floor in front of the service door, cracked toxic acid green wall tiles, deep violet
+shadows, one hot orange light source, saturated vibrant bold primary colours, high
+contrast stylised gradients, empty walkable floor across the lower third, three depth
+planes, dark occluding foreground frame
+--ar 16:9 --stylize 180 --chaos 8 --seed <EL MISMO DE 1.b> --no text, lettering, signage, watermark, signature, ui, faces, crowd, gore, blood, gurney, trolley, bed, melted, drooping, soft gradients, photographic perspective
+```
+
+### Qué pregunta contesta el A/B, y no es "cuál es más linda"
+
+**La saturada va a ser más linda. Eso no es la pregunta.** Las tres que importan:
+
+| Pregunta | Por qué decide |
+|----------|----------------|
+| **¿La saturada sigue leyéndose como institución muerta?** | Si la morgue queda *divertida*, se rompe el arco: no hay a dónde subir cuando vuelva la música |
+| **¿La desaturada aguanta un trailer?** | Es el primer plano del demo y el demo es para pedir plata. Si se ve barro, el arco no importa |
+| **¿Se distinguen a simple vista de un escenario de música humana?** | Compará las dos contra lo que imaginás para el BAR 27. **Si la morgue saturada se parece al BAR 27, la morgue va desaturada** |
+
+🟡 **Mi apuesta, para que quede escrita y se pueda verificar contra el render:** la saturada va a ganar
+en atractivo y a perder en significado, y **la respuesta buena va a ser intermedia** — la arquitectura y
+la luz de la saturada con la paleta apagada de la Guía de arte. Es decir: **subir el contraste y la dureza de la luz
+sin subir la saturación del color.** Pero es una apuesta; el render manda.
+
+
+### Por qué el fondo NO lleva las camillas
+
+`--no gurney, trolley, bed` es deliberado y es la decisión técnica más importante del archivo.
+
+**La camilla de Cristian se `Empujar` hasta la placa.** Un objeto que se mueve **no puede estar pintado
+en el fondo**: tiene que ser un sprite aparte en Adventure Creator. Si MJ las mete en el fondo, hay que
+recortarlas a mano o descartar el render.
+
+Van en la **capa 2**.
+
+### `--no` explicado, palabra por palabra
 
 | Exclusión | Por qué |
 |-----------|---------|
-| `text, lettering, signage` | **Todo el texto va a pase de pintura.** Los números de los cajones, la planilla y los papeles sostienen los puzzles: no pueden ser garabatos de MJ |
-| `gore, blood` | Es una morgue de comedia. La sangre cambia el género del juego |
-| `faces, crowd` | Es una **placa de fondo**: los personajes son sprites aparte. **`faces` y no `people`**, para no arriesgar el cuerpo tapado ni los pies que asoman |
-| `watermark, signature, ui` | MJ agrega firmas y elementos de interfaz por su cuenta |
+| `text, lettering, signage` | **Todo el texto va a pase de pintura.** Los números de los lockers, la planilla y los papeles sostienen los puzzles: no pueden ser garabatos |
+| `gurney, trolley, bed` | Las camillas **se mueven**: son capa 2, no fondo |
+| `faces, crowd` | Es una placa de fondo; los personajes son sprites. **`faces` y no `people`**, para no arriesgar el cuerpo tapado |
+| `watermark, signature, ui` | MJ los agrega por su cuenta |
+| `gore, blood` | Es una morgue de comedia. La sangre le cambia el género al juego |
 
-⚠️ **Lo que hay que vigilar que Midjourney meta solo:** un **tablero eléctrico** y una **ventana
-interior con luz cálida**. Los dos estaban en el diseño viejo y son props que MJ agrega por su cuenta a
-un sótano de hospital. **Si aparecen, se descarta el render o se pintan afuera** — invitan a un puzzle
-que no existe y sugieren que hay alguien en la habitación de al lado.
+### 🔴 Los dos props que MJ va a meter solo y hay que sacar
 
-### v2 · prompt corto — para explorar primero
+**Un tablero eléctrico y una ventana interior con luz cálida.** Los dos estaban en el diseño viejo y son
+props que Midjourney agrega por su cuenta a un sótano de hospital.
 
-Antes de pelear con ocho props, resolver **el cuarto**. MJ es bueno en arquitectura, luz, azulejo y
-atmósfera, y malo en colocar utilería.
+**Si aparecen, se descarta el render.** No es cosmético:
+
+- Un **tablero** invita al jugador a un puzzle que no existe — y `pz_el_silencio` está descartado.
+- Una **ventana con luz cálida** sugiere que hay alguien en la habitación de al lado, y **la ausencia del
+  camillero es el mecanismo del escenario.**
+
+⚠️ **La regla general:** en una habitación tutorial, **un objeto llamativo que no hace nada es peor que
+un objeto que falta.** El jugador todavía no sabe qué es interactivo en este juego, y cada prop grande
+que no responde le enseña a desconfiar del cuadro.
+
+### 🔴 Los lockers y las gavetas de cadáveres NO pueden parecerse
+
+| | Cómo se lee |
+|---|---|
+| **Lockers de pertenencias** ✅ van en el fondo | **Chicos**, tipo consigna de guardarropa. Caben una bolsa de ropa, **no un cuerpo**. Muchos y apretados, en grilla |
+| **Gavetas de cadáveres** ✅ prescindible, capa 3 | **Grandes**, del largo de una persona. Pocas y espaciadas |
+
+**Si la pared de lockers se lee como gavetas de morgue, en el primer puzzle del juego el jugador va a
+creer que está abriendo un cadáver.** Por eso el fondo dice *"grid of small closed metal
+personal-effects lockers"* y no menciona gavetas.
+
+### Lo que MJ va a errar, y cómo se arregla
+
+| Va a errar | Arreglo |
+|-----------|---------|
+| **El tercio inferior no va a quedar libre** — siempre mete algo | Recortar y repintar el piso. Es el requisito de NavMesh, no es negociable |
+| **La perspectiva de los lockers** | Es lo único que hay que rehacer si sale mal: es el primer puzzle |
+| **La placa del piso se va a fundir con el linóleo** | Pase de pintura para el borde, o plano de detalle (ver 2.g) |
+| **El azulejo va a quedar demasiado prolijo** | Subir `--chaos` a 12-15 en las variantes, no bajar el `--stylize` |
+
+---
+
+# 2 · ASSETS OBLIGATORIOS
+
+**Sin uno de estos, un puzzle no funciona.** Cada uno lleva `--sref <fondo aprobado>` para heredar el
+estilo, y **la misma dirección de luz que el fondo: fluorescente desde arriba.**
+
+**Regla de recorte:** fondo plano gris medio y **la sombra se excluye con `--no shadow`**, no
+escribiendo "no shadow" en el prompt — Midjourney ignora las negaciones en prosa.
+
+| # | Asset | Verbo · puzzle | Estados que necesita | Origen |
+|---|-------|----------------|----------------------|--------|
+| a | **Camilla con ruedas** | `Tirar` freno · `Empujar` · `Usar` | vacía · con sábana revuelta · con cuerpo tapado · **con Cristian tapado** | MJ aislado |
+| b | **Sábana** | `Usar` | revuelta sobre la camilla · cubriendo un cuerpo entero | MJ aislado |
+| c | **Cuerpo de Juan Pérez tapado**, pies asomando | `Coger` su papel | uno solo | MJ aislado |
+| d | **Papel de camilla** ×2 | `Coger` · `Usar` | *GUTIÉRREZ* · *PÉREZ* · pegado · en mano | **pintura** |
+| e | **Planilla / portapapeles** | `Mirar` | uno, legible | MJ + **pintura** |
+| f | **Reloj de pared** | `Mirar` | parado en 8:00 | **pintura** |
+| g | **Números de los lockers** | `Abrir` el 14 | grilla completa | **pintura** |
+| h | **Etiqueta de óbito del dedo** | `Mirar` — primer objeto del juego | en el dedo · en inventario | MJ + **pintura** |
+
+### 🔴 Sangrado atmosférico — el paso que hace que las capas pertenezcan
+
+**Los assets se generan aislados sobre gris plano, así que salen con sombras neutras** — grises o
+negras. Al componerlos sobre el fondo **se ven pegoteados**, y no por el recorte: por el color de la
+sombra.
+
+La Guía de arte (R22) lo resuelve con una regla de pintura: **el color del ambiente tiñe las sombras de los objetos.**
+
+| Mal | Bien |
+|-----|------|
+| El lado oscuro de la camilla es **gris o negro** | El lado oscuro va hacia el **tono dominante de la habitación** |
+
+**Paso obligatorio antes de dar un asset por hecho:** recolorear su lado en sombra hacia el color
+dominante del fondo. **Nunca a negro ni a marrón.**
+
+📌 Y por eso el prompt de cada asset dice `--sref <fondo aprobado>` **y además** nombra la dirección de
+luz del fondo: son las dos mitades del mismo problema. El `--sref` da el estilo; el sangrado da la
+pertenencia.
+
+### 2.a · Camilla — el asset más importante
 
 ```
-Basement morgue of an old Argentine public hospital, hand-painted 2D adventure game
-background, wide establishing shot, eye level raised 15 degrees, thick irregular dark
-ink outlines, flat colour, two-tone shading, leaning walls, cracked pale green tiles,
-worn linoleum, cold overhead fluorescent light, charcoal ink and petrol blue and dirty
-bone palette, empty floor across the lower third
---ar 16:9 --stylize 180 --chaos 8 --no text, watermark, ui, faces, crowd, gore, blood
+single old steel hospital gurney on castors, three quarter side view, hand-painted 2D
+game asset, thick irregular dark ink outline, flat colour with two-tone shading, dull
+hospital green and charcoal ink palette, lit from directly above by cold fluorescent
+light, visible frame legs and lower tray shelf, plain flat mid grey background
+--ar 4:3 --style raw --stylize 180 --sref <URL DEL FONDO APROBADO>
+--no shadow, background scenery, room, floor, tiles, text, watermark, people
 ```
 
-📌 **De este lote sale la semilla de estilo canónica de todo el juego.** §9 la tiene como *"pendiente de
-elegir tras la primera exploración de la morgue"*, y esta es esa exploración: **cuando haya un render
-que sirva, se guarda su `--seed` y su `--sref` y se usa en los otros nueve escenarios.** Es la decisión
-más barata de tomar ahora y la más cara de tomar tarde.
+🔴 **Tiene que leerse como camilla con ruedas, no como mesa con una sábana.** `Tirar` el freno y
+`Empujar` son dos pasos del puzzle: si el jugador la lee como mesa, no se le ocurre ninguno de los dos.
+**El chasis, las patas y las ruedas giratorias tienen que estar a la vista** — y por eso el prompt pide
+`visible frame legs and lower tray shelf`. La bandeja de abajo también sirve: es donde van los papeles.
 
-## Estrategia de armado — por qué el plano general no alcanza
+### 2.b · Sábana
 
-**Ocho props obligatorios en un plano general no los va a colocar ningún modelo.** El plan:
+```
+single crumpled white hospital sheet draped over nothing, hand-painted 2D game asset,
+thick irregular dark ink outline, flat colour with two-tone shading, dirty bone white
+with petrol blue shadows, lit from directly above, plain flat mid grey background
+--ar 1:1 --style raw --stylize 180 --sref <URL DEL FONDO APROBADO>
+--no shadow, background scenery, bed, room, text, watermark
+```
 
-| Capa | Qué | Cómo |
-|------|-----|------|
-| 1 · **el cuarto** | arquitectura, azulejo, linóleo, luz, atmósfera | MJ, prompt corto |
-| 2 · **el mobiliario grande** | camillas, cajones, escritorio, puerta de servicio | MJ, prompt base · y lo que salga mal, se compone |
-| 3 · **la utilería que se lee** | los números, los dos papeles, la planilla, el reloj, el borde de la placa | **pintura encima, sí o sí** |
+### 2.c · Cuerpo tapado
 
-**Los cuatro de la capa 3 son los que sostienen los puzzles.** Ninguno puede depender de que MJ escriba.
+```
+a human figure lying under a white sheet on a flat surface, bare feet sticking out at
+the near end, hand-painted 2D game asset, thick irregular dark ink outline, flat colour
+with two-tone shading, dirty bone white and petrol blue, lit from directly above,
+plain flat mid grey background --ar 4:3 --style raw --stylize 180
+--sref <URL DEL FONDO APROBADO> --no shadow, gore, blood, face, room, text, watermark
+```
 
-## Planos de detalle
+📌 **La etiqueta del dedo va pintada encima**, no generada: lleva un nombre que se tiene que leer.
 
-| Plano | Prompt | Cuándo hace falta |
-|-------|--------|-------------------|
-| **Escritorio** | `close up of a metal desk with a clipboard and a round wall clock above it, hand-painted 2D game art, thick dark ink outlines, flat colour, cold fluorescent light --ar 4:3 --stylize 180 --no text` | Si la planilla y el reloj no se leen en el general |
-| **Pared de cajones** | `close up of a wall of many small numbered metal personal effects lockers in a hospital basement, one open and empty, hand-painted 2D game art, thick dark ink outlines, flat colour --ar 4:3 --stylize 180 --no text` | **Casi seguro que hace falta:** el número 14 es el primer puzzle del juego |
-| **Placa del piso** | `close up of a square recessed metal plate set into a worn linoleum floor in front of a heavy service door, hand-painted 2D game art, thick dark ink outlines, flat colour --ar 4:3 --stylize 180 --no text` | Si el desnivel no se distingue del piso en el general |
+### 2.d · Los dos papeles — 100% pintura, sin Midjourney
 
-## Variantes
+**No hay prompt.** Los dos papeles llevan **nombres que el jugador tiene que leer** —*GUTIÉRREZ,
+CRISTIAN* y *PÉREZ, JUAN*— y de eso depende el puzzle final entero. Midjourney no escribe texto
+confiable: se dibujan a mano o se componen con tipografía.
 
-| Variante | Cambio en el prompt | Para qué |
-|----------|--------------------|----------|
-| **Camilla en la placa** | `...one gurney standing on the metal floor plate in front of the service door...` | El estado final del escenario, para el nodo 4 |
-| **Sin gavetas de cadáveres** | *(por defecto: no mencionarlas)* | **Recomendado.** Ver la advertencia de los dos muebles |
+**Y tienen que ser idénticos entre sí salvo el nombre.** Si se distinguen por otra cosa —color, tamaño,
+suciedad— el jugador cree que la diferencia importa.
+
+### 2.e · Planilla
+
+```
+close up of a metal clipboard with a printed form on it lying on a metal desk,
+hand-painted 2D game art, thick irregular dark ink outline, flat colour with two-tone
+shading, lit from directly above, plain flat mid grey background --ar 4:3 --style raw
+--stylize 180 --sref <URL DEL FONDO APROBADO> --no shadow, text, lettering, watermark, room
+```
+
+📌 `--no text` **a propósito**: se quiere el objeto vacío. Las líneas *"8:10 — Juan Pérez — Felipe
+Solá"* se pintan encima, porque el puzzle depende de que se lean.
+
+### 2.f · Reloj — pintura
+
+Un reloj de pared redondo, de hospital público, **parado en las 8:00**. **La hora tiene que leerse**, así
+que va pintado. MJ no dibuja una hora correcta ni por casualidad.
+
+### 2.g · Números de los lockers — pintura, y es el primer puzzle
+
+**La grilla completa numerada, con el 14 legible sin esfuerzo.** Es el primer puzzle del juego: si el
+número no se lee, el juego no arranca.
+
+Plano de detalle por si hace falta reforzar la pared:
+
+```
+close up of a grid of small closed metal personal effects lockers in a hospital
+basement, one locker open and empty, hand-painted 2D game art, thick irregular dark ink
+outline, flat colour, cold light from above --ar 4:3 --style raw --stylize 180
+--sref <URL DEL FONDO APROBADO> --no text, numbers, watermark, people
+```
+
+### 2.h · Etiqueta de óbito
+
+```
+single small cardboard toe tag with a string loop, hand-painted 2D game item, thick
+irregular dark ink outline, flat colour with two-tone shading, dirty bone card,
+centred, front lighting from upper left, plain bone neutral background --ar 1:1
+--style raw --stylize 180 --sref <URL DEL FONDO APROBADO>
+--no shadow, text, lettering, watermark, hand, foot
+```
+
+📌 El nombre y **el número 14** van pintados. Es el primer objeto que lee el jugador en todo el juego.
+
+---
+
+# 3 · ELEMENTOS DECORATIVOS — prescindibles
+
+**Mejoran la escena y ninguno sostiene un puzzle.** Si el escenario queda cargado o ilegible, **se
+sacan de acá y de ningún otro lado.**
+
+| Elemento | Qué aporta | Riesgo |
+|----------|-----------|--------|
+| **Gavetas de cadáveres al fondo** | Dice "morgue" sin decirlo | 🔴 **El más alto.** Se pueden confundir con los lockers. **Si entran: grandes, pocas, en la pared opuesta, y ninguna entreabierta** |
+| **Carro de limpieza con balde y trapo** | Alguien trabaja acá | Bajo |
+| **Tubo de luz parpadeando** | Movimiento en una escena quieta, y es gratis en AC | Ninguno |
+| **Manchas de humedad y grietas selectivas** | La textura que pide la Guía de arte | Bajo — **nunca ruido uniforme** |
+| **Silla de oficina desvencijada junto al escritorio** | Escala humana | Bajo |
+| **Papelera de metal** | Relleno de esquina | Bajo |
+| **Cables colgando del techo** | Verticales que quiebran la grilla del azulejo | Medio: puede leerse como interactivo |
+
+```
+set of hand-painted 2D game props for an old hospital basement, isolated on a plain
+flat mid grey background: a battered cleaning trolley with a mop bucket, a dented metal
+waste bin, a worn office chair, thick irregular dark ink outlines, flat colour with
+two-tone shading, dull hospital green and charcoal palette, lit from directly above
+--ar 3:2 --style raw --stylize 180 --sref <URL DEL FONDO APROBADO>
+--no shadow, room, floor, text, watermark, people
+```
+
+⚠️ **Ningún decorativo puede tener silueta más fuerte que un asset obligatorio.** Si el carro de
+limpieza llama más la atención que la pared de lockers, el jugador va a probar con el carro primero.
+
+---
+
+# Verificación final — antes de dar el escenario por hecho
+
+| # | Elemento | Capa | ¿Está? |
+|---|----------|------|--------|
+| 1 | Pared de lockers de pertenencias, **con números legibles** | 1 + 2.g | ⏳ |
+| 2 | Camilla de Cristian, **con ruedas y chasis visibles**, papel pegado | 2.a + 2.d | ⏳ |
+| 3 | Camilla de Juan Pérez con el cuerpo tapado, pies y etiqueta, papel pegado | 2.a + 2.c + 2.d | ⏳ |
+| 4 | Escritorio con la planilla **legible** | 1 + 2.e | ⏳ |
+| 5 | Reloj **parado en las 8:00, legible** | 2.f | ⏳ |
+| 6 | Puerta de servicio | 1 | ⏳ |
+| 7 | **Placa cuadrada en el piso**, distinguible del linóleo | 1 + pintura | ⏳ |
+| 8 | Puerta al pasillo | 1 | ⏳ |
+| 9 | Sábana | 2.b | ⏳ |
+| 10 | Etiqueta de óbito del dedo | 2.h | ⏳ |
+| — | **Tercio inferior libre y transitable** | 1 | ⏳ |
+| — | **Sin tablero eléctrico ni ventana con luz cálida** | 1 | ⏳ |
+
+**Si falta uno de los diez, el escenario no sirve.** El único que se puede sacar del cuadro sin romper
+nada es la **puerta al pasillo (8)**: es el único sin función de puzzle.
+
+## Notas de producción
+
+- **`--no people` está deliberadamente ausente.** El cuerpo tapado es utilería, no personaje: si se
+  excluye "people", Midjourney lo borra. Por eso la exclusión se limita a `faces, crowd`. Verificar
+  en el primer lote que el bulto sobreviva; si desaparece, describirlo más fuerte
+  (*"a sheet draped over a body-shaped mound"*) antes de tocar el `--no`.
+- **Cero sangre y cero gore.** El registro es comedia negra, no terror. Va explícito en el `--no`
+  porque "morgue" tira fuerte para el otro lado.
+- **El chiste visual está en el contraste de luz:** todo el cuarto en verde enfermo y frío, y una
+  sola ventana ámbar donde el camillero mira la tele con la radio puesta. El único lugar cálido de
+  la habitación es donde está el obstáculo.
+- **Suelo libre en el tercio inferior** para la NavMesh, con las camillas apoyadas en el plano medio
+  y no cortando el paso.
+- **Dos sprites de Tocho conviven acá:** el traje roto y —si se acepta— el paso por la gaveta. El
+  escenario tiene que dejar sitio para que el personaje se lea contra las camillas: cuidado con que
+  el fondo tenga tanto detalle que la silueta se pierda.
+- 🔴 **Pendiente de la Guía de arte:** técnica exacta, paleta con valores concretos, altura de cámara canónica y
+  `--sref`. Hasta entonces este escenario **no se puede considerar arte final**, solo exploración.
 
 ## Versiones anteriores
 
@@ -171,10 +379,10 @@ más barata de tomar ahora y la más cara de tomar tarde.
    refrigeradas (`pz_ponerse_frio`), el estante de efectos con zapatos (`pz_los_zapatos`), y la etiqueta
    de la segunda camilla (`pz_cambio_de_etiqueta`). **Y los tres del diseño aprobado no estaban:** los
    cajones de pertenencias, los papeles de las camillas y la placa del piso.
-2. **Contradecía la guía de arte aprobada.** Pedía `muted gouache texture, soft outlines`, y §9 exige
+2. **Contradecía la guía de arte aprobada.** Pedía `muted gouache texture, soft outlines`, y la Guía de arte exige
    *"contorno de tinta oscuro, grueso e irregular"* y prohíbe explícitamente el aerógrafo suave.
    **Venía de antes de que se aprobara el estilo visual V1 y nunca se actualizó.**
-3. **Parámetros fuera de §9:** `--style raw --stylize 150`, cuando §9 manda `--stylize 180 --chaos 8`.
+3. **Parámetros fuera de la Guía de arte:** `--style raw --stylize 150`, cuando la Guía de arte manda `--stylize 180 --chaos 8`.
 
 **Imágenes que salieron de esta versión:**
 `esc_morgue_penna/Alkimer_Basement_morgue_of_an_old_Argentine_public.png` — **no sirve.** Se generó
@@ -183,7 +391,7 @@ cortado en el borde, la ventana ámbar tiene un marco recursivo, y **no tiene re
 pertenencias numerados**, que son los dos props del primer puzzle del juego.
 
 **Lo que sí vale rescatar de esta versión, y ya está restaurado en la v2:**
-`wide establishing shot, eye level raised 15 degrees` —que lo pide §9— y las exclusiones
+`wide establishing shot, eye level raised 15 degrees` —que lo pide la Guía de arte— y las exclusiones
 `--no watermark, signature, ui, faces`. `faces` es mejor que `people`: excluye caras sin arriesgar el
 cuerpo tapado ni los pies que asoman.
 
@@ -214,21 +422,3 @@ muted gouache texture --ar 16:9 --style raw --stylize 150
 **Variantes de la v1, las dos muertas:** *"Sin luz"* era el estado tras `pz_el_silencio` y *"Gaveta
 abierta"* el de `pz_ponerse_frio`. Los dos puzzles están descartados.
 
-## Notas de producción
-
-- **`--no people` está deliberadamente ausente.** El cuerpo tapado es utilería, no personaje: si se
-  excluye "people", Midjourney lo borra. Por eso la exclusión se limita a `faces, crowd`. Verificar
-  en el primer lote que el bulto sobreviva; si desaparece, describirlo más fuerte
-  (*"a sheet draped over a body-shaped mound"*) antes de tocar el `--no`.
-- **Cero sangre y cero gore.** El registro es comedia negra, no terror. Va explícito en el `--no`
-  porque "morgue" tira fuerte para el otro lado.
-- **El chiste visual está en el contraste de luz:** todo el cuarto en verde enfermo y frío, y una
-  sola ventana ámbar donde el camillero mira la tele con la radio puesta. El único lugar cálido de
-  la habitación es donde está el obstáculo.
-- **Suelo libre en el tercio inferior** para la NavMesh, con las camillas apoyadas en el plano medio
-  y no cortando el paso.
-- **Dos sprites de Tocho conviven acá:** el traje roto y —si se acepta— el paso por la gaveta. El
-  escenario tiene que dejar sitio para que el personaje se lea contra las camillas: cuidado con que
-  el fondo tenga tanto detalle que la silueta se pierda.
-- 🔴 **Pendiente de §9:** técnica exacta, paleta con valores concretos, altura de cámara canónica y
-  `--sref`. Hasta entonces este escenario **no se puede considerar arte final**, solo exploración.

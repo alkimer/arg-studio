@@ -121,7 +121,7 @@ que meterse un rato en la gaveta refrigerada.
 
 ⚠️ **R17 le quitó la función de tutorial.** `Golpear` es un verbo **efímero**: no existe fuera de la
 morgue, así que esto ya **no prepara** los puzzles de ritmo posteriores. Sigue siendo color, no
-pedagogía. Ver `historia_macro.md` §10, ley 2.
+pedagogía. Ver el **Sistema de interacción** de `historia_macro.md`, ley 2.
 
 ---
 
@@ -197,7 +197,7 @@ un traje destruido y **sale un rockero**. Le da el **MP4 con una sola canción**
 auriculares, y **suena el primer rock del juego**.
 
 ⚠️ **Cambio de canon:** R5 fijó que la voz de Tocho cambia en la vieja habitación, con la ropa. Con
-esta ruta **el interruptor de voz se muda acá**, a la tapera. Hay que actualizar `npc_tocho.md` §3.
+esta ruta **el interruptor de voz se muda acá**, a la tapera. Hay que actualizar `npc_tocho.md` sección 3.
 
 **Se va con:** instrumentos · `item_disco_la_babosa` (con las letras impresas — el objeto que
 después permite cotejar el epitafio) · material de la banda como munición · el MP4.
@@ -209,7 +209,7 @@ Babosa**, que no usa porque no sale. Hay que ponerla en marcha.
 
 **Y en la puerta está pintado el nombre que le puso Axel: `KELIN DUMA`.** Tocho lo comenta al pasar
 —*"mirá, la Kelin"*— y no significa nada. Lo va a tener en carteles gigantes durante todo el juego
-completo (`npc_kelin_duma.md` §10 D).
+completo (`npc_kelin_duma.md` el Sistema de interacción D).
 
 **Un asset, tres funciones:** transporte, pista plantada, y Tocho llegando a su pueblo natal
 manejando la camioneta de su propia banda.

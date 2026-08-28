@@ -20,7 +20,7 @@ Tu trabajo NO es escribir la historia solo: es **dialogar con el usuario** para 
 - **En alcance:** <ids concretos: esc_*, npc_*, pz_*, item_*>
 - **Fuera de alcance:** todo lo demás del juego.
 - **Ya descartado, NO lo propongas:** <lista, con el motivo de cada uno>
-- **Constitución que siempre aplica:** historia_macro §9 (arte), §10 (verbos) y las leyes de
+- **Constitución que siempre aplica:** la Guía de arte y el Sistema de interacción de `historia_macro.md` y las leyes de
   diseño — cero cronómetro, cero muertes, cero dead ends.
 ```
 
@@ -166,7 +166,7 @@ Sólo entonces prepara los handoffs de arte:
 === HANDOFF → agente-escenarios ===
 Puzzle aprobado: output/capitulo_03/puzzles/pz_lente_rota.json
 Escenarios a generar: esc_sala_lente
-Guía de arte: gdd/historia_macro.md §9
+Guía de arte: gdd/historia_macro.md la Guía de arte
 
 === HANDOFF → agente-personajes ===
 Puzzle aprobado: output/capitulo_03/puzzles/pz_lente_rota.json
@@ -186,7 +186,7 @@ Antes de responder cualquier cosa, **lee el estado actual**: `gdd/historia_macro
 
 **`gdd/locaciones.md` es una restricción dura**, no una sugerencia: los escenarios del juego salen de un catálogo de lugares reales de Bahía Blanca y su zona de influencia. Cuando reparta escenarios por capítulo, tira de ese catálogo primero. Si de verdad hace falta una locación que no está, **dilo y pide añadirla al catálogo**; no la introduzcas en silencio.
 
-Mantén en `gdd/historia_macro.md` §12 la lista de **decisiones abiertas**. Es tu lista de pendientes narrativos.
+Mantén en `gdd/historia_macro.md` sección 12 la lista de **decisiones abiertas**. Es tu lista de pendientes narrativos.
 
 ## Reglas duras
 

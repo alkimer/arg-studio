@@ -30,7 +30,7 @@ Los `id` son los que usarán Adventure Creator y los agentes de arte. `snake_cas
 | id | Lugar | Qué es | Candidato a |
 |----|-------|--------|-------------|
 | `esc_la_tapera` | **La tapera** — cerca de **Pelicurá** | Lugar real donde todavía sobreviven discos de rock, instrumentos y revistas | 🟢 **El escondite de Palito.** Coincidencia total: el material ya llamaba "la tapera" al escondite, y el lugar existe y es exactamente eso |
-| `esc_iglesia_lopez_lecube` | **Iglesia de López Lecube** | Iglesia icónica, erguida en medio de la nada, imponente | 🟡 **La puerta al BAR 27** — ver §Hallazgos |
+| `esc_iglesia_lopez_lecube` | **Iglesia de López Lecube** | Iglesia icónica, erguida en medio de la nada, imponente | 🟡 **La puerta al BAR 27** — ver sección Hallazgos |
 | `esc_la_sede` | **La Sede** — **Felipe Solá** | Club del pueblo: fichines, pooles, y a veces tocaba alguien | 🟢 *(R7)* Ahí está **`npc_el_cabeza`**, dueño y barman, la memoria del pueblo: es el que manda a Tocho al cementerio. 🟡 Candidata a **estudio de grabación** de LA CANCIÓN. 🟡 Tiene un **tablado al fondo** que El Cabeza usa para apilar sillas, sin saber para qué es |
 | `esc_casa_infancia` | **Antigua casa del autor** — **Felipe Solá** | La casa donde nació el autor | 🟡 La vieja habitación en casa de los padres: la ropa, la guitarra, las letras, las direcciones. Aunque sea al pasar |
 | `esc_sierra_ventana` | **Sierra de la Ventana** | Zona turística de sierras | 🟡 Sede de un recital masivo — el **debut mundial en vivo de Kelin** |

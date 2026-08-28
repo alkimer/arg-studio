@@ -5,7 +5,7 @@
     "version_idea_vigente": "idea_v06.md",
     "actualizado": "2026-08-27",
     "bloqueantes": [
-      "`gdd/historia_macro.md §9 Guía de arte` está vacía. Bloquea la producción de los 9 escenarios del demo.",
+      "🎨 LA SEMILLA DE ESTILO no está elegida. La Guía de arte está COMPLETA y aprobada (Estilo visual V1), pero falta el `--sref`/`--seed` canónico, que es lo que hace que los 10 escenarios parezcan el mismo juego. La Guía de arte lo deja 'pendiente tras la primera exploración de la morgue'. ⚠️ Los 2 renders que hay en output/escenarios/esc_morgue_penna/ NO SIRVEN para elegirla: salieron del prompt v1, que pedía `soft outlines` y `--stylize 150`, contra lo que manda la Guía de arte. Tomar la semilla de ahí congelaría el estilo equivocado en los 10 escenarios.",
       "Los cinco del BAR 27 son personas reales. Sin decisión sobre nombre y cara, no se puede producir su arte.",
       "`gdd/historia_macro.md` completo sigue con los placeholders originales: el canon formal no existe, lo que hay es `idea_v06.md`.",
       "Las dos interfaces de ritmo y melodía, por dentro: cuántos golpes, con qué se golpea, cómo se muestra el patrón a imitar. Bloquea 4 puzzles. Ya resuelto por R15/R16/R17: el punto de entrada es un verbo y la barra se convierte en el instrumento (modo Loom).",

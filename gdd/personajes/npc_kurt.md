@@ -65,7 +65,7 @@ Los estados de Kurt son los del hub: 4 estados de `esc_bar_27` (R2).
 
 - **Sprites necesarios** — NPC fijo sentado. Sin walk cycle: ahorro grande para un personaje central.
 - **Hoja de expresiones** — Sí, mínima: cansancio, ironía, y una de sorpresa para el final.
-- **Referencia canónica** 🔴 — pendiente de la guía de arte. ⚠️ **Ver §9: es una persona real.**
+- **Referencia canónica** 🔴 — pendiente de la guía de arte. ⚠️ **Ver la Guía de arte: es una persona real.**
 
 ## 8. Anti-referencias
 
@@ -85,4 +85,4 @@ Esto hay que decidirlo antes de producir arte de estos cinco personajes, porque 
 
 - **Del material original:** Kurt le quita la capucha, le explica el mundo, le encarga la misión, le da las pistas. El BAR 27 y los cinco muertos a los 27. El bar en crisis por falta de clientes.
 - **Cerradas:** el trato se ofrece de frente, sin motivo oculto (R2) · regalías celestiales + recuerdo (R2) · plazo = debut mundial de Kelin (R2) · el bar es hub con 4 estados (R2) · el captador es quien secuestra, no Kurt (R3).
-- **Abierto:** 🔥 si los cinco son personas reales identificables (§9) · si entra el contrato-servilleta · cómo se viaja al bar en cada visita — candidato fuerte: la iglesia de López Lecube (locaciones).
+- **Abierto:** 🔥 si los cinco son personas reales identificables (la Guía de arte) · si entra el contrato-servilleta · cómo se viaja al bar en cada visita — candidato fuerte: la iglesia de López Lecube (locaciones).

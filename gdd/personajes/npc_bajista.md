@@ -75,4 +75,4 @@ Bajo riesgo. El chiste va contra una postura, no contra un grupo, y la postura s
 
 - **Del material original:** bajista de La Babosa, vegano, flaco, fumanchero, hippie capitalista, sin nombre. Y de las ideas de mecánica: programador en su vida actual.
 - **Cerradas:** es uno de los 3 rescates (R1).
-- **Abierto:** 🔴 **el nombre** · su locación · si se confirma programador · su relación con la "planta de faso" · todo §2 y §3, que es propuesta mía sobre cuatro adjetivos del material.
+- **Abierto:** 🔴 **el nombre** · su locación · si se confirma programador · su relación con la "planta de faso" · todo sección 2 y sección 3, que es propuesta mía sobre cuatro adjetivos del material.

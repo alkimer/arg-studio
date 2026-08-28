@@ -61,15 +61,53 @@
 - **Medio / técnica:** ilustración digital 2D dibujada a mano; formas de color plano con sombreado
   en dos tonos, contorno de tinta oscuro, grueso e irregular; textura puntual de pincel seco,
   rayones y salpicaduras. Nada de volumen 3D, acabado fotográfico ni aerógrafo suave.
-- **Lenguaje de formas:** arquitectura elástica y caricaturesca, con verticales inclinadas, curvas
-  vencidas y casi ningún ángulo perfectamente recto. La deformación exagera carácter y función sin
-  volver confusa la circulación. Props importantes con silueta grande, simple e inequívoca.
+- **Lenguaje de formas — las cuatro reglas del estilo Peter Chan** 🟢 *(R22, del autor)*:
+  1. **Prohibidas las líneas rectas y los ángulos rectos.** No "casi ninguno": **ninguno.** Nada es
+     perfectamente vertical, horizontal ni cuadrado. **Las paredes se inclinan hacia adentro**, las
+     puertas están torcidas, **las mesas se afinan agresivamente** hacia el fondo.
+  2. **Perspectiva forzada y distorsionada.** Distorsión de lente gran angular —efecto ojo de pez—
+     combinada con horizontes exagerados. **El primer plano se ve enorme y el fondo se encoge rápido.**
+  3. **"Wacky but solid".** Aunque las formas estén deformadas, **conservan peso y volumen**. Los
+     muebles no pueden parecer derretidos: tienen que sentirse **estructuralmente sólidos dentro de su
+     propia física de dibujo animado.** ⚠️ Es el modo de fallo típico de Midjourney: pide deformación y
+     entrega cosas fundidas.
+  4. **Formas gráficas y siluetas rotundas.** Las nubes son **rayos dentados o bloques geométricos**;
+     las sombras son **triángulos de borde duro o charcos afilados**, nunca manchas blandas.
+  - La deformación exagera carácter y función **sin volver confusa la circulación**. Props importantes
+    con silueta grande, simple e inequívoca.
+  - ⚠️ **La regla 2 tiene un límite:** el primer plano enorme **enmarca por los lados y por arriba, no
+    por el piso.** El 30% inferior tiene que quedar libre para caminar (ver Composición).
 - **Paleta base:** tinta carbón `#211E1A`, azul petróleo `#07566C`, verde hospital apagado `#789487`,
   hueso sucio `#E4DCC8` y gris violáceo `#696579`. Acentos narrativos reservados: óxido
   `#C65A32` y rojo rock `#9B2937`.
 - **Contraste temático:** las instituciones dominadas por la música generada usan repetición,
   superficies más vacías y luz fría azul-verde. La música humana introduce asimetría, textura,
   acumulación de objetos y acentos cálidos rojos/óxido. Ambos mundos conservan la misma técnica.
+- 🟡 **PROPUESTA — el arco de saturación.** El aporte del autor en R22 incluye *"saturated and vibrant
+  tones: loud bold primaries and secondaries, toxic greens, deep purples, fiery oranges"*, que **choca
+  con la paleta base de arriba**, que es deliberadamente apagada. Propuesta para no descartar ninguna
+  de las dos: **estirar el contraste temático hasta la saturación.** El mundo está desaturado porque le
+  sacaron la música, y **se satura cuando vuelve.**
+
+  | Registro | Paleta | Escenarios |
+  |---|---|---|
+  | **Institución** | la paleta base de arriba, tal cual | morgue, playón, hospital, IMPACTO FM |
+  | **Música humana** | **DOTT pleno**: verdes tóxicos, púrpuras profundos, naranjas ardientes | **BAR 27**, la tapera, La Sede, Sierra de la Ventana |
+
+  El arco pasa a ser **medible**, y el contraste morgue↔BAR 27 es el juego en dos imágenes.
+  ⚠️ **Riesgo de fundraising:** si el demo es la primera media hora, queda casi todo desaturado. **El
+  BAR 27 tiene que ser el escenario más saturado del demo** — y encaja, porque es el único lugar donde
+  la música nunca paró.
+- **Iluminación temática** 🟢 *(R22)*: cada habitación tiene **una sola fuente dominante** que crea
+  **gradientes muy estilizados y de alto contraste** — duros, no blandos.
+- 🔴 **Sangrado atmosférico (atmospheric bleed)** 🟢 *(R22)* — **la regla que hace que las capas
+  pertenezcan a la misma imagen.** El color del ambiente tiñe las sombras de los objetos: **si la
+  habitación es predominantemente violácea, el lado oscuro de un mueble de madera va hacia azules y
+  violetas profundos, nunca hacia negro ni marrón.**
+  - ⚠️ **Consecuencia de producción directa:** los assets se generan **aislados sobre gris plano**, así
+    que salen con sombras neutras y **se ven pegoteados al componerlos.** El sangrado no es un gusto:
+    es **el paso obligatorio de composición** que los integra. Cada asset se recolorea en su lado
+    oscuro hacia el tono dominante de la habitación **antes** de darlo por hecho.
 - **Referencias visuales:** *Day of the Tentacle* para perspectiva torcida, siluetas y lectura de
   aventura gráfica; *Jengo* para contorno, masas oscuras oclusivas, color plano, textura sucia y
   tono adulto. Referencia observada: carrusel oficial de Steam de *Jengo*.
@@ -203,26 +241,26 @@ se muestra el patrón a imitar.
 ## 12. Decisiones
 ### Cerradas
 - 2026-08-27 (R15) — **Barra de verbos con los 9 verbos de Thimbleweed Park**: Abrir, Cerrar, Dar,
-  Coger, Mirar, Empujar, Tirar, Hablar con, Usar. Reemplaza el cursor contextual de R13. Ver §10.
+  Coger, Mirar, Empujar, Tirar, Hablar con, Usar. Reemplaza el cursor contextual de R13. Ver el Sistema de interacción.
   - **Deroga** la regla "un hotspot = una acción", que era una restricción de R13.
   - **Cierra** el hallazgo H2 del debate de la morgue: con los verbos en pantalla, ningún puzzle puede
     fallar porque el jugador no sepa que un verbo existe.
 - 2026-08-27 (R16) — **La barra de verbos no es fija: cambia según la circunstancia.** Habilita el
   **modo instrumento** — la barra se convierte en el órgano o en la interfaz de ritmo —, que es la
-  respuesta al bloqueante técnico del demo. Ver §10.
+  respuesta al bloqueante técnico del demo. Ver el Sistema de interacción.
 - 2026-08-27 (R17) — **`Golpear` es un verbo efímero que aparece solo en las gavetas de la morgue.**
   Se descarta `Tocar` como décimo verbo permanente. **El set base se queda en nueve** y no hace falta
   ningún verbo permanente nuevo: la tapera también es golpear, y el órgano se resuelve con `Usar`.
   - **Deroga** la ley propuesta de "los verbos se quitan, nunca se agregan"; la reemplazan las **dos
-    leyes del verbo efímero** de §10.
-  - **Consecuencia:** el puzzle de la gaveta hueca **deja de ser tutorial de nada**. Ver §Abiertas.
+    leyes del verbo efímero** de el Sistema de interacción.
+  - **Consecuencia:** el puzzle de la gaveta hueca **deja de ser tutorial de nada**. Ver sección Abiertas.
 - <fecha> —
 
 ### Abiertas (pendientes de decidir con el usuario)
 - [ ] 🟡 **¿`Golpear` sirve también en la puerta de la tapera?** Si sí, ahí **no puede ser efímero**:
       el puzzle de la tapera *es* darse cuenta de que la cuerda es un timbre para músicos, y un botón
       que aparece lo resuelve antes de empezar. Tendría que estar disponible desde antes de llegar.
-      Ver §10, ley 1.
+      Ver el Sistema de interacción, ley 1.
 - [ ] 🟡 **Las dos interfaces de ritmo y melodía**: cuántos golpes, con qué se golpea, cómo se muestra
       el patrón a imitar. R16 decidió *dónde* van (la barra se convierte en el instrumento); falta
       *cómo* son por dentro.

@@ -80,4 +80,4 @@ El personaje del `.docx` es una lista de caricaturas: gorda, lesbiana, kirchneri
 
 - **Del material original:** nombre completo, batería de La Babosa, físico, política, empleo público, la pareja, y que es la enfermera de terapia intensiva.
 - **Cerradas:** es uno de los 3 rescates (R1) · la escena 1 es el Hospital Penna (locaciones).
-- **Abierto:** enfermera vs policía para la habilidad 🔴 · si se conserva la caricatura tal cual o entra la propuesta de §9 · el nombre de su pareja · qué dirección entrega.
+- **Abierto:** enfermera vs policía para la habilidad 🔴 · si se conserva la caricatura tal cual o entra la propuesta de la Guía de arte · el nombre de su pareja · qué dirección entrega.
