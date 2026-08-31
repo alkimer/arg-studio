@@ -27,7 +27,14 @@ escenarios del juego no van a parecer del mismo juego.
 
 # 1 · FONDO BASE
 
-## Prompt vigente — v1 · 2026-08-28
+## Prompt vigente — v2 · 2026-08-31
+
+> 🟢 **La paleta quedó decidida.** El autor resolvió el 2026-08-31 que **el juego va siempre en color
+> saturado y no hay paleta base apagada.** El A/B que tenía la v1 está resuelto por decisión: gana la
+> saturada, y **el candidato saturado que este archivo ya tenía escrito es la base de esta v2.**
+>
+> 🔴 **Y este escenario es el que más riesgo corre con esa decisión.** Ver la advertencia de abajo:
+> el playón tiene un trabajo dramático que un amanecer bonito le arruina.
 
 ### 1.a · Exploración
 
@@ -36,37 +43,13 @@ Service yard behind an old Argentine public hospital basement, early morning,
 hand-painted 2D adventure game background, thick irregular dark ink outlines, flat
 colour, two-tone shading, exaggerated forced perspective, wide angle lens distortion,
 no straight lines, stained concrete, low raking dawn light from the left, long
-graphic shadows, charcoal ink and petrol blue and dirty bone palette, empty ground
+graphic shadows, fiery orange dawn sky, deep violet shadows, saturated vibrant bold
+colours, charcoal ink and dirty bone and rust palette, empty ground
 across the lower third
---ar 16:9 --stylize 180 --chaos 8 --no text, watermark, ui, faces, crowd, traffic, vehicles, melted, drooping, soft gradients, photographic perspective
+--ar 16:9 --stylize 180 --chaos 8 --v 8.2 --no text, watermark, ui, faces, crowd, traffic, vehicles, melted, drooping, photo, realistic
 ```
 
 ### 1.b · Fondo base completo
-
-```
-Service yard behind the basement of an old Argentine public hospital, early morning,
-hand-painted 2D adventure game background, wide establishing shot, eye level raised 15
-degrees, thick irregular dark ink outlines, flat colour with two-tone shading, dry brush
-texture, exaggerated forced perspective, wide angle lens distortion, no straight lines
-anywhere, walls leaning inward, massive foreground shrinking rapidly to a small
-background, bold graphic silhouettes, hard edged triangular shadows, solid heavy volumes, a short
-concrete loading ramp rising on the left, a heavy wide service door into the building on
-the right, stained concrete walls, rusted downpipe, weeds through cracked pavement, low
-raking dawn light from the left, long graphic shadows, charcoal ink, petrol blue and
-dirty bone palette with rust accents, empty walkable ground across the lower third,
-three depth planes, tall dark wall framing the foreground
---ar 16:9 --stylize 180 --chaos 8 --no text, lettering, signage, watermark, signature, ui, faces, crowd, people, traffic, ambulance, van, car, melted, drooping, soft gradients, photographic perspective
-```
-
-### 1.c · A/B de paleta — la desaturada contra la saturada
-
-Mismo procedimiento que en la morgue: generá **1.b**, anotá el `--seed`, y volvé a correr con **ese mismo
-seed** cambiando **solo las palabras de paleta**. Sin el mismo seed no comparás paletas, comparás
-imágenes.
-
-**Y este escenario es el mejor candidato del demo para la saturación**, por un motivo que la morgue no
-tiene: **son las ocho de la mañana y hay un amanecer.** Un cielo naranja ardiente es verosímil acá y en
-la morgue no hay ni ventana. Si la saturación va a entrar en algún lado del tutorial, entra por acá.
 
 ```
 Service yard behind the basement of an old Argentine public hospital, early morning,
@@ -79,20 +62,44 @@ a short concrete loading ramp rising on the left, a heavy wide service door into
 building on the right, stained concrete walls, rusted downpipe, weeds through cracked
 pavement, fiery orange dawn sky, deep violet shadows, toxic green weeds, saturated
 vibrant bold colours, high contrast stylised gradients, low raking light from the left,
-long graphic shadows, empty walkable ground across the lower third, three depth planes,
-tall dark wall framing the foreground
---ar 16:9 --stylize 180 --chaos 8 --seed <EL MISMO DE 1.b> --no text, lettering, signage, watermark, signature, ui, faces, crowd, people, traffic, ambulance, van, car, melted, drooping, soft gradients, photographic perspective
+long graphic shadows, charcoal ink and dirty bone and rust accents, empty walkable ground
+across the lower third, three depth planes, tall dark wall framing the foreground
+--ar 16:9 --stylize 180 --chaos 8 --v 8.2 --no text, lettering, signage, watermark, signature, ui, faces, crowd, people, traffic, ambulance, van, car, melted, drooping, photo, realistic
 ```
 
-### La pregunta específica de este escenario
+### 🔴 El riesgo que la decisión de paleta le crea a ESTE escenario
 
-⚠️ **Cuidado con ganar el A/B y perder el escenario.** El playón tiene un trabajo dramático concreto:
-**es la primera bocanada de aire después de morir.** Si sale demasiado hermoso, el contraste con la
-morgue se vuelve *"salí de un sótano y el mundo es lindo"* — y **el mundo no es lindo, es un mundo al que
-le sacaron la música.**
+**Esta advertencia era importante cuando la saturación era una opción. Ahora que es la regla, es
+crítica.**
 
-**La versión que buscás no es "amanecer bonito": es "amanecer que no te alegra".** Naranja fuerte y frío
-al mismo tiempo, hormigón manchado, sin nada verde vivo salvo la maleza que nadie corta.
+El playón tiene un trabajo dramático concreto: **es la primera bocanada de aire después de morir.** Si
+sale demasiado hermoso, el contraste con la morgue se vuelve *"salí de un sótano y el mundo es lindo"* —
+y **el mundo no es lindo, es un mundo al que le sacaron la música.**
+
+**Lo que buscás no es "amanecer bonito": es "amanecer que no te alegra".** Naranja fuerte y frío al mismo
+tiempo, hormigón manchado, sin nada verde vivo salvo la maleza que nadie corta.
+
+⚠️ **Antes, la paleta apagada te protegía de este error sola.** Ya no. **Ahora el freno tiene que estar
+en el prompt y en el criterio de aceptación del render:**
+
+| Se acepta | Se descarta |
+|---|---|
+| Naranja saturado **y duro**, de sol rasante que encandila | Naranja **cálido y suave**, de postal |
+| Violeta profundo en las sombras | Violeta lavanda, decorativo |
+| Verde tóxico **solo en la maleza que nadie corta** | Verde vivo, de jardín cuidado |
+| Hormigón manchado, herrumbre | Superficies limpias |
+
+**El test:** si el render da ganas de vivir ahí, está mal. Tiene que dar ganas de irse.
+
+### ~~1.c · A/B de paleta~~ — 🟢 resuelto por decisión
+
+Ya no se genera. La observación que lo motivaba sigue siendo cierta y ahora se cumple sola: **son las
+ocho de la mañana y hay un amanecer**, así que este escenario es el que mejor sostiene la saturación de
+todo el tutorial — en la morgue no hay ni ventana.
+
+📌 Y del método sobrevive lo mismo que en la morgue: **repetir la `--seed` no aísla una variable.** La
+seed reproduce la misma imagen solo con el prompt idéntico. Para comparar de verdad se edita el render
+elegido con el edit model de V8.2, o se pasa como `--sref`.
 
 
 ### Por qué el fondo NO lleva la ambulancia
@@ -125,10 +132,12 @@ La Guía de arte pide *una fuente direccional dominante por escenario, recortada
 **Las dos imágenes tienen que verse distintas de lejos, con los ojos entrecerrados.** Si las dos quedan
 grises y planas, el momento de salir se pierde — y es la única recompensa emocional del tutorial.
 
-⚠️ **Pero la paleta no cambia.** Sigue siendo tinta carbón, azul petróleo y hueso sucio: **el mundo de
-arriba no es más lindo, es el mismo mundo con otra luz.** Los acentos son de **óxido** `#C65A32`
-—herrumbre, no calidez— porque la Guía de arte reserva el rojo rock `#9B2937` para la música humana, y acá todavía no
-hay ninguna.
+⚠️ **Pero lo que cambia entre los dos escenarios es la LUZ, no el mundo.** La paleta ahora es saturada
+en los dos —lo decidió el autor el 2026-08-31— así que **la saturación ya no distingue el sótano del
+exterior: los distingue la dirección y la dureza de la luz.** El mundo de arriba no es más lindo, es el
+mismo mundo con otra luz. Los acentos siguen siendo de **óxido** `#C65A32` —herrumbre, no calidez,
+y sobrevive porque es color de material— porque la Guía de arte reserva el **rojo saturado de rock** para
+la música humana, y acá todavía no hay ninguna.
 
 ### Lo que MJ va a errar
 
@@ -171,9 +180,9 @@ pertenencia.
 ```
 single boxy old Argentine ambulance van, three quarter rear view with both rear doors
 open, hand-painted 2D game asset, thick irregular dark ink outline, flat colour with
-two-tone shading, dirty bone white body with rust accents and petrol blue shadows, low
+two-tone shading, dirty bone white body with rust accents and deep violet shadows, saturated, low
 raking light from the left, plain flat mid grey background --ar 3:2 --style raw
---stylize 180 --sref <URL DEL FONDO APROBADO>
+--stylize 180 --chaos 8 --v 8.2 --sref <URL DEL FONDO APROBADO>
 --no shadow, background scenery, street, road, buildings, text, lettering, logos, watermark, people
 ```
 
@@ -200,8 +209,8 @@ eso se pinta**, o MJ inventa un idioma.
 set of hand-painted 2D game props for a hospital service yard, isolated on a plain flat
 mid grey background: a battered clinical waste bin on wheels, two plastic jerrycans, a
 coiled hose, thick irregular dark ink outlines, flat colour with two-tone shading,
-charcoal and rust palette, low raking light from the left --ar 3:2 --style raw
---stylize 180 --sref <URL DEL FONDO APROBADO>
+charcoal ink and rust palette, saturated bold colours, low raking light from the left --ar 3:2 --style raw
+--stylize 180 --chaos 8 --v 8.2 --sref <URL DEL FONDO APROBADO>
 --no shadow, ground, wall, text, watermark, people
 ```
 
@@ -234,5 +243,43 @@ skyline`.
 
 ## Versiones anteriores
 
-*(ninguna: el fondo base es v1. La ficha se reorganizó en tres capas el 2026-08-28, pero el prompt no
-había cambiado desde que se escribió.)*
+### v1 · 2026-08-28 — 🟡 **superada**
+
+**Por qué se reemplazó — la paleta:** el 2026-08-31 el autor cerró la contradicción que la Guía de arte
+tenía abierta: **el juego va siempre en color saturado, sin paleta base apagada.** La v1 estaba escrita
+sobre la paleta apagada (`petrol blue`) y proponía un **A/B para decidirla**, que la decisión volvió
+innecesario. El candidato saturado que la propia v1 tenía escrito pasó a ser la base de la v2.
+
+**Tres cosas más que se corrigieron en el mismo salto:**
+
+1. **`--no soft gradients` y `--no photographic perspective`.** Midjourney toma cada palabra del `--no`
+   por separado, así que dejaban sueltos **`gradients`** y **`perspective`** — y la Guía de arte **exige**
+   perspectiva forzada de ojo de pez y gradientes muy estilizados. Reemplazados por `photo, realistic`.
+2. **Ningún prompt pineaba `--v`.** El default de la cuenta es V8.1, así que lo que salía de esta versión
+   no era del modelo que decía la biblia. Ahora todos llevan `--v 8.2`.
+3. **Los prompts de la capa 2 no llevaban `--chaos 8`**, que la Guía de arte manda para todo prompt.
+
+**Imágenes que salieron de esta versión:** ninguna. El escenario nunca se generó.
+
+⚠️ **Pendiente, NO resuelto acá:** los prompts de la capa 2 siguen con `--style raw` y el fondo no lo
+lleva. Es la decisión 2 de `gdd/debates/2026-08-31_version_midjourney_propuesta.md` y **necesita al autor.**
+
+<details>
+<summary>Prompt del fondo base de la v1, completo</summary>
+
+```
+Service yard behind the basement of an old Argentine public hospital, early morning,
+hand-painted 2D adventure game background, wide establishing shot, eye level raised 15
+degrees, thick irregular dark ink outlines, flat colour with two-tone shading, dry brush
+texture, exaggerated forced perspective, wide angle lens distortion, no straight lines
+anywhere, walls leaning inward, massive foreground shrinking rapidly to a small
+background, bold graphic silhouettes, hard edged triangular shadows, solid heavy volumes, a short
+concrete loading ramp rising on the left, a heavy wide service door into the building on
+the right, stained concrete walls, rusted downpipe, weeds through cracked pavement, low
+raking dawn light from the left, long graphic shadows, charcoal ink, petrol blue and
+dirty bone palette with rust accents, empty walkable ground across the lower third,
+three depth planes, tall dark wall framing the foreground
+--ar 16:9 --stylize 180 --chaos 8 --no text, lettering, signage, watermark, signature, ui, faces, crowd, people, traffic, ambulance, van, car, melted, drooping, soft gradients, photographic perspective
+```
+
+</details>

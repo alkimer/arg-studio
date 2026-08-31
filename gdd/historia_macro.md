@@ -77,27 +77,36 @@
     con silueta grande, simple e inequívoca.
   - ⚠️ **La regla 2 tiene un límite:** el primer plano enorme **enmarca por los lados y por arriba, no
     por el piso.** El 30% inferior tiene que quedar libre para caminar (ver Composición).
-- **Paleta base:** tinta carbón `#211E1A`, azul petróleo `#07566C`, verde hospital apagado `#789487`,
-  hueso sucio `#E4DCC8` y gris violáceo `#696579`. Acentos narrativos reservados: óxido
-  `#C65A32` y rojo rock `#9B2937`.
-- **Contraste temático:** las instituciones dominadas por la música generada usan repetición,
-  superficies más vacías y luz fría azul-verde. La música humana introduce asimetría, textura,
-  acumulación de objetos y acentos cálidos rojos/óxido. Ambos mundos conservan la misma técnica.
-- 🟡 **PROPUESTA — el arco de saturación.** El aporte del autor en R22 incluye *"saturated and vibrant
-  tones: loud bold primaries and secondaries, toxic greens, deep purples, fiery oranges"*, que **choca
-  con la paleta base de arriba**, que es deliberadamente apagada. Propuesta para no descartar ninguna
-  de las dos: **estirar el contraste temático hasta la saturación.** El mundo está desaturado porque le
-  sacaron la música, y **se satura cuando vuelve.**
-
-  | Registro | Paleta | Escenarios |
-  |---|---|---|
-  | **Institución** | la paleta base de arriba, tal cual | morgue, playón, hospital, IMPACTO FM |
-  | **Música humana** | **DOTT pleno**: verdes tóxicos, púrpuras profundos, naranjas ardientes | **BAR 27**, la tapera, La Sede, Sierra de la Ventana |
-
-  El arco pasa a ser **medible**, y el contraste morgue↔BAR 27 es el juego en dos imágenes.
-  ⚠️ **Riesgo de fundraising:** si el demo es la primera media hora, queda casi todo desaturado. **El
-  BAR 27 tiene que ser el escenario más saturado del demo** — y encaja, porque es el único lugar donde
-  la música nunca paró.
+- **Paleta** 🟢 *(decisión del autor, 2026-08-31 — resuelve la contradicción que estaba abierta)*:
+  **el juego va siempre en color saturado. No hay paleta base apagada.** El aporte del autor en R22
+  es la regla, no una propuesta: *"saturated and vibrant tones: loud bold primaries and secondaries,
+  toxic greens, deep purples, fiery oranges"*.
+  - **Los dos colores de estructura se mantienen**, porque no son colores de saturación: **tinta
+    carbón `#211E1A`** (el contorno, que sigue siendo tinta oscura) y **hueso sucio `#E4DCC8`** (el
+    neutro, el papel, el fondo de los items de inventario).
+  - **Y el óxido `#C65A32` también se mantiene**, porque es un **color de material**, no de paleta: la
+    herrumbre de un caño oxidado es óxido esté el mundo saturado o no. No cuenta como acento cálido.
+  - **Se caen los tres apagados:** azul petróleo `#07566C`, **verde hospital apagado** `#789487` y
+    gris violáceo `#696579`. El nombre del segundo los descalifica solo: eran la paleta desaturada.
+  - **El rojo de rock pasa a ser un rojo saturado** y sigue **reservado a la música humana**: es
+    señalética narrativa, no decoración. El hex `#9B2937` era el de la paleta apagada y queda a
+    confirmar junto con el resto.
+  - **Familias cromáticas, con las palabras del autor:** verdes tóxicos · púrpuras profundos ·
+    naranjas ardientes · primarios y secundarios audaces. Rojo saturado para los acentos de rock.
+  - 🟡 **Los valores hex exactos se fijan contra el primer render saturado**, igual que la semilla de
+    estilo. Hasta entonces se nombran por palabra en el prompt (*toxic green, deep violet, fiery
+    orange, saturated bold primaries*), no por número. **No inventar hex y darlos por canon.**
+- **Contraste temático** 🟢 — **atención: ahora es el que sostiene el arco solo.** Las instituciones
+  dominadas por la música generada usan **repetición, superficies más vacías y luz fría azul-verde**.
+  La música humana introduce **asimetría, textura, acumulación de objetos y acentos cálidos
+  rojos/naranjas**. Ambos mundos conservan la misma técnica **y ahora también la misma saturación**.
+  - ⚠️ **Consecuencia directa de la decisión de paleta, y hay que tenerla presente:** antes el arco
+    tenía un eje extra —el mundo desaturado que se saturaba cuando volvía la música— y **ese eje ya no
+    existe.** El arco pasa a viajar entero sobre los tres que quedan: **frío ↔ cálido**, **vacío ↔
+    acumulado** y **repetitivo ↔ asimétrico**. Son los que hay que exagerar para que la morgue y el
+    BAR 27 sigan leyéndose como dos mundos.
+  - ✅ **Lo que la decisión gana:** desaparece el riesgo de fundraising que tenía anotado la propuesta
+    vieja. El demo ya no queda casi todo desaturado, y la primera media hora entra en color pleno.
 - **Iluminación temática** 🟢 *(R22)*: cada habitación tiene **una sola fuente dominante** que crea
   **gradientes muy estilizados y de alto contraste** — duros, no blandos.
 - 🔴 **Sangrado atmosférico (atmospheric bleed)** 🟢 *(R22)* — **la regla que hace que las capas

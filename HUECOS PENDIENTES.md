@@ -3,8 +3,9 @@
 > **Qué es esto.** Diagnóstico del 2026-08-31: ¿tiene la información base lo suficiente para que un
 > skill arme un prompt completo de Midjourney, o faltan datos?
 >
-> **Es un diagnóstico, no un cambio.** Nada de lo de acá se aplicó. Los huecos que tocan la Guía de
-> arte necesitan aprobación del autor; los mecánicos esperan su OK.
+> **Estado: el hueco 3 está 🟢 resuelto y aplicado** (decisión del autor del 2026-08-31: siempre color
+> saturado). **Los otros cinco siguen abiertos** — los que tocan la Guía de arte necesitan aprobación,
+> los mecánicos esperan el OK.
 >
 > **Qué se auditó:** la **Guía de arte** de `gdd/historia_macro.md` (el contrato global) y las fichas
 > por escenario de `output/escenarios/` (`esc_morgue_penna.md`, `esc_playon_penna.md`).
@@ -80,7 +81,7 @@ Y el contorno alterna entre `thick irregular dark ink outline` y `outlines`.
 da qué repetir.
 
 **Cómo se cierra:** un bloque canónico en inglés dentro de la Guía de arte, marcado como literal, que
-se copia y se pega sin tocar. Con una variante por tipo de asset (fondo / prop de escena / item de
+se copia y se pega sin tocar. 🟢 **La resolución del hueco 3 lo simplificó: hay una sola paleta, no dos.** Con una variante por tipo de asset (fondo / prop de escena / item de
 inventario / personaje), porque hoy esas cuatro se están escribiendo distinto sin que nadie lo decidiera.
 
 ---
@@ -116,22 +117,49 @@ el hex.
 
 ---
 
-## Hueco 3 🟡 — la decisión del arco de saturación bloquea cuatro escenarios
+## Hueco 3 🟢 — RESUELTO · el juego va siempre saturado
 
-La biblia tiene **dos paletas contradictorias a la vez**:
+**Decisión del autor, 2026-08-31: no hay paleta base apagada. Siempre color saturado.**
 
-- la **base apagada**, deliberadamente desaturada;
-- el aporte del autor en R22 — *"saturated and vibrant tones: loud bold primaries and secondaries,
-  toxic greens, deep purples, fiery oranges"* — marcado 🟡 **como propuesta sin cerrar**.
+Ya está aplicado en:
 
-La propuesta de conciliación (estirar el contraste temático hasta la saturación) está escrita, pero
-**sin aprobar**. Consecuencia operativa: para los escenarios del registro "música humana" —
-**BAR 27, la tapera, La Sede, Sierra de la Ventana** — el agente no puede saber qué paleta usar.
+| Archivo | Qué cambió |
+|---|---|
+| `gdd/historia_macro.md` → Guía de arte | la 🟡 propuesta pasó a 🟢 regla. Se caen los tres apagados (`#07566C`, `#789487`, `#696579`); sobreviven tinta carbón `#211E1A`, hueso sucio `#E4DCC8` y óxido `#C65A32` **porque son estructura y material, no saturación** |
+| `output/escenarios/esc_morgue_penna.md` | **v3 → v4.** El A/B de paleta se cerró sin generarlo, y el candidato saturado que ya estaba escrito pasó a ser la base |
+| `output/escenarios/esc_playon_penna.md` | **v1 → v2.** Igual |
 
-Y la biblia misma anota el riesgo de fundraising: si el demo es la primera media hora, queda casi todo
-desaturado, y **el BAR 27 tiene que ser el escenario más saturado del demo.**
+**Las dos versiones viejas bajaron a `## Versiones anteriores` con su motivo**, como manda la regla del
+repo, y con el prompt completo en un `<details>`.
 
-**Cómo se cierra:** es una decisión del autor. No se puede resolver leyendo.
+### Dos consecuencias que la decisión arrastra, y quedaron anotadas
+
+**1. 🔴 El arco perdió un eje.** La propuesta vieja hacía que el mundo estuviera desaturado *porque le
+sacaron la música*, y **se saturara cuando volvía**. Eso ya no existe. El arco ahora viaja entero sobre
+los tres ejes que quedan, todos ya aprobados en el Contraste temático:
+
+**frío ↔ cálido** · **vacío ↔ acumulado** · **repetitivo ↔ asimétrico**
+
+Hay que exagerarlos para que la morgue y el BAR 27 sigan leyéndose como dos mundos. En la morgue eso
+significa que `cold overhead fluorescent` y la grilla de lockers **son el eje del arco, no decoración.**
+
+**2. 🔴 El playón quedó en riesgo.** Su ficha ya advertía que *"si sale demasiado hermoso, el contraste
+con la morgue se vuelve «salí de un sótano y el mundo es lindo»"*. **Antes la paleta apagada frenaba ese
+error sola; ahora no.** Se le agregó una tabla de aceptación del render — naranja duro sí, naranja de
+postal no — y un test: **si el render da ganas de vivir ahí, está mal.**
+
+✅ **Lo que la decisión gana:** desaparece el riesgo de fundraising que anotaba la propuesta vieja. El
+demo ya no queda casi todo desaturado.
+
+### Lo que sigue pendiente de esto
+
+🟡 **Los hex exactos de la paleta saturada.** Se fijan contra el primer render saturado de la morgue,
+igual que la semilla de estilo — son las dos cosas que ese lote tiene que cerrar. Hasta entonces se
+nombran por palabra (*toxic green, deep violet, fiery orange, saturated bold primaries*), **no por
+número.** No inventar hex y darlos por canon.
+
+**Y esto desbloquea el hueco 1:** ya no hacen falta dos bloques de paleta. Hay **uno solo**, saturado,
+con el registro institución/música humana resuelto por luz y densidad en vez de por saturación.
 
 ---
 
@@ -223,7 +251,7 @@ Debería estar en la Guía de arte o en `agente-escenarios`.
 | 1 | Bloque de estilo canónico en inglés | una tabla | propuesta mía → aprueba el autor |
 | 2 | Tabla hex → palabra de prompt | una tabla | propuesta mía → aprueba el autor |
 | 4 | `--no` canónico | una tabla | propuesta mía → aprueba el autor |
-| 3 | Arco de saturación | una decisión | 🔴 **solo el autor** |
+| ~~3~~ | ~~Arco de saturación~~ | — | 🟢 **resuelto 2026-08-31: siempre saturado** |
 | 6.a | ¿*lateral* fija la toma? | una decisión | 🔴 **solo el autor** |
 | 5 | Cuatro campos en `entidades.json` + chequeo en `validar.py` | cambio de esquema | mecánico, con OK |
 | 6.b | Calibrar la deformación | una imagen patrón | el autor, cuando haya render |
@@ -232,5 +260,5 @@ Debería estar en la Guía de arte o en `agente-escenarios`.
 **Los tres primeros son los más baratos y los que más rinden:** son tablas, y cierran la deriva que ya
 está medida en los huecos 1 y 2.
 
-**El 3 y el 6.a son bloqueantes de verdad** — el 3 frena cuatro escenarios del demo, y el 6.a deja al
-agente y a la biblia en contradicción sobre el encuadre.
+**El 3 ya está resuelto.** Queda **el 6.a como único bloqueante**: deja al agente y a la biblia en
+contradicción sobre el encuadre, que es justo lo que el autor señaló como importante para el arte.

@@ -26,7 +26,15 @@ aprobado>`: es lo único que hace que un prop dibujado aparte pertenezca a esta 
 
 # 1 · FONDO BASE
 
-## Prompt vigente — v3 · 2026-08-28
+## Prompt vigente — v4 · 2026-08-31
+
+> 🟢 **La paleta quedó decidida y este archivo ya no pregunta.** El autor resolvió el 2026-08-31 que
+> **el juego va siempre en color saturado y no hay paleta base apagada.** El A/B de paleta que tenía la
+> v3 —la desaturada contra la saturada— **está resuelto por decisión, no hace falta generarlo**: gana
+> la saturada. El candidato saturado que ya estaba escrito en la v3 es la base de esta v4.
+>
+> La morgue es **institución**, así que va **saturada y fría**: verde tóxico y violeta profundo con
+> fluorescente frío, no naranjas cálidos. El calor se reserva para el mundo de la música humana.
 
 ### 1.a · Exploración — empezá por acá
 
@@ -38,15 +46,18 @@ Basement morgue of an old Argentine public hospital, hand-painted 2D adventure g
 background, wide establishing shot, eye level raised 15 degrees, thick irregular dark
 ink outlines, flat colour, two-tone shading, dry brush texture, exaggerated forced
 perspective, wide angle lens distortion, walls leaning inward, no straight lines, cracked
-pale green tiles, worn linoleum, cold overhead fluorescent light, charcoal ink and
-petrol blue and dirty bone palette, empty floor across the lower third
---ar 16:9 --stylize 180 --chaos 8 --no text, watermark, ui, faces, crowd, gore, blood, melted, drooping, soft gradients, photographic perspective
+toxic acid green tiles, worn linoleum, deep violet shadows, cold overhead fluorescent
+light, saturated vibrant bold colours, dirty bone accents, empty floor across the lower third
+--ar 16:9 --stylize 180 --chaos 8 --v 8.2 --no text, watermark, ui, faces, crowd, gore, blood, melted, drooping, photo, realistic
 ```
 
 📌 **De este lote sale la semilla de estilo de todo el juego.** La Guía de arte la tiene como *"pendiente
 de elegir tras la primera exploración de la morgue"*, y esta es esa exploración. Cuando haya un render
 que la cumpla, **guardá su `--seed` y su `--sref` en la Guía de arte** y usalos en los otros nueve
 escenarios y en todos los assets. Es la decisión más barata ahora y la más cara tarde.
+
+📌 **Y de este lote salen también los hex exactos de la paleta saturada**, que la Guía de arte dejó
+🟡 *"a confirmar contra el primer render saturado"*. Son las dos cosas que este lote tiene que cerrar.
 
 ### 1.b · Fondo base completo
 
@@ -60,57 +71,33 @@ rapidly to a small background, bold graphic silhouettes, hard edged triangular s
 solid heavy volumes, back wall covered by a grid of small closed metal personal-effects
 lockers, a plain metal desk against the right wall, a wide heavy service door at the far
 right, a plain swinging door on the left, a square
-recessed metal plate set into the floor in front of the service door, cracked pale
-green wall tiles, worn linoleum, cold overhead fluorescent tubes, charcoal ink, petrol
-blue, dull hospital green and dirty bone palette, empty walkable floor across the lower
+recessed metal plate set into the floor in front of the service door, cracked toxic acid
+green wall tiles, worn linoleum, deep violet shadows, cold overhead fluorescent tubes,
+saturated vibrant bold colours, charcoal ink and dirty bone accents, high contrast
+stylised gradients, empty walkable floor across the lower
 third, three depth planes, dark occluding foreground frame
---ar 16:9 --stylize 180 --chaos 8 --no text, lettering, signage, watermark, signature, ui, faces, crowd, gore, blood, gurney, trolley, bed, melted, drooping, soft gradients, photographic perspective
+--ar 16:9 --stylize 180 --chaos 8 --v 8.2 --no text, lettering, signage, watermark, signature, ui, faces, crowd, gore, blood, gurney, trolley, bed, melted, drooping, photo, realistic
 ```
 
-### 1.c · A/B de paleta — la desaturada contra la saturada
+### ~~1.c · A/B de paleta~~ — 🟢 resuelto por decisión, ya no se genera
 
-**La Guía de arte tiene una decisión abierta:** la paleta base es deliberadamente apagada, y el aporte del autor en
-R22 pide *"toxic greens, deep purples, fiery oranges"*. Se decide mirando, no discutiendo.
+**La Guía de arte tenía una decisión abierta** —la paleta base apagada contra el aporte de R22 con
+*"toxic greens, deep purples, fiery oranges"*— y este archivo proponía resolverla mirando dos renders.
 
-🔬 **Cómo hacer que la comparación sirva de algo — aislá la variable:**
+**El autor la resolvió el 2026-08-31 sin necesidad del A/B: el juego va siempre saturado.** No hay
+paleta base apagada. El A/B ya no tiene pregunta que contestar.
 
-1. Generá **1.b** (desaturada) y anotá el `--seed` del render que más te guste.
-2. Volvé a correr **con ese mismo `--seed`**, cambiando **únicamente las palabras de paleta**.
-3. Todo lo demás idéntico: misma arquitectura, misma luz, misma composición.
+📌 **Lo que sí sobrevive del método, y sirve para el próximo A/B que haga falta:** para aislar una
+variable de verdad **no alcanza repetir la `--seed`**. La seed reproduce la misma imagen solo con el
+prompt **idéntico**; si cambiás las palabras, la composición cambia igual. Un A/B honesto se hace
+generando el base, eligiendo el render, y **editando ese archivo** con el edit model de V8.2 —
+inpainting o retexture— o pasándolo como `--sref`.
 
-**Sin el mismo seed no estás comparando paletas: estás comparando dos imágenes distintas.**
-
-```
-Basement morgue of an old Argentine public hospital, hand-painted 2D adventure game
-background, wide establishing shot, eye level raised 15 degrees, thick irregular dark
-ink outlines, flat colour with two-tone shading, dry brush texture, exaggerated forced
-perspective, wide angle lens distortion, no straight lines anywhere, walls leaning
-inward, skewed doorways, aggressively tapering furniture, massive foreground shrinking
-rapidly to a small background, bold graphic silhouettes, hard edged triangular shadows,
-solid heavy volumes, back wall covered by a grid of small closed metal personal-effects
-lockers, a plain metal desk against the right wall, a wide heavy service door at the far
-right, a plain swinging door on the left, a square recessed metal plate set into the
-floor in front of the service door, cracked toxic acid green wall tiles, deep violet
-shadows, one hot orange light source, saturated vibrant bold primary colours, high
-contrast stylised gradients, empty walkable floor across the lower third, three depth
-planes, dark occluding foreground frame
---ar 16:9 --stylize 180 --chaos 8 --seed <EL MISMO DE 1.b> --no text, lettering, signage, watermark, signature, ui, faces, crowd, gore, blood, gurney, trolley, bed, melted, drooping, soft gradients, photographic perspective
-```
-
-### Qué pregunta contesta el A/B, y no es "cuál es más linda"
-
-**La saturada va a ser más linda. Eso no es la pregunta.** Las tres que importan:
-
-| Pregunta | Por qué decide |
-|----------|----------------|
-| **¿La saturada sigue leyéndose como institución muerta?** | Si la morgue queda *divertida*, se rompe el arco: no hay a dónde subir cuando vuelva la música |
-| **¿La desaturada aguanta un trailer?** | Es el primer plano del demo y el demo es para pedir plata. Si se ve barro, el arco no importa |
-| **¿Se distinguen a simple vista de un escenario de música humana?** | Compará las dos contra lo que imaginás para el BAR 27. **Si la morgue saturada se parece al BAR 27, la morgue va desaturada** |
-
-🟡 **Mi apuesta, para que quede escrita y se pueda verificar contra el render:** la saturada va a ganar
-en atractivo y a perder en significado, y **la respuesta buena va a ser intermedia** — la arquitectura y
-la luz de la saturada con la paleta apagada de la Guía de arte. Es decir: **subir el contraste y la dureza de la luz
-sin subir la saturación del color.** Pero es una apuesta; el render manda.
+⚠️ **Lo que la decisión le saca al arco, y hay que compensarlo acá:** el arco tenía un eje extra —el
+mundo desaturado que se saturaba cuando volvía la música— y ese eje ya no existe. La morgue ahora se
+tiene que distinguir del BAR 27 por los tres que quedan: **fría contra cálido**, **vacía contra
+acumulado**, **repetitiva contra asimétrico**. Por eso el fondo dice `cold overhead fluorescent` y la
+grilla de lockers: **son el eje del arco, no decoración.**
 
 
 ### Por qué el fondo NO lleva las camillas
@@ -215,7 +202,7 @@ single old steel hospital gurney on castors, three quarter side view, hand-paint
 game asset, thick irregular dark ink outline, flat colour with two-tone shading, dull
 hospital green and charcoal ink palette, lit from directly above by cold fluorescent
 light, visible frame legs and lower tray shelf, plain flat mid grey background
---ar 4:3 --style raw --stylize 180 --sref <URL DEL FONDO APROBADO>
+--ar 4:3 --style raw --stylize 180 --chaos 8 --v 8.2 --sref <URL DEL FONDO APROBADO>
 --no shadow, background scenery, room, floor, tiles, text, watermark, people
 ```
 
@@ -229,8 +216,8 @@ light, visible frame legs and lower tray shelf, plain flat mid grey background
 ```
 single crumpled white hospital sheet draped over nothing, hand-painted 2D game asset,
 thick irregular dark ink outline, flat colour with two-tone shading, dirty bone white
-with petrol blue shadows, lit from directly above, plain flat mid grey background
---ar 1:1 --style raw --stylize 180 --sref <URL DEL FONDO APROBADO>
+with deep violet shadows, saturated, lit from directly above, plain flat mid grey background
+--ar 1:1 --style raw --stylize 180 --chaos 8 --v 8.2 --sref <URL DEL FONDO APROBADO>
 --no shadow, background scenery, bed, room, text, watermark
 ```
 
@@ -239,8 +226,8 @@ with petrol blue shadows, lit from directly above, plain flat mid grey backgroun
 ```
 a human figure lying under a white sheet on a flat surface, bare feet sticking out at
 the near end, hand-painted 2D game asset, thick irregular dark ink outline, flat colour
-with two-tone shading, dirty bone white and petrol blue, lit from directly above,
-plain flat mid grey background --ar 4:3 --style raw --stylize 180
+with two-tone shading, dirty bone white with deep violet shadows, saturated, lit from directly above,
+plain flat mid grey background --ar 4:3 --style raw --stylize 180 --chaos 8 --v 8.2
 --sref <URL DEL FONDO APROBADO> --no shadow, gore, blood, face, room, text, watermark
 ```
 
@@ -261,7 +248,7 @@ suciedad— el jugador cree que la diferencia importa.
 close up of a metal clipboard with a printed form on it lying on a metal desk,
 hand-painted 2D game art, thick irregular dark ink outline, flat colour with two-tone
 shading, lit from directly above, plain flat mid grey background --ar 4:3 --style raw
---stylize 180 --sref <URL DEL FONDO APROBADO> --no shadow, text, lettering, watermark, room
+--stylize 180 --chaos 8 --v 8.2 --sref <URL DEL FONDO APROBADO> --no shadow, text, lettering, watermark, room
 ```
 
 📌 `--no text` **a propósito**: se quiere el objeto vacío. Las líneas *"8:10 — Juan Pérez — Felipe
@@ -282,7 +269,7 @@ Plano de detalle por si hace falta reforzar la pared:
 ```
 close up of a grid of small closed metal personal effects lockers in a hospital
 basement, one locker open and empty, hand-painted 2D game art, thick irregular dark ink
-outline, flat colour, cold light from above --ar 4:3 --style raw --stylize 180
+outline, flat colour, cold light from above --ar 4:3 --style raw --stylize 180 --chaos 8 --v 8.2
 --sref <URL DEL FONDO APROBADO> --no text, numbers, watermark, people
 ```
 
@@ -292,7 +279,7 @@ outline, flat colour, cold light from above --ar 4:3 --style raw --stylize 180
 single small cardboard toe tag with a string loop, hand-painted 2D game item, thick
 irregular dark ink outline, flat colour with two-tone shading, dirty bone card,
 centred, front lighting from upper left, plain bone neutral background --ar 1:1
---style raw --stylize 180 --sref <URL DEL FONDO APROBADO>
+--style raw --stylize 180 --chaos 8 --v 8.2 --sref <URL DEL FONDO APROBADO>
 --no shadow, text, lettering, watermark, hand, foot
 ```
 
@@ -319,8 +306,8 @@ sacan de acá y de ningún otro lado.**
 set of hand-painted 2D game props for an old hospital basement, isolated on a plain
 flat mid grey background: a battered cleaning trolley with a mop bucket, a dented metal
 waste bin, a worn office chair, thick irregular dark ink outlines, flat colour with
-two-tone shading, dull hospital green and charcoal palette, lit from directly above
---ar 3:2 --style raw --stylize 180 --sref <URL DEL FONDO APROBADO>
+two-tone shading, toxic acid green and charcoal palette, saturated bold colours, lit from directly above
+--ar 3:2 --style raw --stylize 180 --chaos 8 --v 8.2 --sref <URL DEL FONDO APROBADO>
 --no shadow, room, floor, text, watermark, people
 ```
 
@@ -369,6 +356,57 @@ nada es la **puerta al pasillo (8)**: es el único sin función de puzzle.
   `--sref`. Hasta entonces este escenario **no se puede considerar arte final**, solo exploración.
 
 ## Versiones anteriores
+
+### v3 · 2026-08-28 — 🟡 **superada**
+
+**Por qué se reemplazó — la paleta:** el 2026-08-31 el autor cerró la contradicción que la Guía de arte
+tenía abierta y decidió que **el juego va siempre en color saturado, sin paleta base apagada.** Esta
+versión estaba construida sobre la paleta apagada (`petrol blue`, `dull hospital green`, `pale green
+tiles`) y encima **proponía un A/B para decidirla**, que ya no hace falta: la decisión lo resolvió.
+
+**Tres cosas más que se corrigieron en el mismo salto:**
+
+1. **`--no soft gradients` y `--no photographic perspective`.** Midjourney toma cada palabra del `--no`
+   por separado, así que esas dos dejaban sueltos **`gradients`** y **`perspective`** — y la Guía de arte
+   **exige** perspectiva forzada de ojo de pez y gradientes muy estilizados. **El prompt se peleaba con
+   el estilo aprobado del juego.** Reemplazados por `photo, realistic`.
+2. **Ningún prompt pineaba `--v`.** El default de la cuenta es V8.1, así que lo que salía de esta
+   versión **no era del modelo que decía la biblia**, y no había forma de saberlo mirando el archivo.
+   Ahora todos llevan `--v 8.2`.
+3. **Los prompts de la capa 2 no llevaban `--chaos 8`**, que la Guía de arte manda para todo prompt.
+
+**Imágenes que salieron de esta versión:** ninguna registrada con trazabilidad. ⚠️ El PNG
+`Alkimer_Basement_morgue_of_an_old_Argentine_public_2.png` tiene un sidecar cuyo prompt **no coincide
+con ninguna versión de este archivo** (dice *"leaning verticals and sagging curves"*, que no está ni en
+la v1 ni en la v3) y **sin un solo parámetro guardado**. Es de una versión intermedia que nunca se
+escribió acá: **no se puede reproducir y no sirve como referencia de estilo.**
+
+⚠️ **Lo que quedó pendiente y NO se tocó en la v4:** los siete prompts de la capa 2 siguen con
+`--style raw` mientras el fondo no lo lleva, así que **los assets van a salir con otro acabado que la
+habitación.** Es la decisión 2 de `gdd/debates/2026-08-31_version_midjourney_propuesta.md` y **necesita
+al autor** — no se resolvió por iniciativa propia.
+
+<details>
+<summary>Prompt del fondo base de la v3, completo</summary>
+
+```
+Basement morgue of an old Argentine public hospital, hand-painted 2D adventure game
+background, wide establishing shot, eye level raised 15 degrees, thick irregular dark
+ink outlines, flat colour with two-tone shading, dry brush texture, exaggerated forced
+perspective, wide angle lens distortion, no straight lines anywhere, walls leaning
+inward, skewed doorways, aggressively tapering furniture, massive foreground shrinking
+rapidly to a small background, bold graphic silhouettes, hard edged triangular shadows,
+solid heavy volumes, back wall covered by a grid of small closed metal personal-effects
+lockers, a plain metal desk against the right wall, a wide heavy service door at the far
+right, a plain swinging door on the left, a square
+recessed metal plate set into the floor in front of the service door, cracked pale
+green wall tiles, worn linoleum, cold overhead fluorescent tubes, charcoal ink, petrol
+blue, dull hospital green and dirty bone palette, empty walkable floor across the lower
+third, three depth planes, dark occluding foreground frame
+--ar 16:9 --stylize 180 --chaos 8 --no text, lettering, signage, watermark, signature, ui, faces, crowd, gore, blood, gurney, trolley, bed, melted, drooping, soft gradients, photographic perspective
+```
+
+</details>
 
 ### v1 · anterior a 2026-08-27 — 🟡 **superada**
 
