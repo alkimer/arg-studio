@@ -122,7 +122,15 @@
   respiran. Desgaste dibujado, manchas y grietas selectivas, nunca ruido uniforme. Sin texto crítico
   generado dentro de la imagen: carteles y documentos se agregan como assets controlados.
 - **Semilla de estilo canónica:** pendiente de elegir tras la primera exploración de la morgue.
-  Hasta entonces: Midjourney V7, `--stylize 180`, `--chaos 8`; no inventar `--sref` ni `--seed`.
+  Hasta entonces: `--stylize 180`, `--chaos 8`; no inventar `--sref` ni `--seed`.
+- **Versión del modelo** 🟢 *(decisión del autor, 2026-08-31)*: **Midjourney V8.2**, la más nueva.
+  **Todo prompt escribe `--v 8.2`** — el default de la cuenta es V8.1, así que sin pinearlo sale de
+  la versión anterior, y un prompt sin versión no es reproducible.
+  - ⚠️ **Costo asumido de ir a V8.2:** la consistencia de personaje **no es un parámetro**. Se logra
+    con el *edit model* adjuntando hasta 4 imágenes de referencia en la interfaz, y **eso no se
+    escribe en el prompt**. Por eso todo `.md` de personaje lleva un bloque **⚠️ ADVERTENCIA** con la
+    imagen madre y las referencias usadas: sin él, el prompt versionado no reproduce el asset.
+  - `--cref` (V6) y `--oref` (V7) **no existen en V8.2**. Tampoco los multi-prompts `::`.
 - **Reglas de items de inventario:** misma tinta y sombreado en dos tonos, fondo hueso neutro,
   objeto centrado, luz frontal-superior desde la izquierda, `--ar 1:1`, sin sombra proyectada ni
   texto.
