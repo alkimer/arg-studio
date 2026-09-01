@@ -41,7 +41,7 @@ accionable:
 |---|---|
 | Medio y técnica | ✅ con prohibiciones explícitas (nada de volumen 3D, fotográfico ni aerógrafo) |
 | Lenguaje de formas | ✅ **las cuatro reglas de Peter Chan (R22)** — la parte más valiosa y la más traducible a prompt |
-| Paleta | ✅ 5 colores base + 2 acentos… **en hex** (ver hueco 2) |
+| Paleta | 🟢 **decidida el 2026-08-31: siempre saturada.** 3 colores fijos con hex + familias saturadas sin hex todavía (ver huecos 2 y 3) |
 | Iluminación | ✅ una fuente dominante, gradientes duros, fluorescente institucional |
 | Sangrado atmosférico | ✅ y está bien explicado como paso de composición obligatorio |
 | Composición y cámara | ✅ `--ar 16:9`, 2.5D, 10–15°, tres planos, marco oclusivo, 30% de piso libre |
@@ -86,34 +86,36 @@ inventario / personaje), porque hoy esas cuatro se están escribiendo distinto s
 
 ---
 
-## Hueco 2 🔴 — la paleta está en hex, y Midjourney no lee hex
+## Hueco 2 🔴 — la paleta no tiene palabras de prompt
 
-La biblia define siete colores así:
+*(Reescrito el 2026-08-31 después de resolverse el hueco 3. Se achicó, pero no desapareció.)*
 
-```
-tinta carbón #211E1A · azul petróleo #07566C · verde hospital apagado #789487
-hueso sucio #E4DCC8 · gris violáceo #696579
-acentos: óxido #C65A32 · rojo rock #9B2937
-```
+Después de la decisión, la paleta tiene **dos mitades con problemas distintos:**
 
-**Y no da el equivalente en palabras.** El prompt necesita palabras, así que cada escenario inventa la
-traducción:
+**Mitad 1 — los tres colores fijos, que sí tienen hex y no tienen palabra canónica:**
 
-| Hex | morgue | playón |
-|---|---|---|
-| `#211E1A` | `charcoal ink` | `charcoal ink` ✅ |
-| `#07566C` | `petrol blue` | `petrol blue` ✅ |
-| `#789487` | `dull hospital green` · `hospital green` · `sickly green` · `teal` 🔴 | *(no aparece)* |
-| `#E4DCC8` | `dirty bone palette` · `dirty bone white` · `dirty bone card` | `dirty bone palette` |
-| `#C65A32` | *(no aparece)* | `rust` · `rust accents` |
-| `#696579` | *(no aparece como palabra)* | `violet shadows` |
+| Hex | Qué es | morgue | playón |
+|---|---|---|---|
+| `#211E1A` tinta carbón | el contorno | `charcoal ink` | `charcoal ink` ✅ coinciden |
+| `#E4DCC8` hueso sucio | el neutro | `dirty bone palette` · `dirty bone white` · `dirty bone card` | `dirty bone palette` |
+| `#C65A32` óxido | material | *(no aparecía)* | `rust` · `rust accents` |
 
-Los dos primeros aguantaron **por suerte, no por sistema**. El verde hospital ya derivó a cuatro
-nombres en un solo archivo, y dos de ellos (`teal`, `sickly green`) son colores distintos del que dice
-el hex.
+Coinciden **por suerte, no por sistema**: nada garantiza que el próximo escenario diga `charcoal ink` y
+no `dark charcoal` o `ink black`.
 
-**Cómo se cierra:** una tabla hex → palabra de prompt en la biblia, una fila por color, y que sea la
-única fuente. Es la tabla más barata de escribir y la que más deriva evita.
+**Mitad 2 — las familias saturadas, que no tienen hex ni palabra fija.** La biblia las nombra con las
+palabras del autor: *verdes tóxicos, púrpuras profundos, naranjas ardientes, primarios y secundarios
+audaces*. En los prompts ya aparecen como `toxic acid green`, `deep violet`, `fiery orange`,
+`saturated vibrant bold colours` — **pero eso lo elegí al aplicar la decisión, no está en la biblia.**
+
+⚠️ **Evidencia de que el problema es real, y es de antes de la decisión:** el verde apagado que se cayó
+había derivado a **cuatro nombres distintos en un solo archivo** — `dull hospital green`,
+`hospital green`, `sickly green` y `teal`. Dos de ellos son colores diferentes del que decía el hex. Si
+pasó con un color definido, va a pasar con los saturados que **todavía no tienen número.**
+
+**Cómo se cierra:** una tabla en la biblia con **una fila por color y una sola palabra de prompt
+aprobada** — las tres fijas ahora, y las saturadas cuando el primer render dé sus hex. Es la tabla más
+barata de escribir y la que más deriva evita.
 
 ---
 
