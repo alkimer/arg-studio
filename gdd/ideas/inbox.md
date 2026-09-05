@@ -28,6 +28,7 @@ implementar ahora**, pero que no se deben perder.
 | 002 | 2026-08-26 | *Is This What We Want?*, el álbum silencioso firmado por más de mil músicos, como item de inventario: un disco de silencio |
 | 003 | 2026-08-26 | La "planta de faso": mejor amiga de Tocho, o del bajista. Viene marcada como WIP en `A ROCK GAME _ VER 2.docx` y nunca se decidió si entra |
 | 004 | 2026-08-26 | El chiste de noquear a un muerto: Cristian ya está muerto y aun así pierde el conocimiento del palazo del captador. Dejarlo sin comentar o hacerlo explícito |
+| 005 | 2026-09-05 | tal vez la pelea final sea con la IA , dado que fue ella quien "via ondas tambien cooptó a Kelin Duma" y es la que planeó todo . y podría entrenar un modelito chiquito con dialogos de aventruas graficas, y tirarle un prompt y que el usuario tenga que chatear cn ella hasta descubir como "apagarla" o algo así |
 
 ## Implementadas
 
