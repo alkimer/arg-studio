@@ -66,8 +66,8 @@
 | 6 | Reparto secundario | 🟡 | Faltan el bajista y el 5º miembro |
 | 7 | Arco principal | 🟡 | Actos I y II en pie; punto medio y clímax sin votar |
 | 8 | Temas y motivos | 🟡 | El pivote da un tema fuerte: humano vs. generado |
-| 9 | Guía de arte | 🔴 | **Vacío. Bloquea toda la producción de arte** |
-| 10 | Alcance | 🔴 | Ninguna cifra |
+| 9 | Guía de arte | 🔴 | Vacía en esta versión (R6). **Se llenó después, directo en `historia_macro.md` §9 (R22), y ya está 🟢 aprobada** — esta fila no se actualiza retroactivamente porque la Guía de arte no viaja por versiones de idea, viaja directo en la biblia |
+| 10 | Alcance | 🔴 | Ninguna cifra para el juego completo (**sigue así**). El demo sí tiene alcance concreto desde R8 — ver `## 10. Alcance` más abajo y `gdd/modo_demo.md` |
 | 11 | Glosario | 🟡 | AMNÉSICOS, el Evento, policía del arte, música real: cerrados |
 
 ---

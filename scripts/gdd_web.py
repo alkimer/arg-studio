@@ -294,6 +294,8 @@ def resumen() -> dict:
         for eid, e in (reg.get(tipo) or {}).items():
             f = ficha_de(e, eid, tipo)
             imgs = imagenes_de(eid, tipo)
+            if not f and e.get("estado") not in ("descartado", "archivado"):
+                fuera.append(eid)
             ents[eid] = {
                 **e, "id": eid, "tipo": tipo,
                 "ficha": str(f.relative_to(REPO)) if f else None,

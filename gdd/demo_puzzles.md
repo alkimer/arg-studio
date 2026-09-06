@@ -5,6 +5,12 @@
 >
 > **Reordenado en R10** con la ruta definitiva del autor: la tapera va en el medio, no al final, y
 > el demo cierra en la tumba de Axel.
+>
+> 🔴 **La sección "2 · Morgue del Penna" quedó superada por el rediseño de R18-R21** — ver el
+> aviso al inicio de esa sección y el canon en `gdd/walkthroughs/morgue_v4.md`. El resto del
+> documento (BAR 27, ambulancia, portal, tapera, pueblo, casa, cementerio) sigue vigente. Los
+> totales de escenarios/puzzles de abajo **no están recalculados** contra el rediseño: son los de
+> R10, no los actuales.
 
 ## La ley de diseño
 
@@ -25,14 +31,17 @@ jugador reconocen un objeto musical, un ritmo, una notación; nadie más en el p
 |---|--------|-----------|---------|
 | 0 | Intro | cinemática | — |
 | 1 | El trato | `esc_bar_27` (estado 0) | 1 |
-| 2 | El escape | `esc_morgue_penna` | 5 |
+| 2 | El escape | `esc_morgue_penna` (+ `esc_playon_penna`, R21)* | 5* |
 | 3 | El traslado | `esc_ambulancia` | 2 |
 | 4 | El portal | `esc_lopez_lecube` + `esc_iglesia_lopez_lecube` | 2 |
 | 5 | El arsenal | `esc_la_tapera` | 4 |
 | 6 | El pueblo | `esc_la_sede` | 2 |
 | 7 | La casa | `esc_casa_infancia` | 2 |
 | 8 | La tumba | `esc_cementerio_felipe_sola` | 2 |
-| | **Total** | **9 escenarios** | **20** |
+| | **Total** | **9 escenarios** (10 con `esc_playon_penna`)* | **20*** |
+
+**\* fila y total sin recalcular tras R18-R21** — ver el aviso de la sección 2 y
+`gdd/walkthroughs/morgue_v4.md` para el desglose real.
 
 **Tres de los nueve comparten el kit de arte de pueblo** (La Sede, la casa, el cementerio), y la
 ambulancia es un interior mínimo. Coste real ≈ 7 escenarios.
@@ -57,6 +66,14 @@ y de paso activa el contrato-servilleta que estaba propuesto sin función desde 
 ---
 
 ## 2 · Morgue del Penna — el escape
+
+> 🔴 **SUPERADO (R18-R21).** Los cinco puzzles de esta sección son el diseño *anterior* al
+> rediseño de la morgue y el playón. El diseño vigente es 📗 **`gdd/walkthroughs/morgue_v4.md`**
+> (canon). Cayeron `pz_cambio_de_etiqueta`, `pz_los_zapatos`, `pz_el_silencio` y `pz_ponerse_frio`
+> — el motivo de cada uno está en su campo `nota` de `gdd/entidades.json`. Los reemplazan
+> `pz_la_ropa`, `pz_leer_la_planilla`, `pz_la_placa` y `pz_hacerse_cargo` → `pz_el_traslado`, y se
+> agrega el escenario `esc_playon_penna`. Se conserva esta sección como registro de por qué se
+> intentó así primero; no usarla para diseñar ni para producir arte.
 
 Despierta **de pie** al lado de la camilla, con su traje roto y la etiqueta en el dedo del pie.
 El camillero **no está en la sala**: está en la oficina de al lado, con la radio, visible por una

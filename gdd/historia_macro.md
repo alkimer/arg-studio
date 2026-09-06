@@ -1,8 +1,12 @@
 # Historia Macro — <Título provisional del juego>
 
-> Estado: **vacío / en construcción**. Este fichero lo rellena el `agente-orquestador`
-> en diálogo con el usuario (Nivel 0). Es la única fuente de verdad del canon:
-> si algo no está aquí escrito, no es canon.
+> Estado: **parcial.** Las secciones 9 (Guía de arte) y 10 (Sistema de interacción) están
+> completas y con decisiones aprobadas hasta R22 — son el contrato vigente para arte y para
+> Adventure Creator. Las secciones 1 a 8 (pitch, tono, universo, protagonista, antagonista,
+> reparto, arco, temas) siguen en placeholder: ese contenido vive hoy en
+> `gdd/ideas/idea_v06.md` (vigente) y todavía no fue promovido a canon formal aquí. Este fichero
+> lo rellena el `agente-orquestador` en diálogo con el usuario (Nivel 0). Es la única fuente de
+> verdad del canon: si algo no está aquí escrito, no es canon.
 
 ## 1. Pitch
 <Una frase: quién es el protagonista, qué quiere, qué se lo impide.>

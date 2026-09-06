@@ -77,6 +77,18 @@ Donde coinciden. Es lo más valioso del debate: material blindado.
 *(vacío hasta que el usuario apruebe. Después: qué se cambió y en qué archivo.)*
 ```
 
+## Barrida de vigencia — al aplicar un ✅ que descarta algo
+
+**Si un ✅ hace que un `esc_/npc_/item_/pz_` pase a `descartado` o `archivado` en `entidades.json`,
+corré `python3 scripts/validar.py` después de guardarlo.** Va a listar como aviso cada documento
+que todavía cita ese id (`` `{id}` está *descartado*... se sigue citando en <archivo> ``) — es la
+lista exacta de qué más hay que tocar o marcar como superado. **Doce diseños de puzzle de la
+morgue murieron** en distintas rondas y `gdd/demo_puzzles.md` siguió describiéndolos durante
+varias rondas más porque nadie volvió a barrer quién los citaba todavía; ese aviso existe para que
+no se repita. Anotá en **Aplicado** qué documentos quedaron corregidos y cuáles quedaron con un
+aviso a propósito (por ejemplo, una sección "Versiones anteriores" que cita el id justamente para
+explicar por qué se cayó).
+
 ## Qué le decís al usuario
 
 Corto y accionable, en este orden:

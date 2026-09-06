@@ -356,35 +356,43 @@
     },
     "item_ouija": {
       "nombre": "La ouija — generador jailbreakeado",
-      "estado": "archivado"
+      "estado": "archivado",
+      "nota": "De idea_v03/idea_v05: interfaz del generador de IA. Esa rama quedó archivada en R5 (idea_v06): el modelo está enchufado a la antena de IMPACTO FM, no hay interfaz de ouija."
     },
     "item_barra_busqueda": {
       "nombre": "Barra de búsqueda como objeto físico",
-      "estado": "archivado"
+      "estado": "archivado",
+      "nota": "De idea_v03/idea_v05: interfaz para pedirle canciones al generador. Archivada junto con esa rama en R5 (idea_v06)."
     },
     "item_contrato_2019": {
       "nombre": "El contrato de cesión de voz",
-      "estado": "archivado"
+      "estado": "archivado",
+      "nota": "De idea_v05: el PDF de cesión de voz de Axel. Incompatible con el pivote de R5 (idea_v06): Axel no firmó nada, encontró el modelo. Ver idea_v06.md § Ramas, 'Muerto con v05'."
     },
     "item_gallo": {
       "nombre": "Un gallo en el agudo",
-      "estado": "archivado"
+      "estado": "archivado",
+      "nota": "De idea_v03/idea_v05: imperfección humana para el puzzle anti-perfección del estudio de grabación. Esa rama quedó archivada en R5, pero idea_v06.md § Ramas marca ese puzzle como 'rescatable' — por eso archivado y no descartado."
     },
     "item_silla_cruje": {
       "nombre": "La silla que cruje",
-      "estado": "archivado"
+      "estado": "archivado",
+      "nota": "De idea_v03/idea_v05: imperfección humana para el puzzle anti-perfección del estudio de grabación. Ver nota de item_gallo — misma rama, mismo motivo de archivo."
     },
     "item_tos": {
       "nombre": "La tos de Palito",
-      "estado": "archivado"
+      "estado": "archivado",
+      "nota": "De idea_v03/idea_v05: imperfección humana para el puzzle anti-perfección del estudio de grabación. Ver nota de item_gallo — misma rama, mismo motivo de archivo."
     },
     "item_toma_falsa": {
       "nombre": "Un arranque en falso",
-      "estado": "archivado"
+      "estado": "archivado",
+      "nota": "De idea_v03/idea_v05: imperfección humana para el puzzle anti-perfección del estudio de grabación. Ver nota de item_gallo — misma rama, mismo motivo de archivo."
     },
     "item_cuerda_cortada": {
       "nombre": "Una cuerda cortada",
-      "estado": "archivado"
+      "estado": "archivado",
+      "nota": "De idea_v03/idea_v05: imperfección humana para el puzzle anti-perfección del estudio de grabación. Ver nota de item_gallo — misma rama, mismo motivo de archivo."
     }
   },
   "puzzles": {

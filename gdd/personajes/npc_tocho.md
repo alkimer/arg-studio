@@ -24,7 +24,9 @@
 ## 3. Diseño de voz y diálogo
 
 - **Registro y vocabulario** 📗 *(R5)* — **Dos registros con interruptor**, no transición gradual. **Tocho oficinista**: pasivo, cortés, muletillas de oficina ("y bueno", "ver si se puede", "en principio"), frases que se apagan antes de terminar. **Tocho rockero**: crudo, rápido, insulto cariñoso, jerga de músico.
-- **El interruptor** 📗 *(R5)* — Cambia **en la vieja habitación**, con la ropa. Se saca el saco y la corbata y cambia de voz en la misma escena.
+- **El interruptor** 📗 *(R5, reubicado en R10)* — Cambia **en la tapera**, con la ropa que le da
+  Palito (`pz_la_pared_secreta`), no en la vieja habitación: R10 reordenó la ruta del demo y puso
+  la tapera antes que la casa de la infancia. Se saca el saco y la corbata y cambia de voz ahí.
   - ⚠️ **Riesgo asumido:** la escena es temprana, así que el contraste se gasta rápido y quedan dos actos con una sola voz.
   - 🟡 **Mitigación propuesta:** que sobrevivan **restos** del oficinista. El tic de acomodarse una corbata que ya no lleva, y una muletilla de oficina que se le escapa en el momento menos apropiado —en el estudio, en el asalto final—. El contraste sigue rindiendo sin necesidad de dos voces completas.
 - **Ritmo de habla** 📗 *(R5)* — Oficinista: lento, frases inconclusas. Rockero: rápido, interrumpe.
@@ -65,15 +67,15 @@
 - **Qué entrega** — n/a.
 - **Habilidad que aporta** 🟡 — Es el único que **conoce las canciones**: voz y primera guitarra. En el asalto final tiene que estar delante, que es exactamente lo que menos quiere.
 - **Qué le devuelve la memoria** 📗 *(R5)* — **De golpe, en el BAR 27.** Sale lúcido del primer acto: recupera toda su memoria de una vez y el resto del juego es rescatar a los demás.
-  - 🟡 La **Gibson** en la vieja habitación deja de ser el disparador y pasa a ser la **confirmación física** de lo que ya recordó. Sigue siendo la escena del cambio de ropa y de voz.
+  - 🟡 *(desactualizado por R10 — ver arriba)* La **Gibson** en la vieja habitación deja de ser el disparador y pasa a ser la **confirmación física** de lo que ya recordó. **Ya no es la escena del cambio de ropa y de voz — esa se mudó a la tapera (`pz_la_pared_secreta`)**; para cuando llega a buscar la Gibson ya está vestido de rockero.
 
 ## 7. Estados y assets
 
 | Estado | Cuándo | Qué cambia visualmente | Qué cambia en diálogo |
 |--------|--------|------------------------|-----------------------|
 | **Oficinista** 📗 | Intro y hospital | Saco y corbata, ojeras, hombros caídos | Registro pasivo de oficina, frases que se apagan |
-| **Bata de hospital** 🟡 | Escape del Penna | Bata, pies descalzos, vía en el brazo | Igual que oficinista, más desorientado |
-| **Rockero** 📗 | Desde la vieja habitación | Look rollinga completo: campera de cuero, remera "rockstar", Gibson | Registro crudo, rápido, interrumpe |
+| **Escape del Penna** 📗 *(morgue_v4, R18-R21)* | Desde el despertar hasta vestirse | **Desnudo, con un blureado** — no bata de hospital. Se viste con su propia ropa del cajón 14 (`pz_la_ropa`) | Igual que oficinista hasta vestirse: *"¿Qué esperaban ver? Tengan un poco de piedad."* |
+| **Rockero** 📗 *(R10: en la tapera, no en la vieja habitación)* | Desde `pz_la_pared_secreta` | Look rollinga completo: campera de cuero, remera "rockstar", Gibson (recién en la casa de la infancia) | Registro crudo, rápido, interrumpe |
 
 - **Sprites necesarios** — Walk cycle completo en los tres estados. Es el personaje jugable: el asset más caro del juego.
 - **Hoja de expresiones** — Sí, la más completa: neutro, sorpresa, vergüenza, cansancio, decisión, y una de "se está acordando" para la escena del BAR 27.

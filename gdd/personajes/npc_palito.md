@@ -16,7 +16,7 @@
 ## 2. Psicología y motivación
 
 - **Motivación principal** 🟡 — Que no le encuentren la colección. Su objetivo es **no ser protagonista**, y el juego lo obliga a serlo.
-- **Conflicto interno / defecto** 🟡 — **Paranoia**, justificada, que es lo peor: tiene razón. La policía del rock existe 📗 y sí encarcela. Su defecto no es el miedo sino la desconfianza aplicada a todos por igual.
+- **Conflicto interno / defecto** 🟡 — **Paranoia**, justificada, que es lo peor: tiene razón. La policía del arte existe 📗 y sí encarcela. Su defecto no es el miedo sino la desconfianza aplicada a todos por igual.
 - **Filosofía / visión del mundo** 🟡 — "Todo se termina perdiendo, así que hay que esconderlo bien." Conservacionista, no militante.
 - **Miedos y deseos** 🟡 — Teme el allanamiento. Y desea, con una intensidad que le da vergüenza, **que alguien más escuche algo con él**. Lleva veinte años oyendo música solo y con auriculares.
 
@@ -35,9 +35,9 @@
 
 ## 4. Trasfondo
 
-- **Origen y pasado** 📗 — Viejo rockero, el **único REMEMORANTE** de la tierra. Conserva guitarras eléctricas, bajos, amplificadores, baterías, discos, CDs, revistas y remeras de rock, todo escondido en **la tapera**, cerca de Pelicurá. Lo oculta por miedo a la **policía del rock**, que incauta, destruye y encarcela.
+- **Origen y pasado** 📗 — Viejo rockero, el **único REMEMORANTE** de la tierra. Conserva guitarras eléctricas, bajos, amplificadores, baterías, discos, CDs, revistas y remeras de rock, todo escondido en **la tapera**, cerca de Pelicurá. Lo oculta por miedo a la **policía del arte**, que incauta, destruye y encarcela.
 - **Secretos / información clave** 📗 — La pared secreta y el botón. Todo el material de La Babosa: pósters e información con los que se identifica a los ex integrantes. Y **el MP4 con una sola canción cargada**. 🟡 Además: por qué él nunca olvidó. Es la única excepción del planeta y el juego debería explicarla o convertirla en un misterio deliberado.
-- **Relaciones** — Tocho: no se conocían 📗 · Policía del rock: enemigo declarado 📗 · Wason 🔵: enemistados desde 2003, si entra ese personaje.
+- **Relaciones** — Tocho: no se conocían 📗 · Policía del arte: enemigo declarado 📗 · Wason 🔵: enemistados desde 2003, si entra ese personaje.
 
 ## 5. Expresión visual y comportamiento
 
@@ -74,6 +74,6 @@ Sin riesgo. El chiste es su desproporción entre lo social y lo musical, y va co
 
 ## 10. Procedencia y decisiones
 
-- **Del material original:** único REMEMORANTE, qué guarda, la tapera, el miedo a la policía del rock, la púa en el techo como credencial, el botón y la pared secreta, el material de La Babosa, el MP4 de una sola canción.
+- **Del material original:** único REMEMORANTE, qué guarda, la tapera, el miedo a la policía del arte, la púa en el techo como credencial, el botón y la pared secreta, el material de La Babosa, el MP4 de una sola canción.
 - **Cerradas:** "la tapera" es el término fijo, no "el sucucho" (R3) · la tapera es un lugar real cerca de Pelicurá (locaciones).
 - **Abierto:** por qué él no olvidó 🔴 · si sale de la tapera en el tercer acto (decide el presupuesto de sprites) · si entra Wason y con él la enemistad · orden de escenas: Palito antes o después de la vieja habitación.

@@ -20,12 +20,13 @@ sin usar todavía) · ⚫ descartado (se conserva la ficha con el motivo).
 | `npc_kurt` | Kurt | Mentor — encarga la misión | 🟢 | [ficha](npc_kurt.md) |
 | `npc_captador` | El captador del BAR 27 | Soporte cómico | 🟢 | [secundarios](secundarios.md) |
 | — | Los otros cuatro del Club 27 | Sistema de ayuda | 🟢 | [secundarios](secundarios.md) |
-| — | Policía del rock | Fuerza opositora | 🟢 | [secundarios](secundarios.md) |
+| — | Policía del arte | Fuerza opositora | 🟢 | [secundarios](secundarios.md) |
 | — | Cameos del cielo (Poe, Van Gogh, Senna…) | Color | 🟢 | [secundarios](secundarios.md) |
 | — | Acompañante de Kelin | Color | 🟡 en revisión | [secundarios](secundarios.md) |
 | `npc_wason` | Wason | 2º REMEMORANTE cumbiero | 🔵 | [banco](banco.md) |
 | — | "La planta de faso" | Amiga de Tocho o del bajista | 🔵 | [banco](banco.md) |
-| `npc_melo` · `npc_albacea` | MELO · el albacea | Solo si entra la rama de IA | 🔵 contingente | [banco](banco.md) |
+| `npc_melo` | MELO | Interfaz del modelo — contingente | 🔵 | [banco](banco.md) |
+| `npc_albacea` | El albacea | Del BAR 27 — descartado en R5 | ⚫ | [banco](banco.md) |
 
 ## Cómo se trabaja
 

@@ -91,7 +91,7 @@ usuario aprueba. Cada punto queda como ✅ aplicar · ❌ rechazado · ⚖️ de
 
 | Script | Para qué |
 |--------|----------|
-| `validar.py` | **El importante.** Valida la integridad referencial del GDD (ids inexistentes, huérfanos, ciclos, cadenas de inventario abiertas) y **genera** `gdd/RELACIONES.md` y `gdd/ESTADO.md`. `--check` solo valida. |
+| `validar.py` | **El importante.** Valida la integridad referencial del GDD (ids inexistentes, huérfanos, ciclos, cadenas de inventario abiertas, citas a ids ya descartados en documentos vivos) y **genera** `gdd/RELACIONES.md` y `gdd/ESTADO.md`. `--check` solo valida. |
 | `gdd_web.py` | Visor y editor web del GDD. Solo stdlib, solo localhost. Lo que edites ahí **se escribe en los archivos del repo**. |
 | `grafo_puzzles.py` | Lee los JSON de puzzles y dibuja el grafo de dependencias en Mermaid + informe de validación (ciclos, items sin origen, variables muertas). |
 | `embed_prompt_metadata.py` | Embebe el prompt de Midjourney **dentro** del PNG/JPEG (más un sidecar `.prompt.json`). Sin esto, a los tres meses nadie sabe con qué prompt salió esa imagen. |
