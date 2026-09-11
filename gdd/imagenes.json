@@ -37,5 +37,76 @@
     "prompt": "Basement morgue of an old Argentine public hospital, hand-painted 2D adventure game background, wide establishing shot, eye level raised 15 degrees, thick irregular dark ink outlines, flat colour with two-tone shading, dry brush texture, leaning verticals and sagging curves, almost no true right angles, two wheeled steel gurneys in the middle plane with visible frames and castors, one with a rumpled sheet, the other with a sheet-covered shape and bare feet, back wall of many small numbered metal personal-effects lockers, metal desk with a clipboard in the right foreground, plain round wall clock above the desk, wide service door at the far right with a square recessed metal plate set into the floor in front of it, cracked pale green wall tiles, worn linoleum, cold overhead fluorescent light, charcoal ink, petrol blue, dull hospital green and dirty bone palette, empty walkable floor across the lower third, three depth planes, dark occluding foreground frame",
     "prompt_origen": "lo escribiste vos",
     "embebido": true
+  },
+  "output/escenarios/esc_morgue_penna/Alkimer_personal_belonging_furniture_with_some_dra.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-09",
+    "comentarios": [],
+    "prompt": "Basement morgue of an old Argentine public hospital, hand painted 2D game background, wide establishing shot, eye level raised 15 degrees. Two steel gurneys center: left has a draped form with bare feet exposed, right is empty with rumpled sheet. Back wall of stainless steel refrigerated drawers, one ajar. Metal desk with clipboard in right foreground. Electrical breaker panel on left wall beside a swinging door. Interior window left glowing warm amber into a small office. Wide industrial service gate far right. Chunky red push button on boxy yellow steel housing bolted waist height left of gate. Flush square steel floor plate with flaking yellow painted edges in front of gate. Worn linoleum, flickering fluorescent tubes. Cold teal and sickly green palette, one warm light pool. Clear walkable floor across lower third. Three depth planes, muted gouache texture, soft outlines.\npersonal belonging furniture with some drawers --chaos 5 --ar 91:51 --profile 5klhcy6 --edit https://s.mj.run/CyH4ASV4pzw --v 8.2",
+    "prompt_origen": "lo escribiste vos",
+    "embebido": true
+  },
+  "output/escenarios/esc_playon_penna/Alkimer_Ambulance_parking_yard_behind_an_public_ho.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-09",
+    "comentarios": [],
+    "prompt": "Ambulance parking yard behind an public hospital, exterior, early morning. Hand painted 2D game background, wide establishing shot, eye level raised 15 degrees. Left wall: heavy boxy industrial service door standing wide open, cold teal fluorescent light spilling from dark basement beyond, short concrete loading ramp at threshold. Center: old boxy ambulance van backed in rear first with red medical cross painted on the right side, both rear doors swung open showing some details of its interior. Stained concrete walls, cracked pavement, rusted downpipe, you can see the city downhills.open sky, distant rooftops. Low raking dawn sun from right, hard glaring light, long graphic shadows across ground. Harsh saturated orange sky,. Clear walkable ground across lower third. Three depth planes, muted gouache texture, soft outlines. --chaos 5 --ar 16:9 --profile 5klhcy6 --v 8.2",
+    "prompt_origen": "lo escribiste vos"
+  },
+  "output/escenarios/esc_playon_penna/Alkimer_Ambulance_parking_yard_behind_an_public_ho_2.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-09",
+    "comentarios": [],
+    "prompt": "Ambulance parking yard behind an public hospital, exterior, early morning. Hand painted 2D game background, wide establishing shot, eye level raised 15 degrees. Left wall: heavy boxy industrial service door standing wide open, cold teal fluorescent light spilling from dark basement beyond, short concrete loading ramp at threshold. Center: old boxy ambulance van backed in rear first with red medical cross painted on the right side, both rear doors swung open showing some details of its interior. Stained concrete walls, cracked pavement, rusted downpipe, you can see the city downhills.open sky, distant rooftops. Low raking dawn sun from right, hard glaring light, long graphic shadows across ground. Harsh saturated orange sky,. Clear walkable ground across lower third. Three depth planes, muted gouache texture, soft outlines. --chaos 5 --ar 16:9 --sref https://s.mj.run/QmCG63hvKM4 --profile 5klhcy6 --v 8.2",
+    "prompt_origen": "lo escribiste vos"
+  },
+  "output/personajes/npc_tocho/ChatGPT_Image_Sep_10_2026_at_04_22_14_PM.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-10",
+    "comentarios": [],
+    "prompt": "now create that same character walking to the right in a 2D side-scrolling platformer game. Full side view profile facing right. Clean silhouette, production-ready game art\n\nMPORTANT:\nkeep aspect ratio, keep image size\nno environment, no shadows outside characters, no props, no text, no UI, no extra objects.\nCentered composition, side-scrolling platformer perspective, animation-ready pose, consistent proportions, high detail, clean edges, studio quality 2D game asset.",
+    "prompt_origen": "lo escribiste vos"
+  },
+  "output/personajes/npc_tocho/ChatGPT_Image_Sep_10_2026_at_04_18_11_PM.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-10",
+    "comentarios": [],
+    "prompt": "Character sheet, hand painted 2D point and click adventure game. Single full body character, plain flat neutral bone grey background, isolated, no cast shadow. Understated 35 year old Argentine neighbourhood rock singer, comedic hero. Lean body, slightly large head, expressive hands, gently exaggerated proportions. Calm face, faint laugh lines, warm amused eyes with knowing glint, closed mouth, subtle crooked half smile, one eyebrow slightly raised, deadpan. Dark shaggy 1960s mop top fringe cut level across eyebrows, messy. Open black matte leather jacket, plain white t shirt, black jeans torn at knees, worn white canvas sneakers. No instrument. Symmetrical T pose, front orthographic view, arms extended horizontally at shoulder height, palms down, fingers slightly separated. Legs straight, feet shoulder width apart, toes forward. Entire body visible, no cropping. Flat solid colour fills, thick irregular charcoal ink outline, dry brush texture. No shading, gradients, highlights, or 3D rendering. Muted colours: black, white, denim blue, warm skin tones. --chaos 8 --ar 1:1 --profile 5klhcy6 --stylize 180 --v 8.2 Classic Britpop Mod haircut, heavily textured choppy fringe, prominent tapered sideburns, messy shaggy top, 90s Manchester indie style --chaos 5 --ar 1:1 --raw --edit https://s.mj.run/RTGdhH6yivE --v 8.2",
+    "prompt_origen": "lo escribiste vos"
+  },
+  "output/personajes/npc_tocho/ChatGPT_Image_Sep_10_2026_at_04_58_44_PM.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-10",
+    "comentarios": [],
+    "prompt": "pedia chatgpt que le ponga los brazos a los lados",
+    "prompt_origen": "lo escribiste vos"
+  },
+  "output/personajes/npc_tocho/ChatGPT_Image_Sep_11_2026_at_10_49_46_AM.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-11",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/items/item_la_babosa_banda/_la_babosa_logo.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-11",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/personajes/npc_tocho/tocho-frente.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-11",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/personajes/npc_tocho/tocho-costado.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-11",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
   }
 }

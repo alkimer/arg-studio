@@ -70,10 +70,24 @@ const api = async (m, ruta, body) => {
 function lightbox(path, titulo) {
   const cerrar = () => { ov.remove(); document.removeEventListener("keydown", alTeclado); };
   const alTeclado = (e) => { if (e.key === "Escape") cerrar(); };
+  // La ruta ABSOLUTA es la que sirve para abrir el archivo en el Finder o pegarla
+  // en otra herramienta; la relativa es la que se cita en las fichas. Van las dos.
+  const abs = ((D && D.repo) ? D.repo + "/" : "") + path;
+  const copiado = el("span", { class: "saved" });
+  const copiar = (txt, dice) => {
+    navigator.clipboard.writeText(txt);
+    copiado.textContent = `✓ ${dice}`;
+    setTimeout(() => { copiado.textContent = ""; }, 1800);
+  };
   const ov = el("div", { class: "lightbox", onclick: (e) => { if (e.target === ov) cerrar(); } },
     el("div", { class: "lb-barra" },
-      el("span", {}, titulo || path),
-      el("button", { onclick: cerrar }, "cerrar ✕")),
+      el("span", { class: "lb-ruta" },
+        titulo ? el("strong", {}, titulo) : null,
+        el("code", { title: abs }, path)),
+      el("span", { class: "row" }, copiado,
+        el("button", { onclick: () => copiar(path, "ruta del repo copiada") }, "copiar ruta"),
+        el("button", { onclick: () => copiar(abs, "ruta completa copiada") }, "copiar ruta completa"),
+        el("button", { onclick: cerrar }, "cerrar ✕"))),
     el("img", { src: `/file?path=${encodeURIComponent(path)}`, alt: titulo || "" }));
   document.addEventListener("keydown", alTeclado);
   document.body.append(ov);
@@ -188,6 +202,130 @@ function panel() {
 }
 
 // ───────────────────────────────────────────── grilla
+// ───────────────────────────────────────────── alta de entidades
+// El id se deriva del nombre y se muestra ANTES de crear: un id mal puesto
+// después hay que renombrarlo en el registro, en las fichas y en la prosa.
+const PREFIJOS = { escenarios: "esc_", personajes: "npc_", items: "item_",
+                   puzzles: "pz_", mapas: "mapa_" };
+const DIFICULTADES = ["tutorial", "facil", "media", "media_alta", "dificil"];
+const SINGULAR = { escenarios: "escenario", personajes: "personaje", items: "item",
+                   puzzles: "puzzle", mapas: "mapa" };
+
+const idNormalizado = (tipo, crudo) => {
+  let t = (crudo || "").trim().toLowerCase()
+    .normalize("NFKD").replace(/[̀-ͯ]/g, "")
+    .replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "");
+  if (!t) return "";
+  for (const p of Object.values(PREFIJOS))
+    if (t.startsWith(p)) { t = t.slice(p.length); break; }
+  return PREFIJOS[tipo] + t;
+};
+
+const idsDe = (tipo) => Object.values(D.entidades)
+  .filter((e) => e.tipo === tipo).map((e) => e.id).sort();
+
+function formNuevaEntidad(tipo, alCrear) {
+  const card = el("div", { class: "card" },
+    el("h2", {}, `Nuevo ${SINGULAR[tipo]}`));
+
+  const iNombre = el("input", { type: "text", placeholder: "Morgue del Penna" });
+  const iId = el("input", { type: "text", placeholder: `${PREFIJOS[tipo]}…` });
+  const iEstado = el("select", {},
+    ["propuesto", "banco", "aprobado", "archivado", "descartado"]
+      .map((e) => el("option", { value: e, ...(e === "propuesto" ? { selected: "" } : {}) },
+        `${ESTADOS[e].icono} ${ESTADOS[e].txt}`)));
+  const iRonda = el("input", { type: "text", placeholder: "R26" });
+  const iNota = el("textarea", { class: "chico",
+    placeholder: "Por qué existe, qué hay que decidir, de dónde salió…" });
+
+  // El id se ve mientras escribís, y se puede pisar a mano.
+  const vistaId = el("code", { class: "id-previo" }, PREFIJOS[tipo] + "…");
+  const aviso = el("span", { class: "sub", style: "color:var(--serious)" });
+  const refrescarId = () => {
+    const propio = iId.value.trim();
+    const calc = idNormalizado(tipo, propio || iNombre.value);
+    vistaId.textContent = calc || PREFIJOS[tipo] + "…";
+    vistaId.className = "id-previo" + (calc && idsDe(tipo).includes(calc) ? " chocado" : "");
+    aviso.textContent = calc && D.entidades[calc] ? `⚠ ya existe ${calc}` : "";
+  };
+  iNombre.addEventListener("input", refrescarId);
+  iId.addEventListener("input", refrescarId);
+
+  const campos = el("div", { class: "campos" },
+    campo("Nombre legible", iNombre),
+    campo("Id (si lo dejás vacío sale del nombre)", iId),
+    campo("Estado", iEstado),
+    campo("Ronda", iRonda));
+  card.append(campos,
+    el("div", { class: "row", style: "margin:6px 0 10px" },
+      el("span", { class: "sub" }, "se va a llamar"), vistaId, aviso));
+
+  // ── campos propios del tipo
+  const extra = {};
+  const selIds = (t, ph) => {
+    const i = el("input", { type: "text", placeholder: ph, list: `dl-${t}` });
+    return i;
+  };
+  const propios = el("div", { class: "campos" });
+  if (tipo === "escenarios") {
+    extra.locacion_real = el("input", { type: "text", placeholder: "Hospital Penna, Bahía Blanca" });
+    extra.capitulo = el("input", { type: "text", placeholder: "demo" });
+    extra.en_demo = el("input", { type: "checkbox" });
+    propios.append(campo("Locación real", extra.locacion_real),
+      campo("Capítulo", extra.capitulo), campo("Entra en el demo", extra.en_demo));
+  } else if (tipo === "personajes") {
+    extra.escenarios = selIds("escenarios", "esc_morgue_penna, esc_bar_27");
+    extra.alias = el("input", { type: "text", placeholder: "otro id con el que se lo nombra" });
+    propios.append(campo("Escenarios donde aparece (ids, con coma)", extra.escenarios),
+      campo("Alias", extra.alias));
+  } else if (tipo === "items") {
+    extra.inicial = el("input", { type: "checkbox" });
+    extra.terminal = el("input", { type: "checkbox" });
+    propios.append(campo("Lo tiene desde el arranque", extra.inicial),
+      campo("Es terminal (no se consume)", extra.terminal));
+  } else if (tipo === "puzzles") {
+    extra.escenario = selIds("escenarios", "esc_morgue_penna");
+    extra.dificultad = el("input", { type: "text", placeholder: "media", list: "dl-dificultad" });
+    extra.cadena = el("input", { type: "number", min: "1", placeholder: "2" });
+    propios.append(campo("Escenario donde pasa", extra.escenario),
+      campo("Dificultad", extra.dificultad), campo("Cadena", extra.cadena));
+  } else if (tipo === "mapas") {
+    extra.escenarios = selIds("escenarios", "esc_bar_27, esc_la_sede");
+    propios.append(campo("Escenarios que marca (ids, con coma)", extra.escenarios));
+  }
+  if (propios.childNodes.length) card.append(propios);
+
+  // datalists con los ids que ya existen: así no se escriben de memoria
+  card.append(el("datalist", { id: "dl-escenarios" },
+      idsDe("escenarios").map((x) => el("option", { value: x }))),
+    el("datalist", { id: "dl-dificultad" },
+      DIFICULTADES.map((x) => el("option", { value: x }))));
+
+  card.append(el("div", { class: "sub", style: "margin:10px 0 4px" }, "Nota"), iNota);
+
+  const estadoTxt = el("span", { class: "saved" });
+  card.append(el("div", { class: "row", style: "margin-top:10px" },
+    el("button", { class: "primary", onclick: async () => {
+      const datos = { nombre: iNombre.value, estado: iEstado.value,
+                      ronda: iRonda.value, nota: iNota.value };
+      for (const [k, input] of Object.entries(extra))
+        datos[k] = input.type === "checkbox" ? input.checked : input.value;
+      estadoTxt.textContent = "creando…";
+      const r = await api("POST", "/api/entidad",
+        { tipo, id: iId.value.trim() || iNombre.value, datos });
+      if (r.error) { estadoTxt.textContent = ""; return; }
+      estadoTxt.textContent = `✓ ${r.id} creado en gdd/entidades.json`;
+      await cargar();
+      irA(`#/e/${r.id}`);
+      if (alCrear) alCrear(r);
+    } }, `crear ${SINGULAR[tipo]}`),
+    el("button", { onclick: () => card.remove() }, "cancelar"), estadoTxt));
+  card.append(el("div", { class: "sub", style: "margin-top:8px" },
+    "Nace como propuesto: al canon lo pasás vos. La ficha .md se crea después, " +
+    "escribiéndola en el detalle."));
+  return card;
+}
+
 function grilla(tipo) {
   const m = $("#main");
   m.textContent = "";
@@ -203,7 +341,14 @@ function grilla(tipo) {
     const n = ents.filter((e) => e.estado === s).length;
     if (n) f.append(mk(`${ESTADOS[s].icono} ${ESTADOS[s].txt} (${n})`, s));
   }
-  m.append(f);
+  const zonaAlta = el("div");
+  f.append(el("span", { style: "margin-left:auto" },
+    el("button", { class: "primary", onclick: () => {
+      if (zonaAlta.childNodes.length) return;   // ya está abierto
+      zonaAlta.append(formNuevaEntidad(tipo));
+      zonaAlta.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    } }, `+ nuevo ${SINGULAR[tipo]}`)));
+  m.append(f, zonaAlta);
 
   if (filtroEstado) ents = ents.filter((e) => e.estado === filtroEstado);
   ents.sort((a, b) => a.id.localeCompare(b.id));
@@ -212,6 +357,8 @@ function grilla(tipo) {
   for (const e of ents) {
     const meta = el("div", { class: "meta" }, badge(e.estado));
     if (e.n_imagenes) meta.append(el("span", {}, `🖼 ${e.n_imagenes}`));
+    if (e.n_animaciones) meta.append(el("span", { title: "animaciones y hojas de sprites" },
+      `🎞 ${e.n_animaciones}`));
     if (e.n_comentarios) meta.append(el("span", {}, `💬 ${e.n_comentarios}`));
     if (e.n_pendientes) meta.append(el("span", { style: "color:var(--serious)" }, `◐ ${e.n_pendientes} pendiente(s)`));
     if (e.ronda) meta.append(el("span", {}, e.ronda));
@@ -322,6 +469,31 @@ async function abrir(id) {
   catch (e) { mostrarError(`al abrir ${id}: ${e.message}`, e.stack); }
 }
 
+// Botón de borrar. No borra: manda a `.papelera/` y ofrece deshacer, porque un
+// archivo de arte perdido no se recupera de ningún lado.
+function botonBorrar(d, archivo, queEs) {
+  const estado = el("span", { class: "saved" });
+  const fila = el("span", { class: "row" });
+  const boton = el("button", { class: "danger", onclick: async () => {
+    if (!confirm(`¿Mandar ${archivo.nombre} a la papelera?\n\n` +
+                 `${archivo.path}\n\nSe puede deshacer.`)) return;
+    const r = await api("DELETE", `/api/archivo?path=${encodeURIComponent(archivo.path)}`);
+    if (r.error) return;
+    boton.remove();
+    estado.textContent = `✓ ${queEs} en la papelera` +
+      (r.archivos > 1 ? ` (${r.archivos} archivos)` : "") +
+      (r.era_imagen_de ? ` · era la imagen de ${r.era_imagen_de}` : "");
+    fila.append(el("button", { class: "primary", onclick: async () => {
+      const v = await api("POST", "/api/restaurar", { id: r.papelera });
+      if (v.error) return;
+      abrir(d.id);
+    } }, "deshacer"));
+    setTimeout(() => abrir(d.id), 2600);
+  } }, "borrar");
+  fila.append(boton, estado);
+  return fila;
+}
+
 // Panel de una imagen: prompt (del archivo o tuyo) + comentarios.
 function panelImagen(d, i) {
   const cont = el("div", { class: "card" });
@@ -345,13 +517,21 @@ function panelImagen(d, i) {
       i.prompt = r.meta.prompt; i.origen_prompt = r.meta.origen_prompt;
     } }, "guardar prompt"),
     i.prompt ? el("button", { onclick: () => navigator.clipboard.writeText(i.prompt) }, "copiar") : null,
-    okp));
+    okp, el("span", { style: "margin-left:auto" }, botonBorrar(d, i, "imagen"))));
 
-  // ── comentarios de la imagen
-  cont.append(el("div", { class: "sub", style: "margin-bottom:4px" },
-    `Comentarios de esta imagen (${(i.comentarios || []).length})`));
+  cont.append(bloqueComentarios("/api/imagen_comentario", i.path, i.comentarios || [],
+    "Comentarios de esta imagen", "Qué te parece esta imagen…", "comentar imagen"));
+  return cont;
+}
+
+// Comentarios de un archivo. Mismo comportamiento para imágenes y animaciones:
+// cambia sólo la ruta de la API, así que el bloque se comparte.
+function bloqueComentarios(base, path, comentarios, titulo, placeholder, etiquetaBoton) {
+  const cont = el("div");
+  const cab = el("div", { class: "sub", style: "margin-bottom:4px" });
   const lst = el("div");
   const pintar = (arr) => {
+    cab.textContent = `${titulo} (${arr.length})`;
     lst.textContent = "";
     arr.forEach((c, k) => {
       const box = el("div", { class: "com" });
@@ -363,13 +543,13 @@ function panelImagen(d, i) {
             p.replaceWith(ta);
             box.querySelector(".sp").replaceWith(el("span", { class: "sp" },
               el("button", { class: "primary", onclick: async () => {
-                const r = await api("PUT", "/api/imagen_comentario", { path: i.path, i: k, texto: ta.value });
+                const r = await api("PUT", base, { path, i: k, texto: ta.value });
                 if (!r.error) pintar(r.comentarios);
               } }, "guardar")));
           } }, "editar"),
           el("button", { class: "danger", onclick: async () => {
             if (!confirm("¿Borrar?")) return;
-            const r = await api("DELETE", `/api/imagen_comentario?path=${encodeURIComponent(i.path)}&i=${k}`);
+            const r = await api("DELETE", `${base}?path=${encodeURIComponent(path)}&i=${k}`);
             if (!r.error) pintar(r.comentarios);
           } }, "borrar"))));
       box.append(p);
@@ -377,16 +557,288 @@ function panelImagen(d, i) {
     });
     if (!arr.length) lst.append(el("div", { class: "sub" }, "Sin comentarios."));
   };
-  pintar(i.comentarios || []);
-  const tc = el("textarea", { class: "chico", placeholder: "Qué te parece esta imagen…" });
-  cont.append(lst, tc, el("div", { class: "row", style: "margin-top:6px" },
+  pintar(comentarios);
+  const tc = el("textarea", { class: "chico", placeholder });
+  cont.append(cab, lst, tc, el("div", { class: "row", style: "margin-top:6px" },
     el("button", { onclick: async () => {
       if (!tc.value.trim()) return;
-      const r = await api("POST", "/api/imagen_comentario", { path: i.path, texto: tc.value });
+      const r = await api("POST", base, { path, texto: tc.value });
       if (r.error) return;
       tc.value = ""; pintar(r.comentarios);
-    } }, "comentar imagen")));
+    } }, etiquetaBoton)));
   return cont;
+}
+
+// ───────────────────────────────────────── animaciones y hojas de sprites
+// Una animación son varios archivos —la hoja, su preview y su atlas— que sólo
+// se entienden juntos: la tarjeta los agrupa por nombre de animación.
+const CLASES_TXT = { hoja: "hoja de sprites", preview: "preview animado",
+                     video: "video", atlas: "atlas de datos", otro: "archivo" };
+const DIRECCIONES = ["S", "SO", "O", "NO", "N", "NE", "E", "SE"];
+
+// `vivo: false` para las miniaturas que van DENTRO del botón de selección: ahí el
+// clic es "elegir este archivo". Un lightbox o unos controles de video se comerían
+// ese clic con stopPropagation y el botón no seleccionaría nunca.
+const previewAnim = (a, cls, vivo = true) => {
+  const src = `/file?path=${encodeURIComponent(a.path)}`;
+  if (a.clase === "video")
+    return el("video", { src, class: cls || "", loop: "", muted: "", playsinline: "",
+                         preload: "metadata", ...(vivo ? { controls: "" } : {}) });
+  if (a.clase === "atlas")
+    return el("div", { class: `atlas ${cls || ""}` }, el("span", { class: "llaves" }, "{ }"),
+      el("span", { class: "sub" }, a.frames ? `${a.frames} frames` : "atlas"));
+  // Las hojas y los gifs son imágenes: fondo damero para ver la transparencia.
+  return el("img", { src, class: cls || "", alt: a.nombre, loading: "lazy",
+                     ...(vivo ? { title: "clic para ver a pantalla completa",
+                                  onclick: (e) => { e.stopPropagation(); lightbox(a.path, a.nombre); } }
+                              : {}) });
+};
+
+const campo = (etiqueta, input) => el("label", { class: "campo" },
+  el("span", {}, etiqueta), input);
+
+// El tamaño de frame no se pide: se calcula. Y si columnas × filas no divide
+// exacto la hoja, el recorte en Adventure Creator va a salir corrido.
+function medirHoja(a, destino) {
+  if (a.clase !== "hoja") return;
+  const im = new Image();
+  im.onload = () => {
+    const c = parseInt(a.columnas, 10), f = parseInt(a.filas, 10);
+    let t = `${im.naturalWidth}×${im.naturalHeight} px`;
+    if (c > 0 && f > 0) {
+      const w = im.naturalWidth / c, h = im.naturalHeight / f;
+      t += ` · cada frame ${w}×${h} px`;
+      if (!Number.isInteger(w) || !Number.isInteger(h))
+        t += "  ⚠ no divide exacto: revisá columnas y filas";
+      const n = parseInt(a.frames, 10);
+      if (n > 0 && n > c * f) t += `  ⚠ declaraste ${n} frames y la grilla tiene ${c * f}`;
+    }
+    destino.textContent = t;
+  };
+  im.onerror = () => { destino.textContent = ""; };
+  im.src = `/file?path=${encodeURIComponent(a.path)}`;
+}
+
+// Cortar una hoja de sprites en frames sueltos. Lo hace el servidor con
+// scripts/cortar_spritesheet.py; acá sólo se eligen el modo y los números.
+function bloqueCorte(d, a) {
+  const cont = el("div", { style: "margin:12px 0;border-top:1px solid var(--line);padding-top:10px" });
+  cont.append(el("div", { class: "sub", style: "margin-bottom:6px" }, "Cortar en sprites sueltos"));
+
+  const iModo = el("select", {},
+    el("option", { value: "auto" }, "auto — detecta los sprites solo"),
+    el("option", { value: "grilla" }, "grilla — celdas de columnas × filas"));
+  const iCols = el("input", { type: "number", min: "1", value: a.columnas || "" });
+  const iFilas = el("input", { type: "number", min: "1", value: a.filas || "" });
+  const iMargen = el("input", { type: "number", min: "0", value: "2" });
+  const camposGrilla = el("div", { class: "campos" },
+    campo("Columnas", iCols), campo("Filas", iFilas));
+  // Si la ficha ya declara la grilla, arranca en ese modo: es el dato que cargaste.
+  if (a.columnas && a.filas) { iModo.value = "grilla"; }
+  const verGrilla = () => { camposGrilla.hidden = iModo.value !== "grilla"; };
+  iModo.addEventListener("change", verGrilla);
+
+  cont.append(el("div", { class: "campos" }, campo("Modo", iModo), campo("Margen (px)", iMargen)),
+    camposGrilla);
+  verGrilla();
+
+  const estado = el("span", { class: "saved" });
+  const salida = el("div");
+  const pintarRecortes = (rec, aviso) => {
+    salida.textContent = "";
+    if (!rec) return;
+    const tam = rec.tam_frame ? `${rec.tam_frame[0]}×${rec.tam_frame[1]} px` : "tamaño variable";
+    salida.append(el("div", { class: "sub", style: "margin:8px 0 4px" },
+      `${rec.n_frames} frames de ${tam} · ${rec.carpeta}/`));
+    if (aviso) salida.append(el("div", { class: "msg warn" }, aviso));
+    const tira = el("div", { class: "strip" });
+    rec.archivos.forEach((f, i) => tira.append(
+      el("div", { class: "frame" }, img(f, `frame ${i}`), el("span", { class: "n" }, i))));
+    salida.append(tira);
+  };
+  pintarRecortes(a.recortes, "");
+
+  cont.append(el("div", { class: "row", style: "margin-top:8px" },
+    el("button", { class: "primary", onclick: async () => {
+      estado.textContent = "cortando…";
+      const r = await api("POST", "/api/cortar", { path: a.path, opciones: {
+        modo: iModo.value, columnas: iCols.value, filas: iFilas.value,
+        margen: iMargen.value } });
+      if (r.error) { estado.textContent = ""; return; }
+      estado.textContent = `✓ ${r.n_frames} frames`;
+      a.recortes = r.recortes;
+      if (r.frames && r.frames.length) a.frames = r.n_frames;
+      pintarRecortes(r.recortes, r.aviso);
+    } }, "cortar en sprites"), estado,
+    el("span", { class: "sub" }, "vuelve a cortar cuantas veces quieras: pisa el corte anterior")),
+    salida);
+  return cont;
+}
+
+// Panel de un archivo de animación: cómo se reproduce + comentarios.
+function panelAnimacion(d, a) {
+  const cont = el("div", { class: "card" });
+  cont.append(el("h2", {}, `${CLASES_TXT[a.clase] || "archivo"} · ${a.nombre}`));
+  const medida = el("div", { class: "sub" });
+  cont.append(el("div", { class: "sub", style: "margin-bottom:8px" },
+    a.path + (a.origen ? ` · ${a.origen}` : "") + (a.fecha ? ` · ${a.fecha}` : "")));
+  cont.append(el("div", { class: "anim-grande" }, previewAnim(a, "anim-vista")));
+  cont.append(medida);
+  medirHoja(a, medida);
+
+  const iAnim = el("input", { type: "text", value: a.animacion || "",
+    placeholder: a.grupo, list: "dl-anims" });
+  const iEstado = el("input", { type: "text", value: a.estado || "",
+    placeholder: "oficinista, rockero…", list: "dl-estados" });
+  const iDir = el("input", { type: "text", value: a.direccion || "",
+    placeholder: "S, SO, O…", list: "dl-dirs" });
+  const num = (v) => el("input", { type: "number", min: "0", value: v === "" ? "" : v });
+  const iFrames = num(a.frames), iCols = num(a.columnas), iFilas = num(a.filas), iFps = num(a.fps);
+  const iLoop = el("input", { type: "checkbox", ...(a.loop ? { checked: "" } : {}) });
+  const iNotas = el("textarea", { class: "chico",
+    placeholder: "Qué hace esta animación, qué falta, con qué se generó…" });
+  iNotas.value = a.notas || "";
+  if (a.frames_origen) iFrames.title = a.frames_origen;
+
+  cont.append(el("div", { class: "campos" },
+    campo("Animación", iAnim), campo("Estado del personaje", iEstado),
+    campo("Dirección", iDir), campo("Frames", iFrames),
+    campo("Columnas", iCols), campo("Filas", iFilas),
+    campo("FPS", iFps), campo("Loop", iLoop)));
+  cont.append(el("div", { class: "sub", style: "margin:8px 0 4px" }, "Notas"), iNotas);
+
+  const ok = el("span", { class: "saved" });
+  cont.append(el("div", { class: "row", style: "margin:8px 0 14px" },
+    el("button", { class: "primary", onclick: async () => {
+      const datos = { animacion: iAnim.value, estado: iEstado.value, direccion: iDir.value,
+        frames: iFrames.value, columnas: iCols.value, filas: iFilas.value,
+        fps: iFps.value, loop: iLoop.checked, notas: iNotas.value };
+      const r = await api("PUT", "/api/animacion_datos", { path: a.path, datos });
+      if (r.error) return;
+      ok.textContent = "✓ guardado en gdd/animaciones.json";
+      Object.assign(a, r.meta);
+      medirHoja(a, medida);
+      // El nombre de la animación es la clave de agrupación: si cambió, la
+      // tarjeta tiene que reagrupar, y eso se ve recién al recargar.
+      if ((r.meta.animacion || "") !== (a.grupo || "")) setTimeout(() => abrir(d.id), 600);
+    } }, "guardar datos"), ok,
+    el("span", { class: "sub" }, "el nombre del archivo no cambia, sólo la ficha"),
+    el("span", { style: "margin-left:auto" },
+      botonBorrar(d, a, CLASES_TXT[a.clase] || "archivo"))));
+
+  if (a.clase === "hoja") cont.append(bloqueCorte(d, a));
+
+  cont.append(bloqueComentarios("/api/animacion_comentario", a.path, a.comentarios || [],
+    "Comentarios de esta animación", "Qué te parece esta animación…", "comentar animación"));
+  return cont;
+}
+
+function tarjetaAnimaciones(d) {
+  const card = el("div", { class: "card" }, el("h2", {}, "Animaciones y sprite sheets"));
+  const anims = d.animaciones || [];
+  const estados = [...new Set(anims.map((a) => a.estado).filter(Boolean))];
+  const grupos = [...new Set(anims.map((a) => a.grupo))];
+
+  // datalists compartidos: sugieren lo que ya usaste, sin inventar convenciones
+  card.append(el("datalist", { id: "dl-anims" }, grupos.map((g) => el("option", { value: g }))),
+    el("datalist", { id: "dl-estados" }, estados.map((e) => el("option", { value: e }))),
+    el("datalist", { id: "dl-dirs" }, DIRECCIONES.map((x) => el("option", { value: x }))));
+
+  let sel = anims[0] || null;
+  const detalle = el("div");
+  const repintarDetalle = () => {
+    detalle.textContent = "";
+    if (sel) detalle.append(panelAnimacion(d, sel));
+  };
+
+  const botones = new Map();   // path → botón, para marcar el seleccionado
+  const pintarLista = () => {
+    for (const [path, b] of botones)
+      b.setAttribute("aria-current", String(path === (sel && sel.path)));
+  };
+
+  if (anims.length) {
+    const lista = el("div", { class: "anims" });
+    grupos.forEach((g) => {
+      const delGrupo = anims.filter((a) => a.grupo === g);
+      const cab = delGrupo.find((a) => a.estado || a.direccion || a.fps) || delGrupo[0];
+      const cortada = delGrupo.find((x) => x.recortes);
+      const meta = [cab.estado, cab.direccion,
+        cab.frames ? `${cab.frames} frames` : "", cab.fps ? `${cab.fps} fps` : "",
+        cab.loop ? "loop" : "",
+        cortada ? `✂ ${cortada.recortes.n_frames} recortados` : ""].filter(Boolean).join(" · ");
+      const bloque = el("div", { class: "anim-grupo" },
+        el("div", { class: "anim-cab" }, el("strong", {}, g),
+          meta ? el("span", { class: "sub" }, meta) : null,
+          el("span", { class: "sub" }, `${delGrupo.length} archivo${delGrupo.length > 1 ? "s" : ""}`)));
+      const tira = el("div", { class: "anim-tira" });
+      delGrupo.forEach((a) => {
+        const b = el("button", {
+          "aria-current": String(a.path === (sel && sel.path)),
+          title: `${a.nombre} · ${CLASES_TXT[a.clase] || ""} · clic para ver la ficha`,
+          onclick: () => { sel = a; pintarLista(); repintarDetalle(); },
+        }, previewAnim(a, "mini", false), el("span", { class: "et" }, CLASES_TXT[a.clase] || "archivo"));
+        botones.set(a.path, b);
+        tira.append(b);
+      });
+      bloque.append(tira);
+      lista.append(bloque);
+    });
+    card.append(lista);
+    card.append(el("div", { class: "sub", style: "margin-top:6px" },
+      `${anims.length} archivo${anims.length > 1 ? "s" : ""} en ` +
+      `${grupos.length} ${grupos.length > 1 ? "animaciones" : "animación"} · ` +
+      `viven en ${d.dir_animaciones}/`));
+  } else {
+    card.append(el("div", { class: "sub" },
+      `Todavía no hay ninguna. Se suben acá o se dejan a mano en ${d.dir_animaciones}/ — ` +
+      "hoja de sprites (png, webp), preview (gif, apng), video (mp4, webm) o atlas (json de Aseprite)."));
+  }
+
+  // ── subida
+  const file = el("input", { type: "file",
+    accept: ".png,.webp,.gif,.apng,.mp4,.webm,.json,image/*,video/*,application/json" });
+  const sAnim = el("input", { type: "text", placeholder: "walk_e, idle, hablar…", list: "dl-anims" });
+  const sEstado = el("input", { type: "text", placeholder: "oficinista, rockero…", list: "dl-estados" });
+  const sDir = el("input", { type: "text", placeholder: "S, SO, O…", list: "dl-dirs" });
+  const sNum = () => el("input", { type: "number", min: "0" });
+  const sFrames = sNum(), sCols = sNum(), sFilas = sNum(), sFps = sNum();
+  const sLoop = el("input", { type: "checkbox", checked: "" });
+  const estado = el("span", { class: "saved" });
+  card.append(el("div", { style: "margin-top:12px;border-top:1px solid var(--line);padding-top:10px" },
+    el("div", { class: "sub", style: "margin-bottom:6px" },
+      "Subir una animación, hoja de sprites, video o atlas"),
+    file,
+    el("div", { class: "campos", style: "margin-top:8px" },
+      campo("Animación", sAnim), campo("Estado del personaje", sEstado),
+      campo("Dirección", sDir), campo("Frames", sFrames),
+      campo("Columnas", sCols), campo("Filas", sFilas),
+      campo("FPS", sFps), campo("Loop", sLoop)),
+    el("div", { class: "row", style: "margin-top:8px" },
+      el("button", { class: "primary", onclick: async () => {
+        const f = file.files && file.files[0];
+        if (!f) return mostrarError("elegí un archivo primero");
+        estado.textContent = "subiendo…";
+        const data = await new Promise((res, rej) => {
+          const fr = new FileReader();
+          fr.onload = () => res(fr.result);
+          fr.onerror = () => rej(new Error("no pude leer el archivo"));
+          fr.readAsDataURL(f);
+        });
+        const datos = { animacion: sAnim.value, estado: sEstado.value, direccion: sDir.value,
+          frames: sFrames.value, columnas: sCols.value, filas: sFilas.value,
+          fps: sFps.value, loop: sLoop.checked };
+        const r = await api("POST", "/api/subir_animacion",
+          { id: d.id, nombre: f.name, data, datos });
+        if (r.error) { estado.textContent = ""; return; }
+        estado.textContent = "✓ " + r.path;
+        setTimeout(() => abrir(d.id), 900);
+      } }, "subir"), estado,
+      el("span", { class: "sub" },
+        "si le ponés el mismo nombre de animación, la hoja, el preview y el atlas quedan juntos"))));
+
+  repintarDetalle();
+  return el("div", {}, card, detalle);
 }
 
 async function abrirInterno(id) {
@@ -518,6 +970,9 @@ async function abrirInterno(id) {
   izq.append(cImg);
   repintarDetalle();
   izq.append(detalleImg);
+
+  // ── animaciones y hojas de sprites (personajes e items)
+  if (d.soporta_animaciones) izq.append(tarjetaAnimaciones(d));
 
   // ── prompt de la ficha (el del .md, distinto del de cada imagen)
   if (d.prompt) {

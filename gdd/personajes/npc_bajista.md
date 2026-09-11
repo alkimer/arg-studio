@@ -4,7 +4,7 @@
 |---|---|
 | **id** | `npc_bajista` |
 | **Estado** | 🟡 propuesto — **sin nombre en el material** (`Nombre: xxxx` en `CHARACTERS.docx`) |
-| **Rol** | Miembro de La Babosa · segundo rescate |
+| **Rol** | Miembro de La Babosa · segundo rescate · **el que le tira la línea del Evento** *(R24)* |
 | **Aparece en** | 🔴 sin decidir. Candidata: `esc_uns` si se conserva que hoy es programador |
 
 ## 1. Perfil conceptual
@@ -49,6 +49,11 @@
 
 - **Qué bloquea** 🟡 — El acceso técnico a la emisión, si se conserva que es programador.
 - **Qué entrega** 🟡 — Esa vía técnica. Y su bajo.
+- 🔴 **Función narrativa nueva y es la más importante que tiene** 📗 *(R24 · precisada en R25)* — **Es el que le tira a Tocho la línea del Evento**, algo del orden de: *"Igual te vino bien el Evento. Ya no te quedaban excusas para no subir a tocar."* Es el pago de la envidia vieja —del tipo que tenía la voz y no la gastaba— y la única fricción de La Babosa que sobrevive a la amnesia.
+  - ⚠️ **No es un diagnóstico y el juego no lo valida** *(R25)*. **El Evento fue un golpe para todos**, este personaje incluido. La línea es **un golpe bajo que no es justo** — pega porque toca la única parte cierta, que Tocho nunca se subió, y la usa para explicar algo que no explica. Se dice **una vez**, no se vuelve sobre eso, y **nadie la confirma**.
+  - ⚠️ **Le tiene que costar decirlo, y ahí está la escena.** Este es un personaje que **le teme al conflicto directo** y que **nunca dice "me equivoqué"**. Que se le escape lo único cierto y cruel que dice en todo el juego **rompe su propio personaje por un segundo**, y por eso pega.
+  - 📌 **Va después de su rescate**, obviamente: amnésico no se acuerda de nada que reclamar. Eso lo pone en el **tercer acto**, cerca del tramo en que Tocho tiene que tocar en vivo — que es donde más duele y donde mejor sirve.
+  - 📌 **Y no puede ser un remate.** Ver la sección 9 de `npc_tocho.md`: el chiste es **con** Tocho, nunca a costa de él. Esta línea no es un chiste, es la verdad — la única del personaje.
 - **Habilidad que aporta** 📗 — Del material: *"el bajista un programador"*. Encaja limpio con el asalto final: alguien tiene que hackear garchify 📗.
 - **Qué le devuelve la memoria** 🟡 — No su bajo: demasiado directo, y Maira ya usa el instrumento. Mejor **una canción en la que tuviera protagonismo** 📗 — una línea de bajo reconocible que él mismo tocó y que hoy no sabe de dónde le suena. Su cuerpo la sigue antes de reconocerla.
 
@@ -74,5 +79,5 @@ Bajo riesgo. El chiste va contra una postura, no contra un grupo, y la postura s
 ## 10. Procedencia y decisiones
 
 - **Del material original:** bajista de La Babosa, vegano, flaco, fumanchero, hippie capitalista, sin nombre. Y de las ideas de mecánica: programador en su vida actual.
-- **Cerradas:** es uno de los 3 rescates (R1).
+- **Cerradas:** es uno de los 3 rescates (R1) · 📗 *(R24 · R25)* **es el que le tira la línea del Evento** — un golpe bajo, no un diagnóstico — su primera función narrativa concreta, y la que lo saca de ser solo la llave técnica del tercer acto.
 - **Abierto:** 🔴 **el nombre** · su locación · si se confirma programador · su relación con la "planta de faso" · todo sección 2 y sección 3, que es propuesta mía sobre cuatro adjetivos del material.

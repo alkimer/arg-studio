@@ -1,0 +1,39 @@
+referencia : https://irisogli.com/create-an-entire-2d-game-with-ai-characters-assets-animation-and-parallax-free
+
+
+
+1- crear el character en t-pose de frente en la herramienta que quieras
+
+
+2 . luego en chat gpt usas este prompt para generr una version de costado
+modify image for a  2D side-scrolling platformer game.
+Full side view profile facing right.
+ Clean silhouette, production-ready game art,
+whimsical hand-drawn storybook style, painterly textures, soft shading, expressive design, crisp outlines, high readability for animation and sprite extraction.
+
+yo luego de generar eso , le hago generar el spritesheet completo:
+"en la ultima imagen que generaste el personaje está de frente y de costado,
+quiero que crees una grilla de 6 posiciones, las dos que ya creaste y
+agregando estas nuevas posiciones al personaje:  de espaldas, diagonal 45 grad
+hacia abajo a la derecha y diagonal 45 grados hacia arriba la derecha ,
+Keep character size, proportions, outfit, and hair completely consistent
+across every frame. Use a flat, solid [magenta/white] background with equal-sized
+ cells, crisp pixel outlines, and no grid lines, text, or floating elements.
+  dividirlo en imagenes individuales."
+
+
+3. Luego la subo a ARG web en los spritesheets dle personaje y que me lo corte en imagnes,
+
+4 - luego lo subo en tencent para que me haga la animacion
+https://aistudio.tencent.com/modelSquare/
+
+elijo "experiencia multimodal" -> video hy 1.5 I2v
+
+prompt :
+
+IMPORTANT:
+solid chroma key green background only (#00FF00 style green screen),
+no environment, no shadows outside characters, no props, no text, no UI, no extra objects.
+Centered composition, side-scrolling platformer perspective, animation-ready pose, consistent proportions, high detail, clean edges, studio quality 2D game asset.
+
+

@@ -1,0 +1,29 @@
+{
+  "output/personajes/npc_tocho/animaciones/ChatGPT_Image_Sep_11_2026_at_10_49_46_AM.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-11",
+    "comentarios": [],
+    "animacion": "",
+    "estado": "",
+    "direccion": "",
+    "frames": 5,
+    "columnas": "",
+    "filas": 6,
+    "fps": "",
+    "loop": true
+  },
+  "output/personajes/npc_tocho/animaciones/TOCHO-SPRITESHEET.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-11",
+    "comentarios": [],
+    "animacion": "",
+    "estado": "",
+    "direccion": "",
+    "frames": "",
+    "columnas": 1,
+    "filas": 6,
+    "fps": "",
+    "loop": true,
+    "notas": ""
+  }
+}

@@ -92,8 +92,9 @@ usuario aprueba. Cada punto queda como ✅ aplicar · ❌ rechazado · ⚖️ de
 | Script | Para qué |
 |--------|----------|
 | `validar.py` | **El importante.** Valida la integridad referencial del GDD (ids inexistentes, huérfanos, ciclos, cadenas de inventario abiertas) y **genera** `gdd/RELACIONES.md` y `gdd/ESTADO.md`. `--check` solo valida. |
-| `gdd_web.py` | Visor y editor web del GDD. Solo stdlib, solo localhost. Lo que edites ahí **se escribe en los archivos del repo**. |
+| `gdd_web.py` | Visor y editor web del GDD. Solo stdlib, solo localhost. Lo que edites ahí **se escribe en los archivos del repo**. Personajes e items llevan además una sección **Animaciones y sprite sheets** (ver abajo). |
 | `grafo_puzzles.py` | Lee los JSON de puzzles y dibuja el grafo de dependencias en Mermaid + informe de validación (ciclos, items sin origen, variables muertas). |
+| `cortar_spritesheet.py` | Corta una hoja de sprites en frames sueltos, por grilla o detectándolos solo (numpy + Pillow + scipy). Los deja del mismo tamaño y **alineados por los pies**. Se usa desde el visor o desde la terminal. |
 | `embed_prompt_metadata.py` | Embebe el prompt de Midjourney **dentro** del PNG/JPEG (más un sidecar `.prompt.json`). Sin esto, a los tres meses nadie sabe con qué prompt salió esa imagen. |
 | `askai.sh` | Pide opinión a otra IA. `-r` reutiliza un crítico como system prompt. Las respuestas van a `gdd/opiniones/` marcadas como externas y **no aprobadas**. |
 | `refimg.sh` | Descarga imágenes de referencia (URL, YouTube por corte de escena, o búsqueda) y registra de dónde salió cada una en `_fuentes.tsv`. |
@@ -116,6 +117,92 @@ scripts/askai.sh --list       # qué IA externas están configuradas
 | `gdd/capitulos/grafo_capitulo_XX.md` | `grafo_puzzles.py` |
 
 Y `docs/original/` es **inmutable**: es el material del autor. Nunca se escribe ahí.
+
+### Todo lo que sube el visor entra a git solo
+
+Una imagen subida desde la web no la agregaba nadie: no estaba ignorada, simplemente nunca se le
+hacía `git add`, y se quedaba fuera del repo hasta que alguien se acordaba. **Un asset de arte que
+nunca entró a git no se recupera de ningún lado.**
+
+Ahora el visor hace `git add` de lo que escribe: la imagen o animación subida, su sidecar
+`.prompt.json`, los frames de un corte, el registro que tocó, y la baja cuando algo va a la
+papelera. Al deshacer, vuelve al índice.
+
+⚠️ **`add`, nunca `commit`.** El commit lo hacés vos cuando querés, y siempre por ruta exacta —
+nunca `git add -A` sobre todo el repo — para no pisar lo que tuvieras preparado.
+
+### Borrar imágenes y animaciones desde el visor
+
+El panel de cada imagen, hoja, video o atlas tiene un botón **borrar** — y en este repo
+**borrar no borra**: mueve el archivo a `.papelera/` (ignorada por git) y deja un manifiesto con
+de dónde salió. Después del borrado aparece **deshacer**, y también se puede restaurar más tarde:
+un asset de arte perdido no se recupera de ningún lado, así que el camino de vuelta existe siempre.
+
+Se va a la papelera **todo lo que acompaña al archivo**, no sólo el archivo:
+
+- su sidecar `.prompt.json`,
+- si es una hoja de sprites, su carpeta `<hoja>_frames/` — borrar la hoja y dejar los frames
+  huérfanos sería peor que no borrar nada,
+- su ficha del registro (prompt y comentarios), que vuelve entera al deshacer,
+- y si era **la imagen elegida de la entidad**, ese campo se limpia en `entidades.json` para que la
+  tarjeta no quede apuntando a un archivo que no está. Al deshacer, vuelve a ser la imagen.
+
+🔒 **Sólo se pueden borrar archivos de `output/` y `docs/referencias/`.** El registro, las fichas y
+los scripts no se tocan desde la web, y las rutas con `..` se rechazan.
+
+### Crear entidades desde el visor
+
+Cada grilla tiene **+ nuevo escenario / personaje / item / puzzle / mapa**. El alta escribe en
+`gdd/entidades.json` y respeta las mismas reglas que `validar.py`, así que no se puede dejar el
+registro roto desde la web:
+
+- **El id sale del nombre y se ve antes de crear.** `La Morgue del Ñandú` → `esc_la_morgue_del_nandu`:
+  minúsculas, sin acentos, snake_case, con el prefijo que le toca al tipo. Se puede pisar a mano, y
+  si choca con uno que ya existe se marca en rojo. Renombrar después toca el registro, las fichas y
+  la prosa — por eso se muestra antes y no después.
+- **Se rechaza** un id repetido (aunque sea de otro tipo, o un alias), un estado que no esté en la
+  lista, una entidad sin nombre legible, y **una referencia a un id que no existe** — `escenario`,
+  `escenarios`, `npcs` y las demás se verifican contra el registro al crear.
+- **Nace `propuesto`.** Al canon lo pasa el autor, no el formulario.
+- La ficha `.md` no se crea en el alta: se escribe después desde el detalle de la entidad.
+
+### Animaciones y sprite sheets
+
+`npc_*` e `item_*` tienen una sección propia en el visor, separada de la galería de imágenes.
+Los archivos van a `output/<tipo>/<id>/animaciones/` y **no aparecen entre las imágenes**: una
+hoja de sprites es un `.png`, y mezclada con el concept art no se distingue de un dibujo suelto.
+
+Se aceptan cuatro clases de archivo, y las tres primeras son el mismo asset visto de tres formas:
+
+| Clase | Formatos | Para qué |
+|-------|----------|----------|
+| **hoja de sprites** | `.png` `.webp` | La grilla de frames que consume Adventure Creator |
+| **preview animado** | `.gif` `.apng` | Ver el ciclo moviéndose sin abrir Unity |
+| **video** | `.mp4` `.webm` | Captura de la animación ya montada |
+| **atlas de datos** | `.json` | Aseprite o TexturePacker. Los frames se cuentan solos |
+
+**Los archivos que comparten nombre de animación se agrupan.** Si la hoja, el preview y el atlas
+se llaman todos `walk_e`, el visor los muestra como una sola animación con tres archivos — que es
+como hay que mirarlos. La ficha de cada uno (estado del personaje, dirección, frames, columnas,
+filas, fps, loop, notas) se guarda en `gdd/animaciones.json`.
+
+**Y no hace falta recortar a mano.** En el panel de cualquier hoja hay un botón **cortar en
+sprites**, que deja los frames en `<hoja>_frames/` junto con un `frames.json`:
+
+- **Modo grilla** — usa las columnas × filas de la ficha. Descarta las celdas vacías: una tira de
+  8 × 2 con 13 frames deja 3 celdas sin nada, y esas no son frames.
+- **Modo auto** — cuando no hay grilla. Detecta cada sprite por el canal alfa (o por el color de
+  fondo, si la hoja vino sin transparencia), descarta las manchas de ruido y los ordena en orden de
+  lectura: fila por fila, de izquierda a derecha.
+- **Todos los frames salen del mismo tamaño y apoyados abajo.** Un recorte ajustado a cada sprite
+  se ve bien de a uno y **tiembla** al animarlo; alinear los pies es lo que hace que un ciclo de
+  caminata camine.
+- Volver a cortar **pisa** el corte anterior, así que no quedan frames viejos mezclados con nuevos.
+- Los frames recortados no se listan como animaciones sueltas: cuelgan de su hoja.
+
+📌 **El tamaño de frame no se carga a mano: se calcula** dividiendo la hoja por columnas × filas,
+y el visor avisa si no divide exacto — que es el error que después sale como un recorte corrido
+en Unity, y ahí ya no se sabe de dónde vino.
 
 ### Comentarios del autor
 

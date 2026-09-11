@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | escenarios | 9 | 7 | 0 | 0 | 16 |
 | personajes | 10 | 4 | 1 | 1 | 16 |
-| items | 3 | 5 | 0 | 10 | 18 |
+| items | 4 | 5 | 0 | 10 | 19 |
 | puzzles | 5 | 15 | 0 | 4 | 24 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 
@@ -54,11 +54,11 @@
 - `npc_kurt` — Kurt
 - `npc_maira` — Maira Menduca
 - `npc_palito` — Palito — el REMEMORANTE
-- `npc_tocho` — Cristian Gutiérrez, "Tocho" · *R5*
+- `npc_tocho` — Cristian Gutiérrez, "Tocho" · *R25*
 
 **🟡 En discusión — estado actual según la última charla**
 
-- `npc_bajista` — (sin nombre) — bajista de La Babosa · 🔴 sin nombre. Rescate 2 del juego completo.
+- `npc_bajista` — (sin nombre) — bajista de La Babosa · 🔴 sin nombre. Rescate 2 del juego completo. R24/R25: FUNCIÓN NARRATIVA NUEVA — es el que le tira a Tocho la línea del Evento ('igual te vino bien, ya no te quedaban excusas para no subir a tocar'). Golpe bajo, no diagnóstico: el Evento fue un golpe para todos y el juego no valida la línea. Paga la envidia vieja (del que tenía la voz y no la gastaba) y es la única fricción de La Babosa que sobrevive a la amnesia. Va en el tercer acto, después de su rescate, cerca del tramo en que Tocho toca en vivo. Le tiene que costar decirlo: le teme al conflicto directo y nunca dice 'me equivoqué'.
 - `npc_camilleros_ambulancia` — Los dos camilleros del traslado · ⚠️ REVISAR REDUNDANCIA: ahora existe npc_chofer_ambulancia, que es un personaje concreto con función de puzzle. Este entry en plural puede sobrar en el demo.
 - `npc_melo` — MELO — el asistente · Interfaz del modelo. Solo voz. Nace de la línea 1 de Inicio.pdf.
 - `npc_quinto` — (sin definir) — 5º miembro de La Babosa · 🔴 vacío. Es un rescate entero del juego completo.
@@ -68,6 +68,7 @@
 **🟢 Aprobado — la última versión aprobada**
 
 - `item_etiqueta_cristian` — Etiqueta de óbito — CRISTIAN GUTIÉRREZ
+- `item_la_babosa_banda` — la_babosa_banda
 - `item_llaves_casa` — Llaves de la casa de los padres
 - `item_servilleta` — Servilleta del BAR 27 — el diario de misión
 

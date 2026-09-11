@@ -25,3 +25,7 @@ __pycache__/
 # ── macOS ──────────────────────────────────────────────────────────────────────
 .DS_Store
 ._*
+
+# Papelera del visor web: archivos borrados desde la web, con su manifiesto.
+# Son recuperables desde el visor; no son historia del proyecto.
+.papelera/

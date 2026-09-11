@@ -54,7 +54,7 @@
         "desnivel/marca en el piso junto a la puerta: la PLACA DE PESO (Mirar)"
       ],
       "nota": "⚠️ EL PROMPT DE ARTE ESTÁ DESACTUALIZADO: fue escrito para el diseño descartado. Ver output/escenarios/esc_morgue_penna.md.",
-      "imagen": "output/escenarios/esc_morgue_penna/Alkimer_Basement_morgue_of_an_old_Argentine_public_2.png"
+      "imagen": "output/escenarios/esc_morgue_penna/Alkimer_personal_belonging_furniture_with_some_dra.png"
     },
     "esc_hospital_penna": {
       "nombre": "Hospital Penna — terapia intensiva",
@@ -154,14 +154,16 @@
         "rampa de carga a la ambulancia (necesaria para pz_el_traslado)"
       ],
       "locacion_real": true,
-      "en_demo": true
+      "en_demo": true,
+      "imagen": "output/escenarios/esc_playon_penna/Alkimer_Ambulance_parking_yard_behind_an_public_ho_2.png"
     }
   },
   "personajes": {
     "npc_tocho": {
       "nombre": "Cristian Gutiérrez, \"Tocho\"",
       "estado": "aprobado",
-      "ronda": "R5",
+      "ronda": "R25",
+      "nota": "R24 (del autor): ERA EL LÍDER DE LA BABOSA Y NUNCA TOCÓ EN VIVO. La banda se lo reclamó siempre — es la raíz histórica del defecto de R23. Hubo giras y no hubo shows: viajaban, llegaban, y siempre pasaba algo, y el motivo siempre lo conseguía Tocho. Cuatro giras, cero conciertos. La banda fue conocida igual, por los demos y por la leyenda de que nunca tocaban. R25 CORRIGE A R24: el Evento NO fue un alivio secreto — fue un golpe, y para todos. No hay complicidad de Tocho con lo que le pasó al mundo. Lo que existe es UNA LÍNEA que alguien le tira, del orden de 'igual te vino bien el Evento, ya no te quedaban excusas para no subir a tocar'. La dice el bajista en el tercer acto, después de su rescate. NO es un diagnóstico y el juego no lo valida: es un golpe bajo que no es justo, pega porque toca la única parte cierta (nunca se subió), se dice una vez y nadie la confirma. TOCAR EN VIVO ES UNA GRAN PARTE DEL JUEGO, no un beat de clímax. || R23: DEFECTO INTERNO CERRADO — se esconde en la logística. Prefiere resolver antes que exponerse; convierte cada beat emocional en un plan. Es el defecto que el género premia: el point & click entrena a ganar desde atrás, y en el asalto final lo único que funciona es pararse adelante y cantar, que ningún ítem hace por vos. Ya estaba latente en su subtexto, su tic de la corbata y su función. R23 también aprueba que los restos de oficinista sobrevivan todo el juego: son el defecto hablando. Descartados con motivo: la resignación (duplica la herida, no es culpa suya), la vergüenza de los 44 (ya es miedo, no defecto), la comodidad de no volver a intentarlo (el chiste quedaría a costa de él).",
       "ficha": "gdd/personajes/npc_tocho.md",
       "escenarios": [
         "esc_bar_27",
@@ -251,7 +253,7 @@
       "nombre": "(sin nombre) — bajista de La Babosa",
       "estado": "propuesto",
       "ficha": "gdd/personajes/npc_bajista.md",
-      "nota": "🔴 sin nombre. Rescate 2 del juego completo."
+      "nota": "🔴 sin nombre. Rescate 2 del juego completo. R24/R25: FUNCIÓN NARRATIVA NUEVA — es el que le tira a Tocho la línea del Evento ('igual te vino bien, ya no te quedaban excusas para no subir a tocar'). Golpe bajo, no diagnóstico: el Evento fue un golpe para todos y el juego no valida la línea. Paga la envidia vieja (del que tenía la voz y no la gastaba) y es la única fricción de La Babosa que sobrevive a la amnesia. Va en el tercer acto, después de su rescate, cerca del tramo en que Tocho toca en vivo. Le tiene que costar decirlo: le teme al conflicto directo y nunca dice 'me equivoqué'."
     },
     "npc_quinto": {
       "nombre": "(sin definir) — 5º miembro de La Babosa",
@@ -385,6 +387,13 @@
     "item_cuerda_cortada": {
       "nombre": "Una cuerda cortada",
       "estado": "archivado"
+    },
+    "item_la_babosa_banda": {
+      "nombre": "la_babosa_banda",
+      "estado": "aprobado",
+      "nota": "es la babosa, la banda de rock",
+      "inicial": false,
+      "terminal": true
     }
   },
   "puzzles": {

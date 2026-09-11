@@ -22,6 +22,7 @@ import argparse
 import json
 import mimetypes
 import re
+import shutil
 import subprocess
 import sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -33,12 +34,62 @@ WEB = REPO / "web"
 REGISTRO = REPO / "gdd" / "entidades.json"
 COMENTARIOS = REPO / "gdd" / "comentarios.json"
 IMAGENES = REPO / "gdd" / "imagenes.json"      # histórico: prompt y comentarios por imagen
+ANIMACIONES = REPO / "gdd" / "animaciones.json"  # ficha de cada hoja de sprites y animación
 LOG_JS = REPO / "gdd" / ".errores_web.log"     # errores del front, para poder depurarlos
 EMBED = REPO / "scripts" / "embed_prompt_metadata.py"
+CORTAR = REPO / "scripts" / "cortar_spritesheet.py"
+# Borrar desde la web NO borra: mueve acá, con un manifiesto de dónde salió cada
+# cosa. Un archivo de arte que se pierde no se recupera de ningún lado.
+PAPELERA = REPO / ".papelera"
+MANIFIESTO = PAPELERA / "papelera.json"
+# Sólo se puede mandar a la papelera lo que vive en estas carpetas: son las de
+# assets. Nunca el registro, las fichas ni los scripts.
+BORRABLES = ("output/", "docs/referencias/")
 
 TIPOS = {"escenarios": "esc_", "personajes": "npc_", "items": "item_",
          "puzzles": "pz_", "mapas": "mapa_"}
+# Los mismos que valida validar.py. Una entidad nueva nace SIEMPRE `propuesto`:
+# nada entra al canon sin que el autor lo apruebe a mano.
+ESTADOS_VAL = ("aprobado", "propuesto", "banco", "archivado", "descartado")
+ESTADO_NUEVO = "propuesto"
+# Campos que la web deja cargar al crear, por tipo. Los que son lista van vacíos
+# si no se declaran, y los ids que referencian se verifican contra el registro.
+CAMPOS_NUEVO = {
+    "escenarios": ("locacion_real", "capitulo", "en_demo"),
+    "personajes": ("alias", "escenarios"),
+    "items": ("inicial", "terminal"),
+    "puzzles": ("escenario", "dificultad", "cadena"),
+    "mapas": ("escenarios",),
+}
+CAMPOS_LISTA = {"escenarios", "alias", "npcs", "items_requeridos", "items_otorgados",
+                "desbloquea", "puzzles", "hotspots"}
+CAMPOS_BOOL = {"en_demo", "inicial", "terminal"}
+CAMPOS_INT = {"cadena"}
+SUF_FRAMES = "_frames"   # subcarpeta con los sprites ya recortados de una hoja
+# Qué tipo tiene que ser cada id referenciado, para no dejar una referencia rota.
+TIPO_DE_CAMPO = {"escenario": "escenarios", "escenarios": "escenarios",
+                 "npcs": "personajes", "items_requeridos": "items",
+                 "items_otorgados": "items", "desbloquea": "puzzles",
+                 "puzzles": "puzzles"}
 EXT_IMG = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
+
+# ── Animaciones. Un walk cycle no es "una imagen más": la hoja de sprites, su
+# preview animado y su atlas de datos son EL MISMO asset en tres archivos. Por eso
+# viven en su propia subcarpeta y se agrupan por nombre de animación, no por archivo.
+SUBDIR_ANIM = "animaciones"          # subcarpeta dentro de la carpeta de la entidad
+TIPOS_ANIM = {"personajes", "items"}  # dónde tiene sentido la sección
+EXT_ANIM = {".png", ".webp", ".gif", ".apng", ".mp4", ".webm", ".json"}
+CLASES_ANIM = {".png": "hoja", ".webp": "hoja", ".gif": "preview", ".apng": "preview",
+               ".mp4": "video", ".webm": "video", ".json": "atlas"}
+MIME_ANIM = {"image/png": ".png", "image/webp": ".webp", "image/gif": ".gif",
+             "image/apng": ".apng", "video/mp4": ".mp4", "video/webm": ".webm",
+             "video/quicktime": ".mp4", "application/json": ".json", "text/json": ".json"}
+# Campos de la ficha de una animación. `animacion` es la clave de agrupación: los
+# archivos que comparten nombre de animación son el mismo asset.
+CAMPOS_ANIM = ("animacion", "estado", "direccion", "frames", "columnas", "filas",
+               "fps", "loop", "notas")
+CAMPOS_ANIM_NUM = ("frames", "columnas", "filas", "fps")
+MAX_SUBIDA = 60 * 1024 * 1024   # 60 MB: un mp4 entra por JSON en base64, pero no uno largo
 
 # Dónde buscar imágenes de cada entidad, por tipo.
 DIRS_IMG = {
@@ -48,6 +99,56 @@ DIRS_IMG = {
     "mapas": ["output/mapas/{id}", "docs/referencias/mapas/{id}"],
     "puzzles": [],
 }
+
+
+def git_add(*rutas: str) -> list[str]:
+    """Deja en el índice de git lo que el visor acaba de escribir.
+
+    Una imagen subida desde la web no la agrega nadie, y así se queda fuera de git
+    —sin estar ignorada— hasta que alguien se acuerda. Un asset de arte que nunca
+    entró al repo no se recupera de ningún lado.
+
+    Sólo `add`, nunca `commit`: el commit lo hace el autor cuando quiere. Y siempre
+    por ruta exacta, jamás `-A`, para no pisar lo que ya tenía preparado.
+    """
+    limpias = [r for r in rutas if r and ".." not in Path(r).parts]
+    if not limpias:
+        return []
+    # `git add` aborta ENTERO si una ruta no existe ni la conoce el índice —y al
+    # borrar le pasamos justamente rutas que ya no están—, así que las que faltan
+    # sólo se mandan si git ya las tenía. Con `-A`, esas quedan registradas como baja.
+    faltan = [r for r in limpias if not (REPO / r).exists()]
+    if faltan:
+        try:
+            c = subprocess.run(["git", "ls-files", "--", *faltan],
+                               capture_output=True, text=True, timeout=20, cwd=REPO)
+            conocidas = set(c.stdout.split("\n")) if c.returncode == 0 else set()
+        except Exception:  # noqa: BLE001
+            conocidas = set()
+        limpias = [r for r in limpias if (REPO / r).exists() or r in conocidas]
+    if not limpias:
+        return []
+    try:
+        r = subprocess.run(["git", "add", "-A", "--", *limpias],
+                           capture_output=True, text=True, timeout=30, cwd=REPO)
+    except Exception as e:  # noqa: BLE001
+        print(f"  ⚠ no pude hacer git add: {e}", file=sys.stderr)
+        return []
+    if r.returncode != 0:
+        # Que falle git no puede romper la subida: el archivo ya está en disco.
+        print(f"  ⚠ git add falló: {(r.stderr or '').strip()[:200]}", file=sys.stderr)
+        return []
+    return limpias
+
+
+def dir_entidad(eid: str, tipo: str) -> Path:
+    """Carpeta canónica de una entidad: la primera de DIRS_IMG, que es donde se sube."""
+    return REPO / (DIRS_IMG[tipo][0].format(id=eid) if DIRS_IMG.get(tipo)
+                   else f"output/{tipo}/{eid}")
+
+
+def dir_animaciones(eid: str, tipo: str) -> Path:
+    return dir_entidad(eid, tipo) / SUBDIR_ANIM
 
 
 # ───────────────────────────────────────────────────────────── datos
@@ -163,13 +264,16 @@ def set_prompt_imagen(rel: str, prompt: str, embeber: bool = True) -> dict:
     if embeber:
         e["embebido"] = embeber_prompt(rel, prompt)
         guardar_json(IMAGENES, im)
+    # El prompt se escribe DENTRO del archivo: el binario cambió, hay que re-agregarlo.
+    git_add(rel, rel + ".prompt.json", str(IMAGENES.relative_to(REPO)))
     return meta_imagen(rel)
 
 
-def comentario_imagen(op: str, rel: str, texto: str = "", i: int = -1) -> list:
+def comentario_asset(store: Path, op: str, rel: str, texto: str = "", i: int = -1) -> list:
+    """Comentarios de un archivo, en el registro que le toque (imágenes o animaciones)."""
     from datetime import date
-    im = leer_json(IMAGENES, {})
-    e = im.setdefault(rel, {})
+    reg = leer_json(store, {})
+    e = reg.setdefault(rel, {})
     lst = e.setdefault("comentarios", [])
     if op == "add":
         lst.append({"fecha": date.today().isoformat(), "texto": texto})
@@ -178,8 +282,16 @@ def comentario_imagen(op: str, rel: str, texto: str = "", i: int = -1) -> list:
         lst[i]["editado"] = date.today().isoformat()
     elif op == "del" and 0 <= i < len(lst):
         lst.pop(i)
-    guardar_json(IMAGENES, im)
+    guardar_json(store, reg)
     return lst
+
+
+def comentario_imagen(op: str, rel: str, texto: str = "", i: int = -1) -> list:
+    return comentario_asset(IMAGENES, op, rel, texto, i)
+
+
+def comentario_animacion(op: str, rel: str, texto: str = "", i: int = -1) -> list:
+    return comentario_asset(ANIMACIONES, op, rel, texto, i)
 
 
 def subir_imagen(eid: str, nombre: str, data_url: str, prompt: str = "") -> dict:
@@ -197,8 +309,7 @@ def subir_imagen(eid: str, nombre: str, data_url: str, prompt: str = "") -> dict
     if ext not in EXT_IMG:
         raise ValueError(f"extensión no soportada: {ext}")
 
-    base = REPO / (DIRS_IMG[tipo][0].format(id=eid) if DIRS_IMG.get(tipo)
-                   else f"output/{tipo}/{eid}")
+    base = dir_entidad(eid, tipo)
     base.mkdir(parents=True, exist_ok=True)
     limpio = re.sub(r"[^a-zA-Z0-9._-]+", "_", Path(nombre or "subida").stem)[:50] or "subida"
     dest = base / f"{limpio}{ext}"
@@ -224,7 +335,207 @@ def subir_imagen(eid: str, nombre: str, data_url: str, prompt: str = "") -> dict
             im[rel]["prompt"] = p
             im[rel]["prompt_origen"] = "los metadatos de la imagen"
             guardar_json(IMAGENES, im)
-    return {"path": rel, "meta": meta_imagen(rel)}
+    git_add(rel, rel + ".prompt.json", str(IMAGENES.relative_to(REPO)))
+    return {"path": rel, "meta": meta_imagen(rel), "en_git": True}
+
+
+# ─────────────────────────────────────────── animaciones y hojas de sprites
+def frames_atlas(rel: str) -> int:
+    """Cuenta los frames declarados en un atlas de Aseprite o TexturePacker."""
+    fr = leer_json(REPO / rel, {}).get("frames")
+    return len(fr) if isinstance(fr, (list, dict)) else 0
+
+
+def meta_animacion(rel: str) -> dict:
+    """Ficha de un archivo de animación: cómo se reproduce, más sus comentarios."""
+    reg = leer_json(ANIMACIONES, {}).get(rel) or {}
+    m = {c: reg.get(c, "") for c in CAMPOS_ANIM}
+    m.update({
+        "clase": CLASES_ANIM.get(Path(rel).suffix.lower(), "otro"),
+        "fecha": reg.get("fecha", ""),
+        "origen": reg.get("origen", ""),
+        "comentarios": reg.get("comentarios") or [],
+        "frames_origen": "",
+    })
+    # Un atlas ya sabe cuántos frames tiene: no hay que pedírselo al autor.
+    if m["clase"] == "atlas" and not m["frames"]:
+        n = frames_atlas(rel)
+        if n:
+            m["frames"] = n
+            m["frames_origen"] = "contados en el atlas"
+    return m
+
+
+def animaciones_de(eid: str, tipo: str) -> list[dict]:
+    if tipo not in TIPOS_ANIM:
+        return []
+    d = dir_animaciones(eid, tipo)
+    if not d.is_dir():
+        return []
+    out = []
+    for f in sorted(d.rglob("*")):
+        if not f.is_file() or f.suffix.lower() not in EXT_ANIM:
+            continue
+        if f.name.endswith(".prompt.json"):   # sidecar de prompts, no es un atlas
+            continue
+        # Los sprites recortados viven en `<hoja>_frames/` y son DECENAS: listarlos
+        # sueltos taparía las animaciones. Cuelgan de su hoja, más abajo.
+        if any(x.endswith(SUF_FRAMES) for x in f.relative_to(d).parts[:-1]):
+            continue
+        rel = str(f.relative_to(REPO))
+        m = meta_animacion(rel)
+        if m["clase"] == "hoja":
+            m["recortes"] = recortes_de(f)
+        # Sin nombre declarado, agrupa por el nombre del archivo: así la hoja
+        # walk_e.png, su preview walk_e.gif y su atlas walk_e.json caen juntos.
+        out.append({"path": rel, "nombre": f.name,
+                    "grupo": str(m["animacion"] or f.stem), **m})
+    out.sort(key=lambda a: (a["grupo"], a["clase"], a["nombre"]))
+    return out
+
+
+def recortes_de(hoja: Path) -> dict | None:
+    """Lo que dejó el corte de esta hoja, si ya se cortó."""
+    carpeta = hoja.parent / f"{hoja.stem}{SUF_FRAMES}"
+    info = leer_json(carpeta / "frames.json", {})
+    if not info:
+        return None
+    return {
+        "carpeta": str(carpeta.relative_to(REPO)),
+        "n_frames": info.get("n_frames", 0),
+        "modo": info.get("modo", ""),
+        "tam_frame": info.get("tam_frame"),
+        "archivos": [str((carpeta / f["archivo"]).relative_to(REPO))
+                     for f in info.get("frames", [])],
+    }
+
+
+def cortar_hoja(rel: str, opciones: dict) -> dict:
+    """Corta una hoja de sprites en frames, con scripts/cortar_spritesheet.py."""
+    hoja = REPO / rel
+    if not hoja.exists():
+        raise ValueError(f"no existe: {rel}")
+    if hoja.suffix.lower() not in (".png", ".webp"):
+        raise ValueError("sólo se pueden cortar hojas .png o .webp")
+    if not CORTAR.exists():
+        raise ValueError("falta scripts/cortar_spritesheet.py")
+
+    o = opciones or {}
+    modo = o.get("modo") or "auto"
+    cmd = [sys.executable, str(CORTAR), str(hoja), "--modo", modo, "--json"]
+    if modo == "grilla":
+        cols, filas = str(o.get("columnas") or ""), str(o.get("filas") or "")
+        if not (cols.isdigit() and filas.isdigit() and int(cols) and int(filas)):
+            raise ValueError("el modo grilla necesita columnas y filas")
+        cmd += ["--columnas", cols, "--filas", filas]
+    for bandera, clave in (("--margen", "margen"), ("--min-area", "min_area"),
+                           ("--juntar", "juntar")):
+        v = str(o.get(clave, "")).strip()
+        if v.isdigit():
+            cmd += [bandera, v]
+    if o.get("uniforme") is False:
+        cmd.append("--sin-uniformar")
+
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=180, cwd=REPO)
+    except Exception as e:  # noqa: BLE001
+        raise ValueError(f"no pude correr el cortador: {e}") from e
+    salida = (r.stdout or "").strip().splitlines()
+    info = {}
+    for linea in reversed(salida):       # la última línea es el JSON
+        try:
+            info = json.loads(linea)
+            break
+        except json.JSONDecodeError:
+            continue
+    if info.get("error"):
+        raise ValueError(info["error"])
+    if r.returncode != 0 or not info:
+        raise ValueError((r.stderr or "el cortador falló sin decir por qué").strip()[:300])
+
+    # Dejar anotado en la ficha lo que el corte descubrió: frames reales y, si fue
+    # por grilla, las columnas y filas con las que salió.
+    datos = {"frames": info.get("n_frames", 0)}
+    if modo == "grilla":
+        datos.update({"columnas": o.get("columnas"), "filas": o.get("filas")})
+    set_datos_animacion(rel, datos)
+    info["aviso"] = (r.stderr or "").strip()
+    info["recortes"] = recortes_de(hoja)
+    if info.get("carpeta"):
+        git_add(info["carpeta"], str(ANIMACIONES.relative_to(REPO)))
+    return info
+
+
+def set_datos_animacion(rel: str, datos: dict) -> dict:
+    from datetime import date
+    reg = leer_json(ANIMACIONES, {})
+    e = reg.setdefault(rel, {})
+    for c in CAMPOS_ANIM:
+        if c not in datos:
+            continue
+        v = datos[c]
+        if c in CAMPOS_ANIM_NUM:
+            v = str(v).strip()
+            e[c] = int(v) if v.isdigit() else ""
+        elif c == "loop":
+            e[c] = bool(v)
+        else:
+            e[c] = str(v).strip()
+    if not e.get("fecha"):
+        e["fecha"] = date.today().isoformat()
+    guardar_json(ANIMACIONES, reg)
+    return meta_animacion(rel)
+
+
+def subir_animacion(eid: str, nombre: str, data_url: str, datos: dict | None = None) -> dict:
+    """Guarda una hoja de sprites, un preview, un video o un atlas en `<entidad>/animaciones/`."""
+    import base64
+    from datetime import date
+
+    tipo = tipo_de(eid)
+    if not tipo:
+        raise ValueError(f"id desconocido: {eid}")
+    if tipo not in TIPOS_ANIM:
+        raise ValueError(f"{tipo} no lleva animaciones (solo {', '.join(sorted(TIPOS_ANIM))})")
+    m = re.match(r"^data:([-\w.+/]+);base64,(.+)$", data_url or "", re.S)
+    if not m:
+        raise ValueError("no pude leer el archivo subido")
+    crudo = base64.b64decode(m.group(2))
+    if len(crudo) > MAX_SUBIDA:
+        raise ValueError(f"el archivo pesa {len(crudo) // 1048576} MB y el tope son "
+                         f"{MAX_SUBIDA // 1048576} MB — subí un mp4 más corto o una hoja sin video")
+    # La extensión del archivo original manda: es la que distingue un atlas .json
+    # de cualquier otro json, y un .apng de un .png.
+    ext = Path(nombre or "").suffix.lower()
+    if ext not in EXT_ANIM:
+        ext = MIME_ANIM.get(m.group(1).lower(), "")
+    if ext not in EXT_ANIM:
+        raise ValueError(f"formato no soportado: {nombre or m.group(1)} — "
+                         f"se aceptan {', '.join(sorted(EXT_ANIM))}")
+
+    base = dir_animaciones(eid, tipo)
+    base.mkdir(parents=True, exist_ok=True)
+    datos = datos or {}
+    # Si declaraste el nombre de la animación, el archivo se llama así: es lo que
+    # hace que la hoja, el preview y el atlas queden agrupados solos.
+    crudo_nombre = str(datos.get("animacion") or "").strip() or Path(nombre or "anim").stem
+    limpio = re.sub(r"[^a-zA-Z0-9._-]+", "_", crudo_nombre)[:50] or "anim"
+    dest = base / f"{limpio}{ext}"
+    n = 2
+    while dest.exists():
+        dest = base / f"{limpio}_{n}{ext}"
+        n += 1
+    dest.write_bytes(crudo)
+
+    rel = str(dest.relative_to(REPO))
+    reg = leer_json(ANIMACIONES, {})
+    reg[rel] = {"origen": "subida desde la web", "fecha": date.today().isoformat(),
+                "comentarios": []}
+    guardar_json(ANIMACIONES, reg)
+    meta = set_datos_animacion(rel, datos) if datos else meta_animacion(rel)
+    git_add(rel, str(ANIMACIONES.relative_to(REPO)))
+    return {"path": rel, "nombre": dest.name,
+            "grupo": str(meta["animacion"] or dest.stem), "meta": meta}
 
 
 def imagenes_de(eid: str, tipo: str) -> list[dict]:
@@ -236,6 +547,10 @@ def imagenes_de(eid: str, tipo: str) -> list[dict]:
             continue
         for f in sorted(d.rglob("*")):
             if f.suffix.lower() not in EXT_IMG:
+                continue
+            # Las hojas de sprites son .png y caerían acá como si fueran concept art:
+            # la galería de imágenes NO entra en la subcarpeta de animaciones.
+            if SUBDIR_ANIM in f.relative_to(d).parts[:-1]:
                 continue
             rel = str(f.relative_to(REPO))
             if rel in vistos:
@@ -298,12 +613,16 @@ def resumen() -> dict:
                 **e, "id": eid, "tipo": tipo,
                 "ficha": str(f.relative_to(REPO)) if f else None,
                 "n_imagenes": len(imgs),
+                "n_animaciones": len(animaciones_de(eid, tipo)),
                 "imagen": e.get("imagen") or (imgs[0]["path"] if imgs else None),
                 "n_comentarios": len(com.get(eid) or []),
                 "n_pendientes": len(pendientes_de(f)),
             }
     return {
         "entidades": ents,
+        # La raíz del repo, para poder mostrar la ruta ABSOLUTA de una imagen en el
+        # visor: es la que sirve para abrirla en el Finder o pegarla en otra herramienta.
+        "repo": str(REPO),
         "meta": reg.get("meta") or {},
         "validacion": validar(),
         "sin_ficha": fuera,
@@ -355,6 +674,10 @@ def detalle(eid: str) -> dict | None:
         "prompt": prompt_de(f),
         "imagenes": imgs,
         "imagen": ent.get("imagen") or (imgs[0]["path"] if imgs else None),
+        "animaciones": animaciones_de(eid, tipo),
+        "soporta_animaciones": tipo in TIPOS_ANIM,
+        "dir_animaciones": str(dir_animaciones(eid, tipo).relative_to(REPO))
+                           if tipo in TIPOS_ANIM else None,
         "pendientes": pendientes_de(f),
         "comentarios": leer_json(COMENTARIOS, {}).get(eid) or [],
         "relaciones": rel,
@@ -404,6 +727,212 @@ def comentarios_op(op: str, eid: str, texto: str = "", i: int = -1) -> list:
         com.pop(eid, None)
     guardar_json(COMENTARIOS, com)
     return com.get(eid) or []
+
+
+def id_normalizado(tipo: str, crudo: str) -> str:
+    """`La Morgue del Penna` → `esc_la_morgue_del_penna`. Los ids no llevan acentos
+    ni mayúsculas, y el prefijo lo pone el tipo: escribirlo a mano es un error más."""
+    import unicodedata
+    pref = TIPOS[tipo]
+    t = unicodedata.normalize("NFKD", (crudo or "").strip().lower())
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    t = re.sub(r"[^a-z0-9]+", "_", t).strip("_")
+    if not t:
+        raise ValueError("hace falta un id o un nombre para derivarlo")
+    # Si ya viene con el prefijo (o con el de otro tipo), no se duplica.
+    for p_ in TIPOS.values():
+        if t.startswith(p_):
+            t = t[len(p_):]
+            break
+    return pref + t
+
+
+def crear_entidad(tipo: str, crudo_id: str, datos: dict) -> dict:
+    """Da de alta una entidad en gdd/entidades.json, ya validada."""
+    if tipo not in TIPOS:
+        raise ValueError(f"tipo desconocido: {tipo}")
+    reg = leer_json(REGISTRO, {})
+    eid = id_normalizado(tipo, crudo_id or (datos or {}).get("nombre", ""))
+    if not re.fullmatch(r"[a-z0-9_]+", eid):
+        raise ValueError(f"id inválido: {eid}")
+    # Un id repetido en OTRO tipo también rompe: el registro es plano para validar.py.
+    for t_, ents in reg.items():
+        if t_ == "meta" or not isinstance(ents, dict):
+            continue
+        if eid in ents:
+            raise ValueError(f"`{eid}` ya existe como {t_[:-1]} — abrilo en vez de crearlo")
+        for e_ in ents.values():
+            if eid in (e_.get("alias") or []):
+                raise ValueError(f"`{eid}` ya está tomado como alias de otra entidad")
+
+    datos = datos or {}
+    estado = (datos.get("estado") or ESTADO_NUEVO).strip()
+    if estado not in ESTADOS_VAL:
+        raise ValueError(f"estado inválido: {estado!r}")
+    nombre = (datos.get("nombre") or "").strip()
+    if not nombre:
+        raise ValueError("hace falta un nombre legible")
+
+    ent: dict = {"nombre": nombre, "estado": estado}
+    for campo in ("ronda", "nota") + CAMPOS_NUEVO.get(tipo, ()):
+        if campo not in datos:
+            continue
+        v = datos[campo]
+        if campo in CAMPOS_BOOL:
+            ent[campo] = bool(v)
+            continue
+        if campo in CAMPOS_INT:
+            v = str(v).strip()
+            if v.isdigit():
+                ent[campo] = int(v)
+            continue
+        if campo in CAMPOS_LISTA:
+            lst = [x.strip() for x in (v if isinstance(v, list) else str(v).split(","))
+                   if str(x).strip()]
+            if lst:
+                ent[campo] = lst
+            continue
+        v = str(v).strip()
+        if v:
+            ent[campo] = v
+
+    # Referencias: si apuntan a algo que no existe, validar.py lo marca como ERROR.
+    # Mejor negarlo acá, con el nombre del campo, que dejar el registro roto.
+    for campo, t_destino in TIPO_DE_CAMPO.items():
+        if campo not in ent:
+            continue
+        for ref in ([ent[campo]] if isinstance(ent[campo], str) else ent[campo]):
+            if ref not in (reg.get(t_destino) or {}):
+                raise ValueError(f"`{ref}` (en {campo}) no existe como {t_destino[:-1]}")
+
+    reg.setdefault(tipo, {})[eid] = ent
+    guardar_json(REGISTRO, reg)
+    git_add(str(REGISTRO.relative_to(REPO)))
+    return {"id": eid, "tipo": tipo, "entidad": ent}
+
+
+# ───────────────────────────────────────────────────── borrar y restaurar
+def _quitar_del_registro(store: Path, rel: str) -> dict:
+    """Saca la ficha de un archivo del registro y la devuelve, para poder reponerla."""
+    reg = leer_json(store, {})
+    datos = reg.pop(rel, None)
+    if datos is not None:
+        guardar_json(store, reg)
+    return datos or {}
+
+
+def a_papelera(rel: str) -> dict:
+    """Manda un archivo a `.papelera/`, con todo lo que lo acompaña."""
+    from datetime import datetime
+
+    rel = rel.replace("\\", "/").lstrip("/")
+    if ".." in Path(rel).parts:
+        raise ValueError("ruta inválida")
+    if not rel.startswith(BORRABLES):
+        raise ValueError(f"sólo se pueden borrar archivos de {' o '.join(BORRABLES)}")
+    f = REPO / rel
+    if not f.is_file():
+        raise ValueError(f"no existe: {rel}")
+
+    ts = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
+    destino = PAPELERA / ts
+    destino.mkdir(parents=True, exist_ok=True)
+
+    # El archivo, su sidecar de prompt, y —si es una hoja— sus frames recortados:
+    # borrar la hoja y dejar los frames huérfanos sería peor que no borrar nada.
+    acompañan = [f]
+    side = f.with_suffix(f.suffix + ".prompt.json")
+    if side.exists():
+        acompañan.append(side)
+    carpeta_frames = f.parent / f"{f.stem}{SUF_FRAMES}"
+    if carpeta_frames.is_dir():
+        acompañan.append(carpeta_frames)
+
+    movidos = []
+    for origen in acompañan:
+        rel_o = str(origen.relative_to(REPO))
+        dest = destino / rel_o.replace("/", "__")
+        shutil.move(str(origen), str(dest))
+        movidos.append({"origen": rel_o, "en_papelera": dest.name})
+
+    entrada = {
+        "id": ts,
+        "path": rel,
+        "fecha": datetime.now().isoformat(timespec="seconds"),
+        "archivos": movidos,
+        "registro_imagenes": _quitar_del_registro(IMAGENES, rel),
+        "registro_animaciones": _quitar_del_registro(ANIMACIONES, rel),
+        "era_imagen_de": None,
+    }
+
+    # Si era la imagen elegida de una entidad, el registro quedaría apuntando a un
+    # archivo que ya no está: la tarjeta mostraría un hueco roto.
+    reg = leer_json(REGISTRO, {})
+    for tipo, ents in reg.items():
+        if tipo == "meta" or not isinstance(ents, dict):
+            continue
+        for eid, ent in ents.items():
+            if ent.get("imagen") == rel:
+                ent.pop("imagen", None)
+                entrada["era_imagen_de"] = eid
+    if entrada["era_imagen_de"]:
+        guardar_json(REGISTRO, reg)
+
+    man = leer_json(MANIFIESTO, [])
+    man.append(entrada)
+    guardar_json(MANIFIESTO, man)
+    # El archivo ya no está: `git add` de su ruta registra la baja en el índice.
+    git_add(*[m["origen"] for m in movidos], str(IMAGENES.relative_to(REPO)),
+            str(ANIMACIONES.relative_to(REPO)), str(REGISTRO.relative_to(REPO)))
+    return {"papelera": ts, "path": rel, "archivos": len(movidos),
+            "era_imagen_de": entrada["era_imagen_de"]}
+
+
+def restaurar(pid: str) -> dict:
+    """Deshace un borrado: devuelve los archivos y sus fichas a donde estaban."""
+    man = leer_json(MANIFIESTO, [])
+    entrada = next((e for e in man if e.get("id") == pid), None)
+    if not entrada:
+        raise ValueError(f"no hay nada con id {pid} en la papelera")
+
+    for mov in entrada["archivos"]:
+        origen = PAPELERA / pid / mov["en_papelera"]
+        destino = REPO / mov["origen"]
+        if not origen.exists():
+            continue
+        if destino.exists():
+            raise ValueError(f"{mov['origen']} ya existe: no lo piso, movelo a mano")
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        shutil.move(str(origen), str(destino))
+
+    for store, clave in ((IMAGENES, "registro_imagenes"), (ANIMACIONES, "registro_animaciones")):
+        datos = entrada.get(clave) or {}
+        if datos:
+            reg = leer_json(store, {})
+            reg[entrada["path"]] = datos
+            guardar_json(store, reg)
+
+    if entrada.get("era_imagen_de"):
+        reg = leer_json(REGISTRO, {})
+        tipo = tipo_de(entrada["era_imagen_de"])
+        if tipo and entrada["era_imagen_de"] in (reg.get(tipo) or {}):
+            reg[tipo][entrada["era_imagen_de"]]["imagen"] = entrada["path"]
+            guardar_json(REGISTRO, reg)
+
+    carpeta = PAPELERA / pid
+    if carpeta.is_dir() and not any(carpeta.iterdir()):
+        carpeta.rmdir()
+    man = [e for e in man if e.get("id") != pid]
+    guardar_json(MANIFIESTO, man)
+    git_add(*[m["origen"] for m in entrada["archivos"]], str(IMAGENES.relative_to(REPO)),
+            str(ANIMACIONES.relative_to(REPO)), str(REGISTRO.relative_to(REPO)))
+    return {"restaurado": entrada["path"]}
+
+
+def papelera_listar(limite: int = 50) -> list[dict]:
+    man = leer_json(MANIFIESTO, [])
+    return [{"id": e["id"], "path": e["path"], "fecha": e.get("fecha", ""),
+             "archivos": len(e.get("archivos") or [])} for e in man[-limite:]][::-1]
 
 
 # ───────────────────────────────────────────────────────────── servidor
@@ -460,10 +989,38 @@ class H(BaseHTTPRequestHandler):
         except ValueError:
             return self._json({"error": "fuera del repo"}, 403)
         b = p.read_bytes()
+        tipo = ctype or mimetypes.guess_type(p.name)[0] or "application/octet-stream"
+        # Un <video> pide rangos: sin responder 206 no se puede buscar dentro del
+        # clip, y algunos navegadores directamente no lo reproducen.
+        rango = self.headers.get("Range") or ""
+        m = re.match(r"bytes=(\d*)-(\d*)$", rango.strip())
+        if m and (m.group(1) or m.group(2)):
+            fin_total = len(b) - 1
+            if m.group(1):
+                ini = min(int(m.group(1)), len(b))
+                fin = min(int(m.group(2)), fin_total) if m.group(2) else fin_total
+            else:  # sufijo: los últimos N bytes
+                ini = max(len(b) - int(m.group(2)), 0)
+                fin = fin_total
+            if ini > fin:
+                self.send_response(416)
+                self.send_header("Content-Range", f"bytes */{len(b)}")
+                self.end_headers()
+                return
+            trozo = b[ini:fin + 1]
+            self.send_response(206)
+            self.send_header("Content-Type", tipo)
+            self.send_header("Content-Range", f"bytes {ini}-{fin}/{len(b)}")
+            self.send_header("Accept-Ranges", "bytes")
+            self.send_header("Content-Length", str(len(trozo)))
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            self.wfile.write(trozo)
+            return
         self.send_response(200)
-        self.send_header("Content-Type", ctype or mimetypes.guess_type(p.name)[0]
-                         or "application/octet-stream")
+        self.send_header("Content-Type", tipo)
         self.send_header("Content-Length", str(len(b)))
+        self.send_header("Accept-Ranges", "bytes")
         self.send_header("Cache-Control", "no-store")
         self.end_headers()
         self.wfile.write(b)
@@ -481,6 +1038,8 @@ class H(BaseHTTPRequestHandler):
         if u.path == "/api/entidad":
             d = detalle((q.get("id") or [""])[0])
             return self._json(d) if d else self._json({"error": "no existe"}, 404)
+        if u.path == "/api/papelera":
+            return self._json({"ok": True, "items": papelera_listar()})
         if u.path == "/file":
             rel = (q.get("path") or [""])[0]
             return self._archivo(REPO / rel)
@@ -498,6 +1057,12 @@ class H(BaseHTTPRequestHandler):
                                    "meta": set_prompt_imagen(b["path"], b.get("prompt", ""))})
             if u.path == "/api/imagen_comentario":
                 return self._json({"ok": True, "comentarios": comentario_imagen(
+                    "edit", b["path"], b.get("texto", ""), int(b.get("i", -1)))})
+            if u.path == "/api/animacion_datos":
+                return self._json({"ok": True,
+                                   "meta": set_datos_animacion(b["path"], b.get("datos") or {})})
+            if u.path == "/api/animacion_comentario":
+                return self._json({"ok": True, "comentarios": comentario_animacion(
                     "edit", b["path"], b.get("texto", ""), int(b.get("i", -1)))})
             if u.path == "/api/ficha":
                 return self._json({"ok": True, "path": set_ficha(b["id"], b["markdown"])})
@@ -527,6 +1092,23 @@ class H(BaseHTTPRequestHandler):
             if u.path == "/api/subir":
                 return self._json({"ok": True, **subir_imagen(
                     b["id"], b.get("nombre", ""), b.get("data", ""), b.get("prompt", ""))})
+            if u.path == "/api/animacion_comentario":
+                texto = (b.get("texto") or "").strip()
+                if not texto:
+                    return self._json({"error": "comentario vacío"}, 400)
+                return self._json({"ok": True, "comentarios":
+                                   comentario_animacion("add", b["path"], texto)})
+            if u.path == "/api/restaurar":
+                return self._json({"ok": True, **restaurar(b["id"])})
+            if u.path == "/api/cortar":
+                return self._json({"ok": True, **cortar_hoja(
+                    b["path"], b.get("opciones") or {})})
+            if u.path == "/api/entidad":
+                return self._json({"ok": True, **crear_entidad(
+                    b.get("tipo", ""), b.get("id", ""), b.get("datos") or {})})
+            if u.path == "/api/subir_animacion":
+                return self._json({"ok": True, **subir_animacion(
+                    b["id"], b.get("nombre", ""), b.get("data", ""), b.get("datos") or {})})
             if u.path == "/api/log":
                 # el front manda acá sus errores para que queden en disco y se puedan leer
                 LOG_JS.parent.mkdir(parents=True, exist_ok=True)
@@ -549,6 +1131,15 @@ class H(BaseHTTPRequestHandler):
             rel = (q.get("path") or [""])[0]
             i = int((q.get("i") or ["-1"])[0])
             return self._json({"ok": True, "comentarios": comentario_imagen("del", rel, "", i)})
+        if u.path == "/api/animacion_comentario":
+            rel = (q.get("path") or [""])[0]
+            i = int((q.get("i") or ["-1"])[0])
+            return self._json({"ok": True, "comentarios": comentario_animacion("del", rel, "", i)})
+        if u.path == "/api/archivo":
+            try:
+                return self._json({"ok": True, **a_papelera((q.get("path") or [""])[0])})
+            except Exception as e:  # noqa: BLE001
+                return self._json({"error": str(e)}, 400)
         return self._json({"error": "ruta desconocida"}, 404)
 
 

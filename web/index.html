@@ -147,6 +147,64 @@ ul.plain li { margin: 3px 0; font-size: 13.5px; }
 .saved { color: var(--good); font-size: 12.5px; }
 .filtros { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
 
+/* ── animaciones y hojas de sprites ── */
+/* Damero: una hoja de sprites es casi toda transparente, y sobre un fondo liso
+   no se distingue el recorte del personaje del vacío. */
+.damero, .anim-tira img, .anim-vista {
+  background-color: var(--surface-2);
+  background-image: linear-gradient(45deg, #ffffff10 25%, transparent 25%, transparent 75%, #ffffff10 75%),
+                    linear-gradient(45deg, #ffffff10 25%, transparent 25%, transparent 75%, #ffffff10 75%);
+  background-size: 14px 14px; background-position: 0 0, 7px 7px;
+}
+.anims { display: flex; flex-direction: column; gap: 10px; }
+.anim-grupo { border: 1px solid var(--line); border-radius: 8px; padding: 8px 9px; background: var(--surface-2); }
+.anim-cab { display: flex; gap: 9px; align-items: baseline; flex-wrap: wrap; margin-bottom: 6px; font-size: 13.5px; }
+.anim-cab .sub { font-size: 11.5px; }
+.anim-cab .sub:last-child { margin-left: auto; }
+.anim-tira { display: flex; gap: 7px; overflow-x: auto; padding-bottom: 2px; }
+.anim-tira button {
+  padding: 0; border-radius: 7px; overflow: hidden; flex: 0 0 118px;
+  display: flex; flex-direction: column; cursor: pointer; background: var(--surface);
+}
+.anim-tira button[aria-current="true"] { outline: 2px solid var(--accent); outline-offset: 1px; }
+.anim-tira .mini { width: 100%; height: 66px; object-fit: contain; display: block; }
+.anim-tira .et { font-size: 10.5px; color: var(--ink-3); padding: 3px 5px; text-align: left; }
+.anim-grande { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin-bottom: 6px; }
+.anim-vista { width: 100%; max-height: 340px; object-fit: contain; display: block; }
+.atlas { display: grid; place-items: center; gap: 2px; min-height: 66px; background: var(--surface-2); }
+.atlas .llaves { font-family: var(--mono); font-size: 19px; color: var(--ink-3); }
+/* Campos cortos en grilla: la ficha de una animación son ocho datos chicos,
+   uno debajo del otro ocuparía media pantalla. */
+.campos { display: grid; grid-template-columns: repeat(auto-fit, minmax(132px, 1fr)); gap: 8px; }
+.campo { display: flex; flex-direction: column; gap: 3px; font-size: 11.5px; color: var(--ink-3); }
+.campo input[type="text"], .campo input[type="number"] {
+  background: var(--surface-2); border: 1px solid var(--line); border-radius: 7px;
+  padding: 6px 8px; color: var(--ink); font-size: 13px; font-family: inherit; width: 100%;
+}
+.campo input[type="checkbox"] { width: 18px; height: 18px; margin: 4px 0; }
+
+/* ── alta de entidades ── */
+.campo select {
+  background: var(--surface-2); border: 1px solid var(--line); border-radius: 7px;
+  padding: 6px 8px; color: var(--ink); font-size: 13px; font-family: inherit; width: 100%;
+}
+.campo textarea { min-height: 60px; }
+/* El id que va a quedar, visible antes de crear: si choca con uno que existe,
+   se marca — renombrar después toca el registro, las fichas y la prosa. */
+.id-previo { font-family: var(--mono); font-size: 13px; padding: 3px 8px; border-radius: 6px;
+             background: var(--surface-2); border: 1px solid var(--line); color: var(--ink); }
+.id-previo.chocado { border-color: var(--critical); color: var(--critical); }
+
+/* `display:grid` de .campos le gana a la regla [hidden] del navegador: sin esto,
+   ocultar un bloque de campos no lo oculta. */
+[hidden] { display: none !important; }
+
+/* ── frames recortados de una hoja ── */
+.frame { flex: 0 0 auto; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.frame img { height: 84px; width: auto; display: block; border: 1px solid var(--line);
+             border-radius: 6px; background: var(--surface-2); }
+.frame .n { font-family: var(--mono); font-size: 10.5px; color: var(--ink-3); }
+
 /* ── visor a pantalla completa ── */
 .lightbox {
   position: fixed; inset: 0; z-index: 200; background: #000000e8;
@@ -158,6 +216,11 @@ ul.plain li { margin: 3px 0; font-size: 13.5px; }
   display: flex; gap: 12px; align-items: center; justify-content: space-between;
   background: #0009; color: #fff; font-size: 13px; font-family: var(--mono);
 }
+/* La ruta puede ser larga: que se corte ella y no empuje a los botones fuera. */
+.lb-ruta { display: flex; gap: 10px; align-items: baseline; min-width: 0; flex: 1; }
+.lb-ruta code { color: #fff; background: #ffffff1f; padding: 2px 7px; border-radius: 5px;
+                font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lb-barra .saved { color: #7ddf9a; }
 .hero, .thumb img { cursor: zoom-in; }
 /* en la tira el clic selecciona, no amplía: el cursor no debe prometer zoom */
 .strip button { cursor: pointer; }

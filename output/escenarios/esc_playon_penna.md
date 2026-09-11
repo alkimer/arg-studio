@@ -27,7 +27,106 @@ escenarios del juego no van a parecer del mismo juego.
 
 # 1 · FONDO BASE
 
-## Prompt vigente — v2 · 2026-08-31
+## Prompt vigente — v3 · 2026-09-09
+
+> ✍️ **Escrito por el autor sobre el render, no redactado por un agente.** Es el prompt **exacto** con
+> el que salió el fondo del playón. Se transcribe **tal cual**, con sus erratas y su puntuación: es lo
+> que lo hace reproducible junto al `--profile`.
+>
+> **Sigue la misma sintaxis que la v6 de la morgue** —frases cortas separadas por punto, plano por
+> plano— y comparte con ella el `--profile 5klhcy6`. **Ese perfil es lo que hace que los dos primeros
+> escenarios del juego parezcan del mismo juego**, y reemplaza a la semilla de estilo que este archivo
+> venía esperando.
+
+### 1.a · Prompt del autor — el que se generó
+
+> 🔴 **Última revisión: se le agregó `--sref`.** El cuerpo del prompt no cambió ni una palabra respecto
+> de la primera pasada; lo único que entró es la referencia de estilo. Ver *Los tres parámetros* abajo.
+
+```
+Ambulance parking yard behind an public hospital, exterior, early morning. Hand painted 2D game
+background, wide establishing shot, eye level raised 15 degrees. Left wall: heavy boxy industrial
+service door standing wide open, cold teal fluorescent light spilling from dark basement beyond,
+short concrete loading ramp at threshold. Center: old boxy ambulance van backed in rear first with
+red medical cross painted on the right side, both rear doors swung open showing some details of its
+interior. Stained concrete walls, cracked pavement, rusted downpipe, you can see the city
+downhills.open sky, distant rooftops. Low raking dawn sun from right, hard glaring light, long
+graphic shadows across ground. Harsh saturated orange sky,. Clear walkable ground across lower
+third. Three depth planes, muted gouache texture, soft outlines. --chaos 5 --ar 16:9 --sref
+https://s.mj.run/QmCG63hvKM4 --profile 5klhcy6 --v 8.2
+```
+
+**En español — para leer y discutir, no para generar:**
+
+```
+Playón de estacionamiento de ambulancias detrás de un hospital público, exterior, temprano a la
+mañana. Fondo de videojuego 2D pintado a mano, plano general amplio, altura de los ojos elevada 15
+grados. Pared izquierda: puerta de servicio industrial pesada y cuadrada abierta de par en par, luz
+fluorescente verde azulada fría derramándose desde el sótano oscuro del fondo, rampa corta de
+hormigón en el umbral. Centro: ambulancia furgón vieja y cuadrada estacionada de culata, marcha
+atrás, con una cruz roja de medicina pintada en el lado derecho, las dos puertas traseras abiertas
+mostrando algunos detalles de su interior. Paredes de hormigón manchado, pavimento agrietado, caño
+de desagüe oxidado, se ve la ciudad cuesta abajo. Cielo abierto, techos lejanos. Sol rasante del
+amanecer desde la derecha, luz dura y encandilante, sombras largas y gráficas cruzando el suelo.
+Cielo naranja saturado y violento. Suelo caminable despejado en todo el tercio inferior. Tres planos
+de profundidad, textura de gouache apagada, contornos suaves.
+```
+
+### Las tres decisiones de composición que trae la v3
+
+| Decisión | Por qué |
+|---|---|
+| **La puerta de servicio pasa a la IZQUIERDA** | Continuidad de recorrido: de la morgue se sale por el portón del **extremo derecho**, así que al llegar al playón esa puerta queda a la izquierda. La v2 la tenía a la derecha |
+| **La puerta va ABIERTA, con el fluorescente frío derramándose** | Es la puerta que Tocho **acaba de abrir para salir**. Y hace dos trabajos de arte: ancla la continuidad con la morgue —es la misma luz vista desde afuera— y le pone al playón **su única mancha fría** contra el naranja rasante |
+| **El sol rasante pasa a la DERECHA** | La v2 lo tenía a la izquierda, escrito cuando la puerta estaba de ese lado. Con la puerta a la izquierda, luz de la izquierda la deja **a contraluz y la puerta se lee como una mancha negra** — y es el hotspot de vuelta a la morgue |
+
+📌 **Lo que la v3 conserva del canon sin discusión:** la **rampa de hormigón** —sin ella la camilla no
+sube y el final del escenario no se puede animar—, el tercio inferior libre, los tres planos y la luz
+rasante con sombras largas que distingue este escenario de la morgue de un vistazo.
+
+### 🔴 Los tres parámetros que el prompt no explica solo
+
+| Parámetro | Qué es y por qué importa |
+|---|---|
+| **`--sref https://s.mj.run/QmCG63hvKM4`** | **La referencia de estilo, escrita como flag.** Es el mecanismo que hace que este escenario **pertenezca** al anterior: transfiere pincel, materia, color y luz sin copiar objetos. 🔴 **Si esa URL se cae, el prompt deja de reproducir su render** |
+| **`--profile 5klhcy6`** | El mismo perfil que la v6 de la morgue. Es lo que sostiene la consistencia entre los dos primeros escenarios del juego, y **reemplaza a la semilla de estilo** que este archivo venía esperando |
+| **`--chaos 5`** | La morgue fue con **15**. La Guía de arte pedía 8 fijo para todo prompt: **el chaos pasó a ser por escenario**, y este exterior quiere menos ruido que el sótano |
+
+📌 **Y `--sref` contesta una pregunta que la ficha de la morgue tenía abierta en 🟡.** Ahí decía: *"a
+verificar si `--sref <url>` sigue funcionando como flag escrito en V8.2, o si quedó solo como adjunto
+de interfaz"*. **Funciona escrito.** Eso significa que la herencia de estilo de la capa 2 **sí se puede
+versionar en el prompt** en vez de depender de un adjunto que el archivo no puede guardar — que era el
+agujero de trazabilidad más grande que tenían las dos fichas.
+
+⚠️ **`--sref` y `--profile` hacen cosas distintas y conviene no confundirlas:** el perfil es el gusto
+general de la cuenta; el `--sref` es **esta imagen concreta**. Los dos juntos son lo que ata el playón
+a la morgue.
+
+### 🔴 Tres cosas de la v3 que chocan con este mismo archivo
+
+**No las toqué en el prompt: son decisión del autor.** Quedan acá para no perder los motivos.
+
+1. **La ambulancia está pintada en el fondo.** El bloque *Por qué el fondo NO lleva la ambulancia* la
+   tenía en capa 2 con `--no ambulance, van, car`, porque **se va al final de la escena** y un objeto
+   que cambia de estado no puede estar en el fondo. Con la v3 hay que **recortarla del render** o
+   aceptar que `pz_el_traslado` pierda su animación de salida. Es el mismo choque que las camillas en
+   la v6 de la morgue.
+2. **`--profile 5klhcy6` contra la regla de personalización.** La ficha de la morgue tenía
+   *"Personalización 🔴 apagada"* con el motivo escrito: encendida, **el mismo prompt le da distinto a
+   dos cuentas y distinto a la misma cuenta en tres meses.** La decisión del autor la da vuelta: el
+   perfil pasa a ser **el mecanismo de consistencia** entre escenarios. ⚠️ **El costo sigue existiendo:**
+   el `5klhcy6` hay que anotarlo como parte del canon visual, porque **sin ese perfil ninguno de los dos
+   prompts reproduce su render.**
+3. **`you can see the city downhills`.** Las locaciones de este juego son lugares reales y **el Hospital
+   Penna está en Bahía Blanca, que es plana.** Una vista de la ciudad cuesta abajo es un paisaje que no
+   existe ahí. Si el render igual quedó bien, es una licencia — pero es una licencia, no la locación.
+
+📌 **Las erratas del prompt —`an public hospital`, `downhills.open sky`, `orange sky,.`— se dejan tal
+cual.** Corregirlas es cambiar el prompt, y con `--profile` y `--chaos 5` de por medio, el que
+reproduce el render aprobado es este, con erratas y todo. Si alguna vez se limpian, va como **v4** con
+un render nuevo al lado.
+
+## Qué decidió la v2 · 2026-08-31 — 🟡 superada por la v3
 
 > 🟢 **La paleta quedó decidida.** El autor resolvió el 2026-08-31 que **el juego va siempre en color
 > saturado y no hay paleta base apagada.** El A/B que tenía la v1 está resuelto por decisión: gana la
@@ -242,6 +341,23 @@ skyline`.
   fondos y suelo respiran"*: acá el que respira es el centro.
 
 ## Versiones anteriores
+
+### v2 · 2026-08-31 — 🟡 **superada por la v3**
+
+**Qué sobrevivió, y es la mitad del archivo:** la advertencia de que **el amanecer no puede quedar
+lindo** con su tabla de aceptación, la rampa como requisito de puzzle, la doctrina de la luz rasante
+contra el fluorescente de la morgue, y la tabla de lo que MJ va a errar. **Todo eso aplica a la v3.**
+
+**Por qué se reemplazó — tres cosas:**
+
+1. **La puerta estaba del lado equivocado.** La v2 la ponía a la derecha; de la morgue se sale por el
+   portón del extremo derecho, así que al llegar al playón tiene que estar a la izquierda. Era un
+   error de continuidad de recorrido, no de arte.
+2. **Le faltaba que la puerta estuviera abierta.** Tocho **acaba de abrirla para salir**, y con el
+   fluorescente frío derramándose se gana el ancla de continuidad más barata del tutorial.
+3. **La sintaxis.** La v2 era una tirada larga de comas, como toda la generación anterior de prompts
+   del repo. La v3 está escrita en frases cortas plano por plano, igual que la v6 de la morgue, y con
+   el mismo `--profile`.
 
 ### v1 · 2026-08-28 — 🟡 **superada**
 
