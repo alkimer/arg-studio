@@ -337,7 +337,7 @@ function grilla(tipo) {
     onclick: () => irA(`#/tipo/${tipo}` + (val ? `/${val}` : "")),
   }, lbl);
   f.append(mk(`Todos (${ents.length})`, null));
-  for (const s of ["aprobado", "propuesto", "banco", "archivado"]) {
+  for (const s of ["aprobado", "propuesto", "banco", "archivado", "descartado"]) {
     const n = ents.filter((e) => e.estado === s).length;
     if (n) f.append(mk(`${ESTADOS[s].icono} ${ESTADOS[s].txt} (${n})`, s));
   }

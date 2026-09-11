@@ -52,21 +52,25 @@ idea #003.
 - 🟡 Como confidente de Tocho tendría más función dramática —alguien de su vida actual que lo
   conozca— pero entonces compite con el hueco de la oficina, que está vacío.
 
-### `npc_melo` y `npc_albacea`
-🔵 **Contingentes: solo existen si entra la rama de IA de `idea_v03.md`.**
+### `npc_melo` — el asistente de voz
 
-- **MELO** — el asistente de voz, *"Buen día CRISTIAN, esta es tu selección para hoy"* 📗, la
-  primera línea de `Inicio.pdf`. La propuesta lo convierte en antagonista-interfaz: amable, nunca
-  se equivoca, nunca discute, y su maldad es que te quiere. Todos sus diálogos son diálogos donde
-  te da la razón.
-- **El albacea** — reemplazaría al barman del BAR 27: educado, con argumentos excelentes y ninguna
-  maldad visible, administrador de las versiones generadas de los cinco muertos.
-- **Bloqueado por** — la pregunta raíz de la ronda 4: si la música generada existe en el mundo del
-  juego. Si no entra, estos dos se archivan como ⚫.
+🔴 **Contingente.** *"Buen día CRISTIAN, esta es tu selección para hoy"* 📗, la primera línea de
+`Inicio.pdf`. `idea_v06.md` lo mantiene como candidato a interfaz del modelo de IA, con una regla
+de diálogo propia: nunca tiene una opción hostil disponible — no se le puede ganar una discusión a
+algo que está de acuerdo con vos.
+
+- **Bloqueado por** — la pregunta abierta en `idea_v06.md` § Contradicciones y decisiones
+  abiertas: *"¿Entra MELO como interfaz del modelo?"*
 
 ---
 
 ## Descartados
 
-*(vacío — cuando se descarte un personaje, su ficha se mueve aquí con el motivo y la fecha, no se
-borra)*
+### `npc_albacea` — el albacea del BAR 27 · ⚫ archivado (R5)
+
+Reemplazaría al barman del BAR 27: educado, con argumentos excelentes y ninguna maldad visible,
+administrador de las versiones generadas de los cinco muertos. Era parte de la configuración de
+`idea_v05.md` (sin máquina física, Axel es víctima, MELO es el antagonista real). R5 pivoteó a
+"Axel encontró el modelo y está enchufado a la antena de IMPACTO FM" (`idea_v06.md`), y el albacea
+no tenía función en esa configuración. Ver el campo `nota` de `npc_albacea` en
+`gdd/entidades.json`.

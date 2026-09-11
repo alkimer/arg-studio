@@ -5,7 +5,7 @@
 | **id** | `npc_maira` |
 | **Estado** | 🟢 activo |
 | **Rol** | Deuteragonista · primer rescate |
-| **Aparece en** | `esc_morgue_penna` — baja a firmar el papeleo del difunto |
+| **Aparece en** | `esc_hospital_penna` — terapia intensiva (juego completo). 🔴 **No en el demo**: `gdd/walkthroughs/morgue_v4.md` (R21) sacó su bajada a firmar el papeleo del difunto; su reencuentro con Tocho queda para después de la demo. |
 
 ## 1. Perfil conceptual
 
@@ -47,8 +47,12 @@
 
 ## 6. Función en el juego
 
-- **Qué bloquea** 🟡 — La salida del hospital. Es el primer obstáculo real del juego y también la primera aliada: el puzzle del Penna es escapar **de** ella o convencerla.
-- **Qué entrega** 🟡 — El alta, o la ruta de escape. Y una dirección: la primera pista sobre otro miembro.
+- **Qué bloquea** 🔴 *(desactualizado — ver `gdd/walkthroughs/morgue_v4.md` R21)* — Describía la
+  salida del hospital como el puzzle de escapar **de** ella o convencerla. **Ya no es así en el
+  demo:** el escape se resuelve con la placa de peso y la lista del chofer, sin que Maira
+  intervenga. Queda por decidir qué bloquea en `esc_hospital_penna`, para el juego completo.
+- **Qué entrega** 🔴 *(misma nota)* — Decía "el alta, o la ruta de escape", que ya no es el
+  mecanismo vigente. Pendiente de redefinir para `esc_hospital_penna`.
 - **Habilidad que aporta** ⚠️ **Conflicto abierto.** 📗 `CHARACTERS.docx` la hace enfermera; las ideas de mecánica del material la proponían **policía** para la habilidad encadenada. 🟡 Propuesta: se queda enfermera, y su habilidad es **acceso e insumos sanitarios** — entrar donde nadie entra vestida de ambo, sedar, falsificar un parte médico. Es más útil y más graciosa que ser policía, y no rompe el material.
 - **Qué le devuelve la memoria** 🟡 — Su instrumento no: es lo obvio. Mejor **el ruido**: un golpe rítmico accidental —un monitor, un gotero, una puerta— que su cuerpo completa antes que su cabeza. Recuerda con las manos antes que con la memoria.
 

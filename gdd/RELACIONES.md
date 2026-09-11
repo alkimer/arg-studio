@@ -7,13 +7,13 @@
 
 ### `esc_ambulancia` — Interior de la ambulancia de traslado 🟢
 
-- **Puzzles:** `pz_bajarse_en_lopez_lecube`, `pz_seguir_muerto`
+- **Puzzles:** `pz_bajarse_en_lopez_lecube` 🟡, `pz_seguir_muerto` 🟡
 - **NPCs:** `npc_camilleros_ambulancia`, `npc_chofer_ambulancia`, `npc_tocho`
 - **Items en juego:** —
 
 ### `esc_bar_27` — BAR 27 — el bar de los muertos a los 27 🟢
 
-- **Puzzles:** `pz_prueba_de_kurt`
+- **Puzzles:** `pz_prueba_de_kurt` 🟡
 - **NPCs:** `npc_kurt`, `npc_tocho`
 - **Items en juego:** `item_servilleta`
 
@@ -25,13 +25,13 @@
 
 ### `esc_casa_infancia` — Casa de la infancia de Tocho — Felipe Solá 🟡
 
-- **Puzzles:** `pz_entrar_a_la_casa`, `pz_la_tablatura`
+- **Puzzles:** `pz_entrar_a_la_casa` 🟡, `pz_la_tablatura` 🟡
 - **NPCs:** `npc_tocho`
 - **Items en juego:** `item_gibson`, `item_llaves_casa`
 
 ### `esc_cementerio_felipe_sola` — Cementerio de Felipe Solá 🟢
 
-- **Puzzles:** `pz_la_tumba_cuidada`, `pz_los_camilleros`
+- **Puzzles:** `pz_la_tumba_cuidada` 🟡, `pz_los_camilleros` 🟡
 - **NPCs:** `npc_camilleros_ambulancia`, `npc_tocho`
 - **Items en juego:** `item_disco_la_babosa`
 
@@ -43,7 +43,7 @@
 
 ### `esc_iglesia_lopez_lecube` — Iglesia de López Lecube — el portal 🟡
 
-- **Puzzles:** `pz_el_portal`, `pz_la_tablilla`
+- **Puzzles:** `pz_el_portal` 🟡, `pz_la_tablilla` 🟡
 - **NPCs:** `npc_tocho`
 - **Items en juego:** —
 
@@ -55,13 +55,13 @@
 
 ### `esc_la_sede` — La Sede — club de Felipe Solá 🟢
 
-- **Puzzles:** `pz_el_apellido`, `pz_el_tablado`
+- **Puzzles:** `pz_el_apellido` 🟡, `pz_el_tablado` 🟡
 - **NPCs:** `npc_el_cabeza`, `npc_tocho`
 - **Items en juego:** `item_material_babosa`
 
 ### `esc_la_tapera` — La tapera de Palito 🟢
 
-- **Puzzles:** `pz_el_golpe_ritmico`, `pz_la_camioneta`, `pz_la_pared_secreta`, `pz_la_prueba_de_palito`
+- **Puzzles:** `pz_el_golpe_ritmico` 🟡, `pz_la_camioneta` 🟡, `pz_la_pared_secreta` 🟡, `pz_la_prueba_de_palito` 🟡
 - **NPCs:** `npc_palito`, `npc_tocho`
 - **Items en juego:** `item_disco_la_babosa`, `item_material_babosa`, `item_mp4`, `item_ropa_rockero`
 
@@ -73,14 +73,14 @@
 
 ### `esc_morgue_penna` — Morgue del Hospital Penna 🟢
 
-- **Puzzles:** `pz_cambio_de_etiqueta`, `pz_el_silencio`, `pz_el_traslado`, `pz_hacerse_cargo`, `pz_la_ropa`, `pz_leer_la_planilla`, `pz_los_zapatos`, `pz_ponerse_frio`
+- **Puzzles:** `pz_cambio_de_etiqueta` ⚫, `pz_el_silencio` ⚫, `pz_el_traslado` 🟢, `pz_hacerse_cargo` 🟢, `pz_la_ropa` 🟢, `pz_leer_la_planilla` 🟢, `pz_los_zapatos` ⚫, `pz_ponerse_frio` ⚫
 - **NPCs:** `npc_juan_perez`, `npc_tocho`
 - **Items en juego:** `item_etiqueta_cristian`, `item_etiqueta_juan_perez`, `item_llaves_casa`, `item_servilleta`, `item_zapatos_muerto`
 - **Ficha:** `output/escenarios/esc_morgue_penna.md`
 
 ### `esc_playon_penna` — Playón de servicio del Hospital Penna 🟢
 
-- **Puzzles:** `pz_la_placa`
+- **Puzzles:** `pz_la_placa` 🟢
 - **NPCs:** `npc_chofer_ambulancia`
 - **Items en juego:** —
 - **Ficha:** `output/escenarios/esc_playon_penna.md`

@@ -116,6 +116,9 @@ def val_convencion(reg: dict) -> None:
                 err(f"`{eid}` tiene estado inválido: {est!r}. Válidos: {sorted(ESTADOS)}")
             if not ent.get("nombre"):
                 avi(f"`{eid}` no tiene `nombre` legible")
+            if est in ("descartado", "archivado") and not ent.get("nota"):
+                avi(f"`{eid}` está {est} y no tiene `nota` con el motivo. "
+                    f"Sin ella, nadie sabe por qué se cayó y se vuelve a proponer.")
             ficha = ent.get("ficha")
             if ficha and not (REPO / ficha).exists():
                 err(f"`{eid}` apunta a una ficha que no existe: {ficha}")
@@ -245,6 +248,31 @@ def val_prosa(idx: dict) -> None:
                     sueltos[m].add(rel)
     for eid, files in sorted(sueltos.items()):
         err(f"`{eid}` se usa en {', '.join(sorted(files))} y **no está en el registro**")
+
+
+def val_prosa_vigencia(idx: dict) -> None:
+    """Ids descartados/archivados que siguen citados en documentos vivos.
+
+    Es la fuga inversa de val_prosa: no un id que falta, sino un id que ya no
+    corre y un documento de diseño (no un debate, no un walkthrough viejo) que
+    todavía lo trata como vigente. Así se destapó que `demo_puzzles.md` seguía
+    describiendo puzzles de la morgue rechazados en R18.
+    """
+    pat = re.compile(r"\b(?:esc|npc|item|pz|mapa)_[a-z0-9_]+")
+    for d in DIRS_PROSA:
+        for f in sorted((REPO / d).rglob("*.md")):
+            rel = str(f.relative_to(REPO))
+            if EXCLUIR_PROSA.search(rel):
+                continue
+            vistos: set[str] = set()
+            for m in pat.findall(f.read_text(encoding="utf-8", errors="ignore")):
+                if m in vistos:
+                    continue
+                ent = idx.get(m)
+                if ent and ent.get("estado") in ("descartado", "archivado") and not ent.get("_alias_de"):
+                    vistos.add(m)
+                    avi(f"`{m}` está *{ent['estado']}* en el registro pero se sigue citando en "
+                        f"{rel}. ¿El documento no se actualizó tras la ronda que lo descartó?")
 
 
 def val_json_produccion(reg: dict, idx: dict) -> None:
@@ -389,7 +417,11 @@ def gen_relaciones(reg: dict, idx: dict) -> str:
     for eid, e in sorted((reg.get("escenarios") or {}).items()):
         out.append(f"### `{eid}` — {e.get('nombre','')} {MARCA.get(e.get('estado'),'')}")
         out.append("")
-        out.append(f"- **Puzzles:** {', '.join(f'`{p}`' for p in sorted(por_esc.get(eid, []))) or '—'}")
+        pz_txt = ", ".join(
+            f"`{p}` {MARCA.get(puzzles[p].get('estado'), '')}".strip()
+            for p in sorted(por_esc.get(eid, []))
+        )
+        out.append(f"- **Puzzles:** {pz_txt or '—'}")
         out.append(f"- **NPCs:** {', '.join(f'`{n}`' for n in sorted(npcs_esc.get(eid, []))) or '—'}")
         out.append(f"- **Items en juego:** {', '.join(f'`{i}`' for i in sorted(items_esc.get(eid, set()))) or '—'}")
         if e.get("ficha"):
@@ -537,6 +569,7 @@ def main() -> int:
     val_inventario(reg, idx)
     val_huerfanos(reg, idx)
     val_prosa(idx)
+    val_prosa_vigencia(idx)
     val_json_produccion(reg, idx)
     val_meta(reg)
     val_versionado_prompts()

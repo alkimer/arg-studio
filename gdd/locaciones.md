@@ -109,6 +109,7 @@ registro** (`gdd/entidades.json`) y por tanto en `gdd/RELACIONES.md`:
 | `esc_calle_cielo` | Calle principal del cielo de las muertes prematuras |
 | `esc_ambulancia` | Interior del traslado de óbitos |
 | `esc_morgue_penna` | Morgue del Penna. Es un interior del hospital real, no una locación propia |
+| `esc_playon_penna` | Playón de servicio del Penna (R21). Es un exterior del hospital real, no una locación propia |
 | `esc_lopez_lecube` | El camino y la parada de combustible. La **iglesia** sí es locación real |
 
 ## Referencias visuales

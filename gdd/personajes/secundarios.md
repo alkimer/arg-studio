@@ -48,7 +48,7 @@ a los cinco y hay que tomarla antes de producir su arte.
 
 ---
 
-## Policía del rock
+## Policía del arte
 
 🟢 activo · Fuerza opositora · Bahía Blanca y zona
 

@@ -5,6 +5,13 @@
 >
 > **Alcance (R8, reordenado en R10):** desde la intro hasta **la tumba de Axel en el cementerio
 > de Felipe Solá**. **Sin conversión de ningún miembro de la banda.**
+>
+> 🔴 **La morgue se rediseñó en R18-R21** (`gdd/walkthroughs/morgue_v4.md`, 📗 canon) y se le
+> agregó el escenario `esc_playon_penna`: el demo pasa de 9 a **10 escenarios**. La sección
+> "Nudo — la morgue del Penna" de abajo y las "Decisiones del autor (R9)" de la sección 5
+> describen la versión *anterior* a ese rediseño — se conservan como registro, no como diseño
+> vigente. Los conteos de escenarios/puzzles de este documento no están recalculados contra el
+> rediseño.
 
 ## 1. Qué tiene que probar
 
@@ -29,8 +36,9 @@ así que el que financia no ve la mecánica que sostiene el resto de la partida.
 
 ## 2. Sinopsis del demo
 
-> Ruta reordenada en **R10**. La fuente de verdad de los puzzles es `gdd/demo_puzzles.md`; la de
-> ids y relaciones, `gdd/entidades.json` → `gdd/RELACIONES.md`.
+> Ruta reordenada en **R10**. La fuente de verdad de los puzzles es `gdd/demo_puzzles.md` —
+> **salvo la morgue y el playón, donde la fuente de verdad es `gdd/walkthroughs/morgue_v4.md`**
+> (R18-R21) —; la de ids y relaciones, `gdd/entidades.json` → `gdd/RELACIONES.md`.
 
 ### Planteamiento — la intro (cinemática, 60–90 s)
 
@@ -63,6 +71,10 @@ Acá **recupera toda su memoria de golpe** 📗. Se va con la **servilleta** del
 nombre de **Palito**, y *"cerca de la iglesia de López Lecube"*.
 
 ### Nudo — la morgue del Penna
+
+> 🔴 **SUPERADO (R18-R21).** Ver `gdd/walkthroughs/morgue_v4.md`, canon. En la versión vigente
+> Tocho despierta **desnudo** (no con el traje puesto) y vestirse es el primer puzzle
+> (`pz_la_ropa`); Maira **no** baja a firmar; no hay cambio de etiqueta ni se corta el térmico.
 
 Una ilustración fija de él volviendo en sí, y la escena jugable arranca con Tocho **ya de pie** al
 lado de la camilla, con **su propio traje roto** —nunca lo internaron como paciente, así que nadie
@@ -131,14 +143,17 @@ alguien que quería a la banda, cierra con *"Nirvana eran tres. Arreglate."* y s
 |---|--------|-----------|---------|
 | 0 | Intro | cinemática | — |
 | 1 | El trato | `esc_bar_27` (estado 0) | 1 |
-| 2 | El escape | `esc_morgue_penna` | 6 |
+| 2 | El escape | `esc_morgue_penna` (+ `esc_playon_penna`, R21)* | 6* |
 | 3 | El traslado | `esc_ambulancia` | 2 |
 | 4 | El portal | `esc_lopez_lecube` · `esc_iglesia_lopez_lecube` | 2 |
 | 5 | El arsenal | `esc_la_tapera` | 4 |
 | 6 | El pueblo | `esc_la_sede` | 2 |
 | 7 | La casa | `esc_casa_infancia` | 2 |
 | 8 | La tumba | `esc_cementerio_felipe_sola` | 2 |
-| | **Total** | **9 escenarios** | **21** |
+| | **Total** | **9 escenarios** (10 con `esc_playon_penna`)* | **21*** |
+
+**\* fila y total sin recalcular tras R18-R21:** ver `gdd/walkthroughs/morgue_v4.md` para el
+desglose real de esa fila (4 nodos, 2 escenarios).
 
 **Tres de los nueve comparten kit de arte de pueblo** (La Sede, la casa, el cementerio) y la
 ambulancia es un interior mínimo: coste real ≈ 7 escenarios. A 2 días por fondo (dato de *Day of the
@@ -161,6 +176,11 @@ la pieza con la que se pide la plata y el intro queda de regalo.
 negro (10 s).
 
 ## 5. El escape del Penna — en diseño
+
+> 🔴 **SUPERADO (R18-R21).** Las "Decisiones del autor (R9)" de abajo — despierta ya vestido, sin
+> bata — quedaron revertidas por `gdd/walkthroughs/morgue_v4.md` (canon): despierta desnudo y
+> vestirse es el puzzle `pz_la_ropa`. Se conserva esta sección como registro de la decisión
+> anterior y de por qué se tomó.
 
 Es el **puzzle tutorial**: enseña mirar, hablar, agarrar, usar y combinar. Y establece el mundo.
 
