@@ -202,6 +202,82 @@ function panel() {
 }
 
 // ───────────────────────────────────────────── grilla
+// ───────────────────────────────────────── subir de a muchos archivos
+// Se suben de a uno contra la API, en serie: así cada archivo dice si salió bien
+// y uno que falla no se lleva puesta la tanda entera.
+const leerArchivo = (f) => new Promise((res, rej) => {
+  const fr = new FileReader();
+  fr.onload = () => res(fr.result);
+  fr.onerror = () => rej(new Error(`no pude leer ${f.name}`));
+  fr.readAsDataURL(f);
+});
+
+// Zona para arrastrar archivos encima. Con muchas imágenes, elegirlas de a una en
+// el diálogo del sistema es el cuello de botella real.
+function zonaSoltar(input, texto) {
+  const z = el("div", { class: "soltar", onclick: () => input.click() },
+    el("span", {}, texto),
+    el("span", { class: "sub", id: "cuenta" }, "ningún archivo elegido"));
+  const cuenta = () => {
+    const n = input.files ? input.files.length : 0;
+    z.querySelector("#cuenta").textContent = n
+      ? (n === 1 ? input.files[0].name : `${n} archivos elegidos`)
+      : "ningún archivo elegido";
+  };
+  input.addEventListener("change", cuenta);
+  ["dragenter", "dragover"].forEach((e) => z.addEventListener(e, (ev) => {
+    ev.preventDefault(); z.classList.add("encima");
+  }));
+  ["dragleave", "drop"].forEach((e) => z.addEventListener(e, (ev) => {
+    ev.preventDefault(); z.classList.remove("encima");
+  }));
+  z.addEventListener("drop", (ev) => {
+    if (ev.dataTransfer && ev.dataTransfer.files.length) {
+      input.files = ev.dataTransfer.files;   // el input queda como única fuente
+      cuenta();
+    }
+  });
+  return z;
+}
+
+// Sube la tanda entera y devuelve {ok, fallados}. `arma` construye el body de cada
+// archivo; `progreso` recibe el texto para mostrar.
+async function subirTanda(archivos, ruta, arma, progreso) {
+  const ok = [];
+  const fallados = [];
+  for (let i = 0; i < archivos.length; i++) {
+    const f = archivos[i];
+    progreso(`subiendo ${i + 1} de ${archivos.length}… (${f.name})`);
+    try {
+      const data = await leerArchivo(f);
+      const r = await api("POST", ruta, arma(f, data));
+      if (r.error) fallados.push({ nombre: f.name, error: r.error });
+      else ok.push(r);
+    } catch (e) {
+      fallados.push({ nombre: f.name, error: e.message });
+    }
+  }
+  return { ok, fallados };
+}
+
+// Resumen de la tanda: cuántas entraron, cuáles no y por qué.
+function resumenTanda(caja, ok, fallados, extra) {
+  caja.style.display = "flex";
+  caja.textContent = "";
+  caja.className = "msg " + (fallados.length ? (ok.length ? "warn" : "err") : "ok");
+  const linea = el("div", {});
+  linea.append(el("strong", {}, fallados.length
+    ? `${ok.length} de ${ok.length + fallados.length} subidas. `
+    : `✓ ${ok.length} ${ok.length === 1 ? "archivo subido" : "archivos subidos"}. `));
+  if (extra) linea.append(extra);
+  caja.append(linea);
+  if (fallados.length) {
+    const ul = el("ul", { class: "plain" });
+    fallados.forEach((f) => ul.append(el("li", {}, `${f.nombre} — ${f.error}`)));
+    caja.append(el("div", {}, el("div", { class: "sub" }, "No entraron:"), ul));
+  }
+}
+
 // ───────────────────────────────────────────── alta de entidades
 // El id se deriva del nombre y se muestra ANTES de crear: un id mal puesto
 // después hay que renombrarlo en el registro, en las fichas y en la prosa.
@@ -796,7 +872,7 @@ function tarjetaAnimaciones(d) {
   }
 
   // ── subida
-  const file = el("input", { type: "file",
+  const file = el("input", { type: "file", multiple: "", style: "display:none",
     accept: ".png,.webp,.gif,.apng,.mp4,.webm,.json,image/*,video/*,application/json" });
   const sAnim = el("input", { type: "text", placeholder: "walk_e, idle, hablar…", list: "dl-anims" });
   const sEstado = el("input", { type: "text", placeholder: "oficinista, rockero…", list: "dl-estados" });
@@ -805,9 +881,11 @@ function tarjetaAnimaciones(d) {
   const sFrames = sNum(), sCols = sNum(), sFilas = sNum(), sFps = sNum();
   const sLoop = el("input", { type: "checkbox", checked: "" });
   const estado = el("span", { class: "saved" });
+  const infoTanda = el("div", { class: "msg", style: "display:none;margin-top:8px" });
   card.append(el("div", { style: "margin-top:12px;border-top:1px solid var(--line);padding-top:10px" },
     el("div", { class: "sub", style: "margin-bottom:6px" },
-      "Subir una animación, hoja de sprites, video o atlas"),
+      "Subir animaciones, hojas de sprites, videos o atlas"),
+    zonaSoltar(file, "Arrastrá los archivos acá, o hacé clic para elegirlos"),
     file,
     el("div", { class: "campos", style: "margin-top:8px" },
       campo("Animación", sAnim), campo("Estado del personaje", sEstado),
@@ -816,26 +894,26 @@ function tarjetaAnimaciones(d) {
       campo("FPS", sFps), campo("Loop", sLoop)),
     el("div", { class: "row", style: "margin-top:8px" },
       el("button", { class: "primary", onclick: async () => {
-        const f = file.files && file.files[0];
-        if (!f) return mostrarError("elegí un archivo primero");
-        estado.textContent = "subiendo…";
-        const data = await new Promise((res, rej) => {
-          const fr = new FileReader();
-          fr.onload = () => res(fr.result);
-          fr.onerror = () => rej(new Error("no pude leer el archivo"));
-          fr.readAsDataURL(f);
-        });
+        const archivos = Array.from(file.files || []);
+        if (!archivos.length) return mostrarError("elegí al menos un archivo");
         const datos = { animacion: sAnim.value, estado: sEstado.value, direccion: sDir.value,
           frames: sFrames.value, columnas: sCols.value, filas: sFilas.value,
           fps: sFps.value, loop: sLoop.checked };
-        const r = await api("POST", "/api/subir_animacion",
-          { id: d.id, nombre: f.name, data, datos });
-        if (r.error) { estado.textContent = ""; return; }
-        estado.textContent = "✓ " + r.path;
-        setTimeout(() => abrir(d.id), 900);
+        const { ok, fallados } = await subirTanda(archivos, "/api/subir_animacion",
+          (f, data) => ({ id: d.id, nombre: f.name, data, datos }),
+          (txt) => { estado.textContent = txt; });
+        estado.textContent = "";
+        const grupos = new Set(ok.map((r) => r.grupo));
+        resumenTanda(infoTanda, ok, fallados, grupos.size
+          ? el("span", {}, `En ${grupos.size === 1 ? "la animación" : `${grupos.size} animaciones`}: `,
+              el("code", {}, [...grupos].join(", ")))
+          : null);
+        if (ok.length) setTimeout(() => abrir(d.id), 2200);
       } }, "subir"), estado,
       el("span", { class: "sub" },
-        "si le ponés el mismo nombre de animación, la hoja, el preview y el atlas quedan juntos"))));
+        "los datos de arriba se aplican a toda la tanda; con el mismo nombre de animación, " +
+        "la hoja, el preview y el atlas quedan juntos")),
+    infoTanda));
 
   repintarDetalle();
   return el("div", {}, card, detalle);
@@ -863,7 +941,7 @@ async function abrirInterno(id) {
 
   // La previsualización muestra la imagen SELECCIONADA en la tira, no la de la entidad:
   // así se comparan candidatas antes de decidir cuál se usa. Ampliar es clic acá.
-  const preview = el("div");
+  const preview = el("div", { class: "previo" });
   const pintarPreview = () => {
     preview.textContent = "";
     preview.append(sel ? img(sel.path, sel.nombre, "hero") : img(d.imagen, d.id, "hero"));
@@ -916,47 +994,36 @@ async function abrirInterno(id) {
   }
 
   // subida
-  const file = el("input", { type: "file", accept: "image/*" });
+  const file = el("input", { type: "file", accept: "image/*", multiple: "",
+                             style: "display:none" });
   const tprompt = el("textarea", { class: "chico",
-    placeholder: "Prompt que la generó (opcional). Si la imagen ya lo trae en los metadatos, se lee de ahí." });
+    placeholder: "Prompt que las generó (opcional). Si una imagen ya lo trae en los metadatos, se lee de ahí." });
   const estado = el("span", { class: "saved" });
   const infoSubida = el("div", { class: "msg", style: "display:none;margin-top:8px" });
   cImg.append(el("div", { style: "margin-top:12px;border-top:1px solid var(--line);padding-top:10px" },
-    el("div", { class: "sub", style: "margin-bottom:6px" }, "Subir una imagen nueva"),
+    el("div", { class: "sub", style: "margin-bottom:6px" }, "Subir imágenes"),
+    zonaSoltar(file, "Arrastrá las imágenes acá, o hacé clic para elegirlas"),
     file, tprompt,
+    el("div", { class: "sub", style: "margin:4px 0 0" },
+      "El prompt se aplica a TODAS las de esta tanda. Si son de prompts distintos, " +
+      "subilas por separado o cargalo después en el panel de cada una."),
     el("div", { class: "row", style: "margin-top:6px" },
       el("button", { class: "primary", onclick: async () => {
-        const f = file.files && file.files[0];
-        if (!f) return mostrarError("elegí un archivo primero");
-        estado.textContent = "subiendo…";
-        const data = await new Promise((res, rej) => {
-          const fr = new FileReader();
-          fr.onload = () => res(fr.result);
-          fr.onerror = () => rej(new Error("no pude leer el archivo"));
-          fr.readAsDataURL(f);
-        });
-        const r = await api("POST", "/api/subir",
-          { id: d.id, nombre: f.name, data, prompt: tprompt.value });
-        if (r.error) { estado.textContent = ""; return; }
-        estado.textContent = "✓ " + r.path;
-        // Decir de dónde salió el prompt, o que hay que escribirlo a mano.
-        infoSubida.style.display = "flex";
-        infoSubida.textContent = "";
-        if (r.meta.prompt && r.meta.origen_prompt === "los metadatos de la imagen") {
-          infoSubida.className = "msg ok";
-          infoSubida.append(el("div", {}, el("strong", {}, "✓ Prompt encontrado en los metadatos de la imagen. "),
-            "No hace falta escribirlo: ", el("code", {}, r.meta.prompt.slice(0, 110) +
-              (r.meta.prompt.length > 110 ? "…" : ""))));
-        } else if (r.meta.prompt) {
-          infoSubida.className = "msg ok";
-          infoSubida.append(el("div", {}, el("strong", {}, "✓ Prompt guardado y embebido en el archivo. "),
-            "Ahora viaja con la imagen."));
-        } else {
-          infoSubida.className = "msg warn";
-          infoSubida.append(el("div", {}, el("strong", {}, "◐ Esta imagen no trae prompt en sus metadatos. "),
-            "Cargalo a mano en el panel de la imagen, abajo — y se le va a embeber al archivo."));
-        }
-        setTimeout(() => abrir(d.id), 1800);
+        const archivos = Array.from(file.files || []);
+        if (!archivos.length) return mostrarError("elegí al menos un archivo");
+        const { ok, fallados } = await subirTanda(archivos, "/api/subir",
+          (f, data) => ({ id: d.id, nombre: f.name, data, prompt: tprompt.value }),
+          (txt) => { estado.textContent = txt; });
+        estado.textContent = "";
+        // De dónde salió el prompt de cada una: es lo que evita que a los tres
+        // meses nadie sepa con qué se generó una imagen.
+        const conMeta = ok.filter((r) => r.meta.origen_prompt === "los metadatos de la imagen").length;
+        const sinPrompt = ok.filter((r) => !r.meta.prompt).length;
+        const detalle = el("span", {},
+          conMeta ? `${conMeta} traían el prompt en sus metadatos. ` : "",
+          sinPrompt ? `◐ ${sinPrompt} sin prompt: cargalo en el panel de cada una. ` : "");
+        resumenTanda(infoSubida, ok, fallados, detalle);
+        if (ok.length) setTimeout(() => abrir(d.id), 2200);
       } }, "subir"), estado),
     infoSubida));
 

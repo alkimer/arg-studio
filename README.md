@@ -118,6 +118,19 @@ scripts/askai.sh --list       # qué IA externas están configuradas
 
 Y `docs/original/` es **inmutable**: es el material del autor. Nunca se escribe ahí.
 
+### Subir muchos archivos de una vez
+
+Tanto la galería de imágenes como la sección de animaciones aceptan **varios archivos en una
+tanda**: se arrastran sobre la zona punteada, o se eligen todos juntos en el diálogo.
+
+- Se suben **de a uno, en serie**, con un contador de progreso (`subiendo 3 de 12…`). Uno que falla
+  no se lleva puesta la tanda: al final se listan los que no entraron **y por qué**.
+- **Los datos del formulario se aplican a toda la tanda** — el prompt en imágenes; el nombre de
+  animación, estado, dirección, fps y loop en animaciones. Si son de prompts distintos, conviene
+  subirlas por separado o cargar el prompt después en el panel de cada una.
+- Los nombres repetidos se resuelven solos (`lote_a.png`, `lote_a_2.png`), así que arrastrar dos
+  veces lo mismo no pisa nada.
+
 ### Todo lo que sube el visor entra a git solo
 
 Una imagen subida desde la web no la agregaba nadie: no estaba ignorada, simplemente nunca se le

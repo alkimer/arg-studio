@@ -22,8 +22,27 @@ across every frame. Use a flat, solid [magenta/white] background with equal-size
   dividirlo en imagenes individuales."
 
 
-3. Luego la subo a ARG web en los spritesheets dle personaje y que me lo corte en imagnes,
 
+
+3 - EN PHOTOSHOP
+
+USAR SLICE
+CREAR 6 SLIDED, FIJARTE QUE TENGA UN POCO DE ESPACIO CAD UNO SI NO SE SALE EL PERSONAJE DEL RECUADRO EN LA ANIMACION
+Después: File → Export → Save for Web (Legacy).
+Primero cambiá arriba a la derecha JPEG → PNG-24, porque tu fondo es transparente. Activá Transparency.
+Hacé clic en Save... abajo.
+Se abrirá la ventana de macOS Save Optimized As.
+En esa segunda ventana, abajo debería aparecer:
+Slices:
+All Slices
+All User Slices ← elegí esta
+Esto es importante para que Photoshop no exporte también los espacios sobrantes que crea automáticamente.
+
+ESTO NO:------------------
+3. LUEGO EN PHOTOSHOP VEO DE GENERAR UN LAYER POR POSICION
+EN LAYERS LES PONGO UN NOMBRE .JPG al final , luego en file generate -> game assets
+hace que photshop cree un archivo actualizado al lado del psd con las capas transparente
+-----------------------
 4 - luego lo subo en tencent para que me haga la animacion
 https://aistudio.tencent.com/modelSquare/
 
