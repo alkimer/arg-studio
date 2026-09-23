@@ -29,3 +29,13 @@ __pycache__/
 # Papelera del visor web: archivos borrados desde la web, con su manifiesto.
 # Son recuperables desde el visor; no son historia del proyecto.
 .papelera/
+
+# ── Basura de herramientas de arte (Blender / Photoshop) ───────────────────────
+# Los .psd y .blend SÍ se versionan (por Git LFS, ver .gitattributes);
+# esto son solo backups automáticos y temporales.
+*.blend1
+*.blend2
+*.blend@
+~*.psd
+*.psb.tmp
+*.psdtmp

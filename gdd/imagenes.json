@@ -101,5 +101,26 @@
     "comentarios": [],
     "prompt": "",
     "prompt_origen": ""
+  },
+  "output/personajes/npc_tocho/tocho-oficinista-sheet.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-23",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/personajes/npc_tocho/tocho-oficiniste-frente.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-23",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/personajes/npc_tocho/tocho-pijama-sheet.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-23",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
   }
 }

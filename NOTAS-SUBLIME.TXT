@@ -1,0 +1,17 @@
+WALK
+Full body character walk cycle, fixed side profile view, walking to the right, no camera movement, locked shot, 3D animated film style, moves his body with a cool rockstar attitude Pixar aesthetic, clean solid background, consistent movement, high detail. loopeable, last frame exactly equal to first frame. 
+
+IDLE
+Full body character idle animation, fixed side profile facing right, standing in place. Seamless perfect loop: starts and ends in the same relaxed idle pose. The character raises one hand AND ONLY ONE HAND to make the rock horns gesture, then moves his head with a cool rockstar attitude. Smooth natural motion, subtle swagger, consistent proportions. No walking, no camera movement, locked shot, full body always visible, clean solid background, 3D animated film style, Pixar aesthetic, high detail. The start frame is same as end frame.
+
+
+
+GPT:
+
+que busque dos frames iguales o lo mas parecidos posibles para hacer una animacion loopeable
+luego que le saque el fondo agreando un strip , compositor 
+
+
+tocho character
+
+Character sheet for a hand painted 2D point and click adventure game, 35 years old, friendly, a crooked half smile like he is about to say something funny. Classic Britpop Mod haircut, heavily textured choppy fringe, prominent tapered sideburns, messy shaggy top, 90s Manchester indie style. Open black leather jacket over a plain white zip jacket, worn white canvas sneakers, black jeans torn at the knees. Relaxed easy stance, weight forward, chest open, shoulders loose, one eyebrow slightly raised. Hand painted illustration, flat colour, two tone shading, thick irregular dark ink outline, bold appealing silhouette, nothing straight, heavy and solid. Black john foose. Blue jean. Resembles lucas arts point and click character

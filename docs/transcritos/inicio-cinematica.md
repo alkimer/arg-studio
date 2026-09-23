@@ -1,4 +1,4 @@
-<!-- Transcripción manual de docs/original/Inicio.pdf (guion de la cinemática de intro,
+<!-- Transcripción manual de docs/original/ARG-INTRO.pdf (guion de la cinemática de intro,
      por Mariano Gallicchio y Marco Ustarroz). Formato de guion original conservado. -->
 
 # ARG: A Rock Game — Cinemática de intro

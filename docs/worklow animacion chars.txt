@@ -26,6 +26,9 @@ across every frame. Use a flat, solid [magenta/white] background with equal-size
 
 3 - EN PHOTOSHOP
 
+
+HACER EL LIENZO LARGO HORIZONTALMENTE PARA QUE CADA POSE TENGA ESPACIO Y EN LA ANIMACIÓN NO QUEDEN PARTES FUERA.
+
 USAR SLICE
 CREAR 6 SLIDED, FIJARTE QUE TENGA UN POCO DE ESPACIO CAD UNO SI NO SE SALE EL PERSONAJE DEL RECUADRO EN LA ANIMACION
 Después: File → Export → Save for Web (Legacy).
@@ -43,6 +46,7 @@ ESTO NO:------------------
 EN LAYERS LES PONGO UN NOMBRE .JPG al final , luego en file generate -> game assets
 hace que photshop cree un archivo actualizado al lado del psd con las capas transparente
 -----------------------
+
 4 - luego lo subo en tencent para que me haga la animacion
 https://aistudio.tencent.com/modelSquare/
 
@@ -54,5 +58,8 @@ IMPORTANT:
 solid chroma key green background only (#00FF00 style green screen),
 no environment, no shadows outside characters, no props, no text, no UI, no extra objects.
 Centered composition, side-scrolling platformer perspective, animation-ready pose, consistent proportions, high detail, clean edges, studio quality 2D game asset.
+
+
+5-  lo importo en blender y hago el procedimiento descripto en :
 
 
