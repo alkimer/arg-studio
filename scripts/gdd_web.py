@@ -29,6 +29,9 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import prompts_registro as PR  # noqa: E402  historial de prompts por entidad
+
 REPO = Path(__file__).resolve().parent.parent
 WEB = REPO / "web"
 REGISTRO = REPO / "gdd" / "entidades.json"
@@ -47,7 +50,7 @@ MANIFIESTO = PAPELERA / "papelera.json"
 BORRABLES = ("output/", "docs/referencias/")
 
 TIPOS = {"escenarios": "esc_", "personajes": "npc_", "items": "item_",
-         "puzzles": "pz_", "mapas": "mapa_"}
+         "puzzles": "pz_", "mapas": "mapa_", "cinematicas": "cin_"}
 # Los mismos que valida validar.py. Una entidad nueva nace SIEMPRE `propuesto`:
 # nada entra al canon sin que el autor lo apruebe a mano.
 ESTADOS_VAL = ("aprobado", "propuesto", "banco", "archivado", "descartado")
@@ -60,6 +63,7 @@ CAMPOS_NUEVO = {
     "items": ("inicial", "terminal"),
     "puzzles": ("escenario", "dificultad", "cadena"),
     "mapas": ("escenarios",),
+    "cinematicas": (),
 }
 CAMPOS_LISTA = {"escenarios", "alias", "npcs", "items_requeridos", "items_otorgados",
                 "desbloquea", "puzzles", "hotspots"}
@@ -97,6 +101,7 @@ DIRS_IMG = {
     "personajes": ["output/personajes/{id}"],
     "items": ["output/items/{id}"],
     "mapas": ["output/mapas/{id}", "docs/referencias/mapas/{id}"],
+    "cinematicas": ["output/cinematicas/{id}"],
     "puzzles": [],
 }
 
@@ -232,6 +237,25 @@ def embeber_prompt(rel: str, prompt: str) -> bool:
         return False
 
 
+# Midjourney nombra sus descargas `<prompt recortado>_<job id>_<índice>.png`. El job
+# id es lo único que lleva de vuelta a la imagen en la web, así que se detecta y se
+# convierte en link: https://www.midjourney.com/jobs/<job>?index=<i>
+# Con o sin extensión: los nombres de Midjourney traen puntos en el medio ("morning._Hand")
+# y `Path.stem` los confunde con la extensión.
+RE_MJ_JOB = re.compile(r"_([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})_(\d+)"
+                       r"(?:\.[A-Za-z0-9]+)?$")
+
+
+def job_midjourney(nombre: str) -> tuple[str, int] | None:
+    m = RE_MJ_JOB.search(Path(nombre).name)
+    return (m.group(1), int(m.group(2))) if m else None
+
+
+def url_midjourney(nombre: str) -> str:
+    j = job_midjourney(nombre)
+    return f"https://www.midjourney.com/jobs/{j[0]}?index={j[1]}" if j else ""
+
+
 def meta_imagen(rel: str) -> dict:
     """Metadatos de una imagen: prompt (del registro o del propio archivo) y comentarios."""
     reg = leer_json(IMAGENES, {}).get(rel) or {}
@@ -249,6 +273,11 @@ def meta_imagen(rel: str) -> dict:
         "fecha": reg.get("fecha", ""),
         "origen": reg.get("origen", ""),
         "comentarios": reg.get("comentarios") or [],
+        # con qué se generó: lo completa el historial de prompts (prompts_registro.py)
+        **{c: reg.get(c, "") for c in (*PR.CAMPOS_GEN, "prompt_id")},
+        # se deriva del nombre del archivo: funciona también con las ya subidas
+        # y si el archivo se renombró sin el job id, queda el que se guardó al subirla
+        "mj_url": url_midjourney(rel) or reg.get("url", ""),
     }
 
 
@@ -294,7 +323,8 @@ def comentario_animacion(op: str, rel: str, texto: str = "", i: int = -1) -> lis
     return comentario_asset(ANIMACIONES, op, rel, texto, i)
 
 
-def subir_imagen(eid: str, nombre: str, data_url: str, prompt: str = "") -> dict:
+def subir_imagen(eid: str, nombre: str, data_url: str, prompt: str = "",
+                 prompt_id: str = "") -> dict:
     """Guarda una imagen subida desde la web en la carpeta que le toca por tipo."""
     import base64
     from datetime import date
@@ -311,7 +341,14 @@ def subir_imagen(eid: str, nombre: str, data_url: str, prompt: str = "") -> dict
 
     base = dir_entidad(eid, tipo)
     base.mkdir(parents=True, exist_ok=True)
-    limpio = re.sub(r"[^a-zA-Z0-9._-]+", "_", Path(nombre or "subida").stem)[:50] or "subida"
+    crudo = Path(nombre or "subida").name
+    crudo = crudo[: -len(Path(crudo).suffix)] if Path(crudo).suffix.lower() in EXT_IMG else crudo
+    # El nombre se acorta, pero el final `_<job id>_<índice>` de Midjourney se conserva
+    # entero: sin él no hay forma de volver a la imagen en la web.
+    j = job_midjourney(crudo)
+    cola = f"_{j[0]}_{j[1]}" if j else ""
+    cuerpo = crudo[: len(crudo) - len(cola)] if cola else crudo
+    limpio = (re.sub(r"[^a-zA-Z0-9._-]+", "_", cuerpo)[:50] + cola) or "subida"
     dest = base / f"{limpio}{ext}"
     n = 2
     while dest.exists():
@@ -324,7 +361,16 @@ def subir_imagen(eid: str, nombre: str, data_url: str, prompt: str = "") -> dict
     im[rel] = {"origen": "subida desde la web", "fecha": date.today().isoformat(),
                "comentarios": [], "prompt": prompt.strip(),
                "prompt_origen": "lo escribiste vos" if prompt.strip() else ""}
+    if j:
+        im[rel].update({"herramienta": "midjourney", "job": j[0], "url": url_midjourney(rel)})
     guardar_json(IMAGENES, im)
+    if prompt_id:
+        # Sale de un prompt del historial: hereda texto, herramienta y modelo, y el
+        # prompt pasa de pendiente a generado.
+        PR.vincular(eid, prompt_id, rel, origen="subida desde la web")
+        git_add(rel, rel + ".prompt.json", str(IMAGENES.relative_to(REPO)),
+                str(PR.PROMPTS.relative_to(REPO)))
+        return {"path": rel, "meta": meta_imagen(rel), "en_git": True}
     if prompt.strip():
         embeber_prompt(rel, prompt)
     else:
@@ -337,6 +383,68 @@ def subir_imagen(eid: str, nombre: str, data_url: str, prompt: str = "") -> dict
             guardar_json(IMAGENES, im)
     git_add(rel, rel + ".prompt.json", str(IMAGENES.relative_to(REPO)))
     return {"path": rel, "meta": meta_imagen(rel), "en_git": True}
+
+
+def renombrar_imagen(rel: str, nuevo: str) -> dict:
+    """Renombra una imagen y arrastra todo lo que cuelga de su ruta: el sidecar del
+    prompt, su entrada en imagenes.json (prompt, comentarios, job), las referencias
+    del historial de prompts y la imagen principal de la entidad si era esta."""
+    src = (REPO / rel).resolve()
+    if REPO not in src.parents or not src.is_file():
+        raise ValueError(f"no existe: {rel}")
+    if not rel.startswith(BORRABLES):
+        raise ValueError("solo se renombran assets de output/ o docs/referencias/")
+    base = Path(nuevo.strip()).name
+    if base.lower().endswith(src.suffix.lower()):
+        base = base[: -len(src.suffix)]
+    base = re.sub(r"[^a-zA-Z0-9._-]+", "_", base).strip("._")
+    if not base:
+        raise ValueError("el nombre nuevo está vacío")
+    dst = src.with_name(base + src.suffix)
+    if dst == src:
+        return {"path": rel, "meta": meta_imagen(rel)}
+    if dst.exists():
+        raise ValueError(f"ya existe un archivo con ese nombre: {dst.name}")
+    nrel = str(dst.relative_to(REPO))
+
+    # Si el nombre viejo tenía el job de Midjourney y el nuevo no, se guarda antes
+    # de perderlo: el link a la web sale de ahí.
+    im = leer_json(IMAGENES, {})
+    e = im.pop(rel, {"comentarios": []})
+    j = job_midjourney(rel)
+    if j and not e.get("url"):
+        e.update({"herramienta": e.get("herramienta") or "midjourney", "job": j[0],
+                  "url": url_midjourney(rel)})
+    e.setdefault("renombrada_de", []).append(Path(rel).name)
+    im[nrel] = e
+    src.rename(dst)
+    side = src.with_suffix(src.suffix + ".prompt.json")
+    if side.exists():
+        side.rename(dst.with_suffix(dst.suffix + ".prompt.json"))
+    guardar_json(IMAGENES, im)
+
+    pr = leer_json(PR.PROMPTS, {})
+    tocado = False
+    for lst in pr.values():
+        for p in lst:
+            if rel in (p.get("imagenes") or []):
+                p["imagenes"] = [nrel if x == rel else x for x in p["imagenes"]]
+                tocado = True
+    if tocado:
+        guardar_json(PR.PROMPTS, pr)
+
+    reg = leer_json(REGISTRO, {})
+    for tipo in TIPOS:
+        for ent in (reg.get(tipo) or {}).values():
+            if ent.get("imagen") == rel:
+                ent["imagen"] = nrel
+                tocado = True
+    guardar_json(REGISTRO, reg)
+
+    git_add(rel, rel + ".prompt.json", nrel, nrel + ".prompt.json",
+            str(IMAGENES.relative_to(REPO)), str(PR.PROMPTS.relative_to(REPO)),
+            str(REGISTRO.relative_to(REPO)))
+    return {"path": nrel, "meta": meta_imagen(nrel)}
 
 
 # ─────────────────────────────────────────── animaciones y hojas de sprites
@@ -561,6 +669,16 @@ def imagenes_de(eid: str, tipo: str) -> list[dict]:
     return out
 
 
+def portada(ent: dict, imgs: list[dict]) -> str | None:
+    """La imagen de tapa: la elegida en el registro si el archivo sigue existiendo.
+    Si se renombró o se borró por fuera del visor, el registro queda apuntando a la
+    nada; en vez de mostrar una imagen rota, cae a la primera de la galería."""
+    elegida = ent.get("imagen")
+    if elegida and (REPO / elegida).is_file():
+        return elegida
+    return imgs[0]["path"] if imgs else None
+
+
 def prompt_de(ficha: Path | None) -> str:
     """Extrae el primer bloque de código bajo '## Prompt base'."""
     if not ficha or not ficha.exists():
@@ -594,7 +712,8 @@ def ficha_de(ent: dict, eid: str, tipo: str) -> Path | None:
         if p.exists():
             return p
     for cand in (REPO / "gdd" / "personajes" / f"{eid}.md",
-                 REPO / "output" / "escenarios" / f"{eid}.md"):
+                 REPO / "output" / "escenarios" / f"{eid}.md",
+                 REPO / "output" / "cinematicas" / f"{eid}.md"):
         if cand.exists():
             return cand
     return None
@@ -616,7 +735,7 @@ def resumen() -> dict:
                 "ficha": str(f.relative_to(REPO)) if f else None,
                 "n_imagenes": len(imgs),
                 "n_animaciones": len(animaciones_de(eid, tipo)),
-                "imagen": e.get("imagen") or (imgs[0]["path"] if imgs else None),
+                "imagen": portada(e, imgs),
                 "n_comentarios": len(com.get(eid) or []),
                 "n_pendientes": len(pendientes_de(f)),
             }
@@ -663,6 +782,9 @@ def detalle(eid: str) -> dict | None:
                                 or eid in (v.get("items_requeridos") or []))
     elif tipo == "mapas":
         rel["escenarios"] = list(ent.get("escenarios") or [])
+    elif tipo == "cinematicas":
+        rel["npcs"] = list(ent.get("personajes") or [])
+        rel["escenarios"] = list(ent.get("escenarios") or [])
     elif tipo == "puzzles":
         rel["escenarios"] = [ent["escenario"]] if ent.get("escenario") else []
         rel["items"] = list(ent.get("items_requeridos") or []) + list(ent.get("items_otorgados") or [])
@@ -675,7 +797,8 @@ def detalle(eid: str) -> dict | None:
         "ficha_md": f.read_text(encoding="utf-8") if f else "",
         "prompt": prompt_de(f),
         "imagenes": imgs,
-        "imagen": ent.get("imagen") or (imgs[0]["path"] if imgs else None),
+        "prompts": PR.prompts_de(eid),
+        "imagen": portada(ent, imgs),
         "animaciones": animaciones_de(eid, tipo),
         "soporta_animaciones": tipo in TIPOS_ANIM,
         "dir_animaciones": str(dir_animaciones(eid, tipo).relative_to(REPO))
@@ -1054,6 +1177,8 @@ class H(BaseHTTPRequestHandler):
             if u.path == "/api/imagen":
                 set_imagen(b["id"], b.get("path"))
                 return self._json({"ok": True})
+            if u.path == "/api/renombrar":
+                return self._json({"ok": True, **renombrar_imagen(b["path"], b.get("nombre", ""))})
             if u.path == "/api/imagen_prompt":
                 return self._json({"ok": True,
                                    "meta": set_prompt_imagen(b["path"], b.get("prompt", ""))})
@@ -1093,7 +1218,8 @@ class H(BaseHTTPRequestHandler):
                                    comentario_imagen("add", b["path"], texto)})
             if u.path == "/api/subir":
                 return self._json({"ok": True, **subir_imagen(
-                    b["id"], b.get("nombre", ""), b.get("data", ""), b.get("prompt", ""))})
+                    b["id"], b.get("nombre", ""), b.get("data", ""), b.get("prompt", ""),
+                    b.get("prompt_id", ""))})
             if u.path == "/api/animacion_comentario":
                 texto = (b.get("texto") or "").strip()
                 if not texto:

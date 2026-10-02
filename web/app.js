@@ -102,7 +102,7 @@ const ESTADOS = {
 };
 const TITULOS = {
   mapas: "Mapas", escenarios: "Escenarios", personajes: "Personajes",
-  items: "Items", puzzles: "Puzzles",
+  items: "Items", puzzles: "Puzzles", cinematicas: "Cinemáticas",
 };
 
 let D = null;              // /api/todo
@@ -282,10 +282,10 @@ function resumenTanda(caja, ok, fallados, extra) {
 // El id se deriva del nombre y se muestra ANTES de crear: un id mal puesto
 // después hay que renombrarlo en el registro, en las fichas y en la prosa.
 const PREFIJOS = { escenarios: "esc_", personajes: "npc_", items: "item_",
-                   puzzles: "pz_", mapas: "mapa_" };
+                   puzzles: "pz_", mapas: "mapa_", cinematicas: "cin_" };
 const DIFICULTADES = ["tutorial", "facil", "media", "media_alta", "dificil"];
 const SINGULAR = { escenarios: "escenario", personajes: "personaje", items: "item",
-                   puzzles: "puzzle", mapas: "mapa" };
+                   puzzles: "puzzle", mapas: "mapa", cinematicas: "cinemática" };
 
 const idNormalizado = (tipo, crudo) => {
   let t = (crudo || "").trim().toLowerCase()
@@ -573,9 +573,32 @@ function botonBorrar(d, archivo, queEs) {
 // Panel de una imagen: prompt (del archivo o tuyo) + comentarios.
 function panelImagen(d, i) {
   const cont = el("div", { class: "card" });
-  cont.append(el("h2", {}, `Imagen · ${i.nombre}`));
+  const titulo = el("h2", { style: "word-break:break-all" }, `Imagen · ${i.nombre}`);
+  const ext = (i.nombre.match(/\.[a-z0-9]+$/i) || [""])[0];
+  const btnRen = el("button", { onclick: () => {
+    const inp = el("input", { type: "text", style: "flex:1;min-width:0" });
+    inp.value = i.nombre.slice(0, i.nombre.length - ext.length);
+    const guardar = async () => {
+      const r = await api("PUT", "/api/renombrar", { path: i.path, nombre: inp.value });
+      if (r.error) return;
+      abrir(d.id);
+    };
+    inp.addEventListener("keydown", (e) => { if (e.key === "Enter") guardar();
+                                             if (e.key === "Escape") abrir(d.id); });
+    fila.replaceChildren(inp, el("span", { class: "sub" }, ext),
+      el("button", { class: "primary", onclick: guardar }, "guardar"),
+      el("button", { onclick: () => abrir(d.id) }, "cancelar"));
+    inp.focus(); inp.select();
+  } }, "renombrar");
+  const fila = el("div", { class: "row", style: "margin-bottom:6px" }, titulo,
+                  el("span", { style: "margin-left:auto" }, btnRen));
+  cont.append(fila);
   cont.append(el("div", { class: "sub", style: "margin-bottom:8px" },
     `${i.grupo}/` + (i.origen ? ` · ${i.origen}` : "") + (i.fecha ? ` · ${i.fecha}` : "")));
+  const gen = datosGeneracion(i);
+  if (gen) cont.append(el("div", { class: "sub", style: "margin-bottom:8px" }, "Generada con: ", gen));
+  const mj = i.mj_url || urlMJ(i.path);
+  if (mj) cont.append(el("div", { style: "margin-bottom:8px" }, linkMJ(mj)));
 
   // ── prompt
   const etiqueta = i.origen_prompt
@@ -598,6 +621,136 @@ function panelImagen(d, i) {
   cont.append(bloqueComentarios("/api/imagen_comentario", i.path, i.comentarios || [],
     "Comentarios de esta imagen", "Qué te parece esta imagen…", "comentar imagen"));
   return cont;
+}
+
+// Link a la imagen en midjourney.com, derivado del job id que Midjourney pone al final
+// del nombre del archivo: `…_<job id>_<índice>.png`.
+const RE_MJ = /_([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})_(\d+)\.[a-z0-9]+$/i;
+const urlMJ = (path) => {
+  const m = (path || "").match(RE_MJ);
+  return m ? `https://www.midjourney.com/jobs/${m[1]}?index=${m[2]}` : "";
+};
+const linkMJ = (url, txt = "abrir en Midjourney ↗") =>
+  url ? el("a", { href: url, target: "_blank", rel: "noopener", class: "mj-link",
+                  title: url }, txt) : null;
+
+// Herramienta · modelo · parámetros · job · costo, lo que haya. Sirve para imágenes
+// y para entradas del historial de prompts, que comparten esos campos.
+function datosGeneracion(x) {
+  const partes = [];
+  if (x.herramienta) partes.push(el("strong", {}, x.herramienta));
+  if (x.modelo) partes.push(el("code", {}, x.modelo));
+  if (x.parametros) partes.push(el("code", {}, x.parametros));
+  if (x.costo) partes.push(`${x.costo}`);
+  if (x.job) partes.push(el("span", { title: "id del job en la herramienta" }, `job ${x.job}`));
+  if (!partes.length) return null;
+  const s = el("span", {});
+  partes.forEach((p, k) => { if (k) s.append(" · "); s.append(p); });
+  return s;
+}
+
+const ESTADO_PROMPT = {
+  pendiente: "◐ pendiente",
+  generado: "✓ generado",
+  descartado: "✕ descartado",
+};
+const CLASE_HERR = (h) => {
+  const k = (h || "").toLowerCase();
+  return ["midjourney", "higgsfield", "hitpaw"].includes(k) ? `h-${k}` : "h-otra";
+};
+
+// "storyboard v10 · panel 6 · Oh oh" → grupo "storyboard v10", nombre "panel 6 · Oh oh".
+// Así las tandas de una misma versión se leen juntas.
+const partirEtiqueta = (et, id) => {
+  const e = et || id;
+  const k = e.indexOf(" · ");
+  return k < 0 ? [e, ""] : [e.slice(0, k), e.slice(k + 3)];
+};
+
+// El texto del prompt y sus --parámetros se muestran por separado: mezclados en un
+// solo bloque monoespaciado no se distingue qué se describe y qué se configura.
+const partirPrompt = (txt) => {
+  const k = txt.search(/\s--[a-z]/);
+  if (k < 0) return [txt, []];
+  const params = txt.slice(k).trim().split(/\s(?=--[a-z])/).map((s) => s.trim());
+  return [txt.slice(0, k).trim(), params];
+};
+
+function itemPrompt(p) {
+  const [, nombre] = partirEtiqueta(p.etiqueta, p.id);
+  const [texto, flags] = partirPrompt(p.prompt || "");
+  const box = el("div", { class: `hp-item e-${p.estado}` });
+  box.append(el("div", { class: "hp-cab" },
+    el("span", { class: "hp-nombre" }, nombre || p.etiqueta || p.id),
+    el("span", { class: `pill e-${p.estado}` }, ESTADO_PROMPT[p.estado] || p.estado),
+    p.herramienta ? el("span", { class: `pill ${CLASE_HERR(p.herramienta)}` },
+      p.herramienta + (p.modelo ? ` · ${p.modelo}` : "")) : null));
+
+  const t = el("div", { class: "hp-texto", title: "clic para ver el prompt completo" }, texto);
+  t.addEventListener("click", () => t.classList.toggle("abierto"));
+  box.append(t);
+  const params = [...flags];
+  if (p.parametros && !flags.length) params.push(p.parametros);
+  if (params.length) box.append(el("div", { class: "hp-params" }, params.map((f) => el("code", {}, f))));
+
+  const meta = [];
+  if (p.costo) meta.push(el("span", {}, `💳 ${p.costo}`));
+  if (p.job) meta.push(el("span", { title: "id del job en la herramienta" }, `job ${p.job.slice(0, 8)}…`));
+  if (meta.length) box.append(el("div", { class: "hp-meta" }, meta));
+  if (p.nota) box.append(el("div", { class: "hp-nota" }, "📌 ", p.nota));
+
+  if (p.imagenes && p.imagenes.length) {
+    const tira = el("div", { class: "strip" });
+    p.imagenes.forEach((r) => tira.append(el("button", {}, img(r, r))));
+    box.append(tira);
+    const links = p.imagenes.map((r) => urlMJ(r)).filter(Boolean);
+    if (links.length) box.append(el("div", { class: "hp-meta" },
+      links.map((u, k) => linkMJ(u, links.length > 1 ? `Midjourney #${k + 1} ↗` : "abrir en Midjourney ↗"))));
+  }
+  box.append(el("div", { class: "hp-pie" },
+    el("button", { onclick: () => navigator.clipboard.writeText(p.prompt) }, "copiar prompt"),
+    el("span", { class: "hp-id" }, p.id)));
+  return box;
+}
+
+// Historial de prompts de la entidad, agrupado por versión. Los pendientes son
+// prompts que el agente escribió para generar a mano (Midjourney web): se completan
+// al subir la imagen eligiéndolos en "¿De qué prompt salen?".
+function tarjetaPrompts(d) {
+  const c = el("div", { class: "card" }, el("h2", {}, "Historial de prompts"));
+  if (!d.prompts || !d.prompts.length) {
+    c.append(el("div", { class: "sub" },
+      "Todavía no hay prompts registrados. Se cargan con scripts/prompts_registro.py."));
+    return c;
+  }
+  const pend = d.prompts.filter((p) => p.estado === "pendiente").length;
+  c.append(el("div", { class: "sub" },
+    `${d.prompts.length} prompts` + (pend ? ` · ${pend} pendientes de generar` : "")));
+
+  const grupos = new Map();   // conserva el orden: el más nuevo primero
+  for (const p of d.prompts) {
+    const [g] = partirEtiqueta(p.etiqueta, p.id);
+    if (!grupos.has(g)) grupos.set(g, []);
+    grupos.get(g).push(p);
+  }
+  let primero = true;
+  for (const [g, lst] of grupos) {
+    const nPend = lst.filter((p) => p.estado === "pendiente").length;
+    const herr = [...new Set(lst.map((p) => p.herramienta).filter(Boolean))];
+    const det = el("details", { class: "hp-grupo", ...((primero || nPend) ? { open: "" } : {}) },
+      el("summary", {},
+        el("span", { class: "hp-titulo" }, g),
+        el("span", { class: "sub" }, `${lst.length} ${lst.length === 1 ? "prompt" : "prompts"}`),
+        nPend ? el("span", { class: "pill e-pendiente" }, `◐ ${nPend} pendientes`)
+              : el("span", { class: "pill e-generado" }, "✓ generado"),
+        ...herr.map((h) => el("span", { class: `pill ${CLASE_HERR(h)}` }, h)),
+        el("span", { class: "hp-fecha" }, lst[0].fecha)),
+      // dentro de una versión, en el orden en que se hicieron (panel 1, 2, 3…)
+      el("div", { class: "hp-lista" }, [...lst].reverse().map(itemPrompt)));
+    c.append(det);
+    primero = false;
+  }
+  return c;
 }
 
 // Comentarios de un archivo. Mismo comportamiento para imágenes y animaciones:
@@ -998,12 +1151,31 @@ async function abrirInterno(id) {
                              style: "display:none" });
   const tprompt = el("textarea", { class: "chico",
     placeholder: "Prompt que las generó (opcional). Si una imagen ya lo trae en los metadatos, se lee de ahí." });
+  // Si el prompt ya está en el historial (lo escribió el agente), se elige de acá:
+  // la imagen hereda texto, herramienta y modelo, y el prompt pasa a generado.
+  const selPrompt = el("select", {},
+    el("option", { value: "" }, "— no sale de un prompt del historial —"),
+    ...(d.prompts || []).filter((p) => p.estado !== "descartado").map((p) =>
+      el("option", { value: p.id },
+        `${p.estado === "pendiente" ? "◐ " : ""}${p.etiqueta || p.id} · ${p.fecha}` +
+        (p.herramienta ? ` · ${p.herramienta}` : ""))));
+  selPrompt.addEventListener("change", () => {
+    tprompt.disabled = !!selPrompt.value;
+    tprompt.placeholder = selPrompt.value
+      ? "Se usa el prompt del historial elegido arriba."
+      : "Prompt que las generó (opcional). Si una imagen ya lo trae en los metadatos, se lee de ahí.";
+  });
   const estado = el("span", { class: "saved" });
   const infoSubida = el("div", { class: "msg", style: "display:none;margin-top:8px" });
-  cImg.append(el("div", { style: "margin-top:12px;border-top:1px solid var(--line);padding-top:10px" },
-    el("div", { class: "sub", style: "margin-bottom:6px" }, "Subir imágenes"),
+  const cSubir = el("div", { class: "card" }, el("h2", {}, "Subir imágenes"),
+    el("div", {},
     zonaSoltar(file, "Arrastrá las imágenes acá, o hacé clic para elegirlas"),
-    file, tprompt,
+    file,
+    (d.prompts && d.prompts.length)
+      ? el("div", { class: "row", style: "margin:6px 0" },
+          el("span", { class: "sub" }, "¿De qué prompt salen?"), selPrompt)
+      : null,
+    tprompt,
     el("div", { class: "sub", style: "margin:4px 0 0" },
       "El prompt se aplica a TODAS las de esta tanda. Si son de prompts distintos, " +
       "subilas por separado o cargalo después en el panel de cada una."),
@@ -1012,7 +1184,9 @@ async function abrirInterno(id) {
         const archivos = Array.from(file.files || []);
         if (!archivos.length) return mostrarError("elegí al menos un archivo");
         const { ok, fallados } = await subirTanda(archivos, "/api/subir",
-          (f, data) => ({ id: d.id, nombre: f.name, data, prompt: tprompt.value }),
+          (f, data) => ({ id: d.id, nombre: f.name, data,
+                          prompt: selPrompt.value ? "" : tprompt.value,
+                          prompt_id: selPrompt.value }),
           (txt) => { estado.textContent = txt; });
         estado.textContent = "";
         // De dónde salió el prompt de cada una: es lo que evita que a los tres
@@ -1037,6 +1211,7 @@ async function abrirInterno(id) {
   izq.append(cImg);
   repintarDetalle();
   izq.append(detalleImg);
+  izq.append(tarjetaPrompts(d));
 
   // ── animaciones y hojas de sprites (personajes e items)
   if (d.soporta_animaciones) izq.append(tarjetaAnimaciones(d));
@@ -1152,6 +1327,8 @@ async function abrirInterno(id) {
   cF.append(barra, cuerpo);
   der.append(cF);
 
+  // La subida va arriba de la columna derecha: al lado de la galería, sin empujarla.
+  der.prepend(cSubir);
   m.append(el("div", { class: "det" }, izq, der));
 }
 

@@ -176,7 +176,7 @@
         "esc_casa_infancia",
         "esc_cementerio_felipe_sola"
       ],
-      "imagen": "output/personajes/npc_tocho/tocho-frente.png"
+      "imagen": "output/personajes/npc_tocho/tocho-oficiniste-frente.png"
     },
     "npc_kelin_duma": {
       "nombre": "Axel Kirchof / \"Kelin Duma\"",
@@ -777,6 +777,33 @@
         "esc_teatro_municipal",
         "esc_uns"
       ]
+    }
+  },
+  "cinematicas": {
+    "cin_intro": {
+      "nombre": "Intro, parte 1: la mañana de Tocho y el piano",
+      "estado": "propuesto",
+      "ficha": "output/cinematicas/cin_intro.md",
+      "personajes": [
+        "npc_tocho"
+      ],
+      "nota": "~26 s, basado en docs/original/ARG-INTRO.pdf: despertador, espejo, desayuno, confiscación, el piano baja rodando la calle y choca a Cristian de atrás. Sin el hombre de la camisa de fuerza ni el \"Oh oh\" (decisión del autor, 2026-09-30). Sigue en cin_intro_cielo.",
+      "imagen": "output/cinematicas/cin_intro/panel-1-v2.png"
+    },
+    "cin_intro_cielo": {
+      "nombre": "Intro, parte 2: el cielo",
+      "estado": "propuesto",
+      "ficha": "output/cinematicas/cin_intro_cielo.md",
+      "personajes": [
+        "npc_tocho",
+        "npc_captador"
+      ],
+      "escenarios": [
+        "esc_calle_cielo",
+        "esc_bar_27"
+      ],
+      "nota": "~40 s. Puerta del cielo ('HEAVEN OF PREMATURE DEATHS'), calle principal (Sena vs Villanova, Van Gogh sin verse), el BAR 27 apagado, Poe recitando, el palazo del captador y la bolsa. Sin diálogo generado: voces aparte. Viene de cin_intro.",
+      "imagen": "output/cinematicas/cin_intro_cielo/panel-2.png"
     }
   }
 }

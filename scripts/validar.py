@@ -36,6 +36,7 @@ TIPOS = {
     "item": ("items", "item_"),
     "puzzle": ("puzzles", "pz_"),
     "mapa": ("mapas", "mapa_"),
+    "cinematica": ("cinematicas", "cin_"),
 }
 ESTADOS = {"aprobado", "propuesto", "descartado", "archivado", "banco"}
 # Un aprobado no puede depender de algo que no lo esté.

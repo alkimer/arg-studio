@@ -16,6 +16,7 @@
 | items | 4 | 5 | 0 | 10 | 19 |
 | puzzles | 5 | 15 | 0 | 4 | 24 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
+| cinematicas | 0 | 2 | 0 | 0 | 2 |
 
 ## Escenarios
 
@@ -118,6 +119,17 @@
 
 - `mapa_bahia_blanca` — Mapa de Bahía Blanca · 🔴 Fuera del demo. Haría falta cuando entren el Teatro Municipal, la UNS y la oficina de Tocho.
 - `mapa_felipe_sola` — Mapa de Felipe Solá · 🔴 Sin decidir si hace falta. Felipe Solá tiene cuatro escenarios (La Sede, la casa, el cementerio, IMPACTO FM): si moverse entre ellos necesita un mapa propio o se resuelve con salidas laterales, es una decisión de producción sin tomar.
+
+## Cinematicas
+
+**🟢 Aprobado — la última versión aprobada**
+
+- *(nada aprobado todavía)*
+
+**🟡 En discusión — estado actual según la última charla**
+
+- `cin_intro` — Intro, parte 1: la mañana de Tocho y el piano · ~26 s, basado en docs/original/ARG-INTRO.pdf: despertador, espejo, desayuno, confiscación, el piano baja rodando la calle y choca a Cristian de atrás. Sin el hombre de la camisa de fuerza ni el "Oh oh" (decisión del autor, 2026-09-30). Sigue en cin_intro_cielo.
+- `cin_intro_cielo` — Intro, parte 2: el cielo · ~40 s. Puerta del cielo ('HEAVEN OF PREMATURE DEATHS'), calle principal (Sena vs Villanova, Van Gogh sin verse), el BAR 27 apagado, Poe recitando, el palazo del captador y la bolsa. Sin diálogo generado: voces aparte. Viene de cin_intro.
 
 ## 🔥 Bloqueantes
 

@@ -47,14 +47,16 @@ así que el que financia no ve la mecánica que sostiene el resto de la partida.
 el mes que viene hará su debut en vivo para todo el mundo 📗. Sale con los auriculares y la cabeza
 gacha.
 
-En una calle de Bahía Blanca la **policía del arte** saca instrumentos confiscados de un edificio, y
-dos médicos se llevan por la fuerza a **un hombre en camisa de fuerza** 📗. Bajan un piano desde un
-piso alto con un aparejo. El piano se suelta.
+En una calle de Bahía Blanca la **policía del arte** saca instrumentos confiscados de un edificio 📗
+*(el hombre en camisa de fuerza del guion queda afuera de la cinemática; decisión del autor, 2026-09-30)*. Cargan un piano en una combi, en lo alto
+de una calle empinada; se les escapa de la rampa y baja rodando hasta chocarlo de atrás. *(2026-09-30,
+antes caía de un piso alto.)*
 
-Despierta en el **cielo de las muertes prematuras** y lo recorre como turista: *"Hoy Senna vs
-Villeneuve"*, *"lo nuevo de Van Gogh"*, **Poe** recitando 📗. Al final de la cuadra, un bar sucio y
+Despierta en el **cielo de las muertes prematuras** y lo recorre como turista: el **Salón de los Decapitados**, con su promotor que sostiene
+su propia cabeza *(2026-10-01: reemplaza al Centro Celestial Automovilístico del guion; decisión del autor)*, *"lo nuevo de Van Gogh"*, **Poe** recitando 📗. Al final de la cuadra, un bar sucio y
 sin luz: *"No me atrevería a entrar ahí"* 📗. Mientras escucha a Poe, **el captador del BAR 27** lo
-noquea, lo embolsa y lo arrastra adentro.
+noquea y lo embolsa; se despierta adentro del bar y Kurt le saca la bolsa. *(Estructura de la
+cinemática en `output/cinematicas/cin_intro_cielo.md`.)*
 
 ### El trato — `esc_bar_27`, estado 0
 
@@ -172,7 +174,7 @@ la pieza con la que se pide la plata y el intro queda de regalo.
 - **El plano que se paga es el piano.** Todo lo demás puede resolverse con economía.
 
 🟡 Estructura sugerida: la mañana con MELO (20 s) · la calle y los instrumentos confiscados (15 s) ·
-**el piano cayendo** (10 s) · el cielo, con Senna y Van Gogh de fondo (25 s) · el palazo, la bolsa,
+**el piano cayendo** (10 s) · el cielo, con el Salón de los Decapitados y Van Gogh de fondo (25 s) · el palazo, la bolsa,
 negro (10 s).
 
 ## 5. El escape del Penna — en diseño

@@ -272,6 +272,53 @@ ul.plain li { margin: 3px 0; font-size: 13.5px; }
 .md-render th { background: var(--plane); font-weight: 600; }
 .md-render hr { border: 0; border-top: 1px solid var(--line); margin: 14px 0; }
 .md-render a { color: var(--accent); }
+
+/* ── historial de prompts ─────────────────────────────────────────── */
+.hp-grupo { border: 1px solid var(--line); border-radius: var(--radius); margin: 10px 0;
+            background: var(--surface); }
+.hp-grupo > summary { list-style: none; cursor: pointer; padding: 10px 12px;
+            display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.hp-grupo > summary::-webkit-details-marker { display: none; }
+.hp-grupo > summary::before { content: "▸"; color: var(--ink-3); width: 1em; }
+.hp-grupo[open] > summary::before { content: "▾"; }
+.hp-grupo > summary .hp-titulo { font-size: 15px; font-weight: 700; }
+.hp-grupo > summary .hp-fecha { margin-left: auto; color: var(--ink-3); font-size: 12px; }
+.hp-lista { padding: 0 12px 12px; display: grid; gap: 10px; }
+.hp-item { border: 1px solid var(--line); border-left: 4px solid var(--ink-3);
+           border-radius: 8px; padding: 10px 12px; background: var(--surface-2); }
+.hp-item.e-pendiente { border-left-color: var(--warning); }
+.hp-item.e-generado  { border-left-color: var(--good); }
+.hp-item.e-descartado { border-left-color: var(--ink-3); opacity: .6; }
+.hp-cab { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+.hp-cab .hp-nombre { font-weight: 700; font-size: 14px; }
+.pill { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 600;
+        letter-spacing: .02em; padding: 2px 8px; border-radius: 999px;
+        border: 1px solid currentColor; line-height: 1.5; white-space: nowrap; }
+.pill.e-pendiente { color: var(--warning); }
+.pill.e-generado  { color: var(--good); }
+.pill.e-descartado { color: var(--ink-3); }
+.pill.h-midjourney { color: #a78bfa; }
+.pill.h-higgsfield { color: var(--accent); }
+.pill.h-hitpaw { color: var(--serious); }
+.pill.h-otra { color: var(--ink-2); }
+.hp-texto { font-size: 13.5px; line-height: 1.5; color: var(--ink); margin: 4px 0;
+            white-space: pre-wrap;
+            display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical;
+            overflow: hidden; cursor: pointer; }
+.hp-texto.abierto { display: block; -webkit-line-clamp: unset; }
+.hp-params { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0; }
+.hp-params code { font-family: var(--mono); font-size: 11px; padding: 1px 6px;
+                  border-radius: 5px; background: var(--surface); border: 1px solid var(--line);
+                  color: var(--ink-2); }
+.hp-meta { font-size: 12px; color: var(--ink-3); display: flex; gap: 10px; flex-wrap: wrap; }
+.hp-nota { font-size: 12.5px; color: var(--ink-2); margin: 6px 0; padding: 6px 8px;
+           border-radius: 6px; background: var(--surface); border: 1px dashed var(--line); }
+.hp-pie { display: flex; align-items: center; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.hp-pie .hp-id { font-family: var(--mono); font-size: 11px; color: var(--ink-3); margin-left: auto; }
+.hp-item .strip button { flex-basis: 140px; height: 88px; }
+.mj-link { color: #a78bfa; font-weight: 600; font-size: 13px; text-decoration: none;
+           border-bottom: 1px solid currentColor; }
+.mj-link:hover { filter: brightness(1.2); }
 </style>
 </head>
 <body>
@@ -285,6 +332,7 @@ ul.plain li { margin: 3px 0; font-size: 13.5px; }
     <button data-v="personajes">Personajes</button>
     <button data-v="items">Items</button>
     <button data-v="puzzles">Puzzles</button>
+    <button data-v="cinematicas">Cinemáticas</button>
     <button data-v="pendientes">Pendientes</button>
     <button id="tema" title="Tema claro/oscuro">◐</button>
   </nav>

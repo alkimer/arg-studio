@@ -21,7 +21,7 @@ sin usar todavía) · ⚫ descartado (se conserva la ficha con el motivo).
 | `npc_captador` | El captador del BAR 27 | Soporte cómico | 🟢 | [secundarios](secundarios.md) |
 | — | Los otros cuatro del Club 27 | Sistema de ayuda | 🟢 | [secundarios](secundarios.md) |
 | — | Policía del arte | Fuerza opositora | 🟢 | [secundarios](secundarios.md) |
-| — | Cameos del cielo (Poe, Van Gogh, Senna…) | Color | 🟢 | [secundarios](secundarios.md) |
+| — | Cameos del cielo (Poe, Van Gogh, el Salón de los Decapitados…) | Color | 🟢 | [secundarios](secundarios.md) |
 | — | Acompañante de Kelin | Color | 🟡 en revisión | [secundarios](secundarios.md) |
 | `npc_wason` | Wason | 2º REMEMORANTE cumbiero | 🔵 | [banco](banco.md) |
 | — | "La planta de faso" | Amiga de Tocho o del bajista | 🔵 | [banco](banco.md) |

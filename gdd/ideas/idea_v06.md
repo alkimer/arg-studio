@@ -100,7 +100,7 @@ Aventura gráfica Point & Click de comedia.
 - Los que olvidaron son **AMNÉSICOS**; quien conserva la memoria, un **REMEMORANTE** 🟢 (R3).
 
 **Reglas del más allá** 🟢 *(R2–R3, sin cambios)*
-- Compartimentado **por causa de muerte**, con expediente y papeleo. Departamentos que viven de su clientela: Centro Celestial Automovilístico, Gran Galería de Arte, BAR 27…
+- Compartimentado **por causa de muerte**, con expediente y papeleo. Departamentos que viven de su clientela: Salón de los Decapitados *(reemplaza al Centro Celestial Automovilístico, 2026-10-01)*, Gran Galería de Arte, BAR 27…
 - Cada departamento **capta clientes en la calle**: el promotor reparte folletos, el BAR 27 reparte palazos.
 - Un departamento puede **reclamar a un muerto por tecnicismo**, pero tiene que tenerlo dentro antes de que se firme el expediente.
 - **La moneda del cielo son las regalías.** Diez años sin cobrar: el bar cierra.
@@ -160,9 +160,9 @@ Otros: `npc_palito` · **`npc_el_cabeza`** *(R7: dueño y barman de La Sede, mem
 
 ## 7. Arco principal
 
-**Detonante** 🟢 — la policía del arte está sacando instrumentos confiscados de un edificio. Un **piano se suelta mientras lo bajan de un piso alto** y le cae en la cabeza a Cristian, que iba cabeza gacha tarareando lo que le pusieron. **La música real lo mata**, y ese detalle es el tecnicismo que le da jurisdicción al BAR 27.
+**Detonante** 🟢 — la policía del arte está cargando instrumentos confiscados en una combi, en lo alto de una calle empinada. **Dos policías pierden el piano en la rampa, el piano baja rodando la calle y choca de atrás a Cristian**, que iba con los ojos cerrados tarareando lo que le pusieron en los auriculares. **La música real lo mata**, y ese detalle es el tecnicismo que le da jurisdicción al BAR 27. *(2026-09-30: el piano pasa a rodar; antes se soltaba de un piso alto y caía.)*
 
-**Acto I — el trato** 🟢 — Cielo de las muertes prematuras: turismo (Senna vs Villeneuve, Van Gogh, Poe). El captador lo noquea y lo embolsa antes de que el expediente lo mande al cielo de los oficinistas. Kurt le quita la capucha y **le cuenta la verdad sin adornos**: diez años sin regalías, se están apagando, el bar cierra. Plazo: **el debut mundial en vivo de Kelin Duma**.
+**Acto I — el trato** 🟢 — Cielo de las muertes prematuras: turismo (el Salón de los Decapitados, Van Gogh, Poe). El captador lo noquea y lo embolsa antes de que el expediente lo mande al cielo de los oficinistas. Kurt le quita la capucha y **le cuenta la verdad sin adornos**: diez años sin regalías, se están apagando, el bar cierra. Plazo: **el debut mundial en vivo de Kelin Duma**.
 **Recupera toda su memoria acá, de golpe.** Despierta en terapia intensiva del Penna, y ahí está Maira. Escapa. Vieja habitación en Felipe Solá: se saca el saco, recupera la Gibson y las letras, **cambia de voz**. Palito en la tapera: instrumentos, material de La Babosa y **el MP4 con una sola canción**.
 
 **Acto II — los tres rescates** 🟡 — dificultad creciente, habilidades encadenadas, vuelta al BAR 27 entre rescates: el bar mejora y los fantasmas se rematerializan.
@@ -262,7 +262,7 @@ robada, y eso contradice la exclusividad que acabás de fijar.
 
 ## Resuelto — no volver a abrir
 
-- **Muerte real por piano confiscado; el piano cae, no rueda.** *(R1, R4)*
+- **Muerte real por piano confiscado; el piano rueda calle abajo y lo choca de atrás.** *(R1, R4; el rodar reemplaza al "cae, no rueda" por decisión del autor, 2026-09-30, al hacer `cin_intro`.)*
 - **Presente con tecnología atrofiada.** *(R1)*
 - **5 miembros de La Babosa, 3 rescates.** *(R1)*
 - **El trato se ofrece de frente, sin motivo oculto.** Una sola revelación, y es la personal. *(R2)*
@@ -270,6 +270,7 @@ robada, y eso contradice la exclusividad que acabás de fijar.
 - **Plazo = debut mundial; castigo = cielo de los oficinistas.** *(R2)*
 - **BAR 27 = hub visitable con 4 estados.** *(R2)*
 - **El captador secuestra a Cristian; jurisdicción por causa de muerte.** *(R3)*
+- **Personas reales en cameos: si murieron hace más de un siglo (Poe, Van Gogh) van con su nombre; si tienen herederos que controlan la imagen, van con nombre guiñado.** El duelo del cielo iba a ser *"Sena vs Villanova"* (la familia de Senna licencia su nombre y su imagen, y es marca registrada); el 2026-10-01 el autor reemplazó el automovilístico por el Salón de los Decapitados, con gente de 1793-1794. *(Decisión del autor, 2026-09-30.)* La pregunta 🔥 de los cinco del BAR 27 sigue abierta: esta regla no la resuelve.
 - **Locaciones reales de Bahía Blanca y zona** (`gdd/locaciones.md`).
 - **El enemigo es la música generada por IA, no el reggaetón.** *(R5)*
 - **Modelo único encontrado en la deep web; modelo = Amnesia Soundwave.** *(R5)*

@@ -10,7 +10,7 @@ propio fichero. Misma convención: 📗 del material · 🟡 propuesta.
 🟢 activo · Soporte cómico · `esc_calle_cielo`
 
 - **Logline** 🟡 — El departamento del más allá peor financiado tiene un solo empleado de captación, y su folleto es un palazo en la cabeza.
-- **Rol y arquetipo** 🟡 — El matón de comedia. Subversión: no es un matón, es **un vendedor sin presupuesto**. Los demás negocios del cielo reparten volantes 📗 (*"Pase! Pase! Hoy Senna vs Villeneuve"*); él no tiene para imprimir.
+- **Rol y arquetipo** 🟡 — El matón de comedia. Subversión: no es un matón, es **un vendedor sin presupuesto**. Los demás negocios del cielo reparten volantes 📗 (*"¡Pase! ¡Pase! ¡Sombreros para llevar en la mano!"*, el promotor del Salón de los Decapitados); él no tiene para imprimir.
 - **Función** 🟢 (R3) — Secuestra a Cristian: lo noquea con una barra, lo embolsa y lo arrastra al bar. Tiene prisa porque el expediente lo iba a mandar al cielo de los oficinistas, y el BAR 27 lo reclama por el tecnicismo del piano confiscado.
 - **Voz** 🟡 — Cordialísimo mientras hace algo violento. Se disculpa en el mismo acto: *"Perdoná, eh. Es que si no venís por las buenas…"*. Habla de la agresión como de un procedimiento administrativo.
 - **Tics** 🟡 — Se acomoda la bolsa antes de usarla, como quien alisa un mantel.
@@ -64,8 +64,8 @@ a los cinco y hay que tomarla antes de producir su arte.
 
 🟢 activo · Color · `esc_calle_cielo`
 
-📗 Todos salen de `Inicio.pdf`: el **CENTRO CELESTIAL AUTOMOVILÍSTICO** con *"Hoy Senna vs
-Villeneuve"* y su **promotor** repartiendo folletos, la **Gran Galería de Arte** con *"Este mes,
+📗 Salen de `Inicio.pdf`, salvo el primero: el **SALÓN DE LOS DECAPITADOS** y su **promotor**, un
+lacayo que reparte folletos con su propia cabeza en la otra mano *(2026-10-01: reemplaza al Centro Celestial Automovilístico del guion; decisión del autor)*, la **Gran Galería de Arte** con *"Este mes,
 lo nuevo de Van Gogh"*, y **EDGAR ALLAN POE** recitando sobre una tarima ante mucha gente.
 
 - **Función** 🟡 — Establecen la regla del mundo antes de explicarla: el cielo está compartimentado por causa de muerte y **cada departamento prospera menos el BAR 27**. El promotor de folletos es el que hace legible el chiste del captador.

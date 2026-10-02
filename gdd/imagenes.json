@@ -122,5 +122,407 @@
     "comentarios": [],
     "prompt": "",
     "prompt_origen": ""
+  },
+  "output/cinematicas/cin_intro/storyboard/sb_v4.jpg": {
+    "comentarios": [],
+    "fecha": "2026-09-23",
+    "origen": "generada por MCP (hitpaw)",
+    "prompt": "3x2 storyboard grid, 6 frames, thin black borders. Bold sans-serif number (1-6) top-left of each panel, short caption below.\n\nSubject: darkly comic 15s game intro. Cristian \"Tocho\", tired 44-year-old office worker, shaggy dark hair with Mick Jagger fringe, lifeless heavy-lidded eyes, slumped shoulders. Pajamas in frames 1-2; office clothes, loose tie and white earbuds in 3-6. A runaway piano crashes down on him.\n\nStyle: 2D hand-drawn adventure game art, Day of the Tentacle meets gritty inked graphic novel. Flat color, two-tone cel shading, thick irregular ink outlines, dry-brush texture. No straight lines or right angles: leaning walls, crooked doors. Fisheye distortion, huge foregrounds. Wacky but solid shapes, never melted. Hard-edged triangular shadows. Saturated palette: toxic greens, deep purples, fiery oranges. One dominant light per scene, hard contrast. His world is cold blue-green and empty; real instruments are rock-red.\n\nScene Flow:\n1. Top-down extreme close-up: phone on nightstand reads \"7:30 Buen día CRISTIAN\" with a reggaeton waveform; behind it, his face squashed in the pillow, one bloodshot eye opens.\n2. Reverse shot from inside the TV: ticker \"Kelin Duma anuncia su nuevo single\" at the edge; Cristian stares blankly, cereal spoon frozen mid-air, milk dripping.\n3. Extreme wide, low angle: steep warped street, police cars and ambulance at the top. Cops carry confiscated red guitars and drums; medics drag a man in a straitjacket. Two cops lose a red piano, which rolls downhill. Tiny Cristian walks below, head down.\n4. Close-up: Cristian humming, eyes half-closed. The puddle at his feet reflects the piano bouncing airborne off a pothole.\n5. Worm's-eye: the piano flies right above him, its triangular shadow swallowing him. He looks up, eyes wide: \"Oh oh\".\n6. Wide shot: the piano slammed down, lid cracked, jagged dust cloud, keys flying. Only his shoes stick out. A tossed earbud still plays tiny green reggaeton notes. Police frozen mid-gesture.",
+    "prompt_origen": "el historial de prompts (storyboard v4 · grilla)",
+    "prompt_id": "cin_intro__storyboard_v4_grilla",
+    "herramienta": "hitpaw",
+    "modelo": "Edimakor AI Image",
+    "embebido": true
+  },
+  "output/cinematicas/cin_intro/storyboard/sb_v6.png": {
+    "comentarios": [],
+    "fecha": "2026-09-23",
+    "origen": "generada por MCP (higgsfield)",
+    "prompt": "A single 16:9 image: a 3x2 storyboard grid (6 frames), thin black borders, off-white gutters. Each panel has a bold sans-serif number (1-6) in its top-left corner and a short caption in a white strip below, spelled exactly as given.\n\nCHARACTER (use the two attached character sheets as the exact design reference): Cristian \"Tocho\", a tired 44-year-old man with messy shaggy dark-brown hair, heavy-lidded lifeless eyes with dark circles, slumped shoulders. Frames 1-2: the blue-grey plaid pajamas and dog-face slippers from the pajama sheet. Frames 3-6: the black suit, white shirt, thin black tie and briefcase from the office sheet, plus white earbuds. Same face and hair in every panel.\n\nSTYLE: 2D hand-drawn point-and-click adventure game art, LucasArts \"Day of the Tentacle\" crossed with a gritty inked graphic novel. Flat color with two-tone cel shading, thick irregular dark ink outlines, dry-brush texture, scratches and ink splatters. Absolutely no straight lines or right angles: walls lean inward, doors and windows are crooked, furniture tapers aggressively. Strong fisheye wide-angle distortion: foregrounds huge, backgrounds shrink fast. Shapes are wacky but solid, with real weight, never melted. Shadows are hard-edged triangles and sharp pools. Saturated, loud palette: toxic greens, deep purples, fiery oranges, bold primaries. One dominant light source per panel with hard, high-contrast gradients. Cristian's everyday world is lit cold blue-green and feels empty and repetitive; every real musical instrument is a saturated rock-red. Not anime, not photoreal, not 3D.\n\nPANELS:\n1. Top-down extreme close-up of a nightstand: a smartphone screen reads \"7:30 — Buen día CRISTIAN\" above a pulsing reggaeton sound wave, lighting the scene cold green. Behind it, Cristian's face is squashed into the pillow, one bloodshot eye opening. Caption: \"7:30\"\n2. Reverse shot from inside a TV: we look out through the curved, bulging glass; a news ticker along the bottom edge reads \"KELIN DUMA ANUNCIA SU NUEVO SINGLE\". Cristian, in pajamas at a crooked kitchen table, stares blankly into the lens, cereal spoon frozen in mid-air, milk dripping. Caption: \"Desayuno\"\n3. Extreme wide shot of a very steep street plunging downhill toward the viewer. At the top, police cars and an ambulance with flashing lights; cops carry confiscated red electric guitars and drum parts. A red upright piano has broken loose and is rolling fast down the slope, with motion lines and sparks from its wheels. At the bottom, tiny in the foreground, Cristian walks away from it with his back turned, head down. Caption: \"El piano\"\n4. Medium shot: Cristian in the foreground, eyes closed, humming blissfully to his earbuds, a few cold-green music notes floating by. Behind him, up the street, cops scream and wave their arms frantically at him. Caption: \"No escucha\"\n5. Extreme low angle, camera on the pavement looking straight up: the red upright piano is airborne directly above Cristian, filling the top half of the frame, its hard triangular shadow covering him. He looks up, eyes wide, mouth open. Speech bubble: \"Oh oh\". Caption: \"Oh oh\"\n6. Wide shot: the red upright piano has slammed down onto the street, lid cracked, a jagged geometric dust cloud bursting out, ivory keys flying through the air. Only Cristian's two black shoes stick out from under it. A tossed earbud on the asphalt still emits tiny green reggaeton notes. Cops frozen mid-gesture at the top of the street. Caption: \"PLONK\"",
+    "prompt_origen": "el historial de prompts (storyboard v6 · grilla)",
+    "prompt_id": "cin_intro__storyboard_v6_grilla",
+    "herramienta": "higgsfield",
+    "modelo": "nano_banana_pro",
+    "parametros": "16:9 · 2k · refs: hojas de Tocho",
+    "job": "283b5040-e761-4b1f-a5d5-494e45e76727",
+    "costo": "2 créditos",
+    "embebido": true
+  },
+  "output/cinematicas/cin_intro/storyboard/p3_v7.png": {
+    "comentarios": [],
+    "fecha": "2026-09-23",
+    "origen": "generada por MCP (higgsfield)",
+    "prompt": "Storyboard panel, single frame. Extreme wide fisheye shot of a very steep street plunging downhill toward the viewer at sunset. At the top of the hill, police cars and an ambulance with flashing lights beside a police van with open back doors. Police officers carry CONFISCATED musical instruments as evidence toward the van: one hugs a red electric guitar with an evidence tag, another carries a red snare drum and cymbals stacked in his arms, two medics drag a man in a straitjacket. Nobody is playing any instrument. Two cops have just lost their grip on a red upright piano: they stumble, arms outstretched in panic, while the piano rolls fast down the slope on its casters, sparks flying from the wheels, motion lines behind it. In the foreground, at the bottom of the hill, Cristian walks toward the camera, facing us, head down, briefcase in hand, earbuds in, completely unaware of the piano rolling down behind his back.\n\nSTYLE: match the attached storyboard image exactly (same hand-drawn inked look, thick irregular outlines, flat two-tone cel shading, dry-brush texture, saturated purple/orange sunset palette with cold teal shadows, rock-red instruments). CHARACTER: Cristian \"Tocho\" exactly as in the attached office character sheet: messy shaggy dark-brown hair, tired heavy-lidded eyes with dark circles, black suit, white shirt, thin black tie, black briefcase, white wired earbuds. Crooked, leaning buildings, no straight lines, strong fisheye distortion. Single 16:9 illustration, no borders, no captions, no panel numbers.",
+    "prompt_origen": "el historial de prompts (storyboard v7 · panel 3 (policías))",
+    "prompt_id": "cin_intro__storyboard_v7_panel_3_policias",
+    "herramienta": "higgsfield",
+    "modelo": "nano_banana_pro",
+    "parametros": "16:9 · 2k · refs: sb_v6 + hoja oficinista",
+    "job": "834a097a-cf8d-4b8e-8227-9d51e936b543",
+    "costo": "2 créditos",
+    "embebido": true
+  },
+  "output/cinematicas/cin_intro/storyboard/p5_v7.png": {
+    "comentarios": [],
+    "fecha": "2026-09-23",
+    "origen": "generada por MCP (higgsfield)",
+    "prompt": "Storyboard panel, single frame. Worm's-eye view: the camera lies flat on the asphalt pointing straight up at the sky. At the very bottom of the frame, Cristian is seen from below: his chin, nostrils and terrified wide eyes looking up, mouth open, earbuds dangling. The rest of the frame is sky, and filling the upper two thirds is the UNDERSIDE of a red upright piano falling straight down onto him from above, tilted, its wooden base, pedals and little caster wheels facing the camera, a few keys and sheet music flying off it, motion lines showing it plunging. The piano's hard triangular shadow darkens his face. The leaning buildings of the street converge toward the sky at the frame edges. A comic speech bubble near his face reads \"Oh oh\".\n\nSTYLE: match the attached storyboard image exactly (same hand-drawn inked look, thick irregular outlines, flat two-tone cel shading, dry-brush texture, saturated purple/orange sunset palette with cold teal shadows, rock-red instruments). CHARACTER: Cristian \"Tocho\" exactly as in the attached office character sheet: messy shaggy dark-brown hair, tired heavy-lidded eyes with dark circles, black suit, white shirt, thin black tie, black briefcase, white wired earbuds. Crooked, leaning buildings, no straight lines, strong fisheye distortion. Single 16:9 illustration, no borders, no captions, no panel numbers.",
+    "prompt_origen": "el historial de prompts (storyboard v7 · panel 5 (piano cayendo))",
+    "prompt_id": "cin_intro__storyboard_v7_panel_5_piano_cayendo",
+    "herramienta": "higgsfield",
+    "modelo": "nano_banana_pro",
+    "parametros": "16:9 · 2k · refs: sb_v6 + hoja oficinista",
+    "job": "8161fc46-178f-476f-9df0-7b1056e6e594",
+    "costo": "2 créditos",
+    "embebido": true
+  },
+  "output/cinematicas/cin_intro/storyboard/sb_v7.png": {
+    "comentarios": [],
+    "fecha": "2026-09-23",
+    "origen": "generada por MCP (armado local)",
+    "prompt": "Compuesto: grilla v6 con los paneles 3 y 5 reemplazados por p3_v7.png y p5_v7.png.",
+    "prompt_origen": "el historial de prompts (storyboard v7 · grilla)",
+    "prompt_id": "cin_intro__storyboard_v7_grilla",
+    "herramienta": "armado local",
+    "modelo": "PIL",
+    "embebido": true
+  },
+  "output/cinematicas/cin_intro/storyboard/p2_v8.png": {
+    "comentarios": [],
+    "fecha": "2026-09-23",
+    "origen": "generada por MCP (higgsfield)",
+    "prompt": "Storyboard panel, single frame. Over-the-shoulder shot from behind Cristian at a crooked kitchen table, early morning. In the foreground, huge and slightly out of the light: the back of his messy shaggy dark-brown head and slumped shoulders in blue-grey plaid pajamas, one hand holding a cereal spoon frozen in mid-air, milk dripping into the bowl. In the background, a small old TV on the kitchen counter glows cold toxic green and lights his hair from the front: on screen, a glossy Latin pop star in sunglasses poses in a flashy music video, and a news ticker along the bottom of the screen reads \"KELIN DUMA ANUNCIA SU NUEVO SINGLE\". The TV is the only light source; the rest of the kitchen is dark, empty and repetitive, with cold blue-green shadows. His half-visible profile shows one blank, lifeless eye reflecting the TV glow.\n\nSTYLE: match the attached storyboard image exactly (same hand-drawn inked look, thick irregular outlines, flat two-tone cel shading, dry-brush texture, saturated palette, hard high-contrast light). CHARACTER: Cristian \"Tocho\" exactly as in the attached pajama character sheet: messy shaggy dark-brown hair, tired heavy-lidded eyes with dark circles, blue-grey plaid pajamas. Crooked leaning cabinets and table, no straight lines, strong fisheye distortion. Single 16:9 illustration, no borders, no captions, no panel numbers.",
+    "prompt_origen": "lo escribiste vos",
+    "prompt_id": "cin_intro__storyboard_v8_panel_desayuno",
+    "herramienta": "higgsfield",
+    "modelo": "nano_banana_pro",
+    "parametros": "16:9 · 2k · refs: sb_v6 + hoja pijama",
+    "job": "5fda089f-fe91-4666-b354-f368fce8f959",
+    "costo": "2 créditos",
+    "embebido": true
+  },
+  "output/cinematicas/cin_intro/storyboard/sb_v8.png": {
+    "comentarios": [],
+    "fecha": "2026-09-23",
+    "origen": "generada por MCP (armado local)",
+    "prompt": "Compuesto: grilla v7 con el panel 2 reemplazado por p2_v8.png (plano por encima del hombro).",
+    "prompt_origen": "el historial de prompts (storyboard v8 · grilla)",
+    "prompt_id": "cin_intro__storyboard_v8_grilla",
+    "herramienta": "armado local",
+    "modelo": "PIL",
+    "embebido": true
+  },
+  "output/cinematicas/cin_intro/storyboard/p2_v9.png": {
+    "comentarios": [],
+    "fecha": "2026-09-23",
+    "origen": "generada por MCP (higgsfield)",
+    "prompt": "Storyboard panel, single frame. Tight close-up of a bathroom mirror, early morning. In the mirror, Cristian brushes his teeth: toothbrush sticking out of his mouth, foam dripping down his stubbly chin, hair a wrecked shaggy mess, heavy bags under bloodshot half-closed eyes, a completely destroyed, lifeless expression. The mirror is cracked in one corner and has a crooked frame; a single cold, flickering fluorescent tube above it casts a sickly blue-green light. On the sink edge in the foreground: a tube of toothpaste squeezed flat and his phone still playing, with little cold-green reggaeton notes floating out of it.\n\nCHARACTER: Cristian \"Tocho\" exactly as in the attached pajama character sheet: messy shaggy dark-brown hair, tired heavy-lidded eyes with dark circles, stubble, blue-grey plaid pajamas.\nSTYLE: match the attached storyboard image exactly (same hand-drawn inked look, thick irregular outlines, flat two-tone cel shading, dry-brush texture, saturated palette, hard high-contrast light). Crooked, leaning shapes, no straight lines, strong fisheye distortion. Single 16:9 illustration, no borders, no captions, no panel numbers.",
+    "prompt_origen": "el historial de prompts (storyboard v9 · panel espejo)",
+    "prompt_id": "cin_intro__storyboard_v9_panel_espejo",
+    "herramienta": "higgsfield",
+    "modelo": "nano_banana_pro",
+    "parametros": "16:9 · 2k · refs: sb_v6 + hoja pijama",
+    "job": "165cdc45-92cb-49b9-8100-c19e69092aa1",
+    "costo": "2 créditos",
+    "embebido": true
+  },
+  "output/cinematicas/cin_intro/storyboard/p4_v9.png": {
+    "comentarios": [],
+    "fecha": "2026-09-23",
+    "origen": "generada por MCP (higgsfield)",
+    "prompt": "Storyboard panel, single frame. Wide shot at the top of a very steep street at sunset. A police van (a white-and-blue police minibus labeled \"POLICÍA\") is parked with its back doors wide open and a metal ramp down. Police officers are loading confiscated musical instruments into it: one carries a red electric guitar, another a stack of red drums and cymbals, another a red amplifier. Every instrument is wrapped with yellow-and-black barricade tape printed \"CONFISCADO\" in bold letters. Two cops strain to push a red upright piano, also wrapped in \"CONFISCADO\" tape, up the ramp; its casters are right at the edge of the slope and it is starting to tip backwards. A police car and an ambulance with flashing lights behind them; two medics lead a man in a straitjacket. The street drops away steeply downhill toward the viewer.\n\nSTYLE: match the attached storyboard image exactly (same hand-drawn inked look, thick irregular outlines, flat two-tone cel shading, dry-brush texture, saturated palette, hard high-contrast light). Crooked, leaning shapes, no straight lines, strong fisheye distortion. Single 16:9 illustration, no borders, no captions, no panel numbers.",
+    "prompt_origen": "el historial de prompts (storyboard v9 · panel combi)",
+    "prompt_id": "cin_intro__storyboard_v9_panel_combi",
+    "herramienta": "higgsfield",
+    "modelo": "nano_banana_pro",
+    "parametros": "16:9 · 2k · refs: sb_v6",
+    "job": "8f581a31-9f4f-47b4-9e4c-fa21e507d52f",
+    "costo": "2 créditos",
+    "embebido": true
+  },
+  "output/cinematicas/cin_intro/storyboard/p6_v9.png": {
+    "comentarios": [],
+    "fecha": "2026-09-23",
+    "origen": "generada por MCP (higgsfield)",
+    "prompt": "Storyboard panel, single frame. Extremely low camera on the asphalt of a very steep street, looking UPHILL. The red upright piano, wrapped in torn yellow \"CONFISCADO\" tape, comes rolling and bouncing straight down the hill toward the camera at full speed, huge in the fisheye frame, sparks flying from its casters, keys rattling loose, the tape flapping behind it. It stays on the ground: it is rolling down the slope, not falling from the sky. In the foreground at the bottom of the frame, Cristian has just turned around: his face in profile-three-quarter, eyes wide in terror, mouth open, earbuds popping out of his ears, briefcase slipping from his hand. A comic speech bubble near his face reads \"Oh oh\". Far up the hill behind the piano, tiny cops wave their arms in panic next to the police van.\n\nCHARACTER: Cristian \"Tocho\" exactly as in the attached office character sheet: messy shaggy dark-brown hair, tired heavy-lidded eyes with dark circles, black suit, white shirt, thin black tie, black briefcase, white wired earbuds.\nSTYLE: match the attached storyboard image exactly (same hand-drawn inked look, thick irregular outlines, flat two-tone cel shading, dry-brush texture, saturated palette, hard high-contrast light). Crooked, leaning shapes, no straight lines, strong fisheye distortion. Single 16:9 illustration, no borders, no captions, no panel numbers.",
+    "prompt_origen": "el historial de prompts (storyboard v9 · panel piano en la colina)",
+    "prompt_id": "cin_intro__storyboard_v9_panel_piano_en_la_colina",
+    "herramienta": "higgsfield",
+    "modelo": "nano_banana_pro",
+    "parametros": "16:9 · 2k · refs: sb_v6 + hoja oficinista",
+    "job": "068e0bf8-d088-4298-a2e2-1619d52cbb71",
+    "costo": "2 créditos (+2 de un intento fallido)",
+    "embebido": true
+  },
+  "output/cinematicas/cin_intro/storyboard/sb_v9.png": {
+    "comentarios": [],
+    "fecha": "2026-09-23",
+    "origen": "generada por MCP (armado local)",
+    "prompt": "Compuesto con armar_grilla.py: 7:30 (v6) · Espejo (p2_v9) · Desayuno (p2_v8) · Confiscado (p4_v9) · No escucha (v6) · Oh oh (p6_v9).",
+    "prompt_origen": "el historial de prompts (storyboard v9 · grilla)",
+    "prompt_id": "cin_intro__storyboard_v9_grilla",
+    "herramienta": "armado local",
+    "modelo": "armar_grilla.py",
+    "embebido": true
+  },
+  "output/personajes/npc_tocho/close-cara-cristian-pijama.jpg": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-24",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/cinematicas/cin_intro/Panel-1.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-25",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "88e84f3f-ca58-44e6-abaa-f09e261b1d76",
+    "url": "https://www.midjourney.com/jobs/88e84f3f-ca58-44e6-abaa-f09e261b1d76?index=3",
+    "renombrada_de": [
+      "Alkimer_el_respaldar_de_la_cama_es_blanco_--ar_11__88e84f3f-ca58-44e6-abaa-f09e261b1d76_3.png"
+    ]
+  },
+  "output/cinematicas/cin_intro/PANEL-2.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-25",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "4d014760-ede2-4728-b58f-2afc498170fc",
+    "url": "https://www.midjourney.com/jobs/4d014760-ede2-4728-b58f-2afc498170fc?index=3",
+    "renombrada_de": [
+      "Alkimer_Small_shabby_bathroom_early_morning._Hand__4d014760-ede2-4728-b58f-2afc498170fc_3.png"
+    ]
+  },
+  "output/cinematicas/cin_intro/PANEL-3.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-25",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "d1db0655-ad93-4fd6-a5ff-17502295cbbf",
+    "url": "https://www.midjourney.com/jobs/d1db0655-ad93-4fd6-a5ff-17502295cbbf?index=1",
+    "renombrada_de": [
+      "Alkimer_early_morning._Hand_painted_2D_game_cinema_d1db0655-ad93-4fd6-a5ff-17502295cbbf_1.png"
+    ]
+  },
+  "output/cinematicas/cin_intro/panel2-v2.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-25",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "68826b62-767a-41b6-817f-a4835ce474a8",
+    "url": "https://www.midjourney.com/jobs/68826b62-767a-41b6-817f-a4835ce474a8?index=1",
+    "renombrada_de": [
+      "Alkimer_early_morning._Hand_painted_2D_game_cinema_68826b62-767a-41b6-817f-a4835ce474a8_1.png"
+    ]
+  },
+  "output/cinematicas/cin_intro/panel-3-v2.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-25",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "81ecb456-589b-4dd1-a16f-d02fd85b1444",
+    "url": "https://www.midjourney.com/jobs/81ecb456-589b-4dd1-a16f-d02fd85b1444?index=2",
+    "renombrada_de": [
+      "Alkimer_Cramped_bedroom_early_morning._Hand_painte_81ecb456-589b-4dd1-a16f-d02fd85b1444_2.png"
+    ]
+  },
+  "output/cinematicas/cin_intro/panel-6-v2.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-25",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "adbd7f65-606f-48ab-8f79-601102eddd9a",
+    "url": "https://www.midjourney.com/jobs/adbd7f65-606f-48ab-8f79-601102eddd9a?index=3",
+    "renombrada_de": [
+      "Alkimer_httpss.mj.runhiTSu1OgWvY_Steep_city_street_adbd7f65-606f-48ab-8f79-601102eddd9a_3.png"
+    ]
+  },
+  "output/cinematicas/cin_intro/panel-2-v2.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-29",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "b4a745e9-42c9-406e-96f7-25544c8a8f2e",
+    "url": "https://www.midjourney.com/jobs/b4a745e9-42c9-406e-96f7-25544c8a8f2e?index=3",
+    "renombrada_de": [
+      "Alkimer_brushing_his_teeth_--ar_11_--edit_httpss.m_b4a745e9-42c9-406e-96f7-25544c8a8f2e_3.png"
+    ]
+  },
+  "output/cinematicas/cin_intro/panel-4-v2.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-29",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "1b9281dc-8b13-47f0-bb4b-94b592c0349a",
+    "url": "https://www.midjourney.com/jobs/1b9281dc-8b13-47f0-bb4b-94b592c0349a?index=1",
+    "renombrada_de": [
+      "Alkimer_Top_of_a_steep_narrow_city_street_at_dawn._1b9281dc-8b13-47f0-bb4b-94b592c0349a_1.png"
+    ]
+  },
+  "output/cinematicas/cin_intro/panel-5-v2.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-29",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "f693f26c-7750-478a-8f50-656c4964096a",
+    "url": "https://www.midjourney.com/jobs/f693f26c-7750-478a-8f50-656c4964096a?index=2",
+    "renombrada_de": [
+      "Alkimer_Steep_narrow_city_street_at_dawn_hand_pain_f693f26c-7750-478a-8f50-656c4964096a_2.png"
+    ]
+  },
+  "output/cinematicas/cin_intro/Gemini_Generated_Image_oe7lq6oe7lq6oe7l.jpg": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-30",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/cinematicas/cin_intro/Gemini_Generated_Image_thvi1vthvi1vthvi.jpg": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-30",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/personajes/npc_tocho/Gemini_Generated_Image_2nq5o12nq5o12nq5.jpg": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-30",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/personajes/npc_tocho/Gemini_Generated_Image_2nq5o12nq5o12nq5_2.jpg": {
+    "origen": "subida desde la web",
+    "fecha": "2026-09-30",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/cinematicas/cin_intro_cielo/panel-2.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-01",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "402e073d-56fe-4b42-8d43-b323b6b27e56",
+    "url": "https://www.midjourney.com/jobs/402e073d-56fe-4b42-8d43-b323b6b27e56?index=0",
+    "renombrada_de": [
+      "Alkimer_httpss.mj.runwM0WsCJcdN0_Heavens_main_stre_402e073d-56fe-4b42-8d43-b323b6b27e56_0.png"
+    ]
+  },
+  "output/cinematicas/cin_intro_cielo/panel-3.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-01",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "66b02fd1-5e8c-4b34-a88d-8325d357d606",
+    "url": "https://www.midjourney.com/jobs/66b02fd1-5e8c-4b34-a88d-8325d357d606?index=2",
+    "renombrada_de": [
+      "Alkimer_Poster_says_Today_Van_Gogh_written_in_chal_66b02fd1-5e8c-4b34-a88d-8325d357d606_2.png",
+      "panel-4.png"
+    ]
+  },
+  "output/cinematicas/cin_intro_cielo/panel-5.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-01",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "a5e574e1-084e-4637-804d-86b2e9f7abae",
+    "url": "https://www.midjourney.com/jobs/a5e574e1-084e-4637-804d-86b2e9f7abae?index=1",
+    "renombrada_de": [
+      "Alkimer_httpss.mj.runs4Gio1zhN7Y_A_small_plaza_on__a5e574e1-084e-4637-804d-86b2e9f7abae_1.png",
+      "panel-6.png"
+    ]
+  },
+  "output/cinematicas/cin_intro_cielo/panel-6.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-01",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "e4cdf530-de97-47c5-a6a9-5330ee4d6027",
+    "url": "https://www.midjourney.com/jobs/e4cdf530-de97-47c5-a6a9-5330ee4d6027?index=1",
+    "renombrada_de": [
+      "Alkimer_moody_lighting_dark_atmosphere_dim_light_r_e4cdf530-de97-47c5-a6a9-5330ee4d6027_1.png",
+      "panel-6.png",
+      "panel-7.png"
+    ]
+  },
+  "output/cinematicas/cin_intro_cielo/panel-4.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-01",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "d89a60ce-d356-4c7c-b1d6-50cb557c569c",
+    "url": "https://www.midjourney.com/jobs/d89a60ce-d356-4c7c-b1d6-50cb557c569c?index=1",
+    "renombrada_de": [
+      "Alkimer_The_far_end_of_the_main_street_of_heaven.__d89a60ce-d356-4c7c-b1d6-50cb557c569c_1.png"
+    ]
+  },
+  "output/cinematicas/cin_intro_cielo/panel-1.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-01",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "9a1a3389-ca88-4615-9d76-99af5be65cbe",
+    "url": "https://www.midjourney.com/jobs/9a1a3389-ca88-4615-9d76-99af5be65cbe?index=1",
+    "renombrada_de": [
+      "Alkimer_he_es_wearing_a_black_suite_--ar_11_--edit_9a1a3389-ca88-4615-9d76-99af5be65cbe_1.png"
+    ]
+  },
+  "output/cinematicas/cin_intro_cielo/panel-1.fin.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-01",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "03367d39-21da-412c-863a-a94340a44116",
+    "url": "https://www.midjourney.com/jobs/03367d39-21da-412c-863a-a94340a44116?index=1",
+    "renombrada_de": [
+      "Alkimer_se_ve_un_poblado_tipo_antigua_roma_a_lo_le_03367d39-21da-412c-863a-a94340a44116_1.png"
+    ]
+  },
+  "output/cinematicas/cin_intro_cielo/panel-3-fin.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-01",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "7bbda324-5361-4f32-b6a4-0e9a6008630b",
+    "url": "https://www.midjourney.com/jobs/7bbda324-5361-4f32-b6a4-0e9a6008630b?index=2",
+    "renombrada_de": [
+      "Alkimer_blues_skyes_with_heaven_clouds_--ar_11_--e_7bbda324-5361-4f32-b6a4-0e9a6008630b_2.png"
+    ]
   }
 }

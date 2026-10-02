@@ -58,6 +58,12 @@ proyecto"**, y los verbos viven en una subsección adentro. `§10` obligaba a bu
   | archivado | descartado`.
 - **Los prompts de Midjourney se versionan, no se sobrescriben** — `## Prompt vigente — vN` arriba y
   `## Versiones anteriores` abajo, **con el motivo de cada caída**. Lo chequea la validación 11.
+- **Todo prompt de imagen o video se registra en el historial del visor** con
+  `scripts/prompts_registro.py` (→ `gdd/prompts.json`), con fecha, herramienta y modelo:
+  - **generado por MCP** (Higgsfield, etc.): `imagen <id> <ruta> --herramienta … --modelo … --job …`
+    en cuanto la imagen está en disco — sube la imagen y su prompt juntos.
+  - **para generar a mano** (Midjourney web): `nuevo <id> --herramienta midjourney …` queda
+    ◐ pendiente; el autor sube la imagen desde el visor y elige de qué prompt salió.
 - **Al descartar algo, escribí el motivo en su campo `nota`.** Es lo que evita que se vuelva a proponer,
   y es de donde sale la línea "ya descartado" de los encargos.
 - **Cuando el autor pide un walkthrough**, es la narración paso a paso de cada acción del protagonista
