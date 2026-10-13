@@ -187,6 +187,9 @@ of them, tell me why. Whatever wins in the comments is where the next video star
 
 - [ ] Confirmar el bloque 5 (IA y música propia) o reescribirlo
 - [ ] Elegir 3 versiones de Tocho bien distintas
-- [ ] Elegir los fragmentos de la intro (40–60 s)
+- [ ] Elegir los fragmentos de la intro (40–60 s) y **reemplazar su audio**: la intro usa una canción
+      con copyright. Opciones: un tema o riff propio (lo ideal), música de la YouTube Audio Library, o la
+      intro muda con la voz en off encima.
+- [ ] Subir el video como privado y esperar el chequeo de copyright de YouTube Studio antes de publicar
 - [ ] Riff de intro y riff de cierre grabados
 - [ ] Revisar cada toma por reflejos o fotos familiares que muestren caras
