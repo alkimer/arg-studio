@@ -2,6 +2,9 @@
 
 Aventura gráfica point & click estilo LucasArts. Unity + Adventure Creator.
 
+> El devlog de YouTube (canal Alkimer) vive en `docs/devlog/` y tiene sus propias directivas en
+> `docs/devlog/CLAUDE.md`. Las reglas de este archivo son para el juego.
+
 ## Al invocar a cualquier experto: declarar el alcance primero
 
 **Toda llamada a un subagente, a un crítico o a `scripts/askai.sh` empieza con este bloque.** Sin él, el
