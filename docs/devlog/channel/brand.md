@@ -15,6 +15,11 @@
 - Premisa para textos públicos: un mundo donde el rock fue borrado de la memoria; un viejo líder
   de banda tiene que reunir a su banda y tocar la única canción que puede traer ese recuerdo de vuelta.
 
+## Objetivo del canal
+
+Construir comunidad alrededor del juego camino a una **demo jugable** (los primeros escenarios), y
+llegar con audiencia propia a un eventual **crowdfunding** o a la decisión de cómo seguir.
+
 ## Idioma
 
 - Todo el canal en **inglés** (títulos, bios, descripciones).

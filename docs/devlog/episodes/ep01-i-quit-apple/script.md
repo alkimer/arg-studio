@@ -1,29 +1,179 @@
 # EP01 — I quit Apple to make a video game
 
-- **Estado:** 🟡 esqueleto (falta guion completo)
-- **Duración objetivo:** 8–10 min
+- **Estado:** 🟡 borrador v1
+- **Duración objetivo:** 8–9 min
 - **Tipo:** piloto (más historia que avance técnico)
+- **Material del juego disponible:** video de intro (3 min, Google Flow + Midjourney), escenarios
+  viejos que ya no gustan, intentos de Tocho todavía inconsistentes.
+- **Equipo:** iPhone, webcam de MacBook Pro, micrófono condensador, micrófono cardioide.
 
-## Datos que faltan para escribir el guion
+### Cómo grabar con ese equipo
 
-- [ ] Qué hay hecho del juego hoy y se puede mostrar (prototipos, bocetos, personajes, música)
-- [ ] Herramientas a mostrar (el repo dice Unity + Adventure Creator; confirmar el resto: arte, música)
-- [ ] Equipo de grabación (celular, webcam, micrófono)
+- **Imagen a cámara:** siempre el **iPhone** (cámara trasera, 4K 30 fps, apoyado a la altura de los ojos).
+  La webcam de la Mac solo para tomas casuales tipo "frente a la pantalla".
+- **Voz a cámara:** el **cardioide** al Mac, fuera de cuadro, a un palmo de la boca. Rechaza mejor el
+  ruido de la casa que el condensador. Aplaudir una vez al empezar cada toma para sincronizar audio y video.
+- **Narración en off** (bloques 3, 4 y 7 sobre B-roll): el **condensador**, sentado, en el ambiente
+  más callado (de noche, con ropa o almohadones alrededor). Es la voz más limpia, y la que mejor dobla.
+- **Guitarra:** el condensador frente al amplificador o a la viola acústica, pista aparte de la voz.
+- **Clips de vida:** el iPhone tal cual, sin preparar nada.
 
-## Estructura (sobre el formato base)
+> Cómo leer: **ES** es lo que decís al grabar (no hace falta decirlo textual, es la idea con tu voz).
+> **EN** es la base del doblaje: revisarla después de grabar, contra lo que dijiste de verdad.
+> **Pantalla** es lo que se ve.
 
-| # | Bloque | Contenido | En pantalla |
-|---|---|---|---|
-| 1 | Cold open | "I quit Apple. And I have no idea if this was a good idea." | Cara a cámara, plano corto |
-| 2 | Intro riff | Riff + logo Alkimer | Guitarra / logo |
-| 3 | Por qué me fui | Trabajo bien pago, sentirse vacío, el tiempo que pasa sin crecer | Clips de vida, escritorio, B-roll |
-| 4 | Qué es La Babosa | Un mundo que olvidó el rock; la banda que vuelve; la canción | Bocetos, documentos, moodboard |
-| 5 | La confesión | Ansiedad, impostor, saltar de idea en idea, siempre abandono solo | Cara a cámara |
-| 6 | Por qué en público | Necesito feedback y gente que sepa más que yo | Capturas del repo/proyecto |
-| 7 | Pregunta a la comunidad | _(definir: una decisión concreta A/B)_ | Opciones A/B en pantalla |
-| 8 | Reset | Por qué lo hago: los chicos, ordenar la vida | Clip corto de vida |
-| 9 | Cierre riff | Riff resuelto | Guitarra |
+---
 
-## Guion
+## 1. Cold open (0:00–0:20)
 
-_(pendiente)_
+**Pantalla:** plano corto a cámara, sin música. Atrás, la viola colgada.
+
+**ES:** Renuncié a Apple. Un laburo que mucha gente mataría por tener. Y no tengo ni idea de si fue una buena decisión.
+*(pausa)* Lo que sí sé es que si lo hago solo, lo abandono. Siempre.
+
+**EN:** I quit Apple. A job a lot of people would kill for. And I have no idea if it was a good decision.
+*(pause)* What I do know is that if I do this alone, I'll quit. I always do.
+
+---
+
+## 2. Intro con riff (0:20–0:25)
+
+**Pantalla:** la viola, riff de 4 compases, corte seco al logo de Alkimer.
+
+---
+
+## 3. Por qué me fui (0:25–1:45)
+
+**Pantalla:** B-roll de escritorio, la notebook cerrada, mate o café, calle. Una interrupción de vida
+a mitad del bloque (la gata cruzando el teclado, 3 s, sin comentario).
+
+**ES:** Durante años escribí código para otros. Estaba bien pago, estaba cómodo… y estaba vacío. El
+tiempo pasaba y yo no crecía. Un día me di cuenta de que si seguía así, iba a llegar a viejo sin haber
+hecho nada que fuera mío. Así que paré. Esto es una pausa de unos meses para ordenar mi vida… y para
+hacer un juego.
+
+**EN:** For years I wrote code for other people. Good pay, comfortable… and empty. Time kept passing and I
+wasn't growing. One day I realized that if I kept going like that, I'd get old without ever making
+anything that was mine. So I stopped. This is a pause of a few months to put my life in order… and to
+make a game.
+
+---
+
+## 4. Qué es La Babosa (1:45–4:00)
+
+**Pantalla:** fragmentos de la intro del juego (40–60 s en total, no entera), intercalados con vos a cámara.
+
+**ES:** El juego se llama La Babosa. Es un point & click, como los de LucasArts con los que crecí. Pasa
+en un mundo donde un día, el Evento, todos se olvidaron de la música. De la música real, la que hace
+gente de carne y hueso. Lo que quedó es música generada, adictiva, perfecta… de plástico.
+El protagonista es Tocho. Un oficinista de 44 años, triste, que no sabe por qué está triste. Lo que no
+sabe es que hace veinte años era el líder de una banda… y que nunca se animó a tocar en vivo.
+*(pausa, sonrisa)* Un oficinista que se olvidó de que tenía que ser rockero. No sé de dónde saqué la idea.
+
+**EN:** The game is called La Babosa. It's a point & click, like the LucasArts games I grew up with. It's
+set in a world where one day, the Event, everyone forgot about music. Real music, the kind made by
+actual people. What's left is generated music: addictive, perfect… plastic.
+The main character is Tocho. A 44-year-old office worker, sad, and he doesn't know why. What he doesn't
+know is that twenty years ago he led a band… and he never dared to play live.
+*(pause, smile)* An office guy who forgot he was supposed to be a rocker. No idea where I got that from.
+
+**Pantalla (cierre del bloque):** un fragmento fuerte de la intro, con su música, 10–15 s sin voz encima.
+
+---
+
+## 5. El elefante en la sala: IA (4:00–5:00) — bloque recomendado
+
+**Pantalla:** vos a cámara; capturas de Midjourney / Flow; un frame de la intro donde se note lo irregular.
+
+**ES:** Lo voy a decir antes de que me lo digan en los comentarios: estoy haciendo un juego sobre música
+real contra música generada… y la intro la hice con herramientas de IA. Lo sé. Es una contradicción y no
+la voy a esconder. Soy un ingeniero solo, sin artista y sin presupuesto, y es lo que me permitió mostrar
+la idea. Lo que nunca va a ser generado es la música: esa la toco yo. Y quiero saber qué piensan, de
+verdad.
+
+**EN:** I'll say it before you say it in the comments: I'm making a game about real music versus generated
+music… and I made the intro with AI tools. I know. It's a contradiction, and I'm not going to hide it.
+I'm a solo engineer with no artist and no budget, and that's what let me show the idea. What will never
+be generated is the music: I play that myself. And I really want to know what you think.
+
+> ⚠️ Antes de grabar: confirmar que la afirmación sobre la música es verdad y que la vas a sostener.
+> Si no, reescribir este bloque. Prometer en el primer video y no cumplir es peor que no decirlo.
+
+---
+
+## 6. La confesión (5:00–6:00)
+
+**Pantalla:** a cámara, plano corto. Interrupción de vida al final (tiro al aro de espaldas, 4 s).
+
+**ES:** Ahora lo honesto. Soy ansioso. El síndrome del impostor es el integrante más viejo de mi banda.
+Salto de idea en idea y no termino ninguna, y hay días que me odio por eso. Tengo unos cuantos kilos y
+unas cuantas cervezas de más. Este juego es mi reset. Y mis dos hijos son el motivo.
+
+**EN:** Now the honest part. I'm anxious. Impostor syndrome is the oldest member of my band. I jump from
+idea to idea and never finish any, and some days I hate myself for it. I'm carrying a few too many
+kilos and a few too many beers. This game is my reset. And my two kids are the reason.
+
+---
+
+## 7. Dónde estoy hoy (6:00–7:00)
+
+**Pantalla:** escenarios viejos lado a lado con frames de la intro ("antes / ahora").
+
+**ES:** ¿Dónde estoy? Tengo esta intro, que es irregular porque estoy aprendiendo mientras la hago. Tengo
+un par de escenarios que hice antes… y que ya no me gustan, porque después de la intro aprendí un poco
+más. El plan es concentrarme en los primeros escenarios y llegar a una demo jugable. Si la demo funciona,
+veremos cómo seguir, quizás con un crowdfunding. Pero primero, la demo.
+
+**EN:** So where am I? I have this intro, which is uneven because I'm learning while I make it. I have a
+couple of scenes I made earlier… and I don't like them anymore, because the intro taught me a few
+things. The plan is to focus on the first scenes and get to a playable demo. If the demo works, we'll
+see how to keep going, maybe with crowdfunding. But first, the demo.
+
+---
+
+## 8. La pregunta a la comunidad (7:00–8:00)
+
+**Pantalla:** 2 o 3 versiones de Tocho lado a lado con etiquetas grandes **A / B / C**.
+
+**ES:** Y acá entran ustedes. Mi primer problema real es Tocho: todavía no lo encontré. Cada vez que lo
+genero, sale distinto. Estas son tres versiones. ¿Cuál es Tocho? A, B o C. Y si ninguna, díganme por qué.
+Lo que gane en los comentarios es el punto de partida del próximo video.
+
+**EN:** And this is where you come in. My first real problem is Tocho: I haven't found him yet. Every time
+I make him, he comes out different. Here are three versions. Which one is Tocho? A, B or C. And if none
+of them, tell me why. Whatever wins in the comments is where the next video starts.
+
+> Necesario para grabar: elegir las 3 versiones de Tocho más distintas entre sí, no las 3 mejores.
+> Opciones claramente distintas generan más comentarios.
+
+---
+
+## 9. Reset (8:00–8:30)
+
+**Pantalla:** clip de vida tranquilo (cocina de espaldas, o la gata durmiendo) y vuelta a cámara.
+
+**ES:** Esto es el día uno. No sé si lo voy a terminar. Pero esta vez no estoy solo.
+
+**EN:** This is day one. I don't know if I'll finish it. But this time I'm not alone.
+
+---
+
+## 10. Cierre con riff (8:30–8:40)
+
+**Pantalla:** el riff de la intro, ahora resuelto. Logo. Texto: "Which one is Tocho? A / B / C 👇".
+
+---
+
+## Título y miniatura (propuestas)
+
+- **Título:** "I Quit Apple to Make a Video Game" · alternativa: "I Quit My Dream Job to Make a Rock'n'Roll Game"
+- **Miniatura:** tu cara de "¿qué hice?" (cara tapada o de costado si querés mantener el anonimato visual)
+  + un frame de la intro + texto corto: "I QUIT APPLE".
+
+## Pendientes antes de grabar
+
+- [ ] Confirmar el bloque 5 (IA y música propia) o reescribirlo
+- [ ] Elegir 3 versiones de Tocho bien distintas
+- [ ] Elegir los fragmentos de la intro (40–60 s)
+- [ ] Riff de intro y riff de cierre grabados
+- [ ] Decidir si mostrás la cara (anonimato visual)

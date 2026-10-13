@@ -13,6 +13,10 @@ Ideas sueltas para episodios, Shorts y posts. Cuando una se convierte en episodi
 - Pintar un fondo de Bahía Blanca: de la foto real al escenario del juego.
 - Componer la música del juego (la viola como herramienta de desarrollo).
 - El episodio del abandono: cuando se cae el ritmo, contarlo igual.
+- **Encontrar a Tocho**: del resultado de la votación del EP01 a un personaje consistente.
+- **Antes / ahora**: por qué los escenarios viejos dejaron de gustarme y cómo los rehago.
+- **Hacer una intro con IA sin saber**: Flow + Midjourney, qué salió mal y qué aprendí.
+- **Rumbo a la demo**: qué escenarios entran en la demo jugable y por qué.
 
 ## Shorts / Reels
 
