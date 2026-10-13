@@ -7,15 +7,19 @@
   viejos que ya no gustan, intentos de Tocho todavía inconsistentes.
 - **Equipo:** iPhone, webcam de MacBook Pro, micrófono condensador, micrófono cardioide.
 
+- **Formato sin cara:** Alkimer nunca aparece. Todo es voz en off sobre manos, casa, guitarra, gata,
+  pantalla y la intro del juego.
+
 ### Cómo grabar con ese equipo
 
-- **Imagen a cámara:** siempre el **iPhone** (cámara trasera, 4K 30 fps, apoyado a la altura de los ojos).
-  La webcam de la Mac solo para tomas casuales tipo "frente a la pantalla".
-- **Voz a cámara:** el **cardioide** al Mac, fuera de cuadro, a un palmo de la boca. Rechaza mejor el
-  ruido de la casa que el condensador. Aplaudir una vez al empezar cada toma para sincronizar audio y video.
-- **Narración en off** (bloques 3, 4 y 7 sobre B-roll): el **condensador**, sentado, en el ambiente
-  más callado (de noche, con ropa o almohadones alrededor). Es la voz más limpia, y la que mejor dobla.
+- **Voz (todo el episodio):** narración en off con el **condensador**, sentado, en el ambiente más callado
+  (de noche, con ropa o almohadones alrededor). Leer por bloques; si una frase sale mal, repetirla entera.
+  Es la voz más limpia y la que mejor se dobla.
+- **Imagen:** **iPhone** (cámara trasera, 4K 30 fps). Planos de manos, objetos y espacios, nunca la cara.
+  Encuadrar de los hombros para abajo, o desde atrás. Revisar reflejos: monitor, ventanas, espejos, la viola.
 - **Guitarra:** el condensador frente al amplificador o a la viola acústica, pista aparte de la voz.
+  Si querés sonido de ambiente en las tomas de manos, el **cardioide** cerca del instrumento.
+- **Webcam de la Mac:** solo como cámara cenital improvisada (manos sobre el teclado o la libreta).
 - **Clips de vida:** el iPhone tal cual, sin preparar nada.
 
 > Cómo leer: **ES** es lo que decís al grabar (no hace falta decirlo textual, es la idea con tu voz).
@@ -26,7 +30,8 @@
 
 ## 1. Cold open (0:00–0:20)
 
-**Pantalla:** plano corto a cámara, sin música. Atrás, la viola colgada.
+**Pantalla:** negro total durante la primera frase. Después, plano fijo de la viola colgada en la pared,
+sin música. Solo voz.
 
 **ES:** Renuncié a Apple. Un laburo que mucha gente mataría por tener. Y no tengo ni idea de si fue una buena decisión.
 *(pausa)* Lo que sí sé es que si lo hago solo, lo abandono. Siempre.
@@ -38,14 +43,16 @@
 
 ## 2. Intro con riff (0:20–0:25)
 
-**Pantalla:** la viola, riff de 4 compases, corte seco al logo de Alkimer.
+**Pantalla:** manos agarrando la viola de la pared, primer plano de dedos en el mástil, riff de 4 compases,
+corte seco al logo de Alkimer.
 
 ---
 
 ## 3. Por qué me fui (0:25–1:45)
 
-**Pantalla:** B-roll de escritorio, la notebook cerrada, mate o café, calle. Una interrupción de vida
-a mitad del bloque (la gata cruzando el teclado, 3 s, sin comentario).
+**Pantalla:** la oficina (plano general con guitarra y teclados), la notebook cerrada, mate o café. Cuando
+dice "el tiempo pasaba": un clip de ruta o de viaje (campo, sierra o mar) pasando rápido. Una interrupción
+de vida a mitad del bloque (la gata cruzando el teclado, 3 s, sin comentario).
 
 **ES:** Durante años escribí código para otros. Estaba bien pago, estaba cómodo… y estaba vacío. El
 tiempo pasaba y yo no crecía. Un día me di cuenta de que si seguía así, iba a llegar a viejo sin haber
@@ -61,7 +68,8 @@ make a game.
 
 ## 4. Qué es La Babosa (1:45–4:00)
 
-**Pantalla:** fragmentos de la intro del juego (40–60 s en total, no entera), intercalados con vos a cámara.
+**Pantalla:** fragmentos de la intro del juego (40–60 s en total, no entera), intercalados con planos de
+la casa: un disco viejo, una púa, la viola, un cuaderno con bocetos.
 
 **ES:** El juego se llama La Babosa. Es un point & click, como los de LucasArts con los que crecí. Pasa
 en un mundo donde un día, el Evento, todos se olvidaron de la música. De la música real, la que hace
@@ -77,13 +85,17 @@ The main character is Tocho. A 44-year-old office worker, sad, and he doesn't kn
 know is that twenty years ago he led a band… and he never dared to play live.
 *(pause, smile)* An office guy who forgot he was supposed to be a rocker. No idea where I got that from.
 
+**Pantalla:** cuando habla de "la música real, la que hace gente de carne y hueso": 2–3 s de un recital
+al que fuiste, **sin su audio** (Content ID), con la voz encima.
+
 **Pantalla (cierre del bloque):** un fragmento fuerte de la intro, con su música, 10–15 s sin voz encima.
 
 ---
 
 ## 5. El elefante en la sala: IA (4:00–5:00) — bloque recomendado
 
-**Pantalla:** vos a cámara; capturas de Midjourney / Flow; un frame de la intro donde se note lo irregular.
+**Pantalla:** grabación de pantalla de Midjourney / Flow generando; un frame de la intro donde se note lo
+irregular; cierra con manos tocando un acorde (la música que no se genera).
 
 **ES:** Lo voy a decir antes de que me lo digan en los comentarios: estoy haciendo un juego sobre música
 real contra música generada… y la intro la hice con herramientas de IA. Lo sé. Es una contradicción y no
@@ -103,7 +115,8 @@ be generated is the music: I play that myself. And I really want to know what yo
 
 ## 6. La confesión (5:00–6:00)
 
-**Pantalla:** a cámara, plano corto. Interrupción de vida al final (tiro al aro de espaldas, 4 s).
+**Pantalla:** planos quietos y sin gente: la casa de noche, una taza, la ventana, la notebook apagada.
+Ritmo lento. Interrupción de vida al final (tiro al aro, de lejos y de espaldas, 4 s).
 
 **ES:** Ahora lo honesto. Soy ansioso. El síndrome del impostor es el integrante más viejo de mi banda.
 Salto de idea en idea y no termino ninguna, y hay días que me odio por eso. Tengo unos cuantos kilos y
@@ -150,7 +163,7 @@ of them, tell me why. Whatever wins in the comments is where the next video star
 
 ## 9. Reset (8:00–8:30)
 
-**Pantalla:** clip de vida tranquilo (cocina de espaldas, o la gata durmiendo) y vuelta a cámara.
+**Pantalla:** clip de vida tranquilo (la gata durmiendo, o la cocina de pasada) y la viola de vuelta en la pared.
 
 **ES:** Esto es el día uno. No sé si lo voy a terminar. Pero esta vez no estoy solo.
 
@@ -167,8 +180,8 @@ of them, tell me why. Whatever wins in the comments is where the next video star
 ## Título y miniatura (propuestas)
 
 - **Título:** "I Quit Apple to Make a Video Game" · alternativa: "I Quit My Dream Job to Make a Rock'n'Roll Game"
-- **Miniatura:** tu cara de "¿qué hice?" (cara tapada o de costado si querés mantener el anonimato visual)
-  + un frame de la intro + texto corto: "I QUIT APPLE".
+- **Miniatura (sin cara):** opción A: manos sosteniendo la viola + un frame de la intro + "I QUIT APPLE".
+  Opción B: un Tocho de la votación mirando a cámara + "I QUIT APPLE".
 
 ## Pendientes antes de grabar
 
@@ -176,4 +189,4 @@ of them, tell me why. Whatever wins in the comments is where the next video star
 - [ ] Elegir 3 versiones de Tocho bien distintas
 - [ ] Elegir los fragmentos de la intro (40–60 s)
 - [ ] Riff de intro y riff de cierre grabados
-- [ ] Decidir si mostrás la cara (anonimato visual)
+- [ ] Revisar cada toma por reflejos o fotos familiares que muestren caras

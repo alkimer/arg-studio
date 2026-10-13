@@ -17,6 +17,9 @@ algo no funciona.
   ni "ARG" en textos públicos (en inglés suena a "juego de piedras" y ARG es *alternate reality game*).
 - **Anonimato:** el autor es **Alkimer**. Nunca su nombre real, su empresa actual, su ciudad ni datos
   de sus hijos en guiones, posts, descripciones o en pantalla.
+- **Formato sin cara:** Alkimer **no aparece en cámara**. Nunca escribas tomas "a cámara": todo es voz
+  en off sobre manos, guitarra, objetos, la casa, la gata, pantalla y el juego. Los hijos, solo muy de
+  pasada y sin cara. Miniaturas sin cara.
 - Detalles de marca en `channel/brand.md`; textos publicados en `channel/bios.md`.
 
 ## Idiomas
@@ -47,7 +50,8 @@ decilo y explicá por qué.
   (cámara, captura, clip de vida, texto superpuesto) y duración estimada.
 - Una sola pregunta a la comunidad por episodio, con opciones A/B claras.
 - Al lado, `shotlist.md` con todo lo que hay que grabar como checklist.
-- Tomas realistas para una persona sola con celular: nada que requiera equipo o un camarógrafo.
+- Tomas realistas para una persona sola: nada que requiera un camarógrafo. Equipo disponible: iPhone,
+  webcam de MacBook Pro, micrófono condensador (voz en off y guitarra) y micrófono cardioide.
 
 ## Familia y temas sensibles
 
