@@ -1,11 +1,11 @@
 # EP01 — Shot list
 
-- **Estado:** 🟡 borrador v2 (formato sin cara) · ver `script.md` para el texto de cada bloque
+- **Estado:** 🟡 borrador v3 (suma ARG-STUDIO y el juego sin spoilers) · ver `script.md` para el texto de cada bloque
 - **Regla:** nunca la cara de Alkimer. Revisar reflejos en monitor, ventanas, espejos y la viola.
 
 ## Voz en off (condensador, ambiente callado)
 
-- [ ] Todos los bloques, leídos por separado (1 a 9)
+- [ ] Todos los bloques, leídos por separado (1 a 10)
 
 ## Guitarra (condensador, pista aparte)
 
@@ -44,4 +44,22 @@
 - [ ] Fragmentos de la intro del juego (40–60 s en total)
 - [ ] Escenarios viejos para el "antes / ahora"
 - [ ] Midjourney / Flow generando (bloque 5)
+- [ ] Un frame quieto de Tocho para el "día muy, muy malo" y un frame oscuro de la intro para
+      "alguien tiene la culpa" (bloque 4). Nada que muestre la morgue, el cielo, el BAR 27 ni quién
+      es el villano
+
+## ARG-STUDIO (captura de la Mac, bloque 6)
+
+- [ ] Visor web (`./web.sh`): navegar tarjetas de escenarios y personajes, 10–15 s
+- [ ] Terminal: `python3 scripts/validar.py` terminando con los checks en verde
+- [ ] El grafo de puzzles de algún capítulo
+- [ ] Editor de Unity con Adventure Creator, **solo si ya hay algo real abierto**
+- [ ] Escritorio vacío con una sola silla (iPhone, bloque 5)
+
+> ⚠️ **Antes de exportar estas tomas, borronear** (o grabar con zoom donde no se lean):
+> - **Nombres de lugares reales.** Las locaciones del juego son lugares reales de la zona donde vivís
+>   (teatro, universidad, hospital, cementerio, pueblos). Juntas, ubican tu ciudad. Rompe el anonimato.
+> - **Spoilers.** Nombres o imágenes de la morgue, el BAR 27, el cielo, el cementerio y el villano.
+> - **Tu nombre real o tu mail** en la terminal (prompt del shell, `git log`), en la barra del
+>   navegador o en la ruta del repo.
 - [ ] 3 versiones de Tocho, bien distintas, con etiquetas A / B / C

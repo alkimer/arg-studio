@@ -73,3 +73,11 @@ decilo y explicá por qué.
 - Cada pregunta a la comunidad y su resultado → `community/decisions.md`.
 - Posts → `social/posts.md` (borradores arriba; al publicarse, pasan a "Publicados" con la fecha).
 - Respetar los límites de caracteres: TikTok 80 · Instagram 150 · X 160 · Bluesky 256 · About de YouTube 1000.
+
+## Spoilers
+
+- Se cuenta el mundo y la premisa; se esconden los giros. La tabla de qué se cuenta, qué se
+  insinúa y qué no está en `episodes/ep01-i-quit-apple/script.md` y vale para todo el canal.
+- Si un giro tiene que aparecer, se decide antes con el autor y el título avisa "spoiler".
+- Las capturas del GDD o del visor de ARG-STUDIO se revisan por spoilers y por **nombres de lugares
+  reales** (las locaciones del juego ubican la ciudad del autor): se borronean antes de publicar.
