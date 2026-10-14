@@ -5,8 +5,9 @@
 > **buscar primero en este catálogo** y forzar el encaje si es razonable.
 >
 > Solo se inventa una locación cuando ninguna de estas sirve — y entonces **hay que decirlo
-> explícitamente**, no colarla en silencio. Peronia es el país ficticio del juego; su geografía
-> es esta, real, con los nombres que haga falta cambiar o no.
+> explícitamente**, no colarla en silencio. El juego transcurre en **Argentina**, en esta geografía real, con los
+> nombres que haga falta cambiar o no. *(Ya no existe "Peronia" como país ficticio: decisión del
+> autor, 2026-10-07.)*
 
 **Por qué:** son los lugares del autor. Un juego que retrata sitios que existen y que alguien
 conoce de memoria tiene una textura que no se consigue inventando, y es lo que va a distinguir
@@ -94,7 +95,7 @@ Simuladores reparte a los cinco entre los dos sitios: unos en el escenario, otro
 - [ ] **Qué locación es cada uno de los 3 rescates.** Hay tres candidatas urbanas (Teatro
       Municipal, UNS, y una tercera a definir) para tres miembros.
 - [ ] **Nombres en el juego.** ¿Se conservan los nombres reales (Hospital Penna, IMPACTO FM) o
-      se deforman para Peronia? Afecta a carteles, prensa y arte.
+      se deforman? Afecta a carteles, prensa y arte.
 - [ ] **Locaciones que faltan por cubrir:** la oficina de Tocho, su casa de adulto, el cielo de
       las muertes prematuras (que es ficticio y no sale de este catálogo).
 

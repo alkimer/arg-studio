@@ -62,7 +62,9 @@ cinemática en `output/cinematicas/cin_intro_cielo.md`.)*
 
 **Kurt** le quita la capucha y le cuenta la verdad sin adornarla. Hubo un día —**el Evento**— en que
 se encendieron las antenas y el mundo olvidó la música real, toda, de cualquier género. Hoy solo
-suena lo que genera un modelo de IA y la cara de eso es Kelin Duma. Y ellos, los cinco muertos del
+suena lo que genera un modelo de IA —música de plástico, sin alma—, que monopolizó las radios, las
+redes y las plataformas, y la cara de eso es Kelin Duma. *(Lo que se salva es la música:
+#SAVETHEMUSIC · #SAVETHEROCKANDROLL.)* Y ellos, los cinco muertos del
 bar, llevan diez años sin cobrar una regalía: se están apagando —Brian Jones ya se transparenta— y
 el bar cierra.
 

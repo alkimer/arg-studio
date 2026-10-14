@@ -27,7 +27,7 @@
 
 ## 3. Diseño de voz y diálogo
 
-- **Registro y vocabulario** 🟡 — Como **Kelin**: entrevista promocional en loop. Frases cortas, ensayadas, tercera persona sobre sí mismo, plural corporativo. Cero contenido. Como **Axel**: se le cae todo eso y aparece un tipo de Peronia con acento propio, resentido y sorprendentemente pequeño.
+- **Registro y vocabulario** 🟡 — Como **Kelin**: entrevista promocional en loop. Frases cortas, ensayadas, tercera persona sobre sí mismo, plural corporativo. Cero contenido. Como **Axel**: se le cae todo eso y aparece un tipo de pueblo con acento propio, resentido y sorprendentemente pequeño.
 - **Ritmo de habla** 🟡 — Kelin: cadencia de promo, con pausas para un aplauso que no está. Axel: rápido, atropellado, a la defensiva.
 - **Subtexto y tono** 🟡 — Simpatía comercial sobre veinte años de rencor. **Nunca amenaza: felicita.**
 - **Actitud hacia el protagonista** 🟡 — No sabe qué hacer con él. Primero no lo toma en serio, después le ofrece dinero, y cuando eso falla se lo toma **personalmente** — lo único sincero que le sale en todo el juego.
@@ -77,7 +77,7 @@
 |--------|--------|------------------------|-----------------------|
 | **Kelin en pantallas** 📗 | Todo el juego | Videoclips, carteles, TV. Opulencia pop | Voz de promo |
 | **Kelin en persona** 📗 *(R6)* | Clímax, primera fase | Disfraz completo: vestuario, maquillaje, peluca | Amenaza cortés, compra |
-| **Axel** 📗 *(R6)* | Al quitarse los atuendos | **Mismo cuerpo sin el disfraz.** Se le ve la edad y el barrio | Se le cae el personaje; habla como el de Peronia |
+| **Axel** 📗 *(R6)* | Al quitarse los atuendos | **Mismo cuerpo sin el disfraz.** Se le ve la edad y el barrio | Se le cae el personaje; habla como el del pueblo |
 
 - **Sprites necesarios** — El mismo esqueleto con dos vestuarios: **más barato de lo que parece**, porque el cuerpo es el mismo. Walk cycle solo en el clímax; antes basta material de pantalla.
 - **Hoja de expresiones** — Sí, para el estado Axel: es donde el personaje se rompe.

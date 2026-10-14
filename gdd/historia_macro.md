@@ -3,7 +3,8 @@
 > Estado: **parcial.** Las secciones 9 (Guía de arte) y 10 (Sistema de interacción) están
 > completas y con decisiones aprobadas hasta R22 — son el contrato vigente para arte y para
 > Adventure Creator. Las secciones 1 a 8 (pitch, tono, universo, protagonista, antagonista,
-> reparto, arco, temas) siguen en placeholder: ese contenido vive hoy en
+> reparto, arco, temas) siguen en placeholder —salvo el **tema central** de la sección 8, aprobado el
+> 2026-10-06—: ese contenido vive hoy en
 > `gdd/ideas/idea_v06.md` (vigente) y todavía no fue promovido a canon formal aquí. Este fichero
 > lo rellena el `agente-orquestador` en diálogo con el usuario (Nivel 0). Es la única fuente de
 > verdad del canon: si algo no está aquí escrito, no es canon.
@@ -50,8 +51,18 @@
 - **Resolución:**
 
 ## 8. Temas y motivos
-- Tema central:
-- Motivos recurrentes (visuales, sonoros, verbales):
+- **Tema central** 🟢 *(decisión del autor, 2026-10-06)*: **salvar la música.** El juego está
+  centrado en el rock, pero lo que se perdió y lo que hay que salvar es **la música real**, de
+  cualquier género. La música generada por IA —**de plástico, sin alma**— monopolizó las radios, las
+  redes y las plataformas y, junto con **la antena que emite las ondas** (la Amnesia Soundwave), hizo
+  que la música real deje de existir. El rock es el corazón de Tocho y la lente del juego, no el
+  límite de lo perdido.
+  - **Regla de escritura:** cuando se habla de lo perdido o de lo que hay que salvar, se dice **la
+    música** (o **la música real**), no "el rock".
+- **Motivos recurrentes:**
+  - **#SAVETHEMUSIC** y **#SAVETHEROCKANDROLL**, los dos parte de la narrativa: el primero es lo que
+    está en juego; el segundo, la bandera de Tocho y de La Babosa.
+  - 🟡 El resto (visuales, sonoros, verbales) sigue en `gdd/ideas/idea_v06.md`.
 
 ## 9. Guía de arte (biblia visual)
 

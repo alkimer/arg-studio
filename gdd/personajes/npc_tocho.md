@@ -57,14 +57,14 @@
 ## 4. Trasfondo
 
 - **Nombre completo** 📗 *(R11)* — **Cristian Gutiérrez**, alias **Tocho**. 44 años.
-  - 🟡 *Nota de tono:* es un nombre deliberadamente común, el más intercambiable de Peronia — y
+  - 🟡 *Nota de tono:* es un nombre deliberadamente común, el más intercambiable del país — y
     **"Tocho" es lo único propio que tuvo**. Cuando alguien lo llama Cristian lo está llamando por
     el nombre del oficinista; cuando lo llaman Tocho, por el del músico.
   - **Dónde aparece escrito:** la etiqueta del pie en la morgue, la planilla de traslado de óbitos, y
     —si a Juan Pérez lo entierran en su lugar— **una lápida en Bahía Blanca**.
 - **Origen** 📗 *(R5)* — Vivió en **Felipe Solá hasta los 18 años** (`esc_casa_infancia`). Hoy vive en **Bahía Blanca**.
   - 🟡 *Consecuencia:* si tiene 44 y La Babosa fue hace 20 años, la banda se armó en **Bahía Blanca**, no en el pueblo. **La Sede** (`esc_la_sede`) es su adolescencia: donde aprendió a tocar y donde vio a alguien tocar por primera vez, no donde nació la banda. Es una locación de recuerdo, no de historia de la banda.
-- **Pasado** 📗 — Voz, **primera guitarra** y **LÍDER** de **La Babosa**, banda de **rock barrial** conocida en Peronia hasta hace 20 años. *"Trasnoche, mujeres, fiestas, giras, drogas y alcohol."* Referentes declarados: **Juanse (Ratones Paranoicos)** y **Mick Jagger**.
+- **Pasado** 📗 — Voz, **primera guitarra** y **LÍDER** de **La Babosa**, banda de **rock barrial** conocida en el país hasta hace 20 años. *"Trasnoche, mujeres, fiestas, giras, drogas y alcohol."* Referentes declarados: **Juanse (Ratones Paranoicos)** y **Mick Jagger**.
 - 🔴 **NUNCA TOCÓ EN VIVO** 📗 *(R24, del autor)*. **Era el líder y nunca se animó a subirse a un escenario.** La banda se lo reclamó siempre: es la deuda vieja del personaje y la raíz histórica de su defecto.
   - **Cómo se sostienen las giras y la fama** 📗 *(R24)*: **hubo giras, no hubo shows.** Viajaban, cargaban los equipos, llegaban al lugar — y siempre pasaba algo. Se cortaba la luz, se enfermaba alguien, el lugar cerraba, faltaba un permiso. **Siempre había un motivo, y el motivo siempre lo conseguía Tocho.** El chiste corriente de la banda es que **La Babosa hizo cuatro giras y cero conciertos.**
   - **Y así La Babosa fue conocida igual:** por los demos, por el boca en boca, y sobre todo **por la leyenda de que nunca tocaban.** Eso los hizo más famosos, no menos — que es la trampa perfecta, porque **le dio la razón**.

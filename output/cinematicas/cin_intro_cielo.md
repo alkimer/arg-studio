@@ -8,7 +8,7 @@
 | **Sigue** | el juego: `esc_bar_27`, estado 0, con Kurt sacándole la capucha |
 | **Personajes** | `npc_tocho` (traje de oficinista) · `npc_captador` · Poe y el promotor (cameos) |
 | **Escenarios** | `esc_calle_cielo` · la fachada de `esc_bar_27` |
-| **Duración** | **~33 s** (6 paneles, desde la v9) — con los ~26 s de la parte 1, la intro queda en ~59 s; el demo pide 60-90 s |
+| **Duración** | **~38 s** (7 paneles) — con los ~26 s de la parte 1, la intro queda en ~64 s, dentro de los 60-90 s del demo |
 | **Voces** | sin diálogo en la generación; las voces se graban aparte y se montan en edición |
 
 ## Estructura — propuesta 🟡 · 2026-09-30
@@ -23,7 +23,8 @@ Cristian embolsado; ahí empieza el juego, con Kurt sacándole la capucha en el 
 | 3 | 11–16 s | Travelling lateral | Pasa por la **Grand Art Gallery** sin frenar y mira el cartelito. Van Gogh no se ve | *"Este mes, lo nuevo de Van Gogh… Eso suena interesante."* |
 | 4 | 16–20 s | Plano general | Ve el **BAR 27 derruido** desde afuera y sigue caminando | *"No me atrevería a entrar ahí."* |
 | 5 | 20–27 s | General → medio | **Poe** recita en su tarima; Cristian escucha fascinado al fondo del público y el captador le baja el pie de micrófono en la cabeza. Negro | Poe: *"Permítanme leerles mi nuevo poema. (carraspea) El viento estremeció las ventanas…"* |
-| 6 | 27–33 s | Plano medio, adentro | Fundido desde negro. Adentro del BAR 27: Cristian sentado, con la funda de bombo en la cabeza; **Kurt, a su derecha, se la saca**. Ahí empieza el juego | — |
+| 6 | 27–33 s | Plano medio, adentro | Fundido desde negro. Adentro del BAR 27: Cristian sentado, con la funda de bombo en la cabeza; **Kurt, a su derecha, se la saca** | — |
+| 7 | 33–38 s | Plano subjetivo, desde la silla | Lo que ve al sacarle la bolsa: **Hendrix, Morrison, Janis Joplin y Brian Jones**, caracterizados y en penumbras alrededor de una mesa, mirándolo. Hendrix es el más nítido; Brian Jones, casi transparente. Ahí empieza el juego | — |
 
 **Decisiones del autor, 2026-09-30:**
 - **Van Gogh no se ve**: solo el cartel de la galería.
@@ -60,6 +61,57 @@ playón, y **video** en Google Flow (Veo 3.1), una toma por panel. Los paneles v
 **Referencias a adjuntar:** `tocho-oficinista-sheet.png` de `output/personajes/npc_tocho/`, y la hoja
 del captador cuando exista.
 
+
+## El trato, en la cinemática — diálogo y subtítulos
+
+> 📌 **La fuente de verdad es el montaje en Blender** (`INTRO PARTE 1.blend`, escena `Edit`, tiras
+> `SUB_EN_…` / `SUB_ES_…`). Esta tabla se copió de ahí el 2026-10-09. Si cambia una línea, se cambia
+> en `output/cinematicas/subtitulos_blender.py`, se vuelve a correr en Blender y se vuelve a copiar acá.
+
+Después del despertar, cuatro clips de diálogo en subjetiva animados en Google Flow (`CLIP-1.2`,
+`CLIP-2.1`, `CLIP_3`, `CLIP-4`): Janis, Morrison y Hendrix le explican el bar y le ofrecen la vuelta a
+la vida a cambio de devolverle la música real al mundo. El video va en inglés; la versión en castellano
+vive en el mismo montaje. Tiempos en segundos dentro de cada clip.
+
+| Clip | Seg. | Quién | Inglés (va en el video) | Castellano |
+|---|---|---|---|---|
+| CLIP-1.2 | 0,3-2,9 | Cristian *(off, se mira las manos)* | My band, the Event… now I remember everything! | Mi banda, el Evento… ¡ahora recuerdo todo! |
+| CLIP-1.2 | 3,0-4,5 | Cristian *(off)* | What is this place? | ¿Qué es este lugar? |
+| CLIP-1.2 | 4,7-9,6 | Janis | Welcome to BAR 27. Home of the rockers who died at 27. | Bienvenido al BAR 27. Acá vivimos los rockeros que murieron a los 27. |
+| CLIP-2.1 | 0,1-2,5 | Cristian *(off)* | But… this place is falling apart. | Pero… esto se cae a pedazos. |
+| CLIP-2.1 | 2,8-7,7 | Morrison | This bar lives on every rock song played down there. Since the Event, there's been none. | El bar vive de cada canción de rock que suena allá abajo. Desde el Evento, no suena ninguna. |
+| CLIP-2.1 | 8,0-9,95 | Hendrix | No songs, no royalties. We're broke. | Sin canciones no hay regalías. Estamos fundidos. |
+| CLIP_3 | 0,3-6,4 | Morrison | We'll give you your life back. In return, give real music back to the world. | Te devolvemos la vida. A cambio, devolvele la música real al mundo. |
+| CLIP_3 | 6,5-7,95 | Cristian *(off)* | And what if I say no? | ¿Y si digo que no? |
+| CLIP-4 | 0,5-3,7 | Hendrix | There's a heaven for office workers. You'll love it. | Hay un cielo para oficinistas. Te va a encantar. |
+| CLIP-4 | 4,1-6,1 | Cristian *(off)* | Wait… weren't you left-handed? | ¿Pero vos no eras zurdo? |
+
+- **"No songs, no royalties. We're broke."** reemplaza a la línea de la lamparita (2026-10-09).
+- **Cómo se ve Cristian en el subtítulo (2026-10-08, pedido del autor):** ya no va en itálica. Va con
+  la letra de las placas (Chalkduster), en amarillo y con **"CRISTIAN:"** adelante, para que no se
+  confunda con los músicos. Los músicos, en Arial Bold blanca con contorno negro.
+- **Audio de los clips:** activado otra vez (2026-10-08, `SILENCIAR_CLIPS = False`). Las voces son las
+  que generó Flow, no las definitivas.
+
+⚠️ **Dos cosas abiertas:** los tres hablan con cara reconocible (pesa sobre la decisión 🔥 de
+`npc_kurt.md`, sección 9), y el "now I remember everything!" adelanta lo que en el juego pasa al
+resolver `pz_prueba_de_kurt`.
+
+**Final del video (2026-10-07, ajustado el 2026-10-09):** parpadeo doble al entrar a `intro-8.1`; la
+canción baja al 25 % debajo del diálogo; después del chiste del zurdo, **corte seco a negro**, la canción
+vuelve a subir con la placa de cierre **#SAVETHEMUSIC** (4 s, cuadros 3685-3781) y se apaga. La escena
+termina en el cuadro 3793. **Todo lo que va a pantalla en este video es en inglés.**
+
+### Versiones anteriores del diálogo
+
+- **Versión C (2026-10-08):** Cristian recordaba ("La Babosa… el rock… Me acuerdo de todo."), Morrison
+  le daba la misión ("Averiguá qué desató el Evento…") y se iban a generar dos clips puente (10b-A y
+  10b-B) entre `intro-10` e `intro-11`. Se cayó porque el autor eligió la versión "clásica" con el
+  chiste del zurdo, montada sobre cuatro clips nuevos.
+- **Alternativa 1 (2026-10-07):** sobre `intro-9/10/11`, con "Bienvenido de vuelta, querido. Lástima
+  que estés muerto." y "Salvá la música." dicho por Janis. Reemplazada por la versión C. Cristian iba
+  en itálica; ahora va en amarillo con "CRISTIAN:".
+
 ---
 
 # Storyboard
@@ -86,6 +138,12 @@ hasta que el autor elija entre las tres salidas. Solo afecta al panel 6.
   el **5** el captador no aparece (el palazo entra desde fuera de cuadro); en el **6** la bolsa es una
   bolsa de tela, no la funda de bombo roja, y Kurt quedó a la izquierda de Cristian, no a su derecha.
 - **Prompts sueltos:** `cin_intro_cielo/storyboard/mj_v9_prompts.txt`
+- **Panel 7 agregado el 2026-10-05:** el contraplano subjetivo desde la silla. Se suma a la v9 sin
+  tocar los seis paneles ya generados. **Los cuatro van "caracterizados" y en penumbras**, a pedido del
+  autor: se los reconoce por el vestuario y el pelo (el afro y la vincha; la melena y el cuero; las
+  plumas y los anteojos redondos; el flequillo rubio), no se los nombra en el prompt, y la cara queda
+  en sombra. Su nitidez sigue la regla de `secundarios.md`: Hendrix el más sólido, Brian Jones casi
+  transparente. ⚠️ No resuelve la decisión 🔥 de `npc_kurt.md` sección 9, que vale para el juego.
 
 ```
 PANEL 1 — La puerta
@@ -105,6 +163,8 @@ A small plaza on the main street of heaven. Hand painted 2D game cinematic frame
 
 PANEL 6 — Kurt le saca la bolsa
 Inside a small, ruined, dark bar. Hand painted 2D game cinematic frame, medium shot, eye level, fisheye distortion. Crumbling grimy walls, cobwebs, dusty empty bottles behind a crooked bar counter, old faded rock posters peeling off, a single dim bare bulb swinging above as the only light source, everything else in cold blue-green shadow. Center, facing the viewer: a man with messy shaggy dark brown hair, stubble, black suit and thin black tie sits on a wobbly wooden chair, just coming to. Standing at his right side, on the left of the frame: a slim young man in a worn oversized cardigan, ripped jeans and battered sneakers, his face hidden by long messy blond hair, pulls a red padded bass drum bag off the seated man's head, revealing his blinking face, eyebrows raised, curious, not sad. No straight lines. Muted gouache texture, soft outlines.
+PANEL 7 — Los del bar (agregado 2026-10-05)
+Inside a small, ruined, dark bar in heaven. Hand painted 2D game cinematic frame, first person point of view of a man sitting on a wobbly wooden chair: at the bottom edge of the frame, his own knees in black suit trousers and his hands on them; at the left edge, a hand in a worn cardigan sleeve still holding the cloth sack that was just pulled off his head. In front of him, around a battered table with half empty glasses and a dusty bottle, four legendary rock musicians of the late sixties sit and stare at him in silence, half hidden in deep shadow, only the edges of their faces and clothes caught by a single dim bare bulb swinging above. From left to right: a man with a huge afro, a colorful headband and a psychedelic military jacket with gold braid, a left handed white electric guitar leaning against his chair, the sharpest and most solid of the four; a brooding man with a dark curly lion mane, bare chest under an open black leather jacket, leather trousers and a concho belt, slightly faded; a woman with long wild frizzy hair woven with feathers, small round tinted glasses, layers of beaded necklaces and wide bell sleeves, a bottle in her hand, slightly faded; a man with a blond bowl haircut and heavy bangs, a mod striped jacket and a silk scarf, a teardrop shaped guitar on his lap, almost completely transparent, the wall showing through him. They look tired and dimmed, legends running out of light. Grimy crumbling walls, cobwebbed bottles behind a crooked bar counter, faded rock posters, an electric guitar hanging on the wall. Low key lighting, deep cold blue-green shadows, one small warm pool of light from the bulb. No straight lines. Muted gouache texture, soft outlines.
 ```
 
 ## Versiones anteriores
@@ -495,7 +555,26 @@ The main street of heaven. Hand painted 2D game cinematic frame, wide shot, fish
 
 # Video
 
-## Prompt de video vigente — v1 · 2026-10-01
+## Prompt de video vigente — v2 · 2026-10-05
+
+- **Estado:** ◐ **pendiente** — para generar a mano en Google Flow (Veo 3.1 · Frames to Video · 16:9)
+- **Cambio respecto de la v1:** las tomas 1 a 5 son iguales. La **6** termina en un acercamiento a los
+  ojos de Cristian, y se suma la **7**: la cámara pasa a ser sus ojos, que se abren, parpadean, ven
+  borroso y terminan enfocando a los cuatro rockeros en penumbras (`panel-7.png`, todavía sin generar).
+  El corte entre la 6 y la 7 va **en el parpadeo**.
+- **Opción B** en el mismo archivo: la 6 y la 7 en una sola generación, con el `panel-6` como inicio y
+  el `panel-7` como fin. Es más arriesgada, porque el paso a subjetiva puede salir como un morph.
+- **Kurt:** el prompt no lo nombra y su cara sigue tapada por el pelo (decisión pendiente de
+  `npc_kurt.md`, sección 9).
+- **Prompt suelto:** `cin_intro_cielo/video/video_v2_flow_prompt.txt`
+
+## Versiones anteriores
+
+### v1 · 2026-10-01 — 6 tomas
+
+**Por qué se cae:** el autor sumó el contraplano subjetivo: después de que Kurt le saca la bolsa, la
+cámara pasa a ser los ojos de Cristian y ve a los rockeros enfrente.
+
 
 - **Estado:** ◐ **pendiente** — para generar a mano en Google Flow (Veo 3.1 · Frames to Video · 16:9)
 - **Storyboard de entrada:** `cin_intro_cielo/panel-1.png` … `panel-6.png` (storyboard v9), una toma
@@ -507,6 +586,3 @@ The main street of heaven. Hand painted 2D game cinematic frame, wide shot, fish
   la bolsa es de tela y la cara de Kurt sigue tapada por el pelo.
 - **Prompt suelto:** `cin_intro_cielo/video/video_v1_flow_prompt.txt`
 
-## Versiones anteriores
-
-*Ninguna todavía.*

@@ -7,6 +7,26 @@
 > sesión paralela, junto con `idea_v03.md`) también adopta la IA, pero en una configuración
 > **incompatible** con lo decidido hoy. Ver §Ramas al final. **v06 es la línea vigente.**
 
+## Lo que se salva es LA MÚSICA 🟢 — decisión del autor, 2026-10-06
+
+**El juego está centrado en el rock, pero se trata de salvar la música.** No hay que leerlo como
+"el rock contra otro género": el rock es el corazón del protagonista y la lente del juego, no el
+límite de lo que se perdió.
+
+- **Qué pasó:** la **música generada por IA** —música de plástico, **sin alma**— se apoderó de todo.
+  **Monopolizó las radios, las redes y las plataformas**, y, junto con **la antena que emite las
+  ondas** (la Amnesia Soundwave desde IMPACTO FM), hizo que **ya no exista la música real**: la
+  creada y tocada por humanos, **de cualquier género**.
+- **Las dos patas, siempre juntas:** el **monopolio** (no suena otra cosa en ningún lado) y **la
+  antena** (las ondas que hacen olvidar). Ninguna alcanza sola; la narrativa nombra las dos.
+- **Los dos hashtags son parte de la narrativa:**
+  - **#SAVETHEMUSIC** — lo que está en juego: la música real, toda.
+  - **#SAVETHEROCKANDROLL** — la bandera de Tocho y de La Babosa: el rock es la música de *ellos*,
+    la que lo devuelve a sí mismo.
+- **Regla de escritura:** cuando un diálogo, una cinemática o un texto hablan de **lo que se perdió
+  o de lo que hay que salvar**, dicen **la música** (o **la música real**), no "el rock". El rock
+  aparece cuando se habla de Tocho, de su banda y de su historia.
+
 ## Cambios respecto a v04 — el pivote
 
 **El antagonismo pasa del reggaetón a la música generada por IA.** Decisión del autor, R5.
@@ -74,7 +94,7 @@
 
 ## 1. Pitch
 
-🟡 *Propuesta.* Tocho, un ex líder de banda de rock barrial convertido en oficinista, arrastra una tristeza que no sabe nombrar: el día del Evento le borraron la música y con ella su destino. Muere aplastado por un piano confiscado, y unos rockstars muertos que se están quedando sin clientela le ofrecen volver a la vida para reunir su banda y grabar la canción que le devuelva al mundo la memoria — sin saber que detrás del único artista del planeta hay un modelo de IA y, detrás del modelo, su antiguo segundo guitarrista.
+🟡 *Propuesta.* Tocho, un ex líder de banda de rock barrial convertido en oficinista, arrastra una tristeza que no sabe nombrar: el día del Evento le borraron la música y con ella su destino. Muere aplastado por un piano confiscado, y unos rockstars muertos que se están quedando sin clientela le ofrecen volver a la vida para reunir su banda y grabar la canción que le devuelva al mundo la memoria de **la música** (#SAVETHEMUSIC) — sin saber que detrás del único artista del planeta hay un modelo de IA y, detrás del modelo, su antiguo segundo guitarrista.
 
 ## 2. Tono y género
 
@@ -83,21 +103,21 @@ Aventura gráfica Point & Click de comedia.
 - **Humor negro sin consecuencia** 🟢 (R2): el gag de los muertos de 27 no se cobra en la trama.
 - **Violencia de comedia** 🟢 (R3): el captador noquea y embolsa. Registro cartoon.
 - **Absurdo burocrático** 🟢: el más allá con expedientes y departamentos, y ahora **el Evento con su feriado y su monumento**.
-- **Sátira costumbrista argentina** 🟡: Peronia, el flequillo de Maira, el bajista hippie capitalista. El pivote la vuelve fácil de conservar: ya no hace de juicio moral sobre nadie, es color local.
+- **Sátira costumbrista argentina** 🟡: el flequillo de Maira, el bajista hippie capitalista. El pivote la vuelve fácil de conservar: ya no hace de juicio moral sobre nadie, es color local.
 - 🔴 Sin decidir: cuánto humor político explícito.
 
 ## 3. Universo y época
 
 - **Época: presente** 🟢. Tecnología moderna, pero la infraestructura que no sirve al modelo está atrofiada. Los puzzles no se resuelven con una búsqueda en internet.
-- **Lugar: Peronia.** Geografía real: **Bahía Blanca y su zona de influencia** (`gdd/locaciones.md`).
+- **Lugar: Argentina** 🟢 *(2026-10-07: se elimina "Peronia" como país ficticio, decisión del autor)*. Geografía real: **Bahía Blanca y su zona de influencia** (`gdd/locaciones.md`).
 
 **Reglas de la tierra** 🟡 *(reescritas en R5)*
 - Existe **un solo modelo de IA** capaz de generar música. Axel Kirchof lo encontró en la deep web. **Es único y él es el único que lo tiene.** Genera canciones **adictivas y únicas**.
-- El modelo **está enchufado a la antena de IMPACTO FM**: genera y emite desde ahí, 24 h × 365 días, en radio y en garchify. **Modelo y Amnesia Soundwave son lo mismo.**
+- El modelo **está enchufado a la antena de IMPACTO FM**: genera y emite desde ahí, 24 h × 365 días. **La música de plástico monopolizó las radios, las redes y las plataformas** (garchify) *(2026-10-06)*. **Modelo y Amnesia Soundwave son lo mismo.**
 - La amnesia es **adicción más saturación total**: nadie escucha otra cosa porque no hay otra cosa. Nada sobrenatural.
 - **La música real** —de cualquier género— desapareció. La **policía del arte** confisca, destruye y encarcela. Está **sobornada por Axel**. Y **se borró todo de internet**.
 - **El Evento:** el día en que se encendieron las antenas. Todo el mundo usa el nombre y **nadie recuerda qué pasó**.
-- Los que olvidaron son **AMNÉSICOS**; quien conserva la memoria, un **REMEMORANTE** 🟢 (R3).
+- Los que olvidaron son **AMNÉSICOS**; quien conserva la memoria, un **REMEMORANTE** 🟢 (R3). **Los rememorantes son un puñado**, no solo Palito: sobrevivieron al Evento con la memoria intacta y viven escondidos de la Policía del Arte *(decisión del autor, 2026-10-07)*.
 
 **Reglas del más allá** 🟢 *(R2–R3, sin cambios)*
 - Compartimentado **por causa de muerte**, con expediente y papeleo. Departamentos que viven de su clientela: Salón de los Decapitados *(reemplaza al Centro Celestial Automovilístico, 2026-10-01)*, Gran Galería de Arte, BAR 27…
@@ -208,13 +228,15 @@ Otros: `npc_palito` · **`npc_el_cabeza`** *(R7: dueño y barman de La Sede, mem
 
 ## 11. Glosario
 
-**Cerrado** 🟢 — **la tapera** · **REMEMORANTE** · **AMNÉSICOS** (R5) · **el Evento** (R5) · **la policía del arte** (R5) · **la música real** (R5).
+**Cerrado** 🟢 — **la tapera** · **REMEMORANTE** · **AMNÉSICOS** (R5) · **el Evento** (R5) · **la policía del arte** (R5) · **la música real** (R5) · **música de plástico / sin alma** (la generada por IA) · **#SAVETHEMUSIC** y **#SAVETHEROCKANDROLL**, los dos parte de la narrativa *(2026-10-06)*.
 
-**Nombres propios:** La Babosa · LA CANCIÓN · **"No estoy muerto"** *(canción de La Babosa; su verso es el epitafio de la lápida falsa)* · BAR 27 · IMPACTO FM · garchify · Amnesia Soundwave · Peronia · Kelin Duma · Axel Kirchof · MELO 🟡 · regalías celestiales · cielo de las muertes prematuras · cielo de los oficinistas · rock barrial · look rollinga.
+**Nombres propios:** La Babosa · LA CANCIÓN · **"No estoy muerto"** *(canción de La Babosa; su verso es el epitafio de la lápida falsa)* · BAR 27 · IMPACTO FM · garchify · Amnesia Soundwave · Kelin Duma · Axel Kirchof · MELO 🟡 · regalías celestiales · cielo de las muertes prematuras · cielo de los oficinistas · rock barrial · look rollinga.
 
 **Items narrativos:** `item_disco_la_babosa` — el disco con las letras impresas. Es el objeto con el que el jugador coteja el epitafio. Sale del archivo de Palito 📗 o de la vieja habitación.
 
-🔴 Abierto: cómo se llama volver a alguien rememorante · ¿sobrevive `#savetherockandroll` si el enemigo ya no es lo contrario del rock?
+🔴 Abierto: cómo se llama volver a alguien rememorante
+
+✅ Cerrado el 2026-10-06: `#savetherockandroll` **sobrevive**, al lado de `#SAVETHEMUSIC`. Ver "Lo que se salva es LA MÚSICA", arriba.
 
 ---
 
@@ -256,7 +278,7 @@ robada, y eso contradice la exclusividad que acabás de fijar.
 - [ ] **Nombre del bajista** y **quién es el 5º miembro**.
 - [ ] **Orden de las dos "Escena 2"**: Palito antes o después de la vieja habitación.
 - [ ] **Kelin vive en Miami pero la máquina está en Felipe Solá:** ¿aparece en persona solo al final?
-- [ ] **¿Nombres reales de las locaciones** o deformados para Peronia?
+- [ ] **¿Nombres reales de las locaciones** o deformados?
 - [ ] **Cuánto humor político explícito.**
 - [ ] 🔥 **La meta-capa:** el arte de este juego se genera con IA y ahora el villano del juego **es** un modelo de IA. Hace falta una postura pública. Ya no es opcional: es el argumento del juego.
 
@@ -271,6 +293,8 @@ robada, y eso contradice la exclusividad que acabás de fijar.
 - **BAR 27 = hub visitable con 4 estados.** *(R2)*
 - **El captador secuestra a Cristian; jurisdicción por causa de muerte.** *(R3)*
 - **Personas reales en cameos: si murieron hace más de un siglo (Poe, Van Gogh) van con su nombre; si tienen herederos que controlan la imagen, van con nombre guiñado.** El duelo del cielo iba a ser *"Sena vs Villanova"* (la familia de Senna licencia su nombre y su imagen, y es marca registrada); el 2026-10-01 el autor reemplazó el automovilístico por el Salón de los Decapitados, con gente de 1793-1794. *(Decisión del autor, 2026-09-30.)* La pregunta 🔥 de los cinco del BAR 27 sigue abierta: esta regla no la resuelve.
+- **Se salva la música, no solo el rock.** La IA —música de plástico, sin alma— monopolizó radios, redes y plataformas y, con la antena que emite las ondas, hizo desaparecer la música real de todos los géneros. **#SAVETHEMUSIC** y **#SAVETHEROCKANDROLL** son parte de la narrativa. *(Decisión del autor, 2026-10-06.)*
+- **No existe "Peronia" ni la "República de Peronia".** El juego transcurre en Argentina, en la geografía real de Bahía Blanca y su zona. *(Decisión del autor, 2026-10-07.)*
 - **Locaciones reales de Bahía Blanca y zona** (`gdd/locaciones.md`).
 - **El enemigo es la música generada por IA, no el reggaetón.** *(R5)*
 - **Modelo único encontrado en la deep web; modelo = Amnesia Soundwave.** *(R5)*

@@ -30,6 +30,66 @@ sus límites, porque un mismo prompt no rinde igual en todas. Las imágenes van 
 **Referencias a adjuntar en la interfaz** (no viven en el prompt): `tocho-pijama-sheet.png` y
 `tocho-oficinista-sheet.png` de `output/personajes/npc_tocho/`, como referencia de personaje.
 
+
+## Placas de apertura (texto antes del video)
+
+> 📌 **La fuente de verdad es el montaje en Blender** (`INTRO PARTE 1.blend`, escena `Edit`, tiras
+> `PLACA_EN_…` / `PLACA_ES_…`). Esta tabla se copió de ahí el 2026-10-09. Si cambia el texto, se
+> cambia en `output/cinematicas/placas_apertura_blender.py`, se vuelve a correr en Blender y se
+> vuelve a copiar acá.
+
+**11 placas**, antes de las partes 1 y 2. El video de fundraising va en inglés; la versión en
+castellano vive en el mismo montaje. Cada `/` es un renglón tal como sale en pantalla.
+
+| # | Inglés (va en el video) | Castellano |
+|---|---|---|
+| 1 | One day, real music stopped existing. / What was left had no harmony, / no melody, no poetry. | Un día, la música real dejó de existir. / Lo que quedó no tenía armonía, / ni melodía, ni poesía. |
+| 2 | They called it the Event. | Lo llamaron el Evento. |
+| 3 | Almost everyone forgot it. / Only a few still remember it. | Casi todos la olvidaron. / Solo unos pocos todavía la recuerdan. |
+| 4 | The Art Police are hunting them down, / seizing records and instruments / to destroy them. | La Policía del Arte los persigue / y confisca discos e instrumentos / para destruirlos. |
+| 5 | Every morning at 7:30, / Cristian wakes up / to the plastic songs of… | Todas las mañanas, a las 7:30, / Cristian se despierta / con las canciones de plástico de… |
+| 6 | **KELIN DUMA** (con glitch) | **KELIN DUMA** |
+| 7 | The only voice left in the world. | La única voz que suena en el mundo. |
+| 8 | Before the Event, / Cristian sang in a rock band / called La Babosa. / He forgot that too. | Antes del Evento, / Cristian cantaba en una banda de rock / llamada La Babosa. / También lo olvidó. |
+| 9 | Today, he's going to die. / Only then will he remember / what the world was like before. | Hoy se va a morir. / Y recién ahí va a recordar / cómo era el mundo antes. |
+| 10 | He'll get a second chance at life / in exchange for one mission: / **save the music.** | Le van a dar una segunda oportunidad / de vivir, a cambio de una misión: / **salvar la música.** |
+| 11 | **#SAVETHEMUSIC** | **#SAVETHEMUSIC** (el mismo en los dos idiomas) |
+
+**Cómo están armadas en el montaje (24 fps):**
+
+- **Tiempos:** sobre negro desde el cuadro 0. Las placas 1 a 10 van del cuadro 12 al 936 (~38,5 s), con
+  fundidos de 8 cuadros y 4 de negro entre placas. El #SAVETHEMUSIC va del 940 al 1149 (~8,7 s): se
+  estira hasta 6 cuadros antes de que entre `intro-1.mp4` y aparece justo cuando arranca la canción
+  (pedido del autor). El primer clip entra a los ~48 s.
+- **Letra:** Chalkduster, color hueso `#E4DCC8`, para todas las placas. Tamaños: 77 px; 72 px en las
+  placas 4, 8 y 10, que tienen líneas largas y se achican lo justo para no pasar del 88 % del ancho;
+  115 px "save the music."; 144 px el hashtag; 180 px Kelin Duma.
+- **Kelin Duma** entra con un glitch de autotune: dos copias en rojo y cian que tiemblan.
+- **Dos idiomas en el mismo montaje:** cada idioma tiene sus tiras (`PLACA_EN_…`/`PLACA_ES_…`,
+  `SUB_EN_…`/`SUB_ES_…`), con las mismas duraciones. `output/cinematicas/idioma_blender.py` silencia
+  el idioma que no va y exporta `…_EN.mp4` / `…_ES.mp4`. Hoy está activo el inglés.
+- **Transiciones entre clips:** `output/cinematicas/transiciones_blender.py` (parpadeos en la mañana,
+  corte seco en la combi, negro → blanco → cielo, disolvencia en la puerta, despertar desde negro en
+  el bar, parpadeo al ver a los del bar, final a negro). Respeta los fundidos hechos a mano.
+- **El desmayo (2026-10-07, pedido del autor):** del batazo de `intro-7.2` (segundo 9,0 del clip) al
+  despertar en `intro-7.6`. Sobre una foto fija del cuadro del impacto (`~/Downloads/intro-7.2_golpe.png`,
+  porque el clip corta a negro enseguida): destello, sacudón, la imagen se inclina y se acerca, pierde
+  color, se desenfoca y los párpados se cierran a los tumbos; la canción se aleja al 20 %. Negro. Y el
+  despertar al revés: los ojos se abren a los tumbos, desenfocado, y la canción vuelve. ~3,5 s en total.
+- **Canon:** "Only a few still remember it" (un puñado de rememorantes) amplía el original, que
+  hablaba de un solo rememorante (Palito). Aprobado por el autor al elegir este texto.
+
+### Versiones anteriores del texto
+
+- **2026-10-07 → 2026-10-08:** 10 placas. Se cayó porque el autor reescribió el texto: la música que
+  quedó no tiene armonía, Kelin entra solo como un golpe al final de la frase de las 7:30, la banda
+  tiene nombre (La Babosa) y Cristian muere para recordar cómo era el mundo antes. También salieron
+  "They're the Amnesiacs" y "A handful were spared", y la Policía del Arte pasó a confiscar discos e
+  instrumentos.
+- **Antes, el mismo 2026-10-07:** salieron la placa "On the radio. On TV. On social media. 24/7." y la
+  de "The same voice. The same beat. The same pasteurized product. No life. No soul.", y Kelin Duma
+  dejó la letra DIN ("de plástico") para usar la misma que el resto.
+
 ---
 
 # Storyboard

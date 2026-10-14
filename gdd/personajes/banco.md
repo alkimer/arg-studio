@@ -31,7 +31,7 @@ El primer acto lo necesita para que la rutina tenga cara, aunque sea un NPC de u
 ## En banco
 
 ### `npc_wason` — el 2º REMEMORANTE
-🔵 **Propuesta de `idea_v03.md` sección C.3, sin votar.** Un viejo reggaetonero o cumbiero de Peronia que
+🔵 **Propuesta de `idea_v03.md` sección C.3, sin votar.** Un viejo reggaetonero o cumbiero de la zona que
 guarda su material escondido igual que Palito, en un búnker a doce cuadras. **Palito y él se
 odian desde 2003.** Veinte años de guerra de géneros y ahora son los dos últimos que se acuerdan
 de algo; en el tercer acto tienen que grabar juntos.

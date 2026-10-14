@@ -309,6 +309,28 @@
       "prompt": "ARG — cin_intro · video v6 · Google Flow (Veo 3.1)\nDesde el despertador hasta que el piano choca a Cristian. Paneles panel-1-v2 … panel-5-v2 (ya en orden narrativo).\n\nA) RECOMENDADO — 5 tomas en Frames to Video, unidas en Scenebuilder (16:9, recortar cada una a ~3 s)\nB) UNA SOLA GENERACIÓN — solo si tu Flow acepta las 5 imágenes como ingredientes (más abajo)\n\n######################################################################\nA) CINCO TOMAS\n######################################################################\n\n=== TOMA 1 — start frame: panel-1-v2.png ===\nAnimate this exact painting. Cramped dark bedroom before dawn. On the crooked nightstand, the phone lights up showing \"7:30 Buen día CRISTIAN\" and its green sound wave pulses to a tinny reggaeton alarm. The exhausted man with messy dark hair and stubble lies with his face squashed into the pillow; his bloodshot eye drags itself open, he groans and does not move. Camera: static close-up, very slow push-in toward his eye. The phone is the only light, cold toxic green.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, muted teal palette. Keep the exact look of the start frame; never photoreal, never 3D.\nAudio: cheap tinny reggaeton alarm from the phone speaker, a long tired groan. No music score. No subtitles, no added on-screen text.\n\n=== TOMA 2 — start frame: panel-2-v2.png ===\nAnimate this exact painting. Shabby bathroom, early morning. The same exhausted man in a blue-grey plaid shirt brushes his teeth in slow, lifeless strokes, staring at his wrecked face in the cracked mirror with a crooked wooden frame. His chin stays clean: no foam, no toothpaste dripping. His reflection moves in sync. The fluorescent tube above flickers twice. Camera: low angle, static, slight handheld drift.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, sickly green fluorescent light. Keep the exact look of the start frame; never photoreal, never 3D.\nAudio: dry toothbrush scrubbing, buzzing fluorescent tube, the same tinny reggaeton muffled from the phone on the sink. No subtitles, no added on-screen text.\n\n=== TOMA 3 — start frame: panel-3-v2.png ===\nAnimate this exact painting. Dark kitchen, early morning. Over the shoulder of the same man in the plaid shirt: he holds a cereal spoon frozen in mid-air, a thin stream of milk drips back into the bowl, and he stares blankly at the TV. On screen, a flashy pop star in sunglasses poses in a music video above the news ticker. He does not blink. Camera: static over-the-shoulder shot, imperceptible push-in toward the TV. The TV is the only light, cold green glow on his face.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, muted teal palette. Keep the exact look of the start frame, including the text on the TV; never photoreal, never 3D.\nAudio: the pop song playing tinny from the TV speaker, milk dripping into the bowl. No subtitles, no added on-screen text.\n\n=== TOMA 4 — start frame: panel-4-v2.png ===\nAnimate this exact painting. A steep narrow city street at sunrise, seen from street level looking downhill. On the left, next to the open \"POLICE\" van and its ramp, the two cops, one fat and one tall, lose their grip on the red upright piano wrapped in yellow \"SEIZED\" tape: it slides off the ramp, drops onto its brass casters and starts rolling down the middle of the street, away from the camera, picking up speed and bouncing on the asphalt. The cops lunge after it, arms flailing. Further down the street, Cristian, seen from behind in his black suit with his briefcase, keeps walking calmly downhill with his earbuds in, right in the piano's path; the gap between the piano and his back starts closing. Camera: static, low, a slight tilt following the piano.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, low sun at the end of the street, orange sky, long shadows, teal shadows. Keep the exact look of the start frame; never photoreal, never 3D.\nAudio: police radio chatter, ambulance siren, the casters rattling louder and louder, the fat cop shouting \"¡Se escapa!\". No subtitles, no added on-screen text.\n\n=== TOMA 5 — start frame: panel-5-v2.png ===\nAnimate this exact painting. The same moment from another angle, looking up the same steep street. Cristian walks toward camera in his black suit, eyes closed, humming blissfully with his earbuds in, briefcase in hand, totally unaware. Right behind him the red upright piano with \"SEIZED\" tape hurtles down the slope at full speed, sparks and dust trailing, and slams into his back: he is launched forward with a comic cartoon jolt, earbuds popping out, briefcase flying, and lands flat on his face on the asphalt while the piano skids to a stop on top of him, one loose key rolling away. On the right, the fat cop and the tall cop freeze mid-run, screaming, next to the \"POLICE\" van. Cut to black one beat after the impact. Camera: static, a sharp camera shake on impact.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, orange sky, backlit figures, teal shadows, comedic slapstick timing, no blood, no gore. Keep the exact look of the start frame; never photoreal, never 3D.\nAudio: faint humming and tinny music from his earbuds, the rumble of the casters, a huge dissonant piano chord crash on impact, wood creaking, then total silence on black. No subtitles, no added on-screen text.\n\n######################################################################\nB) UNA SOLA GENERACIÓN (ingredientes: panel-1-v2 … panel-5-v2, en ese orden)\n######################################################################\n\nA 2D hand-painted animated short, five shots cut in order, one per reference image. Each shot matches its reference image exactly in framing, character design, colors and gouache brush texture; never photoreal, never 3D. The same man, Cristian, in every shot: messy shaggy dark brown hair, stubble, tired eyes.\nShot 1 (image 1): dark bedroom, the phone on the nightstand glows green \"7:30 Buen día CRISTIAN\" with a reggaeton alarm; his bloodshot eye drags open against the pillow.\nShot 2 (image 2): shabby bathroom, he brushes his teeth in slow lifeless strokes in front of the cracked mirror, clean chin, no foam; the fluorescent tube flickers.\nShot 3 (image 3): dark kitchen, over his shoulder; his cereal spoon frozen mid-air, milk dripping, blank stare at the TV showing a pop star in sunglasses.\nShot 4 (image 4): steep street at sunrise; two cops lose the red \"SEIZED\" piano off the police van ramp and it rolls downhill toward Cristian, seen from behind walking away in his black suit with earbuds.\nShot 5 (image 5): same moment, reverse angle; he walks toward camera eyes closed, humming, as the piano races down at full speed and slams into his back; he falls flat on his face, the piano skids to a stop on top of him. Hard cut to black.\nAudio: tinny reggaeton from the phone in shots 1–3, siren and rattling casters in shot 4, a cop shouting \"¡Se escapa!\", a huge piano crash on impact, then silence. No subtitles, no added on-screen text.",
       "estado": "pendiente",
       "imagenes": []
+    },
+    {
+      "id": "cin_intro__voces_de_cristian_v1_solo_audio",
+      "fecha": "2026-10-09",
+      "etiqueta": "voces de Cristian v1 (solo audio)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "prompt": "ARG — cin_intro · voces de Cristian v1 · Google Flow (Veo 3.1)\nPara el diálogo del BAR 27. Solo se usa el AUDIO: la imagen se descarta. Las voces de Cristian van en\ninglés en las dos versiones del video (la de castellano lleva subtítulos).\n\nModo: Text to Video, 16:9, 8 s. Generar la TOMA A; elegir la que mejor suene y, sobre ESA, usar\n\"Extend\" con el prompt de la TOMA B, para que la voz sea la misma persona en las cinco frases.\nPedir 2 a 4 variantes de cada una.\n\nDónde va cada frase en el video (para recortarla después):\n  1 · I remember now!                 → CLIP 1.2, 0,6–2,4 s (mirándose las manos)\n  2 · What is this place?             → CLIP 1.2, 3,0–4,5 s\n  3 · But… this place is falling apart. → CLIP 2.1, 0,1–2,5 s\n  4 · And what if I say no?           → CLIP 3,   6,5–7,95 s\n  5 · Wait… weren't you left-handed?  → CLIP 4,   4,1–6,1 s\n\n=== TOMA A — Text to Video, 8 s ===\nClose-up of a man in his late thirties with messy dark curly hair and a rumpled black suit, sitting alone at a wooden table in a dim, dusty bar lit by a single bare bulb. He speaks three short lines, alone, in a warm, likeable, slightly husky voice with a natural American accent; natural and unpolished, like a regular guy, never a narrator. Each line is clearly separated by silence.\n0.5 to 2.0 seconds: he looks down at his own hands, suddenly wide-eyed, and says with a rush of joyful disbelief, almost breathless: \"I remember now!\"\n2.0 to 3.0 seconds: silence, he looks up.\n3.0 to 4.4 seconds: he glances around the room and says quietly, confused, almost to himself: \"What is this place?\"\n4.4 to 5.4 seconds: silence.\n5.4 to 7.4 seconds: disappointed, with a small pause after the first word: \"But… this place is falling apart.\"\nCamera: static close-up, his face and mouth clearly visible, eye level.\nStyle: 2D hand-painted game cinematic, gouache brush texture, warm dim light.\nAudio: only his voice, clean and close to the microphone, quiet room tone. No music, no other voices, no sound effects over his words. No subtitles, no added on-screen text.\n\n=== TOMA B — Extend sobre la toma A elegida, 8 s ===\nThe same man, same voice, same close-up, continues alone at the table. Each line is clearly separated by silence.\n0.5 to 1.9 seconds: hesitant but a little defiant, quick: \"And what if I say no?\"\n1.9 to 4.0 seconds: silence; he stares, then frowns as something dawns on him.\n4.0 to 6.0 seconds: a sudden realization, said completely seriously, deadpan, as if it were the most important question in the world: \"Wait… weren't you left-handed?\"\n6.0 to 8.0 seconds: silence, a puzzled look.\nCamera: static close-up, his face and mouth clearly visible, eye level.\nAudio: only his voice, the same voice as before, clean and close to the microphone, quiet room tone. No music, no other voices, no sound effects over his words. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "nota": "Tomas A y B (Extend) con las 5 frases de Cristian en inglés; se usa solo el audio · Descartado 2026-10-09: el autor usa Flow solo para la voz; la v2 saca lo visual.",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro__voces_de_cristian_v2_solo_audio",
+      "fecha": "2026-10-09",
+      "etiqueta": "voces de Cristian v2 (solo audio)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "prompt": "ARG — cin_intro · voces de Cristian v2 · Google Flow (Veo 3.1)\nSolo para las VOCES: la imagen se descarta, nos quedamos con el audio. Inglés, acento americano.\nv2 (2026-10-09): se sacó toda la descripción visual de la v1 (el bar, el traje, la cámara, el estilo);\nqueda una sola frase de imagen, la mínima para que Veo haga hablar a alguien.\n\nModo: Text to Video, 8 s. Generar la TOMA A (2 a 4 variantes); sobre la que mejor suene, \"Extend\"\ncon la TOMA B, para que sea la misma voz en las cinco frases.\n\nDónde va cada frase en el video (para recortarla después):\n  1 · I remember now!                   → CLIP 1.2, 0,6–2,4 s\n  2 · What is this place?               → CLIP 1.2, 3,0–4,5 s\n  3 · But… this place is falling apart. → CLIP 2.1, 0,1–2,5 s\n  4 · And what if I say no?             → CLIP 3,   6,5–7,95 s\n  5 · Wait… weren't you left-handed?    → CLIP 4,   4,1–6,1 s\n\n=== TOMA A — Text to Video, 8 s ===\nA man in his late thirties talks alone. Voice: warm, likeable, slightly husky, natural American accent, a regular guy, never a narrator. Three lines, each separated by silence:\n0.5 to 2.0 seconds, a rush of joyful disbelief, almost breathless: \"I remember now!\"\n3.0 to 4.4 seconds, quiet and confused, almost to himself: \"What is this place?\"\n5.4 to 7.4 seconds, disappointed, with a small pause after the first word: \"But… this place is falling apart.\"\nAudio: only his voice, clean and close to the microphone. No music, no other voices, no sound effects. No subtitles.\n\n=== TOMA B — Extend sobre la toma A elegida, 8 s ===\nThe same man, the same voice, continues alone. Two lines, each separated by silence:\n0.5 to 1.9 seconds, hesitant but a little defiant, quick: \"And what if I say no?\"\n4.0 to 6.0 seconds, a sudden realization, said completely seriously, deadpan: \"Wait… weren't you left-handed?\"\nAudio: only his voice, the same voice as before, clean and close to the microphone. No music, no other voices, no sound effects. No subtitles.",
+      "estado": "pendiente",
+      "nota": "Reemplaza a la v1: sin descripción visual, solo lo que dice Cristian; acento americano",
+      "imagenes": []
     }
   ],
   "cin_intro_cielo": [
@@ -615,8 +637,9 @@
       "modelo": "veo-3.1",
       "parametros": "Frames to Video, 16:9",
       "prompt": "Animate this exact painting. Seen from behind, the man in the black suit stands before the towering golden wrought-iron gate under the arched sign \"HEAVEN OF PREMATURE DEATHS\". He tilts his head back, taking it in, then the gate's two hinged leaves slowly swing open inward on their own like ordinary double doors, blinding golden light pouring through, and he takes a hesitant, curious step forward into the light. Camera: static, a slow push-in behind his shoulders following him through the gate. Keep the sign text exactly as in the start frame.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, jagged geometric clouds, warm golden light, saturated golden yellows and deep violets. Keep the exact look of the start frame; never photoreal, never 3D.\nAudio: a soft celestial choir swell, the creak of the heavy gate, a light wind. No dialogue, no speech, no music with lyrics. No subtitles, no added on-screen text.",
-      "estado": "pendiente",
-      "imagenes": []
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado por el video v2 (las tomas 1 a 5 siguen iguales; cambia la 6 y se suma la 7)."
     },
     {
       "id": "cin_intro_cielo__video_v1_toma_2_panel_2_png",
@@ -626,8 +649,9 @@
       "modelo": "veo-3.1",
       "parametros": "Frames to Video, 16:9",
       "prompt": "Animate this exact painting. The man in the black suit walks slowly along the golden street of heaven, looking up and around in wonder, eyebrows raised, curious, never sad. Beside the pink and turquoise rococo \"SALON OF THE BEHEADED\", the cheerful promoter in a powdered wig and turquoise livery steps toward him and holds out a flyer; the man takes it without stopping, still looking around. In the shop window and on the street, the aristocrats carrying their own heads under their arms nod and smile; the heads chat and wink. Camera: slow tracking shot alongside him, slight low angle.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden light, pastel pinks, turquoise and gold, comic and cheerful, clean cartoon necks, no blood. Keep the exact look of the start frame; never photoreal, never 3D.\nAudio: lively street murmur, a harpsichord minuet playing from the shop, the rustle of paper. The promoter's mouth moves but no audible speech. No dialogue, no subtitles, no added on-screen text.",
-      "estado": "pendiente",
-      "imagenes": []
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado por el video v2 (las tomas 1 a 5 siguen iguales; cambia la 6 y se suma la 7)."
     },
     {
       "id": "cin_intro_cielo__video_v1_toma_3_panel_3_png",
@@ -637,8 +661,9 @@
       "modelo": "veo-3.1",
       "parametros": "Frames to Video, 16:9",
       "prompt": "Animate this exact painting. The man in the black suit walks past the grand neoclassical \"GRAND ART GALLERY\" without stopping, turning his head toward the little placard on the easel and the huge swirling sunflower painting, a small intrigued smile on his face. A few bright clouds drift across the deep blue sky. Camera: low angle, slow lateral tracking as he passes, the facade sliding by.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden sunlight, saturated blues and golds. Keep the exact look of the start frame, including the text on the sign and the placard; never photoreal, never 3D.\nAudio: footsteps on cobblestones, distant street murmur, a gentle breeze. No dialogue, no speech. No subtitles, no added on-screen text.",
-      "estado": "pendiente",
-      "imagenes": []
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado por el video v2 (las tomas 1 a 5 siguen iguales; cambia la 6 y se suma la 7)."
     },
     {
       "id": "cin_intro_cielo__video_v1_toma_4_panel_4_png",
@@ -648,8 +673,9 @@
       "modelo": "veo-3.1",
       "parametros": "Frames to Video, 16:9",
       "prompt": "Animate this exact painting. In the foreground the man in the black suit, in profile, slows down and peers at the run-down \"BAR 27\": its boarded window, cobwebs, peeling posters and dark open doorway. A loose poster flutters and the old round sign creaks on its bracket. He raises his eyebrows, curious and a little amused, then turns away and keeps walking, leaving the frame. Camera: static, fisheye, a slight drift as he walks off.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden street, the bar the only cold and shabby spot. Keep the exact look of the start frame, including the sign; never photoreal, never 3D.\nAudio: the creak of the sign, a cobweb-dusty draft from the doorway, the street murmur fading. No dialogue, no speech. No subtitles, no added on-screen text.",
-      "estado": "pendiente",
-      "imagenes": []
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado por el video v2 (las tomas 1 a 5 siguen iguales; cambia la 6 y se suma la 7)."
     },
     {
       "id": "cin_intro_cielo__video_v1_toma_5_panel_5_png",
@@ -659,8 +685,9 @@
       "modelo": "veo-3.1",
       "parametros": "Frames to Video, 16:9",
       "prompt": "Animate this exact painting. Edgar Allan Poe stands with an open book, reciting with theatrical gravity; the raven on the railing beside him shifts and ruffles its feathers. In the foreground, seen from behind, the man in the black suit listens, fascinated, leaning in slightly. Suddenly a red microphone stand swings in from outside the frame behind him and bonks him on the top of the head with a comic cartoon thud; his knees buckle and the image cuts to black on the impact. Nobody else notices. Camera: static, a sharp camera shake on the hit.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden light, golden clouds, comic slapstick timing, no blood, no gore. Keep the exact look of the start frame; never photoreal, never 3D.\nAudio: a hushed crowd, a raven's caw, then a loud hollow metallic BONK and instant silence on black. Poe's mouth moves but no audible speech. No dialogue, no subtitles, no added on-screen text.",
-      "estado": "pendiente",
-      "imagenes": []
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado por el video v2 (las tomas 1 a 5 siguen iguales; cambia la 6 y se suma la 7)."
     },
     {
       "id": "cin_intro_cielo__video_v1_toma_6_panel_6_png",
@@ -670,7 +697,283 @@
       "modelo": "veo-3.1",
       "parametros": "Frames to Video, 16:9",
       "prompt": "Animate this exact painting. Fade in from black. In a dark, dusty, ruined bar lit by a single swinging bare bulb, the man in the black suit sits on a wobbly stool with a cloth sack over his head, slowly coming to, his hands twitching on his knees. Beside him, the slim young man with long messy blond hair, a worn cardigan and ripped jeans leans in and pulls the sack off his head in one tug, revealing his blinking, surprised, curious face. The blond man's face stays hidden behind his hair. The bulb sways, throwing moving shadows across the cobwebbed bottles and the guitar on the wall. Camera: low angle, static, a slow push-in on the seated man as the sack comes off.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, cold blue-green shadows, one dim warm bulb as the only light. Keep the exact look of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, dust settling, a muffled cough, the rustle of the sack. No dialogue, no speech, no music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado por el video v2 (las tomas 1 a 5 siguen iguales; cambia la 6 y se suma la 7)."
+    },
+    {
+      "id": "cin_intro_cielo__storyboard_v9_panel_7_los_del_bar",
+      "fecha": "2026-10-05",
+      "etiqueta": "storyboard v9 · panel 7 · Los del bar",
+      "herramienta": "midjourney",
+      "modelo": "v8.2",
+      "prompt": "Inside a small, ruined, dark bar in heaven. Hand painted 2D game cinematic frame, first person point of view of a man sitting on a wobbly wooden chair: at the bottom edge of the frame, his own knees in black suit trousers and his hands on them; at the left edge, a hand in a worn cardigan sleeve still holding the cloth sack that was just pulled off his head. In front of him, around a battered table with half empty glasses and a dusty bottle, four legendary rock musicians of the late sixties sit and stare at him in silence, half hidden in deep shadow, only the edges of their faces and clothes caught by a single dim bare bulb swinging above. From left to right: a man with a huge afro, a colorful headband and a psychedelic military jacket with gold braid, a left handed white electric guitar leaning against his chair, the sharpest and most solid of the four; a brooding man with a dark curly lion mane, bare chest under an open black leather jacket, leather trousers and a concho belt, slightly faded; a woman with long wild frizzy hair woven with feathers, small round tinted glasses, layers of beaded necklaces and wide bell sleeves, a bottle in her hand, slightly faded; a man with a blond bowl haircut and heavy bangs, a mod striped jacket and a silk scarf, a teardrop shaped guitar on his lap, almost completely transparent, the wall showing through him. They look tired and dimmed, legends running out of light. Grimy crumbling walls, cobwebbed bottles behind a crooked bar counter, faded rock posters, an electric guitar hanging on the wall. Low key lighting, deep cold blue-green shadows, one small warm pool of light from the bulb. No straight lines. Muted gouache texture, soft outlines.",
       "estado": "pendiente",
+      "nota": "Agregado el 2026-10-05. Los cuatro del Club 27 caracterizados y en penumbras, sin nombres en el prompt.",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v2_toma_1_panel_1_png",
+      "fecha": "2026-10-05",
+      "etiqueta": "video v2 · toma 1 · panel-1.png",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video, 16:9",
+      "prompt": "Animate this exact painting. Seen from behind, the man in the black suit stands before the towering golden wrought-iron gate under the arched sign \"HEAVEN OF PREMATURE DEATHS\". He tilts his head back, taking it in, then the gate's two hinged leaves slowly swing open inward on their own like ordinary double doors, blinding golden light pouring through, and he takes a hesitant, curious step forward into the light. Camera: static, a slow push-in behind his shoulders following him through the gate. Keep the sign text exactly as in the start frame.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, jagged geometric clouds, warm golden light, saturated golden yellows and deep violets. Keep the exact look of the start frame; never photoreal, never 3D.\nAudio: a soft celestial choir swell, the creak of the heavy gate, a light wind. No dialogue, no speech, no music with lyrics. No subtitles, no added on-screen text.",
+      "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v2_toma_2_panel_2_png",
+      "fecha": "2026-10-05",
+      "etiqueta": "video v2 · toma 2 · panel-2.png",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video, 16:9",
+      "prompt": "Animate this exact painting. The man in the black suit walks slowly along the golden street of heaven, looking up and around in wonder, eyebrows raised, curious, never sad. Beside the pink and turquoise rococo \"SALON OF THE BEHEADED\", the cheerful promoter in a powdered wig and turquoise livery steps toward him and holds out a flyer; the man takes it without stopping, still looking around. In the shop window and on the street, the aristocrats carrying their own heads under their arms nod and smile; the heads chat and wink. Camera: slow tracking shot alongside him, slight low angle.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden light, pastel pinks, turquoise and gold, comic and cheerful, clean cartoon necks, no blood. Keep the exact look of the start frame; never photoreal, never 3D.\nAudio: lively street murmur, a harpsichord minuet playing from the shop, the rustle of paper. The promoter's mouth moves but no audible speech. No dialogue, no subtitles, no added on-screen text.",
+      "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v2_toma_3_panel_3_png",
+      "fecha": "2026-10-05",
+      "etiqueta": "video v2 · toma 3 · panel-3.png",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video, 16:9",
+      "prompt": "Animate this exact painting. The man in the black suit walks past the grand neoclassical \"GRAND ART GALLERY\" without stopping, turning his head toward the little placard on the easel and the huge swirling sunflower painting, a small intrigued smile on his face. A few bright clouds drift across the deep blue sky. Camera: low angle, slow lateral tracking as he passes, the facade sliding by.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden sunlight, saturated blues and golds. Keep the exact look of the start frame, including the text on the sign and the placard; never photoreal, never 3D.\nAudio: footsteps on cobblestones, distant street murmur, a gentle breeze. No dialogue, no speech. No subtitles, no added on-screen text.",
+      "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v2_toma_4_panel_4_png",
+      "fecha": "2026-10-05",
+      "etiqueta": "video v2 · toma 4 · panel-4.png",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video, 16:9",
+      "prompt": "Animate this exact painting. In the foreground the man in the black suit, in profile, slows down and peers at the run-down \"BAR 27\": its boarded window, cobwebs, peeling posters and dark open doorway. A loose poster flutters and the old round sign creaks on its bracket. He raises his eyebrows, curious and a little amused, then turns away and keeps walking, leaving the frame. Camera: static, fisheye, a slight drift as he walks off.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden street, the bar the only cold and shabby spot. Keep the exact look of the start frame, including the sign; never photoreal, never 3D.\nAudio: the creak of the sign, a cobweb-dusty draft from the doorway, the street murmur fading. No dialogue, no speech. No subtitles, no added on-screen text.",
+      "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v2_toma_5_panel_5_png",
+      "fecha": "2026-10-05",
+      "etiqueta": "video v2 · toma 5 · panel-5.png",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video, 16:9",
+      "prompt": "Animate this exact painting. Edgar Allan Poe stands with an open book, reciting with theatrical gravity; the raven on the railing beside him shifts and ruffles its feathers. In the foreground, seen from behind, the man in the black suit listens, fascinated, leaning in slightly. Suddenly a red microphone stand swings in from outside the frame behind him and bonks him on the top of the head with a comic cartoon thud; his knees buckle and the image cuts to black on the impact. Nobody else notices. Camera: static, a sharp camera shake on the hit.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden light, golden clouds, comic slapstick timing, no blood, no gore. Keep the exact look of the start frame; never photoreal, never 3D.\nAudio: a hushed crowd, a raven's caw, then a loud hollow metallic BONK and instant silence on black. Poe's mouth moves but no audible speech. No dialogue, no subtitles, no added on-screen text.",
+      "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v2_toma_6_panel_6_png",
+      "fecha": "2026-10-05",
+      "etiqueta": "video v2 · toma 6 · panel-6.png",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video, 16:9",
+      "prompt": "Animate this exact painting. Fade in from black. In a dark, dusty, ruined bar lit by a single swinging bare bulb, the man in the black suit sits slumped on a wobbly stool with a cloth sack over his head, his hands twitching on his knees as he comes to. Beside him, the slim young man with long messy blond hair, a worn cardigan and ripped jeans leans in and pulls the sack off his head in one tug; his own face stays hidden behind his hair. The seated man's head lolls up into the light: his eyes are shut, his eyelids flutter. The camera pushes in fast toward his face and ends on an extreme close-up of his eyes slowly starting to open. Camera: low angle, then a fast push-in to his eyes.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, cold blue-green shadows, one dim warm bulb as the only light. Keep the exact look of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, the rough rustle of the sack, a sharp intake of breath. No dialogue, no speech, no music. No subtitles, no added on-screen text.",
+      "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v2_toma_7_panel_7_png",
+      "fecha": "2026-10-05",
+      "etiqueta": "video v2 · toma 7 · panel-7.png",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video, 16:9",
+      "prompt": "Animate this exact painting as a first person point of view, through the eyes of the man who just had the sack pulled off his head. Start in black: his eyelids open, close and open again, dark eyelid edges sweeping across the top and bottom of the frame. Everything is blurry and doubled at first, the swinging bulb a smeared warm glow. With each blink the image comes slowly into focus, until it settles sharp on what is in front of him: four legendary rock musicians sitting around a battered table in deep shadow, staring at him in silence, only the edges of their faces caught by the swinging bulb. The one with the huge afro and the headband is the most solid; the one with the blond bowl haircut is almost transparent, flickering faintly. Hold on them for a beat. Camera: handheld point of view, a slight dizzy sway that settles as the focus sharpens.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, low key lighting, deep cold blue-green shadows, one small warm pool of light from the bulb. Keep the exact look of the start frame; never photoreal, never 3D.\nAudio: muffled, underwater sound that clears with each blink; the creak of the bulb, ice settling in a glass, silence. No dialogue, no speech, no music. No subtitles, no added on-screen text.",
+      "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v2_opcion_b_tomas_6_y_7_en_una_pan",
+      "fecha": "2026-10-05",
+      "etiqueta": "video v2 · opción B · tomas 6 y 7 en una (panel-6 → panel-7)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video, inicio y fin, 16:9",
+      "prompt": "Animate from the start frame to the end frame. In a dark, ruined bar lit by a single swinging bulb, the slim young man with long messy blond hair and a worn cardigan pulls the cloth sack off the head of the man in the black suit sitting on a stool; his own face stays hidden behind his hair. The camera pushes into the seated man's face, into his eyes, and goes black as he blinks. Then we see through his eyes: blurry, doubled, eyelids fluttering at the top and bottom of the frame, until the image focuses on four legendary rock musicians sitting around a table in deep shadow, staring at him in silence, the one with the blond bowl haircut almost transparent. Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, cold blue-green shadows, one dim warm bulb. Never photoreal, never 3D. Audio: rustle of the sack, muffled sound clearing with each blink, the creak of the bulb. No dialogue, no speech, no music. No subtitles, no added on-screen text.",
+      "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v2_toma_10b_el_trato_lineas_4_5_y_",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v2 · toma 10b · el trato (líneas 4, 5 y 6)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio intro-10_ultimo.png, fin intro-11_primero.png, 16:9, 8 s",
+      "prompt": "Animate from the start frame to the end frame as one continuous first person point of view, through the eyes of the man sitting at the table. Same dark, ruined bar, the same single bare bulb above, the same three musicians in the same places: on the left the man with the big afro and colorful headband holding a white guitar, in the center the man with the dark curly mane and open black leather jacket, on the right the woman with feathers in her hair and round tinted glasses.\n0 to 1.5 seconds: the viewer's hands at the bottom of the frame lift a little from the table, palms up, in a questioning gesture.\n1.5 to 6 seconds: the man in the center leans slowly forward into the light of the bulb, looks straight into the camera with grave intensity and speaks, his mouth moving, tapping the table once with his finger. The other two stop smiling and watch him in silence.\n6 to 7.5 seconds: the viewer's hands pull back slightly and hesitate. The woman with feathers raises an eyebrow; the man with the afro starts to grin.\n7.5 to 8 seconds: everyone settles back into the exact positions of the end frame.\nCamera: handheld point of view, small natural head movements, no cuts.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes and colors of the start and end frames; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a finger tapping wood, a quiet room. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Le faltaba la línea 3 de Morrison (\"You're dead. But you can go back.\"). Reemplazado por los clips 10b-A y 10b-B."
+    },
+    {
+      "id": "cin_intro_cielo__video_v2_toma_10b_a_morrison_la_pregunta",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v2 · toma 10b-A · Morrison, la pregunta y la misión (líneas 3, 4 y 5)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio intro-10_ultimo.png, 16:9, 8 s",
+      "prompt": "Animate this exact painting as one continuous first person point of view, through the eyes of the man sitting at the table. Same dark, ruined bar, the same single bare bulb above, the same three musicians in the same places: on the left the man with the big afro and colorful headband holding a white guitar, in the center the man with the dark curly mane and open black leather jacket, on the right the woman with feathers in her hair and round tinted glasses.\n0 to 2.3 seconds: the man in the center looks straight into the camera and speaks calmly, his mouth moving, with a faint dry smile; the other two watch.\n2.3 to 3.7 seconds: the man in the center stops talking. The viewer's hands at the bottom of the frame lift a little from the table, palms up, in a questioning gesture.\n3.7 to 8 seconds: the man in the center leans slowly forward into the light of the bulb, his face now serious, looks straight into the camera and speaks again with grave intensity, his mouth moving, tapping the table once with his finger. The other two stop smiling and watch him in silence.\nCamera: handheld point of view, small natural head movements, no cuts.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes and colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a finger tapping wood, a quiet room. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "El autor borró intro-9, 10 y 11 del montaje y rehace todos los clips del diálogo desde cero (2026-10-08)."
+    },
+    {
+      "id": "cin_intro_cielo__video_v2_toma_10b_b_y_si_digo_que_no_lin",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v2 · toma 10b-B · ¿Y si digo que no? (línea 6)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio último cuadro de 10b-A, fin intro-11_primero.png, 16:9",
+      "prompt": "Animate from the start frame to the end frame as one continuous first person point of view, through the eyes of the man sitting at the table. Same dark, ruined bar, same bulb, the same three musicians in the same places.\n0 to 2.5 seconds: the viewer's hands at the bottom of the frame pull back slightly from the table and hesitate, fingers half closed, as if doubting. Nobody speaks.\n2.5 to 5 seconds: the man in the center leans back into the shadow. The woman with feathers in her hair raises an eyebrow; the man with the big afro and headband exchanges a knowing look with her and starts to grin.\n5 to 8 seconds: everyone settles into the exact positions of the end frame and holds still.\nCamera: handheld point of view, small natural head movements, no cuts.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes and colors of the start and end frames; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a quiet room. No voices, no speech, no music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "El autor borró intro-9, 10 y 11 del montaje y rehace todos los clips del diálogo desde cero (2026-10-08)."
+    },
+    {
+      "id": "cin_intro_cielo__video_v3_clip_a_el_bar_en_ruinas_linea_4",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v3 · clip A · el bar en ruinas (línea 4)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio intro-9_corte.png (intro-9 a 6,8 s), fin intro-10_primero.png, 16:9, 8 s",
+      "prompt": "Animate from the start frame to the end frame as one continuous first person point of view, through the eyes of the man sitting at the table, who has just had a sack pulled off his head.\n0 to 1.5 seconds: he looks away from the three musicians at the table and slowly turns his head to the left, taking in the bar around him for the first time.\n1.5 to 6 seconds: a slow, curious look around the ruined bar: thick cobwebs hanging from the ceiling, dusty broken bottles on crooked shelves behind a cracked bar counter, faded rock posters peeling off the walls, a dead neon sign with half its letters missing, an old jukebox covered in dust, chairs stacked upside down on empty tables, a hole in the ceiling with a thin beam of cold light. Everything is crooked, abandoned and falling apart. The single bare bulb sways, its light sliding over the wreckage.\n6 to 8 seconds: his gaze swings back to the table and settles on the three musicians, in the exact positions of the end frame, who are watching him in silence.\nCamera: handheld point of view, slow head turn with small natural movements, no cuts. The musicians do not speak.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes with no straight lines, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact look, faces and colors of the start and end frames; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, dust falling, a distant drip of water, wood groaning. No voices, no speech, no music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "El autor borró intro-9, 10 y 11 del montaje y rehace todos los clips del diálogo desde cero (2026-10-08)."
+    },
+    {
+      "id": "cin_intro_cielo__video_v3_clip_1_se_acuerda_y_janis_le_da",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v3 · clip 1 · se acuerda y Janis le da la bienvenida (líneas 1, 2 y 3)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio intro-8.1_ultimo.png, 16:9, 8 s",
+      "prompt": "Animate this exact painting as one continuous first person point of view, through the eyes of a man sitting at a table in a dark, ruined bar, with a single bare bulb swaying above. Across the table sit three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. The view is clear and in focus.\n0 to 3 seconds: he looks down at his own hands resting on the edge of the table at the bottom of the frame, turns them over slowly and flexes his fingers, as if remembering what they used to do.\n3 to 4.5 seconds: he raises his gaze back to the three musicians, looking around them with a puzzled tilt of the head.\n4.5 to 8 seconds: the woman with feathers in her hair leans forward into the light of the bulb with a warm, crooked smile and speaks to him, her mouth moving, opening one hand toward the room as if presenting the place. The other two watch him in silence.\nCamera: handheld point of view, small natural head movements, no cuts.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes and colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a quiet room. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.",
+      "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v3_clip_2_el_bar_en_ruinas_linea_4",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v3 · clip 2 · el bar en ruinas (línea 4)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio y fin CLIP_1_ultimo.png, 16:9, 8 s",
+      "prompt": "Animate from the start frame to the end frame as one continuous first person point of view, through the eyes of the man sitting at the table in the dark bar, facing the three musicians.\n0 to 1.5 seconds: he looks away from the three musicians and slowly turns his head to the left, taking in the bar around him for the first time.\n1.5 to 6 seconds: a slow, curious look around the ruined bar: thick cobwebs hanging from the ceiling, dusty broken bottles on crooked shelves behind a cracked bar counter, faded rock posters peeling off the walls, a dead neon sign with half its letters missing, an old jukebox covered in dust, chairs stacked upside down on empty tables, a hole in the ceiling with a thin beam of cold light. Everything is crooked, abandoned and falling apart. The single bare bulb sways, its light sliding over the wreckage.\n6 to 8 seconds: his gaze swings back to the table and settles on the three musicians, in the exact positions of the end frame, who are watching him in silence.\nCamera: handheld point of view, slow head turn with small natural movements, no cuts. Nobody speaks.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes with no straight lines, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes and colors of the start and end frames; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, dust falling, a distant drip of water, wood groaning. No voices, no speech, no music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado por un clip de 10 s que junta el bar en ruinas y la explicación de Morrison y Hendrix (2026-10-08)."
+    },
+    {
+      "id": "cin_intro_cielo__video_v3_clip_2_las_ruinas_de_que_vive_e",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v3 · clip 2 · las ruinas, de qué vive el bar y se apagan (líneas 4, 5 y 6)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio CLIP_1_ultimo.png, 16:9, 10 s",
+      "prompt": "Animate this exact painting as one continuous first person point of view, through the eyes of the man sitting at the table in the dark bar, facing three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses.\n0 to 3 seconds: he looks away from the table and slowly turns his head around the ruined bar: thick cobwebs hanging from the ceiling, dusty broken bottles on crooked shelves behind a cracked bar counter, faded rock posters peeling off the walls, a dead neon sign with half its letters missing, an old jukebox covered in dust, chairs stacked upside down on empty tables. Everything is crooked, abandoned and falling apart.\n3 to 3.5 seconds: his gaze swings back to the table.\n3.5 to 8.5 seconds: the man in the center leans forward into the light of the swaying bulb and speaks to him with weary gravity, his mouth moving, gesturing with one hand toward the empty, dusty room. The other two lower their eyes.\n8.5 to 10 seconds: the man with the afro looks up and says something short and sad, his mouth moving. As he speaks, the three musicians flicker and turn faintly translucent for a moment, as if they were fading away, then become solid again.\nCamera: handheld point of view, small natural head movements, no cuts.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes with no straight lines, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes and colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, dust falling, wood groaning, a faint electrical hum when they flicker. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado por la misma toma con el diálogo exacto en inglés dentro del prompt (2026-10-08)."
+    },
+    {
+      "id": "cin_intro_cielo__video_v3_clip_2_con_dialogo_lineas_4_5_y",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v3 · clip 2 · con diálogo (líneas 4, 5 y 6)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio CLIP_1_ultimo.png, 16:9, 10 s",
+      "prompt": "Animate this exact painting as one continuous first person point of view, through the eyes of the man sitting at the table in the dark bar, facing three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses.\n0 to 3 seconds: he looks away from the table and slowly turns his head around the ruined bar: thick cobwebs hanging from the ceiling, dusty broken bottles on crooked shelves behind a cracked bar counter, faded rock posters peeling off the walls, a dead neon sign with half its letters missing, an old jukebox covered in dust, chairs stacked upside down on empty tables. Everything is crooked, abandoned and falling apart. The viewer, off-screen, says quietly: \"But… this place is falling apart.\"\n3 to 3.5 seconds: his gaze swings back to the table.\n3.5 to 8.5 seconds: the man in the center leans forward into the light of the swaying bulb, gestures with one hand toward the empty, dusty room and says with weary gravity: \"This bar lives on every rock song played down there. Since the Event, there's been none.\" The other two lower their eyes.\n8.5 to 10 seconds: the man with the afro looks up and says, sad and quiet: \"And we're fading out.\" As he speaks, the three musicians flicker and turn faintly translucent for a moment, as if they were fading away, then become solid again.\nCamera: handheld point of view, small natural head movements, no cuts.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes with no straight lines, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes and colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, dust falling, wood groaning, a faint electrical hum when they flicker. Lip movements match the dialogue above, word by word. No music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Hendrix ya no dice \"And we're fading out\" ni titilan: ahora \"When that bulb goes out, so do we.\" y parpadea la lamparita (2026-10-08)."
+    },
+    {
+      "id": "cin_intro_cielo__video_v3_clip_2_la_lamparita_lineas_4_5_",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v3 · clip 2 · la lamparita (líneas 4, 5 y 6)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio CLIP_1_ultimo.png, 16:9, 10 s",
+      "prompt": "Animate this exact painting as one continuous first person point of view, through the eyes of the man sitting at the table in the dark bar, facing three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses.\n0 to 3 seconds: he looks away from the table and slowly turns his head around the ruined bar: thick cobwebs hanging from the ceiling, dusty broken bottles on crooked shelves behind a cracked bar counter, faded rock posters peeling off the walls, a dead neon sign with half its letters missing, an old jukebox covered in dust, chairs stacked upside down on empty tables. Everything is crooked, abandoned and falling apart. The viewer, off-screen, says quietly: \"But… this place is falling apart.\"\n3 to 3.5 seconds: his gaze swings back to the table.\n3.5 to 8.5 seconds: the man in the center leans forward into the light of the swaying bulb, gestures with one hand toward the empty, dusty room and says with weary gravity: \"This bar lives on every rock song played down there. Since the Event, there's been none.\" The other two lower their eyes.\n8.5 to 10 seconds: the man with the afro nods up toward the single bare bulb above the table and says, quiet and serious: \"When that bulb goes out, so do we.\" The bulb flickers once, briefly, then keeps swaying. The three musicians stay solid and still.\nCamera: handheld point of view, small natural head movements, no cuts.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes with no straight lines, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes and colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, dust falling, wood groaning, a faint electrical buzz when the bulb flickers. Lip movements match the dialogue above, word by word. No music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado: el autor pidió hacer hincapié en que le hablan a la cámara (2026-10-08)."
+    },
+    {
+      "id": "cin_intro_cielo__video_v3_clip_2_le_hablan_a_camara_linea",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v3 · clip 2 · le hablan a cámara (líneas 4, 5 y 6)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio CLIP_1_ultimo.png, 16:9, 10 s",
+      "prompt": "Animate this exact painting as one continuous first person point of view, through the eyes of the man sitting at the table in the dark bar, facing three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses.\n0 to 3 seconds: he looks away from the table and slowly turns his head around the ruined bar: thick cobwebs hanging from the ceiling, dusty broken bottles on crooked shelves behind a cracked bar counter, faded rock posters peeling off the walls, a dead neon sign with half its letters missing, an old jukebox covered in dust, chairs stacked upside down on empty tables. Everything is crooked, abandoned and falling apart. The viewer, off-screen, says quietly: \"But… this place is falling apart.\"\n3 to 3.5 seconds: his gaze swings back to the table.\n3.5 to 8.5 seconds: the man in the center leans forward into the light of the swaying bulb, looks straight into the camera, holding eye contact with the viewer the whole time, gestures with one hand toward the empty, dusty room and says directly to the camera, with weary gravity: \"This bar lives on every rock song played down there. Since the Event, there's been none.\" The other two keep looking at the camera too.\n8.5 to 10 seconds: the man with the afro glances up at the single bare bulb above the table, then looks straight back into the camera and says directly to the viewer, quiet and serious: \"When that bulb goes out, so do we.\" The bulb flickers once, briefly, then keeps swaying. The three musicians stay solid and still.\nCamera: handheld point of view, small natural head movements, no cuts. Every time a musician speaks, they speak to the camera, looking straight into the lens, as if talking to the viewer face to face; they never look at each other while speaking.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes with no straight lines, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes and colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, dust falling, wood groaning, a faint electrical buzz when the bulb flickers. Lip movements match the dialogue above, word by word. No music. No subtitles, no added on-screen text.",
+      "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v3_clip_3_el_trato_y_y_si_digo_que",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v3 · clip 3 · el trato y ¿y si digo que no? (líneas 7 y 8)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio CLIP_2_ultimo.png, 16:9, 8 s",
+      "prompt": "Animate this exact painting as one continuous first person point of view, through the eyes of the man sitting at the table in the dark, ruined bar, facing three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. A single bare bulb sways above the table.\n0 to 5.5 seconds: the man in the center leans forward into the light of the bulb, rests both forearms on the table, looks straight into the camera, holding eye contact with the viewer the whole time, and says directly to the camera, slow and serious, like making a deal: \"We'll give you your life back. In return, give real music back to the world.\" He taps the table once with his finger on the last word. The other two also look straight at the camera, waiting for an answer.\n5.5 to 6.5 seconds: silence. The viewer's hands at the bottom of the frame lift slightly from the table and hesitate, fingers half closed.\n6.5 to 8 seconds: the viewer, off-screen, asks with a doubtful voice: \"And what if I say no?\" At that moment the bulb above the table flickers once, briefly. The three musicians exchange a quick glance, then look back at the camera; the man with the afro starts to grin.\nCamera: handheld point of view, small natural head movements, no cuts. Every time a musician speaks, they speak to the camera, looking straight into the lens, as if talking to the viewer face to face; they never look at each other while speaking.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes with no straight lines, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes and colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a finger tapping wood, a faint electrical buzz when the bulb flickers. Lip movements match the dialogue above, word by word. No music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Flow le puso la voz en off de Cristian (\"And what if I say no?\") al guitarrista. Reemplazado por una versión sin las líneas en off: el autor las agrega después (2026-10-08)."
+    },
+    {
+      "id": "cin_intro_cielo__video_v3_clip_3_el_trato_sin_la_voz_en_o",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v3 · clip 3 · el trato, sin la voz en off (línea 7)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio CLIP_2_ultimo.png, 16:9, 8 s",
+      "prompt": "Animate this exact painting as one continuous first person point of view, through the eyes of the man sitting at the table in the dark, ruined bar, facing three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. A single bare bulb sways above the table.\n0 to 5.5 seconds: the man in the center leans forward into the light of the bulb, rests both forearms on the table, looks straight into the camera, holding eye contact with the viewer the whole time, and says directly to the camera, slow and serious, like making a deal: \"We'll give you your life back. In return, give real music back to the world.\" He taps the table once with his finger on the last word. The other two also look straight at the camera, waiting for an answer.\n5.5 to 6.5 seconds: silence. The viewer's hands at the bottom of the frame lift slightly from the table and hesitate, fingers half closed.\n6.5 to 8 seconds: nobody at the table speaks; all three keep their mouths closed. The bulb above the table flickers once, briefly. The three musicians exchange a quick glance, then look back at the camera in silence; the man with the afro starts to grin, lips closed.\nCamera: handheld point of view, small natural head movements, no cuts. Every time a musician speaks, they speak to the camera, looking straight into the lens, as if talking to the viewer face to face; they never look at each other while speaking.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes with no straight lines, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes and colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a finger tapping wood, a faint electrical buzz when the bulb flickers. Only the man in the center speaks, and only in the first part; his lip movements match his line word by word. No other voice. No music. No subtitles, no added on-screen text.",
+      "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v3_clip_4_los_oficinistas_y_el_zur",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v3 · clip 4 · los oficinistas y el zurdo (líneas 9 y 10)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio CLIP_3_ultimo.png, 16:9, 8 s",
+      "prompt": "Animate this exact painting as one continuous first person point of view, through the eyes of the man sitting at the table in the dark, ruined bar, facing three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. A single bare bulb sways above the table.\n0 to 3.8 seconds: the man with the afro leans back in his chair with a wide, mischievous grin, sweeps one arm slowly across the empty, dusty bar as if presenting a luxury hotel, then looks straight into the camera and says directly to the viewer, with mock enthusiasm: \"There's a heaven for office workers. You'll love it.\" The other two smirk, looking at the camera.\n3.8 to 6 seconds: silence. Nobody at the table speaks; all three keep their mouths closed and keep looking at the camera, as if listening to a question.\n6 to 8 seconds: the man with the afro slowly looks down at his own hands on the white guitar, frowning, puzzled, studying how he is holding it, as if noticing something wrong for the first time. The man in the center and the woman with feathers turn their heads and stare at him. Nobody speaks. Hold on this awkward moment.\nCamera: handheld point of view, small natural head movements, no cuts. When the man with the afro speaks, he speaks to the camera, looking straight into the lens, as if talking to the viewer face to face.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes with no straight lines, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes, the guitar and the colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a quiet room. Only the man with the afro speaks, and only in the first part; his lip movements match his line word by word. No other voice. No music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado: cámara fija, sin volver a mostrar el bar; Hendrix gesticula con las manos sin barrer el lugar (2026-10-08)."
+    },
+    {
+      "id": "cin_intro_cielo__video_v3_clip_4_camara_fija_lineas_9_y_1",
+      "fecha": "2026-10-08",
+      "etiqueta": "video v3 · clip 4 · cámara fija (líneas 9 y 10)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio CLIP_3_ultimo.png, 16:9, 8 s",
+      "prompt": "Animate this exact painting as one continuous first person point of view, through the eyes of the man sitting at the table in the dark, ruined bar, facing three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. A single bare bulb sways above the table.\n0 to 3.8 seconds: the man with the afro leans back in his chair with a wide, mischievous grin and moves his hands in the air in a grand, theatrical gesture, as if presenting a luxury hotel, while looking straight into the camera and saying directly to the viewer, with mock enthusiasm: \"There's a heaven for office workers. You'll love it.\" The other two smirk, looking at the camera.\n3.8 to 6 seconds: silence. Nobody at the table speaks; all three keep their mouths closed and keep looking at the camera, as if listening to a question.\n6 to 8 seconds: the man with the afro slowly looks down at his own hands on the white guitar, frowning, puzzled, studying how he is holding it, as if noticing something wrong for the first time. The man in the center and the woman with feathers turn their heads and stare at him. Nobody speaks. Hold on this awkward moment.\nCamera: completely static, locked off, the framing of the start frame held for the whole clip: no pan, no tilt, no zoom, no head movement. The camera never turns away from the table and never shows the rest of the bar. No cuts. When the man with the afro speaks, he speaks to the camera, looking straight into the lens, as if talking to the viewer face to face.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes with no straight lines, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes, the guitar and the colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a quiet room. Only the man with the afro speaks, and only in the first part; his lip movements match his line word by word. No other voice. No music. No subtitles, no added on-screen text.",
+      "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v3_alternativa_a_intro_7_2_gardel_",
+      "fecha": "2026-10-11",
+      "etiqueta": "video v3 · alternativa a intro-7.2 · Gardel en vez de Poe",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio intro-7.2_inicio.png, 16:9, 10 s",
+      "prompt": "ARG — cin_intro_cielo · video v3 · ALTERNATIVA a intro-7.2 (el Poe Show) · Google Flow (Veo 3.1)\nPrueba del autor, 2026-10-11: en vez de Poe, Cristian se cruza con Gardel cantando un tango con un\nguitarrista de guitarra criolla, y ahí le pegan. Se genera para comparar con el clip de Poe.\n\nModo: Frames to Video. Inicio: intro-7.2_inicio.png (el mismo primer cuadro del clip de Poe, para que\nempalme igual con intro-6.5). 16:9, 10 s.\nEl golpe tiene que caer cerca del segundo 9, como en el de Poe: el desmayo del montaje\n(transiciones_blender.py, GOLPE_SEG) está armado sobre ese segundo.\nLa letra del tango es inventada a propósito: las de Gardel y Le Pera todavía tienen derechos en EE. UU.\n\n=== PROMPT ===\nAnimate this exact painting. The man in the black suit with messy shaggy dark brown hair, close to the run-down \"BAR 27\", turns away from it and keeps walking down the bright golden street of heaven, seen from behind, the camera following over his shoulder. He hears music and drifts toward a small crowd of dead people in 1930s clothes gathered on a sunny corner, and stops at the back of the crowd, fascinated, leaning in.\nOn a low crooked wooden platform: an old guitarist with a grey mustache, dark waistcoat and rolled-up sleeves sits on a wicker chair playing a nylon-string Spanish classical guitar. Standing beside him, a 1930s Argentine tango singer with slicked-back glossy black hair, a pearl-grey fedora tilted to one side, a broad warm grin, a dark double-breasted suit and a white silk scarf sings with one hand on his chest and the other open toward the crowd. In front of the platform, a hand-painted wooden sign leans against an open guitar case full of coins: \"Gardel PWYW\".\nAt about the 9 second mark, a colorful striped club swings in from the left edge of the frame and bonks the man in the black suit on the top of the head with a comic cartoon thud; his knees buckle and the image cuts to black on the impact. Nobody else notices; the singer keeps singing.\nCamera: handheld follow behind his shoulder, slowing to a stop at the back of the crowd; a sharp camera shake on the hit.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden sunlight, golden ochres, fiery oranges, deep violet shadows, comic slapstick timing, no blood, no gore. Keep the exact look of the start frame; never photoreal, never 3D. Keep the sign text exactly \"Gardel PWYW\".\nAudio: street murmur, then a live tango: the nylon-string guitar plays a melancholic tango in a minor key and the singer sings in Spanish with a warm, velvety baritone and rolling Rs: \"Aunque el mundo se olvide… el tango no muere jamás.\" The crowd hums along softly. Then a loud hollow BONK and instant silence on black. No subtitles, no added on-screen text other than the sign.",
+      "estado": "pendiente",
+      "nota": "Prueba del autor (2026-10-11) para comparar con el Poe Show; el golpe tiene que caer cerca del segundo 9.",
       "imagenes": []
     }
   ]

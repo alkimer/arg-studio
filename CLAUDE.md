@@ -53,6 +53,11 @@ proyecto"**, y los verbos viven en una subsección adentro. `§10` obligaba a bu
 
 ## Reglas del repo que no son obvias
 
+- **El juego salva LA MÚSICA, no solo el rock.** Está centrado en el rock, pero lo perdido es la
+  música real de todos los géneros: la IA (música de plástico, sin alma) monopolizó radios, redes y
+  plataformas y, con la antena que emite las ondas, la hizo desaparecer. En diálogos y textos sobre
+  lo perdido se dice "la música". **#SAVETHEMUSIC** y **#SAVETHEROCKANDROLL** son parte de la
+  narrativa. Ver el tema central en la sección 8 de `historia_macro.md`.
 - **Nada entra al canon sin aprobación explícita del autor.** Las propuestas viven en `gdd/debates/` y
   `gdd/walkthroughs/` con 🟡; el canon es 📗. Los estados del registro son `aprobado | propuesto | banco
   | archivado | descartado`.

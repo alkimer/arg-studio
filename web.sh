@@ -8,7 +8,7 @@
 #
 set -euo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")"
-v
+
 PUERTO=8777
 ABRIR=1
 
