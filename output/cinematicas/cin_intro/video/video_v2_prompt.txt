@@ -1,0 +1,36 @@
+SCENE: ARG Intro — Tocho's morning and the piano
+DURATION: 15 seconds
+STYLE: 2D hand-drawn point-and-click adventure cartoon, thick irregular ink outlines, flat two-tone cel shading, dry-brush texture, crooked leaning shapes with no straight lines, fisheye distortion, saturated palette; cold toxic-green light at home, purple-orange sunset on the street, every musical instrument rock-red. Animate the drawings as a 2D cartoon: never photoreal, never 3D.
+
+REFERENCES: @Storyboard_v9 (image 1) is the shot plan: follow its six panels in order, one panel per shot. @Tocho_Pajama_Sheet (image 2) and @Tocho_Office_Sheet (image 3) lock Tocho's design. @Mirror_Frame (image 4), @Kitchen_Frame (image 5), @Van_Frame (image 6) and @Piano_Frame (image 7) are the exact key frames of shots 2, 3, 4 and 6.
+
+[0:00–0:02.5] EXTREME CLOSE-UP, top-down, static — composition: the glowing phone dominates the frame, Tocho's face behind it on the pillow
+The phone on the nightstand lights up "7:30 Buen día CRISTIAN", its reggaeton sound wave pulsing cold green. @Tocho_Pajama_Sheet lies squashed into the pillow; one bloodshot eye drags itself open.
+
+[0:02.5–0:05] CUT TO: CLOSE-UP into the bathroom mirror, slow push-in — composition: his reflection centered, match @Mirror_Frame
+Tocho brushes his teeth in slow, dead strokes, foam dripping down his chin, staring at his own wrecked face under a flickering green fluorescent tube. The phone on the sink keeps playing.
+
+[0:05–0:07.5] CUT TO: OVER-THE-SHOULDER, eye level, static — composition: the back of his head in the foreground, the glowing TV in the background, match @Kitchen_Frame
+Tocho holds a cereal spoon frozen mid-air; a drop of milk falls. On TV, the pop star in sunglasses poses above the ticker "KELIN DUMA ANUNCIA SU NUEVO SINGLE".
+
+[0:07.5–0:10] CUT TO: WIDE SHOT, high angle, slow pan right — composition: the police van and its ramp dominate, match @Van_Frame
+Cops load red instruments wrapped in "CONFISCADO" tape into the "POLICÍA" van. Two cops push the red upright piano up the ramp; its casters slip off the edge and it tips backwards, breaking free.
+
+[0:10–0:12.5] CUT TO: MEDIUM SHOT, eye level, static — composition: Tocho in the foreground, the steep street behind him
+@Tocho_Office_Sheet walks toward camera in his black suit, eyes closed, humming blissfully with his earbuds in. Behind him, far up the hill, the red piano rolls down toward him while cops scream and wave their arms.
+
+[0:12.5–0:15] CUT TO: EXTREME LOW ANGLE from the asphalt looking uphill, fast push-in — composition: the piano fills the frame, match @Piano_Frame
+The red piano, torn "CONFISCADO" tape flapping and sparks flying from its casters, rolls straight at camera. Tocho spins around, eyes wide, earbuds popping out, briefcase slipping. The piano fills the screen, then HARD CUT TO BLACK one instant before impact.
+Dialogue: "Oh oh." @Tocho_Voice
+
+AUDIO: a tinny generic reggaeton loop from the phone throughout, muffled in the bathroom and kitchen; street sirens from 0:07.5; the rumble of piano casters building to the cut; total silence on black.
+
+ATTACH IN HIGGSFIELD:
+- @Storyboard_v9 — storyboard grid (sb_v9.png)
+- @Tocho_Pajama_Sheet — character sheet (Tocho, pajamas)
+- @Tocho_Office_Sheet — character sheet (Tocho, black suit)
+- @Mirror_Frame — key frame shot 2 (p2_v9.png)
+- @Kitchen_Frame — key frame shot 3 (p2_v8.png)
+- @Van_Frame — key frame shot 4 (p4_v9.png)
+- @Piano_Frame — key frame shot 6 (p6_v9.png)
+- @Tocho_Voice — voice (Tocho: tired, deadpan male voice; no saved voice asset, generated natively)

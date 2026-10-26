@@ -1,0 +1,34 @@
+ARG — cin_intro · voces de Cristian v1 · Google Flow (Veo 3.1)
+Para el diálogo del BAR 27. Solo se usa el AUDIO: la imagen se descarta. Las voces de Cristian van en
+inglés en las dos versiones del video (la de castellano lleva subtítulos).
+
+Modo: Text to Video, 16:9, 8 s. Generar la TOMA A; elegir la que mejor suene y, sobre ESA, usar
+"Extend" con el prompt de la TOMA B, para que la voz sea la misma persona en las cinco frases.
+Pedir 2 a 4 variantes de cada una.
+
+Dónde va cada frase en el video (para recortarla después):
+  1 · I remember now!                 → CLIP 1.2, 0,6–2,4 s (mirándose las manos)
+  2 · What is this place?             → CLIP 1.2, 3,0–4,5 s
+  3 · But… this place is falling apart. → CLIP 2.1, 0,1–2,5 s
+  4 · And what if I say no?           → CLIP 3,   6,5–7,95 s
+  5 · Wait… weren't you left-handed?  → CLIP 4,   4,1–6,1 s
+
+=== TOMA A — Text to Video, 8 s ===
+Close-up of a man in his late thirties with messy dark curly hair and a rumpled black suit, sitting alone at a wooden table in a dim, dusty bar lit by a single bare bulb. He speaks three short lines, alone, in a warm, likeable, slightly husky voice with a natural American accent; natural and unpolished, like a regular guy, never a narrator. Each line is clearly separated by silence.
+0.5 to 2.0 seconds: he looks down at his own hands, suddenly wide-eyed, and says with a rush of joyful disbelief, almost breathless: "I remember now!"
+2.0 to 3.0 seconds: silence, he looks up.
+3.0 to 4.4 seconds: he glances around the room and says quietly, confused, almost to himself: "What is this place?"
+4.4 to 5.4 seconds: silence.
+5.4 to 7.4 seconds: disappointed, with a small pause after the first word: "But… this place is falling apart."
+Camera: static close-up, his face and mouth clearly visible, eye level.
+Style: 2D hand-painted game cinematic, gouache brush texture, warm dim light.
+Audio: only his voice, clean and close to the microphone, quiet room tone. No music, no other voices, no sound effects over his words. No subtitles, no added on-screen text.
+
+=== TOMA B — Extend sobre la toma A elegida, 8 s ===
+The same man, same voice, same close-up, continues alone at the table. Each line is clearly separated by silence.
+0.5 to 1.9 seconds: hesitant but a little defiant, quick: "And what if I say no?"
+1.9 to 4.0 seconds: silence; he stares, then frowns as something dawns on him.
+4.0 to 6.0 seconds: a sudden realization, said completely seriously, deadpan, as if it were the most important question in the world: "Wait… weren't you left-handed?"
+6.0 to 8.0 seconds: silence, a puzzled look.
+Camera: static close-up, his face and mouth clearly visible, eye level.
+Audio: only his voice, the same voice as before, clean and close to the microphone, quiet room tone. No music, no other voices, no sound effects over his words. No subtitles, no added on-screen text.

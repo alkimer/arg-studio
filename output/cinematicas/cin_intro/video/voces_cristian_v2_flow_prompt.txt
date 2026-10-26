@@ -1,0 +1,27 @@
+ARG — cin_intro · voces de Cristian v2 · Google Flow (Veo 3.1)
+Solo para las VOCES: la imagen se descarta, nos quedamos con el audio. Inglés, acento americano.
+v2 (2026-10-09): se sacó toda la descripción visual de la v1 (el bar, el traje, la cámara, el estilo);
+queda una sola frase de imagen, la mínima para que Veo haga hablar a alguien.
+
+Modo: Text to Video, 8 s. Generar la TOMA A (2 a 4 variantes); sobre la que mejor suene, "Extend"
+con la TOMA B, para que sea la misma voz en las cinco frases.
+
+Dónde va cada frase en el video (para recortarla después):
+  1 · I remember now!                   → CLIP 1.2, 0,6–2,4 s
+  2 · What is this place?               → CLIP 1.2, 3,0–4,5 s
+  3 · But… this place is falling apart. → CLIP 2.1, 0,1–2,5 s
+  4 · And what if I say no?             → CLIP 3,   6,5–7,95 s
+  5 · Wait… weren't you left-handed?    → CLIP 4,   4,1–6,1 s
+
+=== TOMA A — Text to Video, 8 s ===
+A man in his late thirties talks alone. Voice: warm, likeable, slightly husky, natural American accent, a regular guy, never a narrator. Three lines, each separated by silence:
+0.5 to 2.0 seconds, a rush of joyful disbelief, almost breathless: "I remember now!"
+3.0 to 4.4 seconds, quiet and confused, almost to himself: "What is this place?"
+5.4 to 7.4 seconds, disappointed, with a small pause after the first word: "But… this place is falling apart."
+Audio: only his voice, clean and close to the microphone. No music, no other voices, no sound effects. No subtitles.
+
+=== TOMA B — Extend sobre la toma A elegida, 8 s ===
+The same man, the same voice, continues alone. Two lines, each separated by silence:
+0.5 to 1.9 seconds, hesitant but a little defiant, quick: "And what if I say no?"
+4.0 to 6.0 seconds, a sudden realization, said completely seriously, deadpan: "Wait… weren't you left-handed?"
+Audio: only his voice, the same voice as before, clean and close to the microphone. No music, no other voices, no sound effects. No subtitles.

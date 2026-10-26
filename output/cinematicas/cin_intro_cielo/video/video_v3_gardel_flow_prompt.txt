@@ -1,0 +1,17 @@
+ARG — cin_intro_cielo · video v3 · ALTERNATIVA a intro-7.2 (el Poe Show) · Google Flow (Veo 3.1)
+Prueba del autor, 2026-10-11: en vez de Poe, Cristian se cruza con Gardel cantando un tango con un
+guitarrista de guitarra criolla, y ahí le pegan. Se genera para comparar con el clip de Poe.
+
+Modo: Frames to Video. Inicio: intro-7.2_inicio.png (el mismo primer cuadro del clip de Poe, para que
+empalme igual con intro-6.5). 16:9, 10 s.
+El golpe tiene que caer cerca del segundo 9, como en el de Poe: el desmayo del montaje
+(transiciones_blender.py, GOLPE_SEG) está armado sobre ese segundo.
+La letra del tango es inventada a propósito: las de Gardel y Le Pera todavía tienen derechos en EE. UU.
+
+=== PROMPT ===
+Animate this exact painting. The man in the black suit with messy shaggy dark brown hair, close to the run-down "BAR 27", turns away from it and keeps walking down the bright golden street of heaven, seen from behind, the camera following over his shoulder. He hears music and drifts toward a small crowd of dead people in 1930s clothes gathered on a sunny corner, and stops at the back of the crowd, fascinated, leaning in.
+On a low crooked wooden platform: an old guitarist with a grey mustache, dark waistcoat and rolled-up sleeves sits on a wicker chair playing a nylon-string Spanish classical guitar. Standing beside him, a 1930s Argentine tango singer with slicked-back glossy black hair, a pearl-grey fedora tilted to one side, a broad warm grin, a dark double-breasted suit and a white silk scarf sings with one hand on his chest and the other open toward the crowd. In front of the platform, a hand-painted wooden sign leans against an open guitar case full of coins: "Gardel PWYW".
+At about the 9 second mark, a colorful striped club swings in from the left edge of the frame and bonks the man in the black suit on the top of the head with a comic cartoon thud; his knees buckle and the image cuts to black on the impact. Nobody else notices; the singer keeps singing.
+Camera: handheld follow behind his shoulder, slowing to a stop at the back of the crowd; a sharp camera shake on the hit.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden sunlight, golden ochres, fiery oranges, deep violet shadows, comic slapstick timing, no blood, no gore. Keep the exact look of the start frame; never photoreal, never 3D. Keep the sign text exactly "Gardel PWYW".
+Audio: street murmur, then a live tango: the nylon-string guitar plays a melancholic tango in a minor key and the singer sings in Spanish with a warm, velvety baritone and rolling Rs: "Aunque el mundo se olvide… el tango no muere jamás." The crowd hums along softly. Then a loud hollow BONK and instant silence on black. No subtitles, no added on-screen text other than the sign.

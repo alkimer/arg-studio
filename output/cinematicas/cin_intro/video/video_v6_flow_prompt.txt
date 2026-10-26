@@ -1,0 +1,46 @@
+ARG — cin_intro · video v6 · Google Flow (Veo 3.1)
+Desde el despertador hasta que el piano choca a Cristian. Paneles panel-1-v2 … panel-5-v2 (ya en orden narrativo).
+
+A) RECOMENDADO — 5 tomas en Frames to Video, unidas en Scenebuilder (16:9, recortar cada una a ~3 s)
+B) UNA SOLA GENERACIÓN — solo si tu Flow acepta las 5 imágenes como ingredientes (más abajo)
+
+######################################################################
+A) CINCO TOMAS
+######################################################################
+
+=== TOMA 1 — start frame: panel-1-v2.png ===
+Animate this exact painting. Cramped dark bedroom before dawn. On the crooked nightstand, the phone lights up showing "7:30 Buen día CRISTIAN" and its green sound wave pulses to a tinny reggaeton alarm. The exhausted man with messy dark hair and stubble lies with his face squashed into the pillow; his bloodshot eye drags itself open, he groans and does not move. Camera: static close-up, very slow push-in toward his eye. The phone is the only light, cold toxic green.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, muted teal palette. Keep the exact look of the start frame; never photoreal, never 3D.
+Audio: cheap tinny reggaeton alarm from the phone speaker, a long tired groan. No music score. No subtitles, no added on-screen text.
+
+=== TOMA 2 — start frame: panel-2-v2.png ===
+Animate this exact painting. Shabby bathroom, early morning. The same exhausted man in a blue-grey plaid shirt brushes his teeth in slow, lifeless strokes, staring at his wrecked face in the cracked mirror with a crooked wooden frame. His chin stays clean: no foam, no toothpaste dripping. His reflection moves in sync. The fluorescent tube above flickers twice. Camera: low angle, static, slight handheld drift.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, sickly green fluorescent light. Keep the exact look of the start frame; never photoreal, never 3D.
+Audio: dry toothbrush scrubbing, buzzing fluorescent tube, the same tinny reggaeton muffled from the phone on the sink. No subtitles, no added on-screen text.
+
+=== TOMA 3 — start frame: panel-3-v2.png ===
+Animate this exact painting. Dark kitchen, early morning. Over the shoulder of the same man in the plaid shirt: he holds a cereal spoon frozen in mid-air, a thin stream of milk drips back into the bowl, and he stares blankly at the TV. On screen, a flashy pop star in sunglasses poses in a music video above the news ticker. He does not blink. Camera: static over-the-shoulder shot, imperceptible push-in toward the TV. The TV is the only light, cold green glow on his face.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, muted teal palette. Keep the exact look of the start frame, including the text on the TV; never photoreal, never 3D.
+Audio: the pop song playing tinny from the TV speaker, milk dripping into the bowl. No subtitles, no added on-screen text.
+
+=== TOMA 4 — start frame: panel-4-v2.png ===
+Animate this exact painting. A steep narrow city street at sunrise, seen from street level looking downhill. On the left, next to the open "POLICE" van and its ramp, the two cops, one fat and one tall, lose their grip on the red upright piano wrapped in yellow "SEIZED" tape: it slides off the ramp, drops onto its brass casters and starts rolling down the middle of the street, away from the camera, picking up speed and bouncing on the asphalt. The cops lunge after it, arms flailing. Further down the street, Cristian, seen from behind in his black suit with his briefcase, keeps walking calmly downhill with his earbuds in, right in the piano's path; the gap between the piano and his back starts closing. Camera: static, low, a slight tilt following the piano.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, low sun at the end of the street, orange sky, long shadows, teal shadows. Keep the exact look of the start frame; never photoreal, never 3D.
+Audio: police radio chatter, ambulance siren, the casters rattling louder and louder, the fat cop shouting "¡Se escapa!". No subtitles, no added on-screen text.
+
+=== TOMA 5 — start frame: panel-5-v2.png ===
+Animate this exact painting. The same moment from another angle, looking up the same steep street. Cristian walks toward camera in his black suit, eyes closed, humming blissfully with his earbuds in, briefcase in hand, totally unaware. Right behind him the red upright piano with "SEIZED" tape hurtles down the slope at full speed, sparks and dust trailing, and slams into his back: he is launched forward with a comic cartoon jolt, earbuds popping out, briefcase flying, and lands flat on his face on the asphalt while the piano skids to a stop on top of him, one loose key rolling away. On the right, the fat cop and the tall cop freeze mid-run, screaming, next to the "POLICE" van. Cut to black one beat after the impact. Camera: static, a sharp camera shake on impact.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, orange sky, backlit figures, teal shadows, comedic slapstick timing, no blood, no gore. Keep the exact look of the start frame; never photoreal, never 3D.
+Audio: faint humming and tinny music from his earbuds, the rumble of the casters, a huge dissonant piano chord crash on impact, wood creaking, then total silence on black. No subtitles, no added on-screen text.
+
+######################################################################
+B) UNA SOLA GENERACIÓN (ingredientes: panel-1-v2 … panel-5-v2, en ese orden)
+######################################################################
+
+A 2D hand-painted animated short, five shots cut in order, one per reference image. Each shot matches its reference image exactly in framing, character design, colors and gouache brush texture; never photoreal, never 3D. The same man, Cristian, in every shot: messy shaggy dark brown hair, stubble, tired eyes.
+Shot 1 (image 1): dark bedroom, the phone on the nightstand glows green "7:30 Buen día CRISTIAN" with a reggaeton alarm; his bloodshot eye drags open against the pillow.
+Shot 2 (image 2): shabby bathroom, he brushes his teeth in slow lifeless strokes in front of the cracked mirror, clean chin, no foam; the fluorescent tube flickers.
+Shot 3 (image 3): dark kitchen, over his shoulder; his cereal spoon frozen mid-air, milk dripping, blank stare at the TV showing a pop star in sunglasses.
+Shot 4 (image 4): steep street at sunrise; two cops lose the red "SEIZED" piano off the police van ramp and it rolls downhill toward Cristian, seen from behind walking away in his black suit with earbuds.
+Shot 5 (image 5): same moment, reverse angle; he walks toward camera eyes closed, humming, as the piano races down at full speed and slams into his back; he falls flat on his face, the piano skids to a stop on top of him. Hard cut to black.
+Audio: tinny reggaeton from the phone in shots 1–3, siren and rattling casters in shot 4, a cop shouting "¡Se escapa!", a huge piano crash on impact, then silence. No subtitles, no added on-screen text.

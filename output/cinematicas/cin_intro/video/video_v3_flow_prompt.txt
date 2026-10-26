@@ -1,0 +1,54 @@
+ARG — cin_intro · video v3 · Google Flow (Veo 3.1)
+Hasta que el piano le cae en la cabeza. 6 tomas, una por panel, armadas en Scenebuilder.
+
+ORDEN NARRATIVO (¡no coincide con los nombres de archivo!):
+  Toma 1 → panel-3-v2.png  (cama, celular 7:30)
+  Toma 2 → panel-1-v2.png  (espejo, cepillo de dientes)
+  Toma 3 → panel2-v2.png   (cocina, TV con Kelin Duma)
+  Toma 4 → panel-4-v2.png  (combi de la policía, piano en la calle)
+  Toma 5 → panel-5-v2.png  → panel-6-v2.png  (Frames to Video: inicio y fin)
+  Toma 6 → panel-6-v2.png  (el piano le cae encima)
+
+Modo: Frames to Video. Relación 16:9. Recortar cada toma a ~2,5 s en Scenebuilder (total ~15 s).
+
+======================================================================
+TOMA 1 — start frame: panel-3-v2.png
+======================================================================
+Animate this exact painting. Cramped dark bedroom before dawn. On the crooked nightstand, the phone lights up showing "7:30 Buen día CRISTIAN" and its green sound wave pulses to a tinny reggaeton alarm. The exhausted man with messy dark hair and stubble lies with his face squashed into the pillow; his bloodshot eye drags itself open, he groans and does not move. Camera: static extreme close-up, very slow push-in toward his eye. The phone is the only light, cold toxic green.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning walls, muted teal palette. Keep the exact look of the start frame; never photoreal, never 3D.
+Audio: cheap tinny reggaeton alarm from the phone speaker, a long tired groan. No music score. No subtitles, no added on-screen text.
+
+======================================================================
+TOMA 2 — start frame: panel-1-v2.png
+======================================================================
+Animate this exact painting. Shabby bathroom, early morning. The same exhausted man in a blue-grey plaid pajama shirt brushes his teeth in slow, lifeless strokes, foam dripping down his stubbly chin, staring at his wrecked face in the cracked mirror with a crooked wooden frame. His reflection moves in sync. The fluorescent tube above flickers twice. Camera: low angle, static, slight handheld drift.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning walls, sickly green fluorescent light. Keep the exact look of the start frame; never photoreal, never 3D.
+Audio: wet toothbrush scrubbing, buzzing fluorescent tube, the same tinny reggaeton muffled from the phone on the sink. No subtitles, no added on-screen text.
+
+======================================================================
+TOMA 3 — start frame: panel2-v2.png
+======================================================================
+Animate this exact painting. Dark kitchen, early morning. Over the shoulder of the same man in the plaid pajama shirt: he holds a cereal spoon frozen in mid-air, a thin stream of milk drips back into the bowl, and he stares blankly at the old TV. On screen, a flashy pop star in sunglasses poses in a music video while the news ticker scrolls. He does not blink. Camera: static over-the-shoulder shot, imperceptible push-in toward the TV. The TV is the only light, cold green glow on his face.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, muted teal palette. Keep the exact look of the start frame, including the text on the TV; never photoreal, never 3D.
+Audio: the pop song playing tinny from the TV speaker, milk dripping into the bowl. No subtitles, no added on-screen text.
+
+======================================================================
+TOMA 4 — start frame: panel-4-v2.png
+======================================================================
+Animate this exact painting. A steep narrow city street at dawn. Police officers load red electric guitars and red drums wrapped in yellow tape into the back of the white-and-blue police van. Two officers struggle to push the red upright piano toward the ramp; its little casters slip on the slope, the piano tips backwards, breaks free from their hands and starts rolling downhill. The officers stumble and reach after it. Ambulance lights flash behind the van. Camera: low angle, slow pan following the piano as it breaks loose.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, harsh orange dawn sky, long graphic shadows, teal shadows. Keep the exact look of the start frame; never photoreal, never 3D.
+Audio: police radio chatter, ambulance siren in the distance, the casters rattling, an officer shouting "¡Se escapa!". No subtitles, no added on-screen text.
+
+======================================================================
+TOMA 5 — start frame: panel-5-v2.png · end frame: panel-6-v2.png
+======================================================================
+Animate from the start frame to the end frame. Same steep street at dawn. The man, now in a black suit with white wired earbuds, walks toward camera with his eyes closed, humming blissfully, completely oblivious. Behind him the red upright piano bounces down the hill, growing closer, while the officers far up the street scream and wave their arms. The rumble finally reaches him: he stops, opens his eyes wide, and turns his head, frozen in terror, as the piano looms right behind him, sparks flying from its casters. Camera: medium shot, slowly pulling back as he walks, then a quick push-in on his terrified face.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, harsh orange dawn sky, teal shadows. Keep the exact look of both frames; never photoreal, never 3D.
+Audio: faint humming, tinny music leaking from his earbuds, the piano's rumble growing louder, distant shouting. He says softly: "Oh oh." No subtitles, no added on-screen text.
+
+======================================================================
+TOMA 6 — start frame: panel-6-v2.png
+======================================================================
+Animate this exact painting. The red upright piano, wrapped in torn yellow tape, hits a bump in the street right behind the terrified man in the black suit, bounces up and tips forward, and topples straight down onto his head with a cartoon slapstick crash: a burst of dust, piano keys flying, his earbuds popping out. The piano came rolling down the hill; it does not fall from the sky. Cut to black one beat after the impact. Camera: static, a violent camera shake on impact.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, harsh orange dawn sky, teal shadows, comedic cartoon timing, no blood, no gore. Keep the exact look of the start frame; never photoreal, never 3D.
+Audio: a huge dissonant piano chord crash, wood cracking, keys clattering on the asphalt, then total silence on black. No subtitles, no added on-screen text.

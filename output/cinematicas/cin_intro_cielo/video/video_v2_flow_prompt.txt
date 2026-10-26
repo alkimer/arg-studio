@@ -1,0 +1,50 @@
+ARG — cin_intro_cielo · video v2 · Google Flow (Veo 3.1)
+Intro, parte 2: el cielo. 7 tomas, una por panel, armadas en Scenebuilder o en Blender.
+
+Modo: Frames to Video, con cada panel como cuadro de inicio. Relación 16:9.
+Recortes sugeridos: 1 → 5 s · 2 → 6 s · 3 → 5 s · 4 → 4 s · 5 → 7 s · 6 → 4 s · 7 → 6 s (total ~37 s). Las tomas 6 y 7 se cortan en el parpadeo.
+SIN DIÁLOGO: las voces se graban aparte y se montan en edición. Los prompts piden solo ambiente y efectos.
+
+=== TOMA 1 — start frame: panel-1.png ===
+Animate this exact painting. Seen from behind, the man in the black suit stands before the towering golden wrought-iron gate under the arched sign "HEAVEN OF PREMATURE DEATHS". He tilts his head back, taking it in, then the gate's two hinged leaves slowly swing open inward on their own like ordinary double doors, blinding golden light pouring through, and he takes a hesitant, curious step forward into the light. Camera: static, a slow push-in behind his shoulders following him through the gate. Keep the sign text exactly as in the start frame.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, jagged geometric clouds, warm golden light, saturated golden yellows and deep violets. Keep the exact look of the start frame; never photoreal, never 3D.
+Audio: a soft celestial choir swell, the creak of the heavy gate, a light wind. No dialogue, no speech, no music with lyrics. No subtitles, no added on-screen text.
+
+=== TOMA 2 — start frame: panel-2.png ===
+Animate this exact painting. The man in the black suit walks slowly along the golden street of heaven, looking up and around in wonder, eyebrows raised, curious, never sad. Beside the pink and turquoise rococo "SALON OF THE BEHEADED", the cheerful promoter in a powdered wig and turquoise livery steps toward him and holds out a flyer; the man takes it without stopping, still looking around. In the shop window and on the street, the aristocrats carrying their own heads under their arms nod and smile; the heads chat and wink. Camera: slow tracking shot alongside him, slight low angle.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden light, pastel pinks, turquoise and gold, comic and cheerful, clean cartoon necks, no blood. Keep the exact look of the start frame; never photoreal, never 3D.
+Audio: lively street murmur, a harpsichord minuet playing from the shop, the rustle of paper. The promoter's mouth moves but no audible speech. No dialogue, no subtitles, no added on-screen text.
+
+=== TOMA 3 — start frame: panel-3.png ===
+Animate this exact painting. The man in the black suit walks past the grand neoclassical "GRAND ART GALLERY" without stopping, turning his head toward the little placard on the easel and the huge swirling sunflower painting, a small intrigued smile on his face. A few bright clouds drift across the deep blue sky. Camera: low angle, slow lateral tracking as he passes, the facade sliding by.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden sunlight, saturated blues and golds. Keep the exact look of the start frame, including the text on the sign and the placard; never photoreal, never 3D.
+Audio: footsteps on cobblestones, distant street murmur, a gentle breeze. No dialogue, no speech. No subtitles, no added on-screen text.
+
+=== TOMA 4 — start frame: panel-4.png ===
+Animate this exact painting. In the foreground the man in the black suit, in profile, slows down and peers at the run-down "BAR 27": its boarded window, cobwebs, peeling posters and dark open doorway. A loose poster flutters and the old round sign creaks on its bracket. He raises his eyebrows, curious and a little amused, then turns away and keeps walking, leaving the frame. Camera: static, fisheye, a slight drift as he walks off.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden street, the bar the only cold and shabby spot. Keep the exact look of the start frame, including the sign; never photoreal, never 3D.
+Audio: the creak of the sign, a cobweb-dusty draft from the doorway, the street murmur fading. No dialogue, no speech. No subtitles, no added on-screen text.
+
+=== TOMA 5 — start frame: panel-5.png ===
+Animate this exact painting. Edgar Allan Poe stands with an open book, reciting with theatrical gravity; the raven on the railing beside him shifts and ruffles its feathers. In the foreground, seen from behind, the man in the black suit listens, fascinated, leaning in slightly. Suddenly a red microphone stand swings in from outside the frame behind him and bonks him on the top of the head with a comic cartoon thud; his knees buckle and the image cuts to black on the impact. Nobody else notices. Camera: static, a sharp camera shake on the hit.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, warm golden light, golden clouds, comic slapstick timing, no blood, no gore. Keep the exact look of the start frame; never photoreal, never 3D.
+Audio: a hushed crowd, a raven's caw, then a loud hollow metallic BONK and instant silence on black. Poe's mouth moves but no audible speech. No dialogue, no subtitles, no added on-screen text.
+
+=== TOMA 6 — start frame: panel-6.png ===
+Animate this exact painting. Fade in from black. In a dark, dusty, ruined bar lit by a single swinging bare bulb, the man in the black suit sits slumped on a wobbly stool with a cloth sack over his head, his hands twitching on his knees as he comes to. Beside him, the slim young man with long messy blond hair, a worn cardigan and ripped jeans leans in and pulls the sack off his head in one tug; his own face stays hidden behind his hair. The seated man's head lolls up into the light: his eyes are shut, his eyelids flutter. The camera pushes in fast toward his face and ends on an extreme close-up of his eyes slowly starting to open. Camera: low angle, then a fast push-in to his eyes.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, cold blue-green shadows, one dim warm bulb as the only light. Keep the exact look of the start frame; never photoreal, never 3D.
+Audio: the creak of the swinging bulb, the rough rustle of the sack, a sharp intake of breath. No dialogue, no speech, no music. No subtitles, no added on-screen text.
+
+=== TOMA 7 — start frame: panel-7.png ===
+Animate this exact painting as a first person point of view, through the eyes of the man who just had the sack pulled off his head. Start in black: his eyelids open, close and open again, dark eyelid edges sweeping across the top and bottom of the frame. Everything is blurry and doubled at first, the swinging bulb a smeared warm glow. With each blink the image comes slowly into focus, until it settles sharp on what is in front of him: four legendary rock musicians sitting around a battered table in deep shadow, staring at him in silence, only the edges of their faces caught by the swinging bulb. The one with the huge afro and the headband is the most solid; the one with the blond bowl haircut is almost transparent, flickering faintly. Hold on them for a beat. Camera: handheld point of view, a slight dizzy sway that settles as the focus sharpens.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, low key lighting, deep cold blue-green shadows, one small warm pool of light from the bulb. Keep the exact look of the start frame; never photoreal, never 3D.
+Audio: muffled, underwater sound that clears with each blink; the creak of the bulb, ice settling in a glass, silence. No dialogue, no speech, no music. No subtitles, no added on-screen text.
+
+
+######################################################################
+OPCIÓN B — las tomas 6 y 7 en una sola generación
+Frames to Video con inicio panel-6.png y fin panel-7.png. Más arriesgado: el paso de tercera persona a
+subjetiva puede salir como un morph. Si pasa, volver a las dos tomas con el corte en el parpadeo.
+######################################################################
+
+Animate from the start frame to the end frame. In a dark, ruined bar lit by a single swinging bulb, the slim young man with long messy blond hair and a worn cardigan pulls the cloth sack off the head of the man in the black suit sitting on a stool; his own face stays hidden behind his hair. The camera pushes into the seated man's face, into his eyes, and goes black as he blinks. Then we see through his eyes: blurry, doubled, eyelids fluttering at the top and bottom of the frame, until the image focuses on four legendary rock musicians sitting around a table in deep shadow, staring at him in silence, the one with the blond bowl haircut almost transparent. Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, cold blue-green shadows, one dim warm bulb. Never photoreal, never 3D. Audio: rustle of the sack, muffled sound clearing with each blink, the creak of the bulb. No dialogue, no speech, no music. No subtitles, no added on-screen text.
