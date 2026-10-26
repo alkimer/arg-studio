@@ -13,6 +13,198 @@ const el = (t, a = {}, ...kids) => {
   for (const c of kids.flat()) if (c != null) n.append(c.nodeType ? c : String(c));
   return n;
 };
+// ── Idioma de la INTERFAZ (menús, botones, avisos). Lo interno —fichas, guiones,
+// nombres de entidades, prompts, rutas— no se traduce: es el contenido del repo.
+// Las claves son el texto en castellano; si una no está en EN, se ve en castellano.
+let IDIOMA = (() => { try { return localStorage.getItem("idioma") || "es"; } catch (_) { return "es"; } })();
+const t = (s, v) => {
+  let r = (IDIOMA === "en" && EN[s]) || s;
+  if (v) r = r.replace(/\{(\w+)\}/g, (m, k) => (k in v ? v[k] : m));
+  return r;
+};
+const t_ = t;
+// Diccionarios de etiquetas (TITULOS, SINGULAR…): se leen traducidos sin tocar
+// cada lugar donde se usan.
+const traducible = (o) => new Proxy(o, {
+  get: (obj, k) => (typeof obj[k] === "string" ? t(obj[k]) : obj[k]) });
+
+function ponerIdioma(lang, repintar = true) {
+  IDIOMA = lang === "en" ? "en" : "es";
+  try { localStorage.setItem("idioma", IDIOMA); } catch (_) { /* sin storage: dura la sesión */ }
+  document.documentElement.lang = IDIOMA;
+  document.title = t("La Babosa: Save the music · GDD");
+  for (const n of document.querySelectorAll("[data-t]")) n.textContent = t(n.dataset.t);
+  for (const n of document.querySelectorAll("[data-t-title]")) n.title = t(n.dataset.tTitle);
+  for (const b of document.querySelectorAll("button[data-idioma]"))
+    b.setAttribute("aria-pressed", String(b.dataset.idioma === IDIOMA));
+  if (repintar && D) { pintarSub(); ruta(); }
+}
+
+const EN = {
+  // encabezado y navegación
+  "La Babosa: Save the music · GDD": "La Babosa: Save the music · GDD",
+  "cargando…": "loading…",
+  "Panel": "Dashboard", "Mapas": "Maps", "Escenarios": "Scenes", "Personajes": "Characters",
+  "Items": "Items", "Puzzles": "Puzzles", "Cinemáticas": "Cutscenes", "Pendientes": "To do",
+  "Lecciones": "Lessons",
+  "Tema claro/oscuro": "Light/dark theme",
+  "{n} entidades": "{n} entities", "{n} aviso(s)": "{n} warning(s)", "todo cierra": "all consistent",
+  "{n} error(es)": "{n} error(s)",
+  // errores
+  "Se rompió algo: ": "Something broke: ", "cerrar": "close", "cerrar ✕": "close ✕",
+  "no pude hablar con el servidor ({r})": "couldn't reach the server ({r})",
+  "sin conexión con el servidor": "no connection to the server",
+  "no pude abrir {x}: ": "couldn't open {x}: ",
+  // lightbox
+  "copiar ruta": "copy path", "copiar ruta completa": "copy full path",
+  "ruta del repo copiada": "repo path copied", "ruta completa copiada": "full path copied",
+  "clic para ver a pantalla completa": "click to view full screen", "sin imagen": "no image",
+  // estados
+  "aprobado": "approved", "propuesto": "proposed", "en banco": "on hold",
+  "archivado": "archived", "descartado": "discarded",
+  "◐ pendiente": "◐ pending", "✓ generado": "✓ generated", "✕ descartado": "✕ discarded",
+  // panel
+  "aprobados de {n} · {p} en discusión": "approved of {n} · {p} under discussion",
+  "Mapa general": "World map", "ver / cambiar imagen": "view / change image",
+  "los {n} mapas": "all {n} maps", "Integridad referencial": "Referential integrity",
+  "✓ Todo cierra.": "✓ Everything is consistent.",
+  "✕ {n} error(es) — el commit está bloqueado": "✕ {n} error(s) — commits are blocked",
+  "Bloqueantes ({n})": "Blockers ({n})", "Con comentarios tuyos": "With your comments",
+  "Versión vigente": "Current version", "registro actualizado {f}": "registry updated {f}",
+  // subida
+  "ningún archivo elegido": "no file chosen", "{n} archivos elegidos": "{n} files chosen",
+  "subiendo {i} de {n}… ({f})": "uploading {i} of {n}… ({f})",
+  "{n} de {m} subidas. ": "{n} of {m} uploaded. ",
+  "archivo subido": "file uploaded", "archivos subidos": "files uploaded",
+  "No entraron:": "Not uploaded:",
+  "elegí al menos un archivo": "choose at least one file",
+  // alta de entidades
+  "escenario": "scene", "personaje": "character", "item": "item", "puzzle": "puzzle",
+  "mapa": "map", "cinemática": "cutscene",
+  "Nuevo {x}": "New {x}", "crear {x}": "create {x}", "+ nuevo {x}": "+ new {x}",
+  "Por qué existe, qué hay que decidir, de dónde salió…": "Why it exists, what needs deciding, where it came from…",
+  "⚠ ya existe {x}": "⚠ {x} already exists",
+  "Nombre legible": "Display name", "Id (si lo dejás vacío sale del nombre)": "Id (leave empty to derive it from the name)",
+  "Estado": "Status", "Ronda": "Round", "se va a llamar": "it will be called",
+  "Locación real": "Real location", "Capítulo": "Chapter", "Entra en el demo": "In the demo",
+  "Escenarios donde aparece (ids, con coma)": "Scenes where they appear (ids, comma-separated)",
+  "Alias": "Alias", "otro id con el que se lo nombra": "another id it goes by",
+  "Lo tiene desde el arranque": "Owned from the start", "Es terminal (no se consume)": "Terminal (not consumed)",
+  "Escenario donde pasa": "Scene where it happens", "Dificultad": "Difficulty", "Cadena": "Chain",
+  "Escenarios que marca (ids, con coma)": "Scenes it marks (ids, comma-separated)",
+  "Nota": "Note", "creando…": "creating…", "✓ {x} creado en gdd/entidades.json": "✓ {x} created in gdd/entidades.json",
+  "cancelar": "cancel",
+  "Nace como propuesto: al canon lo pasás vos. La ficha .md se crea después, escribiéndola en el detalle.":
+    "It starts as proposed: only you move it into canon. The .md sheet is created later, by writing it in the detail view.",
+  // grilla
+  "Todos ({n})": "All ({n})", "animaciones y hojas de sprites": "animations and sprite sheets",
+  "◐ {n} pendiente(s)": "◐ {n} open item(s)", "Nada con ese filtro.": "Nothing matches that filter.",
+  // pendientes
+  "Qué falta definir": "What's left to define",
+  "Sale de los 🔴 y de las secciones «Abierto» de cada ficha. Entrá a la entidad para editarla.":
+    "Taken from the 🔴 marks and the “Abierto” sections of each sheet. Open the entity to edit it.",
+  "abrir": "open", "{n} punto(s)": "{n} item(s)", "No hay pendientes marcados en las fichas.": "No open items marked in the sheets.",
+  // borrar
+  "¿Mandar {x} a la papelera?": "Move {x} to the trash?", "Se puede deshacer.": "This can be undone.",
+  "✓ {x} en la papelera": "✓ {x} moved to the trash", " ({n} archivos)": " ({n} files)",
+  " · era la imagen de {x}": " · it was the image of {x}", "deshacer": "undo", "borrar": "delete",
+  "imagen": "image",
+  // imagen
+  "Imagen": "Image", "guardar": "save", "renombrar": "rename", "Generada con: ": "Generated with: ",
+  "Prompt (leído de {x})": "Prompt (read from {x})",
+  "Prompt — esta imagen no trae ninguno, escribilo vos": "Prompt — this image has none, write it yourself",
+  "Prompt que generó esta imagen…": "Prompt that generated this image…",
+  "✓ guardado y embebido en el archivo": "✓ saved and embedded in the file",
+  "guardar prompt": "save prompt", "copiar": "copy",
+  "Comentarios de esta imagen": "Comments on this image", "Qué te parece esta imagen…": "What do you think of this image…",
+  "comentar imagen": "comment on image",
+  "abrir en Midjourney ↗": "open in Midjourney ↗", "id del job en la herramienta": "job id in the tool",
+  // historial de prompts
+  "clic para ver el prompt completo": "click to see the full prompt", "copiar prompt": "copy prompt",
+  "Historial de prompts": "Prompt history",
+  "Todavía no hay prompts registrados. Se cargan con scripts/prompts_registro.py.":
+    "No prompts registered yet. They are added with scripts/prompts_registro.py.",
+  " · {n} pendientes de generar": " · {n} waiting to be generated", "◐ {n} pendientes": "◐ {n} pending",
+  // comentarios
+  "· editado {f}": "· edited {f}", "editar": "edit", "¿Borrar?": "Delete?", "Sin comentarios.": "No comments.",
+  // animaciones
+  "hoja de sprites": "sprite sheet", "preview animado": "animated preview", "video": "video",
+  "atlas de datos": "data atlas", "archivo": "file",
+  " · cada frame {x}": " · each frame {x}",
+  "  ⚠ no divide exacto: revisá columnas y filas": "  ⚠ doesn't divide evenly: check columns and rows",
+  "  ⚠ declaraste {n} frames y la grilla tiene {m}": "  ⚠ you declared {n} frames and the grid has {m}",
+  "Cortar en sprites sueltos": "Slice into individual sprites",
+  "auto — detecta los sprites solo": "auto — detects the sprites by itself",
+  "grilla — celdas de columnas × filas": "grid — columns × rows cells",
+  "Columnas": "Columns", "Filas": "Rows", "Modo": "Mode", "Margen (px)": "Margin (px)",
+  "tamaño variable": "variable size", "{n} frames de {x}": "{n} frames of {x}",
+  "cortando…": "slicing…", "cortar en sprites": "slice into sprites",
+  "vuelve a cortar cuantas veces quieras: pisa el corte anterior": "re-slice as often as you like: it replaces the previous slice",
+  "oficinista, rockero…": "office worker, rocker…",
+  "Qué hace esta animación, qué falta, con qué se generó…": "What this animation does, what's missing, what made it…",
+  "Animación": "Animation", "Estado del personaje": "Character state", "Dirección": "Direction",
+  "Frames": "Frames", "Notas": "Notes", "✓ guardado en gdd/animaciones.json": "✓ saved in gdd/animaciones.json",
+  "guardar datos": "save data", "el nombre del archivo no cambia, sólo la ficha": "the file name doesn't change, only the record",
+  "Comentarios de esta animación": "Comments on this animation",
+  "Qué te parece esta animación…": "What do you think of this animation…", "comentar animación": "comment on animation",
+  "Animaciones y sprite sheets": "Animations and sprite sheets",
+  "✂ {n} recortados": "✂ {n} sliced", "{n} archivo": "{n} file", "{n} archivos": "{n} files",
+  "clic para ver la ficha": "click to see its record", " en ": " in ",
+  "{n} animación": "{n} animation", "{n} animaciones": "{n} animations", "viven en {x}/": "stored in {x}/",
+  "Todavía no hay ninguna. Se suben acá o se dejan a mano en {x}/ — hoja de sprites (png, webp), preview (gif, apng), video (mp4, webm) o atlas (json de Aseprite).":
+    "None yet. Upload them here or drop them by hand in {x}/ — sprite sheet (png, webp), preview (gif, apng), video (mp4, webm) or atlas (Aseprite json).",
+  "walk_e, idle, hablar…": "walk_e, idle, talk…",
+  "Subir animaciones, hojas de sprites, videos o atlas": "Upload animations, sprite sheets, videos or atlases",
+  "Arrastrá los archivos acá, o hacé clic para elegirlos": "Drag files here, or click to choose them",
+  "En la animación: ": "In the animation: ", "En {n} animaciones: ": "In {n} animations: ", "subir": "upload",
+  "los datos de arriba se aplican a toda la tanda; con el mismo nombre de animación, la hoja, el preview y el atlas quedan juntos":
+    "the data above applies to the whole batch; with the same animation name, the sheet, preview and atlas stay together",
+  // detalle
+  "vuelve a donde estabas": "go back to where you were", "← volver": "← back",
+  "Imagen tentativa": "Working image", " · ES la imagen de la entidad": " · IS the entity's image",
+  " · tiene prompt": " · has a prompt", " · sin prompt": " · no prompt", "clic para previsualizarla": "click to preview it",
+  "EN USO": "IN USE", "elegí una imagen de la tira primero": "pick an image from the strip first",
+  "✓ ya era la imagen de esta entidad, no cambió nada": "✓ it already was this entity's image, nothing changed",
+  "✓ guardado en entidades.json": "✓ saved in entidades.json",
+  "usar esta como imagen de la entidad": "use this as the entity's image",
+  "{n} en el histórico · la marcada EN USO es la de la entidad": "{n} in the history · the one marked IN USE is the entity's",
+  "Prompt que las generó (opcional). Si una imagen ya lo trae en los metadatos, se lee de ahí.":
+    "Prompt that generated them (optional). If an image already carries it in its metadata, it's read from there.",
+  "— no sale de un prompt del historial —": "— not from a prompt in the history —",
+  "Se usa el prompt del historial elegido arriba.": "The history prompt chosen above is used.",
+  "Subir imágenes": "Upload images", "Arrastrá las imágenes acá, o hacé clic para elegirlas": "Drag images here, or click to choose them",
+  "¿De qué prompt salen?": "Which prompt are they from?",
+  "El prompt se aplica a TODAS las de esta tanda. Si son de prompts distintos, subilas por separado o cargalo después en el panel de cada una.":
+    "The prompt applies to ALL images in this batch. If they come from different prompts, upload them separately or add it later in each one's panel.",
+  "{n} traían el prompt en sus metadatos. ": "{n} carried the prompt in their metadata. ",
+  "◐ {n} sin prompt: cargalo en el panel de cada una. ": "◐ {n} without a prompt: add it in each one's panel. ",
+  "Todavía no hay ninguna. También podés dejar archivos a mano en ": "None yet. You can also drop files by hand in ",
+  "Prompt base de la ficha": "Base prompt from the sheet", "Relaciones": "Relations",
+  "escenarios": "scenes", "puzzles": "puzzles", "items": "items", "npcs": "characters",
+  "Sin relaciones registradas.": "No relations registered.",
+  "Pendiente en esta ficha ({n})": "Open in this sheet ({n})", "Tus comentarios ({n})": "Your comments ({n})",
+  "¿Borrar este comentario?": "Delete this comment?", "Todavía no comentaste nada acá.": "You haven't commented here yet.",
+  "Escribí un comentario… se guarda en gdd/comentarios.json y el agente lo lee.":
+    "Write a comment… it's saved in gdd/comentarios.json and the agent reads it.",
+  "agregar comentario": "add comment", "Ficha": "Sheet", " (sin archivo)": " (no file)",
+  "Renderizado": "Rendered", "Texto": "Text", "Editar": "Edit", "*(vacía)*": "*(empty)*", "(vacía)": "(empty)",
+  "✓ guardado en {x}": "✓ saved in {x}",
+  // lecciones aprendidas
+  "Lecciones aprendidas": "Lessons learned",
+  "Lo que ya salió mal una vez, para que no se repita. Se guarda en gdd/lecciones.json y el agente lo lee antes de trabajar en esa área.":
+    "What already went wrong once, so it doesn't happen again. Saved in gdd/lecciones.json; the agent reads it before working in that area.",
+  "Nueva lección": "New lesson", "Título — la lección en una línea": "Title — the lesson in one line",
+  "Área": "Area", "Qué pasó": "What happened", "Qué hacer la próxima vez": "What to do next time",
+  "El error, el contexto, cuánto costó…": "The mistake, the context, what it cost…",
+  "La regla concreta: «antes de X, hacé Y»": "The concrete rule: “before X, do Y”",
+  "agregar lección": "add lesson", "✓ lección {x} guardada": "✓ lesson {x} saved",
+  "falta el título o qué hacer la próxima vez": "the title or what to do next time is missing",
+  "La próxima vez": "Next time", "Todas ({n})": "All ({n})", "buscar…": "search…",
+  "sin área": "no area", "¿Borrar la lección {x}?": "Delete lesson {x}?",
+  "Todavía no hay lecciones. La primera vez que algo salga mal, anotalo acá.":
+    "No lessons yet. The first time something goes wrong, write it down here.",
+};
+
 // ── Errores visibles. Una promesa rechazada sin catch falla en silencio y la UI
 // "no hace nada": eso es indepurable. Todo error se muestra y se manda al server,
 // que lo escribe en gdd/.errores_web.log.
@@ -25,9 +217,9 @@ function mostrarError(msg, detalle) {
   }
   b.textContent = "";
   b.append(el("div", { style: "flex:1" },
-    el("strong", {}, "Se rompió algo: "), String(msg),
+    el("strong", {}, t("Se rompió algo: ")), String(msg),
     detalle ? el("pre", { class: "md", style: "margin-top:6px;max-height:160px" }, String(detalle)) : null));
-  b.append(el("button", { onclick: () => b.remove() }, "cerrar"));
+  b.append(el("button", { onclick: () => b.remove() }, t("cerrar")));
   try {
     fetch("/api/log", { method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ mensaje: String(msg), detalle: String(detalle || ""),
@@ -48,8 +240,8 @@ const api = async (m, ruta, body) => {
       body: body ? JSON.stringify(body) : undefined,
     });
   } catch (e) {
-    mostrarError(`no pude hablar con el servidor (${m} ${ruta})`, e.message);
-    return { error: "sin conexión con el servidor" };
+    mostrarError(t("no pude hablar con el servidor ({r})", { r: `${m} ${ruta}` }), e.message);
+    return { error: t("sin conexión con el servidor") };
   }
   const txt = await r.text();
   let j;
@@ -76,7 +268,7 @@ function lightbox(path, titulo) {
   const copiado = el("span", { class: "saved" });
   const copiar = (txt, dice) => {
     navigator.clipboard.writeText(txt);
-    copiado.textContent = `✓ ${dice}`;
+    copiado.textContent = `✓ ${t(dice)}`;
     setTimeout(() => { copiado.textContent = ""; }, 1800);
   };
   const ov = el("div", { class: "lightbox", onclick: (e) => { if (e.target === ov) cerrar(); } },
@@ -85,9 +277,9 @@ function lightbox(path, titulo) {
         titulo ? el("strong", {}, titulo) : null,
         el("code", { title: abs }, path)),
       el("span", { class: "row" }, copiado,
-        el("button", { onclick: () => copiar(path, "ruta del repo copiada") }, "copiar ruta"),
-        el("button", { onclick: () => copiar(abs, "ruta completa copiada") }, "copiar ruta completa"),
-        el("button", { onclick: cerrar }, "cerrar ✕"))),
+        el("button", { onclick: () => copiar(path, "ruta del repo copiada") }, t("copiar ruta")),
+        el("button", { onclick: () => copiar(abs, "ruta completa copiada") }, t("copiar ruta completa")),
+        el("button", { onclick: cerrar }, t("cerrar ✕")))),
     el("img", { src: `/file?path=${encodeURIComponent(path)}`, alt: titulo || "" }));
   document.addEventListener("keydown", alTeclado);
   document.body.append(ov);
@@ -100,10 +292,10 @@ const ESTADOS = {
   archivado:  { icono: "✕", txt: "archivado" },
   descartado: { icono: "✕", txt: "descartado" },
 };
-const TITULOS = {
+const TITULOS = traducible({
   mapas: "Mapas", escenarios: "Escenarios", personajes: "Personajes",
   items: "Items", puzzles: "Puzzles", cinematicas: "Cinemáticas",
-};
+});
 
 let D = null;              // /api/todo
 let filtroEstado = null;
@@ -111,7 +303,7 @@ let filtroEstado = null;
 // estado + icono + etiqueta: nunca color solo
 const badge = (e) => {
   const s = ESTADOS[e] || { icono: "?", txt: e || "?" };
-  return el("span", { class: `est e-${e}` }, el("i", {}), `${s.icono} ${s.txt}`);
+  return el("span", { class: `est e-${e}` }, el("i", {}), `${s.icono} ${t(s.txt)}`);
 };
 
 // `zoom: false` para las imágenes que viven dentro de un control clickeable (la tira
@@ -120,10 +312,10 @@ const badge = (e) => {
 const img = (path, alt, cls, zoom = true) =>
   path ? el("img", { src: `/file?path=${encodeURIComponent(path)}`, alt: alt || "",
                      class: cls || "", loading: "lazy",
-                     ...(zoom ? { title: "clic para ver a pantalla completa",
+                     ...(zoom ? { title: t("clic para ver a pantalla completa"),
                                   onclick: (e) => { e.stopPropagation(); lightbox(path, alt); } }
                               : {}) })
-       : el("span", { class: "none" }, "sin imagen");
+       : el("span", { class: "none" }, t("sin imagen"));
 
 // ───────────────────────────────────────────── panel
 function panel() {
@@ -142,7 +334,7 @@ function panel() {
     tiles.append(el("div", { class: "tile" },
       el("div", { class: "k" }, TITULOS[tipo]),
       el("div", { class: "v" }, `${ap}`),
-      el("div", { class: "n" }, `aprobados de ${g.length} · ${pr} en discusión`),
+      el("div", { class: "n" }, t("aprobados de {n} · {p} en discusión", { n: g.length, p: pr })),
       el("div", { class: "bar" },
         ap ? el("i", { style: `flex:${ap};background:var(--good)` }) : null,
         pr ? el("i", { style: `flex:${pr};background:var(--warning)` }) : null,
@@ -156,20 +348,20 @@ function panel() {
   const mapas = ents.filter((e) => e.tipo === "mapas");
   const principal = mapas.find((e) => e.id === "mapa_general") || mapas[0];
   if (principal) {
-    const c = el("div", { class: "card" }, el("h2", {}, "Mapa general"));
+    const c = el("div", { class: "card" }, el("h2", {}, t("Mapa general")));
     c.append(el("div", { style: "cursor:pointer", onclick: () => irA(`#/e/${principal.id}`) },
       img(principal.imagen, principal.nombre, "hero")));
     c.append(el("div", { class: "row", style: "margin-top:8px" },
       el("strong", {}, principal.nombre), badge(principal.estado),
-      el("button", { onclick: () => irA(`#/e/${principal.id}`) }, "ver / cambiar imagen"),
-      el("button", { onclick: () => irA("#/tipo/mapas") }, `los ${mapas.length} mapas`)));
+      el("button", { onclick: () => irA(`#/e/${principal.id}`) }, t("ver / cambiar imagen")),
+      el("button", { onclick: () => irA("#/tipo/mapas") }, t("los {n} mapas", { n: mapas.length }))));
     m.append(c);
   }
 
   // integridad
-  const integ = el("div", { class: "card" }, el("h2", {}, "Integridad referencial"));
-  if (v.ok && !v.avisos.length) integ.append(el("div", { class: "msg ok" }, "✓ Todo cierra."));
-  if (!v.ok) integ.append(el("div", { class: "msg err" }, `✕ ${v.errores.length} error(es) — el commit está bloqueado`));
+  const integ = el("div", { class: "card" }, el("h2", {}, t("Integridad referencial")));
+  if (v.ok && !v.avisos.length) integ.append(el("div", { class: "msg ok" }, t("✓ Todo cierra.")));
+  if (!v.ok) integ.append(el("div", { class: "msg err" }, t("✕ {n} error(es) — el commit está bloqueado", { n: v.errores.length })));
   for (const e of v.errores) integ.append(el("div", { class: "msg err" }, e));
   for (const a of v.avisos) integ.append(el("div", { class: "msg warn" }, `◐ ${a}`));
   m.append(integ);
@@ -177,7 +369,7 @@ function panel() {
   // bloqueantes del registro
   const bl = D.meta.bloqueantes || [];
   if (bl.length) {
-    const c = el("div", { class: "card" }, el("h2", {}, `Bloqueantes (${bl.length})`));
+    const c = el("div", { class: "card" }, el("h2", {}, t("Bloqueantes ({n})", { n: bl.length })));
     const ul = el("ul", { class: "plain" });
     for (const b of bl) ul.append(el("li", { html: mdInline(b) }));
     c.append(ul);
@@ -187,7 +379,7 @@ function panel() {
   // lo que tiene comentarios míos
   const conCom = ents.filter((e) => e.n_comentarios).sort((a, b) => b.n_comentarios - a.n_comentarios);
   if (conCom.length) {
-    const c = el("div", { class: "card" }, el("h2", {}, "Con comentarios tuyos"));
+    const c = el("div", { class: "card" }, el("h2", {}, t("Con comentarios tuyos")));
     const ch = el("div", { class: "chips" });
     for (const e of conCom) ch.append(el("button", { class: "chip", onclick: () => irA(`#/e/${e.id}`) },
       `${e.id} · ${e.n_comentarios}`));
@@ -195,10 +387,10 @@ function panel() {
     m.append(c);
   }
 
-  m.append(el("div", { class: "card" }, el("h2", {}, "Versión vigente"),
+  m.append(el("div", { class: "card" }, el("h2", {}, t("Versión vigente")),
     el("div", { class: "row" },
       el("code", {}, `gdd/ideas/${D.meta.version_idea_vigente || "?"}`),
-      el("span", { class: "sub" }, `registro actualizado ${D.meta.actualizado || "?"}`))));
+      el("span", { class: "sub" }, t("registro actualizado {f}", { f: D.meta.actualizado || "?" })))));
 }
 
 // ───────────────────────────────────────────── grilla
@@ -217,12 +409,12 @@ const leerArchivo = (f) => new Promise((res, rej) => {
 function zonaSoltar(input, texto) {
   const z = el("div", { class: "soltar", onclick: () => input.click() },
     el("span", {}, texto),
-    el("span", { class: "sub", id: "cuenta" }, "ningún archivo elegido"));
+    el("span", { class: "sub", id: "cuenta" }, t("ningún archivo elegido")));
   const cuenta = () => {
     const n = input.files ? input.files.length : 0;
     z.querySelector("#cuenta").textContent = n
-      ? (n === 1 ? input.files[0].name : `${n} archivos elegidos`)
-      : "ningún archivo elegido";
+      ? (n === 1 ? input.files[0].name : t("{n} archivos elegidos", { n }))
+      : t("ningún archivo elegido");
   };
   input.addEventListener("change", cuenta);
   ["dragenter", "dragover"].forEach((e) => z.addEventListener(e, (ev) => {
@@ -247,7 +439,7 @@ async function subirTanda(archivos, ruta, arma, progreso) {
   const fallados = [];
   for (let i = 0; i < archivos.length; i++) {
     const f = archivos[i];
-    progreso(`subiendo ${i + 1} de ${archivos.length}… (${f.name})`);
+    progreso(t("subiendo {i} de {n}… ({f})", { i: i + 1, n: archivos.length, f: f.name }));
     try {
       const data = await leerArchivo(f);
       const r = await api("POST", ruta, arma(f, data));
@@ -267,14 +459,14 @@ function resumenTanda(caja, ok, fallados, extra) {
   caja.className = "msg " + (fallados.length ? (ok.length ? "warn" : "err") : "ok");
   const linea = el("div", {});
   linea.append(el("strong", {}, fallados.length
-    ? `${ok.length} de ${ok.length + fallados.length} subidas. `
-    : `✓ ${ok.length} ${ok.length === 1 ? "archivo subido" : "archivos subidos"}. `));
+    ? t("{n} de {m} subidas. ", { n: ok.length, m: ok.length + fallados.length })
+    : `✓ ${ok.length} ${ok.length === 1 ? t("archivo subido") : t("archivos subidos")}. `));
   if (extra) linea.append(extra);
   caja.append(linea);
   if (fallados.length) {
     const ul = el("ul", { class: "plain" });
     fallados.forEach((f) => ul.append(el("li", {}, `${f.nombre} — ${f.error}`)));
-    caja.append(el("div", {}, el("div", { class: "sub" }, "No entraron:"), ul));
+    caja.append(el("div", {}, el("div", { class: "sub" }, t("No entraron:")), ul));
   }
 }
 
@@ -284,8 +476,8 @@ function resumenTanda(caja, ok, fallados, extra) {
 const PREFIJOS = { escenarios: "esc_", personajes: "npc_", items: "item_",
                    puzzles: "pz_", mapas: "mapa_", cinematicas: "cin_" };
 const DIFICULTADES = ["tutorial", "facil", "media", "media_alta", "dificil"];
-const SINGULAR = { escenarios: "escenario", personajes: "personaje", items: "item",
-                   puzzles: "puzzle", mapas: "mapa", cinematicas: "cinemática" };
+const SINGULAR = traducible({ escenarios: "escenario", personajes: "personaje", items: "item",
+                   puzzles: "puzzle", mapas: "mapa", cinematicas: "cinemática" });
 
 const idNormalizado = (tipo, crudo) => {
   let t = (crudo || "").trim().toLowerCase()
@@ -302,17 +494,17 @@ const idsDe = (tipo) => Object.values(D.entidades)
 
 function formNuevaEntidad(tipo, alCrear) {
   const card = el("div", { class: "card" },
-    el("h2", {}, `Nuevo ${SINGULAR[tipo]}`));
+    el("h2", {}, t("Nuevo {x}", { x: SINGULAR[tipo] })));
 
   const iNombre = el("input", { type: "text", placeholder: "Morgue del Penna" });
   const iId = el("input", { type: "text", placeholder: `${PREFIJOS[tipo]}…` });
   const iEstado = el("select", {},
     ["propuesto", "banco", "aprobado", "archivado", "descartado"]
       .map((e) => el("option", { value: e, ...(e === "propuesto" ? { selected: "" } : {}) },
-        `${ESTADOS[e].icono} ${ESTADOS[e].txt}`)));
+        `${ESTADOS[e].icono} ${t(ESTADOS[e].txt)}`)));
   const iRonda = el("input", { type: "text", placeholder: "R26" });
   const iNota = el("textarea", { class: "chico",
-    placeholder: "Por qué existe, qué hay que decidir, de dónde salió…" });
+    placeholder: t("Por qué existe, qué hay que decidir, de dónde salió…") });
 
   // El id se ve mientras escribís, y se puede pisar a mano.
   const vistaId = el("code", { class: "id-previo" }, PREFIJOS[tipo] + "…");
@@ -322,19 +514,19 @@ function formNuevaEntidad(tipo, alCrear) {
     const calc = idNormalizado(tipo, propio || iNombre.value);
     vistaId.textContent = calc || PREFIJOS[tipo] + "…";
     vistaId.className = "id-previo" + (calc && idsDe(tipo).includes(calc) ? " chocado" : "");
-    aviso.textContent = calc && D.entidades[calc] ? `⚠ ya existe ${calc}` : "";
+    aviso.textContent = calc && D.entidades[calc] ? t("⚠ ya existe {x}", { x: calc }) : "";
   };
   iNombre.addEventListener("input", refrescarId);
   iId.addEventListener("input", refrescarId);
 
   const campos = el("div", { class: "campos" },
-    campo("Nombre legible", iNombre),
-    campo("Id (si lo dejás vacío sale del nombre)", iId),
-    campo("Estado", iEstado),
-    campo("Ronda", iRonda));
+    campo(t("Nombre legible"), iNombre),
+    campo(t("Id (si lo dejás vacío sale del nombre)"), iId),
+    campo(t("Estado"), iEstado),
+    campo(t("Ronda"), iRonda));
   card.append(campos,
     el("div", { class: "row", style: "margin:6px 0 10px" },
-      el("span", { class: "sub" }, "se va a llamar"), vistaId, aviso));
+      el("span", { class: "sub" }, t("se va a llamar")), vistaId, aviso));
 
   // ── campos propios del tipo
   const extra = {};
@@ -347,27 +539,27 @@ function formNuevaEntidad(tipo, alCrear) {
     extra.locacion_real = el("input", { type: "text", placeholder: "Hospital Penna, Bahía Blanca" });
     extra.capitulo = el("input", { type: "text", placeholder: "demo" });
     extra.en_demo = el("input", { type: "checkbox" });
-    propios.append(campo("Locación real", extra.locacion_real),
-      campo("Capítulo", extra.capitulo), campo("Entra en el demo", extra.en_demo));
+    propios.append(campo(t("Locación real"), extra.locacion_real),
+      campo(t("Capítulo"), extra.capitulo), campo(t("Entra en el demo"), extra.en_demo));
   } else if (tipo === "personajes") {
     extra.escenarios = selIds("escenarios", "esc_morgue_penna, esc_bar_27");
-    extra.alias = el("input", { type: "text", placeholder: "otro id con el que se lo nombra" });
-    propios.append(campo("Escenarios donde aparece (ids, con coma)", extra.escenarios),
-      campo("Alias", extra.alias));
+    extra.alias = el("input", { type: "text", placeholder: t("otro id con el que se lo nombra") });
+    propios.append(campo(t("Escenarios donde aparece (ids, con coma)"), extra.escenarios),
+      campo(t("Alias"), extra.alias));
   } else if (tipo === "items") {
     extra.inicial = el("input", { type: "checkbox" });
     extra.terminal = el("input", { type: "checkbox" });
-    propios.append(campo("Lo tiene desde el arranque", extra.inicial),
-      campo("Es terminal (no se consume)", extra.terminal));
+    propios.append(campo(t("Lo tiene desde el arranque"), extra.inicial),
+      campo(t("Es terminal (no se consume)"), extra.terminal));
   } else if (tipo === "puzzles") {
     extra.escenario = selIds("escenarios", "esc_morgue_penna");
     extra.dificultad = el("input", { type: "text", placeholder: "media", list: "dl-dificultad" });
     extra.cadena = el("input", { type: "number", min: "1", placeholder: "2" });
-    propios.append(campo("Escenario donde pasa", extra.escenario),
-      campo("Dificultad", extra.dificultad), campo("Cadena", extra.cadena));
+    propios.append(campo(t("Escenario donde pasa"), extra.escenario),
+      campo(t("Dificultad"), extra.dificultad), campo(t("Cadena"), extra.cadena));
   } else if (tipo === "mapas") {
     extra.escenarios = selIds("escenarios", "esc_bar_27, esc_la_sede");
-    propios.append(campo("Escenarios que marca (ids, con coma)", extra.escenarios));
+    propios.append(campo(t("Escenarios que marca (ids, con coma)"), extra.escenarios));
   }
   if (propios.childNodes.length) card.append(propios);
 
@@ -377,7 +569,7 @@ function formNuevaEntidad(tipo, alCrear) {
     el("datalist", { id: "dl-dificultad" },
       DIFICULTADES.map((x) => el("option", { value: x }))));
 
-  card.append(el("div", { class: "sub", style: "margin:10px 0 4px" }, "Nota"), iNota);
+  card.append(el("div", { class: "sub", style: "margin:10px 0 4px" }, t("Nota")), iNota);
 
   const estadoTxt = el("span", { class: "saved" });
   card.append(el("div", { class: "row", style: "margin-top:10px" },
@@ -386,19 +578,18 @@ function formNuevaEntidad(tipo, alCrear) {
                       ronda: iRonda.value, nota: iNota.value };
       for (const [k, input] of Object.entries(extra))
         datos[k] = input.type === "checkbox" ? input.checked : input.value;
-      estadoTxt.textContent = "creando…";
+      estadoTxt.textContent = t("creando…");
       const r = await api("POST", "/api/entidad",
         { tipo, id: iId.value.trim() || iNombre.value, datos });
       if (r.error) { estadoTxt.textContent = ""; return; }
-      estadoTxt.textContent = `✓ ${r.id} creado en gdd/entidades.json`;
+      estadoTxt.textContent = t("✓ {x} creado en gdd/entidades.json", { x: r.id });
       await cargar();
       irA(`#/e/${r.id}`);
       if (alCrear) alCrear(r);
-    } }, `crear ${SINGULAR[tipo]}`),
-    el("button", { onclick: () => card.remove() }, "cancelar"), estadoTxt));
+    } }, t("crear {x}", { x: SINGULAR[tipo] })),
+    el("button", { onclick: () => card.remove() }, t("cancelar")), estadoTxt));
   card.append(el("div", { class: "sub", style: "margin-top:8px" },
-    "Nace como propuesto: al canon lo pasás vos. La ficha .md se crea después, " +
-    "escribiéndola en el detalle."));
+    t("Nace como propuesto: al canon lo pasás vos. La ficha .md se crea después, escribiéndola en el detalle.")));
   return card;
 }
 
@@ -412,10 +603,10 @@ function grilla(tipo) {
     "aria-current": String(filtroEstado === val),
     onclick: () => irA(`#/tipo/${tipo}` + (val ? `/${val}` : "")),
   }, lbl);
-  f.append(mk(`Todos (${ents.length})`, null));
+  f.append(mk(t("Todos ({n})", { n: ents.length }), null));
   for (const s of ["aprobado", "propuesto", "banco", "archivado", "descartado"]) {
     const n = ents.filter((e) => e.estado === s).length;
-    if (n) f.append(mk(`${ESTADOS[s].icono} ${ESTADOS[s].txt} (${n})`, s));
+    if (n) f.append(mk(`${ESTADOS[s].icono} ${t(ESTADOS[s].txt)} (${n})`, s));
   }
   const zonaAlta = el("div");
   f.append(el("span", { style: "margin-left:auto" },
@@ -423,7 +614,7 @@ function grilla(tipo) {
       if (zonaAlta.childNodes.length) return;   // ya está abierto
       zonaAlta.append(formNuevaEntidad(tipo));
       zonaAlta.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    } }, `+ nuevo ${SINGULAR[tipo]}`)));
+    } }, t("+ nuevo {x}", { x: SINGULAR[tipo] }))));
   m.append(f, zonaAlta);
 
   if (filtroEstado) ents = ents.filter((e) => e.estado === filtroEstado);
@@ -433,10 +624,10 @@ function grilla(tipo) {
   for (const e of ents) {
     const meta = el("div", { class: "meta" }, badge(e.estado));
     if (e.n_imagenes) meta.append(el("span", {}, `🖼 ${e.n_imagenes}`));
-    if (e.n_animaciones) meta.append(el("span", { title: "animaciones y hojas de sprites" },
+    if (e.n_animaciones) meta.append(el("span", { title: t("animaciones y hojas de sprites") },
       `🎞 ${e.n_animaciones}`));
     if (e.n_comentarios) meta.append(el("span", {}, `💬 ${e.n_comentarios}`));
-    if (e.n_pendientes) meta.append(el("span", { style: "color:var(--serious)" }, `◐ ${e.n_pendientes} pendiente(s)`));
+    if (e.n_pendientes) meta.append(el("span", { style: "color:var(--serious)" }, t("◐ {n} pendiente(s)", { n: e.n_pendientes })));
     if (e.ronda) meta.append(el("span", {}, e.ronda));
     g.append(el("button", { class: "item", onclick: () => irA(`#/e/${e.id}`) },
       el("div", { class: "thumb" }, img(e.imagen, e.nombre)),
@@ -445,7 +636,7 @@ function grilla(tipo) {
         el("div", { class: "id" }, e.id),
         meta)));
   }
-  m.append(ents.length ? g : el("div", { class: "card" }, "Nada con ese filtro."));
+  m.append(ents.length ? g : el("div", { class: "card" }, t("Nada con ese filtro.")));
 }
 
 // ───────────────────────────────────────────── pendientes
@@ -454,19 +645,127 @@ function pendientes() {
   m.textContent = "";
   const ents = Object.values(D.entidades).filter((e) => e.n_pendientes).sort((a, b) => b.n_pendientes - a.n_pendientes);
   m.append(el("div", { class: "card" },
-    el("h2", {}, "Qué falta definir"),
+    el("h2", {}, t("Qué falta definir")),
     el("div", { class: "sub" },
-      "Sale de los 🔴 y de las secciones «Abierto» de cada ficha. Entrá a la entidad para editarla.")));
+      t("Sale de los 🔴 y de las secciones «Abierto» de cada ficha. Entrá a la entidad para editarla."))));
   for (const e of ents) {
     const c = el("div", { class: "card" });
     c.append(el("div", { class: "row" },
       el("strong", {}, e.nombre || e.id),
       el("code", {}, e.id), badge(e.estado),
-      el("button", { onclick: () => irA(`#/e/${e.id}`) }, "abrir")));
-    c.append(el("div", { class: "sub", style: "margin:6px 0 2px" }, `${e.n_pendientes} punto(s)`));
+      el("button", { onclick: () => irA(`#/e/${e.id}`) }, t("abrir"))));
+    c.append(el("div", { class: "sub", style: "margin:6px 0 2px" }, t("{n} punto(s)", { n: e.n_pendientes })));
     m.append(c);
   }
-  if (!ents.length) m.append(el("div", { class: "card" }, "No hay pendientes marcados en las fichas."));
+  if (!ents.length) m.append(el("div", { class: "card" }, t("No hay pendientes marcados en las fichas.")));
+}
+
+// ───────────────────────────────────────────── lecciones aprendidas
+// Lo que ya salió mal una vez. Cada lección dice qué pasó y, sobre todo, qué hacer
+// la próxima vez: eso es lo que el agente busca antes de trabajar en un área.
+const AREAS_BASE = ["sprites y animación", "arte e imágenes", "video", "blender", "unity y adventure creator",
+                    "puzzles", "narrativa", "herramientas de IA", "flujo de trabajo"];
+let filtroArea = null, busquedaLec = "";
+
+function formLeccion(l, alGuardar, alCancelar) {
+  const areas = [...new Set([...AREAS_BASE, ...(window.LECCIONES || []).map((x) => x.area).filter(Boolean)])];
+  const lista = el("datalist", { id: `areas-${l ? l.id : "nueva"}` }, areas.map((a) => el("option", { value: a })));
+  const titulo = el("input", { type: "text", placeholder: t("Título — la lección en una línea") });
+  const area = el("input", { type: "text", list: lista.id });
+  const quePaso = el("textarea", { class: "chico", placeholder: t("El error, el contexto, cuánto costó…") });
+  const leccion = el("textarea", { class: "chico", placeholder: t("La regla concreta: «antes de X, hacé Y»") });
+  if (l) { titulo.value = l.titulo || ""; area.value = l.area || ""; quePaso.value = l.que_paso || ""; leccion.value = l.leccion || ""; }
+  const aviso = el("span", { class: "saved" });
+  const guardar = async () => {
+    const datos = { titulo: titulo.value, area: area.value, que_paso: quePaso.value, leccion: leccion.value };
+    if (!datos.titulo.trim() || !datos.leccion.trim()) {
+      aviso.style.color = "var(--critical)"; aviso.textContent = t("falta el título o qué hacer la próxima vez"); return;
+    }
+    const r = l ? await api("PUT", "/api/leccion", { id: l.id, datos })
+                : await api("POST", "/api/leccion", { datos });
+    if (r.error) return;
+    window.LECCIONES = r.lecciones;
+    alGuardar(l ? l.id : r.lecciones[r.lecciones.length - 1].id);
+  };
+  return el("div", { class: "lec-form" }, lista,
+    el("div", { class: "ancho" }, campo(t("Título — la lección en una línea"), titulo)),
+    campo(t("Área"), area), el("div"),
+    campo(t("Qué pasó"), quePaso), campo(t("Qué hacer la próxima vez"), leccion),
+    el("div", { class: "row ancho" },
+      el("button", { class: "primary", onclick: guardar }, l ? t("guardar") : t("agregar lección")),
+      alCancelar ? el("button", { onclick: alCancelar }, t("cancelar")) : null, aviso));
+}
+
+async function vistaLecciones(recienGuardada) {
+  const m = $("#main");
+  m.textContent = "";
+  const r = await api("GET", "/api/lecciones");
+  if (r.error) return;
+  window.LECCIONES = r.lecciones;
+  m.append(el("div", { class: "card" },
+    el("h2", {}, t("Lecciones aprendidas")),
+    el("div", { class: "sub", style: "margin-bottom:10px" },
+      t("Lo que ya salió mal una vez, para que no se repita. Se guarda en gdd/lecciones.json y el agente lo lee antes de trabajar en esa área.")),
+    el("details", recienGuardada === undefined && !r.lecciones.length ? { open: "" } : {},
+      el("summary", { style: "cursor:pointer;font-weight:600;margin-bottom:8px" }, `+ ${t("Nueva lección")}`),
+      formLeccion(null, (id) => vistaLecciones(id))),
+    recienGuardada ? el("div", { class: "saved", style: "margin-top:8px" }, t("✓ lección {x} guardada", { x: recienGuardada })) : null));
+
+  const todas = [...r.lecciones].reverse();     // la más nueva arriba
+  if (!todas.length) {
+    m.append(el("div", { class: "card sub" }, t("Todavía no hay lecciones. La primera vez que algo salga mal, anotalo acá.")));
+    return;
+  }
+  const lista = el("div");
+  const chips = el("div", { class: "chips" });
+  const buscar = el("input", { type: "search", placeholder: t("buscar…"), value: busquedaLec });
+  const pintar = () => {
+    const q = busquedaLec.trim().toLowerCase();
+    const vis = todas.filter((l) => (!filtroArea || (l.area || "") === filtroArea) &&
+      (!q || [l.id, l.titulo, l.area, l.que_paso, l.leccion].join(" ").toLowerCase().includes(q)));
+    chips.textContent = "";
+    const cuenta = {};
+    for (const l of todas) cuenta[l.area || ""] = (cuenta[l.area || ""] || 0) + 1;
+    chips.append(el("button", { class: "chip", "aria-pressed": String(!filtroArea),
+      onclick: () => { filtroArea = null; pintar(); } }, t("Todas ({n})", { n: todas.length })));
+    for (const [a, n] of Object.entries(cuenta).sort((x, y) => y[1] - x[1]))
+      chips.append(el("button", { class: "chip", "aria-pressed": String(filtroArea === a),
+        onclick: () => { filtroArea = filtroArea === a ? null : a; pintar(); } }, `${a || t("sin área")} · ${n}`));
+    lista.textContent = "";
+    for (const l of vis) lista.append(tarjetaLeccion(l));
+    if (!vis.length) lista.append(el("div", { class: "card sub" }, t("Nada con ese filtro.")));
+  };
+  buscar.addEventListener("input", () => { busquedaLec = buscar.value; pintar(); });
+  m.append(el("div", { class: "card" }, el("div", { class: "row" },
+    el("div", { style: "flex:1;min-width:220px" }, chips),
+    el("label", { class: "campo", style: "min-width:200px" }, buscar))), lista);
+  pintar();
+}
+
+function tarjetaLeccion(l) {
+  const c = el("div", { class: "card lec" });
+  const pintar = () => {
+    c.textContent = "";
+    c.append(el("div", { class: "lec-cab" },
+      el("span", { class: "lec-id" }, l.id),
+      el("span", { class: "lec-titulo" }, l.titulo),
+      l.area ? el("span", { class: "chip" }, l.area) : null,
+      el("span", { class: "sp" },
+        el("button", { onclick: () => {
+          c.textContent = "";
+          c.append(formLeccion(l, () => vistaLecciones(l.id), pintar));
+        } }, t("editar")),
+        el("button", { class: "danger", onclick: async () => {
+          if (!confirm(t("¿Borrar la lección {x}?", { x: l.id }))) return;
+          const r = await api("DELETE", `/api/leccion?id=${encodeURIComponent(l.id)}`);
+          if (!r.error) vistaLecciones();
+        } }, t("borrar")))));
+    if (l.que_paso) c.append(el("div", { class: "k" }, t("Qué pasó")), el("p", {}, l.que_paso));
+    c.append(el("div", { class: "k" }, t("La próxima vez")), el("p", { class: "regla" }, l.leccion));
+    c.append(el("div", { class: "meta" }, l.fecha, l.editado ? " " + t("· editado {f}", { f: l.editado }) : ""));
+  };
+  pintar();
+  return c;
 }
 
 // ───────────────────────────────────────────── markdown
@@ -551,21 +850,21 @@ function botonBorrar(d, archivo, queEs) {
   const estado = el("span", { class: "saved" });
   const fila = el("span", { class: "row" });
   const boton = el("button", { class: "danger", onclick: async () => {
-    if (!confirm(`¿Mandar ${archivo.nombre} a la papelera?\n\n` +
-                 `${archivo.path}\n\nSe puede deshacer.`)) return;
+    if (!confirm(t("¿Mandar {x} a la papelera?", { x: archivo.nombre }) +
+                 `\n\n${archivo.path}\n\n` + t("Se puede deshacer."))) return;
     const r = await api("DELETE", `/api/archivo?path=${encodeURIComponent(archivo.path)}`);
     if (r.error) return;
     boton.remove();
-    estado.textContent = `✓ ${queEs} en la papelera` +
-      (r.archivos > 1 ? ` (${r.archivos} archivos)` : "") +
-      (r.era_imagen_de ? ` · era la imagen de ${r.era_imagen_de}` : "");
+    estado.textContent = t("✓ {x} en la papelera", { x: t(queEs) }) +
+      (r.archivos > 1 ? t(" ({n} archivos)", { n: r.archivos }) : "") +
+      (r.era_imagen_de ? t(" · era la imagen de {x}", { x: r.era_imagen_de }) : "");
     fila.append(el("button", { class: "primary", onclick: async () => {
       const v = await api("POST", "/api/restaurar", { id: r.papelera });
       if (v.error) return;
       abrir(d.id);
-    } }, "deshacer"));
+    } }, t("deshacer")));
     setTimeout(() => abrir(d.id), 2600);
-  } }, "borrar");
+  } }, t("borrar"));
   fila.append(boton, estado);
   return fila;
 }
@@ -573,7 +872,7 @@ function botonBorrar(d, archivo, queEs) {
 // Panel de una imagen: prompt (del archivo o tuyo) + comentarios.
 function panelImagen(d, i) {
   const cont = el("div", { class: "card" });
-  const titulo = el("h2", { style: "word-break:break-all" }, `Imagen · ${i.nombre}`);
+  const titulo = el("h2", { style: "word-break:break-all" }, `${t("Imagen")} · ${i.nombre}`);
   const ext = (i.nombre.match(/\.[a-z0-9]+$/i) || [""])[0];
   const btnRen = el("button", { onclick: () => {
     const inp = el("input", { type: "text", style: "flex:1;min-width:0" });
@@ -586,40 +885,40 @@ function panelImagen(d, i) {
     inp.addEventListener("keydown", (e) => { if (e.key === "Enter") guardar();
                                              if (e.key === "Escape") abrir(d.id); });
     fila.replaceChildren(inp, el("span", { class: "sub" }, ext),
-      el("button", { class: "primary", onclick: guardar }, "guardar"),
-      el("button", { onclick: () => abrir(d.id) }, "cancelar"));
+      el("button", { class: "primary", onclick: guardar }, t("guardar")),
+      el("button", { onclick: () => abrir(d.id) }, t("cancelar")));
     inp.focus(); inp.select();
-  } }, "renombrar");
+  } }, t("renombrar"));
   const fila = el("div", { class: "row", style: "margin-bottom:6px" }, titulo,
                   el("span", { style: "margin-left:auto" }, btnRen));
   cont.append(fila);
   cont.append(el("div", { class: "sub", style: "margin-bottom:8px" },
     `${i.grupo}/` + (i.origen ? ` · ${i.origen}` : "") + (i.fecha ? ` · ${i.fecha}` : "")));
   const gen = datosGeneracion(i);
-  if (gen) cont.append(el("div", { class: "sub", style: "margin-bottom:8px" }, "Generada con: ", gen));
+  if (gen) cont.append(el("div", { class: "sub", style: "margin-bottom:8px" }, t("Generada con: "), gen));
   const mj = i.mj_url || urlMJ(i.path);
   if (mj) cont.append(el("div", { style: "margin-bottom:8px" }, linkMJ(mj)));
 
   // ── prompt
   const etiqueta = i.origen_prompt
-    ? `Prompt (leído de ${i.origen_prompt})`
-    : "Prompt — esta imagen no trae ninguno, escribilo vos";
+    ? t("Prompt (leído de {x})", { x: i.origen_prompt })
+    : t("Prompt — esta imagen no trae ninguno, escribilo vos");
   cont.append(el("div", { class: "sub", style: "margin-bottom:4px" }, etiqueta));
-  const tp = el("textarea", { class: "chico", placeholder: "Prompt que generó esta imagen…" });
+  const tp = el("textarea", { class: "chico", placeholder: t("Prompt que generó esta imagen…") });
   tp.value = i.prompt || "";
   const okp = el("span", { class: "saved" });
   cont.append(tp, el("div", { class: "row", style: "margin:6px 0 12px" },
     el("button", { class: "primary", onclick: async () => {
       const r = await api("PUT", "/api/imagen_prompt", { path: i.path, prompt: tp.value });
       if (r.error) return;
-      okp.textContent = "✓ guardado y embebido en el archivo";
+      okp.textContent = t("✓ guardado y embebido en el archivo");
       i.prompt = r.meta.prompt; i.origen_prompt = r.meta.origen_prompt;
-    } }, "guardar prompt"),
-    i.prompt ? el("button", { onclick: () => navigator.clipboard.writeText(i.prompt) }, "copiar") : null,
+    } }, t("guardar prompt")),
+    i.prompt ? el("button", { onclick: () => navigator.clipboard.writeText(i.prompt) }, t("copiar")) : null,
     okp, el("span", { style: "margin-left:auto" }, botonBorrar(d, i, "imagen"))));
 
   cont.append(bloqueComentarios("/api/imagen_comentario", i.path, i.comentarios || [],
-    "Comentarios de esta imagen", "Qué te parece esta imagen…", "comentar imagen"));
+    t("Comentarios de esta imagen"), t("Qué te parece esta imagen…"), t("comentar imagen")));
   return cont;
 }
 
@@ -630,7 +929,7 @@ const urlMJ = (path) => {
   const m = (path || "").match(RE_MJ);
   return m ? `https://www.midjourney.com/jobs/${m[1]}?index=${m[2]}` : "";
 };
-const linkMJ = (url, txt = "abrir en Midjourney ↗") =>
+const linkMJ = (url, txt = t("abrir en Midjourney ↗")) =>
   url ? el("a", { href: url, target: "_blank", rel: "noopener", class: "mj-link",
                   title: url }, txt) : null;
 
@@ -642,18 +941,18 @@ function datosGeneracion(x) {
   if (x.modelo) partes.push(el("code", {}, x.modelo));
   if (x.parametros) partes.push(el("code", {}, x.parametros));
   if (x.costo) partes.push(`${x.costo}`);
-  if (x.job) partes.push(el("span", { title: "id del job en la herramienta" }, `job ${x.job}`));
+  if (x.job) partes.push(el("span", { title: t("id del job en la herramienta") }, `job ${x.job}`));
   if (!partes.length) return null;
   const s = el("span", {});
   partes.forEach((p, k) => { if (k) s.append(" · "); s.append(p); });
   return s;
 }
 
-const ESTADO_PROMPT = {
+const ESTADO_PROMPT = traducible({
   pendiente: "◐ pendiente",
   generado: "✓ generado",
   descartado: "✕ descartado",
-};
+});
 const CLASE_HERR = (h) => {
   const k = (h || "").toLowerCase();
   return ["midjourney", "higgsfield", "hitpaw"].includes(k) ? `h-${k}` : "h-otra";
@@ -686,7 +985,7 @@ function itemPrompt(p) {
     p.herramienta ? el("span", { class: `pill ${CLASE_HERR(p.herramienta)}` },
       p.herramienta + (p.modelo ? ` · ${p.modelo}` : "")) : null));
 
-  const t = el("div", { class: "hp-texto", title: "clic para ver el prompt completo" }, texto);
+  const t = el("div", { class: "hp-texto", title: t("clic para ver el prompt completo") }, texto);
   t.addEventListener("click", () => t.classList.toggle("abierto"));
   box.append(t);
   const params = [...flags];
@@ -695,7 +994,7 @@ function itemPrompt(p) {
 
   const meta = [];
   if (p.costo) meta.push(el("span", {}, `💳 ${p.costo}`));
-  if (p.job) meta.push(el("span", { title: "id del job en la herramienta" }, `job ${p.job.slice(0, 8)}…`));
+  if (p.job) meta.push(el("span", { title: t("id del job en la herramienta") }, `job ${p.job.slice(0, 8)}…`));
   if (meta.length) box.append(el("div", { class: "hp-meta" }, meta));
   if (p.nota) box.append(el("div", { class: "hp-nota" }, "📌 ", p.nota));
 
@@ -705,10 +1004,10 @@ function itemPrompt(p) {
     box.append(tira);
     const links = p.imagenes.map((r) => urlMJ(r)).filter(Boolean);
     if (links.length) box.append(el("div", { class: "hp-meta" },
-      links.map((u, k) => linkMJ(u, links.length > 1 ? `Midjourney #${k + 1} ↗` : "abrir en Midjourney ↗"))));
+      links.map((u, k) => linkMJ(u, links.length > 1 ? `Midjourney #${k + 1} ↗` : t("abrir en Midjourney ↗")))));
   }
   box.append(el("div", { class: "hp-pie" },
-    el("button", { onclick: () => navigator.clipboard.writeText(p.prompt) }, "copiar prompt"),
+    el("button", { onclick: () => navigator.clipboard.writeText(p.prompt) }, t("copiar prompt")),
     el("span", { class: "hp-id" }, p.id)));
   return box;
 }
@@ -717,15 +1016,15 @@ function itemPrompt(p) {
 // prompts que el agente escribió para generar a mano (Midjourney web): se completan
 // al subir la imagen eligiéndolos en "¿De qué prompt salen?".
 function tarjetaPrompts(d) {
-  const c = el("div", { class: "card" }, el("h2", {}, "Historial de prompts"));
+  const c = el("div", { class: "card" }, el("h2", {}, t("Historial de prompts")));
   if (!d.prompts || !d.prompts.length) {
     c.append(el("div", { class: "sub" },
-      "Todavía no hay prompts registrados. Se cargan con scripts/prompts_registro.py."));
+      t("Todavía no hay prompts registrados. Se cargan con scripts/prompts_registro.py.")));
     return c;
   }
   const pend = d.prompts.filter((p) => p.estado === "pendiente").length;
   c.append(el("div", { class: "sub" },
-    `${d.prompts.length} prompts` + (pend ? ` · ${pend} pendientes de generar` : "")));
+    `${d.prompts.length} prompts` + (pend ? t(" · {n} pendientes de generar", { n: pend }) : "")));
 
   const grupos = new Map();   // conserva el orden: el más nuevo primero
   for (const p of d.prompts) {
@@ -741,8 +1040,8 @@ function tarjetaPrompts(d) {
       el("summary", {},
         el("span", { class: "hp-titulo" }, g),
         el("span", { class: "sub" }, `${lst.length} ${lst.length === 1 ? "prompt" : "prompts"}`),
-        nPend ? el("span", { class: "pill e-pendiente" }, `◐ ${nPend} pendientes`)
-              : el("span", { class: "pill e-generado" }, "✓ generado"),
+        nPend ? el("span", { class: "pill e-pendiente" }, t("◐ {n} pendientes", { n: nPend }))
+              : el("span", { class: "pill e-generado" }, t("✓ generado")),
         ...herr.map((h) => el("span", { class: `pill ${CLASE_HERR(h)}` }, h)),
         el("span", { class: "hp-fecha" }, lst[0].fecha)),
       // dentro de una versión, en el orden en que se hicieron (panel 1, 2, 3…)
@@ -765,7 +1064,7 @@ function bloqueComentarios(base, path, comentarios, titulo, placeholder, etiquet
     arr.forEach((c, k) => {
       const box = el("div", { class: "com" });
       const p = el("p", {}, c.texto);
-      box.append(el("div", { class: "h" }, c.fecha, c.editado ? `· editado ${c.editado}` : "",
+      box.append(el("div", { class: "h" }, c.fecha, c.editado ? t("· editado {f}", { f: c.editado }) : "",
         el("span", { class: "sp" },
           el("button", { onclick: () => {
             const ta = el("textarea", { class: "chico" }); ta.value = c.texto;
@@ -774,17 +1073,17 @@ function bloqueComentarios(base, path, comentarios, titulo, placeholder, etiquet
               el("button", { class: "primary", onclick: async () => {
                 const r = await api("PUT", base, { path, i: k, texto: ta.value });
                 if (!r.error) pintar(r.comentarios);
-              } }, "guardar")));
-          } }, "editar"),
+              } }, t("guardar"))));
+          } }, t("editar")),
           el("button", { class: "danger", onclick: async () => {
-            if (!confirm("¿Borrar?")) return;
+            if (!confirm(t("¿Borrar?"))) return;
             const r = await api("DELETE", `${base}?path=${encodeURIComponent(path)}&i=${k}`);
             if (!r.error) pintar(r.comentarios);
-          } }, "borrar"))));
+          } }, t("borrar")))));
       box.append(p);
       lst.append(box);
     });
-    if (!arr.length) lst.append(el("div", { class: "sub" }, "Sin comentarios."));
+    if (!arr.length) lst.append(el("div", { class: "sub" }, t("Sin comentarios.")));
   };
   pintar(comentarios);
   const tc = el("textarea", { class: "chico", placeholder });
@@ -801,8 +1100,8 @@ function bloqueComentarios(base, path, comentarios, titulo, placeholder, etiquet
 // ───────────────────────────────────────── animaciones y hojas de sprites
 // Una animación son varios archivos —la hoja, su preview y su atlas— que sólo
 // se entienden juntos: la tarjeta los agrupa por nombre de animación.
-const CLASES_TXT = { hoja: "hoja de sprites", preview: "preview animado",
-                     video: "video", atlas: "atlas de datos", otro: "archivo" };
+const CLASES_TXT = traducible({ hoja: "hoja de sprites", preview: "preview animado",
+                     video: "video", atlas: "atlas de datos", otro: "archivo" });
 const DIRECCIONES = ["S", "SO", "O", "NO", "N", "NE", "E", "SE"];
 
 // `vivo: false` para las miniaturas que van DENTRO del botón de selección: ahí el
@@ -818,7 +1117,7 @@ const previewAnim = (a, cls, vivo = true) => {
       el("span", { class: "sub" }, a.frames ? `${a.frames} frames` : "atlas"));
   // Las hojas y los gifs son imágenes: fondo damero para ver la transparencia.
   return el("img", { src, class: cls || "", alt: a.nombre, loading: "lazy",
-                     ...(vivo ? { title: "clic para ver a pantalla completa",
+                     ...(vivo ? { title: t("clic para ver a pantalla completa"),
                                   onclick: (e) => { e.stopPropagation(); lightbox(a.path, a.nombre); } }
                               : {}) });
 };
@@ -836,11 +1135,11 @@ function medirHoja(a, destino) {
     let t = `${im.naturalWidth}×${im.naturalHeight} px`;
     if (c > 0 && f > 0) {
       const w = im.naturalWidth / c, h = im.naturalHeight / f;
-      t += ` · cada frame ${w}×${h} px`;
+      t += t_(" · cada frame {x}", { x: `${w}×${h} px` });
       if (!Number.isInteger(w) || !Number.isInteger(h))
-        t += "  ⚠ no divide exacto: revisá columnas y filas";
+        t += t_("  ⚠ no divide exacto: revisá columnas y filas");
       const n = parseInt(a.frames, 10);
-      if (n > 0 && n > c * f) t += `  ⚠ declaraste ${n} frames y la grilla tiene ${c * f}`;
+      if (n > 0 && n > c * f) t += t_("  ⚠ declaraste {n} frames y la grilla tiene {m}", { n, m: c * f });
     }
     destino.textContent = t;
   };
@@ -852,22 +1151,22 @@ function medirHoja(a, destino) {
 // scripts/cortar_spritesheet.py; acá sólo se eligen el modo y los números.
 function bloqueCorte(d, a) {
   const cont = el("div", { style: "margin:12px 0;border-top:1px solid var(--line);padding-top:10px" });
-  cont.append(el("div", { class: "sub", style: "margin-bottom:6px" }, "Cortar en sprites sueltos"));
+  cont.append(el("div", { class: "sub", style: "margin-bottom:6px" }, t("Cortar en sprites sueltos")));
 
   const iModo = el("select", {},
-    el("option", { value: "auto" }, "auto — detecta los sprites solo"),
-    el("option", { value: "grilla" }, "grilla — celdas de columnas × filas"));
+    el("option", { value: "auto" }, t("auto — detecta los sprites solo")),
+    el("option", { value: "grilla" }, t("grilla — celdas de columnas × filas")));
   const iCols = el("input", { type: "number", min: "1", value: a.columnas || "" });
   const iFilas = el("input", { type: "number", min: "1", value: a.filas || "" });
   const iMargen = el("input", { type: "number", min: "0", value: "2" });
   const camposGrilla = el("div", { class: "campos" },
-    campo("Columnas", iCols), campo("Filas", iFilas));
+    campo(t("Columnas"), iCols), campo(t("Filas"), iFilas));
   // Si la ficha ya declara la grilla, arranca en ese modo: es el dato que cargaste.
   if (a.columnas && a.filas) { iModo.value = "grilla"; }
   const verGrilla = () => { camposGrilla.hidden = iModo.value !== "grilla"; };
   iModo.addEventListener("change", verGrilla);
 
-  cont.append(el("div", { class: "campos" }, campo("Modo", iModo), campo("Margen (px)", iMargen)),
+  cont.append(el("div", { class: "campos" }, campo(t("Modo"), iModo), campo(t("Margen (px)"), iMargen)),
     camposGrilla);
   verGrilla();
 
@@ -876,9 +1175,9 @@ function bloqueCorte(d, a) {
   const pintarRecortes = (rec, aviso) => {
     salida.textContent = "";
     if (!rec) return;
-    const tam = rec.tam_frame ? `${rec.tam_frame[0]}×${rec.tam_frame[1]} px` : "tamaño variable";
+    const tam = rec.tam_frame ? `${rec.tam_frame[0]}×${rec.tam_frame[1]} px` : t("tamaño variable");
     salida.append(el("div", { class: "sub", style: "margin:8px 0 4px" },
-      `${rec.n_frames} frames de ${tam} · ${rec.carpeta}/`));
+      t("{n} frames de {x}", { n: rec.n_frames, x: tam }) + ` · ${rec.carpeta}/`));
     if (aviso) salida.append(el("div", { class: "msg warn" }, aviso));
     const tira = el("div", { class: "strip" });
     rec.archivos.forEach((f, i) => tira.append(
@@ -889,7 +1188,7 @@ function bloqueCorte(d, a) {
 
   cont.append(el("div", { class: "row", style: "margin-top:8px" },
     el("button", { class: "primary", onclick: async () => {
-      estado.textContent = "cortando…";
+      estado.textContent = t("cortando…");
       const r = await api("POST", "/api/cortar", { path: a.path, opciones: {
         modo: iModo.value, columnas: iCols.value, filas: iFilas.value,
         margen: iMargen.value } });
@@ -898,8 +1197,8 @@ function bloqueCorte(d, a) {
       a.recortes = r.recortes;
       if (r.frames && r.frames.length) a.frames = r.n_frames;
       pintarRecortes(r.recortes, r.aviso);
-    } }, "cortar en sprites"), estado,
-    el("span", { class: "sub" }, "vuelve a cortar cuantas veces quieras: pisa el corte anterior")),
+    } }, t("cortar en sprites")), estado,
+    el("span", { class: "sub" }, t("vuelve a cortar cuantas veces quieras: pisa el corte anterior"))),
     salida);
   return cont;
 }
@@ -907,7 +1206,7 @@ function bloqueCorte(d, a) {
 // Panel de un archivo de animación: cómo se reproduce + comentarios.
 function panelAnimacion(d, a) {
   const cont = el("div", { class: "card" });
-  cont.append(el("h2", {}, `${CLASES_TXT[a.clase] || "archivo"} · ${a.nombre}`));
+  cont.append(el("h2", {}, `${CLASES_TXT[a.clase] || t("archivo")} · ${a.nombre}`));
   const medida = el("div", { class: "sub" });
   cont.append(el("div", { class: "sub", style: "margin-bottom:8px" },
     a.path + (a.origen ? ` · ${a.origen}` : "") + (a.fecha ? ` · ${a.fecha}` : "")));
@@ -918,23 +1217,23 @@ function panelAnimacion(d, a) {
   const iAnim = el("input", { type: "text", value: a.animacion || "",
     placeholder: a.grupo, list: "dl-anims" });
   const iEstado = el("input", { type: "text", value: a.estado || "",
-    placeholder: "oficinista, rockero…", list: "dl-estados" });
+    placeholder: t("oficinista, rockero…"), list: "dl-estados" });
   const iDir = el("input", { type: "text", value: a.direccion || "",
     placeholder: "S, SO, O…", list: "dl-dirs" });
   const num = (v) => el("input", { type: "number", min: "0", value: v === "" ? "" : v });
   const iFrames = num(a.frames), iCols = num(a.columnas), iFilas = num(a.filas), iFps = num(a.fps);
   const iLoop = el("input", { type: "checkbox", ...(a.loop ? { checked: "" } : {}) });
   const iNotas = el("textarea", { class: "chico",
-    placeholder: "Qué hace esta animación, qué falta, con qué se generó…" });
+    placeholder: t("Qué hace esta animación, qué falta, con qué se generó…") });
   iNotas.value = a.notas || "";
   if (a.frames_origen) iFrames.title = a.frames_origen;
 
   cont.append(el("div", { class: "campos" },
-    campo("Animación", iAnim), campo("Estado del personaje", iEstado),
-    campo("Dirección", iDir), campo("Frames", iFrames),
-    campo("Columnas", iCols), campo("Filas", iFilas),
+    campo(t("Animación"), iAnim), campo(t("Estado del personaje"), iEstado),
+    campo(t("Dirección"), iDir), campo(t("Frames"), iFrames),
+    campo(t("Columnas"), iCols), campo(t("Filas"), iFilas),
     campo("FPS", iFps), campo("Loop", iLoop)));
-  cont.append(el("div", { class: "sub", style: "margin:8px 0 4px" }, "Notas"), iNotas);
+  cont.append(el("div", { class: "sub", style: "margin:8px 0 4px" }, t("Notas")), iNotas);
 
   const ok = el("span", { class: "saved" });
   cont.append(el("div", { class: "row", style: "margin:8px 0 14px" },
@@ -944,26 +1243,26 @@ function panelAnimacion(d, a) {
         fps: iFps.value, loop: iLoop.checked, notas: iNotas.value };
       const r = await api("PUT", "/api/animacion_datos", { path: a.path, datos });
       if (r.error) return;
-      ok.textContent = "✓ guardado en gdd/animaciones.json";
+      ok.textContent = t("✓ guardado en gdd/animaciones.json");
       Object.assign(a, r.meta);
       medirHoja(a, medida);
       // El nombre de la animación es la clave de agrupación: si cambió, la
       // tarjeta tiene que reagrupar, y eso se ve recién al recargar.
       if ((r.meta.animacion || "") !== (a.grupo || "")) setTimeout(() => abrir(d.id), 600);
-    } }, "guardar datos"), ok,
-    el("span", { class: "sub" }, "el nombre del archivo no cambia, sólo la ficha"),
+    } }, t("guardar datos")), ok,
+    el("span", { class: "sub" }, t("el nombre del archivo no cambia, sólo la ficha")),
     el("span", { style: "margin-left:auto" },
-      botonBorrar(d, a, CLASES_TXT[a.clase] || "archivo"))));
+      botonBorrar(d, a, CLASES_TXT[a.clase] || t("archivo")))));
 
   if (a.clase === "hoja") cont.append(bloqueCorte(d, a));
 
   cont.append(bloqueComentarios("/api/animacion_comentario", a.path, a.comentarios || [],
-    "Comentarios de esta animación", "Qué te parece esta animación…", "comentar animación"));
+    t("Comentarios de esta animación"), t("Qué te parece esta animación…"), t("comentar animación")));
   return cont;
 }
 
 function tarjetaAnimaciones(d) {
-  const card = el("div", { class: "card" }, el("h2", {}, "Animaciones y sprite sheets"));
+  const card = el("div", { class: "card" }, el("h2", {}, t("Animaciones y sprite sheets")));
   const anims = d.animaciones || [];
   const estados = [...new Set(anims.map((a) => a.estado).filter(Boolean))];
   const grupos = [...new Set(anims.map((a) => a.grupo))];
@@ -995,18 +1294,18 @@ function tarjetaAnimaciones(d) {
       const meta = [cab.estado, cab.direccion,
         cab.frames ? `${cab.frames} frames` : "", cab.fps ? `${cab.fps} fps` : "",
         cab.loop ? "loop" : "",
-        cortada ? `✂ ${cortada.recortes.n_frames} recortados` : ""].filter(Boolean).join(" · ");
+        cortada ? t("✂ {n} recortados", { n: cortada.recortes.n_frames }) : ""].filter(Boolean).join(" · ");
       const bloque = el("div", { class: "anim-grupo" },
         el("div", { class: "anim-cab" }, el("strong", {}, g),
           meta ? el("span", { class: "sub" }, meta) : null,
-          el("span", { class: "sub" }, `${delGrupo.length} archivo${delGrupo.length > 1 ? "s" : ""}`)));
+          el("span", { class: "sub" }, t(delGrupo.length > 1 ? "{n} archivos" : "{n} archivo", { n: delGrupo.length }))));
       const tira = el("div", { class: "anim-tira" });
       delGrupo.forEach((a) => {
         const b = el("button", {
           "aria-current": String(a.path === (sel && sel.path)),
-          title: `${a.nombre} · ${CLASES_TXT[a.clase] || ""} · clic para ver la ficha`,
+          title: `${a.nombre} · ${CLASES_TXT[a.clase] || ""} · ${t("clic para ver la ficha")}`,
           onclick: () => { sel = a; pintarLista(); repintarDetalle(); },
-        }, previewAnim(a, "mini", false), el("span", { class: "et" }, CLASES_TXT[a.clase] || "archivo"));
+        }, previewAnim(a, "mini", false), el("span", { class: "et" }, CLASES_TXT[a.clase] || t("archivo")));
         botones.set(a.path, b);
         tira.append(b);
       });
@@ -1015,20 +1314,19 @@ function tarjetaAnimaciones(d) {
     });
     card.append(lista);
     card.append(el("div", { class: "sub", style: "margin-top:6px" },
-      `${anims.length} archivo${anims.length > 1 ? "s" : ""} en ` +
-      `${grupos.length} ${grupos.length > 1 ? "animaciones" : "animación"} · ` +
-      `viven en ${d.dir_animaciones}/`));
+      t(anims.length > 1 ? "{n} archivos" : "{n} archivo", { n: anims.length }) + t(" en ") +
+      t(grupos.length > 1 ? "{n} animaciones" : "{n} animación", { n: grupos.length }) + " · " +
+      t("viven en {x}/", { x: d.dir_animaciones })));
   } else {
     card.append(el("div", { class: "sub" },
-      `Todavía no hay ninguna. Se suben acá o se dejan a mano en ${d.dir_animaciones}/ — ` +
-      "hoja de sprites (png, webp), preview (gif, apng), video (mp4, webm) o atlas (json de Aseprite)."));
+      t("Todavía no hay ninguna. Se suben acá o se dejan a mano en {x}/ — hoja de sprites (png, webp), preview (gif, apng), video (mp4, webm) o atlas (json de Aseprite).", { x: d.dir_animaciones })));
   }
 
   // ── subida
   const file = el("input", { type: "file", multiple: "", style: "display:none",
     accept: ".png,.webp,.gif,.apng,.mp4,.webm,.json,image/*,video/*,application/json" });
-  const sAnim = el("input", { type: "text", placeholder: "walk_e, idle, hablar…", list: "dl-anims" });
-  const sEstado = el("input", { type: "text", placeholder: "oficinista, rockero…", list: "dl-estados" });
+  const sAnim = el("input", { type: "text", placeholder: t("walk_e, idle, hablar…"), list: "dl-anims" });
+  const sEstado = el("input", { type: "text", placeholder: t("oficinista, rockero…"), list: "dl-estados" });
   const sDir = el("input", { type: "text", placeholder: "S, SO, O…", list: "dl-dirs" });
   const sNum = () => el("input", { type: "number", min: "0" });
   const sFrames = sNum(), sCols = sNum(), sFilas = sNum(), sFps = sNum();
@@ -1037,18 +1335,18 @@ function tarjetaAnimaciones(d) {
   const infoTanda = el("div", { class: "msg", style: "display:none;margin-top:8px" });
   card.append(el("div", { style: "margin-top:12px;border-top:1px solid var(--line);padding-top:10px" },
     el("div", { class: "sub", style: "margin-bottom:6px" },
-      "Subir animaciones, hojas de sprites, videos o atlas"),
-    zonaSoltar(file, "Arrastrá los archivos acá, o hacé clic para elegirlos"),
+      t("Subir animaciones, hojas de sprites, videos o atlas")),
+    zonaSoltar(file, t("Arrastrá los archivos acá, o hacé clic para elegirlos")),
     file,
     el("div", { class: "campos", style: "margin-top:8px" },
-      campo("Animación", sAnim), campo("Estado del personaje", sEstado),
-      campo("Dirección", sDir), campo("Frames", sFrames),
-      campo("Columnas", sCols), campo("Filas", sFilas),
+      campo(t("Animación"), sAnim), campo(t("Estado del personaje"), sEstado),
+      campo(t("Dirección"), sDir), campo(t("Frames"), sFrames),
+      campo(t("Columnas"), sCols), campo(t("Filas"), sFilas),
       campo("FPS", sFps), campo("Loop", sLoop)),
     el("div", { class: "row", style: "margin-top:8px" },
       el("button", { class: "primary", onclick: async () => {
         const archivos = Array.from(file.files || []);
-        if (!archivos.length) return mostrarError("elegí al menos un archivo");
+        if (!archivos.length) return mostrarError(t("elegí al menos un archivo"));
         const datos = { animacion: sAnim.value, estado: sEstado.value, direccion: sDir.value,
           frames: sFrames.value, columnas: sCols.value, filas: sFilas.value,
           fps: sFps.value, loop: sLoop.checked };
@@ -1058,14 +1356,13 @@ function tarjetaAnimaciones(d) {
         estado.textContent = "";
         const grupos = new Set(ok.map((r) => r.grupo));
         resumenTanda(infoTanda, ok, fallados, grupos.size
-          ? el("span", {}, `En ${grupos.size === 1 ? "la animación" : `${grupos.size} animaciones`}: `,
+          ? el("span", {}, grupos.size === 1 ? t("En la animación: ") : t("En {n} animaciones: ", { n: grupos.size }),
               el("code", {}, [...grupos].join(", ")))
           : null);
         if (ok.length) setTimeout(() => abrir(d.id), 2200);
-      } }, "subir"), estado,
+      } }, t("subir")), estado,
       el("span", { class: "sub" },
-        "los datos de arriba se aplican a toda la tanda; con el mismo nombre de animación, " +
-        "la hoja, el preview y el atlas quedan juntos")),
+        t("los datos de arriba se aplican a toda la tanda; con el mismo nombre de animación, la hoja, el preview y el atlas quedan juntos"))),
     infoTanda));
 
   repintarDetalle();
@@ -1074,12 +1371,12 @@ function tarjetaAnimaciones(d) {
 
 async function abrirInterno(id) {
   const d = await api("GET", `/api/entidad?id=${encodeURIComponent(id)}`);
-  if (d.error) return mostrarError(`no pude abrir ${id}: ${d.error}`);
+  if (d.error) return mostrarError(t("no pude abrir {x}: ", { x: id }) + d.error);
   const m = $("#main");
   m.textContent = "";
 
   m.append(el("div", { class: "row", style: "margin-bottom:12px" },
-    el("button", { onclick: () => volver(d.tipo), title: "vuelve a donde estabas" }, "← volver"),
+    el("button", { onclick: () => volver(d.tipo), title: t("vuelve a donde estabas") }, t("← volver")),
     el("button", { onclick: () => irA(`#/tipo/${d.tipo}`) }, TITULOS[d.tipo]),
     el("strong", { style: "font-size:17px" }, d.entidad.nombre || d.id),
     el("code", {}, d.id), badge(d.entidad.estado),
@@ -1088,7 +1385,7 @@ async function abrirInterno(id) {
   const izq = el("div"), der = el("div");
 
   // ── imágenes: elegida, tira de candidatas, subida
-  const cImg = el("div", { class: "card" }, el("h2", {}, "Imagen tentativa"));
+  const cImg = el("div", { class: "card" }, el("h2", {}, t("Imagen tentativa")));
 
   let sel = d.imagenes.find((x) => x.path === d.imagen) || d.imagenes[0] || null;
 
@@ -1116,11 +1413,11 @@ async function abrirInterno(id) {
         const esLaDeLaEntidad = i.path === d.imagen;
         const b = el("button", {
           "aria-current": String(i.path === (sel && sel.path)),
-          title: `${i.nombre}${esLaDeLaEntidad ? " · ES la imagen de la entidad" : ""}` +
-                 `${i.prompt ? " · tiene prompt" : " · sin prompt"} · clic para previsualizarla`,
+          title: `${i.nombre}${esLaDeLaEntidad ? t(" · ES la imagen de la entidad") : ""}` +
+                 `${i.prompt ? t(" · tiene prompt") : t(" · sin prompt")} · ${t("clic para previsualizarla")}`,
           onclick: () => { sel = i; pintarStrip(); pintarPreview(); repintarDetalle(); },
         }, img(i.path, i.nombre, "", false));
-        if (esLaDeLaEntidad) b.append(el("span", { class: "marca" }, "EN USO"));
+        if (esLaDeLaEntidad) b.append(el("span", { class: "marca" }, t("EN USO")));
         strip.append(b);
       });
     };
@@ -1131,18 +1428,18 @@ async function abrirInterno(id) {
     // guardarla no cambia nada en pantalla — y sin este aviso parece que no funciona.
     const avisoSel = el("span", { class: "saved" });
     const btnUsar = el("button", { class: "primary", onclick: async () => {
-      if (!sel) return mostrarError("elegí una imagen de la tira primero");
+      if (!sel) return mostrarError(t("elegí una imagen de la tira primero"));
       if (sel.path === d.imagen) {
-        avisoSel.textContent = "✓ ya era la imagen de esta entidad, no cambió nada";
+        avisoSel.textContent = t("✓ ya era la imagen de esta entidad, no cambió nada");
         return;
       }
       const r = await api("PUT", "/api/imagen", { id: d.id, path: sel.path });
       if (r.error) return;
-      avisoSel.textContent = "✓ guardado en entidades.json";
+      avisoSel.textContent = t("✓ guardado en entidades.json");
       setTimeout(() => abrir(d.id), 500);
-    } }, "usar esta como imagen de la entidad");
+    } }, t("usar esta como imagen de la entidad"));
     cImg.append(el("div", { class: "row", style: "margin-top:8px" }, btnUsar,
-      el("span", { class: "sub" }, `${d.imagenes.length} en el histórico · la marcada EN USO es la de la entidad`),
+      el("span", { class: "sub" }, t("{n} en el histórico · la marcada EN USO es la de la entidad", { n: d.imagenes.length })),
       avisoSel));
   }
 
@@ -1150,11 +1447,11 @@ async function abrirInterno(id) {
   const file = el("input", { type: "file", accept: "image/*", multiple: "",
                              style: "display:none" });
   const tprompt = el("textarea", { class: "chico",
-    placeholder: "Prompt que las generó (opcional). Si una imagen ya lo trae en los metadatos, se lee de ahí." });
+    placeholder: t("Prompt que las generó (opcional). Si una imagen ya lo trae en los metadatos, se lee de ahí.") });
   // Si el prompt ya está en el historial (lo escribió el agente), se elige de acá:
   // la imagen hereda texto, herramienta y modelo, y el prompt pasa a generado.
   const selPrompt = el("select", {},
-    el("option", { value: "" }, "— no sale de un prompt del historial —"),
+    el("option", { value: "" }, t("— no sale de un prompt del historial —")),
     ...(d.prompts || []).filter((p) => p.estado !== "descartado").map((p) =>
       el("option", { value: p.id },
         `${p.estado === "pendiente" ? "◐ " : ""}${p.etiqueta || p.id} · ${p.fecha}` +
@@ -1162,27 +1459,26 @@ async function abrirInterno(id) {
   selPrompt.addEventListener("change", () => {
     tprompt.disabled = !!selPrompt.value;
     tprompt.placeholder = selPrompt.value
-      ? "Se usa el prompt del historial elegido arriba."
-      : "Prompt que las generó (opcional). Si una imagen ya lo trae en los metadatos, se lee de ahí.";
+      ? t("Se usa el prompt del historial elegido arriba.")
+      : t("Prompt que las generó (opcional). Si una imagen ya lo trae en los metadatos, se lee de ahí.");
   });
   const estado = el("span", { class: "saved" });
   const infoSubida = el("div", { class: "msg", style: "display:none;margin-top:8px" });
-  const cSubir = el("div", { class: "card" }, el("h2", {}, "Subir imágenes"),
+  const cSubir = el("div", { class: "card" }, el("h2", {}, t("Subir imágenes")),
     el("div", {},
-    zonaSoltar(file, "Arrastrá las imágenes acá, o hacé clic para elegirlas"),
+    zonaSoltar(file, t("Arrastrá las imágenes acá, o hacé clic para elegirlas")),
     file,
     (d.prompts && d.prompts.length)
       ? el("div", { class: "row", style: "margin:6px 0" },
-          el("span", { class: "sub" }, "¿De qué prompt salen?"), selPrompt)
+          el("span", { class: "sub" }, t("¿De qué prompt salen?")), selPrompt)
       : null,
     tprompt,
     el("div", { class: "sub", style: "margin:4px 0 0" },
-      "El prompt se aplica a TODAS las de esta tanda. Si son de prompts distintos, " +
-      "subilas por separado o cargalo después en el panel de cada una."),
+      t("El prompt se aplica a TODAS las de esta tanda. Si son de prompts distintos, subilas por separado o cargalo después en el panel de cada una.")),
     el("div", { class: "row", style: "margin-top:6px" },
       el("button", { class: "primary", onclick: async () => {
         const archivos = Array.from(file.files || []);
-        if (!archivos.length) return mostrarError("elegí al menos un archivo");
+        if (!archivos.length) return mostrarError(t("elegí al menos un archivo"));
         const { ok, fallados } = await subirTanda(archivos, "/api/subir",
           (f, data) => ({ id: d.id, nombre: f.name, data,
                           prompt: selPrompt.value ? "" : tprompt.value,
@@ -1194,16 +1490,16 @@ async function abrirInterno(id) {
         const conMeta = ok.filter((r) => r.meta.origen_prompt === "los metadatos de la imagen").length;
         const sinPrompt = ok.filter((r) => !r.meta.prompt).length;
         const detalle = el("span", {},
-          conMeta ? `${conMeta} traían el prompt en sus metadatos. ` : "",
-          sinPrompt ? `◐ ${sinPrompt} sin prompt: cargalo en el panel de cada una. ` : "");
+          conMeta ? t("{n} traían el prompt en sus metadatos. ", { n: conMeta }) : "",
+          sinPrompt ? t("◐ {n} sin prompt: cargalo en el panel de cada una. ", { n: sinPrompt }) : "");
         resumenTanda(infoSubida, ok, fallados, detalle);
         if (ok.length) setTimeout(() => abrir(d.id), 2200);
-      } }, "subir"), estado),
+      } }, t("subir")), estado),
     infoSubida));
 
   if (!d.imagenes.length) {
     cImg.append(el("div", { class: "sub", style: "margin-top:8px" },
-      "Todavía no hay ninguna. También podés dejar archivos a mano en " +
+      t("Todavía no hay ninguna. También podés dejar archivos a mano en ") +
       (d.tipo === "escenarios"
         ? `output/escenarios/${d.id}/ o docs/referencias/locaciones/${d.id}/`
         : `output/${d.tipo}/${d.id}/`) + "."));
@@ -1218,13 +1514,13 @@ async function abrirInterno(id) {
 
   // ── prompt de la ficha (el del .md, distinto del de cada imagen)
   if (d.prompt) {
-    izq.append(el("div", { class: "card" }, el("h2", {}, "Prompt base de la ficha"),
+    izq.append(el("div", { class: "card" }, el("h2", {}, t("Prompt base de la ficha")),
       el("pre", { class: "md" }, d.prompt),
-      el("button", { onclick: () => navigator.clipboard.writeText(d.prompt) }, "copiar")));
+      el("button", { onclick: () => navigator.clipboard.writeText(d.prompt) }, t("copiar"))));
   }
 
   // ---- relaciones
-  const rel = el("div", { class: "card" }, el("h2", {}, "Relaciones"));
+  const rel = el("div", { class: "card" }, el("h2", {}, t("Relaciones")));
   let algo = false;
   for (const [k, lst] of Object.entries(d.relaciones)) {
     if (!lst.length) continue;
@@ -1232,14 +1528,14 @@ async function abrirInterno(id) {
     const ch = el("div", { class: "chips" });
     for (const r of lst) ch.append(el("button", { class: "chip", onclick: () => irA(`#/e/${r}`) }, r));
     rel.append(el("div", { style: "margin-bottom:8px" },
-      el("div", { class: "sub", style: "margin-bottom:4px" }, k), ch));
+      el("div", { class: "sub", style: "margin-bottom:4px" }, t(k)), ch));
   }
-  rel.append(algo ? "" : el("div", { class: "sub" }, "Sin relaciones registradas."));
+  rel.append(algo ? "" : el("div", { class: "sub" }, t("Sin relaciones registradas.")));
   izq.append(rel);
 
   // ---- pendientes
   if (d.pendientes.length) {
-    const c = el("div", { class: "card" }, el("h2", {}, `Pendiente en esta ficha (${d.pendientes.length})`));
+    const c = el("div", { class: "card" }, el("h2", {}, t("Pendiente en esta ficha ({n})", { n: d.pendientes.length })));
     const ul = el("ul", { class: "plain" });
     for (const p of d.pendientes) ul.append(el("li", { html: mdInline(p) }));
     c.append(ul);
@@ -1247,14 +1543,14 @@ async function abrirInterno(id) {
   }
 
   // ---- comentarios
-  const cCom = el("div", { class: "card" }, el("h2", {}, `Tus comentarios (${d.comentarios.length})`));
+  const cCom = el("div", { class: "card" }, el("h2", {}, t("Tus comentarios ({n})", { n: d.comentarios.length })));
   const lista = el("div");
   const pintarCom = (arr) => {
     lista.textContent = "";
     arr.forEach((c, i) => {
       const box = el("div", { class: "com" });
       const p = el("p", {}, c.texto);
-      box.append(el("div", { class: "h" }, c.fecha, c.editado ? `· editado ${c.editado}` : "",
+      box.append(el("div", { class: "h" }, c.fecha, c.editado ? t("· editado {f}", { f: c.editado }) : "",
         el("span", { class: "sp" },
           el("button", { onclick: () => {
             const ta = el("textarea", { class: "chico" }); ta.value = c.texto;
@@ -1263,31 +1559,31 @@ async function abrirInterno(id) {
               el("button", { class: "primary", onclick: async () => {
                 const r = await api("PUT", "/api/comentario", { id: d.id, i, texto: ta.value });
                 pintarCom(r.comentarios);
-              } }, "guardar")));
-          } }, "editar"),
+              } }, t("guardar"))));
+          } }, t("editar")),
           el("button", { class: "danger", onclick: async () => {
-            if (!confirm("¿Borrar este comentario?")) return;
+            if (!confirm(t("¿Borrar este comentario?"))) return;
             const r = await api("DELETE", `/api/comentario?id=${encodeURIComponent(d.id)}&i=${i}`);
             pintarCom(r.comentarios);
-          } }, "borrar"))));
+          } }, t("borrar")))));
       box.append(p);
       lista.append(box);
     });
-    if (!arr.length) lista.append(el("div", { class: "sub" }, "Todavía no comentaste nada acá."));
+    if (!arr.length) lista.append(el("div", { class: "sub" }, t("Todavía no comentaste nada acá.")));
   };
   pintarCom(d.comentarios);
-  const ta = el("textarea", { class: "chico", placeholder: "Escribí un comentario… se guarda en gdd/comentarios.json y el agente lo lee." });
+  const ta = el("textarea", { class: "chico", placeholder: t("Escribí un comentario… se guarda en gdd/comentarios.json y el agente lo lee.") });
   cCom.append(lista, ta, el("div", { class: "row", style: "margin-top:8px" },
     el("button", { class: "primary", onclick: async () => {
       if (!ta.value.trim()) return;
       const r = await api("POST", "/api/comentario", { id: d.id, texto: ta.value });
       ta.value = ""; pintarCom(r.comentarios);
-    } }, "agregar comentario")));
+    } }, t("agregar comentario"))));
   der.append(cCom);
 
   // ── ficha: renderizada / texto / editar
   const cF = el("div", { class: "card" },
-    el("h2", {}, "Ficha" + (d.ficha_path ? ` · ${d.ficha_path}` : " (sin archivo)")));
+    el("h2", {}, t("Ficha") + (d.ficha_path ? ` · ${d.ficha_path}` : t(" (sin archivo)"))));
   const cuerpo = el("div");
   const aviso = el("span", { class: "saved" });
   const barra = el("div", { class: "row", style: "margin-bottom:9px" });
@@ -1300,13 +1596,13 @@ async function abrirInterno(id) {
       "aria-current": String(modo === id),
       onclick: () => { modo = id; pintarFicha(); },
     }, lbl);
-    barra.append(tab("render", "Renderizado"), tab("texto", "Texto"), tab("editar", "Editar"));
+    barra.append(tab("render", t("Renderizado")), tab("texto", t("Texto")), tab("editar", t("Editar")));
 
     if (modo === "render") {
-      cuerpo.append(el("div", { class: "md-render", html: mdRender(d.ficha_md || "*(vacía)*") }));
+      cuerpo.append(el("div", { class: "md-render", html: mdRender(d.ficha_md || t("*(vacía)*")) }));
     } else if (modo === "texto") {
-      cuerpo.append(el("pre", { class: "md" }, d.ficha_md || "(vacía)"));
-      barra.append(el("button", { onclick: () => navigator.clipboard.writeText(d.ficha_md) }, "copiar"));
+      cuerpo.append(el("pre", { class: "md" }, d.ficha_md || t("(vacía)")));
+      barra.append(el("button", { onclick: () => navigator.clipboard.writeText(d.ficha_md) }, t("copiar")));
     } else {
       const t = el("textarea");
       t.value = d.ficha_md;
@@ -1316,10 +1612,10 @@ async function abrirInterno(id) {
           const r = await api("PUT", "/api/ficha", { id: d.id, markdown: t.value });
           if (r.error) return;
           d.ficha_md = t.value;
-          aviso.textContent = `✓ guardado en ${r.path}`;
+          aviso.textContent = t("✓ guardado en {x}", { x: r.path });
           modo = "render"; pintarFicha();
-        } }, "guardar"),
-        el("button", { onclick: () => { modo = "render"; pintarFicha(); } }, "cancelar"));
+        } }, t("guardar")),
+        el("button", { onclick: () => { modo = "render"; pintarFicha(); } }, t("cancelar")));
     }
     barra.append(aviso);
   };
@@ -1342,6 +1638,7 @@ async function abrirInterno(id) {
 //   #/tipo/escenarios/propuesto    una grilla con filtro (el filtro también vuelve)
 //   #/e/esc_morgue_penna           el detalle de una entidad
 //   #/pendientes
+//   #/lecciones
 
 const irA = (hash) => {
   if (location.hash === hash) ruta();       // mismo destino: repintar sin duplicar historial
@@ -1366,6 +1663,7 @@ function ruta() {
     return grilla(p[1]);
   }
   if (p[0] === "pendientes") { marcar("pendientes"); return pendientes(); }
+  if (p[0] === "lecciones") { marcar("lecciones"); return vistaLecciones(); }
   marcar("panel");
   return panel();
 }
@@ -1380,20 +1678,30 @@ function volver(tipoFallback) {
 async function cargar() {
   D = await api("GET", "/api/todo");
   if (D.error) return;
+  pintarSub();
+  ruta();
+}
+
+function pintarSub() {
+  if (!D || D.error) return;
   const n = Object.keys(D.entidades).length;
   const v = D.validacion;
-  $("#sub").textContent = `${n} entidades · ` +
-    (v.ok ? (v.avisos.length ? `${v.avisos.length} aviso(s)` : "todo cierra") : `${v.errores.length} error(es)`);
-  ruta();
+  $("#sub").textContent = t("{n} entidades", { n }) + " · " +
+    (v.ok ? (v.avisos.length ? t("{n} aviso(s)", { n: v.avisos.length }) : t("todo cierra"))
+          : t("{n} error(es)", { n: v.errores.length }));
 }
 
 for (const b of document.querySelectorAll("nav button[data-v]"))
   b.addEventListener("click", () => irA(b.dataset.v === "panel" ? "#/panel"
                                      : b.dataset.v === "pendientes" ? "#/pendientes"
+                                     : b.dataset.v === "lecciones" ? "#/lecciones"
                                      : `#/tipo/${b.dataset.v}`));
 $("#tema").addEventListener("click", () => {
   const r = document.documentElement;
   r.dataset.theme = r.dataset.theme === "dark" ? "light" : "dark";
 });
+for (const b of document.querySelectorAll("button[data-idioma]"))
+  b.addEventListener("click", () => ponerIdioma(b.dataset.idioma));
 window.addEventListener("hashchange", ruta);
+ponerIdioma(IDIOMA, false);
 cargar();

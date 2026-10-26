@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ARG · GDD</title>
+<title>La Babosa: Save the music · GDD</title>
 <style>
 /* Paleta: surfaces e ink de la guía de dataviz del proyecto. Los colores de
    ESTADO son la paleta de estado reservada (good/warning/serious/critical) y
@@ -65,6 +65,12 @@ button:hover { background: var(--surface-2); }
 button[aria-current="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
 button.primary { background: var(--accent); color: #fff; border-color: transparent; }
 button.danger  { color: var(--critical); }
+/* Idioma de la interfaz: las banderas son botones, la elegida va marcada. */
+.idiomas { display: flex; gap: 4px; }
+.idiomas button { padding: 3px 5px; line-height: 0; opacity: .5; }
+.idiomas button[aria-pressed="true"] { opacity: 1; border-color: var(--accent);
+                                       box-shadow: 0 0 0 1px var(--accent); }
+.idiomas svg { width: 24px; height: 16px; border-radius: 2px; display: block; }
 
 main { padding: 18px; max-width: 1500px; margin: 0 auto; }
 .hidden { display: none !important; }
@@ -319,22 +325,58 @@ ul.plain li { margin: 3px 0; font-size: 13.5px; }
 .mj-link { color: #a78bfa; font-weight: 600; font-size: 13px; text-decoration: none;
            border-bottom: 1px solid currentColor; }
 .mj-link:hover { filter: brightness(1.2); }
+
+/* ── lecciones aprendidas ── */
+/* Dos columnas fijas: «qué pasó» y «qué hacer» son los textos largos y van lado a lado. */
+.lec-form { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+@media (max-width: 700px) { .lec-form { grid-template-columns: 1fr; } }
+.lec-form .ancho { grid-column: 1 / -1; }
+.campo input[type="search"] {
+  background: var(--surface-2); border: 1px solid var(--line); border-radius: 7px;
+  padding: 6px 8px; color: var(--ink); font-size: 13px; font-family: inherit; width: 100%;
+}
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.lec { border-left: 4px solid var(--accent); }
+.lec-cab { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.lec-cab .lec-id { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); }
+.lec-cab .lec-titulo { font-weight: 650; font-size: 15px; }
+.lec-cab .sp { margin-left: auto; display: flex; gap: 4px; }
+.lec .k { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); margin-top: 9px; }
+.lec p { margin: 2px 0 0; white-space: pre-wrap; font-size: 14px; }
+.lec .regla { background: var(--surface-2); border-radius: 7px; padding: 7px 10px; margin-top: 3px; }
+.lec .meta { font-size: 11.5px; color: var(--ink-3); margin-top: 8px; }
 </style>
 </head>
 <body>
 <header>
-  <h1>ARG · A Rock Game</h1>
-  <span class="sub" id="sub">cargando…</span>
+  <h1>La Babosa: Save the music</h1>
+  <span class="sub" id="sub" data-t="cargando…">cargando…</span>
   <nav>
-    <button data-v="panel" aria-current="true">Panel</button>
-    <button data-v="mapas">Mapas</button>
-    <button data-v="escenarios">Escenarios</button>
-    <button data-v="personajes">Personajes</button>
-    <button data-v="items">Items</button>
-    <button data-v="puzzles">Puzzles</button>
-    <button data-v="cinematicas">Cinemáticas</button>
-    <button data-v="pendientes">Pendientes</button>
-    <button id="tema" title="Tema claro/oscuro">◐</button>
+    <button data-v="panel" data-t="Panel" aria-current="true">Panel</button>
+    <button data-v="mapas" data-t="Mapas">Mapas</button>
+    <button data-v="escenarios" data-t="Escenarios">Escenarios</button>
+    <button data-v="personajes" data-t="Personajes">Personajes</button>
+    <button data-v="items" data-t="Items">Items</button>
+    <button data-v="puzzles" data-t="Puzzles">Puzzles</button>
+    <button data-v="cinematicas" data-t="Cinemáticas">Cinemáticas</button>
+    <button data-v="pendientes" data-t="Pendientes">Pendientes</button>
+    <button data-v="lecciones" data-t="Lecciones">Lecciones</button>
+    <button id="tema" title="Tema claro/oscuro" data-t-title="Tema claro/oscuro">◐</button>
+    <span class="idiomas">
+      <!-- SVG y no emoji: Windows no dibuja los emoji de banderas -->
+      <button data-idioma="es" title="Español" aria-label="Español" aria-pressed="true">
+        <svg viewBox="0 0 9 6" aria-hidden="true"><rect width="9" height="6" fill="#74acdf"/>
+          <rect y="2" width="9" height="2" fill="#fff"/><circle cx="4.5" cy="3" r=".62" fill="#f6b40e"/></svg>
+      </button>
+      <button data-idioma="en" title="English" aria-label="English" aria-pressed="false">
+        <svg viewBox="0 0 19 10" aria-hidden="true"><rect width="19" height="10" fill="#b22234"/>
+          <path d="M0 1.15h19M0 2.7h19M0 4.23h19M0 5.77h19M0 7.3h19M0 8.85h19" stroke="#fff" stroke-width=".77"/>
+          <rect width="7.6" height="5.38" fill="#3c3b6e"/>
+          <g fill="#fff"><circle cx="1.3" cy="1.1" r=".33"/><circle cx="3.8" cy="1.1" r=".33"/><circle cx="6.3" cy="1.1" r=".33"/>
+          <circle cx="2.55" cy="2.7" r=".33"/><circle cx="5.05" cy="2.7" r=".33"/>
+          <circle cx="1.3" cy="4.3" r=".33"/><circle cx="3.8" cy="4.3" r=".33"/><circle cx="6.3" cy="4.3" r=".33"/></g></svg>
+      </button>
+    </span>
   </nav>
 </header>
 <main id="main">cargando…</main>

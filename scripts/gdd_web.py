@@ -13,6 +13,7 @@ Sin dependencias: solo la stdlib. Escucha solo en localhost.
 Fuentes de verdad (no las duplica, las lee):
     gdd/entidades.json     ids, estados, relaciones
     gdd/comentarios.json   tus comentarios por entidad
+    gdd/lecciones.json     lecciones aprendidas, para no repetir errores
     los .md de las fichas  el contenido
     output/, docs/referencias/  las imágenes
 """
@@ -38,6 +39,7 @@ REGISTRO = REPO / "gdd" / "entidades.json"
 COMENTARIOS = REPO / "gdd" / "comentarios.json"
 IMAGENES = REPO / "gdd" / "imagenes.json"      # histórico: prompt y comentarios por imagen
 ANIMACIONES = REPO / "gdd" / "animaciones.json"  # ficha de cada hoja de sprites y animación
+LECCIONES = REPO / "gdd" / "lecciones.json"    # lo aprendido a los golpes, para no repetirlo
 LOG_JS = REPO / "gdd" / ".errores_web.log"     # errores del front, para poder depurarlos
 EMBED = REPO / "scripts" / "embed_prompt_metadata.py"
 CORTAR = REPO / "scripts" / "cortar_spritesheet.py"
@@ -854,6 +856,46 @@ def comentarios_op(op: str, eid: str, texto: str = "", i: int = -1) -> list:
     return com.get(eid) or []
 
 
+# ───────────────────────────────────────────── lecciones aprendidas
+# Una lección es un error que ya costó caro una vez. Se escribe para que no se
+# repita: qué pasó y qué hacer la próxima vez. El agente las lee antes de trabajar
+# en el área que tocan (ver CLAUDE.md), así que la regla tiene que ser accionable.
+CAMPOS_LECCION = ("titulo", "area", "que_paso", "leccion")
+
+
+def lecciones() -> list:
+    return leer_json(LECCIONES, {}).get("lecciones") or []
+
+
+def leccion_op(op: str, datos: dict | None = None, lid: str = "") -> list:
+    from datetime import date
+    reg = leer_json(LECCIONES, {})
+    lst = reg.setdefault("lecciones", [])
+    datos = {c: str((datos or {}).get(c) or "").strip() for c in CAMPOS_LECCION}
+    if op in ("add", "edit") and not (datos["titulo"] and datos["leccion"]):
+        raise ValueError("una lección necesita título y qué hacer la próxima vez")
+    hoy = date.today().isoformat()
+    if op == "add":
+        # id numérico y estable: se cita como L-007 en una charla o un commit. El
+        # contador no baja al borrar, así un número no pasa a nombrar otra lección.
+        usados = [int(x["id"][2:]) for x in lst if str(x.get("id", "")).startswith("L-")]
+        n = max([reg.get("ultimo_id", 0), *usados]) + 1
+        reg["ultimo_id"] = n
+        lst.append({"id": f"L-{n:03d}", "fecha": hoy, **datos})
+    else:
+        i = next((k for k, x in enumerate(lst) if x.get("id") == lid), -1)
+        if i < 0:
+            raise ValueError(f"no existe la lección {lid}")
+        if op == "edit":
+            lst[i].update(datos)
+            lst[i]["editado"] = hoy
+        elif op == "del":
+            lst.pop(i)
+    guardar_json(LECCIONES, reg)
+    git_add(str(LECCIONES.relative_to(REPO)))
+    return lst
+
+
 def id_normalizado(tipo: str, crudo: str) -> str:
     """`La Morgue del Penna` → `esc_la_morgue_del_penna`. Los ids no llevan acentos
     ni mayúsculas, y el prefijo lo pone el tipo: escribirlo a mano es un error más."""
@@ -1165,6 +1207,8 @@ class H(BaseHTTPRequestHandler):
             return self._json(d) if d else self._json({"error": "no existe"}, 404)
         if u.path == "/api/papelera":
             return self._json({"ok": True, "items": papelera_listar()})
+        if u.path == "/api/lecciones":
+            return self._json({"ok": True, "lecciones": lecciones()})
         if u.path == "/file":
             rel = (q.get("path") or [""])[0]
             return self._archivo(REPO / rel)
@@ -1193,6 +1237,8 @@ class H(BaseHTTPRequestHandler):
                     "edit", b["path"], b.get("texto", ""), int(b.get("i", -1)))})
             if u.path == "/api/ficha":
                 return self._json({"ok": True, "path": set_ficha(b["id"], b["markdown"])})
+            if u.path == "/api/leccion":
+                return self._json({"ok": True, "lecciones": leccion_op("edit", b.get("datos"), b.get("id", ""))})
             if u.path == "/api/comentario":
                 lst = comentarios_op("edit", b["id"], b.get("texto", ""), int(b.get("i", -1)))
                 return self._json({"ok": True, "comentarios": lst})
@@ -1226,6 +1272,8 @@ class H(BaseHTTPRequestHandler):
                     return self._json({"error": "comentario vacío"}, 400)
                 return self._json({"ok": True, "comentarios":
                                    comentario_animacion("add", b["path"], texto)})
+            if u.path == "/api/leccion":
+                return self._json({"ok": True, "lecciones": leccion_op("add", b.get("datos"))})
             if u.path == "/api/restaurar":
                 return self._json({"ok": True, **restaurar(b["id"])})
             if u.path == "/api/cortar":
@@ -1263,6 +1311,11 @@ class H(BaseHTTPRequestHandler):
             rel = (q.get("path") or [""])[0]
             i = int((q.get("i") or ["-1"])[0])
             return self._json({"ok": True, "comentarios": comentario_animacion("del", rel, "", i)})
+        if u.path == "/api/leccion":
+            try:
+                return self._json({"ok": True, "lecciones": leccion_op("del", lid=(q.get("id") or [""])[0])})
+            except Exception as e:  # noqa: BLE001
+                return self._json({"error": str(e)}, 400)
         if u.path == "/api/archivo":
             try:
                 return self._json({"ok": True, **a_papelera((q.get("path") or [""])[0])})
