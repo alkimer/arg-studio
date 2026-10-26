@@ -54,6 +54,14 @@ proyecto"**, y los verbos viven en una subsección adentro. `§10` obligaba a bu
 `python3 scripts/validar.py` — 11 validaciones, y regenera `gdd/RELACIONES.md` y `gdd/ESTADO.md`, que
 **nunca se editan a mano**. Corre solo en un hook PostToolUse y en el pre-commit.
 
+## Lecciones aprendidas y Manual de Adventure Creator: leelos antes de trabajar
+
+- **`docs/ADVENTURE_CREATOR.md` es lectura obligatoria** antes de diseñar puzzles, preparar assets de sprites/escenarios para Unity, tocar interfaces o proponer scripts en C#. Resume el manual oficial de Adventure Creator (v1.82.0) aplicado a ARG para que ninguna IA reinvente sistemas que ya vienen hechos en el paquete (Managers, barra de 9 verbos, `Sorting Map`, `NavMesh 2D`, `Sprites Unity`, `ActionLists`, componentes `Remember`, etc.).
+- `gdd/lecciones.json` guarda lo que ya salió mal una vez y qué hacer la próxima vez. El autor las carga
+  desde el visor (pestaña **Lecciones**). **Antes de empezar una tarea, filtrá las de su `area`** (sprites,
+  blender, video, herramientas de IA…) y seguí su campo `leccion`. Si en una tarea algo sale mal y cuesta
+  rehacerlo, proponé la lección al autor; se cita por id (`L-003`).
+
 ## Reglas del repo que no son obvias
 
 - **El juego salva LA MÚSICA, no solo el rock.** Está centrado en el rock, pero lo perdido es la

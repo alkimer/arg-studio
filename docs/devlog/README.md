@@ -1,8 +1,13 @@
 # Devlog — Alkimer
 
-Espacio de trabajo del devlog de YouTube que narra el desarrollo de **La Babosa**
-(antes "A Rock Game" / ARG). Acá viven los guiones, las ideas, los textos del canal
+**DEVLOG-ARG** es un subproyecto de **ARG-STUDIO** para el devlog de YouTube del juego,
+cuyo título todavía está por definir: **ARG: A Rock Game**, **ARG: AROCKANDROLLGAME**
+o **La Babosa: Save the Music**. Acá viven los guiones, las ideas, los textos del canal
 y las decisiones que toma la comunidad.
+
+La narrativa del juego está en el proyecto principal `../../`. El canal de YouTube
+es **ALKIMER80**. Ya se publicó un draft de introducción sobre el juego; el próximo
+video presentará al creador y contará de qué tratará el devlog.
 
 ## Estructura
 
@@ -59,8 +64,8 @@ Convención de episodios: `ep01-i-quit-apple`, `ep02-...` (número de dos dígit
 
 ## Producción e idioma
 
-- Se graba **en español** y se publica **en inglés**: doblaje con voz clonada (ElevenLabs) subido
-  como pista de audio "English" en YouTube Studio, más subtítulos.
+- Se narra **en español**, con **subtítulos en inglés**. El doblaje con IA queda como
+  alternativa por definir.
 - **Voz y música siempre en pistas separadas** al editar: la guitarra nunca pasa por el traductor.
 - Revisar la traducción antes de generar el audio (modismos y humor argentino se pierden).
 - Shorts / Reels / TikTok: subtítulos quemados en inglés (se miran sin sonido).
