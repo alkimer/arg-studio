@@ -1,0 +1,29 @@
+{
+  "ultimo_id": 7,
+  "lecciones": [
+    {
+      "id": "L-001",
+      "fecha": "2026-10-22",
+      "titulo": "Cada video de una dirección encuadra al personaje a otra escala: medir antes de exportar sprites",
+      "area": "sprites y animación",
+      "que_paso": "Los 8 walk cycles de Cristian salieron de videos distintos. down_right quedó un 8% más chico que el resto y, al cambiar de dirección en Unity, el personaje habría pegado un salto de tamaño. La altura total engaña: la zancada y el pelo la mueven.",
+      "leccion": "Antes de cortar una dirección nueva, comparala contra la referencia (cris_idle_1) alineada por los pies, midiendo ojos y cuello sobre los pies, y reescalá. scripts/sprites_video.py ya lleva la escala de cada video."
+    },
+    {
+      "id": "L-002",
+      "fecha": "2026-10-22",
+      "titulo": "Los videos para Blender van al workspace, nunca se enlazan desde Downloads",
+      "area": "blender",
+      "que_paso": "Los videos de caminata se importaron a Blender directo desde ~/Downloads y el .blend quedó sin guardar. Si se limpiaba Downloads, el proyecto se quedaba sin material.",
+      "leccion": "Copiá primero el video a ~/Documents/BlenderProjects/cris_walk_media/ (o a la carpeta del proyecto) y recién ahí importalo. Guardá el .blend con nombre en el workspace."
+    },
+    {
+      "id": "L-007",
+      "fecha": "2026-10-22",
+      "titulo": "AL GENERAR PERSONAJES O ASSETS QUE NO TENGAN ILUMINACION MUY MARCADA PORQE NO SE INTEGRAN LUEGO EN LOS ESCENARIOS",
+      "area": "ILUMINACION ASSETS",
+      "que_paso": "",
+      "leccion": "VER ILUMINACION"
+    }
+  ]
+}

@@ -54,7 +54,7 @@
         "desnivel/marca en el piso junto a la puerta: la PLACA DE PESO (Mirar)"
       ],
       "nota": "⚠️ EL PROMPT DE ARTE ESTÁ DESACTUALIZADO: fue escrito para el diseño descartado. Ver output/escenarios/esc_morgue_penna.md.",
-      "imagen": "output/escenarios/esc_morgue_penna/Alkimer_personal_belonging_furniture_with_some_dra.png"
+      "imagen": "output/escenarios/esc_morgue_penna/Sala_de_Morgue_Teal_con_Camillas_Realistas.png"
     },
     "esc_hospital_penna": {
       "nombre": "Hospital Penna — terapia intensiva",
@@ -176,7 +176,7 @@
         "esc_casa_infancia",
         "esc_cementerio_felipe_sola"
       ],
-      "imagen": "output/personajes/npc_tocho/Hoja_de_personaje__seis_vistas_pintadas.png"
+      "imagen": "output/personajes/npc_tocho/Hoja_de_poses_de_hombre_con_traje_desgastado.png"
     },
     "npc_kelin_duma": {
       "nombre": "Axel Kirchof / \"Kelin Duma\"",

@@ -23,21 +23,6 @@
       }
     ]
   },
-  "output/escenarios/esc_morgue_penna/Alkimer_Basement_morgue_of_an_old_Argentine_public.png": {
-    "origen": "subida desde la web",
-    "fecha": "2026-08-27",
-    "comentarios": [],
-    "prompt": "",
-    "prompt_origen": ""
-  },
-  "output/escenarios/esc_morgue_penna/Alkimer_Basement_morgue_of_an_old_Argentine_public_2.png": {
-    "origen": "subida desde la web",
-    "fecha": "2026-08-27",
-    "comentarios": [],
-    "prompt": "Basement morgue of an old Argentine public hospital, hand-painted 2D adventure game background, wide establishing shot, eye level raised 15 degrees, thick irregular dark ink outlines, flat colour with two-tone shading, dry brush texture, leaning verticals and sagging curves, almost no true right angles, two wheeled steel gurneys in the middle plane with visible frames and castors, one with a rumpled sheet, the other with a sheet-covered shape and bare feet, back wall of many small numbered metal personal-effects lockers, metal desk with a clipboard in the right foreground, plain round wall clock above the desk, wide service door at the far right with a square recessed metal plate set into the floor in front of it, cracked pale green wall tiles, worn linoleum, cold overhead fluorescent light, charcoal ink, petrol blue, dull hospital green and dirty bone palette, empty walkable floor across the lower third, three depth planes, dark occluding foreground frame",
-    "prompt_origen": "lo escribiste vos",
-    "embebido": true
-  },
   "output/escenarios/esc_morgue_penna/Alkimer_personal_belonging_furniture_with_some_dra.png": {
     "origen": "subida desde la web",
     "fecha": "2026-09-09",
@@ -265,13 +250,6 @@
     "modelo": "armar_grilla.py",
     "embebido": true
   },
-  "output/personajes/npc_tocho/close-cara-cristian-pijama.jpg": {
-    "origen": "subida desde la web",
-    "fecha": "2026-09-24",
-    "comentarios": [],
-    "prompt": "",
-    "prompt_origen": ""
-  },
   "output/cinematicas/cin_intro/Panel-1.png": {
     "origen": "subida desde la web",
     "fecha": "2026-09-25",
@@ -403,20 +381,6 @@
     "prompt": "",
     "prompt_origen": ""
   },
-  "output/personajes/npc_tocho/Gemini_Generated_Image_2nq5o12nq5o12nq5.jpg": {
-    "origen": "subida desde la web",
-    "fecha": "2026-09-30",
-    "comentarios": [],
-    "prompt": "",
-    "prompt_origen": ""
-  },
-  "output/personajes/npc_tocho/Gemini_Generated_Image_2nq5o12nq5o12nq5_2.jpg": {
-    "origen": "subida desde la web",
-    "fecha": "2026-09-30",
-    "comentarios": [],
-    "prompt": "",
-    "prompt_origen": ""
-  },
   "output/cinematicas/cin_intro_cielo/panel-2.png": {
     "origen": "subida desde la web",
     "fecha": "2026-10-01",
@@ -528,6 +492,62 @@
   "output/personajes/npc_tocho/Hoja_de_personaje__seis_vistas_pintadas.png": {
     "origen": "subida desde la web",
     "fecha": "2026-10-07",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/items/item_la_babosa_banda/La_babosa__rock_entre_ruinas.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-14",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/escenarios/esc_morgue_penna/Sala_de_Morgue_Teal_con_Camillas_Realistas.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-21",
+    "comentarios": [],
+    "prompt": "ESTO LO HICE CON MIDJOURNEY Y LUEGO EDITADO CON CHATGPT https://www.midjourney.com/jobs/bb2b51a1-f4de-4398-b8ba-f37f4118fb7a?index=2",
+    "prompt_origen": "lo escribiste vos"
+  },
+  "output/personajes/npc_tocho/Cristian_full-body_front_and_back_views.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-21",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/personajes/npc_tocho/Cristian_s_diagonal_walking_pose_grid.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-21",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/personajes/npc_tocho/Cristian_Walking_Pose_Sprite_Grid.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-21",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/personajes/npc_tocho/Hoja_de_poses_de_hombre_con_traje_desgastado.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-22",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/personajes/npc_tocho/La_Babosa__Hoja_de_Disen_o_de_Cristian.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-22",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/personajes/npc_tocho/Hombre_de_traje_negro_caminando.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-10-22",
     "comentarios": [],
     "prompt": "",
     "prompt_origen": ""
