@@ -7,6 +7,8 @@ Ideas sueltas para episodios, Shorts y posts. Cuando una se convierte en episodi
 
 - **#1 — I quit Apple to make a video game.** Piloto: el porqué, presentación de La Babosa, la
   confesión de que siempre abandono, primera pregunta a la comunidad. → `episodes/ep01-i-quit-apple/`
+- **ARG-STUDIO por dentro**: el taller del juego, los agentes que proponen y los que destrozan,
+  el validador y el visor. Se promete en el EP01 si la gente lo pide en los comentarios.
 - Cómo se ve un point & click por dentro (Unity + Adventure Creator) explicado para no devs.
 - El Apagón del Rock: el mundo del juego y de dónde sale la idea.
 - Conocé a La Babosa: los personajes de la banda.
