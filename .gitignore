@@ -39,3 +39,19 @@ __pycache__/
 ~*.psd
 *.psb.tmp
 *.psdtmp
+
+# ── Material intermedio regenerable ────────────────────────────────────────────
+# Cuadros sueltos de las caminatas: ya viven en Unity y se regeneran con scripts/sprites_video.py
+output/personajes/*/animaciones/*/*_sheet_frames/
+# Capturas de depuración de apoyos/sombras
+output/personajes/*/animaciones/correcciones/
+# Pruebas de conversión de voz (Seed-VC); las tomas finales sí se versionan
+output/cinematicas/*/audio/voces_cristian/comparar/
+output/cinematicas/*/audio/voces_cristian/convertidas/
+output/cinematicas/*/audio/voces_cristian/prueba_vc/
+output/cinematicas/*/audio/voces_cristian/preparadas/
+output/cinematicas/*/audio/voces_cristian/PRUEBA_*
+# Imágenes sueltas que dejan los MCP sin registrar
+generated_images/
+output/cinematicas/*/audio/voces_cristian/referencia/*
+!output/cinematicas/*/audio/voces_cristian/referencia/orus_ref.wav
