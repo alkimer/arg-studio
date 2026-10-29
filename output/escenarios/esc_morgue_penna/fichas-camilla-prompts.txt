@@ -1,0 +1,15 @@
+Tool: built-in image_gen, transparent_background=true.
+
+Left card prompt:
+Use case: stylized-concept. Create ONE standalone game sprite: a hospital stretcher identification card in a thin battered dark green-gray metal card holder, for the LEFT stretcher in the reference scene. Reference image is STYLE AND LIGHTING ONLY; do not reproduce the room. Horizontal aged off-white paper form, three readable lines, worn corners, subtle stains, hand-painted 2D adventure game texture and dark irregular painted contours matching reference. Mostly frontal, slight perspective matching foot end of stretcher seen in reference, readable closeup, entire holder visible with generous transparent margin. Subtle amber light from left and cold teal green shade from right. Authentic utilitarian hospital object, restrained wear, no decorative symbols, no toe-tag cord, no clipboard. Exact text, dark legible typewriter letters, ONLY these three lines:
+Name: Jose Perez
+ID: 28.372.505
+PB: #12
+No other text, no title, no watermark. Genuine alpha transparent background, no backdrop, no ground shadow. Output only the isolated card holder and paper, no stretcher or people.
+
+Right card prompt (reference: generated left card):
+Use case: precise-object-edit. Reference is the LEFT stretcher identification card just generated. Produce the matching RIGHT stretcher identification card as a separate transparent sprite. Preserve the exact holder silhouette, paper shape, scale, frontal perspective, three-line layout, painted worn hospital texture, and typewriter font. Replace ONLY the three lines with exactly:
+Name: Cristian Gutierrez
+ID: 32.535.662
+PB: #37
+Fit the longer name legibly on one line. Lighting slightly cooler teal like the RIGHT stretcher in the morgue reference, restrained warm light at left edge. Genuine alpha transparent background outside the object and inside the holder opening; no colored glow, no backdrop or ground shadow. Entire object visible with margin. No extra text, no watermark, no room or people.

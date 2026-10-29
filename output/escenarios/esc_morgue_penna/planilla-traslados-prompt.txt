@@ -1,0 +1,9 @@
+Tool: built-in image_gen.
+Edit existing transfer log. Preserve aged paper, worn edges, straight-on view and dark green surface. Three-column hand-ruled table with six data rows, connected everyday cursive handwriting in fine blue ballpoint ink, natural irregularities. Headers ID NUMBER | DESTINATION | DATE. Rows:
+xxxxxxxx | Sierra de la Ventana | 09/08/2026 (entire row crossed out)
+23523423 | Felipe Sola | (blank)
+28372505 | Lopez Lecube | TODAY
+31468290 | Tornquist | 07/08/2026
+22615984 | Bahia Blanca | 08/08/2026
+19843762 | Pigue | 09/08/2026
+No additional text, names column, objects or decorations.

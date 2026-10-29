@@ -59,17 +59,22 @@ CICLOS = {
     # escala por la altura de pies a pelo contra el down anterior (991 px a ×1 vs ~1120 px ya escalado).
     # El video tiene cortes (Cristian salta de lugar en los cuadros 33, 61 y 117): el loop sale del tramo
     # continuo 61–116
-    "tocho_walk_down": ("cris_walking_down_2.mp4", 70, 29, "S", 1.130, 6),
+    # ×37/29 y up ×15/14 (2026-10-26): con el factor vertical de AC en 0,15 (antes 0,207) el cuerpo avanza menos en
+    # vertical por cambio de sprite; sin remuestrear patinaban un 28% (medido en Play). Con eso arriba y abajo dan
+    # casi los mismos pasos por metro que de costado
+    "tocho_walk_down": ("cris_walking_down_2.mp4", 70, 29, "S", 1.130, 6, Fraction(37, 29)),
     # Remuestreo (2026-10-23): AC mueve al personaje un tramo fijo por cada cambio de sprite ("Only move when
     # sprite changes"). Si el pie del video avanza por cuadro más o menos que ese tramo, patina sin importar la
     # velocidad de la animación. En down_right y up_right el pie avanza un 50% de más por cuadro y en up un 32%
     # de menos (medido en Play): se interpola el video a 36 o 18 fps y el ciclo queda con más o menos cuadros
     "tocho_walk_down_right": ("cris_walking_down_right.mp4", 87, 32, "SE", 0.675, 6, 1.5),
+    # Prueba (2026-10-26): video nuevo de abajo-derecha. Se pidió girado ~12° de frente, pero salió en tres cuartos
+    # (el pie apoyado se desliza a ~17° de la horizontal, como en down_right). Misma altura en cuadro que down_right.
+    # ×5/4: sin remuestreo el pie avanzaba un 28% de más por cuadro (medido en Play)
+    "tocho_walk_down_right_12": ("cris_walking_down_right_12.mp4", 85, 32, "SE", 0.675, 8, Fraction(5, 4)),
     "tocho_walk_right": ("cris_walking_right.mp4", 67, 36, "E", 0.693, 6),
-    # inicio en 51 y 176 (no 50 y 172): el primer cuadro tiene que caer justo en un cuadro del video interpolado.
-    # up: ×6/7 (24 cuadros); con ×0,75 quedaba un 10% pasado
     "tocho_walk_up_right": ("cris_walking_up_right.mp4", 51, 32, "NE", 0.685, 6, 1.5),
-    "tocho_walk_up": ("cris_walking_up.mp4", 176, 28, "N", 0.643, 6, Fraction(6, 7)),
+    "tocho_walk_up": ("cris_walking_up.mp4", 176, 28, "N", 0.643, 6, Fraction(15, 14)),
     # Video propio (2026-10-22, reemplaza al espejo de down_right): Cristian no es simétrico. Escala por
     # la altura de pies a pelo contra down_right (1676 vs 1687 px)
     "tocho_walk_down_left": ("cris_walking_down_left.mp4", 13, 36, "SW", 0.680, 6),
@@ -166,12 +171,15 @@ def guardar(nombre: str, recortes: list[Image.Image], columnas: int) -> dict:
     return {"frames": len(recortes), "filas": filas, "columnas": columnas}
 
 
-def interpolar(video: Path, k: float, destino: Path) -> Path:
-    """El video a 24·k fps con cuadros intermedios por compensación de movimiento (ffmpeg minterpolate)."""
-    k = Fraction(k).limit_denominator(100)
+def interpolar(video: Path, ini: int, k: Fraction, destino: Path) -> Path:
+    """El video desde el cuadro ini (1-based) a 24·k fps, con cuadros intermedios por compensación de movimiento
+    (ffmpeg minterpolate). Se recorta antes de interpolar: así el primer cuadro del ciclo cae siempre en un cuadro
+    del video interpolado, sea cual sea k."""
+    fps = 24 * k
     salida = destino / f"{video.stem}_x{k.numerator}-{k.denominator}.mkv"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-vf",
-                    f"minterpolate=fps={24 * k}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1",
+                    f"trim=start_frame={ini - 1},setpts=PTS-STARTPTS,"
+                    f"minterpolate=fps={fps.numerator}/{fps.denominator}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1",
                     "-c:v", "ffv1", str(salida)], check=True)
     return salida
 
@@ -182,12 +190,12 @@ def generar_ciclo(nombre: str) -> dict:
     if k == 1:
         crudos = cuadros_video(MEDIA / video, list(range(ini, ini + largo, PASO)))
     else:
-        primero, n = (ini - 1) * k, largo * k
-        if primero != int(primero) or n != int(n):
-            raise ValueError(f"{nombre}: con remuestreo ×{k} el inicio y el largo tienen que caer en cuadros enteros")
+        k = Fraction(k)
+        n = largo * k
+        if n != int(n):
+            raise ValueError(f"{nombre}: con remuestreo ×{k} el ciclo tiene que dar una cantidad entera de cuadros")
         with tempfile.TemporaryDirectory() as tmp:
-            crudos = cuadros_video(interpolar(MEDIA / video, k, Path(tmp)),
-                                   list(range(int(primero) + 1, int(primero + n) + 1, PASO)))
+            crudos = cuadros_video(interpolar(MEDIA / video, ini, k, Path(tmp)), list(range(1, int(n) + 1, PASO)))
     alto, ancho = crudos[0].shape[:2]
     imgs = [escalar(quitar_verde(c), esc) for c in crudos]
     recortes, caja = recortar_ciclo(imgs)

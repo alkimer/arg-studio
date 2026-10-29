@@ -1,0 +1,2 @@
+Tool: built-in image_gen.
+Prompt: Edit the reference morgue identification tag. Replace only Transfer To: Lopez Lecube with DNI: 28372505, exact digits with no spaces or periods. Preserve Name: Juan Perez, cord, loop, card silhouette, tilt, aged paper, form rules, creases, painterly style, amber left and teal right lighting, and actual alpha transparency. Match existing label typewriter style and handwritten dark ink value.
