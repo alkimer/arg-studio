@@ -1,246 +1,292 @@
 # arg-studio
 
-Estudio de diseño para **ARG**, una aventura gráfica Point & Click estilo LucasArts
-(Unity + plugin *Adventure Creator*).
+> 🇦🇷 [Versión en español](README_ES.md)
 
-Esto no es el juego: es el **taller donde se diseña**. Un repo de documentos, más un equipo de
-agentes de Claude Code, más scripts que verifican que todo cierre y un visor web para leerlo y
-comentarlo.
+Design studio for **ARG**, a LucasArts-style point & click adventure game
+(Unity + the *Adventure Creator* plugin).
+
+This is not the game: it is the **workshop where the game is designed**. A repo of documents, plus a
+team of Claude Code agents, plus scripts that check everything fits together, plus a web viewer to
+read and comment on it all.
 
 ---
 
-## Cómo funciona, en una frase
+## What the project does
 
-El diseño se escribe en `gdd/`, `gdd/entidades.json` es la **única fuente de verdad de ids, estados
-y relaciones**, y `scripts/validar.py` verifica que todo cierre y regenera los índices.
+**An AI writers' room and production pipeline for point & click adventures: the author decides,
+the agents do the rest.**
+
+A team of agents writes and guards the story, puzzles and characters; adversarial critics and
+outside AIs attack every idea; and automation drives Blender and Unity to build the game. A local
+web app keeps every image, sprite and prompt organized and traceable.
+
+| Pillar | What it does | Built from |
+|--------|--------------|-----------|
+| AI writers' room | Five author agents: creative director (story, chapters, tone), puzzle designer, background artist, character artist and a reference researcher | Claude Code agents |
+| Adversarial critics | Four read-only critics hunt moon logic, dead ends, canon breaks, characters that sound alike and unreadable hotspots. A finding without a concrete failure case is thrown out | Claude Code agents |
+| Multi-AI debate | `/debatir` runs attack → defense → synthesis; the default critic is Gemini or OpenAI, so Claude never grades its own work. `/opinion` asks an outside AI for a second view | `askai.sh` |
+| Story and puzzle consistency engine | One registry (`entidades.json`) is the single source of truth. 11 validations catch missing ids, orphans, cycles and open inventory chains, on every edit and every commit | `validar.py`, git hooks |
+| Engine automation | Drives Blender and Unity through MCP: scene setup, positions, cameras, captures, Adventure Creator configuration | Blender and Unity MCP |
+| Visual studio and prompt lab | Local web app to sort images, sprite sheets and videos per entity, with the prompt, tool, model and date behind each one. Agents write ready-to-paste prompts for Midjourney, Google Flow, Higgsfield and others | `gdd_web.py`, `prompts_registro.py` |
+
+It also ships with: a canon approval workflow (discarded ideas keep their reason and don't come
+back), scoped briefs for every agent call, a Mermaid puzzle dependency graph, step-by-step
+walkthroughs, benchmarks against the genre classics, lessons learned that agents read before each
+task, the prompt embedded inside each PNG/JPEG, a sprite pipeline (sheets cut and aligned by the
+feet, walk cycles extracted from green-screen video), placeholder sound effects synthesized from
+code, procedural UI icons and art, reference intake (Pinterest, URLs, YouTube), a trash with undo,
+a condensed Adventure Creator manual, Blender cinematics with voices (ElevenLabs, Seed-VC) and a
+YouTube devlog module.
+
+**By the numbers, as of 2026-10-29:** 9 agents, 22 scripts, ~890 art, sprite and video files, 15
+recorded debates and outside-AI opinions, in two months of work.
+
+> Most of the project's documents, agent prompts and code comments are written in Spanish
+> (Argentina). Ids and file names keep their Spanish names: `escenario` = scene, `personaje` =
+> character, `debates`, `walkthroughs`, `opiniones` = opinions, `lecciones` = lessons.
+
+---
+
+## How it works, in one sentence
+
+The design is written in `gdd/`, `gdd/entidades.json` is the **single source of truth for ids,
+statuses and relations**, and `scripts/validar.py` checks that everything fits together and
+regenerates the indexes.
 
 ```
 docs/original/   →   gdd/ideas/idea_vNN.md   →   gdd/historia_macro.md   →   gdd/capitulos/   →   output/
- (material del        (rondas de diálogo,         (CANON: solo lo            (capítulo activo)     (puzzles JSON,
-  autor, inmutable)    la de nº más alto           aprobado por el autor)                           prompts de arte)
-                       es la vigente)
+ (author's raw       (dialogue rounds; the        (CANON: only what the     (active chapter)     (puzzle JSON,
+  material,           highest number is the        author approved)                               art prompts)
+  immutable)          current one)
 ```
 
-**Regla que atraviesa todo:** nada es canon hasta que el autor humano lo aprueba. Los agentes
-proponen (🟡), el autor aprueba (🟢).
+**The rule that runs through everything:** nothing is canon until the human author approves it.
+Agents propose (🟡), the author approves (🟢).
 
 ---
 
-## Los agentes
+## The agents
 
-Viven en `.claude/agents/`. Cuatro **autores** (escriben) y cuatro **críticos** (solo leen), en pares.
+They live in `.claude/agents/`. Four **authors** (they write) and four **critics** (read-only), in
+pairs.
 
-### Autores
+### Authors
 
-| Agente | Qué hace | Escribe en |
-|--------|----------|-----------|
-| `agente-orquestador` | Director creativo. Historia macro, tono, universo, división en capítulos, capítulo activo. Coordina al resto. | `gdd/historia_macro.md`, `gdd/lista_capitulos.md`, `gdd/capitulos/` |
-| `agente-puzzles` | Puzzles, cadenas de inventario, hotspots y lógica de Adventure Creator (variables, ActionLists). | `output/capitulo_XX/puzzles/*.json` |
-| `agente-escenarios` | Prompts de Midjourney para fondos: plano general, composición 2.5D, iluminación. | `output/escenarios/` |
-| `agente-personajes` | Prompts de Midjourney para sprites, NPCs, hojas de expresión e items de inventario (`--cref` para consistencia). | `output/personajes/`, `output/items/` |
-| `agente-referencias` | Convierte clásicos del género en **datos comparables** (nº de puzzles, escenarios, profundidad de cadenas) para calibrar el alcance. | `gdd/referencias/` |
+| Agent | What it does | Writes to |
+|-------|--------------|-----------|
+| `agente-orquestador` | Creative director. Macro story, tone, universe, chapter split, active chapter. Coordinates the rest. | `gdd/historia_macro.md`, `gdd/lista_capitulos.md`, `gdd/capitulos/` |
+| `agente-puzzles` | Puzzles, inventory chains, hotspots and Adventure Creator logic (variables, ActionLists). | `output/capitulo_XX/puzzles/*.json` |
+| `agente-escenarios` | Midjourney prompts for backgrounds: wide shots, 2.5D composition, lighting. | `output/escenarios/` |
+| `agente-personajes` | Midjourney prompts for sprites, NPCs, expression sheets and inventory items (`--cref` for consistency). | `output/personajes/`, `output/items/` |
+| `agente-referencias` | Turns genre classics into **comparable data** (number of puzzles, scenes, chain depth) to calibrate scope. | `gdd/referencias/` |
 
-Los dos agentes de arte cargan obligatoriamente el skill `midjourney-prompting` antes de escribir un
-prompt. Su entregable no son imágenes: son prompts listos para pegar, más los metadatos que los
-hacen reproducibles.
+Both art agents must load the `midjourney-prompting` skill before writing a prompt. Their
+deliverable is not images: it is ready-to-paste prompts, plus the metadata that makes them
+reproducible.
 
-### Críticos
+### Critics
 
-Adversariales por diseño. **Solo lectura** (`Read, Glob, Grep, Bash`) — no pueden tocar el proyecto.
-Cada uno busca fallos concretos, no opina en general: moon logic y dead ends
-(`critico-puzzles`), inconsistencias de canon y protagonistas sin agencia (`critico-historia`),
-escenarios que no permiten resolver sus propios puzzles (`critico-escenarios`), personajes que
-suenan igual o no tienen función de puzzle (`critico-personajes`).
+Adversarial by design. **Read-only** (`Read, Glob, Grep, Bash`) — they cannot touch the project.
+Each one looks for concrete failures, not general opinions: moon logic and dead ends
+(`critico-puzzles`), canon inconsistencies and protagonists without agency (`critico-historia`),
+scenes that don't let you solve their own puzzles (`critico-escenarios`), characters that sound
+alike or have no puzzle function (`critico-personajes`).
 
-Un hallazgo sin caso concreto de fallo se descarta.
+A finding without a concrete failure case is discarded.
 
-> `agente-referencias` no tiene crítico a propósito: su disciplina ya está adentro (marcas de
-> confianza y prohibición de inventar cifras). Para auditarlo, se lo vuelve a correr.
-
----
-
-## Comandos y skills
-
-| Invocación | Qué hace |
-|------------|----------|
-| `/paso0` | Refinado interactivo de la idea (Nivel 0). Lo ejecuta **el hilo principal, no un subagente** — necesita conversarte de verdad; un subagente aislado rellenaría los huecos inventando. |
-| `/debatir <tema>` | Pone a un autor contra su crítico. Tres pasos: **ataque → defensa → síntesis**. Una sola ronda, no hay paso 4. |
-| `/opinion <tema>` | Segunda opinión de una IA externa. Claude elige qué archivos de contexto mandar. |
-| `/idea <la idea>` | Buzón. Anota la idea con tus palabras en `gdd/ideas/inbox.md` y sigue con lo que estaba. No la discute ni la mejora. |
-| `midjourney-prompting` | Framework de prompting MJ V7 (7 elementos, `--ar/--stylize/--sref/--cref`, junk words a evitar). |
-
-### Sobre `/debatir`
-
-Los subagentes **no pueden hablar entre ellos**: cada invocación corre aislada. El debate lo
-orquesta el hilo principal en tres pasos acotados.
-
-1. **El crítico ataca primero** — hasta 8 hallazgos con caso concreto de fallo.
-2. **El autor se defiende** — acepta, rechaza citando la ronda que cerró el tema, o contrapropone.
-3. **El hilo principal sintetiza** y escribe `gdd/debates/<fecha>_<tema>.md`.
-
-Por defecto el crítico es **Gemini**, no un subagente de Claude: Claude criticando a Claude comparte
-los puntos ciegos. Con `--critico local` se usa el subagente. El mismo archivo `critico-*.md` sirve
-para las dos cosas — como subagente, o como system prompt de la IA externa vía `askai.sh -r`.
-
-**Ningún debate modifica el proyecto**, ni los puntos que el autor aceptó. Se aplican cuando el
-usuario aprueba. Cada punto queda como ✅ aplicar · ❌ rechazado · ⚖️ decide el autor humano.
+> `agente-referencias` has no critic on purpose: its discipline is built in (confidence marks and a
+> ban on inventing figures). To audit it, run it again.
 
 ---
 
-## Los scripts
+## Commands and skills
 
-| Script | Para qué |
-|--------|----------|
-| `validar.py` | **El importante.** Valida la integridad referencial del GDD (ids inexistentes, huérfanos, ciclos, cadenas de inventario abiertas) y **genera** `gdd/RELACIONES.md` y `gdd/ESTADO.md`. `--check` solo valida. |
-| `gdd_web.py` | Visor y editor web del GDD. Solo stdlib, solo localhost. Lo que edites ahí **se escribe en los archivos del repo**. Personajes e items llevan además una sección **Animaciones y sprite sheets** (ver abajo). |
-| `grafo_puzzles.py` | Lee los JSON de puzzles y dibuja el grafo de dependencias en Mermaid + informe de validación (ciclos, items sin origen, variables muertas). |
-| `cortar_spritesheet.py` | Corta una hoja de sprites en frames sueltos, por grilla o detectándolos solo (numpy + Pillow + scipy). Los deja del mismo tamaño y **alineados por los pies**. Se usa desde el visor o desde la terminal. |
-| `embed_prompt_metadata.py` | Embebe el prompt de Midjourney **dentro** del PNG/JPEG (más un sidecar `.prompt.json`). Sin esto, a los tres meses nadie sabe con qué prompt salió esa imagen. |
-| `askai.sh` | Pide opinión a otra IA. `-r` reutiliza un crítico como system prompt. Las respuestas van a `gdd/opiniones/` marcadas como externas y **no aprobadas**. |
-| `refimg.sh` | Descarga imágenes de referencia (URL, YouTube por corte de escena, o búsqueda) y registra de dónde salió cada una en `_fuentes.tsv`. |
+| Invocation | What it does |
+|------------|--------------|
+| `/paso0` | Interactive refinement of the idea (Level 0). Run by **the main thread, not a subagent** — it needs a real conversation with you; an isolated subagent would fill the gaps by inventing. |
+| `/debatir <topic>` | Puts an author against its critic. Three steps: **attack → defense → synthesis**. A single round; there is no step 4. |
+| `/opinion <topic>` | Second opinion from an outside AI. Claude chooses which context files to send. |
+| `/idea <the idea>` | Inbox. Writes the idea down in your words in `gdd/ideas/inbox.md` and carries on with what it was doing. It doesn't discuss or improve it. |
+| `midjourney-prompting` | MJ V7 prompting framework (7 elements, `--ar/--stylize/--sref/--cref`, junk words to avoid). |
+
+### About `/debatir`
+
+Subagents **cannot talk to each other**: each invocation runs in isolation. The debate is
+orchestrated by the main thread in three bounded steps.
+
+1. **The critic attacks first** — up to 8 findings, each with a concrete failure case.
+2. **The author defends** — accepts, rejects citing the round that closed the topic, or counter-proposes.
+3. **The main thread synthesizes** and writes `gdd/debates/<date>_<topic>.md`.
+
+By default the critic is **Gemini**, not a Claude subagent: Claude criticizing Claude shares the
+same blind spots. With `--critico local` the subagent is used. The same `critico-*.md` file serves
+both ways — as a subagent, or as the system prompt of the outside AI via `askai.sh -r`.
+
+**No debate modifies the project**, not even the points the author accepted. They are applied when
+the user approves. Each point ends up as ✅ apply · ❌ rejected · ⚖️ the human author decides.
+
+---
+
+## The scripts
+
+| Script | Purpose |
+|--------|---------|
+| `validar.py` | **The important one.** Validates the GDD's referential integrity (missing ids, orphans, cycles, open inventory chains) and **generates** `gdd/RELACIONES.md` and `gdd/ESTADO.md`. `--check` only validates. |
+| `gdd_web.py` | Web viewer and editor for the GDD. Stdlib only, localhost only. What you edit there **is written to the repo files**. Characters and items also get an **Animations and sprite sheets** section (see below). |
+| `grafo_puzzles.py` | Reads the puzzle JSON and draws the dependency graph in Mermaid + a validation report (cycles, items with no source, dead variables). |
+| `cortar_spritesheet.py` | Cuts a sprite sheet into individual frames, by grid or by auto-detection (numpy + Pillow + scipy). Makes them all the same size and **aligned by the feet**. Used from the viewer or the terminal. |
+| `embed_prompt_metadata.py` | Embeds the Midjourney prompt **inside** the PNG/JPEG (plus a `.prompt.json` sidecar). Without this, three months later nobody knows which prompt made that image. |
+| `prompts_registro.py` | Prompt history per entity, and which prompt generated each image (→ `gdd/prompts.json`). |
+| `askai.sh` | Asks another AI for its opinion. `-r` reuses a critic as the system prompt. Answers go to `gdd/opiniones/`, marked as external and **not approved**. |
+| `refimg.sh` | Downloads reference images (URL, YouTube by scene cut, or search) and logs where each one came from in `_fuentes.tsv`. |
+| `pinterest_dl.py` | Downloads every image of a Pinterest board at the highest resolution available. |
+| `sprites_video.py` | Builds character sprites from green-screen videos, reading only the frames each cycle uses with ffmpeg. |
+| `sfx_*.py` | Placeholder sound effects synthesized from code (locked door, intercom, inventory pickup, footsteps), until recorded ones exist. |
+| `icono_arrastrar.py`, `ui_cajonera.py`, `sombras_objetos.py` | Procedural art: verb cursor icons in Adventure Creator style, themed menu art, and floor shadows for objects cut from painted backgrounds. |
 
 ```bash
-./web.sh                      # regenera índices, levanta el visor y abre el navegador
-python3 scripts/validar.py    # valida y regenera RELACIONES.md + ESTADO.md
-scripts/askai.sh --list       # qué IA externas están configuradas
+./web.sh                      # regenerates indexes, starts the viewer and opens the browser
+python3 scripts/validar.py    # validates and regenerates RELACIONES.md + ESTADO.md
+scripts/askai.sh --list       # which outside AIs are configured
 ```
 
 ---
 
-## Archivos que no se editan a mano
+## Files that are never edited by hand
 
-| Archivo | Lo genera |
-|---------|-----------|
-| `gdd/ESTADO.md` | `validar.py` — qué está aprobado, qué se discute, y los **bloqueantes** |
-| `gdd/RELACIONES.md` | `validar.py` — qué puzzles, items y NPCs toca cada escenario |
-| `gdd/ideas/00_material_base.md` | la ingesta de `docs/original/` |
+| File | Generated by |
+|------|--------------|
+| `gdd/ESTADO.md` | `validar.py` — what is approved, what is under discussion, and the **blockers** |
+| `gdd/RELACIONES.md` | `validar.py` — which puzzles, items and NPCs each scene touches |
+| `gdd/ideas/00_material_base.md` | the intake of `docs/original/` |
 | `gdd/capitulos/grafo_capitulo_XX.md` | `grafo_puzzles.py` |
 
-Y `docs/original/` es **inmutable**: es el material del autor. Nunca se escribe ahí.
+And `docs/original/` is **immutable**: it is the author's material. Nothing is ever written there.
 
-### Subir muchos archivos de una vez
+### Uploading many files at once
 
-Tanto la galería de imágenes como la sección de animaciones aceptan **varios archivos en una
-tanda**: se arrastran sobre la zona punteada, o se eligen todos juntos en el diálogo.
+Both the image gallery and the animations section accept **several files in one batch**: drag them
+onto the dotted area, or pick them all together in the dialog.
 
-- Se suben **de a uno, en serie**, con un contador de progreso (`subiendo 3 de 12…`). Uno que falla
-  no se lleva puesta la tanda: al final se listan los que no entraron **y por qué**.
-- **Los datos del formulario se aplican a toda la tanda** — el prompt en imágenes; el nombre de
-  animación, estado, dirección, fps y loop en animaciones. Si son de prompts distintos, conviene
-  subirlas por separado o cargar el prompt después en el panel de cada una.
-- Los nombres repetidos se resuelven solos (`lote_a.png`, `lote_a_2.png`), así que arrastrar dos
-  veces lo mismo no pisa nada.
+- They upload **one at a time, in sequence**, with a progress counter (`uploading 3 of 12…`). One
+  that fails doesn't take the batch down: at the end, the ones that didn't make it are listed
+  **with the reason**.
+- **The form data applies to the whole batch** — the prompt for images; the animation name, state,
+  direction, fps and loop for animations. If they come from different prompts, upload them
+  separately or set the prompt later in each one's panel.
+- Repeated names are resolved automatically (`lote_a.png`, `lote_a_2.png`), so dragging the same
+  thing twice overwrites nothing.
 
-### Todo lo que sube el visor entra a git solo
+### Everything the viewer uploads goes into git on its own
 
-Una imagen subida desde la web no la agregaba nadie: no estaba ignorada, simplemente nunca se le
-hacía `git add`, y se quedaba fuera del repo hasta que alguien se acordaba. **Un asset de arte que
-nunca entró a git no se recupera de ningún lado.**
+An image uploaded from the web used to be added by nobody: it wasn't ignored, it simply never got
+a `git add`, and stayed out of the repo until someone remembered. **An art asset that never made it
+into git can't be recovered from anywhere.**
 
-Ahora el visor hace `git add` de lo que escribe: la imagen o animación subida, su sidecar
-`.prompt.json`, los frames de un corte, el registro que tocó, y la baja cuando algo va a la
-papelera. Al deshacer, vuelve al índice.
+Now the viewer runs `git add` on what it writes: the uploaded image or animation, its
+`.prompt.json` sidecar, the frames of a cut, the registry it touched, and the removal when
+something goes to the trash. Undo puts it back in the index.
 
-⚠️ **`add`, nunca `commit`.** El commit lo hacés vos cuando querés, y siempre por ruta exacta —
-nunca `git add -A` sobre todo el repo — para no pisar lo que tuvieras preparado.
+⚠️ **`add`, never `commit`.** You commit when you want, always by exact path — never `git add -A`
+over the whole repo — so you don't overwrite what you had staged.
 
-### Borrar imágenes y animaciones desde el visor
+### Deleting images and animations from the viewer
 
-El panel de cada imagen, hoja, video o atlas tiene un botón **borrar** — y en este repo
-**borrar no borra**: mueve el archivo a `.papelera/` (ignorada por git) y deja un manifiesto con
-de dónde salió. Después del borrado aparece **deshacer**, y también se puede restaurar más tarde:
-un asset de arte perdido no se recupera de ningún lado, así que el camino de vuelta existe siempre.
+Each image, sheet, video or atlas panel has a **delete** button — and in this repo **delete doesn't
+delete**: it moves the file to `.papelera/` (git-ignored) and leaves a manifest of where it came
+from. After deleting, **undo** appears, and it can also be restored later: a lost art asset can't
+be recovered from anywhere, so the way back always exists.
 
-Se va a la papelera **todo lo que acompaña al archivo**, no sólo el archivo:
+**Everything that goes with the file** goes to the trash, not just the file:
 
-- su sidecar `.prompt.json`,
-- si es una hoja de sprites, su carpeta `<hoja>_frames/` — borrar la hoja y dejar los frames
-  huérfanos sería peor que no borrar nada,
-- su ficha del registro (prompt y comentarios), que vuelve entera al deshacer,
-- y si era **la imagen elegida de la entidad**, ese campo se limpia en `entidades.json` para que la
-  tarjeta no quede apuntando a un archivo que no está. Al deshacer, vuelve a ser la imagen.
+- its `.prompt.json` sidecar,
+- if it is a sprite sheet, its `<sheet>_frames/` folder — deleting the sheet and leaving orphan
+  frames would be worse than deleting nothing,
+- its registry entry (prompt and comments), which comes back whole on undo,
+- and if it was **the entity's chosen image**, that field is cleared in `entidades.json` so the card
+  doesn't point to a missing file. On undo, it becomes the chosen image again.
 
-🔒 **Sólo se pueden borrar archivos de `output/` y `docs/referencias/`.** El registro, las fichas y
-los scripts no se tocan desde la web, y las rutas con `..` se rechazan.
+🔒 **Only files in `output/` and `docs/referencias/` can be deleted.** The registry, the entity
+sheets and the scripts can't be touched from the web, and paths with `..` are rejected.
 
-### Crear entidades desde el visor
+### Creating entities from the viewer
 
-Cada grilla tiene **+ nuevo escenario / personaje / item / puzzle / mapa**. El alta escribe en
-`gdd/entidades.json` y respeta las mismas reglas que `validar.py`, así que no se puede dejar el
-registro roto desde la web:
+Each grid has **+ new scene / character / item / puzzle / map**. Creation writes to
+`gdd/entidades.json` and follows the same rules as `validar.py`, so the registry can't be left
+broken from the web:
 
-- **El id sale del nombre y se ve antes de crear.** `La Morgue del Ñandú` → `esc_la_morgue_del_nandu`:
-  minúsculas, sin acentos, snake_case, con el prefijo que le toca al tipo. Se puede pisar a mano, y
-  si choca con uno que ya existe se marca en rojo. Renombrar después toca el registro, las fichas y
-  la prosa — por eso se muestra antes y no después.
-- **Se rechaza** un id repetido (aunque sea de otro tipo, o un alias), un estado que no esté en la
-  lista, una entidad sin nombre legible, y **una referencia a un id que no existe** — `escenario`,
-  `escenarios`, `npcs` y las demás se verifican contra el registro al crear.
-- **Nace `propuesto`.** Al canon lo pasa el autor, no el formulario.
-- La ficha `.md` no se crea en el alta: se escribe después desde el detalle de la entidad.
+- **The id comes from the name and is shown before creating.** `La Morgue del Ñandú` →
+  `esc_la_morgue_del_nandu`: lowercase, no accents, snake_case, with the type's prefix. It can be
+  overridden by hand, and if it collides with an existing one it turns red. Renaming later touches
+  the registry, the sheets and the prose — that's why it's shown before, not after.
+- **Rejected:** a repeated id (even of another type, or an alias), a status not in the list, an
+  entity without a readable name, and **a reference to an id that doesn't exist** — `escenario`,
+  `escenarios`, `npcs` and the rest are checked against the registry on creation.
+- **It is born `propuesto` (proposed).** The author moves it to canon, not the form.
+- The `.md` sheet isn't created on creation: it is written later from the entity's detail view.
 
-### Animaciones y sprite sheets
+### Animations and sprite sheets
 
-`npc_*` e `item_*` tienen una sección propia en el visor, separada de la galería de imágenes.
-Los archivos van a `output/<tipo>/<id>/animaciones/` y **no aparecen entre las imágenes**: una
-hoja de sprites es un `.png`, y mezclada con el concept art no se distingue de un dibujo suelto.
+`npc_*` and `item_*` have their own section in the viewer, separate from the image gallery. Files
+go to `output/<type>/<id>/animaciones/` and **don't show up among the images**: a sprite sheet is a
+`.png`, and mixed with concept art it can't be told apart from a loose drawing.
 
-Se aceptan cuatro clases de archivo, y las tres primeras son el mismo asset visto de tres formas:
+Four kinds of file are accepted, and the first three are the same asset seen three ways:
 
-| Clase | Formatos | Para qué |
-|-------|----------|----------|
-| **hoja de sprites** | `.png` `.webp` | La grilla de frames que consume Adventure Creator |
-| **preview animado** | `.gif` `.apng` | Ver el ciclo moviéndose sin abrir Unity |
-| **video** | `.mp4` `.webm` | Captura de la animación ya montada |
-| **atlas de datos** | `.json` | Aseprite o TexturePacker. Los frames se cuentan solos |
+| Kind | Formats | Purpose |
+|------|---------|---------|
+| **sprite sheet** | `.png` `.webp` | The frame grid Adventure Creator consumes |
+| **animated preview** | `.gif` `.apng` | See the cycle moving without opening Unity |
+| **video** | `.mp4` `.webm` | Capture of the animation already set up |
+| **data atlas** | `.json` | Aseprite or TexturePacker. Frames are counted automatically |
 
-**Los archivos que comparten nombre de animación se agrupan.** Si la hoja, el preview y el atlas
-se llaman todos `walk_e`, el visor los muestra como una sola animación con tres archivos — que es
-como hay que mirarlos. La ficha de cada uno (estado del personaje, dirección, frames, columnas,
-filas, fps, loop, notas) se guarda en `gdd/animaciones.json`.
+**Files that share an animation name are grouped.** If the sheet, the preview and the atlas are all
+called `walk_e`, the viewer shows them as one animation with three files — which is how they should
+be looked at. Each one's record (character state, direction, frames, columns, rows, fps, loop,
+notes) is stored in `gdd/animaciones.json`.
 
-**Y no hace falta recortar a mano.** En el panel de cualquier hoja hay un botón **cortar en
-sprites**, que deja los frames en `<hoja>_frames/` junto con un `frames.json`:
+**And there's no need to cut by hand.** Any sheet's panel has a **cut into sprites** button, which
+puts the frames in `<sheet>_frames/` along with a `frames.json`:
 
-- **Modo grilla** — usa las columnas × filas de la ficha. Descarta las celdas vacías: una tira de
-  8 × 2 con 13 frames deja 3 celdas sin nada, y esas no son frames.
-- **Modo auto** — cuando no hay grilla. Detecta cada sprite por el canal alfa (o por el color de
-  fondo, si la hoja vino sin transparencia), descarta las manchas de ruido y los ordena en orden de
-  lectura: fila por fila, de izquierda a derecha.
-- **Todos los frames salen del mismo tamaño y apoyados abajo.** Un recorte ajustado a cada sprite
-  se ve bien de a uno y **tiembla** al animarlo; alinear los pies es lo que hace que un ciclo de
-  caminata camine.
-- Volver a cortar **pisa** el corte anterior, así que no quedan frames viejos mezclados con nuevos.
-- Los frames recortados no se listan como animaciones sueltas: cuelgan de su hoja.
+- **Grid mode** — uses the record's columns × rows. Discards empty cells: an 8 × 2 strip with 13
+  frames leaves 3 empty cells, and those aren't frames.
+- **Auto mode** — when there's no grid. Detects each sprite by the alpha channel (or by the
+  background color, if the sheet came without transparency), discards noise specks and sorts them
+  in reading order: row by row, left to right.
+- **All frames come out the same size and resting on the bottom.** A crop fitted to each sprite
+  looks fine one by one and **jitters** when animated; aligning the feet is what makes a walk cycle
+  walk.
+- Cutting again **overwrites** the previous cut, so no old frames get mixed with new ones.
+- Cut frames aren't listed as separate animations: they hang from their sheet.
 
-📌 **El tamaño de frame no se carga a mano: se calcula** dividiendo la hoja por columnas × filas,
-y el visor avisa si no divide exacto — que es el error que después sale como un recorte corrido
-en Unity, y ahí ya no se sabe de dónde vino.
+📌 **Frame size isn't entered by hand: it's calculated** by dividing the sheet by columns × rows,
+and the viewer warns if it doesn't divide evenly — which is the error that later shows up as a
+shifted crop in Unity, where nobody knows where it came from anymore.
 
-### Comentarios del autor
+### Author comments
 
-En `gdd/ESTADO.md` hay una sección **Comentarios del autor**, escritos desde el visor web y
-guardados en `gdd/comentarios.json`. Para los agentes son **instrucciones, no sugerencias**. Todos
-leen `ESTADO.md` antes de tocar una entidad.
-
----
-
-## Red de seguridad
-
-- **Hook `PostToolUse`** (`.claude/settings.json`): cada `Write`/`Edit` en `gdd/` o `output/` dispara
-  `validar.py --check`. Si la integridad se rompe, el agente se entera en el momento.
-- **Hook de git `pre-commit`**: bloquea el commit si el GDD tiene errores.
-  Instalar una vez: `git config core.hooksPath .githooks`
-- **`.claude/ai_providers.json`** lleva las claves de API y está en `.gitignore`. Copiá
-  `ai_providers.example.json` y poné las tuyas.
+`gdd/ESTADO.md` has an **Author comments** section, written from the web viewer and stored in
+`gdd/comentarios.json`. For the agents they are **instructions, not suggestions**. Every agent reads
+`ESTADO.md` before touching an entity.
 
 ---
 
-## Convenciones
+## Safety net
 
-- **Ids:** `snake_case`, sin acentos, con prefijo — `esc_`, `npc_`, `item_`, `puz_`. **Un id, un asset.**
-- **Estados:** 🟢 aprobado · 🟡 propuesto · 🔵 banco (creado sin usar) · ⚫ descartado o archivado.
-  Lo descartado se conserva con el motivo.
-- **Versiones de la idea:** `idea_vNN.md`, la de número más alto es la vigente. Las anteriores son
-  inmutables: son el historial de por qué el juego es como es.
-- **Rondas:** las decisiones se citan por ronda (`R9`) para no rediscutirlas en tres meses.
+- **`PostToolUse` hook** (`.claude/settings.json`): every `Write`/`Edit` in `gdd/` or `output/`
+  triggers `validar.py --check`. If integrity breaks, the agent finds out right away.
+- **`pre-commit` git hook**: blocks the commit if the GDD has errors.
+  Install once: `git config core.hooksPath .githooks`
+- **`.claude/ai_providers.json`** holds the API keys and is in `.gitignore`. Copy
+  `ai_providers.example.json` and add your own.
+
+---
+
+## Conventions
+
+- **Ids:** `snake_case`, no accents, with a prefix — `esc_`, `npc_`, `item_`, `puz_`. **One id, one asset.**
+- **Statuses:** 🟢 approved · 🟡 proposed · 🔵 bank (created, unused) · ⚫ discarded or archived.
+  Discarded items are kept with their reason.
+- **Idea versions:** `idea_vNN.md`; the highest number is the current one. Earlier ones are
+  immutable: they are the history of why the game is the way it is.
+- **Rounds:** decisions are cited by round (`R9`) so they aren't re-argued three months later.
