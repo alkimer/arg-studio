@@ -349,6 +349,17 @@ def poner(sc):
     opacidad(strip("CLIP_3").name, [(c, 0.0), (c + 2, 0.0), (c + 7, 1.0)])
     hecho.append("el trato, CLIP_2 → CLIP_3: parpadeo corto en vez del salto (≈0,4 s)")
 
+    # 12d) la misión (2026-11-01): CLIP_3 → CLIP_M1 y CLIP_M2 → CLIP_NO (la cola de CLIP_3) cambian de
+    #   encuadre; se tapan con el mismo parpadeo corto. CLIP_M1 → CLIP_M2 y CLIP_NO → CLIP_4 empalman
+    #   solos: corte seco.
+    for x, y in (("CLIP_3", "CLIP_M1"), ("CLIP_M2", "CLIP_NO")):
+        if not any(s.name.replace("-", "_").upper().startswith(y) for s in se.strips_all):
+            continue
+        c = ini(y)
+        opacidad(strip(x).name, [(c - 4, 1.0), (c, 0.0)])
+        opacidad(strip(y).name, [(c, 0.0), (c + 2, 0.0), (c + 7, 1.0)])
+        hecho.append(f"la misión, {x} → {y}: parpadeo corto (≈0,4 s)")
+
     # 13) el trato (intro-9, 10 y 11): la canción baja y queda de fondo mientras hablan
     m = se.strips_all["del olvido-guasones.mp3"]
     base = m.volume

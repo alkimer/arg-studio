@@ -975,6 +975,90 @@
       "estado": "pendiente",
       "nota": "Prueba del autor (2026-10-11) para comparar con el Poe Show; el golpe tiene que caer cerca del segundo 9.",
       "imagenes": []
+    },
+    {
+      "id": "cin_intro_cielo__video_v4_clip_3b_la_mision_la_tribu_y_la",
+      "fecha": "2026-11-01",
+      "etiqueta": "video v4 · clip 3B · la misión: la tribu y la banda",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio CLIP_3B_inicio.png, 16:9, 8 s",
+      "prompt": "One continuous first person point of view, through the eyes of a man sitting at a table in a dark, ruined bar, with a single bare bulb swaying above. Across the table sit three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. The view is clear and in focus.\n\n0 to 4 seconds: the man in the center rises halfway from his chair into the light of the bulb, one fist raised like a prophet, eyes burning, looking straight into the camera, his mouth SPEAKING slowly and grandly, like reciting an epic poem: \"Reunite the lost tribe! Forge a hymn of fire!\" The other two watch him in silence.\n4 to 8 seconds: the man with the afro rolls his eyes, waves a hand to cut him off, leans toward the camera and, looking straight into the lens, his mouth SPEAKING flat and matter-of-fact: \"Get La Babosa back together. Record a rock song.\" The man in the center slowly sits back down, offended. The woman with feathers smirks.\n\nCamera: handheld point of view, small natural head movements, no cuts. Every time a musician speaks, they speak to the camera, looking straight into the lens; they never look at each other while speaking.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes, the guitar and the colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a quiet room. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Descartado por el autor (2026-11-01): repetía la banda y la canción que Hendrix dice en el 3C."
+    },
+    {
+      "id": "cin_intro_cielo__video_v4_clip_3c_la_mision_la_torre_y_la",
+      "fecha": "2026-11-01",
+      "etiqueta": "video v4 · clip 3C · la misión: la torre y la antena",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio último cuadro del 3B, 16:9, 10 s",
+      "prompt": "One continuous first person point of view, through the eyes of a man sitting at a table in a dark, ruined bar, with a single bare bulb swaying above. Across the table sit three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. The view is clear and in focus.\n\n0 to 4 seconds: the man in the center leans forward again into the light of the bulb, both hands spread wide as if describing a great battle, looking straight into the camera, his mouth SPEAKING with dramatic fire: \"Storm the plastic prophet's tower! Topple the spire!\" The other two watch him in silence.\n4 to 10 seconds: the man with the afro puts a hand on the center man's shoulder to calm him down, then looks straight into the camera and, counting on the fingers of his other hand, his mouth SPEAKING plain and practical: \"Kelin Duma's radio, twenty-four seven. Smash the antenna behind the Event. Play your song.\" The man in the center crosses his arms, sulking. The woman with feathers nods along.\n\nCamera: handheld point of view, small natural head movements, no cuts. Every time a musician speaks, they speak to the camera, looking straight into the lens; they never look at each other while speaking.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes, the guitar and the colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a quiet room. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado (2026-11-01): el del medio (Morrison) ya no habla en 3C ni en 3D, a pedido del autor."
+    },
+    {
+      "id": "cin_intro_cielo__video_v4_clip_3d_la_mision_la_morgue_jan",
+      "fecha": "2026-11-01",
+      "etiqueta": "video v4 · clip 3D · la misión: la morgue (Janis)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio último cuadro del 3C, fin CLIP_3D_fin.png, 16:9, 10 s",
+      "prompt": "One continuous first person point of view, through the eyes of a man sitting at a table in a dark, ruined bar, with a single bare bulb swaying above. Across the table sit three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. The view is clear and in focus.\n\n0 to 7 seconds: the woman with feathers in her hair leans forward into the light of the bulb with a warm, crooked smile, looking straight into the camera, and, ticking off items with one hand, her mouth SPEAKING: \"Everybody remembers real music. And don't panic, sugar: you'll wake up in a morgue. Map, MP3, instructions included.\" She gives a little wink on the last word. The other two watch the camera in silence.\n7 to 10 seconds: silence. Nobody at the table speaks; all three keep their mouths closed and look at the camera, waiting, as if listening to a question. They settle back into their places at the table; the man with the afro starts to grin, lips closed.\n\nCamera: handheld point of view, small natural head movements, no cuts. Every time a musician speaks, they speak to the camera, looking straight into the lens; they never look at each other while speaking.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes, the guitar and the colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a quiet room. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado (2026-11-01): el del medio (Morrison) ya no habla en 3C ni en 3D, a pedido del autor."
+    },
+    {
+      "id": "cin_intro_cielo__video_v4_clip_3c_v2_la_antena_solo_hendr",
+      "fecha": "2026-11-01",
+      "etiqueta": "video v4 · clip 3C v2 · la antena (solo Hendrix)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio último cuadro del 3B, 16:9, 8 s",
+      "prompt": "One continuous first person point of view, through the eyes of a man sitting at a table in a dark, ruined bar, with a single bare bulb swaying above. Across the table sit three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. The view is clear and in focus.\n\n0 to 1.5 seconds: the man in the center takes a deep breath and lifts one hand, about to start another grand speech, but the man with the afro raises a palm toward him without looking, and he stops, mouth closed.\n1.5 to 7 seconds: the man with the afro leans toward the camera and, looking straight into the lens, counting on the fingers of one hand, his mouth SPEAKING plain and practical: \"Kelin Duma's radio, twenty-four seven. Smash the antenna behind the Event. Play your song.\" The man in the center keeps his mouth closed the whole time.\n7 to 8 seconds: silence. The man in the center crosses his arms and sulks, lips pressed shut. The woman with feathers nods along.\n\nOnly the man with the afro speaks; the man in the center and the woman never speak in this clip.\nCamera: handheld point of view, small natural head movements, no cuts. Every time a musician speaks, they speak to the camera, looking straight into the lens; they never look at each other while speaking.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes, the guitar and the colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a quiet room. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado (2026-11-01): el autor quiere que Hendrix diga la misión entera de corrido (banda, canción, radio de Kelin Duma, antena, pasar la canción)."
+    },
+    {
+      "id": "cin_intro_cielo__video_v4_clip_3d_v2_la_morgue_solo_janis",
+      "fecha": "2026-11-01",
+      "etiqueta": "video v4 · clip 3D v2 · la morgue (solo Janis)",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio último cuadro del 3C, fin CLIP_3D_fin.png, 16:9, 10 s",
+      "prompt": "One continuous first person point of view, through the eyes of a man sitting at a table in a dark, ruined bar, with a single bare bulb swaying above. Across the table sit three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. The view is clear and in focus.\n\n0 to 7 seconds: the woman with feathers in her hair leans forward into the light of the bulb with a warm, crooked smile, looking straight into the camera, and, ticking off items with one hand, her mouth SPEAKING: \"Everybody remembers real music. And don't panic, sugar: you'll wake up in a morgue. Map, MP3, instructions included.\" She gives a little wink on the last word. The man in the center sits still with his arms crossed and his mouth closed; the man with the afro watches the camera in silence.\n7 to 10 seconds: silence. Nobody at the table speaks; all three keep their mouths closed and look at the camera, waiting, as if listening to a question. They settle back into their places at the table; the man with the afro starts to grin, lips closed.\n\nOnly the woman with feathers speaks; the man in the center and the man with the afro never speak in this clip.\nCamera: handheld point of view, small natural head movements, no cuts. Every time a musician speaks, they speak to the camera, looking straight into the lens; they never look at each other while speaking.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes, the guitar and the colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a quiet room. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.",
+      "estado": "descartado",
+      "imagenes": [],
+      "nota": "Reemplazado (2026-11-01): \"Everybody remembers real music.\" se leía como que el mundo ya la recuerda, cuando la olvidó; pasa a \"Then the whole world will remember real music again.\""
+    },
+    {
+      "id": "cin_intro_cielo__video_v4_clip_3c_v3_hendrix_dice_la_misi",
+      "fecha": "2026-11-01",
+      "etiqueta": "video v4 · clip 3C v3 · Hendrix dice la misión entera",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio último cuadro del 3B, 16:9, 10 s",
+      "prompt": "One continuous first person point of view, through the eyes of a man sitting at a table in a dark, ruined bar, with a single bare bulb swaying above. Across the table sit three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. The view is clear and in focus.\n\n0 to 9.5 seconds: the man with the afro leans forward into the light of the bulb, rests his forearm on the white guitar and, looking straight into the camera, counting the steps on the fingers of one hand, his mouth SPEAKING plain, casual and practical, like giving directions: \"Reunite your old rock band. Record a rock song. Go to Kelin Duma's radio. You'll have to smash the antenna behind the Event… and play your song.\" The man in the center sits with his arms crossed, sulking, mouth closed the whole time. The woman with feathers nods along in silence.\n9.5 to 10 seconds: silence; the man with the afro shrugs, as if it were the easiest job in the world.\n\nOnly the man with the afro speaks; the man in the center and the woman never speak in this clip.\nCamera: handheld point of view, small natural head movements, no cuts. Every time a musician speaks, they speak to the camera, looking straight into the lens; they never look at each other while speaking.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes, the guitar and the colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a quiet room. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.",
+      "estado": "generado",
+      "imagenes": [],
+      "nota": "Generado por el autor (2026-11-01); en el montaje como CLIP-M1_3C_1080p.mp4 (intro_media)."
+    },
+    {
+      "id": "cin_intro_cielo__video_v4_clip_3d_v3_la_morgue_janis_will",
+      "fecha": "2026-11-01",
+      "etiqueta": "video v4 · clip 3D v3 · la morgue (Janis, 'will remember again')",
+      "herramienta": "google-flow",
+      "modelo": "veo-3.1",
+      "parametros": "Frames to Video: inicio último cuadro del 3C, fin CLIP_3D_fin.png, 16:9, 10 s",
+      "prompt": "One continuous first person point of view, through the eyes of a man sitting at a table in a dark, ruined bar, with a single bare bulb swaying above. Across the table sit three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. The view is clear and in focus.\n\n0 to 7.5 seconds: the woman with feathers in her hair leans forward into the light of the bulb with a warm, crooked smile, looking straight into the camera, and, ticking off items with one hand, her mouth SPEAKING: \"Then the whole world will remember real music again. And don't panic, sugar: you'll wake up in a morgue. Map, MP3, instructions included.\" She gives a little wink on the last word. The man in the center sits still with his arms crossed and his mouth closed; the man with the afro watches the camera in silence.\n7.5 to 10 seconds: silence. Nobody at the table speaks; all three keep their mouths closed and look at the camera, waiting, as if listening to a question. They settle back into their places at the table; the man with the afro starts to grin, lips closed.\n\nOnly the woman with feathers speaks; the man in the center and the man with the afro never speak in this clip.\nCamera: handheld point of view, small natural head movements, no cuts. Every time a musician speaks, they speak to the camera, looking straight into the lens; they never look at each other while speaking.\nStyle: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes, the guitar and the colors of the start frame; never photoreal, never 3D.\nAudio: the creak of the swinging bulb, a quiet room. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.",
+      "estado": "generado",
+      "imagenes": [],
+      "nota": "Generado por el autor (2026-11-01); en el montaje como CLIP-M2_3D_1080p.mp4 (intro_media)."
     }
   ]
 }

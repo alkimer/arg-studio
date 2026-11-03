@@ -66,7 +66,22 @@ LINEAS = [
     ("CLIP_3", 0.3, 6.4, "MORRISON", {
         "en": "We'll give you your life back. In return, give real music back to the world.",
         "es": "Te devolvemos la vida. A cambio, devolvele la música real al mundo."}),
-    ("CLIP_3", 6.5, 7.95, "CRISTIAN", {
+    # La misión (2026-11-01, gdd/debates/2026-11-01_intro_clip_mision.md): CLIP_3 se corta en 6,4 s y
+    # entran CLIP-M1 (el 3C, Hendrix) y CLIP-M2 (el 3D, Janis). Tiempos medidos en su audio.
+    ("CLIP_M1", 1.2, 4.1, "HENDRIX", {
+        "en": "Reunite your old rock band. Record a rock song.",
+        "es": "Reuní a tu vieja banda de rock. Grabá una canción de rock."}),
+    ("CLIP_M1", 4.4, 9.3, "HENDRIX", {
+        "en": "Go to Kelin Duma's radio. You'll have to smash the antenna behind the Event… and play your song.",
+        "es": "Andá a la radio de Kelin Duma. Vas a tener que romper la antena que causó el Evento… y pasar tu canción."}),
+    ("CLIP_M2", 0.9, 3.7, "JANIS", {
+        "en": "Then the whole world will remember real music again.",
+        "es": "Y el mundo entero va a volver a recordar la música real."}),
+    ("CLIP_M2", 3.9, 9.7, "JANIS", {
+        "en": "And don't panic, sugar: you'll wake up in a morgue. Map, MP3, instructions included.",
+        "es": "Y no te asustes, corazón: te vas a despertar en una morgue. Mapa, MP3 e instrucciones incluidos."}),
+    # CLIP_NO: la cola de CLIP_3 (6,4-8 s), los tres callados esperando; ahí pregunta Cristian
+    ("CLIP_NO", 0.1, 1.55, "CRISTIAN", {
         "en": "And what if I say no?",
         "es": "¿Y si digo que no?"}),
     ("CLIP_4", 0.5, 3.7, "HENDRIX", {

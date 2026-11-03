@@ -1,0 +1,47 @@
+ARG — cin_intro_cielo · video v4 · el clip de la misión (propuesta B v2) · Google Flow (Veo 3.1)
+Va entre CLIP_3 y CLIP-4. Diálogo en gdd/debates/2026-11-01_intro_clip_mision.md (propuesta B v2).
+Tres clips seguidos: 3B (8 s) → 3C (10 s) → 3D (10 s). Modo Frames to Video, 16:9.
+v2 de 3C y 3D (2026-11-01, pedido del autor): el del medio (Morrison) ya no habla en 3C ni en 3D;
+se cayó "Storm the plastic prophet's tower! Topple the spire!".
+v3 del 3C (2026-11-01, pedido del autor): Hendrix dice la misión entera de corrido.
+v3 del 3D (2026-11-01): "Everybody remembers real music." se leía como que ya la recuerdan; pasa a
+"Then the whole world will remember real music again." (la consecuencia de pasar la canción).
+Cuadros:
+  3B · inicio: CLIP_3B_inicio.png (CLIP_3 en el segundo 6,4, donde termina Morrison)
+  3C · inicio: el último cuadro del 3B elegido
+  3D · inicio: el último cuadro del 3C elegido · fin: CLIP_3D_fin.png (primer cuadro de CLIP-4),
+       para que el corte a CLIP-4 empalme
+En el montaje: CLIP_3 se recorta en el segundo 6,4 y "And what if I say no?" (VOZ_CRISTIAN_04) pasa
+al final del 3D, entre los segundos 7,3 y 9,3.
+
+=== CLIP 3B — Frames to Video, inicio CLIP_3B_inicio.png, 8 s ===
+One continuous first person point of view, through the eyes of a man sitting at a table in a dark, ruined bar, with a single bare bulb swaying above. Across the table sit three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. The view is clear and in focus.
+
+0 to 4 seconds: the man in the center rises halfway from his chair into the light of the bulb, one fist raised like a prophet, eyes burning, looking straight into the camera, his mouth SPEAKING slowly and grandly, like reciting an epic poem: "Reunite the lost tribe! Forge a hymn of fire!" The other two watch him in silence.
+4 to 8 seconds: the man with the afro rolls his eyes, waves a hand to cut him off, leans toward the camera and, looking straight into the lens, his mouth SPEAKING flat and matter-of-fact: "Get La Babosa back together. Record a rock song." The man in the center slowly sits back down, offended. The woman with feathers smirks.
+
+Camera: handheld point of view, small natural head movements, no cuts. Every time a musician speaks, they speak to the camera, looking straight into the lens; they never look at each other while speaking.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes, the guitar and the colors of the start frame; never photoreal, never 3D.
+Audio: the creak of the swinging bulb, a quiet room. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.
+
+=== CLIP 3C — Frames to Video, inicio = último cuadro del 3B, 10 s ===
+One continuous first person point of view, through the eyes of a man sitting at a table in a dark, ruined bar, with a single bare bulb swaying above. Across the table sit three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. The view is clear and in focus.
+
+0 to 9.5 seconds: the man with the afro leans forward into the light of the bulb, rests his forearm on the white guitar and, looking straight into the camera, counting the steps on the fingers of one hand, his mouth SPEAKING plain, casual and practical, like giving directions: "Reunite your old rock band. Record a rock song. Go to Kelin Duma's radio. You'll have to smash the antenna behind the Event… and play your song." The man in the center sits with his arms crossed, sulking, mouth closed the whole time. The woman with feathers nods along in silence.
+9.5 to 10 seconds: silence; the man with the afro shrugs, as if it were the easiest job in the world.
+
+Only the man with the afro speaks; the man in the center and the woman never speak in this clip.
+Camera: handheld point of view, small natural head movements, no cuts. Every time a musician speaks, they speak to the camera, looking straight into the lens; they never look at each other while speaking.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes, the guitar and the colors of the start frame; never photoreal, never 3D.
+Audio: the creak of the swinging bulb, a quiet room. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.
+
+=== CLIP 3D — Frames to Video, inicio = último cuadro del 3C, fin CLIP_3D_fin.png, 10 s ===
+One continuous first person point of view, through the eyes of a man sitting at a table in a dark, ruined bar, with a single bare bulb swaying above. Across the table sit three musicians: on the left a man with a big afro and a colorful headband holding a white electric guitar, in the center a man with a dark curly mane and an open black leather jacket, on the right a woman with feathers in her hair and round tinted glasses. The view is clear and in focus.
+
+0 to 7.5 seconds: the woman with feathers in her hair leans forward into the light of the bulb with a warm, crooked smile, looking straight into the camera, and, ticking off items with one hand, her mouth SPEAKING: "Then the whole world will remember real music again. And don't panic, sugar: you'll wake up in a morgue. Map, MP3, instructions included." She gives a little wink on the last word. The man in the center sits still with his arms crossed and his mouth closed; the man with the afro watches the camera in silence.
+7.5 to 10 seconds: silence. Nobody at the table speaks; all three keep their mouths closed and look at the camera, waiting, as if listening to a question. They settle back into their places at the table; the man with the afro starts to grin, lips closed.
+
+Only the woman with feathers speaks; the man in the center and the man with the afro never speak in this clip.
+Camera: handheld point of view, small natural head movements, no cuts. Every time a musician speaks, they speak to the camera, looking straight into the lens; they never look at each other while speaking.
+Style: 2D hand-painted game cinematic, gouache brush texture, flat painted shapes, soft outlines, crooked leaning shapes, low key lighting, deep cold blue-green shadows, one warm pool of light from the bulb. Keep the exact faces, clothes, the guitar and the colors of the start frame; never photoreal, never 3D.
+Audio: the creak of the swinging bulb, a quiet room. Mouths move but there is no audible speech, no voices, no music. No subtitles, no added on-screen text.

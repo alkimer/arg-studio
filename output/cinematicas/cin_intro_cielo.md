@@ -82,10 +82,20 @@ vive en el mismo montaje. Tiempos en segundos dentro de cada clip.
 | CLIP-2.1 | 2,8-7,7 | Morrison | This bar lives on every rock song played down there. Since the Event, there's been none. | El bar vive de cada canción de rock que suena allá abajo. Desde el Evento, no suena ninguna. |
 | CLIP-2.1 | 8,0-9,95 | Hendrix | No songs, no royalties. We're broke. | Sin canciones no hay regalías. Estamos fundidos. |
 | CLIP_3 | 0,3-6,4 | Morrison | We'll give you your life back. In return, give real music back to the world. | Te devolvemos la vida. A cambio, devolvele la música real al mundo. |
-| CLIP_3 | 6,5-7,95 | Cristian *(off)* | And what if I say no? | ¿Y si digo que no? |
+| CLIP-M1 | 1,2-4,1 | Hendrix | Reunite your old rock band. Record a rock song. | Reuní a tu vieja banda de rock. Grabá una canción de rock. |
+| CLIP-M1 | 4,4-9,3 | Hendrix | Go to Kelin Duma's radio. You'll have to smash the antenna behind the Event… and play your song. | Andá a la radio de Kelin Duma. Vas a tener que romper la antena que causó el Evento… y pasar tu canción. |
+| CLIP-M2 | 0,9-3,7 | Janis | Then the whole world will remember real music again. | Y el mundo entero va a volver a recordar la música real. |
+| CLIP-M2 | 3,9-9,7 | Janis | And don't panic, sugar: you'll wake up in a morgue. Map, MP3, instructions included. | Y no te asustes, corazón: te vas a despertar en una morgue. Mapa, MP3 e instrucciones incluidos. |
+| CLIP_NO | 0,1-1,55 | Cristian *(off)* | And what if I say no? | ¿Y si digo que no? |
 | CLIP-4 | 0,5-3,7 | Hendrix | There's a heaven for office workers. You'll love it. | Hay un cielo para oficinistas. Te va a encantar. |
 | CLIP-4 | 4,1-6,1 | Cristian *(off)* | Wait… weren't you left-handed? | ¿Pero vos no eras zurdo? |
 
+- **La misión (2026-11-01, pedido del autor):** entre `CLIP_3` y `CLIP-4` entran `CLIP-M1` (Hendrix) y
+  `CLIP-M2` (Janis), de Flow (prompts en `cin_intro_cielo/video/video_v4_mision_flow_prompt.txt`;
+  diálogo en `gdd/debates/2026-11-01_intro_clip_mision.md`). `CLIP_3` se corta en 6,4 s y su cola
+  (6,4-8 s, los tres callados) va después de Janis como `CLIP_NO`, para el "And what if I say no?".
+  Los cortes `CLIP_3` → `CLIP-M1` y `CLIP-M2` → `CLIP_NO` cambian de encuadre y se tapan con un
+  parpadeo corto; los otros dos empalman solos. El video suma ~20 s.
 - **"No songs, no royalties. We're broke."** reemplaza a la línea de la lamparita (2026-10-09).
 - **Cómo se ve Cristian en el subtítulo (2026-10-08, pedido del autor):** ya no va en itálica. Va con
   la letra de las placas (Chalkduster), en amarillo y con **"CRISTIAN:"** adelante, para que no se
