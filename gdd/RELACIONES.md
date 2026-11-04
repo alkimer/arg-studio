@@ -8,7 +8,7 @@
 ### `esc_ambulancia` — Interior de la ambulancia de traslado 🟢
 
 - **Puzzles:** `pz_bajarse_en_lopez_lecube` 🟡, `pz_seguir_muerto` 🟡
-- **NPCs:** `npc_camilleros_ambulancia`, `npc_chofer_ambulancia`, `npc_tocho`
+- **NPCs:** `npc_chofer_ambulancia`, `npc_tocho`
 - **Items en juego:** —
 
 ### `esc_bar_27` — BAR 27 — el bar de los muertos a los 27 🟢
@@ -32,7 +32,7 @@
 ### `esc_cementerio_felipe_sola` — Cementerio de Felipe Solá 🟢
 
 - **Puzzles:** `pz_la_tumba_cuidada` 🟡, `pz_los_camilleros` 🟡
-- **NPCs:** `npc_camilleros_ambulancia`, `npc_tocho`
+- **NPCs:** `npc_tocho`
 - **Items en juego:** `item_disco_la_babosa`
 
 ### `esc_hospital_penna` — Hospital Penna — terapia intensiva 🟡
@@ -120,9 +120,11 @@
 | `item_material_babosa` | 🟡 | `pz_la_pared_secreta` | `pz_el_apellido` |
 | `item_mp4` | 🟡 | `pz_la_pared_secreta` | — |
 | `item_ouija` | ⚫ | — | — |
+| `item_parlante1` | 🟢 | — | — |
 | `item_ropa_rockero` | 🟡 | `pz_la_pared_secreta` | — |
 | `item_servilleta` | 🟢 | `pz_la_ropa`, `pz_prueba_de_kurt` | `pz_leer_la_planilla` |
 | `item_silla_cruje` | ⚫ | — | — |
+| `item_tarjeta_memoria` | 🟡 | — | — |
 | `item_toma_falsa` | ⚫ | — | — |
 | `item_tos` | ⚫ | — | — |
 | `item_zapatos_muerto` | ⚫ | `pz_los_zapatos` | — |
@@ -133,8 +135,6 @@
 |---|---|---|---|
 | `npc_albacea` | ⚫ | — | — |
 | `npc_bajista` | 🟡 | — | — |
-| `npc_camillero` | 🟢 | — | `pz_el_silencio` |
-| `npc_camilleros_ambulancia` | 🟡 | `esc_ambulancia`, `esc_cementerio_felipe_sola` | `pz_bajarse_en_lopez_lecube`, `pz_los_camilleros`, `pz_seguir_muerto` |
 | `npc_captador` | 🟢 | `esc_calle_cielo` | — |
 | `npc_chofer_ambulancia` | 🟢 | `esc_ambulancia`, `esc_playon_penna` | — |
 | `npc_el_cabeza` | 🟢 | `esc_la_sede` | `pz_el_apellido`, `pz_el_tablado` |

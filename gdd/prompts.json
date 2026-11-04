@@ -1060,5 +1060,18 @@
       "imagenes": [],
       "nota": "Generado por el autor (2026-11-01); en el montaje como CLIP-M2_3D_1080p.mp4 (intro_media)."
     }
+  ],
+  "npc_chofer_ambulancia": [
+    {
+      "id": "npc_chofer_ambulancia__hoja_de_personaje_v1",
+      "fecha": "2026-11-03",
+      "etiqueta": "hoja de personaje v1",
+      "herramienta": "midjourney",
+      "modelo": "v8.2",
+      "prompt": "Character design sheet for a 2D point and click adventure game. An Argentine ambulance driver, 50 years old, short and chubby, round pear shaped body with a soft belly straining the shirt buttons, short thick neck, heavy jowls, thick salt and pepper walrus mustache, receding hairline with short grey hair on the sides, tired droopy eyelids, an unimpressed sour half frown. Navy blue ambulance driver uniform: short sleeve work shirt with two chest pockets and a plain round medical patch on the sleeve, navy cargo work trousers with silver reflective stripes around the shins, the shirt tucked in at the front and escaping at one side over the belly, black belt with a heavy key ring clipped on, scuffed black work boots. A chunky cheap smartwatch with a bright glowing green screen on his left wrist, clearly visible. A cigarette tucked behind one ear and a small pine tree car air freshener dangling from the key ring. Three full body views side by side on the same baseline and the same scale: front, three quarter, side profile, plus one close up of the head with a sarcastic deadpan expression. Hand drawn 2D digital illustration, flat color with two tone cel shading, thick irregular dark charcoal ink contour, dry brush texture accents, exaggerated cartoon proportions like classic 90s graphic adventure games, bold rounded silhouette, no straight lines, wacky but solid volumes. Saturated colors: deep navy blue, silver, warm skin, a fiery orange accent on the cigarette tip. Isolated on a flat light grey background, no floor shadow, no text, no logos, no letters on the patch.",
+      "estado": "pendiente",
+      "nota": "Adjuntar como referencia de estilo la hoja de Cristian (La_Babosa__Hoja_de_Disen_o_de_Cristian.png)",
+      "imagenes": []
+    }
   ]
 }

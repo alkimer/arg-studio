@@ -20,7 +20,7 @@ Fuentes ingestadas:
 
 El reggaetón fue ganando espacio en radios, TV y cultura hasta que **el rock desaparece de la faz de la tierra**. Un extraño fenómeno de **amnesia colectiva** hizo que la gente olvidara que el rock —y todos los demás géneros— existió alguna vez. Solo queda uno: el reggaetón, y siempre del mismo artista, **KELIN DUMA**, 24 h × 365 días en la radio y en **garchify**.
 
-**Tocho** (nombre real Cristian), 44 años, vive solo. Hace 20 años fue líder de **La Babosa**, banda de rock exitosa en su país, **Peronia**. Vivió la vida del rockero: trasnoche, mujeres, fiestas, giras, drogas y alcohol. Hoy es un cuarentón oficinista, ojeroso, atrapado en la rutina, triste: sabe que le falta algo y no sabe qué. **Él también es amnésico**: olvidó el rock y su propio pasado como líder de banda.
+**Tocho** (nombre real Cristian), 44 años, vive solo. Antes del Evento fue líder de **La Babosa**, banda de rock exitosa en su país. Vivió la vida del rockero: trasnoche, mujeres, fiestas, giras, drogas y alcohol. *(Regla canónica: no poner un número de años transcurridos desde el Evento).* Hoy es un cuarentón oficinista, ojeroso, atrapado en la rutina, triste: sabe que le falta algo y no sabe qué. **Él también es amnésico**: olvidó el rock y su propio pasado como líder de banda.
 
 Camino al trabajo tiene un accidente con un piano y **muere**. Aparece en el cielo; le pegan en la cabeza con una barra, pierde la conciencia y despierta en un **bar lleno de viejos rockeros que murieron a los 27 años** (el **BAR 27**). **Kurt** le quita la capucha y le explica qué está pasando en el mundo.
 

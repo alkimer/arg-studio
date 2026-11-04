@@ -269,6 +269,16 @@ shifted crop in Unity, where nobody knows where it came from anymore.
 `gdd/comentarios.json`. For the agents they are **instructions, not suggestions**. Every agent reads
 `ESTADO.md` before touching an entity.
 
+### Bands in the game
+
+The **Bands** tab registers the real bands that play on the in-game speakers instead of Kelin Duma
+(design in `gdd/bandas_en_el_juego.md`). Each band has country, city, genre, song, use (side
+mission or making an NPC remember), its **mp3** and a **QR** to its website or playlist. Stored in
+`gdd/bandas.json`, files in `output/bandas/<id>/`.
+
+🔒 **A band can't be *approved* without a signed license, human-made music and the mp3**, and a
+*rejected* one carries the reason. The server enforces it, not the form.
+
 ---
 
 ## Safety net

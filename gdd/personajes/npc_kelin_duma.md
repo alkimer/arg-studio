@@ -29,7 +29,7 @@
 
 - **Registro y vocabulario** 🟡 — Como **Kelin**: entrevista promocional en loop. Frases cortas, ensayadas, tercera persona sobre sí mismo, plural corporativo. Cero contenido. Como **Axel**: se le cae todo eso y aparece un tipo de pueblo con acento propio, resentido y sorprendentemente pequeño.
 - **Ritmo de habla** 🟡 — Kelin: cadencia de promo, con pausas para un aplauso que no está. Axel: rápido, atropellado, a la defensiva.
-- **Subtexto y tono** 🟡 — Simpatía comercial sobre veinte años de rencor. **Nunca amenaza: felicita.**
+- **Subtexto y tono** 🟡 — Simpatía comercial sobre años de rencor acumulado. **Nunca amenaza: felicita.**
 - **Actitud hacia el protagonista** 🟡 — No sabe qué hacer con él. Primero no lo toma en serio, después le ofrece dinero, y cuando eso falla se lo toma **personalmente** — lo único sincero que le sale en todo el juego.
 - **Tres líneas de muestra** 🟡
   1. *(Kelin, en un videoclip de la TV)* "Kelin Duma no compite. Kelin Duma **es** la lista."
@@ -153,7 +153,7 @@ con la banda que traicionó.
 | G | **Un tema de Kelin nombra Felipe Solá** y obsesiona a Palito | Motor de trama: es la razón para ir al pueblo | Audio |
 | H | **Todos los temas esquivan el mismo acorde**, porque Axel elige qué se publica | Oído por Maira o Palito | Cero |
 | I | **Una bailarina lleva una remera de La Babosa** como estética retro | Visual de fondo | Cero |
-| J | **Nunca tocó en vivo en veinte años** — y a nadie le parece raro | Prensa, zócalo de TV | Cero |
+| J | **Nunca tocó en vivo** — y a nadie le parece raro | Prensa, zócalo de TV | Cero |
 | K | **La firma del merch** es la misma letra que un setlist viejo del archivo | Cotejo de inventario | Dos assets 2D |
 | L | **Un tatuaje en la muñeca** visible en un frame, que está en un póster de la banda | Visual | Cero |
 

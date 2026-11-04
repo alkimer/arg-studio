@@ -82,3 +82,25 @@ lo nuevo de Van Gogh"*, y **EDGAR ALLAN POE** recitando sobre una tarima ante mu
 - **Problema** 🟡 — Es un remate de hace veinte años y no le suma a nadie: no aporta puzzle, no aporta información y el chiste no tiene segunda lectura. Cuesta arte y no rinde.
 - **Alternativas** 🟡 — (a) eliminarla; (b) conservar la figura pero darle vuelta: es **la única que sabe que Kelin es un fraude** y le da exactamente lo mismo, lo que la vuelve una fuente de información y un chiste mejor; (c) dejarla como está.
 - **Recomendación** 🟡 — la (b): cuesta lo mismo dibujarla y pasa de decorado a personaje útil.
+
+---
+
+## `npc_chofer_ambulancia` — El chofer de la ambulancia
+
+🟢 activo · Guardián de puzzle · `esc_morgue_penna` (por el intercomunicador) · `esc_playon_penna` · `esc_ambulancia`
+
+- **Logline** 🟡 — Treinta años manejando muertos porque no hablan, no piden música y no paran a hacer pis; armó un sistema entero para no verle la cara a nadie, y por eso se lleva a un vivo sin enterarse.
+- **Función** 📗 (R21) — Maneja el traslado de Juan Pérez. No lleva pasajeros (reglamento, seguro, la lista). Peleado con el camillero, montó la placa de peso + el detector + el smartwatch para no cruzárselo. Verifica el papel de la camilla contra su lista y nunca mira la cara. 🟡 En Unity explica el sistema **por el intercomunicador** (`2026-10-29_morgue_charla_chofer_intercomunicador.md`, sin aprobar).
+- **Aspecto** 🟢 (el autor, 2026-11-03) — **50 años, medio gordito, uniforme de chofer de ambulancia azul marino.**
+  - 🟡 Cuerpo de pera: panza que tensa los botones, la camisa escapándose del pantalón por un costado, cuello corto, papada.
+  - 🟡 Bigote tupido canoso, entradas, pelo gris corto a los costados, párpados caídos: cara de *"no me sorprende nada"*.
+  - 🟡 Uniforme: camisa de trabajo de manga corta con dos bolsillos y un parche médico redondo **sin texto ni logo**, pantalón cargo con bandas reflectivas plateadas, borceguíes gastados.
+  - 🟡 **Props que cuentan la historia:** el **smartwatch** grande y barato con la pantalla encendida (es la mitad del puzzle: tiene que leerse en la silueta), un **cigarrillo** detrás de la oreja (canon: espera fumando) y un **pinito aromatizante** colgado del llavero, que es el ambientador que según él se fumó el camillero.
+- **Voz** 🟡 — Ácido, seco, de vuelta de todo. Tutea a todos ("flaco", "fumanchero"). Cada respuesta es un portazo con remate. Contra Tocho, que habla de usted y "en principio", es el choque oficinista vs. calle. Inglés del trailer: Gemini TTS `Charon` con filtro de intercomunicador.
+  - *"Habla muy bien de los pasajeros. Están todos muertos."*
+  - *"Técnicamente yo estuve casado. Tampoco cuenta."*
+  - *"El detector no pregunta quién la puso. Por eso lo quiero más que a mi familia."*
+- **Qué nunca diría** 🟡 — nada amable dicho en serio, ni una pregunta personal: no quiere saber de nadie.
+- **Línea de rechazo** 🟡 — *"No, gracias. Yo acepto cuerpos, no regalos."*
+- **Assets** 📗 — **Sin walk cycle** (R21): todo lo que hace adentro pasa con el jugador bajo la sábana. 🟡 La hoja de personaje sirve para el trailer, el playón (quieto, fumando) y `esc_ambulancia`. Prompt: `output/personajes/npc_chofer_ambulancia/npc_chofer_ambulancia.md`.
+- **Abierto** — 🔴 sin nombre (como el camillero; el chofer le dice *fumanchero* y nadie le dice nada a él).

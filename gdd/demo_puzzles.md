@@ -197,7 +197,7 @@ respuesta, la estructura del blues y del rock, que el jugador entiende sin que n
 
 ### `pz_la_prueba_de_palito` — "¿Y vos qué sabés de rock?" · **Difícil · cadena 3**
 
-Veinte años escondiéndose de la policía del arte no se sueltan por una púa. Tres preguntas, y **las
+Años escondiéndose de la policía del arte no se sueltan por una púa. Tres preguntas, y **las
 respuestas están en lo que el jugador ya vio**: el setlist del BAR 27, la tablilla de la iglesia.
 **No es un puzzle de inventario: es un examen de atención.**
 
@@ -207,7 +207,7 @@ absurda en la letra chica para detectar si alguien lo había leído. Es exactame
 ### `pz_la_pared_secreta` — Fácil · cadena 1 — **el pico visual del demo**
 
 Aprieta el botón y se abre la pared: guitarras, bajos, amplificadores, baterías, discos, revistas,
-remeras. Veinte años de música escondida.
+remeras. Toda la música escondida desde el Evento.
 
 **Y acá pasa la transformación.** Palito lo viste con sus propias remeras 📗: entra un oficinista con
 un traje destruido y **sale un rockero**. Le da el **MP4 con una sola canción**, se pone los

@@ -24,7 +24,7 @@ sin usar todavía) · ⚫ descartado (se conserva la ficha con el motivo).
 | — | Cameos del cielo (Poe, Van Gogh, el Salón de los Decapitados…) | Color | 🟢 | [secundarios](secundarios.md) |
 | — | Acompañante de Kelin | Color | 🟡 en revisión | [secundarios](secundarios.md) |
 | `npc_wason` | Wason | 2º REMEMORANTE cumbiero | 🔵 | [banco](banco.md) |
-| — | "La planta de faso" | Amiga de Tocho o del bajista | 🔵 | [banco](banco.md) |
+| — | "La planta de faso" | Mejor amiga de Tocho | 🔵 (relación 🟢) | [banco](banco.md) |
 | `npc_melo` | MELO | Interfaz del modelo — contingente | 🔵 | [banco](banco.md) |
 | `npc_albacea` | El albacea | Del BAR 27 — descartado en R5 | ⚫ | [banco](banco.md) |
 

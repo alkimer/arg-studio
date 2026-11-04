@@ -1,0 +1,20 @@
+{
+  "canciones": [
+    {
+      "id": "C-001",
+      "fecha": "2026-11-04",
+      "audio": "output/canciones/c-001/intro-kelin-duma.mp3",
+      "titulo": "Intro",
+      "artista": "Kelin Duma",
+      "estilo": "reggaetón-pop (Suno)",
+      "bpm": "96",
+      "suena_en": "intro del trailer (versión 2), de fondo de las placas; candidata para la TV, la radio y el parlante de la morgue",
+      "escenario": "esc_morgue_penna",
+      "estado": "generada",
+      "letra": "[Intro: whispered producer tag, echo]\n¡Ke-lin Du-ma!\nEh, eh, eh… yeah, yeah, yeah\n\n[Chorus]\nBaby, baby, dale, dale\nBaby, baby, dale, dale\nKe-lin Du-ma, Ke-lin Du-ma\nBaby, baby, dale, dale\n\n[Verse]\nLike, like, like\nShare, share, share\nTú y yo, yo y tú\nBaby, baby, everywhere\nLike, like, like\nShare, share, share\nTú y yo, yo y tú\nBaby, baby, everywhere\n\n[Chorus]\nBaby, baby, dale, dale\nBaby, baby, dale, dale\nKe-lin Du-ma, Ke-lin Du-ma\nBaby, baby, dale, dale\n\n[Bridge: robotic voice]\nKelin Duma no compite\nKelin Duma es la lista\n\n[Chorus]\nBaby, baby, dale, dale\nBaby, baby, dale, dale\nKe-lin Du-ma, Ke-lin Du-ma\nBaby, baby, dale, dale\n\n[Outro: whispered]\n¡Ke-lin Du-ma!",
+      "prompt": "Title: Intro\n\nStyle of Music:\nreggaeton, dembow beat, 96 bpm, glossy commercial pop production, heavy autotune male vocal, robotic double vocal on line endings, whispered producer tag with echo, same four minor chords looping, one simple synth pluck, booming 808, claps, extremely catchy shallow hook, repetitive, no melody development, no solos, polished and soulless, Spanglish\n\nExclude Styles: rock, electric guitar, live drums, acoustic, jazz, orchestral, folk, emotional ballad, key change",
+      "notas": "La primera canción de Kelin. Estilo, letra y prompt en gdd/debates/2026-11-02_kelin_duma_estilo_musical.md: todas las de Kelin comparten los mismos cuatro acordes y el tag «¡Ke-lin Du-ma!». El audio es el que se usa en el trailer (40 s, intro_media/intro-kelin-duma.mp3); si existe la toma completa de Suno, subila acá."
+    }
+  ],
+  "ultimo_id": 1
+}

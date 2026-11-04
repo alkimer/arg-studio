@@ -551,5 +551,43 @@
     "comentarios": [],
     "prompt": "",
     "prompt_origen": ""
+  },
+  "output/personajes/npc_chofer_ambulancia/Alkimer_Character_design_sheet_for_a_2D_point_and__bd555428-7a83-4c0f-b2ac-d982db44cd3b_1.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-11-03",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": "",
+    "herramienta": "midjourney",
+    "job": "bd555428-7a83-4c0f-b2ac-d982db44cd3b",
+    "url": "https://www.midjourney.com/jobs/bd555428-7a83-4c0f-b2ac-d982db44cd3b?index=1"
+  },
+  "output/items/item_parlante1/parlante-aislado-con-sombra.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-11-04",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/items/item_parlante1/parlante-aislado-sin-sombra.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-11-04",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/items/item_parlante1/parlante-aislado-con-sombra_2.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-11-04",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
+  },
+  "output/items/item_parlante1/parlante-aislado-sin-sombra_2.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-11-04",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
   }
 }

@@ -33,7 +33,7 @@ El primer acto lo necesita para que la rutina tenga cara, aunque sea un NPC de u
 ### `npc_wason` — el 2º REMEMORANTE
 🔵 **Propuesta de `idea_v03.md` sección C.3, sin votar.** Un viejo reggaetonero o cumbiero de la zona que
 guarda su material escondido igual que Palito, en un búnker a doce cuadras. **Palito y él se
-odian desde 2003.** Veinte años de guerra de géneros y ahora son los dos últimos que se acuerdan
+odian.** Años de guerra de géneros y ahora son los dos últimos que se acuerdan
 de algo; en el tercer acto tienen que grabar juntos.
 
 - **Por qué es valioso** — resuelve el problema de que Tocho quede como el reaccionario del
@@ -43,14 +43,12 @@ de algo; en el tercer acto tienen que grabar juntos.
 - **Bloqueado por** — la votación pendiente de la ronda 4 (`gdd/ideas/idea_v04.md`).
 
 ### "La planta de faso"
-🔵 📗 Del material, marcada como WIP: *"WIP: planta de faso, mejor amiga de Tocho... o el
-bajista.. ver"*. Nunca se decidió si entra ni de quién es amiga. Está también en el buzón como
-idea #003.
+🟢 📗 Del material, marcada como WIP: *"WIP: planta de faso, mejor amiga de Tocho... o el
+bajista.. ver"*. **Decidido por el autor el 2026-11-04: es la mejor amiga de Tocho**, no del bajista
+(buzón, idea #003). Sigue en el banco hasta que se decida en qué escena aparece.
 
-- 🟡 Si entra, el sitio con menos fricción es **al lado del bajista**, que ya es fumanchero 📗:
-  ahorra justificar el personaje.
-- 🟡 Como confidente de Tocho tendría más función dramática —alguien de su vida actual que lo
-  conozca— pero entonces compite con el hueco de la oficina, que está vacío.
+- 🟡 Como confidente de Tocho tiene función dramática —alguien de su vida actual que lo
+  conozca— y compite con el hueco de la oficina, que está vacío.
 
 ### `npc_melo` — el asistente de voz
 

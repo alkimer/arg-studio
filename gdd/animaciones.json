@@ -258,5 +258,31 @@
     "columnas": "",
     "filas": "",
     "notas": "Vista previa del loop sobre gris, a mitad de tamaño."
+  },
+  "output/items/item_parlante1/animaciones/parlante1_frente_loop/parlante1_frente_loop_sheet.png": {
+    "animacion": "parlante1_frente_loop",
+    "frames": 156,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-11-04",
+    "origen": "src.mp4",
+    "columnas": 13,
+    "filas": 12,
+    "estado": "de frente",
+    "direccion": "frente",
+    "notas": "Parlante DE FRENTE (vista frontal, no sirve para la pared de la morgue; guardado para usarlo en otro lado) latiendo, loop infinito de ida y vuelta: cuadros 16–94 del video hacia adelante y de vuelta (156 sprites a 24 fps, 6.5 s). Fondo verde quitado, mismo recorte en todos, a mitad de tamaño (304x432, múltiplos de 4)."
+  },
+  "output/items/item_parlante1/animaciones/parlante1_frente_loop/parlante1_frente_loop_preview.gif": {
+    "animacion": "parlante1_frente_loop",
+    "frames": 156,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-11-04",
+    "origen": "src.mp4",
+    "columnas": "",
+    "filas": "",
+    "notas": "Vista previa del loop sobre gris, a mitad de tamaño.",
+    "estado": "de frente",
+    "direccion": "frente"
   }
 }

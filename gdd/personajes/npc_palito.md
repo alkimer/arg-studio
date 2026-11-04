@@ -11,14 +11,14 @@
 
 - **Logline** 🟡 — El último hombre del planeta que se acuerda del rock vive escondido en el campo cuidando una colección que no puede escuchar en voz alta.
 - **Rol narrativo** 📗 — Soporte clave. Sin él no hay instrumentos, no hay material de La Babosa y no hay forma de identificar a los ex integrantes. Es el cuello de botella del primer acto.
-- **Arquetipo y subversión** 🟡 — El ermitaño que guarda el saber antiguo. La subversión: **no es un sabio, es un acumulador con miedo**. No guardó todo por una misión histórica; lo guardó porque no pudo tirarlo, y lleva veinte años pagando el precio de eso.
+- **Arquetipo y subversión** 🟡 — El ermitaño que guarda el saber antiguo. La subversión: **no es un sabio, es un acumulador con miedo**. No guardó todo por una misión histórica; lo guardó porque no pudo tirarlo, y lleva pagando el precio de eso desde el Evento.
 
 ## 2. Psicología y motivación
 
 - **Motivación principal** 🟡 — Que no le encuentren la colección. Su objetivo es **no ser protagonista**, y el juego lo obliga a serlo.
 - **Conflicto interno / defecto** 🟡 — **Paranoia**, justificada, que es lo peor: tiene razón. La policía del arte existe 📗 y sí encarcela. Su defecto no es el miedo sino la desconfianza aplicada a todos por igual.
 - **Filosofía / visión del mundo** 🟡 — "Todo se termina perdiendo, así que hay que esconderlo bien." Conservacionista, no militante.
-- **Miedos y deseos** 🟡 — Teme el allanamiento. Y desea, con una intensidad que le da vergüenza, **que alguien más escuche algo con él**. Lleva veinte años oyendo música solo y con auriculares.
+- **Miedos y deseos** 🟡 — Teme el allanamiento. Y desea, con una intensidad que le da vergüenza, **que alguien más escuche algo con él**. Lleva oyendo música solo y con auriculares desde el Evento.
 
 ## 3. Diseño de voz y diálogo
 
@@ -58,7 +58,7 @@
 |--------|--------|------------------------|-----------------------|
 | **Desconfiado** 📗 | Primer contacto | Puerta entornada, media cara | Monosílabos, examen |
 | **Aliado** 📗 | Tras la púa | Puerta abierta, pared secreta a la vista | No para de hablar |
-| 🟡 **En la sala** | Estudio de grabación | Fuera de la tapera por primera vez en 20 años, incómodo | Nervioso, fuera de su terreno |
+| 🟡 **En la sala** | Estudio de grabación | Fuera de la tapera por primera vez desde el Evento, incómodo | Nervioso, fuera de su terreno |
 
 - **Sprites necesarios** — Walk cycle si sale de la tapera (ver estado 3, sin decidir). Si no sale, basta NPC fijo: ahorro real.
 - **Hoja de expresiones** — Sí: desconfianza, euforia de coleccionista, pánico, ternura.

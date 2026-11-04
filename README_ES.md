@@ -262,6 +262,16 @@ En `gdd/ESTADO.md` hay una sección **Comentarios del autor**, escritos desde el
 guardados en `gdd/comentarios.json`. Para los agentes son **instrucciones, no sugerencias**. Todos
 leen `ESTADO.md` antes de tocar una entidad.
 
+### Bandas en el juego
+
+La pestaña **Bandas** registra las bandas reales que suenan en los parlantes del juego en lugar de
+Kelin Duma (diseño en `gdd/bandas_en_el_juego.md`). Cada banda tiene país, ciudad, género, tema,
+uso (misión secundaria o hacer recordar a un NPC), su **mp3** y un **QR** a su web o playlist. Se
+guarda en `gdd/bandas.json` y los archivos en `output/bandas/<id>/`.
+
+🔒 **Una banda no pasa a *aprobada* sin licencia firmada, música hecha por humanos y el mp3**, y una
+*rechazada* lleva el motivo. Lo controla el servidor, no el formulario.
+
 ---
 
 ## Red de seguridad

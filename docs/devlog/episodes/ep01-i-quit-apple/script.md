@@ -93,7 +93,7 @@ la casa: un disco viejo, una púa, la viola, un cuaderno con bocetos.
 en un mundo donde un día, el Evento, todos se olvidaron de la música. De la música real, la que hace
 gente de carne y hueso. Lo que quedó es música generada, adictiva, perfecta… de plástico.
 El protagonista es Tocho. Un oficinista triste, que no sabe por qué está triste. Lo que no
-sabe es que hace veinte años era el líder de una banda… y que nunca se animó a tocar en vivo.
+sabe es que antes del Evento era el líder de una banda… y que nunca se animó a tocar en vivo.
 *(pausa, sonrisa)* Un oficinista que se olvidó de que tenía que ser rockero. No sé de dónde saqué la idea.
 *(cambio de tono, cómplice)* Y no les voy a contar más. Solo dos cosas. Una: en los primeros minutos del
 juego, Tocho tiene un día muy, muy malo. Dos: que el mundo se haya olvidado de la música no es casualidad.
@@ -103,7 +103,7 @@ Alguien tiene la culpa. Quién… lo van a descubrir jugando.
 set in a world where one day, the Event, everyone forgot about music. Real music, the kind made by
 actual people. What's left is generated music: addictive, perfect… plastic.
 The main character is Tocho. A sad office worker, and he doesn't know why he's sad. What he doesn't
-know is that twenty years ago he led a band… and he never dared to play live.
+know is that before the Event he led a band… and he never dared to play live.
 *(pause, smile)* An office guy who forgot he was supposed to be a rocker. No idea where I got that from.
 *(lower, conspiratorial)* And that's all I'm telling you. Just two things. One: in the first few minutes
 of the game, Tocho has a very, very bad day. Two: the world didn't forget music by accident.

@@ -117,6 +117,7 @@ Aventura gráfica Point & Click de comedia.
 - La amnesia es **adicción más saturación total**: nadie escucha otra cosa porque no hay otra cosa. Nada sobrenatural.
 - **La música real** —de cualquier género— desapareció. La **policía del arte** confisca, destruye y encarcela. Está **sobornada por Axel**. Y **se borró todo de internet**.
 - **El Evento:** el día en que se encendieron las antenas. Todo el mundo usa el nombre y **nadie recuerda qué pasó**.
+- 🔴 **Regla de temporalidad sobre el Evento (decisión del autor, 2026-11-04):** **NO PONER UN NÚMERO DE AÑOS.** No cuantificar el tiempo transcurrido desde el Evento ni los años de amnesia o de separación de la banda. La narrativa se divide en *"antes del Evento"* y *"después del Evento"*, sin fijar cifras temporales.
 - Los que olvidaron son **AMNÉSICOS**; quien conserva la memoria, un **REMEMORANTE** 🟢 (R3). **Los rememorantes son un puñado**, no solo Palito: sobrevivieron al Evento con la memoria intacta y viven escondidos de la Policía del Arte *(decisión del autor, 2026-10-07)*.
 
 **Reglas del más allá** 🟢 *(R2–R3, sin cambios)*
@@ -299,6 +300,7 @@ robada, y eso contradice la exclusividad que acabás de fijar.
 - **El enemigo es la música generada por IA, no el reggaetón.** *(R5)*
 - **Modelo único encontrado en la deep web; modelo = Amnesia Soundwave.** *(R5)*
 - **El Evento · la policía del arte · AMNÉSICOS · la música real.** *(R5)*
+- **Temporalidad del Evento: NO PONER UN NÚMERO DE AÑOS transcurridos.** *(Decisión del autor, 2026-11-04)*
 - **Tocho:** herida, memoria de golpe, voz por interruptor, origen, look rollinga, envidia del bajista. *(R5)*
 - **Axel/Kelin:** estética pop opulenta · **tiene el cuerpo de Axel, disfrazado** · se revela **en el clímax**, para Tocho y el jugador a la vez · **se borró a sí mismo y montó una lápida falsa** en el cementerio de Felipe Solá · **no sabe que Tocho volvió hasta el clímax** · su motivo es **arribismo y resentimiento de carácter** · **quién hizo el modelo: no se sabe**, misterio deliberado. *(R6)*
 - **Axel sigue siendo segunda guitarra**; el chiste del que falta pasa a un power trio (*"Nirvana eran tres"*). La canción se graba con cuatro. *(R6)*

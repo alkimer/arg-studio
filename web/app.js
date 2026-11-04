@@ -46,7 +46,7 @@ const EN = {
   "cargando…": "loading…",
   "Panel": "Dashboard", "Mapas": "Maps", "Escenarios": "Scenes", "Personajes": "Characters",
   "Items": "Items", "Puzzles": "Puzzles", "Cinemáticas": "Cutscenes", "Pendientes": "To do",
-  "Lecciones": "Lessons",
+  "Lecciones": "Lessons", "Bandas": "Bands", "Canciones": "Songs",
   "Tema claro/oscuro": "Light/dark theme",
   "{n} entidades": "{n} entities", "{n} aviso(s)": "{n} warning(s)", "todo cierra": "all consistent",
   "{n} error(es)": "{n} error(s)",
@@ -201,6 +201,36 @@ const EN = {
   "falta el título o qué hacer la próxima vez": "the title or what to do next time is missing",
   "La próxima vez": "Next time", "Todas ({n})": "All ({n})", "buscar…": "search…",
   "sin área": "no area", "¿Borrar la lección {x}?": "Delete lesson {x}?",
+  // bandas en el juego
+  "Bandas en el juego": "Bands in the game",
+  "Bandas reales que suenan en los parlantes en lugar de Kelin Duma: como misión secundaria, o para hacer recordar a un NPC y destrabar un diálogo. Cada una sube su mp3 y un QR a su web o playlist, que aparece en las paredes o en el reproductor. Se guarda en gdd/bandas.json y los archivos en output/bandas/.":
+    "Real bands that play on the in-game speakers instead of Kelin Duma: as a side mission, or to make an NPC remember and unlock a dialogue. Each one uploads its mp3 and a QR to its website or playlist, shown on walls or on the player. Saved in gdd/bandas.json, files in output/bandas/.",
+  "No pasa a «aprobada» sin licencia firmada, música hecha por humanos y el mp3.":
+    "It can't be «approved» without a signed license, human-made music and the mp3.",
+  "Nueva banda": "New band", "agregar banda": "add band", "✓ banda {x} guardada": "✓ band {x} saved",
+  "Todavía no hay bandas. La primera que mande su tema, cargala acá.": "No bands yet. Add the first one that sends its song here.",
+  "buscar banda, país, ciudad, género…": "search band, country, city, genre…",
+  "Banda": "Band", "Tema": "Song", "Género": "Genre", "País": "Country", "Ciudad": "City",
+  "Web o playlist (el QR lleva acá)": "Website or playlist (the QR points here)",
+  "Uso en el juego": "Use in the game", "Escenario": "Scene", "NPC que recuerda": "NPC who remembers",
+  "Estado": "Status", "Licencia firmada": "Signed license", "Música hecha por humanos": "Human-made music",
+  "Notas": "Notes", "Contacto, condiciones, y si se rechaza: el motivo": "Contact, terms, and if rejected: the reason",
+  "nombre del tema": "song title", "falta el nombre de la banda": "the band name is missing",
+  "recibida": "received", "aprobada": "approved", "en el juego": "in the game", "rechazada": "rejected",
+  "sin definir": "undefined", "misión secundaria": "side mission", "hacer recordar": "make remember", "las dos": "both",
+  "licencia firmada": "signed license", "música hecha por humanos": "human-made music",
+  "sin datos del tema": "no song details", "Falta el mp3.": "The mp3 is missing.",
+  "subir mp3": "upload mp3", "reemplazar mp3": "replace mp3", "subir QR": "upload QR", "reemplazar QR": "replace QR",
+  "sin QR": "no QR", "subiendo…": "uploading…",
+  "¿Borrar la banda {x}? Su mp3 y su QR van a la papelera.": "Delete band {x}? Its mp3 and QR go to the trash.",
+  "Plan de implementación": "Implementation plan", "{h} de {n} hechas": "{h} of {n} done",
+  "rebanada vertical": "vertical slice", "después": "later", "Nueva tarea": "New task", "agregar tarea": "add task",
+  "Tarea": "Task", "Fase": "Phase", "Detalle": "Details", "falta el título": "the title is missing",
+  "Qué hay que hacer, en una línea": "What needs doing, in one line", "Detalle: qué incluye, de qué depende": "Details: what it includes, what it depends on",
+  "marcar como hecha": "mark as done", "comentar": "comment", "💬 {n}": "💬 {n}", "hecha el {f}": "done on {f}",
+  "¿Borrar la tarea {x}?": "Delete task {x}?", "descartar": "discard", "volver a propuesto": "back to proposed",
+  "¿Por qué se descarta? Queda en su nota.": "Why is it discarded? It goes into its note.",
+  "Descartar {x}": "Discard {x}", "falta el motivo": "the reason is missing", "borrar comentario": "delete comment", "Comentario…": "Comment…",
   "Todavía no hay lecciones. La primera vez que algo salga mal, anotalo acá.":
     "No lessons yet. The first time something goes wrong, write it down here.",
 };
@@ -593,17 +623,55 @@ function formNuevaEntidad(tipo, alCrear) {
   return card;
 }
 
+// Lo descartado y lo archivado no se listan por defecto: la vista limpia es lo vivo.
+// Siguen a un clic, en su filtro, y desde ahí se pueden traer de vuelta.
+const OCULTOS = ["descartado", "archivado"];
+
+// La cruz de cada tarjeta. Descartar pide el motivo ahí mismo: sin motivo la idea
+// vuelve a proponerse, así que el servidor lo exige igual.
+function cruzDescartar(e, wrap) {
+  const oculto = OCULTOS.includes(e.estado);
+  return el("button", {
+    class: "quitar", title: oculto ? t("volver a propuesto") : t("descartar"),
+    "aria-label": oculto ? t("volver a propuesto") : t("descartar"),
+    onclick: async (ev) => {
+      ev.stopPropagation();
+      if (oculto) {
+        const r = await api("PUT", "/api/estado", { id: e.id, estado: "propuesto" });
+        if (!r.error) cargar();
+        return;
+      }
+      if (wrap.querySelector(".descartar-form")) return;
+      const motivo = el("textarea", { class: "chico", placeholder: t("¿Por qué se descarta? Queda en su nota.") });
+      const aviso = el("span", { class: "saved" });
+      const form = el("div", { class: "descartar-form", onclick: (x) => x.stopPropagation() },
+        el("strong", {}, t("Descartar {x}", { x: e.nombre || e.id })), motivo,
+        el("div", { class: "row" },
+          el("button", { class: "danger", onclick: async () => {
+            if (!motivo.value.trim()) { aviso.style.color = "var(--critical)"; aviso.textContent = t("falta el motivo"); return; }
+            const r = await api("PUT", "/api/estado", { id: e.id, estado: "descartado", motivo: motivo.value });
+            if (r.error) { aviso.style.color = "var(--critical)"; aviso.textContent = r.error; return; }
+            cargar();
+          } }, t("descartar")),
+          el("button", { onclick: () => form.remove() }, t("cancelar")), aviso));
+      wrap.append(form);
+      motivo.focus();
+    },
+  }, oculto ? "↺" : "✕");
+}
+
 function grilla(tipo) {
   const m = $("#main");
   m.textContent = "";
   let ents = Object.values(D.entidades).filter((e) => e.tipo === tipo);
+  const vivos = ents.filter((e) => !OCULTOS.includes(e.estado));
 
   const f = el("div", { class: "filtros" });
   const mk = (lbl, val) => el("button", {
     "aria-current": String(filtroEstado === val),
     onclick: () => irA(`#/tipo/${tipo}` + (val ? `/${val}` : "")),
   }, lbl);
-  f.append(mk(t("Todos ({n})", { n: ents.length }), null));
+  f.append(mk(t("Todos ({n})", { n: vivos.length }), null));
   for (const s of ["aprobado", "propuesto", "banco", "archivado", "descartado"]) {
     const n = ents.filter((e) => e.estado === s).length;
     if (n) f.append(mk(`${ESTADOS[s].icono} ${t(ESTADOS[s].txt)} (${n})`, s));
@@ -617,7 +685,7 @@ function grilla(tipo) {
     } }, t("+ nuevo {x}", { x: SINGULAR[tipo] }))));
   m.append(f, zonaAlta);
 
-  if (filtroEstado) ents = ents.filter((e) => e.estado === filtroEstado);
+  ents = filtroEstado ? ents.filter((e) => e.estado === filtroEstado) : vivos;
   ents.sort((a, b) => a.id.localeCompare(b.id));
 
   const g = el("div", { class: "grid" });
@@ -629,12 +697,15 @@ function grilla(tipo) {
     if (e.n_comentarios) meta.append(el("span", {}, `💬 ${e.n_comentarios}`));
     if (e.n_pendientes) meta.append(el("span", { style: "color:var(--serious)" }, t("◐ {n} pendiente(s)", { n: e.n_pendientes })));
     if (e.ronda) meta.append(el("span", {}, e.ronda));
-    g.append(el("button", { class: "item", onclick: () => irA(`#/e/${e.id}`) },
-      el("div", { class: "thumb" }, img(e.imagen, e.nombre)),
-      el("div", { class: "body" },
-        el("div", { class: "t" }, e.nombre || e.id),
-        el("div", { class: "id" }, e.id),
-        meta)));
+    const wrap = el("div", { class: "item-wrap" },
+      el("button", { class: "item", onclick: () => irA(`#/e/${e.id}`) },
+        el("div", { class: "thumb" }, img(e.imagen, e.nombre)),
+        el("div", { class: "body" },
+          el("div", { class: "t" }, e.nombre || e.id),
+          el("div", { class: "id" }, e.id),
+          meta)));
+    wrap.append(cruzDescartar(e, wrap));
+    g.append(wrap);
   }
   m.append(ents.length ? g : el("div", { class: "card" }, t("Nada con ese filtro.")));
 }
@@ -985,9 +1056,9 @@ function itemPrompt(p) {
     p.herramienta ? el("span", { class: `pill ${CLASE_HERR(p.herramienta)}` },
       p.herramienta + (p.modelo ? ` · ${p.modelo}` : "")) : null));
 
-  const t = el("div", { class: "hp-texto", title: t("clic para ver el prompt completo") }, texto);
-  t.addEventListener("click", () => t.classList.toggle("abierto"));
-  box.append(t);
+  const caja = el("div", { class: "hp-texto", title: t("clic para ver el prompt completo") }, texto);
+  caja.addEventListener("click", () => caja.classList.toggle("abierto"));
+  box.append(caja);
   const params = [...flags];
   if (p.parametros && !flags.length) params.push(p.parametros);
   if (params.length) box.append(el("div", { class: "hp-params" }, params.map((f) => el("code", {}, f))));
@@ -1628,6 +1699,402 @@ async function abrirInterno(id) {
   m.append(el("div", { class: "det" }, izq, der));
 }
 
+// ───────────────────────────────────────────── bandas en el juego
+// Bandas reales que mandan su música para sonar en los parlantes del juego en lugar
+// de Kelin Duma, con un QR a su web o playlist. Diseño: gdd/bandas_en_el_juego.md.
+// El servidor no deja aprobar una banda sin licencia firmada, música hecha por
+// humanos y el mp3: el formulario lo avisa, pero la regla vive allá.
+const ESTADOS_BANDA = ["recibida", "aprobada", "en el juego", "rechazada"];
+const USOS_BANDA = ["", "mision secundaria", "hacer recordar", "las dos"];
+const ETQ_USO = { "": "sin definir", "mision secundaria": "misión secundaria",
+                  "hacer recordar": "hacer recordar", "las dos": "las dos" };
+let filtroBanda = null, busquedaBanda = "";
+
+function formBanda(b, alGuardar, alCancelar) {
+  const txt = (ph) => el("input", { type: "text", placeholder: ph || "" });
+  const sel = (opts, etq) => el("select", {}, opts.map((o) => el("option", { value: o }, etq ? t(etq(o)) : (o ? o : "—"))));
+  const i = {
+    nombre: txt("La Babosa"), pais: txt("Argentina"), ciudad: txt("Bahía Blanca"),
+    genero: txt("rock barrial"), tema: txt(t("nombre del tema")), link: txt("https://…"),
+    uso: sel(USOS_BANDA, (o) => ETQ_USO[o]),
+    escenario: sel(["", ...idsDe("escenarios")]), npc: sel(["", ...idsDe("personajes")]),
+    estado: sel(ESTADOS_BANDA, (o) => o),
+  };
+  const licencia = el("input", { type: "checkbox" });
+  const humana = el("input", { type: "checkbox" });
+  const notas = el("textarea", { class: "chico", placeholder: t("Contacto, condiciones, y si se rechaza: el motivo") });
+  if (b) {
+    for (const k of Object.keys(i)) i[k].value = b[k] || "";
+    if (!i.estado.value) i.estado.value = "recibida";
+    licencia.checked = !!b.licencia; humana.checked = !!b.humana; notas.value = b.notas || "";
+  }
+  const aviso = el("span", { class: "saved" });
+  const guardar = async () => {
+    const datos = { ...Object.fromEntries(Object.entries(i).map(([k, n]) => [k, n.value])),
+                    licencia: licencia.checked, humana: humana.checked, notas: notas.value };
+    if (!datos.nombre.trim()) {
+      aviso.style.color = "var(--critical)"; aviso.textContent = t("falta el nombre de la banda"); return;
+    }
+    const r = b ? await api("PUT", "/api/banda", { id: b.id, datos })
+                : await api("POST", "/api/banda", { datos });
+    if (r.error) { aviso.style.color = "var(--critical)"; aviso.textContent = r.error; return; }
+    alGuardar(b ? b.id : r.bandas[r.bandas.length - 1].id);
+  };
+  return el("div", { class: "banda-form" },
+    el("div", { class: "campos" },
+      campo(t("Banda"), i.nombre), campo(t("Tema"), i.tema), campo(t("Género"), i.genero),
+      campo(t("País"), i.pais), campo(t("Ciudad"), i.ciudad),
+      el("div", { class: "ancho2" }, campo(t("Web o playlist (el QR lleva acá)"), i.link)),
+      campo(t("Uso en el juego"), i.uso), campo(t("Escenario"), i.escenario),
+      campo(t("NPC que recuerda"), i.npc), campo(t("Estado"), i.estado),
+      campo(t("Licencia firmada"), licencia), campo(t("Música hecha por humanos"), humana)),
+    campo(t("Notas"), notas),
+    el("div", { class: "row" },
+      el("button", { class: "primary", onclick: guardar }, b ? t("guardar") : t("agregar banda")),
+      alCancelar ? el("button", { onclick: alCancelar }, t("cancelar")) : null, aviso));
+}
+
+async function vistaBandas(recienGuardada) {
+  const m = $("#main");
+  m.textContent = "";
+  const r = await api("GET", "/api/bandas");
+  if (r.error) return;
+  m.append(el("div", { class: "card" },
+    el("h2", {}, t("Bandas en el juego")),
+    el("div", { class: "sub", style: "margin-bottom:10px" },
+      t("Bandas reales que suenan en los parlantes en lugar de Kelin Duma: como misión secundaria, o para hacer recordar a un NPC y destrabar un diálogo. Cada una sube su mp3 y un QR a su web o playlist, que aparece en las paredes o en el reproductor. Se guarda en gdd/bandas.json y los archivos en output/bandas/.")),
+    el("div", { class: "sub", style: "margin-bottom:10px" },
+      t("No pasa a «aprobada» sin licencia firmada, música hecha por humanos y el mp3.")),
+    el("details", recienGuardada === undefined && !r.bandas.length ? { open: "" } : {},
+      el("summary", { style: "cursor:pointer;font-weight:600;margin-bottom:8px" }, `+ ${t("Nueva banda")}`),
+      formBanda(null, (id) => vistaBandas(id))),
+    recienGuardada ? el("div", { class: "saved", style: "margin-top:8px" }, t("✓ banda {x} guardada", { x: recienGuardada })) : null));
+  m.append(planTareas(r.tareas || []));
+
+  const todas = [...r.bandas].reverse();     // la más nueva arriba
+  if (!todas.length) {
+    m.append(el("div", { class: "card sub" }, t("Todavía no hay bandas. La primera que mande su tema, cargala acá.")));
+    return;
+  }
+  const lista = el("div");
+  const chips = el("div", { class: "chips" });
+  const buscar = el("input", { type: "search", placeholder: t("buscar banda, país, ciudad, género…"), value: busquedaBanda });
+  const pintar = () => {
+    const q = busquedaBanda.trim().toLowerCase();
+    const vis = todas.filter((b) => (!filtroBanda || b.estado === filtroBanda) &&
+      (!q || [b.id, b.nombre, b.tema, b.genero, b.pais, b.ciudad, b.notas].join(" ").toLowerCase().includes(q)));
+    chips.textContent = "";
+    chips.append(el("button", { class: "chip", "aria-pressed": String(!filtroBanda),
+      onclick: () => { filtroBanda = null; pintar(); } }, t("Todas ({n})", { n: todas.length })));
+    for (const e of ESTADOS_BANDA) {
+      const n = todas.filter((b) => b.estado === e).length;
+      if (n) chips.append(el("button", { class: "chip", "aria-pressed": String(filtroBanda === e),
+        onclick: () => { filtroBanda = filtroBanda === e ? null : e; pintar(); } }, `${t(e)} · ${n}`));
+    }
+    lista.textContent = "";
+    for (const b of vis) lista.append(tarjetaBanda(b));
+    if (!vis.length) lista.append(el("div", { class: "card sub" }, t("Nada con ese filtro.")));
+  };
+  buscar.addEventListener("input", () => { busquedaBanda = buscar.value; pintar(); });
+  m.append(el("div", { class: "card" }, el("div", { class: "row" },
+    el("div", { style: "flex:1;min-width:220px" }, chips),
+    el("label", { class: "campo", style: "min-width:200px" }, buscar))), lista);
+  pintar();
+}
+
+// ── plan de implementación: tareas que se tildan, se editan y se comentan.
+// Se guardan en gdd/bandas_tareas.json; el orden es el de la lista (rebanada vertical primero).
+const FASES_TAREA = ["rebanada vertical", "después"];
+const AREAS_TAREA = ["juego", "arte", "sonido", "qr", "visor a unity", "fuera del juego"];
+let tareaAbierta = null;
+
+function formTarea(tr, alGuardar, alCancelar) {
+  const lista = el("datalist", { id: `areas-tarea-${tr ? tr.id : "nueva"}` }, AREAS_TAREA.map((a) => el("option", { value: a })));
+  const titulo = el("input", { type: "text", placeholder: t("Qué hay que hacer, en una línea") });
+  const area = el("input", { type: "text", list: lista.id });
+  const fase = el("select", {}, FASES_TAREA.map((f) => el("option", { value: f }, t(f))));
+  const detalle = el("textarea", { class: "chico", placeholder: t("Detalle: qué incluye, de qué depende") });
+  if (tr) { titulo.value = tr.titulo || ""; area.value = tr.area || ""; fase.value = tr.fase || FASES_TAREA[0]; detalle.value = tr.detalle || ""; }
+  const aviso = el("span", { class: "saved" });
+  const guardar = async () => {
+    const datos = { titulo: titulo.value, area: area.value, fase: fase.value, detalle: detalle.value };
+    if (!datos.titulo.trim()) { aviso.style.color = "var(--critical)"; aviso.textContent = t("falta el título"); return; }
+    const r = tr ? await api("PUT", "/api/banda_tarea", { id: tr.id, datos })
+                 : await api("POST", "/api/banda_tarea", { datos });
+    if (r.error) { aviso.style.color = "var(--critical)"; aviso.textContent = r.error; return; }
+    alGuardar(r.tareas);
+  };
+  return el("div", { class: "lec-form" }, lista,
+    el("div", { class: "ancho" }, campo(t("Tarea"), titulo)),
+    campo(t("Área"), area), campo(t("Fase"), fase),
+    el("div", { class: "ancho" }, campo(t("Detalle"), detalle)),
+    el("div", { class: "row ancho" },
+      el("button", { class: "primary", onclick: guardar }, tr ? t("guardar") : t("agregar tarea")),
+      alCancelar ? el("button", { onclick: alCancelar }, t("cancelar")) : null, aviso));
+}
+
+function planTareas(tareasIni) {
+  let tareas = tareasIni;
+  const c = el("div", { class: "card" });
+  const pintar = () => {
+    c.textContent = "";
+    const hechas = tareas.filter((x) => x.hecha).length;
+    c.append(el("h2", {}, t("Plan de implementación")),
+      el("div", { class: "row", style: "margin-bottom:8px" },
+        el("span", { class: "sub" }, t("{h} de {n} hechas", { h: hechas, n: tareas.length })),
+        el("progress", { class: "plan-barra", max: String(tareas.length || 1), value: String(hechas) })));
+    for (const f of FASES_TAREA) {
+      const deFase = tareas.filter((x) => (x.fase || FASES_TAREA[0]) === f);
+      if (!deFase.length) continue;
+      c.append(el("div", { class: "plan-fase" }, t(f), el("span", {}, ` · ${deFase.filter((x) => x.hecha).length}/${deFase.length}`)));
+      for (const tr of deFase) c.append(filaTarea(tr));
+    }
+    c.append(el("details", {},
+      el("summary", { style: "cursor:pointer;font-weight:600;margin-top:10px" }, `+ ${t("Nueva tarea")}`),
+      formTarea(null, (lst) => { tareas = lst; pintar(); })));
+  };
+  const filaTarea = (tr) => {
+    const fila = el("div", { class: `tarea${tr.hecha ? " hecha" : ""}` });
+    const actualizar = (lst) => { tareas = lst; pintar(); };
+    const check = el("input", { type: "checkbox", title: t("marcar como hecha") });
+    check.checked = !!tr.hecha;
+    check.addEventListener("change", async () => {
+      const r = await api("PUT", "/api/banda_tarea", { id: tr.id, datos: { hecha: check.checked } });
+      if (r.error) { check.checked = !check.checked; return; }
+      actualizar(r.tareas);
+    });
+    const abierta = tareaAbierta === tr.id;
+    const ncom = (tr.comentarios || []).length;
+    fila.append(el("div", { class: "tarea-cab" },
+      check,
+      el("span", { class: "lec-id" }, tr.id),
+      el("span", { class: "tarea-titulo", onclick: () => { tareaAbierta = abierta ? null : tr.id; pintar(); } }, tr.titulo),
+      tr.area ? el("span", { class: "chip" }, tr.area) : null,
+      el("span", { class: "sp" },
+        el("button", { onclick: () => { tareaAbierta = abierta ? null : tr.id; pintar(); } },
+          ncom ? t("💬 {n}", { n: ncom }) : t("comentar")),
+        el("button", { onclick: () => {
+          fila.textContent = "";
+          fila.append(formTarea(tr, actualizar, pintar));
+        } }, t("editar")),
+        el("button", { class: "danger", onclick: async () => {
+          if (!confirm(t("¿Borrar la tarea {x}?", { x: `${tr.id} ${tr.titulo}` }))) return;
+          const r = await api("DELETE", `/api/banda_tarea?id=${encodeURIComponent(tr.id)}`);
+          if (!r.error) actualizar(r.tareas);
+        } }, t("borrar")))));
+    if (tr.hecha && tr.hecha_el) fila.append(el("div", { class: "tarea-meta" }, t("hecha el {f}", { f: tr.hecha_el })));
+    if (abierta) {
+      if (tr.detalle) fila.append(el("p", { class: "tarea-detalle" }, tr.detalle));
+      const lista = el("div", { class: "tarea-coms" });
+      (tr.comentarios || []).forEach((cm, i) => lista.append(el("div", { class: "tarea-com" },
+        el("span", { class: "tarea-meta" }, cm.fecha), " ", cm.texto,
+        el("button", { class: "danger mini", title: t("borrar comentario"), onclick: async () => {
+          const r = await api("DELETE", `/api/banda_tarea_comentario?id=${encodeURIComponent(tr.id)}&i=${i}`);
+          if (!r.error) actualizar(r.tareas);
+        } }, "✕"))));
+      const caja = el("textarea", { class: "chico", placeholder: t("Comentario…") });
+      fila.append(lista, el("div", { class: "row", style: "margin-top:6px" },
+        el("label", { class: "campo", style: "flex:1" }, caja),
+        el("button", { class: "primary", onclick: async () => {
+          if (!caja.value.trim()) return;
+          const r = await api("POST", "/api/banda_tarea_comentario", { id: tr.id, texto: caja.value });
+          if (!r.error) actualizar(r.tareas);
+        } }, t("comentar"))));
+    } else if (tr.detalle) {
+      fila.append(el("p", { class: "tarea-detalle corto" }, tr.detalle));
+    }
+    return fila;
+  };
+  pintar();
+  return c;
+}
+
+function botonSubirBanda(b, campoArch, etiqueta, accept) {
+  const input = el("input", { type: "file", accept, hidden: "" });
+  const estado = el("span", { class: "saved" });
+  input.addEventListener("change", async () => {
+    const f = input.files[0];
+    if (!f) return;
+    estado.textContent = t("subiendo…");
+    const r = await api("POST", "/api/banda_archivo",
+      { id: b.id, campo: campoArch, nombre: f.name, data: await leerArchivo(f) });
+    if (r.error) { estado.style.color = "var(--critical)"; estado.textContent = r.error; return; }
+    vistaBandas(b.id);
+  });
+  return el("span", {}, input, el("button", { onclick: () => input.click() }, etiqueta), estado);
+}
+
+function tarjetaBanda(b) {
+  const c = el("div", { class: `card banda est-${(b.estado || "").replace(/\s+/g, "-")}` });
+  const pintar = () => {
+    c.textContent = "";
+    const lugar = [b.ciudad, b.pais].filter(Boolean).join(", ");
+    c.append(el("div", { class: "lec-cab" },
+      el("span", { class: "lec-id" }, b.id),
+      el("span", { class: "lec-titulo" }, b.nombre),
+      el("span", { class: "chip" }, t(b.estado)),
+      b.uso ? el("span", { class: "chip" }, t(ETQ_USO[b.uso] || b.uso)) : null,
+      el("span", { class: "sp" },
+        el("button", { onclick: () => { c.textContent = ""; c.append(formBanda(b, () => vistaBandas(b.id), pintar)); } }, t("editar")),
+        el("button", { class: "danger", onclick: async () => {
+          if (!confirm(t("¿Borrar la banda {x}? Su mp3 y su QR van a la papelera.", { x: `${b.id} ${b.nombre}` }))) return;
+          const r = await api("DELETE", `/api/banda?id=${encodeURIComponent(b.id)}`);
+          if (!r.error) vistaBandas();
+        } }, t("borrar")))));
+    c.append(el("div", { class: "banda-cuerpo" },
+      el("div", { class: "banda-datos" },
+        el("p", {}, [b.tema ? `«${b.tema}»` : null, b.genero, lugar].filter(Boolean).join(" · ") || t("sin datos del tema")),
+        b.link ? el("p", {}, el("a", { href: b.link, target: "_blank", rel: "noopener" }, b.link)) : null,
+        el("p", { class: "banda-checks" },
+          el("span", { class: b.licencia ? "ok" : "falta" }, `${b.licencia ? "✓" : "✗"} ${t("licencia firmada")}`),
+          el("span", { class: b.humana ? "ok" : "falta" }, `${b.humana ? "✓" : "✗"} ${t("música hecha por humanos")}`)),
+        (b.escenario || b.npc) ? el("p", {},
+          b.escenario ? el("a", { href: `#/e/${b.escenario}` }, b.escenario) : null,
+          b.escenario && b.npc ? " · " : null,
+          b.npc ? el("a", { href: `#/e/${b.npc}` }, b.npc) : null) : null,
+        b.mp3 ? el("audio", { controls: "", preload: "none", src: `/file?path=${encodeURIComponent(b.mp3)}` })
+              : el("p", { class: "sub" }, t("Falta el mp3.")),
+        b.notas ? el("p", { class: "banda-notas" }, b.notas) : null,
+        el("div", { class: "row", style: "margin-top:8px" },
+          botonSubirBanda(b, "mp3", b.mp3 ? t("reemplazar mp3") : t("subir mp3"), ".mp3,audio/mpeg"),
+          botonSubirBanda(b, "qr", b.qr ? t("reemplazar QR") : t("subir QR"), "image/*"))),
+      b.qr ? el("img", { class: "banda-qr", src: `/file?path=${encodeURIComponent(b.qr)}`, alt: `QR ${b.nombre}` })
+           : el("div", { class: "banda-qr vacio" }, t("sin QR"))));
+    c.append(el("div", { class: "meta" }, b.fecha, b.editado ? " " + t("· editado {f}", { f: b.editado }) : ""));
+  };
+  pintar();
+  return c;
+}
+
+
+// ───────────────────────────────────────────── canciones
+// Todas las canciones del juego: las de Kelin Duma (Suno), las de La Babosa y las de las
+// bandas reales, con su letra, el prompt con que se generó y el audio. gdd/canciones.json.
+const ESTADOS_CANCION = ["idea", "letra escrita", "generada", "en el juego", "descartada"];
+let filtroCancion = null;
+
+function formCancion(c, alGuardar, alCancelar) {
+  const txt = (ph) => el("input", { type: "text", placeholder: ph || "" });
+  const area = (ph) => el("textarea", { placeholder: ph || "" });
+  const i = {
+    titulo: txt("Intro"), artista: txt("Kelin Duma"), estilo: txt("reggaetón-pop"), bpm: txt("96"),
+    suena_en: txt(t("intro, TV, radio, parlante de la morgue…")),
+    escenario: el("select", {}, ["", ...idsDe("escenarios")].map((o) => el("option", { value: o }, o || "—"))),
+    estado: el("select", {}, ESTADOS_CANCION.map((o) => el("option", { value: o }, t(o)))),
+    letra: area(t("Letra completa")), prompt: area(t("Prompt de Suno (estilo y exclusiones)")),
+    notas: area(t("Notas; si se descarta, el motivo")),
+  };
+  if (c) for (const k of Object.keys(i)) i[k].value = c[k] || "";
+  if (!i.estado.value) i.estado.value = "idea";
+  const aviso = el("span", { class: "saved" });
+  const guardar = async () => {
+    const datos = Object.fromEntries(Object.entries(i).map(([k, n]) => [k, n.value]));
+    if (!datos.titulo.trim()) {
+      aviso.style.color = "var(--critical)"; aviso.textContent = t("falta el título"); return;
+    }
+    const r = c ? await api("PUT", "/api/cancion", { id: c.id, datos })
+                : await api("POST", "/api/cancion", { datos });
+    if (r.error) { aviso.style.color = "var(--critical)"; aviso.textContent = r.error; return; }
+    alGuardar(c ? c.id : r.canciones[r.canciones.length - 1].id);
+  };
+  return el("div", { class: "banda-form" },
+    el("div", { class: "campos" },
+      campo(t("Título"), i.titulo), campo(t("Artista"), i.artista), campo(t("Estilo"), i.estilo),
+      campo("BPM", i.bpm), el("div", { class: "ancho2" }, campo(t("Dónde suena"), i.suena_en)),
+      campo(t("Escenario"), i.escenario), campo(t("Estado"), i.estado)),
+    campo(t("Letra"), i.letra), campo(t("Prompt"), i.prompt), campo(t("Notas"), i.notas),
+    el("div", { class: "row" },
+      el("button", { class: "primary", onclick: guardar }, c ? t("guardar") : t("agregar canción")),
+      alCancelar ? el("button", { onclick: alCancelar }, t("cancelar")) : null, aviso));
+}
+
+async function vistaCanciones(recienGuardada) {
+  const m = $("#main");
+  m.textContent = "";
+  const r = await api("GET", "/api/canciones");
+  if (r.error) return;
+  m.append(el("div", { class: "card" },
+    el("h2", {}, t("Canciones")),
+    el("div", { class: "sub", style: "margin-bottom:10px" },
+      t("Todas las canciones del juego: las de Kelin Duma, las de La Babosa y las de las bandas reales, con su letra, el prompt con que se generaron y el audio. Se guarda en gdd/canciones.json y el audio en output/canciones/.")),
+    el("details", {},
+      el("summary", { style: "cursor:pointer;font-weight:600;margin-bottom:8px" }, `+ ${t("Nueva canción")}`),
+      formCancion(null, (id) => vistaCanciones(id))),
+    recienGuardada ? el("div", { class: "saved", style: "margin-top:8px" }, t("✓ canción {x} guardada", { x: recienGuardada })) : null));
+
+  const todas = r.canciones;
+  if (!todas.length) {
+    m.append(el("div", { class: "card sub" }, t("Todavía no hay canciones.")));
+    return;
+  }
+  const lista = el("div");
+  const chips = el("div", { class: "chips" });
+  const pintar = () => {
+    const vis = todas.filter((c) => !filtroCancion || c.estado === filtroCancion);
+    chips.textContent = "";
+    chips.append(el("button", { class: "chip", "aria-pressed": String(!filtroCancion),
+      onclick: () => { filtroCancion = null; pintar(); } }, t("Todas ({n})", { n: todas.length })));
+    for (const e of ESTADOS_CANCION) {
+      const n = todas.filter((c) => c.estado === e).length;
+      if (n) chips.append(el("button", { class: "chip", "aria-pressed": String(filtroCancion === e),
+        onclick: () => { filtroCancion = filtroCancion === e ? null : e; pintar(); } }, `${t(e)} · ${n}`));
+    }
+    lista.textContent = "";
+    for (const c of vis) lista.append(tarjetaCancion(c));
+    if (!vis.length) lista.append(el("div", { class: "card sub" }, t("Nada con ese filtro.")));
+  };
+  m.append(el("div", { class: "card" }, chips), lista);
+  pintar();
+}
+
+function tarjetaCancion(c) {
+  const card = el("div", { class: `card banda est-${(c.estado || "").replace(/\s+/g, "-")}` });
+  const subir = () => {
+    const input = el("input", { type: "file", accept: ".mp3,.wav,.ogg,audio/*", hidden: "" });
+    const estado = el("span", { class: "saved" });
+    input.addEventListener("change", async () => {
+      const f = input.files[0];
+      if (!f) return;
+      estado.textContent = t("subiendo…");
+      const r = await api("POST", "/api/cancion_audio", { id: c.id, nombre: f.name, data: await leerArchivo(f) });
+      if (r.error) { estado.style.color = "var(--critical)"; estado.textContent = r.error; return; }
+      vistaCanciones(c.id);
+    });
+    return el("span", {}, input,
+      el("button", { onclick: () => input.click() }, c.audio ? t("reemplazar audio") : t("subir audio")), estado);
+  };
+  const pintar = () => {
+    card.textContent = "";
+    card.append(el("div", { class: "lec-cab" },
+      el("span", { class: "lec-id" }, c.id),
+      el("span", { class: "lec-titulo" }, `«${c.titulo}»`),
+      c.artista ? el("span", { class: "chip" }, c.artista) : null,
+      el("span", { class: "chip" }, t(c.estado)),
+      el("span", { class: "sp" },
+        el("button", { onclick: () => { card.textContent = ""; card.append(formCancion(c, () => vistaCanciones(c.id), pintar)); } }, t("editar")),
+        el("button", { class: "danger", onclick: async () => {
+          if (!confirm(t("¿Borrar la canción {x}? Su audio va a la papelera.", { x: `${c.id} ${c.titulo}` }))) return;
+          const r = await api("DELETE", `/api/cancion?id=${encodeURIComponent(c.id)}`);
+          if (!r.error) vistaCanciones();
+        } }, t("borrar")))));
+    const datos = [c.estilo, c.bpm ? `${c.bpm} bpm` : ""].filter(Boolean).join(" · ");
+    card.append(el("div", { class: "banda-datos" },
+      datos ? el("p", {}, datos) : null,
+      c.suena_en ? el("p", {}, `${t("Suena en")}: ${c.suena_en}`) : null,
+      c.escenario ? el("p", {}, el("a", { href: `#/e/${c.escenario}` }, c.escenario)) : null,
+      c.audio ? el("audio", { controls: "", preload: "none", src: `/file?path=${encodeURIComponent(c.audio)}` })
+              : el("p", { class: "sub" }, t("Falta el audio.")),
+      c.letra ? el("details", {}, el("summary", {}, t("Letra")), el("pre", { class: "md", style: "white-space:pre-wrap" }, c.letra)) : null,
+      c.prompt ? el("details", {}, el("summary", {}, t("Prompt")), el("pre", { style: "white-space:pre-wrap" }, c.prompt)) : null,
+      c.notas ? el("p", { class: "banda-notas" }, c.notas) : null,
+      el("div", { class: "row", style: "margin-top:8px" }, subir())));
+    card.append(el("div", { class: "meta" }, c.fecha, c.editado ? " " + t("· editado {f}", { f: c.editado }) : ""));
+  };
+  pintar();
+  return card;
+}
+
+
 // ───────────────────────────────────────────── router por hash
 // La navegación va por el hash de la URL en vez de un stack propio: así el botón
 // atrás DEL NAVEGADOR funciona, recargar te deja donde estabas, y volver desde un
@@ -1639,6 +2106,8 @@ async function abrirInterno(id) {
 //   #/e/esc_morgue_penna           el detalle de una entidad
 //   #/pendientes
 //   #/lecciones
+//   #/bandas
+//   #/canciones
 
 const irA = (hash) => {
   if (location.hash === hash) ruta();       // mismo destino: repintar sin duplicar historial
@@ -1664,6 +2133,8 @@ function ruta() {
   }
   if (p[0] === "pendientes") { marcar("pendientes"); return pendientes(); }
   if (p[0] === "lecciones") { marcar("lecciones"); return vistaLecciones(); }
+  if (p[0] === "bandas") { marcar("bandas"); return vistaBandas(); }
+  if (p[0] === "canciones") { marcar("canciones"); return vistaCanciones(); }
   marcar("panel");
   return panel();
 }
@@ -1695,6 +2166,8 @@ for (const b of document.querySelectorAll("nav button[data-v]"))
   b.addEventListener("click", () => irA(b.dataset.v === "panel" ? "#/panel"
                                      : b.dataset.v === "pendientes" ? "#/pendientes"
                                      : b.dataset.v === "lecciones" ? "#/lecciones"
+                                     : b.dataset.v === "bandas" ? "#/bandas"
+                                     : b.dataset.v === "canciones" ? "#/canciones"
                                      : `#/tipo/${b.dataset.v}`));
 $("#tema").addEventListener("click", () => {
   const r = document.documentElement;

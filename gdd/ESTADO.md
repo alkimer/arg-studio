@@ -12,8 +12,8 @@
 | Dominio | 🟢 | 🟡 | 🔵 | ⚫ | total |
 |---|---|---|---|---|---|
 | escenarios | 9 | 7 | 0 | 0 | 16 |
-| personajes | 10 | 4 | 1 | 1 | 16 |
-| items | 4 | 5 | 0 | 10 | 19 |
+| personajes | 9 | 3 | 1 | 1 | 14 |
+| items | 5 | 6 | 0 | 10 | 21 |
 | puzzles | 5 | 15 | 0 | 4 | 24 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
@@ -46,7 +46,6 @@
 
 **🟢 Aprobado — la última versión aprobada**
 
-- `npc_camillero` — El camillero de la morgue
 - `npc_captador` — El captador del BAR 27 · *R3*
 - `npc_chofer_ambulancia` — El chofer de la ambulancia
 - `npc_el_cabeza` — El Cabeza — dueño de La Sede · *R7*
@@ -60,7 +59,6 @@
 **🟡 En discusión — estado actual según la última charla**
 
 - `npc_bajista` — (sin nombre) — bajista de La Babosa · 🔴 sin nombre. Rescate 2 del juego completo. R24/R25: FUNCIÓN NARRATIVA NUEVA — es el que le tira a Tocho la línea del Evento ('igual te vino bien, ya no te quedaban excusas para no subir a tocar'). Golpe bajo, no diagnóstico: el Evento fue un golpe para todos y el juego no valida la línea. Paga la envidia vieja (del que tenía la voz y no la gastaba) y es la única fricción de La Babosa que sobrevive a la amnesia. Va en el tercer acto, después de su rescate, cerca del tramo en que Tocho toca en vivo. Le tiene que costar decirlo: le teme al conflicto directo y nunca dice 'me equivoqué'.
-- `npc_camilleros_ambulancia` — Los dos camilleros del traslado · ⚠️ REVISAR REDUNDANCIA: ahora existe npc_chofer_ambulancia, que es un personaje concreto con función de puzzle. Este entry en plural puede sobrar en el demo.
 - `npc_melo` — MELO — el asistente · Interfaz del modelo. Solo voz. Nace de la línea 1 de Inicio.pdf.
 - `npc_quinto` — (sin definir) — 5º miembro de La Babosa · 🔴 vacío. Es un rescate entero del juego completo.
 
@@ -71,6 +69,7 @@
 - `item_etiqueta_cristian` — Etiqueta de óbito — CRISTIAN GUTIÉRREZ
 - `item_la_babosa_banda` — la_babosa_banda
 - `item_llaves_casa` — Llaves de la casa de los padres
+- `item_parlante1` — parlante1
 - `item_servilleta` — Servilleta del BAR 27 — el diario de misión
 
 **🟡 En discusión — estado actual según la última charla**
@@ -78,8 +77,9 @@
 - `item_disco_la_babosa` — Disco de La Babosa con las letras impresas · El objeto con el que se coteja el epitafio.
 - `item_gibson` — Gibson Les Paul de Tocho · Los instrumentos de Palito son de otros; esta es la suya.
 - `item_material_babosa` — Material de La Babosa — pósters, fotos, créditos
-- `item_mp4` — MP4 con una sola canción cargada
+- `item_mp4` — MP4 de Palito — el reproductor · 2026-11-04, Bandas en el juego (gdd/bandas_en_el_juego.md): deja de ser solo 'una sola canción'. Es el reproductor que, usado sobre el parlante kelindumático de un escenario, saca a Kelin Duma y pone música real. Se carga con más temas con item_tarjeta_memoria. 🟡 Abierto: si Cristian lo tiene desde el arranque (como lo pidió el autor) o desde la tapera de Palito (pz en esc_la_tapera, como dice idea_v06.md).
 - `item_ropa_rockero` — Ropa de rockero — remeras del archivo de Palito · Acá pasa el cambio de voz de Tocho (R10).
+- `item_tarjeta_memoria` — Tarjeta de memoria con temas de bandas · 2026-11-04, Bandas en el juego (gdd/bandas_en_el_juego.md). microSD o pendrive con los temas de una o varias bandas reales. Se encuentran en los escenarios como coleccionables: cada una es una misión secundaria y carga temas nuevos en item_mp4. Las bandas que se suman después del lanzamiento llegan como tarjetas nuevas. Ninguna tarjeta es necesaria para avanzar: los parlantes que bloquean tienen su tema garantizado en el MP4 (cero dead ends).
 
 ## Puzzles
 

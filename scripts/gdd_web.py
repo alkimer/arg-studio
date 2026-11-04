@@ -40,6 +40,9 @@ COMENTARIOS = REPO / "gdd" / "comentarios.json"
 IMAGENES = REPO / "gdd" / "imagenes.json"      # histórico: prompt y comentarios por imagen
 ANIMACIONES = REPO / "gdd" / "animaciones.json"  # ficha de cada hoja de sprites y animación
 LECCIONES = REPO / "gdd" / "lecciones.json"    # lo aprendido a los golpes, para no repetirlo
+BANDAS = REPO / "gdd" / "bandas.json"          # bandas reales que suenan en los parlantes del juego
+BANDAS_TAREAS = REPO / "gdd" / "bandas_tareas.json"  # plan de implementación de "Bandas en el juego"
+CANCIONES = REPO / "gdd" / "canciones.json"    # las canciones del juego: las de Kelin, las de La Babosa…
 LOG_JS = REPO / "gdd" / ".errores_web.log"     # errores del front, para poder depurarlos
 EMBED = REPO / "scripts" / "embed_prompt_metadata.py"
 CORTAR = REPO / "scripts" / "cortar_spritesheet.py"
@@ -824,6 +827,34 @@ def set_imagen(eid: str, path: str | None) -> None:
     guardar_json(REGISTRO, reg)
 
 
+def set_estado(eid: str, estado: str, motivo: str = "") -> dict:
+    """Cambia el estado de una entidad desde la grilla (la cruz de descartar).
+
+    Descartar sin motivo está prohibido: el motivo va a la `nota` de la entidad, y es lo
+    que evita que un agente la vuelva a proponer (ver CLAUDE.md)."""
+    from datetime import date
+    reg = leer_json(REGISTRO, {})
+    tipo = tipo_de(eid)
+    if not tipo or eid not in (reg.get(tipo) or {}):
+        raise ValueError(f"no existe {eid}")
+    if estado not in ESTADOS_VAL:
+        raise ValueError(f"estado inválido: {estado!r}")
+    motivo = (motivo or "").strip()
+    if estado == "descartado" and not motivo:
+        raise ValueError("para descartar hace falta el motivo: es lo que evita que se vuelva a proponer")
+    ent = reg[tipo][eid]
+    anterior = ent.get("estado", "")
+    ent["estado"] = estado
+    hoy = date.today().isoformat()
+    marca = (f"DESCARTADO por el autor el {hoy} desde la web: {motivo}" if estado == "descartado"
+             else f"Vuelve a «{estado}» el {hoy} desde la web (estaba «{anterior}»)"
+             + (f": {motivo}" if motivo else ""))
+    ent["nota"] = f"{ent['nota'].rstrip()} {marca}" if ent.get("nota") else marca
+    guardar_json(REGISTRO, reg)
+    git_add(str(REGISTRO.relative_to(REPO)))
+    return {"id": eid, "estado": estado, "nota": ent["nota"]}
+
+
 def set_ficha(eid: str, md: str) -> str:
     reg = leer_json(REGISTRO, {})
     tipo = tipo_de(eid)
@@ -894,6 +925,293 @@ def leccion_op(op: str, datos: dict | None = None, lid: str = "") -> list:
     guardar_json(LECCIONES, reg)
     git_add(str(LECCIONES.relative_to(REPO)))
     return lst
+
+
+# ───────────────────────────────────────────────────────────── bandas en el juego
+# Bandas reales de cualquier país que mandan su música para sonar en los parlantes
+# del juego, en lugar de Kelin Duma. Diseño: `gdd/bandas_en_el_juego.md`.
+# Las dos reglas que no se negocian se chequean acá, no en la memoria de nadie:
+# sin licencia firmada y sin música hecha por humanos, una banda no entra al juego.
+CAMPOS_BANDA = ("nombre", "pais", "ciudad", "genero", "tema", "link", "uso",
+                "escenario", "npc", "estado", "notas")
+ESTADOS_BANDA = ("recibida", "aprobada", "en el juego", "rechazada")
+USOS_BANDA = ("", "mision secundaria", "hacer recordar", "las dos")
+ARCHIVOS_BANDA = {"mp3": {".mp3"}, "qr": {".png", ".jpg", ".jpeg", ".webp", ".svg"}}
+MIME_BANDA = {"audio/mpeg": ".mp3", "audio/mp3": ".mp3", "image/png": ".png",
+              "image/jpeg": ".jpg", "image/webp": ".webp", "image/svg+xml": ".svg"}
+
+
+def bandas() -> list:
+    return leer_json(BANDAS, {}).get("bandas") or []
+
+
+def _chequear_banda(b: dict) -> None:
+    if not b.get("nombre"):
+        raise ValueError("una banda necesita nombre")
+    if b.get("estado") not in ESTADOS_BANDA:
+        raise ValueError(f"estado inválido: {b.get('estado')!r}")
+    if b.get("uso") not in USOS_BANDA:
+        raise ValueError(f"uso inválido: {b.get('uso')!r}")
+    if b["estado"] == "rechazada" and not b.get("notas"):
+        raise ValueError("una banda rechazada lleva el motivo en notas: es lo que evita volver a evaluarla")
+    if b["estado"] in ("aprobada", "en el juego"):
+        faltan = [x for x, ok in (("licencia firmada", b.get("licencia")),
+                                  ("música hecha por humanos", b.get("humana")),
+                                  ("el mp3", b.get("mp3"))) if not ok]
+        if faltan:
+            raise ValueError(f"no puede estar «{b['estado']}» sin: {', '.join(faltan)}")
+    reg = leer_json(REGISTRO, {})
+    for campo, tipo in (("escenario", "escenarios"), ("npc", "personajes")):
+        v = b.get(campo)
+        if v and v not in (reg.get(tipo) or {}):
+            raise ValueError(f"{campo}: no existe {v} en el registro")
+
+
+def banda_op(op: str, datos: dict | None = None, bid: str = "") -> list:
+    from datetime import date
+    reg = leer_json(BANDAS, {})
+    lst = reg.setdefault("bandas", [])
+    hoy = date.today().isoformat()
+    if op in ("add", "edit"):
+        crudo = datos or {}
+        limpio = {c: str(crudo.get(c) or "").strip() for c in CAMPOS_BANDA}
+        limpio["estado"] = limpio["estado"] or "recibida"
+        limpio["licencia"] = bool(crudo.get("licencia"))
+        limpio["humana"] = bool(crudo.get("humana"))
+    if op == "add":
+        # Mismo criterio que las lecciones: B-007 se cita en un mail o un commit,
+        # y el contador no baja al borrar para que un número no cambie de banda.
+        usados = [int(x["id"][2:]) for x in lst if str(x.get("id", "")).startswith("B-")]
+        n = max([reg.get("ultimo_id", 0), *usados]) + 1
+        nueva = {"id": f"B-{n:03d}", "fecha": hoy, "mp3": "", "qr": "", **limpio}
+        _chequear_banda(nueva)
+        reg["ultimo_id"] = n
+        lst.append(nueva)
+    else:
+        i = next((k for k, x in enumerate(lst) if x.get("id") == bid), -1)
+        if i < 0:
+            raise ValueError(f"no existe la banda {bid}")
+        if op == "edit":
+            cand = {**lst[i], **limpio, "editado": hoy}
+            _chequear_banda(cand)
+            lst[i] = cand
+        elif op == "del":
+            lst.pop(i)
+    guardar_json(BANDAS, reg)
+    git_add(str(BANDAS.relative_to(REPO)))
+    if op == "del":
+        # Lo que mandó la banda va a la papelera, no a la nada: se puede restaurar.
+        carpeta = REPO / "output" / "bandas" / bid.lower()
+        for f in sorted(carpeta.glob("*")) if carpeta.is_dir() else []:
+            if f.is_file():
+                a_papelera(str(f.relative_to(REPO)))
+    return lst
+
+
+def subir_archivo_banda(bid: str, campo: str, nombre: str, data_url: str) -> list:
+    """Guarda el mp3 o el QR de una banda en `output/bandas/<id>/` y lo anota en su ficha."""
+    import base64
+    if campo not in ARCHIVOS_BANDA:
+        raise ValueError(f"campo inválido: {campo}")
+    reg = leer_json(BANDAS, {})
+    b = next((x for x in reg.get("bandas") or [] if x.get("id") == bid), None)
+    if not b:
+        raise ValueError(f"no existe la banda {bid}")
+    m = re.match(r"^data:([-\w.+/]+);base64,(.+)$", data_url or "", re.S)
+    if not m:
+        raise ValueError("no pude leer el archivo subido")
+    crudo = base64.b64decode(m.group(2))
+    if len(crudo) > MAX_SUBIDA:
+        raise ValueError(f"el archivo pesa {len(crudo) // 1048576} MB y el tope son {MAX_SUBIDA // 1048576} MB")
+    ext = Path(nombre or "").suffix.lower()
+    if ext not in ARCHIVOS_BANDA[campo]:
+        ext = MIME_BANDA.get(m.group(1).lower(), "")
+    if ext not in ARCHIVOS_BANDA[campo]:
+        raise ValueError(f"formato no soportado para {campo}: se aceptan {', '.join(sorted(ARCHIVOS_BANDA[campo]))}")
+    base = REPO / "output" / "bandas" / bid.lower()
+    base.mkdir(parents=True, exist_ok=True)
+    limpio = re.sub(r"[^a-zA-Z0-9._-]+", "_", Path(nombre or campo).stem)[:50] or campo
+    dest = base / f"{campo}_{limpio}{ext}"
+    n = 2
+    while dest.exists():
+        dest = base / f"{campo}_{limpio}_{n}{ext}"
+        n += 1
+    dest.write_bytes(crudo)
+    # El archivo anterior no se borra: queda en la carpeta y se manda a la
+    # papelera desde la web si hace falta. Un mp3 que mandó una banda no se pierde.
+    b[campo] = str(dest.relative_to(REPO))
+    guardar_json(BANDAS, reg)
+    git_add(b[campo], str(BANDAS.relative_to(REPO)))
+    return reg["bandas"]
+
+
+# El plan de implementación de "Bandas en el juego": tareas que se tildan,
+# se editan y se comentan desde la pestaña Bandas.
+CAMPOS_TAREA = ("titulo", "detalle", "area", "fase")
+FASES_TAREA = ("rebanada vertical", "después")
+
+
+def tareas_bandas() -> list:
+    return leer_json(BANDAS_TAREAS, {}).get("tareas") or []
+
+
+def tarea_op(op: str, datos: dict | None = None, tid: str = "") -> list:
+    from datetime import date
+    reg = leer_json(BANDAS_TAREAS, {})
+    lst = reg.setdefault("tareas", [])
+    hoy = date.today().isoformat()
+    crudo = datos or {}
+    if op in ("add", "edit"):
+        limpio = {c: str(crudo.get(c) or "").strip() for c in CAMPOS_TAREA if c in crudo or op == "add"}
+        if op == "add" and not limpio.get("titulo"):
+            raise ValueError("una tarea necesita título")
+        if "titulo" in limpio and not limpio["titulo"]:
+            raise ValueError("una tarea necesita título")
+        if limpio.get("fase") and limpio["fase"] not in FASES_TAREA:
+            raise ValueError(f"fase inválida: {limpio['fase']!r}")
+    if op == "add":
+        usados = [int(x["id"][2:]) for x in lst if str(x.get("id", "")).startswith("T-")]
+        n = max([reg.get("ultimo_id", 0), *usados]) + 1
+        reg["ultimo_id"] = n
+        lst.append({"id": f"T-{n:03d}", "fecha": hoy, "hecha": False, "comentarios": [],
+                    **{c: "" for c in CAMPOS_TAREA}, **limpio})
+    else:
+        i = next((k for k, x in enumerate(lst) if x.get("id") == tid), -1)
+        if i < 0:
+            raise ValueError(f"no existe la tarea {tid}")
+        if op == "edit":
+            lst[i].update(limpio)
+            if "hecha" in crudo:
+                hecha = bool(crudo["hecha"])
+                if hecha != bool(lst[i].get("hecha")):
+                    lst[i]["hecha"] = hecha
+                    lst[i]["hecha_el"] = hoy if hecha else ""
+            lst[i]["editado"] = hoy
+        elif op == "del":
+            lst.pop(i)
+    guardar_json(BANDAS_TAREAS, reg)
+    git_add(str(BANDAS_TAREAS.relative_to(REPO)))
+    return lst
+
+
+def tarea_comentario(op: str, tid: str, texto: str = "", i: int = -1) -> list:
+    from datetime import date
+    reg = leer_json(BANDAS_TAREAS, {})
+    t = next((x for x in reg.get("tareas") or [] if x.get("id") == tid), None)
+    if not t:
+        raise ValueError(f"no existe la tarea {tid}")
+    com = t.setdefault("comentarios", [])
+    if op == "add":
+        texto = (texto or "").strip()
+        if not texto:
+            raise ValueError("comentario vacío")
+        com.append({"texto": texto, "fecha": date.today().isoformat()})
+    elif op == "del":
+        if not 0 <= i < len(com):
+            raise ValueError("no existe ese comentario")
+        com.pop(i)
+    guardar_json(BANDAS_TAREAS, reg)
+    git_add(str(BANDAS_TAREAS.relative_to(REPO)))
+    return reg["tareas"]
+
+
+# ───────────────────────────────────────────────────────────── canciones
+# Todas las canciones del juego en un solo lugar: las de Kelin Duma (Suno, ver
+# gdd/debates/2026-11-02_kelin_duma_estilo_musical.md), las de La Babosa y las de las
+# bandas reales. Se guardan en gdd/canciones.json y el audio en output/canciones/<id>/.
+CAMPOS_CANCION = ("titulo", "artista", "estilo", "bpm", "suena_en", "escenario", "estado",
+                  "letra", "prompt", "notas")
+ESTADOS_CANCION = ("idea", "letra escrita", "generada", "en el juego", "descartada")
+EXT_CANCION = {".mp3", ".wav", ".ogg"}
+MIME_CANCION = {"audio/mpeg": ".mp3", "audio/mp3": ".mp3", "audio/wav": ".wav",
+                "audio/x-wav": ".wav", "audio/ogg": ".ogg"}
+
+
+def canciones() -> list:
+    return leer_json(CANCIONES, {}).get("canciones") or []
+
+
+def _chequear_cancion(c: dict) -> None:
+    if not c.get("titulo"):
+        raise ValueError("una canción necesita título")
+    if c.get("estado") not in ESTADOS_CANCION:
+        raise ValueError(f"estado inválido: {c.get('estado')!r}")
+    if c["estado"] == "descartada" and not c.get("notas"):
+        raise ValueError("una canción descartada lleva el motivo en notas: es lo que evita volver a proponerla")
+    v = c.get("escenario")
+    if v and v not in (leer_json(REGISTRO, {}).get("escenarios") or {}):
+        raise ValueError(f"escenario: no existe {v} en el registro")
+
+
+def cancion_op(op: str, datos: dict | None = None, cid: str = "") -> list:
+    from datetime import date
+    reg = leer_json(CANCIONES, {})
+    lst = reg.setdefault("canciones", [])
+    hoy = date.today().isoformat()
+    if op in ("add", "edit"):
+        crudo = datos or {}
+        limpio = {c: str(crudo.get(c) or "").strip() for c in CAMPOS_CANCION}
+        limpio["estado"] = limpio["estado"] or "idea"
+    if op == "add":
+        # Como las bandas: C-001 se cita en un commit, y el contador no baja al borrar.
+        usados = [int(x["id"][2:]) for x in lst if str(x.get("id", "")).startswith("C-")]
+        n = max([reg.get("ultimo_id", 0), *usados]) + 1
+        nueva = {"id": f"C-{n:03d}", "fecha": hoy, "audio": "", **limpio}
+        _chequear_cancion(nueva)
+        reg["ultimo_id"] = n
+        lst.append(nueva)
+    else:
+        i = next((k for k, x in enumerate(lst) if x.get("id") == cid), -1)
+        if i < 0:
+            raise ValueError(f"no existe la canción {cid}")
+        if op == "edit":
+            cand = {**lst[i], **limpio, "editado": hoy}
+            _chequear_cancion(cand)
+            lst[i] = cand
+        elif op == "del":
+            lst.pop(i)
+    guardar_json(CANCIONES, reg)
+    git_add(str(CANCIONES.relative_to(REPO)))
+    if op == "del":
+        carpeta = REPO / "output" / "canciones" / cid.lower()
+        for f in sorted(carpeta.glob("*")) if carpeta.is_dir() else []:
+            if f.is_file():
+                a_papelera(str(f.relative_to(REPO)))
+    return lst
+
+
+def subir_audio_cancion(cid: str, nombre: str, data_url: str) -> list:
+    """Guarda el audio de una canción en `output/canciones/<id>/` y lo anota en su ficha."""
+    import base64
+    reg = leer_json(CANCIONES, {})
+    c = next((x for x in reg.get("canciones") or [] if x.get("id") == cid), None)
+    if not c:
+        raise ValueError(f"no existe la canción {cid}")
+    m = re.match(r"^data:([-\w.+/]+);base64,(.+)$", data_url or "", re.S)
+    if not m:
+        raise ValueError("no pude leer el archivo subido")
+    crudo = base64.b64decode(m.group(2))
+    if len(crudo) > MAX_SUBIDA:
+        raise ValueError(f"el archivo pesa {len(crudo) // 1048576} MB y el tope son {MAX_SUBIDA // 1048576} MB")
+    ext = Path(nombre or "").suffix.lower()
+    if ext not in EXT_CANCION:
+        ext = MIME_CANCION.get(m.group(1).lower(), "")
+    if ext not in EXT_CANCION:
+        raise ValueError(f"formato no soportado: se aceptan {', '.join(sorted(EXT_CANCION))}")
+    base = REPO / "output" / "canciones" / cid.lower()
+    base.mkdir(parents=True, exist_ok=True)
+    limpio = re.sub(r"[^a-zA-Z0-9._-]+", "_", Path(nombre or "audio").stem)[:50] or "audio"
+    dest = base / f"{limpio}{ext}"
+    n = 2
+    while dest.exists():
+        dest = base / f"{limpio}_{n}{ext}"
+        n += 1
+    dest.write_bytes(crudo)
+    # El audio anterior no se borra: queda en la carpeta (cada toma de Suno es distinta).
+    c["audio"] = str(dest.relative_to(REPO))
+    guardar_json(CANCIONES, reg)
+    git_add(c["audio"], str(CANCIONES.relative_to(REPO)))
+    return reg["canciones"]
 
 
 def id_normalizado(tipo: str, crudo: str) -> str:
@@ -1207,6 +1525,10 @@ class H(BaseHTTPRequestHandler):
             return self._json(d) if d else self._json({"error": "no existe"}, 404)
         if u.path == "/api/papelera":
             return self._json({"ok": True, "items": papelera_listar()})
+        if u.path == "/api/canciones":
+            return self._json({"canciones": canciones()})
+        if u.path == "/api/bandas":
+            return self._json({"bandas": bandas(), "tareas": tareas_bandas()})
         if u.path == "/api/lecciones":
             return self._json({"ok": True, "lecciones": lecciones()})
         if u.path == "/file":
@@ -1237,8 +1559,17 @@ class H(BaseHTTPRequestHandler):
                     "edit", b["path"], b.get("texto", ""), int(b.get("i", -1)))})
             if u.path == "/api/ficha":
                 return self._json({"ok": True, "path": set_ficha(b["id"], b["markdown"])})
+            if u.path == "/api/estado":
+                return self._json({"ok": True, **set_estado(
+                    b.get("id", ""), b.get("estado", ""), b.get("motivo", ""))})
             if u.path == "/api/leccion":
                 return self._json({"ok": True, "lecciones": leccion_op("edit", b.get("datos"), b.get("id", ""))})
+            if u.path == "/api/cancion":
+                return self._json({"ok": True, "canciones": cancion_op("edit", b.get("datos"), b.get("id", ""))})
+            if u.path == "/api/banda":
+                return self._json({"ok": True, "bandas": banda_op("edit", b.get("datos"), b.get("id", ""))})
+            if u.path == "/api/banda_tarea":
+                return self._json({"ok": True, "tareas": tarea_op("edit", b.get("datos"), b.get("id", ""))})
             if u.path == "/api/comentario":
                 lst = comentarios_op("edit", b["id"], b.get("texto", ""), int(b.get("i", -1)))
                 return self._json({"ok": True, "comentarios": lst})
@@ -1274,6 +1605,21 @@ class H(BaseHTTPRequestHandler):
                                    comentario_animacion("add", b["path"], texto)})
             if u.path == "/api/leccion":
                 return self._json({"ok": True, "lecciones": leccion_op("add", b.get("datos"))})
+            if u.path == "/api/cancion":
+                return self._json({"ok": True, "canciones": cancion_op("add", b.get("datos"))})
+            if u.path == "/api/cancion_audio":
+                return self._json({"ok": True, "canciones": subir_audio_cancion(
+                    b.get("id", ""), b.get("nombre", ""), b.get("data", ""))})
+            if u.path == "/api/banda":
+                return self._json({"ok": True, "bandas": banda_op("add", b.get("datos"))})
+            if u.path == "/api/banda_tarea":
+                return self._json({"ok": True, "tareas": tarea_op("add", b.get("datos"))})
+            if u.path == "/api/banda_tarea_comentario":
+                return self._json({"ok": True, "tareas": tarea_comentario(
+                    "add", b.get("id", ""), b.get("texto", ""))})
+            if u.path == "/api/banda_archivo":
+                return self._json({"ok": True, "bandas": subir_archivo_banda(
+                    b.get("id", ""), b.get("campo", ""), b.get("nombre", ""), b.get("data", ""))})
             if u.path == "/api/restaurar":
                 return self._json({"ok": True, **restaurar(b["id"])})
             if u.path == "/api/cortar":
@@ -1314,6 +1660,27 @@ class H(BaseHTTPRequestHandler):
         if u.path == "/api/leccion":
             try:
                 return self._json({"ok": True, "lecciones": leccion_op("del", lid=(q.get("id") or [""])[0])})
+            except Exception as e:  # noqa: BLE001
+                return self._json({"error": str(e)}, 400)
+        if u.path == "/api/cancion":
+            try:
+                return self._json({"ok": True, "canciones": cancion_op("del", cid=(q.get("id") or [""])[0])})
+            except Exception as e:  # noqa: BLE001
+                return self._json({"error": str(e)}, 400)
+        if u.path == "/api/banda":
+            try:
+                return self._json({"ok": True, "bandas": banda_op("del", bid=(q.get("id") or [""])[0])})
+            except Exception as e:  # noqa: BLE001
+                return self._json({"error": str(e)}, 400)
+        if u.path == "/api/banda_tarea":
+            try:
+                return self._json({"ok": True, "tareas": tarea_op("del", tid=(q.get("id") or [""])[0])})
+            except Exception as e:  # noqa: BLE001
+                return self._json({"error": str(e)}, 400)
+        if u.path == "/api/banda_tarea_comentario":
+            try:
+                return self._json({"ok": True, "tareas": tarea_comentario(
+                    "del", (q.get("id") or [""])[0], i=int((q.get("i") or ["-1"])[0]))})
             except Exception as e:  # noqa: BLE001
                 return self._json({"error": str(e)}, 400)
         if u.path == "/api/archivo":

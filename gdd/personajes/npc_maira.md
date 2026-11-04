@@ -28,7 +28,7 @@
 - **Actitud hacia el protagonista** 🟡 — Primero: un paciente que se quiere ir sin el alta, o sea un problema. Después: un tarado al que hay que cuidar. Al final: su cantante. Nunca deja de retarlo, ni en el clímax.
 - **Tres líneas de muestra** 🟡
   1. "Sentate. No, sentate. Te acabás de morir, dame diez minutos."
-  2. "¿Veinte años y volvés porque **te mandaron**? Andá."
+  2. "¿Y ahora volvés porque **te mandaron**? Andá."
   3. *(en el asalto final, sin dramatismo)* "Yo tengo el turno cubierto hasta las seis. Después me voy."
 - **Qué nunca diría** 🟡 — "No sé qué hacer." Aunque no lo sepa, dice algo.
 - **Línea de rechazo** 🟡 — "Guardá eso. Y lavate las manos."

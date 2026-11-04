@@ -1,0 +1,187 @@
+{
+  "tareas": [
+    {
+      "id": "T-001",
+      "fecha": "2026-11-04",
+      "hecha": true,
+      "comentarios": [],
+      "titulo": "Elegir el escenario del primer parlante",
+      "detalle": "Morgue o playón. Ese parlante es la rebanada vertical y el tutorial de la mecánica.",
+      "area": "juego",
+      "fase": "rebanada vertical",
+      "hecha_el": "2026-11-04",
+      "editado": "2026-11-04"
+    },
+    {
+      "id": "T-002",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Sprite del parlante y su animación",
+      "detalle": "Tres estados que se vean distintos: Kelin (pulso prolijo, de plástico), apagado y música real (se mueve con ganas). Lados múltiplos de 4 y CompressedHQ; sin iluminación marcada (L-007).",
+      "area": "arte",
+      "fase": "rebanada vertical"
+    },
+    {
+      "id": "T-003",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Reproductor: diseño visual",
+      "detalle": "Cómo se ve el reproductor de Cristian: carcasa, pantallita, botones y dónde va el QR de la banda que suena. En v06 es el MP4 chino de Palito.",
+      "area": "arte",
+      "fase": "rebanada vertical"
+    },
+    {
+      "id": "T-004",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Reproductor: funcionamiento",
+      "detalle": "Botones, menú, elegir tema, play y stop. Probar primero con el Menu Manager de Adventure Creator antes de escribir código propio; elegir de una lista que crece seguramente pida un script chico.",
+      "area": "juego",
+      "fase": "rebanada vertical"
+    },
+    {
+      "id": "T-005",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Animación de usar el reproductor con el parlante",
+      "detalle": "El rayo, el efecto y el cambio de música. Ítem de inventario sobre el hotspot, resuelto con un ActionList.",
+      "area": "arte",
+      "fase": "rebanada vertical"
+    },
+    {
+      "id": "T-006",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Hotspot del parlante",
+      "detalle": "Respuestas a Mirar, Usar, Hablar, Patear en el estilo ácido de siempre, y qué dice Cristian si le aplica otro ítem.",
+      "area": "juego",
+      "fase": "rebanada vertical"
+    },
+    {
+      "id": "T-007",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Estado y guardado de cada parlante",
+      "detalle": "Variable por parlante: Kelin, música real o nada, y qué tema. Remember Animator y Remember Hotspot para que Kelin no vuelva al salir y entrar.",
+      "area": "juego",
+      "fase": "rebanada vertical"
+    },
+    {
+      "id": "T-008",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Sonido del parlante",
+      "detalle": "Más fuerte cerca, más bajo lejos; baja durante el diálogo; tres pistas separadas: Kelin, música real y música del juego.",
+      "area": "sonido",
+      "fase": "rebanada vertical"
+    },
+    {
+      "id": "T-009",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Las canciones de Kelin Duma",
+      "detalle": "Que suenen de plástico a propósito. Revisar la licencia de la herramienta con la que se generen.",
+      "area": "sonido",
+      "fase": "rebanada vertical"
+    },
+    {
+      "id": "T-010",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Efectos del cambio",
+      "detalle": "Púa de vinilo que raya, estática y el golpe del rayo. Provisorios sintetizados como los otros sfx_*.py.",
+      "area": "sonido",
+      "fase": "rebanada vertical"
+    },
+    {
+      "id": "T-011",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Hacer recordar: reacción del NPC",
+      "detalle": "Animación de reacción (mueve el pie, baila), opciones de diálogo que se destraban y qué género despierta a cada NPC.",
+      "area": "juego",
+      "fase": "después"
+    },
+    {
+      "id": "T-012",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Puntaje",
+      "detalle": "Nombre (Vúmetro u otro), cuánto suma cada parlante y dónde se ve.",
+      "area": "juego",
+      "fase": "después"
+    },
+    {
+      "id": "T-013",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "QR escaneable",
+      "detalle": "Que se lea a la resolución del juego, en la pared y en el reproductor; en PC, un botón «abrir web».",
+      "area": "qr",
+      "fase": "después"
+    },
+    {
+      "id": "T-014",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Afiches en las paredes",
+      "detalle": "Textura por banda con su QR y, si la mandó, el afiche de su show.",
+      "area": "qr",
+      "fase": "después"
+    },
+    {
+      "id": "T-015",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Importar las bandas aprobadas a Unity",
+      "detalle": "Script que lee gdd/bandas.json y lleva los mp3 a Unity con su configuración de importación, más la lista de temas que lee el reproductor.",
+      "area": "visor a unity",
+      "fase": "después"
+    },
+    {
+      "id": "T-016",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Volumen parejo entre bandas",
+      "detalle": "Nivelar cada tema al importarlo para que ninguno salte por encima de otro.",
+      "area": "visor a unity",
+      "fase": "después"
+    },
+    {
+      "id": "T-017",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Licencia y formulario para las bandas",
+      "detalle": "Modelo de licencia (no exclusiva, para siempre en el juego, streamers permitidos) y formulario con el mp3, el QR y los dos checks.",
+      "area": "fuera del juego",
+      "fase": "después"
+    },
+    {
+      "id": "T-018",
+      "fecha": "2026-11-04",
+      "hecha": false,
+      "comentarios": [],
+      "titulo": "Convocatoria en el devlog",
+      "detalle": "Llamado a las primeras 10 a 20 bandas de Bahía Blanca.",
+      "area": "fuera del juego",
+      "fase": "después"
+    }
+  ],
+  "ultimo_id": 18
+}

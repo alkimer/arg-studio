@@ -37,7 +37,7 @@
 
 - **Origen y pasado** 📗 — Bajista de La Babosa. *"Vegano, flaco, fumanchero, hippie capitalista."* 🔴 Sin nombre y sin historia previa: es el personaje con menos material de todo el reparto.
 - **Secretos / información clave** 🟡 — Si es programador y trabaja para el sistema de emisión, **sabe cómo entrar a garchify** sin saber lo que eso significa. Es la llave técnica del tercer acto y no tiene idea de que la tiene.
-- **Relaciones** — 🔴 sin definir. 🟡 Candidata del material: la *"planta de faso"*, marcada como *"mejor amiga de Tocho... o el bajista"* — ver `banco.md`.
+- **Relaciones** — 🔴 sin definir. La *"planta de faso"* ya no es candidata: el autor decidió el 2026-11-04 que es la mejor amiga de Tocho — ver `banco.md`.
 
 ## 5. Expresión visual y comportamiento
 
@@ -80,4 +80,4 @@ Bajo riesgo. El chiste va contra una postura, no contra un grupo, y la postura s
 
 - **Del material original:** bajista de La Babosa, vegano, flaco, fumanchero, hippie capitalista, sin nombre. Y de las ideas de mecánica: programador en su vida actual.
 - **Cerradas:** es uno de los 3 rescates (R1) · 📗 *(R24 · R25)* **es el que le tira la línea del Evento** — un golpe bajo, no un diagnóstico — su primera función narrativa concreta, y la que lo saca de ser solo la llave técnica del tercer acto.
-- **Abierto:** 🔴 **el nombre** · su locación · si se confirma programador · su relación con la "planta de faso" · todo sección 2 y sección 3, que es propuesta mía sobre cuatro adjetivos del material.
+- **Abierto:** 🔴 **el nombre** · su locación · si se confirma programador · todo sección 2 y sección 3, que es propuesta mía sobre cuatro adjetivos del material.
