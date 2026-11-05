@@ -33,7 +33,8 @@ licencia firmada, música hecha por humanos y el mp3. Una banda *rechazada* llev
 
 | Pieza | Qué es | Dónde está |
 |-------|--------|-----------|
-| `item_mp4` | El reproductor: saca a Kelin y pone música real | Registro, ítem propuesto |
+| `item_mp3` | El reproductor de Cristian, desde el arranque: con el rayo saca a Kelin y pone música real | Registro, aprobado; funcionando en Unity |
+| `item_mp4` | MP4 de Palito: aparato aparte, función por definir | Registro, ítem propuesto |
 | `item_tarjeta_memoria` | microSD o pendrive con temas de bandas; coleccionable que carga temas nuevos en el MP4 | Registro, ítem propuesto |
 | El parlante kelindumático | Objeto del escenario, un hotspot por escenario | Arte compartido en `output/bandas/parlante/` |
 | Afiches con QR | Uno por banda, texturas en las paredes | Pendiente |
@@ -47,9 +48,9 @@ licencia firmada, música hecha por humanos y el mp3. Una banda *rechazada* llev
 
 ## Abierto 🟡
 
-- **MP4 o MP3, y desde cuándo.** En `idea_v06.md` Tocho consigue **el MP4 con una sola canción** en
-  la tapera de Palito, a mitad del juego. Propuesta: antes de eso los parlantes solo se pueden
-  apagar; con el MP4, reemplazar. Falta decidir cómo se cargan más canciones.
+- **Para qué sirve el MP4 de Palito.** Decidido por el autor el 2026-11-05: Cristian arranca con su MP3 y el
+  MP4 es otro aparato, con función por definir. Tampoco está decidido si las tarjetas de memoria cargan temas
+  en el MP3 o en el MP4.
 - **El puntaje.** Nombre (Vúmetro, Decibeles de memoria, Amperaje…) y si se ve todo el tiempo o se
   descubre al final.
 - **La canción correcta para cada NPC** según el género (tango, cumbia, punk…), como puzzle de

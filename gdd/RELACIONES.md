@@ -118,9 +118,11 @@
 | `item_la_babosa_banda` | 🟢 | — | — |
 | `item_llaves_casa` | 🟢 | `pz_la_ropa` | `pz_entrar_a_la_casa` |
 | `item_material_babosa` | 🟡 | `pz_la_pared_secreta` | `pz_el_apellido` |
+| `item_mp3` | 🟢 | *inicial* | — |
 | `item_mp4` | 🟡 | `pz_la_pared_secreta` | — |
 | `item_ouija` | ⚫ | — | — |
 | `item_parlante1` | 🟢 | — | — |
+| `item_porro_encendedor_y_cogolo` | 🟡 | — | — |
 | `item_ropa_rockero` | 🟡 | `pz_la_pared_secreta` | — |
 | `item_servilleta` | 🟢 | `pz_la_ropa`, `pz_prueba_de_kurt` | `pz_leer_la_planilla` |
 | `item_silla_cruje` | ⚫ | — | — |

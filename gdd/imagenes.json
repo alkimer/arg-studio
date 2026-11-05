@@ -600,12 +600,23 @@
     "job": "f57001ec-bbce-403c-bccd-abbe12827500",
     "url": "https://www.midjourney.com/jobs/f57001ec-bbce-403c-bccd-abbe12827500?index=1"
   },
-  "output/items/item_mp4/cajon-bolsa-encendedor.png": {
+  "output/items/item_mp4/MP3_PLAYER.png": {
     "origen": "subida desde la web",
     "fecha": "2026-11-05",
     "comentarios": [],
-    "prompt": "https://www.midjourney.com/jobs/f57001ec-bbce-403c-bccd-abbe12827500?index=1",
+    "prompt": "CHATGPT",
     "prompt_origen": "lo escribiste vos",
+    "embebido": true
+  },
+  "output/items/item_mp3/mp3_player.png": {
+    "comentarios": [],
+    "fecha": "2026-11-05",
+    "origen": "generada por MCP (chatgpt)",
+    "prompt": "Imagen entregada por el autor (MP3 PLAYER.png); el prompt original no quedó registrado.",
+    "prompt_origen": "el historial de prompts (reproductor MP3, imagen del autor)",
+    "prompt_id": "item_mp3__reproductor_mp3_imagen_del_autor",
+    "herramienta": "chatgpt",
+    "modelo": "desconocido",
     "embebido": true
   }
 }

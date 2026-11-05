@@ -329,13 +329,13 @@
       "nombre": "MP4 de Palito — el reproductor",
       "estado": "propuesto",
       "terminal": true,
-      "nota": "2026-11-04, Bandas en el juego (gdd/bandas_en_el_juego.md): deja de ser solo 'una sola canción'. Es el reproductor que, usado sobre el parlante kelindumático de un escenario, saca a Kelin Duma y pone música real. Se carga con más temas con item_tarjeta_memoria. 🟡 Abierto: si Cristian lo tiene desde el arranque (como lo pidió el autor) o desde la tapera de Palito (pz en esc_la_tapera, como dice idea_v06.md)."
+      "nota": "2026-11-05, decidido por el autor: son dos aparatos. Hackear parlantes y poner música real pasó a item_mp3, que Cristian tiene desde el arranque; este MP4 de Palito sigue aparte y su función queda por definir. Antes (2026-11-04, Bandas en el juego): era el reproductor que sacaba a Kelin Duma y se cargaba con item_tarjeta_memoria."
     },
     "item_tarjeta_memoria": {
       "nombre": "Tarjeta de memoria con temas de bandas",
       "estado": "propuesto",
       "inicial": false,
-      "nota": "2026-11-04, Bandas en el juego (gdd/bandas_en_el_juego.md). microSD o pendrive con los temas de una o varias bandas reales. Se encuentran en los escenarios como coleccionables: cada una es una misión secundaria y carga temas nuevos en item_mp4. Las bandas que se suman después del lanzamiento llegan como tarjetas nuevas. Ninguna tarjeta es necesaria para avanzar: los parlantes que bloquean tienen su tema garantizado en el MP4 (cero dead ends)."
+      "nota": "2026-11-04, Bandas en el juego (gdd/bandas_en_el_juego.md). microSD o pendrive con los temas de una o varias bandas reales. Se encuentran en los escenarios como coleccionables: cada una es una misión secundaria y carga temas nuevos en item_mp4. Las bandas que se suman después del lanzamiento llegan como tarjetas nuevas. Ninguna tarjeta es necesaria para avanzar: los parlantes que bloquean tienen su tema garantizado en el MP4 (cero dead ends). 🟡 2026-11-05: el reproductor que hackea ahora es item_mp3; falta confirmar si las tarjetas cargan temas ahí en vez de en item_mp4."
     },
     "item_ropa_rockero": {
       "nombre": "Ropa de rockero — remeras del archivo de Palito",
@@ -399,6 +399,13 @@
       "estado": "propuesto",
       "inicial": false,
       "terminal": false
+    },
+    "item_mp3": {
+      "nombre": "Reproductor MP3 de Cristian",
+      "estado": "aprobado",
+      "inicial": true,
+      "terminal": true,
+      "nota": "2026-11-05, pedido y decidido por el autor. Cristian lo tiene desde el arranque. Lee StreamingAssets/Musica/<Artista>/<tema>.mp3, reproduce como un walkman y con el rayo hackea parlantes: Kelin Duma se apaga y suena el tema elegido, se guarda en la partida y se puede volver a cambiar. Implementado en Unity (item 9 de AC, menú ReproductorMP3). Todas las canciones disponibles desde el inicio por ahora; las tarjetas de memoria podrían restringirlas más adelante."
     }
   },
   "puzzles": {
