@@ -172,7 +172,8 @@ const EN = {
     "Prompt that generated them (optional). If an image already carries it in its metadata, it's read from there.",
   "— no sale de un prompt del historial —": "— not from a prompt in the history —",
   "Se usa el prompt del historial elegido arriba.": "The history prompt chosen above is used.",
-  "Subir imágenes": "Upload images", "Arrastrá las imágenes acá, o hacé clic para elegirlas": "Drag images here, or click to choose them",
+  "Subir imágenes y animaciones": "Upload images and animations", "Arrastrá imágenes o animaciones acá, o hacé clic para elegirlas": "Drag images or animations here, or click to choose them",
+  "{n} en Animaciones y sprite sheets, más abajo. ": "{n} in Animations and sprite sheets, below. ",
   "¿De qué prompt salen?": "Which prompt are they from?",
   "El prompt se aplica a TODAS las de esta tanda. Si son de prompts distintos, subilas por separado o cargalo después en el panel de cada una.":
     "The prompt applies to ALL images in this batch. If they come from different prompts, upload them separately or add it later in each one's panel.",
@@ -1515,8 +1516,8 @@ async function abrirInterno(id) {
   }
 
   // subida
-  const file = el("input", { type: "file", accept: "image/*", multiple: "",
-                             style: "display:none" });
+  const file = el("input", { type: "file", multiple: "", style: "display:none",
+                             accept: "image/*,video/*,.gif,.apng,.mp4,.webm,.mov,.json,application/json" });
   const tprompt = el("textarea", { class: "chico",
     placeholder: t("Prompt que las generó (opcional). Si una imagen ya lo trae en los metadatos, se lee de ahí.") });
   // Si el prompt ya está en el historial (lo escribió el agente), se elige de acá:
@@ -1535,9 +1536,9 @@ async function abrirInterno(id) {
   });
   const estado = el("span", { class: "saved" });
   const infoSubida = el("div", { class: "msg", style: "display:none;margin-top:8px" });
-  const cSubir = el("div", { class: "card" }, el("h2", {}, t("Subir imágenes")),
+  const cSubir = el("div", { class: "card" }, el("h2", {}, t("Subir imágenes y animaciones")),
     el("div", {},
-    zonaSoltar(file, t("Arrastrá las imágenes acá, o hacé clic para elegirlas")),
+    zonaSoltar(file, t("Arrastrá imágenes o animaciones acá, o hacé clic para elegirlas")),
     file,
     (d.prompts && d.prompts.length)
       ? el("div", { class: "row", style: "margin:6px 0" },
@@ -1550,20 +1551,27 @@ async function abrirInterno(id) {
       el("button", { class: "primary", onclick: async () => {
         const archivos = Array.from(file.files || []);
         if (!archivos.length) return mostrarError(t("elegí al menos un archivo"));
-        const { ok, fallados } = await subirTanda(archivos, "/api/subir",
+        // Lo que se mueve va a la sección de animaciones; el resto, a la galería.
+        const esAnimacion = (f) => f.type.startsWith("video/") || /\.(gif|apng|mp4|webm|mov|json)$/i.test(f.name);
+        const imgs = await subirTanda(archivos.filter((f) => !esAnimacion(f)), "/api/subir",
           (f, data) => ({ id: d.id, nombre: f.name, data,
                           prompt: selPrompt.value ? "" : tprompt.value,
                           prompt_id: selPrompt.value }),
           (txt) => { estado.textContent = txt; });
+        const anims = await subirTanda(archivos.filter(esAnimacion), "/api/subir_animacion",
+          (f, data) => ({ id: d.id, nombre: f.name, data, datos: {} }),
+          (txt) => { estado.textContent = txt; });
         estado.textContent = "";
         // De dónde salió el prompt de cada una: es lo que evita que a los tres
         // meses nadie sepa con qué se generó una imagen.
-        const conMeta = ok.filter((r) => r.meta.origen_prompt === "los metadatos de la imagen").length;
-        const sinPrompt = ok.filter((r) => !r.meta.prompt).length;
+        const conMeta = imgs.ok.filter((r) => r.meta.origen_prompt === "los metadatos de la imagen").length;
+        const sinPrompt = imgs.ok.filter((r) => !r.meta.prompt).length;
         const detalle = el("span", {},
           conMeta ? t("{n} traían el prompt en sus metadatos. ", { n: conMeta }) : "",
-          sinPrompt ? t("◐ {n} sin prompt: cargalo en el panel de cada una. ", { n: sinPrompt }) : "");
-        resumenTanda(infoSubida, ok, fallados, detalle);
+          sinPrompt ? t("◐ {n} sin prompt: cargalo en el panel de cada una. ", { n: sinPrompt }) : "",
+          anims.ok.length ? t("{n} en Animaciones y sprite sheets, más abajo. ", { n: anims.ok.length }) : "");
+        const ok = [...imgs.ok, ...anims.ok];
+        resumenTanda(infoSubida, ok, [...imgs.fallados, ...anims.fallados], detalle);
         if (ok.length) setTimeout(() => abrir(d.id), 2200);
       } }, t("subir")), estado),
     infoSubida));
@@ -1580,7 +1588,7 @@ async function abrirInterno(id) {
   izq.append(detalleImg);
   izq.append(tarjetaPrompts(d));
 
-  // ── animaciones y hojas de sprites (personajes e items)
+  // ── animaciones y hojas de sprites
   if (d.soporta_animaciones) izq.append(tarjetaAnimaciones(d));
 
   // ── prompt de la ficha (el del .md, distinto del de cada imagen)

@@ -86,7 +86,7 @@ EXT_IMG = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
 # preview animado y su atlas de datos son EL MISMO asset en tres archivos. Por eso
 # viven en su propia subcarpeta y se agrupan por nombre de animación, no por archivo.
 SUBDIR_ANIM = "animaciones"          # subcarpeta dentro de la carpeta de la entidad
-TIPOS_ANIM = {"personajes", "items"}  # dónde tiene sentido la sección
+TIPOS_ANIM = set(TIPOS)              # cualquier entidad puede tener animaciones
 EXT_ANIM = {".png", ".webp", ".gif", ".apng", ".mp4", ".webm", ".json"}
 CLASES_ANIM = {".png": "hoja", ".webp": "hoja", ".gif": "preview", ".apng": "preview",
                ".mp4": "video", ".webm": "video", ".json": "atlas"}

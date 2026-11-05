@@ -112,6 +112,38 @@ canción baja al 25 % debajo del diálogo; después del chiste del zurdo, **cort
 vuelve a subir con la placa de cierre **#SAVETHEMUSIC** (4 s, cuadros 3685-3781) y se apaga. La escena
 termina en el cuadro 3793. **Todo lo que va a pantalla en este video es en inglés.**
 
+**El accidente, antes de entrar al cielo (2026-11-04, `INTRO VERSION 2 - accidente.blend`) 🟡 por aprobar:**
+pedido del autor, montado con `accidente_piano_blender.py`. Cuando el piano lo choca (cuadro 1459, donde `intro-4`
+se apaga), la canción corta seca y suena el golpe. Sobre el negro (8,6 s) entran las sirenas y, de fondo de ellas, la
+radio; después sigue la entrada al cielo como estaba, y la canción retoma en el punto donde se había cortado. Todo lo
+que viene después se corrió 180 cuadros (7,5 s). La misma versión agrega el parpadeo corto en `CLIP-M1` → `CLIP-M2`.
+
+**Piano largo y música celestial (2026-11-05, `INTRO VERSION 2 - accidente y cielo.blend`) 🟡 por aprobar:** montado con
+`propuestas_piano_blender.py`. El autor probó tres golpes, descartó A y B por secos y eligió el C (`SFX_piano_roto_C.mp3`),
+que sigue sonando debajo de la radio. Con el fundido a blanco entra `MUSICA_celestial.mp3`; la canción queda baja hasta
+el final del plano del cartel y vuelve a pleno al terminar `intro-6` (cuadro 1981), cuando la música celestial ya se fue.
+
+**Voz frente a la puerta (2026-11-05, `INTRO VERSION 2 - voz cielo.blend`) 🟡 por aprobar:** pedido del autor, montado con
+`voz_cielo_blender.py`. Cristian dice *"Heaven of premature deaths?"* (cuadros 1712-1791, `VOZ_CRISTIAN_cielo.wav`: Gemini TTS
+"Orus" + Seed-VC). El cartel en inglés queda silenciado y `CARTEL_ES_cielo` pasa a ser el subtítulo *"CRISTIAN: ¿El cielo de
+las muertes prematuras?"*, con el estilo de sus diálogos.
+
+**Otra toma y música celestial audible (2026-11-05, `INTRO VERSION 2 - voz cielo y celestial.blend`) 🟡 por aprobar:** montado con
+`voz_y_celestial_blender.py`. El autor rechazó la primera toma por solemne: tiene que sonar a pregunta, desconcertado y dudoso.
+Se generaron 10 opciones; la del video es provisoria hasta que elija. La celestial no se oía porque sonaba unos 10 dB debajo de la
+canción: ahora suena a 0,8 mientras habla.
+
+**Celestial más corta (2026-11-05, `INTRO VERSION 2 - celestial corta.blend`) 🟡 por aprobar:** pedido del autor. Arranca el fade en el
+cuadro 1800 y termina en el 1866, con el fin del plano de la puerta; antes seguía hasta el 1981.
+
+**Guasones más arriba (2026-11-05, `INTRO VERSION 2 - guasones arriba.blend`) 🟡 por aprobar:** pedido del autor, que no baje tanto.
+Mientras Cristian habla frente a la puerta la canción queda en 0,25, sube a 0,35 con el fin del plano y llega a pleno en el 1981. Debajo
+del clip de Gardel (cuadros 2184-2442) pasa de 0,1-0,13 a 0,25.
+
+| Quién | Inglés (audio) | Subtítulo en castellano |
+|-------|----------------|-------------------------|
+| Policía, por radio | POLICE (radio): Dispatch, Unit Twelve. There's been an accident. We've got one person dead at the scene. | POLICÍA (por radio): Central, Unidad Doce. Hubo un accidente. Tenemos una persona muerta en el lugar. |
+
 ### Versiones anteriores del diálogo
 
 - **Versión C (2026-10-08):** Cristian recordaba ("La Babosa… el rock… Me acuerdo de todo."), Morrison

@@ -589,5 +589,23 @@
     "comentarios": [],
     "prompt": "",
     "prompt_origen": ""
+  },
+  "output/items/item_porro_encendedor_y_cogolo/Alkimer_a_joint_and_a_lighter_inside_a_ziploc_bag__f57001ec-bbce-403c-bccd-abbe12827500_1.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-11-05",
+    "comentarios": [],
+    "prompt": "https://www.midjourney.com/jobs/f57001ec-bbce-403c-bccd-abbe12827500?index=1",
+    "prompt_origen": "lo escribiste vos",
+    "herramienta": "midjourney",
+    "job": "f57001ec-bbce-403c-bccd-abbe12827500",
+    "url": "https://www.midjourney.com/jobs/f57001ec-bbce-403c-bccd-abbe12827500?index=1"
+  },
+  "output/items/item_mp4/cajon-bolsa-encendedor.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-11-05",
+    "comentarios": [],
+    "prompt": "https://www.midjourney.com/jobs/f57001ec-bbce-403c-bccd-abbe12827500?index=1",
+    "prompt_origen": "lo escribiste vos",
+    "embebido": true
   }
 }

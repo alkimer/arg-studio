@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/usr/bin/env bashla
 #
 # web.sh — arranca el visor del GDD de ARG.
 #

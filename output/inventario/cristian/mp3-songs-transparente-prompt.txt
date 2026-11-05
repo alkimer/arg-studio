@@ -1,0 +1,2 @@
+Tool: built-in ImageGen
+Remove beige background and external shadows. Preserve complete device, cable, casing, button, screen UI and text. Genuine transparent alpha outside device; screen remains opaque.

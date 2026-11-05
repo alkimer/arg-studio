@@ -25,6 +25,7 @@ implementar ahora**, pero que no se deben perder.
 | # | Fecha | Idea |
 |---|-------|------|
 | 005 | 2026-09-05 | tal vez la pelea final sea con la IA , dado que fue ella quien "via ondas tambien cooptó a Kelin Duma" y es la que planeó todo . y podría entrenar un modelito chiquito con dialogos de aventruas graficas, y tirarle un prompt y que el usuario tenga que chatear cn ella hasta descubir como "apagarla" o algo así |
+| 007 | 2026-11-04 | en algun dialogo tiene que salir algo asi como "que la musica plastica no es algo nuevo , ya la creó madonna hace 30 años y medio mundo aún la idolatra" |
 
 ## Implementadas
 

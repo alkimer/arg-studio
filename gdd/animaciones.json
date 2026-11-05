@@ -284,5 +284,62 @@
     "notas": "Vista previa del loop sobre gris, a mitad de tamaño.",
     "estado": "de frente",
     "direccion": "frente"
+  },
+  "output/items/item_parlante1/animaciones/preview_accidente_y_cielo1423-2010.mp4": {
+    "origen": "subida desde la web",
+    "fecha": "2026-11-05",
+    "comentarios": []
+  },
+  "output/items/item_parlante1/animaciones/parlante1_woofer_loop/parlante1_woofer_loop_sheet.png": {
+    "animacion": "parlante1_woofer_loop",
+    "frames": 120,
+    "fps": 30,
+    "loop": true,
+    "fecha": "2026-11-05",
+    "origen": "My_first_board_woofer2mov_6o0b06iS.mp4",
+    "estado": "tres cuartos",
+    "direccion": "tres cuartos",
+    "columnas": 11,
+    "filas": 11,
+    "notas": "Parlante en tres cuartos latiendo, loop infinito: los 120 cuadros del video a 30 fps (4.0 s). Fondo negro quitado con silueta fija, marca de Luma recortada, a mitad de tamaño (200x320, múltiplos de 4)."
+  },
+  "output/items/item_parlante1/animaciones/parlante1_woofer_loop/parlante1_woofer_loop_preview.gif": {
+    "animacion": "parlante1_woofer_loop",
+    "frames": 120,
+    "fps": 30,
+    "loop": true,
+    "fecha": "2026-11-05",
+    "origen": "My_first_board_woofer2mov_6o0b06iS.mp4",
+    "estado": "tres cuartos",
+    "direccion": "tres cuartos",
+    "columnas": "",
+    "filas": "",
+    "notas": "Vista previa del loop sobre gris."
+  },
+  "output/items/item_parlante1/animaciones/parlante1_woofer_ondas_loop/parlante1_woofer_ondas_loop_sheet.png": {
+    "animacion": "parlante1_woofer_ondas_loop",
+    "frames": 120,
+    "fps": 30,
+    "loop": true,
+    "fecha": "2026-11-05",
+    "origen": "My_first_board_woofer2mov_6o0b06iS.mp4",
+    "estado": "tres cuartos con ondas",
+    "direccion": "tres cuartos",
+    "columnas": 11,
+    "filas": 11,
+    "notas": "Parlante en tres cuartos latiendo, loop infinito: los 120 cuadros del video a 30 fps (4.0 s). Fondo negro quitado con silueta fija y ondas de sonido conservadas (alfa por brillo), marca de Luma recortada, a mitad de tamaño (296x320, múltiplos de 4)."
+  },
+  "output/items/item_parlante1/animaciones/parlante1_woofer_ondas_loop/parlante1_woofer_ondas_loop_preview.gif": {
+    "animacion": "parlante1_woofer_ondas_loop",
+    "frames": 120,
+    "fps": 30,
+    "loop": true,
+    "fecha": "2026-11-05",
+    "origen": "My_first_board_woofer2mov_6o0b06iS.mp4",
+    "estado": "tres cuartos con ondas",
+    "direccion": "tres cuartos",
+    "columnas": "",
+    "filas": "",
+    "notas": "Vista previa del loop sobre gris."
   }
 }

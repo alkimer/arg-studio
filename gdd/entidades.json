@@ -393,6 +393,12 @@
       "estado": "aprobado",
       "inicial": false,
       "terminal": false
+    },
+    "item_porro_encendedor_y_cogolo": {
+      "nombre": "porro encendedor y cogolo",
+      "estado": "propuesto",
+      "inicial": false,
+      "terminal": false
     }
   },
   "puzzles": {
