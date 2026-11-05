@@ -84,4 +84,7 @@ proyecto"**, y los verbos viven en una subsección adentro. `§10` obligaba a bu
   y es de donde sale la línea "ya descartado" de los encargos.
 - **Cuando el autor pide un walkthrough**, es la narración paso a paso de cada acción del protagonista
   —verbo y objeto—, no un resumen de diseño. Van a `gdd/walkthroughs/`.
+- **"MP3" y "MP4" son el mismo aparato**: el reproductor de Cristian, `item_mp3` (`item_mp4` está descartado).
+  El autor usa los dos nombres indistintamente; no los trates como dos objetos. Las menciones al "MP4" en
+  `gdd/ideas/`, `gdd/debates/` y `gdd/opiniones/` son históricas y hablan de este mismo aparato.
 - **Las locaciones son lugares reales** de Bahía Blanca y su zona. Ver `gdd/locaciones.md`.

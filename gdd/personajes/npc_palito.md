@@ -48,7 +48,7 @@
 ## 6. Función en el juego
 
 - **Qué bloquea** 📗 — El acceso a los instrumentos, al material de la banda y al MP4. Sin él el juego no avanza.
-- **Qué entrega** 📗 — Instrumentos, pósters e información de La Babosa para identificar a los ex integrantes, y el **MP4 con una canción**. A cambio de: reconocer a Tocho como no-Latiner mediante la púa.
+- **Qué entrega** 📗 — Instrumentos, pósters e información de La Babosa para identificar a los ex integrantes, y el **MP4 con una canción**. A cambio de: reconocer a Tocho como no-Latiner mediante la púa. 🟡 **MP4 y MP3 son el mismo aparato** (`item_mp3`, ver `CLAUDE.md`) y Cristian lo tiene desde el arranque: falta decidir qué entrega Palito en su lugar (¿la primera canción?).
 - **Habilidad que aporta** 🟡 — No es miembro de la banda, pero es el **archivo**: durante todo el juego se le puede consultar qué canción sirve para quién, que es la clave de la mecánica de conversión. Es el sistema de pistas con cara.
 - **Qué le devuelve la memoria** — n/a: **nunca la perdió** 📗. Es el contrapunto de todo el reparto.
 

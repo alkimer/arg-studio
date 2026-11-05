@@ -7,7 +7,7 @@
 ## Qué es
 
 Un parlante en algún lugar de cada escenario pasando una canción de Kelin Duma. Cristian le aplica
-el MP4 (`item_mp4`) y lo cambia por música real.
+el MP3 (`item_mp3`) y lo cambia por música real.
 
 ## Arte
 
@@ -27,7 +27,7 @@ el MP4 (`item_mp4`) y lo cambia por música real.
 ## En Adventure Creator
 
 - Un **hotspot** por escenario, con respuestas a Mirar, Usar, Hablar y Patear, y una respuesta para
-  cualquier ítem que no sea el MP4.
+  cualquier ítem que no sea el MP3.
 - El estado se guarda en una variable por parlante, con `Remember Animator` y `Remember Hotspot`.
 
 ## Dónde va

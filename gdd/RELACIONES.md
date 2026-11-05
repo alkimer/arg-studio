@@ -63,7 +63,7 @@
 
 - **Puzzles:** `pz_el_golpe_ritmico` 🟡, `pz_la_camioneta` 🟡, `pz_la_pared_secreta` 🟡, `pz_la_prueba_de_palito` 🟡
 - **NPCs:** `npc_palito`, `npc_tocho`
-- **Items en juego:** `item_disco_la_babosa`, `item_material_babosa`, `item_mp4`, `item_ropa_rockero`
+- **Items en juego:** `item_disco_la_babosa`, `item_material_babosa`, `item_ropa_rockero`
 
 ### `esc_lopez_lecube` — López Lecube — camino y parada de combustible 🟢
 
@@ -119,7 +119,7 @@
 | `item_llaves_casa` | 🟢 | `pz_la_ropa` | `pz_entrar_a_la_casa` |
 | `item_material_babosa` | 🟡 | `pz_la_pared_secreta` | `pz_el_apellido` |
 | `item_mp3` | 🟢 | *inicial* | — |
-| `item_mp4` | 🟡 | `pz_la_pared_secreta` | — |
+| `item_mp4` | ⚫ | — | — |
 | `item_ouija` | ⚫ | — | — |
 | `item_parlante1` | 🟢 | — | — |
 | `item_porro_encendedor_y_cogolo` | 🟡 | — | — |

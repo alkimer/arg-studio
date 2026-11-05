@@ -219,6 +219,8 @@ esta ruta **el interruptor de voz se muda acá**, a la tapera. Hay que actualiza
 **Se va con:** instrumentos · `item_disco_la_babosa` (con las letras impresas — el objeto que
 después permite cotejar el epitafio) · material de la banda como munición · el MP4.
 
+🟡 **MP4 y MP3 son el mismo aparato** (`item_mp3`, ver `CLAUDE.md`) y Cristian lo tiene desde el arranque: falta decidir qué entrega Palito en su lugar (¿la primera canción?).
+
 ### `pz_la_camioneta` — "La Kelin" · Media · cadena 3 · ⭐ plant
 
 De la tapera a Felipe Solá hay distancia real. Palito tiene guardada **la vieja camioneta de La

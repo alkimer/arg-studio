@@ -30,7 +30,7 @@ así que el que financia no ve la mecánica que sostiene el resto de la partida.
 - **Maira baja a la morgue** 📗 a firmar el papeleo del difunto. Tocho, ya lúcido, **la reconoce; ella no lo reconoce a él.** Esa
   escena muestra **el problema que el loop resuelve** sin resolverlo.
 - **Palito enuncia la mecánica** 📗 y entrega el **MP4** y los instrumentos: el demo termina
-  *equipado* para el loop.
+  *equipado* para el loop. 🟡 **MP4 y MP3 son el mismo aparato** (`item_mp3`, ver `CLAUDE.md`) y Cristian lo tiene desde el arranque: falta decidir qué entrega Palito en su lugar (¿la primera canción?).
 - El demo no demuestra el juego: lo **plantea y te equipa**. Es una promesa legible, pero conviene
   que el material de fundraising (el pitch escrito, no el demo) explique el loop con claridad.
 

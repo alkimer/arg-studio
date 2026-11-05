@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | escenarios | 9 | 7 | 0 | 0 | 16 |
 | personajes | 9 | 3 | 1 | 1 | 14 |
-| items | 6 | 7 | 0 | 10 | 23 |
+| items | 6 | 6 | 0 | 11 | 23 |
 | puzzles | 5 | 15 | 0 | 4 | 24 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
@@ -69,7 +69,7 @@
 - `item_etiqueta_cristian` — Etiqueta de óbito — CRISTIAN GUTIÉRREZ
 - `item_la_babosa_banda` — la_babosa_banda
 - `item_llaves_casa` — Llaves de la casa de los padres
-- `item_mp3` — Reproductor MP3 de Cristian
+- `item_mp3` — Reproductor MP3 de Cristian (también "el MP4": mismo aparato)
 - `item_parlante1` — parlante1
 - `item_servilleta` — Servilleta del BAR 27 — el diario de misión
 
@@ -78,10 +78,9 @@
 - `item_disco_la_babosa` — Disco de La Babosa con las letras impresas · El objeto con el que se coteja el epitafio.
 - `item_gibson` — Gibson Les Paul de Tocho · Los instrumentos de Palito son de otros; esta es la suya.
 - `item_material_babosa` — Material de La Babosa — pósters, fotos, créditos
-- `item_mp4` — MP4 de Palito — el reproductor · 2026-11-05, decidido por el autor: son dos aparatos. Hackear parlantes y poner música real pasó a item_mp3, que Cristian tiene desde el arranque; este MP4 de Palito sigue aparte y su función queda por definir. Antes (2026-11-04, Bandas en el juego): era el reproductor que sacaba a Kelin Duma y se cargaba con item_tarjeta_memoria.
 - `item_porro_encendedor_y_cogolo` — porro encendedor y cogolo
 - `item_ropa_rockero` — Ropa de rockero — remeras del archivo de Palito · Acá pasa el cambio de voz de Tocho (R10).
-- `item_tarjeta_memoria` — Tarjeta de memoria con temas de bandas · 2026-11-04, Bandas en el juego (gdd/bandas_en_el_juego.md). microSD o pendrive con los temas de una o varias bandas reales. Se encuentran en los escenarios como coleccionables: cada una es una misión secundaria y carga temas nuevos en item_mp4. Las bandas que se suman después del lanzamiento llegan como tarjetas nuevas. Ninguna tarjeta es necesaria para avanzar: los parlantes que bloquean tienen su tema garantizado en el MP4 (cero dead ends). 🟡 2026-11-05: el reproductor que hackea ahora es item_mp3; falta confirmar si las tarjetas cargan temas ahí en vez de en item_mp4.
+- `item_tarjeta_memoria` — Tarjeta de memoria con temas de bandas · 2026-11-04, Bandas en el juego (gdd/bandas_en_el_juego.md). microSD o pendrive con los temas de una o varias bandas reales. Se encuentran en los escenarios como coleccionables: cada una es una misión secundaria y carga temas nuevos en item_mp3. Las bandas que se suman después del lanzamiento llegan como tarjetas nuevas. Ninguna tarjeta es necesaria para avanzar: los parlantes que bloquean tienen su tema garantizado en el reproductor (cero dead ends). 2026-11-05: MP3 y MP4 son el mismo aparato, así que las tarjetas cargan en item_mp3.
 
 ## Puzzles
 
@@ -102,7 +101,7 @@
 - `pz_el_tablado` — Para qué es esa madera
 - `pz_entrar_a_la_casa` — Entrar a la casa
 - `pz_la_camioneta` — La Kelin
-- `pz_la_pared_secreta` — La pared secreta
+- `pz_la_pared_secreta` — La pared secreta · 🟡 2026-11-05: se sacó item_mp4 de lo que otorga, porque MP3 y MP4 son el mismo aparato y Cristian lo tiene desde el arranque. Falta decidir qué entrega Palito en su lugar.
 - `pz_la_prueba_de_palito` — ¿Y vos qué sabés de rock?
 - `pz_la_tablatura` — El código es un riff
 - `pz_la_tablilla` — Números que son música

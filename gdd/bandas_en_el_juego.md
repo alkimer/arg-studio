@@ -33,9 +33,8 @@ licencia firmada, música hecha por humanos y el mp3. Una banda *rechazada* llev
 
 | Pieza | Qué es | Dónde está |
 |-------|--------|-----------|
-| `item_mp3` | El reproductor de Cristian, desde el arranque: con el rayo saca a Kelin y pone música real | Registro, aprobado; funcionando en Unity |
-| `item_mp4` | MP4 de Palito: aparato aparte, función por definir | Registro, ítem propuesto |
-| `item_tarjeta_memoria` | microSD o pendrive con temas de bandas; coleccionable que carga temas nuevos en el MP4 | Registro, ítem propuesto |
+| `item_mp3` | El reproductor de Cristian, desde el arranque: con el rayo saca a Kelin y pone música real. "MP3" y "MP4" son el mismo aparato | Registro, aprobado; funcionando en Unity |
+| `item_tarjeta_memoria` | microSD o pendrive con temas de bandas; coleccionable que carga temas nuevos en el reproductor (`item_mp3`) | Registro, ítem propuesto |
 | El parlante kelindumático | Objeto del escenario, un hotspot por escenario | Arte compartido en `output/bandas/parlante/` |
 | Afiches con QR | Uno por banda, texturas en las paredes | Pendiente |
 | El puntaje (Vúmetro u otro nombre) | Va en la interfaz, no en el inventario | Pendiente |
@@ -48,9 +47,8 @@ licencia firmada, música hecha por humanos y el mp3. Una banda *rechazada* llev
 
 ## Abierto 🟡
 
-- **Para qué sirve el MP4 de Palito.** Decidido por el autor el 2026-11-05: Cristian arranca con su MP3 y el
-  MP4 es otro aparato, con función por definir. Tampoco está decidido si las tarjetas de memoria cargan temas
-  en el MP3 o en el MP4.
+- **Qué entrega Palito.** Decidido por el autor el 2026-11-05: MP3 y MP4 son el mismo aparato y Cristian lo
+  tiene desde el arranque, así que Palito ya no puede entregarlo. Falta decidir qué le da en su lugar.
 - **El puntaje.** Nombre (Vúmetro, Decibeles de memoria, Amperaje…) y si se ve todo el tiempo o se
   descubre al final.
 - **La canción correcta para cada NPC** según el género (tango, cumbia, punk…), como puzzle de

@@ -28,7 +28,7 @@
       "hecha": false,
       "comentarios": [],
       "titulo": "Reproductor: diseño visual",
-      "detalle": "Cómo se ve el reproductor de Cristian: carcasa, pantallita, botones y dónde va el QR de la banda que suena. En v06 es el MP4 chino de Palito.",
+      "detalle": "Cómo se ve el reproductor de Cristian: carcasa, pantallita, botones y dónde va el QR de la banda que suena. MP3 y MP4 son el mismo aparato (item_mp3).",
       "area": "arte",
       "fase": "rebanada vertical"
     },

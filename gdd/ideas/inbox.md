@@ -26,6 +26,9 @@ implementar ahora**, pero que no se deben perder.
 |---|-------|------|
 | 005 | 2026-09-05 | tal vez la pelea final sea con la IA , dado que fue ella quien "via ondas tambien cooptó a Kelin Duma" y es la que planeó todo . y podría entrenar un modelito chiquito con dialogos de aventruas graficas, y tirarle un prompt y que el usuario tenga que chatear cn ella hasta descubir como "apagarla" o algo así |
 | 007 | 2026-11-04 | en algun dialogo tiene que salir algo asi como "que la musica plastica no es algo nuevo , ya la creó madonna hace 30 años y medio mundo aún la idolatra" |
+| 008 | 2026-11-05 | ahora que tenemos un reproductor de mp3 en algun puzzle podemos hacer que sea necesario poner los graves y el volumen al mázimo para que la vibracion mueva algo o rompa algo |
+| 009 | 2026-11-05 | el mp3 tambien puede grabar sonidos, que nos sirva para grabar algo y reproducirlo para destrabar algo |
+| 010 | 2026-11-05 | puede haber un duelo final con kelin duma, el con la computadora y yo con una guitarra .. hay que pensar como sería .. |
 
 ## Implementadas
 

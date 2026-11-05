@@ -326,16 +326,16 @@
       "nota": "El objeto con el que se coteja el epitafio."
     },
     "item_mp4": {
-      "nombre": "MP4 de Palito — el reproductor",
-      "estado": "propuesto",
+      "nombre": "MP4 — es el mismo aparato que item_mp3",
+      "estado": "descartado",
       "terminal": true,
-      "nota": "2026-11-05, decidido por el autor: son dos aparatos. Hackear parlantes y poner música real pasó a item_mp3, que Cristian tiene desde el arranque; este MP4 de Palito sigue aparte y su función queda por definir. Antes (2026-11-04, Bandas en el juego): era el reproductor que sacaba a Kelin Duma y se cargaba con item_tarjeta_memoria."
+      "nota": "2026-11-05, decidido por el autor: MP3 y MP4 son el mismo aparato, los nombres se usan indistintamente. El ítem vigente es item_mp3; no proponer un segundo reproductor. Esto reemplaza lo anotado antes el mismo día (\"son dos aparatos\"). 🟡 Abierto: el canon decía que Palito entrega el MP4 con una sola canción, pero Cristian lo tiene desde el arranque; falta decidir qué entrega Palito en su lugar."
     },
     "item_tarjeta_memoria": {
       "nombre": "Tarjeta de memoria con temas de bandas",
       "estado": "propuesto",
       "inicial": false,
-      "nota": "2026-11-04, Bandas en el juego (gdd/bandas_en_el_juego.md). microSD o pendrive con los temas de una o varias bandas reales. Se encuentran en los escenarios como coleccionables: cada una es una misión secundaria y carga temas nuevos en item_mp4. Las bandas que se suman después del lanzamiento llegan como tarjetas nuevas. Ninguna tarjeta es necesaria para avanzar: los parlantes que bloquean tienen su tema garantizado en el MP4 (cero dead ends). 🟡 2026-11-05: el reproductor que hackea ahora es item_mp3; falta confirmar si las tarjetas cargan temas ahí en vez de en item_mp4."
+      "nota": "2026-11-04, Bandas en el juego (gdd/bandas_en_el_juego.md). microSD o pendrive con los temas de una o varias bandas reales. Se encuentran en los escenarios como coleccionables: cada una es una misión secundaria y carga temas nuevos en item_mp3. Las bandas que se suman después del lanzamiento llegan como tarjetas nuevas. Ninguna tarjeta es necesaria para avanzar: los parlantes que bloquean tienen su tema garantizado en el reproductor (cero dead ends). 2026-11-05: MP3 y MP4 son el mismo aparato, así que las tarjetas cargan en item_mp3."
     },
     "item_ropa_rockero": {
       "nombre": "Ropa de rockero — remeras del archivo de Palito",
@@ -401,11 +401,11 @@
       "terminal": false
     },
     "item_mp3": {
-      "nombre": "Reproductor MP3 de Cristian",
+      "nombre": "Reproductor MP3 de Cristian (también \"el MP4\": mismo aparato)",
       "estado": "aprobado",
       "inicial": true,
       "terminal": true,
-      "nota": "2026-11-05, pedido y decidido por el autor. Cristian lo tiene desde el arranque. Lee StreamingAssets/Musica/<Artista>/<tema>.mp3, reproduce como un walkman y con el rayo hackea parlantes: Kelin Duma se apaga y suena el tema elegido, se guarda en la partida y se puede volver a cambiar. Implementado en Unity (item 9 de AC, menú ReproductorMP3). Todas las canciones disponibles desde el inicio por ahora; las tarjetas de memoria podrían restringirlas más adelante."
+      "nota": "MP3 y MP4 son el mismo aparato, decidido por el autor el 2026-11-05. 2026-11-05, pedido y decidido por el autor. Cristian lo tiene desde el arranque. Lee StreamingAssets/Musica/<Artista>/<tema>.mp3. No tiene parlante propio (decisión del autor, 2026-11-05): es un control remoto de los parlantes hackeados de la escena, y sin ninguno el tema queda seleccionado y no suena. Con el rayo hackea parlantes: Kelin Duma se apaga y suena el tema elegido, se guarda en la partida y se puede volver a cambiar. Implementado en Unity (item 9 de AC, menú ReproductorMP3). Todas las canciones disponibles desde el inicio por ahora; las tarjetas de memoria podrían restringirlas más adelante."
     }
   },
   "puzzles": {
@@ -592,14 +592,14 @@
       ],
       "items_otorgados": [
         "item_ropa_rockero",
-        "item_mp4",
         "item_material_babosa",
         "item_disco_la_babosa"
       ],
       "desbloquea": [
         "pz_la_camioneta"
       ],
-      "ficha": "gdd/demo_puzzles.md"
+      "ficha": "gdd/demo_puzzles.md",
+      "nota": "🟡 2026-11-05: se sacó item_mp4 de lo que otorga, porque MP3 y MP4 son el mismo aparato y Cristian lo tiene desde el arranque. Falta decidir qué entrega Palito en su lugar."
     },
     "pz_la_camioneta": {
       "nombre": "La Kelin",
