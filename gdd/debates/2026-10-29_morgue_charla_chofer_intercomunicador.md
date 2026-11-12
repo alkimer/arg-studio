@@ -61,9 +61,12 @@
 > dos.
 
 **3 · "¿Y usted adónde va?"** *(se va al elegirla)*
-> **CHOFER:** A López Lecube. Llevo a Juan Pérez, el de la camilla de al lado.
-> **CRISTIAN:** ¿Al lado de qué?
-> **CHOFER:** Al lado de donde sea que estés vos. Yo no veo nada. No veo nunca a nadie. Es el sistema.
+> **CHOFER:** ¿Y yo qué sé? Eso está en la planilla. Me entero cuando paso a buscar el cuerpo.
+
+*2026-11-12 (autor): el chofer no dice el destino ni el nombre del cuerpo. López Lecube lo descubre Cristian
+leyendo la planilla (`pz_leer_la_planilla`); si lo dice el chofer, la planilla pierde su razón de ser. Versión
+anterior: "A López Lecube. Llevo a Juan Pérez, el de la camilla de al lado." + "¿Al lado de qué?" / "Al lado de
+donde sea que estés vos. Yo no veo nada. No veo nunca a nadie. Es el sistema."*
 
 **4 · "¿No me podría llevar?"** *(queda; la segunda vez escala)*
 > **CRISTIAN:** ¿Y no me podría llevar? Aunque sea hasta la ruta. Yo, en principio, no molesto.
