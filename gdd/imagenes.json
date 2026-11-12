@@ -618,5 +618,15 @@
     "herramienta": "chatgpt",
     "modelo": "desconocido",
     "embebido": true
+  },
+  "output/mapas/mapa_general/mapa-general-v2.png": {
+    "comentarios": [],
+    "fecha": "2026-11-12",
+    "origen": "generada por MCP (gemini)",
+    "prompt": "(prompt no disponible: imagen entregada por el autor)",
+    "prompt_origen": "el historial de prompts (mapa general v2)",
+    "prompt_id": "mapa_general__mapa_general_v2",
+    "herramienta": "gemini",
+    "embebido": true
   }
 }

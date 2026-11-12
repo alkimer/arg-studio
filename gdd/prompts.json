@@ -1087,5 +1087,19 @@
         "output/items/item_mp3/mp3_player.png"
       ]
     }
+  ],
+  "mapa_general": [
+    {
+      "id": "mapa_general__mapa_general_v2",
+      "fecha": "2026-11-12",
+      "etiqueta": "mapa general v2",
+      "herramienta": "gemini",
+      "prompt": "(prompt no disponible: imagen entregada por el autor)",
+      "estado": "generado",
+      "nota": "Generada por el autor en Gemini; prompt no registrado. Reemplaza a mapa-la-babosa-v1 en el juego.",
+      "imagenes": [
+        "output/mapas/mapa_general/mapa-general-v2.png"
+      ]
+    }
   ]
 }

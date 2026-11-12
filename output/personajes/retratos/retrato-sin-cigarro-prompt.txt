@@ -1,0 +1,2 @@
+Tool: built-in ImageGen
+Edit the provided portrait: remove ONLY the cigarette tucked behind the ear on the right side of the image and all smoke from that cigarette. Reconstruct the small affected background/hair/ear area naturally. Preserve the exact man's identity, facial features, expression, mustache, hair, ears, neck, painterly brushwork, colors, lighting, background and original composition. No other changes. Keep the original opaque pale gray beige background.

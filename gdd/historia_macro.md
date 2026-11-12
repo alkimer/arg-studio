@@ -169,6 +169,22 @@
 - Duración objetivo de partida:
 ### Sistema de interacción: BARRA DE VERBOS · 9 verbos
 
+🟢 **2026-11-12 — Decisión del autor: en Adventure Creator la interacción es `Choose Hotspot Then
+Interaction`.** Primero se hace clic en el objeto y ahí aparece el menú con los verbos que ese objeto
+acepta (menú `Interaction` de AC). Reemplaza la barra fija de abajo como forma de elegir el verbo. Lo
+que sigue de esta sección (el set de verbos, `Usar` como combinación, los verbos efímeros) se conserva;
+**la regla 1 ("los verbos están siempre en pantalla") queda superada**: ahora el jugador ve solo los
+verbos que el hotspot acepta, y eso cambia las dos leyes del verbo efímero (un verbo que aparece en el
+menú de un objeto ya avisa que ahí se puede hacer algo).
+
+🟢 **2026-11-12 — La rueda de acciones (decisión del autor).** El menú que se abre al hacer clic en un
+objeto es una **rueda punk de seis gajos** con una X central para cerrar (arte en
+`output/ui/rueda-acciones/`). Los seis verbos, en sentido horario desde arriba: **Mirar, Examinar, Usar,
+Empujar, Hablar, Agarrar**. Cada gajo tiene tres estados: crema (disponible), rojo (el mouse encima) y
+gris (ese objeto no acepta el verbo). `Arrastrar` pasó a llamarse `Empujar`. Este set de seis reemplaza en
+la práctica a los nueve de Thimbleweed de esta sección; falta decidir si `Abrir`, `Cerrar`, `Dar` y
+`Tirar` vuelven en algún momento o se resuelven con estos seis.
+
 🟢 **Decidido por el autor (R15).** Reemplaza la decisión R13 de cursor contextual.
 
 | Verbo | Función principal |

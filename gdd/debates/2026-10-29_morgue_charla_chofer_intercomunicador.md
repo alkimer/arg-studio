@@ -115,3 +115,76 @@ donde sea que estés vos. Yo no veo nada. No veo nunca a nadie. Es el sistema."*
    alguien que no sabe lo que perdió. Si es demasiado temprano, se saca sin tocar el puzzle.
 3. 🟡 **Qué pasa después de la luz verde** (apretar HABLAR de nuevo, esconderse en la camilla, el chofer
    abre el portón) queda para el próximo pedido.
+
+## 2026-11-12 — El botón READY del intercomunicador (pedido del autor)
+
+READY es lo que avisa al chofer que hay un pasajero listo. El chofer lo explica en la opción 5 y el
+intercomunicador lo castiga si se toca antes de tiempo.
+
+**Opción 5** — la línea del detector cambia y se suma una:
+> **CHOFER:** El detector de carga, la caja de la luz roja, siente el peso y se pone en verde. Ahí me tocan
+> READY en el intercomunicador y me vibra el reloj.
+> *(…"Yo abro el portón…")*
+> **CHOFER:** Pero ojo: READY se toca recién cuando la camilla está arriba, con el cuerpo, y la luz en verde.
+> Ni un segundo antes. Si salgo de gusto, me pongo de mal humor. Y de mal humor manejo peor.
+
+**Opción 8** — *"Cuando se ponga verde la luz y me toquen READY, voy."*
+
+**READY sin la camilla en la plataforma, primera vez** (variable global `ChoferSeQuejoReady`):
+> **CHOFER:** ¿Qué tocás? La plataforma está vacía, la luz está en rojo y yo ya me estaba poniendo el cinturón.
+> **CHOFER:** Me estás haciendo perder el tiempo, flaco. READY se toca cuando hay un pasajero arriba y la luz
+> está en verde. Antes, no. ¿Se entiende o te lo mando por fax?
+> **CRISTIAN:** Clarísimo. En principio.
+
+**READY sin la camilla, de la segunda vez en adelante** (no llama al chofer):
+> **CRISTIAN:** Mejor no molestar al chofer hasta que esté todo listo. Es bastante mala onda… y yo ya tengo
+> suficiente con estar muerto.
+
+**READY con la luz verde** — 🟡 provisorio hasta que exista la escena del traslado:
+> **CHOFER:** Luz verde. Recibido, voy para allá.
+
+La línea vieja de READY (*"¿READY? Yo nunca estuve ready para nada. Mejor no lo toco."*) salió.
+
+## 2026-11-12 — Sin pertenencias no empuja la camilla (pedido del autor)
+
+🟢 **Pedido explícito del autor**, implementado en Unity (interacción *Camilla derecha: Arrastrar*, verbo Empujar).
+Cierra el agujero de irse de la morgue sin el mapa ni las llaves que se necesitan después
+(ver `gdd/opiniones/2026-11-12_morgue_saltear_pasos_gemini.md`).
+
+- **Chequeo:** si Cristian no tiene **las llaves** (`item` Llaves, id 6 de AC) no empuja. Alcanza con las
+  llaves porque el cajón 37 entrega las cuatro cosas juntas (mapa, celular, billetera, llaves).
+- **Línea:** *"Si me voy a ir de acá, no me voy con los bolsillos vacíos. Sin llaves, sin billetera y sin
+  celular no llego ni a la esquina. Mis cosas tienen que estar guardadas en algún lado."*
+- No es un dead end: la camilla no se mueve y el verbo sigue disponible; la pista al cajón es el
+  **PB: #37** de su ficha.
+
+## 2026-11-12 — La luz verde pide la ficha de Juan Pérez (pedido del autor)
+
+🟢 **Idea del autor (el chip)**, completada con dos piezas de `gdd/opiniones/2026-11-12_morgue_ficha_luz_gemini.md`
+(la puteada de la ART al tocar READY en rojo, y la reacción al empujar, sin pantalla nueva). Implementado en Unity.
+
+- **Variable global `FichaEnCamilla`** (id 11): 0 ninguna · 1 Juan Pérez · 2 Cristian (arranca en 2).
+- **La regla, en boca del chofer** (Opción 5, después de "READY se toca recién…"):
+  *"Es un sofisticado sistema automatizado: cada ficha de camilla tiene un chip. La máquina lo lee y, si no
+  coincide con el próximo traslado de la planilla, la luz no se pone verde ni aunque le subas un elefante."* —
+  Cristian: *"¿Y quién es el próximo?"* — *"¿Y yo qué sé? Está en la planilla. Yo leo el reloj, flaco."*
+  El chofer **no dice el nombre**: para saber que es Juan Pérez hay que leer la planilla.
+- **Sacar la ficha** de su camilla (Usar): va al inventario la que esté puesta; la camilla queda sin ficha.
+- **Poner una ficha** (ítem sobre la Camilla derecha): Juan → *"Listo: a partir de ahora, Juan Pérez. Un
+  gusto, Juan. Perdón por lo del nombre."*; Cristian → *"Vuelvo a ser Cristian Gutiérrez. Por ahora."*; si ya
+  tiene una: *"Ya tiene una ficha pegada. Primero tendría que sacar esa."*
+- **La luz** se pone verde solo con la camilla en la plataforma **y** `FichaEnCamilla = 1`. Se recalcula al
+  empujar, al sacar y al poner la ficha.
+- **Empujar con otra ficha:** *"Rojo. Peso tiene… ¿Qué más quiere esta máquina? ¿El DNI?"*
+- **READY con la camilla arriba y la luz en rojo:** el chofer: *"¿Qué tocás? La luz está en rojo. Peso hay, sí,
+  pero el chip de la ficha no coincide con el traslado. Si me llevo el paquete equivocado, la ART me corta los
+  víveres y el camillero me lo refriega diez años. Ficha correcta, luz verde, READY. En ese orden."* —
+  Cristian: *"Ficha correcta. Anotado, en principio."*
+
+## 2026-11-12 — Mirar no camina, Examinar sí (pedido del autor)
+
+- **Mirar** está en todos los hotspots, describe lo que es y **no hace caminar** (solo gira hacia el objeto).
+  Nuevos: Cajonera, Parlante.
+- **Examinar** camina hasta el objeto. Lo que no se puede leer de lejos pasó a Examinar: las dos fichas y la
+  planilla. Su Mirar ahora describe de lejos (*"Desde acá son garabatos."*).
+- La ficha de la camilla de Cristian, al Examinarla, lee la que esté puesta (Juan o Cristian).

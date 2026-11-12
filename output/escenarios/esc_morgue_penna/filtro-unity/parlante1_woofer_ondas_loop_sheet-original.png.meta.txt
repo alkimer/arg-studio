@@ -1,0 +1,4409 @@
+fileFormatVersion: 2
+guid: 246b8571352f34791bce3c17cdbb8fed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2410030341516127487
+    second: parlante1_woofer_ondas_loop_sheet_0
+  - first:
+      213: -2355678642115026877
+    second: parlante1_woofer_ondas_loop_sheet_1
+  - first:
+      213: -29293281934552615
+    second: parlante1_woofer_ondas_loop_sheet_2
+  - first:
+      213: -8793829415456926682
+    second: parlante1_woofer_ondas_loop_sheet_3
+  - first:
+      213: 4570713101349607644
+    second: parlante1_woofer_ondas_loop_sheet_4
+  - first:
+      213: 6394943064298531384
+    second: parlante1_woofer_ondas_loop_sheet_5
+  - first:
+      213: -7021836723920599198
+    second: parlante1_woofer_ondas_loop_sheet_6
+  - first:
+      213: 2161394504975410601
+    second: parlante1_woofer_ondas_loop_sheet_7
+  - first:
+      213: 3966328629179427604
+    second: parlante1_woofer_ondas_loop_sheet_8
+  - first:
+      213: 1726245613724369110
+    second: parlante1_woofer_ondas_loop_sheet_9
+  - first:
+      213: 4660410810351688328
+    second: parlante1_woofer_ondas_loop_sheet_10
+  - first:
+      213: -8019454580643199353
+    second: parlante1_woofer_ondas_loop_sheet_11
+  - first:
+      213: -40194095634925736
+    second: parlante1_woofer_ondas_loop_sheet_12
+  - first:
+      213: 379958348897530445
+    second: parlante1_woofer_ondas_loop_sheet_13
+  - first:
+      213: 2177770821744998269
+    second: parlante1_woofer_ondas_loop_sheet_14
+  - first:
+      213: 7938976646208845143
+    second: parlante1_woofer_ondas_loop_sheet_15
+  - first:
+      213: -8170614526729943830
+    second: parlante1_woofer_ondas_loop_sheet_16
+  - first:
+      213: -1921722209084133314
+    second: parlante1_woofer_ondas_loop_sheet_17
+  - first:
+      213: 6483054723923079126
+    second: parlante1_woofer_ondas_loop_sheet_18
+  - first:
+      213: 4817633345268132361
+    second: parlante1_woofer_ondas_loop_sheet_19
+  - first:
+      213: -8570585241452729502
+    second: parlante1_woofer_ondas_loop_sheet_20
+  - first:
+      213: -7337147873790630347
+    second: parlante1_woofer_ondas_loop_sheet_21
+  - first:
+      213: -1406015606705143650
+    second: parlante1_woofer_ondas_loop_sheet_22
+  - first:
+      213: 340950457436297527
+    second: parlante1_woofer_ondas_loop_sheet_23
+  - first:
+      213: 3070272621009655154
+    second: parlante1_woofer_ondas_loop_sheet_24
+  - first:
+      213: -5829200958558717485
+    second: parlante1_woofer_ondas_loop_sheet_25
+  - first:
+      213: -3295977534226786978
+    second: parlante1_woofer_ondas_loop_sheet_26
+  - first:
+      213: -1778255675663701772
+    second: parlante1_woofer_ondas_loop_sheet_27
+  - first:
+      213: 6340241044464424548
+    second: parlante1_woofer_ondas_loop_sheet_28
+  - first:
+      213: 3507481436498120574
+    second: parlante1_woofer_ondas_loop_sheet_29
+  - first:
+      213: 9044911288884378959
+    second: parlante1_woofer_ondas_loop_sheet_30
+  - first:
+      213: 8022291223897029923
+    second: parlante1_woofer_ondas_loop_sheet_31
+  - first:
+      213: 8505416498204971892
+    second: parlante1_woofer_ondas_loop_sheet_32
+  - first:
+      213: -6535628736430363685
+    second: parlante1_woofer_ondas_loop_sheet_33
+  - first:
+      213: 5255544702390735868
+    second: parlante1_woofer_ondas_loop_sheet_34
+  - first:
+      213: 8976292232505887049
+    second: parlante1_woofer_ondas_loop_sheet_35
+  - first:
+      213: -1641002217123204901
+    second: parlante1_woofer_ondas_loop_sheet_36
+  - first:
+      213: -1908011769674647252
+    second: parlante1_woofer_ondas_loop_sheet_37
+  - first:
+      213: 64358984111318159
+    second: parlante1_woofer_ondas_loop_sheet_38
+  - first:
+      213: -8554552233928356229
+    second: parlante1_woofer_ondas_loop_sheet_39
+  - first:
+      213: -992581273746992711
+    second: parlante1_woofer_ondas_loop_sheet_40
+  - first:
+      213: 4111724181779680570
+    second: parlante1_woofer_ondas_loop_sheet_41
+  - first:
+      213: 544310677491606764
+    second: parlante1_woofer_ondas_loop_sheet_42
+  - first:
+      213: 186896727398477357
+    second: parlante1_woofer_ondas_loop_sheet_43
+  - first:
+      213: 6479214964814758081
+    second: parlante1_woofer_ondas_loop_sheet_44
+  - first:
+      213: 5694868860883712951
+    second: parlante1_woofer_ondas_loop_sheet_45
+  - first:
+      213: 3177324193985317619
+    second: parlante1_woofer_ondas_loop_sheet_46
+  - first:
+      213: 966065128350299086
+    second: parlante1_woofer_ondas_loop_sheet_47
+  - first:
+      213: 8907374822219430750
+    second: parlante1_woofer_ondas_loop_sheet_48
+  - first:
+      213: 1896471003883693275
+    second: parlante1_woofer_ondas_loop_sheet_49
+  - first:
+      213: 9028035781493871574
+    second: parlante1_woofer_ondas_loop_sheet_50
+  - first:
+      213: 6597959743227466705
+    second: parlante1_woofer_ondas_loop_sheet_51
+  - first:
+      213: 4061484177869895700
+    second: parlante1_woofer_ondas_loop_sheet_52
+  - first:
+      213: -8246577030074947571
+    second: parlante1_woofer_ondas_loop_sheet_53
+  - first:
+      213: -9162811238550518001
+    second: parlante1_woofer_ondas_loop_sheet_54
+  - first:
+      213: 9215262855251913910
+    second: parlante1_woofer_ondas_loop_sheet_55
+  - first:
+      213: -6173169561242221104
+    second: parlante1_woofer_ondas_loop_sheet_56
+  - first:
+      213: 2990304630258547005
+    second: parlante1_woofer_ondas_loop_sheet_57
+  - first:
+      213: 3746503821926583402
+    second: parlante1_woofer_ondas_loop_sheet_58
+  - first:
+      213: -6659571861287127415
+    second: parlante1_woofer_ondas_loop_sheet_59
+  - first:
+      213: -2367986519086024548
+    second: parlante1_woofer_ondas_loop_sheet_60
+  - first:
+      213: -4119824570529007734
+    second: parlante1_woofer_ondas_loop_sheet_61
+  - first:
+      213: 1605896304085171182
+    second: parlante1_woofer_ondas_loop_sheet_62
+  - first:
+      213: 956913181686261663
+    second: parlante1_woofer_ondas_loop_sheet_63
+  - first:
+      213: -3239941888037280560
+    second: parlante1_woofer_ondas_loop_sheet_64
+  - first:
+      213: 3549492912341136353
+    second: parlante1_woofer_ondas_loop_sheet_65
+  - first:
+      213: 6412582292540750430
+    second: parlante1_woofer_ondas_loop_sheet_66
+  - first:
+      213: -8323202167123309631
+    second: parlante1_woofer_ondas_loop_sheet_67
+  - first:
+      213: 1805011492002175551
+    second: parlante1_woofer_ondas_loop_sheet_68
+  - first:
+      213: -1379461965990189631
+    second: parlante1_woofer_ondas_loop_sheet_69
+  - first:
+      213: -3937035434711033072
+    second: parlante1_woofer_ondas_loop_sheet_70
+  - first:
+      213: -1139780374656238069
+    second: parlante1_woofer_ondas_loop_sheet_71
+  - first:
+      213: 4489286636316367160
+    second: parlante1_woofer_ondas_loop_sheet_72
+  - first:
+      213: 1043893421841060780
+    second: parlante1_woofer_ondas_loop_sheet_73
+  - first:
+      213: -1822792714455623663
+    second: parlante1_woofer_ondas_loop_sheet_74
+  - first:
+      213: -8394947671554955525
+    second: parlante1_woofer_ondas_loop_sheet_75
+  - first:
+      213: 2375951320027337234
+    second: parlante1_woofer_ondas_loop_sheet_76
+  - first:
+      213: 2248148671619855102
+    second: parlante1_woofer_ondas_loop_sheet_77
+  - first:
+      213: -3075703270535730502
+    second: parlante1_woofer_ondas_loop_sheet_78
+  - first:
+      213: 7656465416687287256
+    second: parlante1_woofer_ondas_loop_sheet_79
+  - first:
+      213: -6164934679491278536
+    second: parlante1_woofer_ondas_loop_sheet_80
+  - first:
+      213: 7139295825361803946
+    second: parlante1_woofer_ondas_loop_sheet_81
+  - first:
+      213: 367860362556006456
+    second: parlante1_woofer_ondas_loop_sheet_82
+  - first:
+      213: 4410324256544297781
+    second: parlante1_woofer_ondas_loop_sheet_83
+  - first:
+      213: 9185709514351099976
+    second: parlante1_woofer_ondas_loop_sheet_84
+  - first:
+      213: 2461093814713961873
+    second: parlante1_woofer_ondas_loop_sheet_85
+  - first:
+      213: -8676039975961246214
+    second: parlante1_woofer_ondas_loop_sheet_86
+  - first:
+      213: -6243836617687929189
+    second: parlante1_woofer_ondas_loop_sheet_87
+  - first:
+      213: -7983823167342932024
+    second: parlante1_woofer_ondas_loop_sheet_88
+  - first:
+      213: 6213171648919729071
+    second: parlante1_woofer_ondas_loop_sheet_89
+  - first:
+      213: 1261514304276653519
+    second: parlante1_woofer_ondas_loop_sheet_90
+  - first:
+      213: -6155199376061615723
+    second: parlante1_woofer_ondas_loop_sheet_91
+  - first:
+      213: 8099861814216759953
+    second: parlante1_woofer_ondas_loop_sheet_92
+  - first:
+      213: 8921291184069866880
+    second: parlante1_woofer_ondas_loop_sheet_93
+  - first:
+      213: -2857350147567117591
+    second: parlante1_woofer_ondas_loop_sheet_94
+  - first:
+      213: -5387698520177602428
+    second: parlante1_woofer_ondas_loop_sheet_95
+  - first:
+      213: 7964828523286219415
+    second: parlante1_woofer_ondas_loop_sheet_96
+  - first:
+      213: 5957269744867252491
+    second: parlante1_woofer_ondas_loop_sheet_97
+  - first:
+      213: 538811456136799160
+    second: parlante1_woofer_ondas_loop_sheet_98
+  - first:
+      213: -2540042844963662137
+    second: parlante1_woofer_ondas_loop_sheet_99
+  - first:
+      213: -5481782980930023902
+    second: parlante1_woofer_ondas_loop_sheet_100
+  - first:
+      213: -7028402889079696465
+    second: parlante1_woofer_ondas_loop_sheet_101
+  - first:
+      213: -8382722836120199111
+    second: parlante1_woofer_ondas_loop_sheet_102
+  - first:
+      213: -977446812497372332
+    second: parlante1_woofer_ondas_loop_sheet_103
+  - first:
+      213: 5214754641311931724
+    second: parlante1_woofer_ondas_loop_sheet_104
+  - first:
+      213: -237390166073625444
+    second: parlante1_woofer_ondas_loop_sheet_105
+  - first:
+      213: -6734352283942739490
+    second: parlante1_woofer_ondas_loop_sheet_106
+  - first:
+      213: 5018055269892199130
+    second: parlante1_woofer_ondas_loop_sheet_107
+  - first:
+      213: -595010081553764499
+    second: parlante1_woofer_ondas_loop_sheet_108
+  - first:
+      213: -80716518048095169
+    second: parlante1_woofer_ondas_loop_sheet_109
+  - first:
+      213: -8004352222533725445
+    second: parlante1_woofer_ondas_loop_sheet_110
+  - first:
+      213: 2742381423468654698
+    second: parlante1_woofer_ondas_loop_sheet_111
+  - first:
+      213: 7601009315066644858
+    second: parlante1_woofer_ondas_loop_sheet_112
+  - first:
+      213: 5060968805867033678
+    second: parlante1_woofer_ondas_loop_sheet_113
+  - first:
+      213: 5842055647231265554
+    second: parlante1_woofer_ondas_loop_sheet_114
+  - first:
+      213: -5152349228062655665
+    second: parlante1_woofer_ondas_loop_sheet_115
+  - first:
+      213: 5008939497356807302
+    second: parlante1_woofer_ondas_loop_sheet_116
+  - first:
+      213: -3586733108009716738
+    second: parlante1_woofer_ondas_loop_sheet_117
+  - first:
+      213: -5233912167815999091
+    second: parlante1_woofer_ondas_loop_sheet_118
+  - first:
+      213: -6138094503923604991
+    second: parlante1_woofer_ondas_loop_sheet_119
+  - first:
+      213: -1038097722246058308
+    second: parlante1_woofer_ondas_loop_sheet_120
+  - first:
+      213: -1343456189085251916
+    second: parlante1_woofer_ondas_loop_sheet_121
+  - first:
+      213: 7648940655434929959
+    second: parlante1_woofer_ondas_loop_sheet_122
+  - first:
+      213: 2961056730113383825
+    second: parlante1_woofer_ondas_loop_sheet_123
+  - first:
+      213: 2355997080149512739
+    second: parlante1_woofer_ondas_loop_sheet_124
+  - first:
+      213: 9215843695360065568
+    second: parlante1_woofer_ondas_loop_sheet_125
+  - first:
+      213: -2809547997089304043
+    second: parlante1_woofer_ondas_loop_sheet_126
+  - first:
+      213: -892261179536016998
+    second: parlante1_woofer_ondas_loop_sheet_127
+  - first:
+      213: 582479335712853019
+    second: parlante1_woofer_ondas_loop_sheet_128
+  - first:
+      213: 1461307008227599179
+    second: parlante1_woofer_ondas_loop_sheet_129
+  - first:
+      213: 2925144760962890829
+    second: parlante1_woofer_ondas_loop_sheet_130
+  - first:
+      213: 5977354809068759106
+    second: parlante1_woofer_ondas_loop_sheet_131
+  - first:
+      213: -3288989011621044011
+    second: parlante1_woofer_ondas_loop_sheet_132
+  - first:
+      213: -3802609688734030769
+    second: parlante1_woofer_ondas_loop_sheet_133
+  - first:
+      213: 3780854307395316120
+    second: parlante1_woofer_ondas_loop_sheet_134
+  - first:
+      213: -2694443270177411302
+    second: parlante1_woofer_ondas_loop_sheet_135
+  - first:
+      213: 8054064087040638530
+    second: parlante1_woofer_ondas_loop_sheet_136
+  - first:
+      213: -1198660678160571011
+    second: parlante1_woofer_ondas_loop_sheet_137
+  - first:
+      213: 2966343903654916062
+    second: parlante1_woofer_ondas_loop_sheet_138
+  - first:
+      213: -8259560184663063381
+    second: parlante1_woofer_ondas_loop_sheet_139
+  - first:
+      213: -8089845702732027334
+    second: parlante1_woofer_ondas_loop_sheet_140
+  - first:
+      213: 7265667668534949198
+    second: parlante1_woofer_ondas_loop_sheet_141
+  - first:
+      213: -4084599313899605925
+    second: parlante1_woofer_ondas_loop_sheet_142
+  - first:
+      213: 2863071078948401305
+    second: parlante1_woofer_ondas_loop_sheet_143
+  - first:
+      213: -642720442603593862
+    second: parlante1_woofer_ondas_loop_sheet_144
+  - first:
+      213: 7729620854469013576
+    second: parlante1_woofer_ondas_loop_sheet_145
+  - first:
+      213: 1234450135159765000
+    second: parlante1_woofer_ondas_loop_sheet_146
+  - first:
+      213: 7757213969017405984
+    second: parlante1_woofer_ondas_loop_sheet_147
+  - first:
+      213: -7657163351932018734
+    second: parlante1_woofer_ondas_loop_sheet_148
+  - first:
+      213: -325751783649561575
+    second: parlante1_woofer_ondas_loop_sheet_149
+  - first:
+      213: -3798037194460328737
+    second: parlante1_woofer_ondas_loop_sheet_150
+  - first:
+      213: -9052676621719785528
+    second: parlante1_woofer_ondas_loop_sheet_151
+  - first:
+      213: -8246621389506243395
+    second: parlante1_woofer_ondas_loop_sheet_152
+  - first:
+      213: 2081460353129068779
+    second: parlante1_woofer_ondas_loop_sheet_153
+  - first:
+      213: -1879973205798632895
+    second: parlante1_woofer_ondas_loop_sheet_154
+  - first:
+      213: 4206405326732800451
+    second: parlante1_woofer_ondas_loop_sheet_155
+  - first:
+      213: -8181345131179357377
+    second: parlante1_woofer_ondas_loop_sheet_156
+  - first:
+      213: 6292203740233733918
+    second: parlante1_woofer_ondas_loop_sheet_157
+  - first:
+      213: -4340121461374832235
+    second: parlante1_woofer_ondas_loop_sheet_158
+  - first:
+      213: 2267251710897288884
+    second: parlante1_woofer_ondas_loop_sheet_159
+  - first:
+      213: 598038226118118299
+    second: parlante1_woofer_ondas_loop_sheet_160
+  - first:
+      213: -3842919304028068587
+    second: parlante1_woofer_ondas_loop_sheet_161
+  - first:
+      213: -3013255211891250463
+    second: parlante1_woofer_ondas_loop_sheet_162
+  - first:
+      213: 1338062258882437900
+    second: parlante1_woofer_ondas_loop_sheet_163
+  - first:
+      213: 2042960720228098952
+    second: parlante1_woofer_ondas_loop_sheet_164
+  - first:
+      213: 1491037715611777336
+    second: parlante1_woofer_ondas_loop_sheet_165
+  - first:
+      213: 7790378410530667580
+    second: parlante1_woofer_ondas_loop_sheet_166
+  - first:
+      213: -4326963212985899700
+    second: parlante1_woofer_ondas_loop_sheet_167
+  - first:
+      213: -1750384000176260731
+    second: parlante1_woofer_ondas_loop_sheet_168
+  - first:
+      213: 8280021493380424148
+    second: parlante1_woofer_ondas_loop_sheet_169
+  - first:
+      213: -1738103923983109766
+    second: parlante1_woofer_ondas_loop_sheet_170
+  - first:
+      213: -3056158832761732211
+    second: parlante1_woofer_ondas_loop_sheet_171
+  - first:
+      213: -3108238655952998553
+    second: parlante1_woofer_ondas_loop_sheet_172
+  - first:
+      213: 1849815146945264746
+    second: parlante1_woofer_ondas_loop_sheet_173
+  - first:
+      213: -4185054809801730529
+    second: parlante1_woofer_ondas_loop_sheet_174
+  - first:
+      213: 4780649661442048563
+    second: parlante1_woofer_ondas_loop_sheet_175
+  - first:
+      213: -4566884222799334249
+    second: parlante1_woofer_ondas_loop_sheet_176
+  - first:
+      213: -3965962632684562228
+    second: parlante1_woofer_ondas_loop_sheet_177
+  - first:
+      213: 6111095331093733428
+    second: parlante1_woofer_ondas_loop_sheet_178
+  - first:
+      213: 1050834269100045924
+    second: parlante1_woofer_ondas_loop_sheet_179
+  - first:
+      213: -4862808476566379112
+    second: parlante1_woofer_ondas_loop_sheet_180
+  - first:
+      213: 7251961269046779208
+    second: parlante1_woofer_ondas_loop_sheet_181
+  - first:
+      213: 2286614766350680394
+    second: parlante1_woofer_ondas_loop_sheet_182
+  - first:
+      213: -445514375102072029
+    second: parlante1_woofer_ondas_loop_sheet_183
+  - first:
+      213: 7705197307548815133
+    second: parlante1_woofer_ondas_loop_sheet_184
+  - first:
+      213: 4742879230295310996
+    second: parlante1_woofer_ondas_loop_sheet_185
+  - first:
+      213: -3712547467199620760
+    second: parlante1_woofer_ondas_loop_sheet_186
+  - first:
+      213: 6784359980946589185
+    second: parlante1_woofer_ondas_loop_sheet_187
+  - first:
+      213: -4499739810535887810
+    second: parlante1_woofer_ondas_loop_sheet_188
+  - first:
+      213: -2469365050669439290
+    second: parlante1_woofer_ondas_loop_sheet_189
+  - first:
+      213: 6384600341318197181
+    second: parlante1_woofer_ondas_loop_sheet_190
+  - first:
+      213: -3875641619097342529
+    second: parlante1_woofer_ondas_loop_sheet_191
+  - first:
+      213: 6378762316636295256
+    second: parlante1_woofer_ondas_loop_sheet_192
+  - first:
+      213: 6677247570622975199
+    second: parlante1_woofer_ondas_loop_sheet_193
+  - first:
+      213: -7777880847947394715
+    second: parlante1_woofer_ondas_loop_sheet_194
+  - first:
+      213: 7663854049517700329
+    second: parlante1_woofer_ondas_loop_sheet_195
+  - first:
+      213: 5229997318399445397
+    second: parlante1_woofer_ondas_loop_sheet_196
+  - first:
+      213: -8496872221885181706
+    second: parlante1_woofer_ondas_loop_sheet_197
+  - first:
+      213: -4290628372185450273
+    second: parlante1_woofer_ondas_loop_sheet_198
+  - first:
+      213: -5527731776981858459
+    second: parlante1_woofer_ondas_loop_sheet_199
+  - first:
+      213: 3317062001903336048
+    second: parlante1_woofer_ondas_loop_sheet_200
+  - first:
+      213: 1364969468143448216
+    second: parlante1_woofer_ondas_loop_sheet_201
+  - first:
+      213: -6964965788161627657
+    second: parlante1_woofer_ondas_loop_sheet_202
+  - first:
+      213: 1843175976857678323
+    second: parlante1_woofer_ondas_loop_sheet_203
+  - first:
+      213: -3488858852887263227
+    second: parlante1_woofer_ondas_loop_sheet_204
+  - first:
+      213: -2027737512467681135
+    second: parlante1_woofer_ondas_loop_sheet_205
+  - first:
+      213: 8694422934250288385
+    second: parlante1_woofer_ondas_loop_sheet_206
+  - first:
+      213: -6449438513017503458
+    second: parlante1_woofer_ondas_loop_sheet_207
+  - first:
+      213: 541668946759747520
+    second: parlante1_woofer_ondas_loop_sheet_208
+  - first:
+      213: -3364650063282250923
+    second: parlante1_woofer_ondas_loop_sheet_209
+  - first:
+      213: 6450373556335520652
+    second: parlante1_woofer_ondas_loop_sheet_210
+  - first:
+      213: -6425338614832593325
+    second: parlante1_woofer_ondas_loop_sheet_211
+  - first:
+      213: 4047549632607496954
+    second: parlante1_woofer_ondas_loop_sheet_212
+  - first:
+      213: 3112812438184613614
+    second: parlante1_woofer_ondas_loop_sheet_213
+  - first:
+      213: -8665306303389562466
+    second: parlante1_woofer_ondas_loop_sheet_214
+  - first:
+      213: 8984340963266612849
+    second: parlante1_woofer_ondas_loop_sheet_215
+  - first:
+      213: 38264794749214153
+    second: parlante1_woofer_ondas_loop_sheet_216
+  - first:
+      213: 887767209990840128
+    second: parlante1_woofer_ondas_loop_sheet_217
+  - first:
+      213: -511844107420706395
+    second: parlante1_woofer_ondas_loop_sheet_218
+  - first:
+      213: -3562121209302346706
+    second: parlante1_woofer_ondas_loop_sheet_219
+  - first:
+      213: 8173070560977245165
+    second: parlante1_woofer_ondas_loop_sheet_220
+  - first:
+      213: -3081675117807934326
+    second: parlante1_woofer_ondas_loop_sheet_221
+  - first:
+      213: -3709947413377821505
+    second: parlante1_woofer_ondas_loop_sheet_222
+  - first:
+      213: -6010142526480764376
+    second: parlante1_woofer_ondas_loop_sheet_223
+  - first:
+      213: 2382548650836622484
+    second: parlante1_woofer_ondas_loop_sheet_224
+  - first:
+      213: 2155792518976336330
+    second: parlante1_woofer_ondas_loop_sheet_225
+  - first:
+      213: -6395574576040545317
+    second: parlante1_woofer_ondas_loop_sheet_226
+  - first:
+      213: -6867997442384328151
+    second: parlante1_woofer_ondas_loop_sheet_227
+  - first:
+      213: 8908285948646332113
+    second: parlante1_woofer_ondas_loop_sheet_228
+  - first:
+      213: -6131408380867030108
+    second: parlante1_woofer_ondas_loop_sheet_229
+  - first:
+      213: 6540448332241126876
+    second: parlante1_woofer_ondas_loop_sheet_230
+  - first:
+      213: 6387972017049917895
+    second: parlante1_woofer_ondas_loop_sheet_231
+  - first:
+      213: 3274405429865132796
+    second: parlante1_woofer_ondas_loop_sheet_232
+  - first:
+      213: 5466848855972210969
+    second: parlante1_woofer_ondas_loop_sheet_233
+  - first:
+      213: 2948928829636185453
+    second: parlante1_woofer_ondas_loop_sheet_234
+  - first:
+      213: 610086690638850174
+    second: parlante1_woofer_ondas_loop_sheet_235
+  - first:
+      213: -4353592151996333474
+    second: parlante1_woofer_ondas_loop_sheet_236
+  - first:
+      213: 539471283279976230
+    second: parlante1_woofer_ondas_loop_sheet_237
+  - first:
+      213: -4135731055332657486
+    second: parlante1_woofer_ondas_loop_sheet_238
+  - first:
+      213: 3113797796010585537
+    second: parlante1_woofer_ondas_loop_sheet_239
+  - first:
+      213: -123196907141933368
+    second: parlante1_woofer_ondas_loop_sheet_240
+  - first:
+      213: -3054502357495143163
+    second: parlante1_woofer_ondas_loop_sheet_241
+  - first:
+      213: 8721747801343101776
+    second: parlante1_woofer_ondas_loop_sheet_242
+  - first:
+      213: -832175001887101554
+    second: parlante1_woofer_ondas_loop_sheet_243
+  - first:
+      213: 5427794419015855607
+    second: parlante1_woofer_ondas_loop_sheet_244
+  - first:
+      213: 7122909463970980974
+    second: parlante1_woofer_ondas_loop_sheet_245
+  - first:
+      213: 1808288411000857042
+    second: parlante1_woofer_ondas_loop_sheet_246
+  - first:
+      213: -8780174426324538939
+    second: parlante1_woofer_ondas_loop_sheet_247
+  - first:
+      213: -6045454877529059835
+    second: parlante1_woofer_ondas_loop_sheet_248
+  - first:
+      213: -8792541638368512494
+    second: parlante1_woofer_ondas_loop_sheet_249
+  - first:
+      213: 7690466332982396002
+    second: parlante1_woofer_ondas_loop_sheet_250
+  - first:
+      213: 2063660497727375786
+    second: parlante1_woofer_ondas_loop_sheet_251
+  - first:
+      213: 8224407085968172803
+    second: parlante1_woofer_ondas_loop_sheet_252
+  - first:
+      213: -1801288060824746868
+    second: parlante1_woofer_ondas_loop_sheet_253
+  - first:
+      213: 7600724820337010983
+    second: parlante1_woofer_ondas_loop_sheet_254
+  - first:
+      213: -7337777210625470034
+    second: parlante1_woofer_ondas_loop_sheet_255
+  - first:
+      213: -5540997092398400017
+    second: parlante1_woofer_ondas_loop_sheet_256
+  - first:
+      213: 2763767777289867778
+    second: parlante1_woofer_ondas_loop_sheet_257
+  - first:
+      213: 2779893931987256415
+    second: parlante1_woofer_ondas_loop_sheet_258
+  - first:
+      213: -4969902930765149172
+    second: parlante1_woofer_ondas_loop_sheet_259
+  - first:
+      213: -7543887579675497278
+    second: parlante1_woofer_ondas_loop_sheet_260
+  - first:
+      213: 6376067699627166809
+    second: parlante1_woofer_ondas_loop_sheet_261
+  - first:
+      213: 5891728225789906280
+    second: parlante1_woofer_ondas_loop_sheet_262
+  - first:
+      213: 5253814543984739467
+    second: parlante1_woofer_ondas_loop_sheet_263
+  - first:
+      213: 7358432560676853363
+    second: parlante1_woofer_ondas_loop_sheet_264
+  - first:
+      213: 190795003738344225
+    second: parlante1_woofer_ondas_loop_sheet_265
+  - first:
+      213: 6711189401399429964
+    second: parlante1_woofer_ondas_loop_sheet_266
+  - first:
+      213: -5443803845254161596
+    second: parlante1_woofer_ondas_loop_sheet_267
+  - first:
+      213: 511650719824769305
+    second: parlante1_woofer_ondas_loop_sheet_268
+  - first:
+      213: 2153547040151892595
+    second: parlante1_woofer_ondas_loop_sheet_269
+  - first:
+      213: 6236046843454264757
+    second: parlante1_woofer_ondas_loop_sheet_270
+  - first:
+      213: 8308572059946392838
+    second: parlante1_woofer_ondas_loop_sheet_271
+  - first:
+      213: -1689281494638089904
+    second: parlante1_woofer_ondas_loop_sheet_272
+  - first:
+      213: -2901975965424119452
+    second: parlante1_woofer_ondas_loop_sheet_273
+  - first:
+      213: 7264922790669617880
+    second: parlante1_woofer_ondas_loop_sheet_274
+  - first:
+      213: -8679511372104967675
+    second: parlante1_woofer_ondas_loop_sheet_275
+  - first:
+      213: 5693616626138729908
+    second: parlante1_woofer_ondas_loop_sheet_276
+  - first:
+      213: 5891225684940778854
+    second: parlante1_woofer_ondas_loop_sheet_277
+  - first:
+      213: -1634946504155790209
+    second: parlante1_woofer_ondas_loop_sheet_278
+  - first:
+      213: 502247158770262556
+    second: parlante1_woofer_ondas_loop_sheet_279
+  - first:
+      213: 6131955447370977250
+    second: parlante1_woofer_ondas_loop_sheet_280
+  - first:
+      213: -7947066860644495612
+    second: parlante1_woofer_ondas_loop_sheet_281
+  - first:
+      213: -2021933394783646488
+    second: parlante1_woofer_ondas_loop_sheet_282
+  - first:
+      213: 3704980889203982456
+    second: parlante1_woofer_ondas_loop_sheet_283
+  - first:
+      213: 1769372735944841066
+    second: parlante1_woofer_ondas_loop_sheet_284
+  - first:
+      213: 6012981968128456349
+    second: parlante1_woofer_ondas_loop_sheet_285
+  - first:
+      213: -9006100173473052571
+    second: parlante1_woofer_ondas_loop_sheet_286
+  - first:
+      213: -683833729931147900
+    second: parlante1_woofer_ondas_loop_sheet_287
+  - first:
+      213: -3912884916500253795
+    second: parlante1_woofer_ondas_loop_sheet_288
+  - first:
+      213: -423943999903151506
+    second: parlante1_woofer_ondas_loop_sheet_289
+  - first:
+      213: 3030552616831185732
+    second: parlante1_woofer_ondas_loop_sheet_290
+  - first:
+      213: 398551653902611110
+    second: parlante1_woofer_ondas_loop_sheet_291
+  - first:
+      213: 2142284941855054205
+    second: parlante1_woofer_ondas_loop_sheet_292
+  - first:
+      213: 6587330048090915084
+    second: parlante1_woofer_ondas_loop_sheet_293
+  - first:
+      213: 3320984402752300756
+    second: parlante1_woofer_ondas_loop_sheet_294
+  - first:
+      213: -105746284017118141
+    second: parlante1_woofer_ondas_loop_sheet_295
+  - first:
+      213: 4270991758949082826
+    second: parlante1_woofer_ondas_loop_sheet_296
+  - first:
+      213: 2453896982865553026
+    second: parlante1_woofer_ondas_loop_sheet_297
+  - first:
+      213: 6974073408163347775
+    second: parlante1_woofer_ondas_loop_sheet_298
+  - first:
+      213: -7171681741061619528
+    second: parlante1_woofer_ondas_loop_sheet_299
+  - first:
+      213: 5583205364826342816
+    second: parlante1_woofer_ondas_loop_sheet_300
+  - first:
+      213: -9028498639277376847
+    second: parlante1_woofer_ondas_loop_sheet_301
+  - first:
+      213: 8854449614542686903
+    second: parlante1_woofer_ondas_loop_sheet_302
+  - first:
+      213: 4955593943748392445
+    second: parlante1_woofer_ondas_loop_sheet_303
+  - first:
+      213: -3329302805732881164
+    second: parlante1_woofer_ondas_loop_sheet_304
+  - first:
+      213: -3048736943986624308
+    second: parlante1_woofer_ondas_loop_sheet_305
+  - first:
+      213: -2918797595182361055
+    second: parlante1_woofer_ondas_loop_sheet_306
+  - first:
+      213: 8908474069446602387
+    second: parlante1_woofer_ondas_loop_sheet_307
+  - first:
+      213: -8891833984424732867
+    second: parlante1_woofer_ondas_loop_sheet_308
+  - first:
+      213: -2508662774119867820
+    second: parlante1_woofer_ondas_loop_sheet_309
+  - first:
+      213: 6502792417423243706
+    second: parlante1_woofer_ondas_loop_sheet_310
+  - first:
+      213: 9134468436989733680
+    second: parlante1_woofer_ondas_loop_sheet_311
+  - first:
+      213: -95314726017881106
+    second: parlante1_woofer_ondas_loop_sheet_312
+  - first:
+      213: 4381385227299219079
+    second: parlante1_woofer_ondas_loop_sheet_313
+  - first:
+      213: -5774787576323965264
+    second: parlante1_woofer_ondas_loop_sheet_314
+  - first:
+      213: -8360962342404608991
+    second: parlante1_woofer_ondas_loop_sheet_315
+  - first:
+      213: -1591676307298584946
+    second: parlante1_woofer_ondas_loop_sheet_316
+  - first:
+      213: 5226648369921524275
+    second: parlante1_woofer_ondas_loop_sheet_317
+  - first:
+      213: -4805816282551367677
+    second: parlante1_woofer_ondas_loop_sheet_318
+  - first:
+      213: 1725471270403828889
+    second: parlante1_woofer_ondas_loop_sheet_319
+  - first:
+      213: 3195301416922597250
+    second: parlante1_woofer_ondas_loop_sheet_320
+  - first:
+      213: 4746248179976739138
+    second: parlante1_woofer_ondas_loop_sheet_321
+  - first:
+      213: -1547758460705732199
+    second: parlante1_woofer_ondas_loop_sheet_322
+  - first:
+      213: -7880390105379127540
+    second: parlante1_woofer_ondas_loop_sheet_323
+  - first:
+      213: -7361954482643901489
+    second: parlante1_woofer_ondas_loop_sheet_324
+  - first:
+      213: 8195625475743857765
+    second: parlante1_woofer_ondas_loop_sheet_325
+  - first:
+      213: 355662474190610366
+    second: parlante1_woofer_ondas_loop_sheet_326
+  - first:
+      213: 4854625553969851995
+    second: parlante1_woofer_ondas_loop_sheet_327
+  - first:
+      213: -8560952584683546988
+    second: parlante1_woofer_ondas_loop_sheet_328
+  - first:
+      213: -848453288165951165
+    second: parlante1_woofer_ondas_loop_sheet_329
+  - first:
+      213: -3306494021209169134
+    second: parlante1_woofer_ondas_loop_sheet_330
+  - first:
+      213: -619823314212261610
+    second: parlante1_woofer_ondas_loop_sheet_331
+  - first:
+      213: 4516394545546846313
+    second: parlante1_woofer_ondas_loop_sheet_332
+  - first:
+      213: 1222199930600923394
+    second: parlante1_woofer_ondas_loop_sheet_333
+  - first:
+      213: -8967356178083805475
+    second: parlante1_woofer_ondas_loop_sheet_334
+  - first:
+      213: 4351826544590741242
+    second: parlante1_woofer_ondas_loop_sheet_335
+  - first:
+      213: -9042926788797556284
+    second: parlante1_woofer_ondas_loop_sheet_336
+  - first:
+      213: -1248613143087009445
+    second: parlante1_woofer_ondas_loop_sheet_337
+  - first:
+      213: -7107997227062598921
+    second: parlante1_woofer_ondas_loop_sheet_338
+  - first:
+      213: 1456286633525570969
+    second: parlante1_woofer_ondas_loop_sheet_339
+  - first:
+      213: -330287382438421226
+    second: parlante1_woofer_ondas_loop_sheet_340
+  - first:
+      213: 1613063102219214453
+    second: parlante1_woofer_ondas_loop_sheet_341
+  - first:
+      213: -7641985204186244852
+    second: parlante1_woofer_ondas_loop_sheet_342
+  - first:
+      213: 147139369923661070
+    second: parlante1_woofer_ondas_loop_sheet_343
+  - first:
+      213: 5742933073050084848
+    second: parlante1_woofer_ondas_loop_sheet_344
+  - first:
+      213: 5698078792540925824
+    second: parlante1_woofer_ondas_loop_sheet_345
+  - first:
+      213: -2455771899691610373
+    second: parlante1_woofer_ondas_loop_sheet_346
+  - first:
+      213: -5057599526558538732
+    second: parlante1_woofer_ondas_loop_sheet_347
+  - first:
+      213: -2057617300286288182
+    second: parlante1_woofer_ondas_loop_sheet_348
+  - first:
+      213: 5748355343825898623
+    second: parlante1_woofer_ondas_loop_sheet_349
+  - first:
+      213: 653769192591806052
+    second: parlante1_woofer_ondas_loop_sheet_350
+  - first:
+      213: 3359802791012556524
+    second: parlante1_woofer_ondas_loop_sheet_351
+  - first:
+      213: 3805665767215400389
+    second: parlante1_woofer_ondas_loop_sheet_352
+  - first:
+      213: 7630915837449983192
+    second: parlante1_woofer_ondas_loop_sheet_353
+  - first:
+      213: 2019753066388333503
+    second: parlante1_woofer_ondas_loop_sheet_354
+  - first:
+      213: -1923819820525022686
+    second: parlante1_woofer_ondas_loop_sheet_355
+  - first:
+      213: 5265554641695865972
+    second: parlante1_woofer_ondas_loop_sheet_356
+  - first:
+      213: 2788751877065604916
+    second: parlante1_woofer_ondas_loop_sheet_357
+  - first:
+      213: -4465172679336067400
+    second: parlante1_woofer_ondas_loop_sheet_358
+  - first:
+      213: -1842469022343354472
+    second: parlante1_woofer_ondas_loop_sheet_359
+  - first:
+      213: 1706296338277353754
+    second: parlante1_woofer_ondas_loop_sheet_360
+  - first:
+      213: -3814338451623223556
+    second: parlante1_woofer_ondas_loop_sheet_361
+  - first:
+      213: -2552522186289531639
+    second: parlante1_woofer_ondas_loop_sheet_362
+  - first:
+      213: 145955690675772514
+    second: parlante1_woofer_ondas_loop_sheet_363
+  - first:
+      213: 4874976364030500408
+    second: parlante1_woofer_ondas_loop_sheet_364
+  - first:
+      213: -8840735436574010243
+    second: parlante1_woofer_ondas_loop_sheet_365
+  - first:
+      213: 9029008489923740520
+    second: parlante1_woofer_ondas_loop_sheet_366
+  - first:
+      213: -8758886299168591061
+    second: parlante1_woofer_ondas_loop_sheet_367
+  - first:
+      213: -1721903085807584191
+    second: parlante1_woofer_ondas_loop_sheet_368
+  - first:
+      213: -6034510950723630230
+    second: parlante1_woofer_ondas_loop_sheet_369
+  - first:
+      213: -8679476769616001582
+    second: parlante1_woofer_ondas_loop_sheet_370
+  - first:
+      213: -830832647961596312
+    second: parlante1_woofer_ondas_loop_sheet_371
+  - first:
+      213: -8312539773446739354
+    second: parlante1_woofer_ondas_loop_sheet_372
+  - first:
+      213: 9109348108019004881
+    second: parlante1_woofer_ondas_loop_sheet_373
+  - first:
+      213: 8452703043987016041
+    second: parlante1_woofer_ondas_loop_sheet_374
+  - first:
+      213: -2208183124145015407
+    second: parlante1_woofer_ondas_loop_sheet_375
+  - first:
+      213: -4924734518731824850
+    second: parlante1_woofer_ondas_loop_sheet_376
+  - first:
+      213: 4850983731316749678
+    second: parlante1_woofer_ondas_loop_sheet_377
+  - first:
+      213: 5491149515495903812
+    second: parlante1_woofer_ondas_loop_sheet_378
+  - first:
+      213: -4928881747551257454
+    second: parlante1_woofer_ondas_loop_sheet_379
+  - first:
+      213: -3222855161128294890
+    second: parlante1_woofer_ondas_loop_sheet_380
+  - first:
+      213: -4724594669462571232
+    second: parlante1_woofer_ondas_loop_sheet_381
+  - first:
+      213: 7117051717789764297
+    second: parlante1_woofer_ondas_loop_sheet_382
+  - first:
+      213: -2942933596399672460
+    second: parlante1_woofer_ondas_loop_sheet_383
+  - first:
+      213: -7614942995449002982
+    second: parlante1_woofer_ondas_loop_sheet_384
+  - first:
+      213: 6878725760745175067
+    second: parlante1_woofer_ondas_loop_sheet_385
+  - first:
+      213: -791892160119100228
+    second: parlante1_woofer_ondas_loop_sheet_386
+  - first:
+      213: 4714405902561571043
+    second: parlante1_woofer_ondas_loop_sheet_387
+  - first:
+      213: 2540646494339948141
+    second: parlante1_woofer_ondas_loop_sheet_388
+  - first:
+      213: -8110559694103908778
+    second: parlante1_woofer_ondas_loop_sheet_389
+  - first:
+      213: -3921589607134129499
+    second: parlante1_woofer_ondas_loop_sheet_390
+  - first:
+      213: -8733945616251364052
+    second: parlante1_woofer_ondas_loop_sheet_391
+  - first:
+      213: 387303082776084227
+    second: parlante1_woofer_ondas_loop_sheet_392
+  - first:
+      213: 1859086655197187894
+    second: parlante1_woofer_ondas_loop_sheet_393
+  - first:
+      213: 1417622910617093813
+    second: parlante1_woofer_ondas_loop_sheet_394
+  - first:
+      213: -3572235242806043358
+    second: parlante1_woofer_ondas_loop_sheet_395
+  - first:
+      213: 3118239300211486720
+    second: parlante1_woofer_ondas_loop_sheet_396
+  - first:
+      213: -1834226656228632777
+    second: parlante1_woofer_ondas_loop_sheet_397
+  - first:
+      213: -1788808098318319178
+    second: parlante1_woofer_ondas_loop_sheet_398
+  - first:
+      213: -2248914159441202138
+    second: parlante1_woofer_ondas_loop_sheet_399
+  - first:
+      213: 6055605566339095675
+    second: parlante1_woofer_ondas_loop_sheet_400
+  - first:
+      213: -4804444356700341974
+    second: parlante1_woofer_ondas_loop_sheet_401
+  - first:
+      213: -8587081105106944824
+    second: parlante1_woofer_ondas_loop_sheet_402
+  - first:
+      213: -3791353774823442810
+    second: parlante1_woofer_ondas_loop_sheet_403
+  - first:
+      213: 7991995955723838236
+    second: parlante1_woofer_ondas_loop_sheet_404
+  - first:
+      213: -7416837772690972635
+    second: parlante1_woofer_ondas_loop_sheet_405
+  - first:
+      213: -992458676575219190
+    second: parlante1_woofer_ondas_loop_sheet_406
+  - first:
+      213: -4465710628891368817
+    second: parlante1_woofer_ondas_loop_sheet_407
+  - first:
+      213: -8186805225139031744
+    second: parlante1_woofer_ondas_loop_sheet_408
+  - first:
+      213: -2573390194830923367
+    second: parlante1_woofer_ondas_loop_sheet_409
+  - first:
+      213: 1885775270115237100
+    second: parlante1_woofer_ondas_loop_sheet_410
+  - first:
+      213: 3838707591624075779
+    second: parlante1_woofer_ondas_loop_sheet_411
+  - first:
+      213: -3187673327329000623
+    second: parlante1_woofer_ondas_loop_sheet_412
+  - first:
+      213: 113575417667759823
+    second: parlante1_woofer_ondas_loop_sheet_413
+  - first:
+      213: 6284257877532518047
+    second: parlante1_woofer_ondas_loop_sheet_414
+  - first:
+      213: -1812551814168546468
+    second: parlante1_woofer_ondas_loop_sheet_415
+  - first:
+      213: 5563161134427851382
+    second: parlante1_woofer_ondas_loop_sheet_416
+  - first:
+      213: 4514748719263983743
+    second: parlante1_woofer_ondas_loop_sheet_417
+  - first:
+      213: -6260377200835939341
+    second: parlante1_woofer_ondas_loop_sheet_418
+  - first:
+      213: -680757784850358273
+    second: parlante1_woofer_ondas_loop_sheet_419
+  - first:
+      213: -6233115695868773607
+    second: parlante1_woofer_ondas_loop_sheet_420
+  - first:
+      213: -6283533255728766704
+    second: parlante1_woofer_ondas_loop_sheet_421
+  - first:
+      213: -5248903876851708306
+    second: parlante1_woofer_ondas_loop_sheet_422
+  - first:
+      213: 1745065681916489768
+    second: parlante1_woofer_ondas_loop_sheet_423
+  - first:
+      213: -6572458924783288479
+    second: parlante1_woofer_ondas_loop_sheet_424
+  - first:
+      213: -7005127113637623716
+    second: parlante1_woofer_ondas_loop_sheet_425
+  - first:
+      213: 6704820228415640214
+    second: parlante1_woofer_ondas_loop_sheet_426
+  - first:
+      213: -5546872804413080491
+    second: parlante1_woofer_ondas_loop_sheet_427
+  - first:
+      213: -3359005837055583188
+    second: parlante1_woofer_ondas_loop_sheet_428
+  - first:
+      213: 1059603494923088607
+    second: parlante1_woofer_ondas_loop_sheet_429
+  - first:
+      213: -958726567427582982
+    second: parlante1_woofer_ondas_loop_sheet_430
+  - first:
+      213: -2774144775260374157
+    second: parlante1_woofer_ondas_loop_sheet_431
+  - first:
+      213: -5468009202112795891
+    second: parlante1_woofer_ondas_loop_sheet_432
+  - first:
+      213: 8889450153906565572
+    second: parlante1_woofer_ondas_loop_sheet_433
+  - first:
+      213: 6478585035813139510
+    second: parlante1_woofer_ondas_loop_sheet_434
+  - first:
+      213: -4365354333028262290
+    second: parlante1_woofer_ondas_loop_sheet_435
+  - first:
+      213: 8018394521868080719
+    second: parlante1_woofer_ondas_loop_sheet_436
+  - first:
+      213: 8194541987940857363
+    second: parlante1_woofer_ondas_loop_sheet_437
+  - first:
+      213: 7090620782688477944
+    second: parlante1_woofer_ondas_loop_sheet_438
+  - first:
+      213: 3393866310449455853
+    second: parlante1_woofer_ondas_loop_sheet_439
+  - first:
+      213: -1413576579683670527
+    second: parlante1_woofer_ondas_loop_sheet_440
+  - first:
+      213: -850959401638377118
+    second: parlante1_woofer_ondas_loop_sheet_441
+  - first:
+      213: 5745502335361987236
+    second: parlante1_woofer_ondas_loop_sheet_442
+  - first:
+      213: 564200394296215377
+    second: parlante1_woofer_ondas_loop_sheet_443
+  - first:
+      213: -1890665799806644922
+    second: parlante1_woofer_ondas_loop_sheet_444
+  - first:
+      213: -906086318494266277
+    second: parlante1_woofer_ondas_loop_sheet_445
+  - first:
+      213: -3214349683472056102
+    second: parlante1_woofer_ondas_loop_sheet_446
+  - first:
+      213: -1894136597841210058
+    second: parlante1_woofer_ondas_loop_sheet_447
+  - first:
+      213: -6032272717457153654
+    second: parlante1_woofer_ondas_loop_sheet_448
+  - first:
+      213: -5211620794272571454
+    second: parlante1_woofer_ondas_loop_sheet_449
+  - first:
+      213: -4334422631708715554
+    second: parlante1_woofer_ondas_loop_sheet_450
+  - first:
+      213: 8462210889041127139
+    second: parlante1_woofer_ondas_loop_sheet_451
+  - first:
+      213: 5283770285279716355
+    second: parlante1_woofer_ondas_loop_sheet_452
+  - first:
+      213: 8514030439401233092
+    second: parlante1_woofer_ondas_loop_sheet_453
+  - first:
+      213: 9191354655128292887
+    second: parlante1_woofer_ondas_loop_sheet_454
+  - first:
+      213: -3437849425181437593
+    second: parlante1_woofer_ondas_loop_sheet_455
+  - first:
+      213: 5597154228087630125
+    second: parlante1_woofer_ondas_loop_sheet_456
+  - first:
+      213: 6108231921963714592
+    second: parlante1_woofer_ondas_loop_sheet_457
+  - first:
+      213: -1923823764760595259
+    second: parlante1_woofer_ondas_loop_sheet_458
+  - first:
+      213: 6892725585168748982
+    second: parlante1_woofer_ondas_loop_sheet_459
+  - first:
+      213: 4811820452267825106
+    second: parlante1_woofer_ondas_loop_sheet_460
+  - first:
+      213: -2457291411685997214
+    second: parlante1_woofer_ondas_loop_sheet_461
+  - first:
+      213: 1698039830928361072
+    second: parlante1_woofer_ondas_loop_sheet_462
+  - first:
+      213: 3129880530092197145
+    second: parlante1_woofer_ondas_loop_sheet_463
+  - first:
+      213: 4021417699575006862
+    second: parlante1_woofer_ondas_loop_sheet_464
+  - first:
+      213: 2925414922751732235
+    second: parlante1_woofer_ondas_loop_sheet_465
+  - first:
+      213: -3696890769040003995
+    second: parlante1_woofer_ondas_loop_sheet_466
+  - first:
+      213: 6715918353774209983
+    second: parlante1_woofer_ondas_loop_sheet_467
+  - first:
+      213: -7685534468870192511
+    second: parlante1_woofer_ondas_loop_sheet_468
+  - first:
+      213: -6634213694181646670
+    second: parlante1_woofer_ondas_loop_sheet_469
+  - first:
+      213: -994853808031328600
+    second: parlante1_woofer_ondas_loop_sheet_470
+  - first:
+      213: -1039468787498517651
+    second: parlante1_woofer_ondas_loop_sheet_471
+  - first:
+      213: -8438315488767452626
+    second: parlante1_woofer_ondas_loop_sheet_472
+  - first:
+      213: -5064278930510053033
+    second: parlante1_woofer_ondas_loop_sheet_473
+  - first:
+      213: -323478881507864983
+    second: parlante1_woofer_ondas_loop_sheet_474
+  - first:
+      213: -357734149230932280
+    second: parlante1_woofer_ondas_loop_sheet_475
+  - first:
+      213: 5451077965790670770
+    second: parlante1_woofer_ondas_loop_sheet_476
+  - first:
+      213: -6022202155481652729
+    second: parlante1_woofer_ondas_loop_sheet_477
+  - first:
+      213: -5456772141601092952
+    second: parlante1_woofer_ondas_loop_sheet_478
+  - first:
+      213: -688561715730697271
+    second: parlante1_woofer_ondas_loop_sheet_479
+  - first:
+      213: -9040050052954145235
+    second: parlante1_woofer_ondas_loop_sheet_480
+  - first:
+      213: 4041537852082209238
+    second: parlante1_woofer_ondas_loop_sheet_481
+  - first:
+      213: 4536181625856340172
+    second: parlante1_woofer_ondas_loop_sheet_482
+  - first:
+      213: -2788188630574751829
+    second: parlante1_woofer_ondas_loop_sheet_483
+  - first:
+      213: 2721592386109954127
+    second: parlante1_woofer_ondas_loop_sheet_484
+  - first:
+      213: 920477542521335393
+    second: parlante1_woofer_ondas_loop_sheet_485
+  - first:
+      213: -4061858275124515469
+    second: parlante1_woofer_ondas_loop_sheet_486
+  - first:
+      213: -4557048935418781199
+    second: parlante1_woofer_ondas_loop_sheet_487
+  - first:
+      213: 8880357526005732783
+    second: parlante1_woofer_ondas_loop_sheet_488
+  - first:
+      213: -8825659941986391599
+    second: parlante1_woofer_ondas_loop_sheet_489
+  - first:
+      213: 1341929096481212885
+    second: parlante1_woofer_ondas_loop_sheet_490
+  - first:
+      213: 6133216161473865697
+    second: parlante1_woofer_ondas_loop_sheet_491
+  - first:
+      213: 8715182545935094172
+    second: parlante1_woofer_ondas_loop_sheet_492
+  - first:
+      213: -8269009848641199621
+    second: parlante1_woofer_ondas_loop_sheet_493
+  - first:
+      213: -4324385982023176913
+    second: parlante1_woofer_ondas_loop_sheet_494
+  - first:
+      213: -6882190464211713882
+    second: parlante1_woofer_ondas_loop_sheet_495
+  - first:
+      213: 9118959380603159496
+    second: parlante1_woofer_ondas_loop_sheet_496
+  - first:
+      213: -5687740370670560621
+    second: parlante1_woofer_ondas_loop_sheet_497
+  - first:
+      213: -7820664195821010684
+    second: parlante1_woofer_ondas_loop_sheet_498
+  - first:
+      213: 8013925348636009882
+    second: parlante1_woofer_ondas_loop_sheet_499
+  - first:
+      213: -2129143374893936480
+    second: parlante1_woofer_ondas_loop_sheet_500
+  - first:
+      213: 6023951080808244805
+    second: parlante1_woofer_ondas_loop_sheet_501
+  - first:
+      213: -620539882886796459
+    second: parlante1_woofer_ondas_loop_sheet_502
+  - first:
+      213: -5757405166617995807
+    second: parlante1_woofer_ondas_loop_sheet_503
+  - first:
+      213: 7814111065929338954
+    second: parlante1_woofer_ondas_loop_sheet_504
+  - first:
+      213: 5231714251665740253
+    second: parlante1_woofer_ondas_loop_sheet_505
+  - first:
+      213: 6714300665992887967
+    second: parlante1_woofer_ondas_loop_sheet_506
+  - first:
+      213: 5638339316092502109
+    second: parlante1_woofer_ondas_loop_sheet_507
+  - first:
+      213: -7278997502955695497
+    second: parlante1_woofer_ondas_loop_sheet_508
+  - first:
+      213: -3242761163537992714
+    second: parlante1_woofer_ondas_loop_sheet_509
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_000
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3200
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2313d51acb6b0415786596b82f1364e5
+      internalID: 882424983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_001
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 3200
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c36aa01101734e9f8515af5035e7794
+      internalID: 2037108970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_002
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 3200
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 144208a0f810145b99597b8f448cdfbb
+      internalID: 992558115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_003
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 3200
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dd048ac8b2484d3dab0f2bce6d95e8b
+      internalID: 172859367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_004
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 3200
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ec1e07f6ba7b4943b5c8e732147b665
+      internalID: -393534364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_005
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 3200
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1de2d1020b0874af48e4cb7fe4cb6028
+      internalID: -2081443417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_006
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 3200
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a79daa9efed33473b8ac149b9bf70f79
+      internalID: 1445333811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_007
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 3200
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad0bde4cbdb934564baea0ceb344d4b8
+      internalID: -299820106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_008
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 3200
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0af95e6091f54ad28d53cff855ce794
+      internalID: 763344873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_009
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 3200
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f9b83533773449a2b953017c342eef3
+      internalID: -2022998651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_010
+      rect:
+        serializedVersion: 2
+        x: 2960
+        y: 3200
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c78532182e26d4e848341de77368c6f5
+      internalID: 1316302109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2880
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eb5db2edbd54412d9a174c7bcf0aeee
+      internalID: 106596771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_012
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 2880
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4c0672c8d75c4fe58354024f030ae52
+      internalID: 21898040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_013
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 2880
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0d581876d2374d3a9c81707e4c25aa1
+      internalID: 1119199003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_014
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 2880
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4a4be8ef33e247b4bd82ea9cf374618
+      internalID: -897276299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_015
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 2880
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bcea8dea7b694305a83e18c4943f25c
+      internalID: 936923141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_016
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 2880
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4501c1b4a27f94e51aa18f7094667fa9
+      internalID: -2017307646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_017
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 2880
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cb485adcff824db7829afd51e7b7518
+      internalID: -998914579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_018
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 2880
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 070ec35d3f9714427829a69fadf32198
+      internalID: 2089428538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_019
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 2880
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37b7b5b466b4c44e186d460c5ad12c31
+      internalID: 944714473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_020
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 2880
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1871126fb3f154cff953a44c98e046eb
+      internalID: -2079003740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_021
+      rect:
+        serializedVersion: 2
+        x: 2960
+        y: 2880
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b202cddc2d50f4e12a107e3b70ee3786
+      internalID: -1155008072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2560
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aac65a7e395ab407cb9b0253d49c43fd
+      internalID: 1489186176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_023
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 2560
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c3c6c3d600ad47789ccaa735675ac8d
+      internalID: 525544467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_024
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 2560
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7377cb6f6a2c144a8aaa064b343cd092
+      internalID: -17065618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_025
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 2560
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 932ecd1a7828347b894a6f9d6bd05d23
+      internalID: 1090235852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_026
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 2560
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99404a48a2bed475bac82dfbcdd40e6c
+      internalID: -885423820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_027
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 2560
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2539bb1b58ae04a5b9752ec6a115f9cc
+      internalID: -1263243902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_028
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 2560
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 155161087e9974eb4a9d2c503144c9d0
+      internalID: -376397427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_029
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 2560
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b23868bfbabc45b9a7bc0094e10a6c1
+      internalID: 259081692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_030
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 2560
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb6e19d4566e742deb56560efb1d7ddb
+      internalID: 1235319519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_031
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 2560
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 894f9b8dade314a98ba2415136a7fbd2
+      internalID: 34420281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_032
+      rect:
+        serializedVersion: 2
+        x: 2960
+        y: 2560
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da0c85c1e3c314665a2cf9c0edd9bcfe
+      internalID: 1243542664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_033
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2240
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c12356c7f0ec34f568c48024a8d7d37d
+      internalID: 86145031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_034
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 2240
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 897b49357ce5e42f28df7a048669f572
+      internalID: -2056553899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_035
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 2240
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 432ae1f8bf8404f5b874c4c6dd2ddcc5
+      internalID: 1171104293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_036
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 2240
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d15668848a44045599074ce414177b66
+      internalID: -1528508043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_037
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 2240
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f0f4473eb67848a7b9ed08d9eb7667f
+      internalID: -1180066206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_038
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 2240
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c4e033919a85422e9cfda0a53eeb402
+      internalID: -2007873902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_039
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 2240
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a078bd75bc85a4dfa98c90291d9bf95d
+      internalID: 395419570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_040
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 2240
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 274e37cddddeb486b87c76d6851720b4
+      internalID: -405481992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_041
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 2240
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0157f007c0764d87aad7d4a4449aed5
+      internalID: 1008081692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_042
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 2240
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed1560fa84b8046519def6e37b6125fc
+      internalID: -846541620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_043
+      rect:
+        serializedVersion: 2
+        x: 2960
+        y: 2240
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c995ffa55b404686a32ac9e691cc184
+      internalID: 169455724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_044
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1920
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1400b1a60d9b5435eadf46a45e669038
+      internalID: 856217614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_045
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1920
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68285f0520ee441d7be3e141aabf3a4f
+      internalID: 1602583237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_046
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1920
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a40fc37556a4e4e35b631fea78c70304
+      internalID: -1420150671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_047
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1920
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a322e9859b97e4cf7ba309dec3d99bb9
+      internalID: -1375084124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_048
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1920
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb2d48fb226cb474a8c6d1c5594a1883
+      internalID: 1027519486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_049
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 1920
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c377ae9ef7c744563b0a5f6d5807f08e
+      internalID: -1520333039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_050
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 1920
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8451d3668618b4fcab4c8ae5918fc7db
+      internalID: 1387462443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_051
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 1920
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c344de4e45e547358901e07c72098d4
+      internalID: 681731959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_052
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 1920
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 895910603f4f24896a0db5ba61e3c22f
+      internalID: -2099430589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_053
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 1920
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e54f44ecf930481e8b376d9dd0bee4e
+      internalID: 836815254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_054
+      rect:
+        serializedVersion: 2
+        x: 2960
+        y: 1920
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 231347686bf474421824b0259580f94e
+      internalID: 886607600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_055
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1600
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a991626028fe54b1aa0fc7f4aef539e6
+      internalID: 415516568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_056
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1600
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23d18e6a9c8b548bc9d2d49d575475d1
+      internalID: 850910154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_057
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1600
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43ea0e862adf44d1a95132844f6cfbdc
+      internalID: 1681631024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_058
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1600
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1801df093b5340579c942cecbe26c02
+      internalID: -1286121385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_059
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1600
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 132a3b946b1e34ad2bab774cec1e1ee0
+      internalID: 1823732631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_060
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 1600
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 680a9175e360a4f3ab7a7aa251c18efe
+      internalID: 582840343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_061
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 1600
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83f886a3167a548689995e91367279dd
+      internalID: -1169629766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_062
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 1600
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffbdb67edaa0f451fbd71e948beb11ae
+      internalID: 603880861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_063
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 1600
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8926744f88734be588c8df68af2224b
+      internalID: -50395671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_064
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 1600
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d65e761cdcda54eb7a0a149340ca6412
+      internalID: -14684493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_065
+      rect:
+        serializedVersion: 2
+        x: 2960
+        y: 1600
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 931307d9c13714518a86167eb389970b
+      internalID: 1109784850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_066
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4cbad26487f741319ebccebccf62526
+      internalID: 403467487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_067
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1280
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a12143f3e76e04f959b2f373dcecfc33
+      internalID: -712842280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_068
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1280
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b56f1a2c08e0b49e5a3e6f8c07212285
+      internalID: 791315918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_069
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1280
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebe9978905aee4821a9d76c5ed130753
+      internalID: -1198870003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_070
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 1280
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6ccdb875b187485892c6342f05277f8
+      internalID: -1580386852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_071
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 1280
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea4d23bfb6e5b4975813d13a115f3a37
+      internalID: -599555075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_072
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 1280
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19f01bf491cb54c87ab294718aaf5f00
+      internalID: 1395273503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_073
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 1280
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d375b0999dbe041c196dac92416b6631
+      internalID: -259382007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_074
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 1280
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d68a93cf9304444cf90c1b79fd5a2356
+      internalID: 882976892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_075
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 1280
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31388181f588446238ca7a01ab16dd11
+      internalID: -1906707403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_076
+      rect:
+        serializedVersion: 2
+        x: 2960
+        y: 1280
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8effcd2b146c44149644f4a13f95698
+      internalID: -1966879775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_077
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 225716fca6a2d40efa2c75b51e65701c
+      internalID: -134043054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_078
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 960
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0349347b8f8f4749afad046ef9ff71b
+      internalID: -739022327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_079
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 960
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20b03b670e1f049268cddc2a3b94f705
+      internalID: -681122025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_080
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 960
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c54b56db5702b414f9227ae0c456396e
+      internalID: -914914018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_081
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 960
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bebf584106454e8f813e5d6d7e7ed3d
+      internalID: 998897279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_082
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 960
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a680cad40f0147fdba9cd4f9dcfa3df
+      internalID: -1395604726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_083
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 960
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84ef38daf39384ad69858a4e03f45a21
+      internalID: 413598761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_084
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 960
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f750cf6445c0461085daaec83a1b790
+      internalID: -617026940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_085
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 960
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5740ac285d1b841188c1fbf4bb02c100
+      internalID: 1702860695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_086
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 960
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be201283ac62749a0a8eee0390672abd
+      internalID: -1360651836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_087
+      rect:
+        serializedVersion: 2
+        x: 2960
+        y: 960
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b06ce07daa0c345a382ef3c9cc1357cc
+      internalID: -1564002762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_088
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceab6b7489c22442ba10bcee27a2353d
+      internalID: 1321948481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_089
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 640
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e29453a184e614e9386e72bf4ac89157
+      internalID: 1772380517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_090
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 640
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33d3161242eae4daa8b972d2d45578dd
+      internalID: -689384396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_091
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 640
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4dceb361abdd419e8c382786dafc7a1
+      internalID: -581604745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_092
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 640
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30be11d3c65244ca694cf7e395928630
+      internalID: 1190600540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_093
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 640
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f83dd2ddc8b364ca19fd395247291dba
+      internalID: -1709889634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_094
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 640
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e9645de20c3b45e88b21e7e577a07a3
+      internalID: 62986193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_095
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 640
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a8d757b8abaf4429ab4d071605be86b
+      internalID: -634348298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_096
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 640
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8af19bdd28c7b4db0b5dde520c6e0453
+      internalID: 1712921162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_097
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 640
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb90feb7505ae4e2b893f12537a778b8
+      internalID: 493596335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_098
+      rect:
+        serializedVersion: 2
+        x: 2960
+        y: 640
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdcca2c2508f44fcf9b4c9cf96af65f6
+      internalID: -859694336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_099
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5e7b436ae5dc4a6aa94c3cb0ff2a03c
+      internalID: -400515986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_100
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 320
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cddefac7ad173412c9d8c2d185179c64
+      internalID: -1940974046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_101
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 320
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b088950b2dab411586b1eb87f784c65
+      internalID: 1465405021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_102
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 320
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f48d2d3bc2fa428f9bd1cfff0c9e241
+      internalID: -1023640893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_103
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 320
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fe72af6186b5421296ca7bd65e07fbc
+      internalID: -534699845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_104
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 320
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2607c15be66a43798342337a3282173
+      internalID: -55771347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_105
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 320
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3752a26b4a434d4cabb06d64f943c4a
+      internalID: -1019560518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_106
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 320
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa9587aa1bbc949a78c399fcd46dec16
+      internalID: 694156925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_107
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 320
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96f768021927a48fdafe3352f0f39ba7
+      internalID: -1043029878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_108
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 320
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5c198db96d6e4803af31930a63c23f3
+      internalID: -1100051721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_109
+      rect:
+        serializedVersion: 2
+        x: 2960
+        y: 320
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74b94cfd512f545c1afa5329d14fbeac
+      internalID: -453694794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a7abe7c4d74f4898ac9465e4694cc76
+      internalID: -1625966142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_111
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 0
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b550701c3b6fc4c23a6d1b242193e8b7
+      internalID: -1895207679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_112
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 0
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7514c2f3d33a467bbd1ffc079c534a6
+      internalID: 288167436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_113
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 0
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f8c5c613c5ae4c89953b1681faef6c2
+      internalID: 212576775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_114
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 0
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84c7f8e9112d643aa927fdaf33299894
+      internalID: 411976640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_115
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 0
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94ac5c11f24de45bcbe221eab06d5459
+      internalID: 400133149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_116
+      rect:
+        serializedVersion: 2
+        x: 1776
+        y: 0
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d503d71cce0914d3b8b6a27284e3cb19
+      internalID: -1692782246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_117
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 0
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07b4f70190b444fd39d9bd2ec5b7b7ee
+      internalID: 326623650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_118
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 0
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2131abb720f414f2ea38a386ee3f937f
+      internalID: 1146656448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: parlante1_woofer_ondas_119
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 0
+        width: 296
+        height: 320
+      alignment: 9
+      pivot: {x: 0.33783785, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d9950e9fdb7f4dc3a679538d7c2ee4e
+      internalID: -254043520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4663c2bab58f84490abaa177ac321715
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      parlante1_woofer_ondas_000: 882424983
+      parlante1_woofer_ondas_001: 2037108970
+      parlante1_woofer_ondas_002: 992558115
+      parlante1_woofer_ondas_003: 172859367
+      parlante1_woofer_ondas_004: -393534364
+      parlante1_woofer_ondas_005: -2081443417
+      parlante1_woofer_ondas_006: 1445333811
+      parlante1_woofer_ondas_007: -299820106
+      parlante1_woofer_ondas_008: 763344873
+      parlante1_woofer_ondas_009: -2022998651
+      parlante1_woofer_ondas_010: 1316302109
+      parlante1_woofer_ondas_011: 106596771
+      parlante1_woofer_ondas_012: 21898040
+      parlante1_woofer_ondas_013: 1119199003
+      parlante1_woofer_ondas_014: -897276299
+      parlante1_woofer_ondas_015: 936923141
+      parlante1_woofer_ondas_016: -2017307646
+      parlante1_woofer_ondas_017: -998914579
+      parlante1_woofer_ondas_018: 2089428538
+      parlante1_woofer_ondas_019: 944714473
+      parlante1_woofer_ondas_020: -2079003740
+      parlante1_woofer_ondas_021: -1155008072
+      parlante1_woofer_ondas_022: 1489186176
+      parlante1_woofer_ondas_023: 525544467
+      parlante1_woofer_ondas_024: -17065618
+      parlante1_woofer_ondas_025: 1090235852
+      parlante1_woofer_ondas_026: -885423820
+      parlante1_woofer_ondas_027: -1263243902
+      parlante1_woofer_ondas_028: -376397427
+      parlante1_woofer_ondas_029: 259081692
+      parlante1_woofer_ondas_030: 1235319519
+      parlante1_woofer_ondas_031: 34420281
+      parlante1_woofer_ondas_032: 1243542664
+      parlante1_woofer_ondas_033: 86145031
+      parlante1_woofer_ondas_034: -2056553899
+      parlante1_woofer_ondas_035: 1171104293
+      parlante1_woofer_ondas_036: -1528508043
+      parlante1_woofer_ondas_037: -1180066206
+      parlante1_woofer_ondas_038: -2007873902
+      parlante1_woofer_ondas_039: 395419570
+      parlante1_woofer_ondas_040: -405481992
+      parlante1_woofer_ondas_041: 1008081692
+      parlante1_woofer_ondas_042: -846541620
+      parlante1_woofer_ondas_043: 169455724
+      parlante1_woofer_ondas_044: 856217614
+      parlante1_woofer_ondas_045: 1602583237
+      parlante1_woofer_ondas_046: -1420150671
+      parlante1_woofer_ondas_047: -1375084124
+      parlante1_woofer_ondas_048: 1027519486
+      parlante1_woofer_ondas_049: -1520333039
+      parlante1_woofer_ondas_050: 1387462443
+      parlante1_woofer_ondas_051: 681731959
+      parlante1_woofer_ondas_052: -2099430589
+      parlante1_woofer_ondas_053: 836815254
+      parlante1_woofer_ondas_054: 886607600
+      parlante1_woofer_ondas_055: 415516568
+      parlante1_woofer_ondas_056: 850910154
+      parlante1_woofer_ondas_057: 1681631024
+      parlante1_woofer_ondas_058: -1286121385
+      parlante1_woofer_ondas_059: 1823732631
+      parlante1_woofer_ondas_060: 582840343
+      parlante1_woofer_ondas_061: -1169629766
+      parlante1_woofer_ondas_062: 603880861
+      parlante1_woofer_ondas_063: -50395671
+      parlante1_woofer_ondas_064: -14684493
+      parlante1_woofer_ondas_065: 1109784850
+      parlante1_woofer_ondas_066: 403467487
+      parlante1_woofer_ondas_067: -712842280
+      parlante1_woofer_ondas_068: 791315918
+      parlante1_woofer_ondas_069: -1198870003
+      parlante1_woofer_ondas_070: -1580386852
+      parlante1_woofer_ondas_071: -599555075
+      parlante1_woofer_ondas_072: 1395273503
+      parlante1_woofer_ondas_073: -259382007
+      parlante1_woofer_ondas_074: 882976892
+      parlante1_woofer_ondas_075: -1906707403
+      parlante1_woofer_ondas_076: -1966879775
+      parlante1_woofer_ondas_077: -134043054
+      parlante1_woofer_ondas_078: -739022327
+      parlante1_woofer_ondas_079: -681122025
+      parlante1_woofer_ondas_080: -914914018
+      parlante1_woofer_ondas_081: 998897279
+      parlante1_woofer_ondas_082: -1395604726
+      parlante1_woofer_ondas_083: 413598761
+      parlante1_woofer_ondas_084: -617026940
+      parlante1_woofer_ondas_085: 1702860695
+      parlante1_woofer_ondas_086: -1360651836
+      parlante1_woofer_ondas_087: -1564002762
+      parlante1_woofer_ondas_088: 1321948481
+      parlante1_woofer_ondas_089: 1772380517
+      parlante1_woofer_ondas_090: -689384396
+      parlante1_woofer_ondas_091: -581604745
+      parlante1_woofer_ondas_092: 1190600540
+      parlante1_woofer_ondas_093: -1709889634
+      parlante1_woofer_ondas_094: 62986193
+      parlante1_woofer_ondas_095: -634348298
+      parlante1_woofer_ondas_096: 1712921162
+      parlante1_woofer_ondas_097: 493596335
+      parlante1_woofer_ondas_098: -859694336
+      parlante1_woofer_ondas_099: -400515986
+      parlante1_woofer_ondas_100: -1940974046
+      parlante1_woofer_ondas_101: 1465405021
+      parlante1_woofer_ondas_102: -1023640893
+      parlante1_woofer_ondas_103: -534699845
+      parlante1_woofer_ondas_104: -55771347
+      parlante1_woofer_ondas_105: -1019560518
+      parlante1_woofer_ondas_106: 694156925
+      parlante1_woofer_ondas_107: -1043029878
+      parlante1_woofer_ondas_108: -1100051721
+      parlante1_woofer_ondas_109: -453694794
+      parlante1_woofer_ondas_110: -1625966142
+      parlante1_woofer_ondas_111: -1895207679
+      parlante1_woofer_ondas_112: 288167436
+      parlante1_woofer_ondas_113: 212576775
+      parlante1_woofer_ondas_114: 411976640
+      parlante1_woofer_ondas_115: 400133149
+      parlante1_woofer_ondas_116: -1692782246
+      parlante1_woofer_ondas_117: 326623650
+      parlante1_woofer_ondas_118: 1146656448
+      parlante1_woofer_ondas_119: -254043520
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

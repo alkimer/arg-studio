@@ -1,0 +1,2069 @@
+fileFormatVersion: 2
+guid: 254515f781df14f41aa7c903a426d857
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6227313707472846781
+    second: intercomunicador-escena-pintado-v3_0
+  - first:
+      213: -1420023342802439000
+    second: intercomunicador-escena-pintado-v3_1
+  - first:
+      213: -7135638503394007319
+    second: intercomunicador-escena-pintado-v3_2
+  - first:
+      213: -1207388732700167514
+    second: intercomunicador-escena-pintado-v3_3
+  - first:
+      213: 1234812852606133631
+    second: intercomunicador-escena-pintado-v3_4
+  - first:
+      213: -9217415591351498316
+    second: intercomunicador-escena-pintado-v3_5
+  - first:
+      213: 6607309795331731286
+    second: intercomunicador-escena-pintado-v3_6
+  - first:
+      213: -4603050170220125989
+    second: intercomunicador-escena-pintado-v3_7
+  - first:
+      213: 3721276103393648123
+    second: intercomunicador-escena-pintado-v3_8
+  - first:
+      213: 197435379364994279
+    second: intercomunicador-escena-pintado-v3_9
+  - first:
+      213: 1439532802093246196
+    second: intercomunicador-escena-pintado-v3_10
+  - first:
+      213: -3651008377339182352
+    second: intercomunicador-escena-pintado-v3_11
+  - first:
+      213: 7061707379460043440
+    second: intercomunicador-escena-pintado-v3_12
+  - first:
+      213: 4358677395254056767
+    second: intercomunicador-escena-pintado-v3_13
+  - first:
+      213: -8199553812954767927
+    second: intercomunicador-escena-pintado-v3_14
+  - first:
+      213: 7014152023290523744
+    second: intercomunicador-escena-pintado-v3_15
+  - first:
+      213: -4867693691328153100
+    second: intercomunicador-escena-pintado-v3_16
+  - first:
+      213: -5325928888830283229
+    second: intercomunicador-escena-pintado-v3_17
+  - first:
+      213: 3952270780800858648
+    second: intercomunicador-escena-pintado-v3_18
+  - first:
+      213: -1738096616254939919
+    second: intercomunicador-escena-pintado-v3_19
+  - first:
+      213: 6751663018309625587
+    second: intercomunicador-escena-pintado-v3_20
+  - first:
+      213: 6649597827813180678
+    second: intercomunicador-escena-pintado-v3_21
+  - first:
+      213: 3878738174174103684
+    second: intercomunicador-escena-pintado-v3_22
+  - first:
+      213: -5379338942076554487
+    second: intercomunicador-escena-pintado-v3_23
+  - first:
+      213: -727705153303790978
+    second: intercomunicador-escena-pintado-v3_24
+  - first:
+      213: -9079743010665089687
+    second: intercomunicador-escena-pintado-v3_25
+  - first:
+      213: -3990759530853855007
+    second: intercomunicador-escena-pintado-v3_26
+  - first:
+      213: -6820562078723263225
+    second: intercomunicador-escena-pintado-v3_27
+  - first:
+      213: 6021606156819586819
+    second: intercomunicador-escena-pintado-v3_28
+  - first:
+      213: 348536649338119006
+    second: intercomunicador-escena-pintado-v3_29
+  - first:
+      213: 7828387630624000501
+    second: intercomunicador-escena-pintado-v3_30
+  - first:
+      213: -6187775143065540583
+    second: intercomunicador-escena-pintado-v3_31
+  - first:
+      213: 3347259876181626365
+    second: intercomunicador-escena-pintado-v3_32
+  - first:
+      213: -3750752861383933504
+    second: intercomunicador-escena-pintado-v3_33
+  - first:
+      213: -4623565832761155227
+    second: intercomunicador-escena-pintado-v3_34
+  - first:
+      213: -6385044699105898674
+    second: intercomunicador-escena-pintado-v3_35
+  - first:
+      213: -5746805245132130581
+    second: intercomunicador-escena-pintado-v3_36
+  - first:
+      213: 3629279196595511101
+    second: intercomunicador-escena-pintado-v3_37
+  - first:
+      213: 8224503442460334724
+    second: intercomunicador-escena-pintado-v3_38
+  - first:
+      213: -7699217020504486098
+    second: intercomunicador-escena-pintado-v3_39
+  - first:
+      213: 4850424153077421483
+    second: intercomunicador-escena-pintado-v3_40
+  - first:
+      213: 4408251999329842312
+    second: intercomunicador-escena-pintado-v3_41
+  - first:
+      213: -4515034545012305037
+    second: intercomunicador-escena-pintado-v3_42
+  - first:
+      213: -1722730417870675768
+    second: intercomunicador-escena-pintado-v3_43
+  - first:
+      213: 3845743602210106665
+    second: intercomunicador-escena-pintado-v3_44
+  - first:
+      213: 864418008509094341
+    second: intercomunicador-escena-pintado-v3_45
+  - first:
+      213: -8340581658857925382
+    second: intercomunicador-escena-pintado-v3_46
+  - first:
+      213: 929247016692691158
+    second: intercomunicador-escena-pintado-v3_47
+  - first:
+      213: 8772559194680927158
+    second: intercomunicador-escena-pintado-v3_48
+  - first:
+      213: 6205520155974662445
+    second: intercomunicador-escena-pintado-v3_49
+  - first:
+      213: -8133147706431825754
+    second: intercomunicador-escena-pintado-v3_50
+  - first:
+      213: -6200154563777988625
+    second: intercomunicador-escena-pintado-v3_51
+  - first:
+      213: -9016561578717052583
+    second: intercomunicador-escena-pintado-v3_52
+  - first:
+      213: -5530548365215228946
+    second: intercomunicador-escena-pintado-v3_53
+  - first:
+      213: -2748703734428427808
+    second: intercomunicador-escena-pintado-v3_54
+  - first:
+      213: 2049704277705386163
+    second: intercomunicador-escena-pintado-v3_55
+  - first:
+      213: -6339970290148235831
+    second: intercomunicador-escena-pintado-v3_56
+  - first:
+      213: 656513598992871099
+    second: intercomunicador-escena-pintado-v3_57
+  - first:
+      213: 6285774878810491235
+    second: intercomunicador-escena-pintado-v3_58
+  - first:
+      213: -1250595941939462537
+    second: intercomunicador-escena-pintado-v3_59
+  - first:
+      213: 5013762465475753782
+    second: intercomunicador-escena-pintado-v3_60
+  - first:
+      213: 3214088553983661753
+    second: intercomunicador-escena-pintado-v3_61
+  - first:
+      213: -7059945287996800997
+    second: intercomunicador-escena-pintado-v3_62
+  - first:
+      213: 4446811487049450133
+    second: intercomunicador-escena-pintado-v3_63
+  - first:
+      213: 1464152411759717682
+    second: intercomunicador-escena-pintado-v3_64
+  - first:
+      213: -5252043533533412374
+    second: intercomunicador-escena-pintado-v3_65
+  - first:
+      213: -3264314441508172586
+    second: intercomunicador-escena-pintado-v3_66
+  - first:
+      213: 7977732374081080119
+    second: intercomunicador-escena-pintado-v3_67
+  - first:
+      213: -4732009130104303957
+    second: intercomunicador-escena-pintado-v3_68
+  - first:
+      213: 1246807007386702658
+    second: intercomunicador-escena-pintado-v3_69
+  - first:
+      213: 8955752266094182490
+    second: intercomunicador-escena-pintado-v3_70
+  - first:
+      213: -1273288081662549022
+    second: intercomunicador-escena-pintado-v3_71
+  - first:
+      213: -7012739538309018446
+    second: intercomunicador-escena-pintado-v3_72
+  - first:
+      213: 4391047496345944610
+    second: intercomunicador-escena-pintado-v3_73
+  - first:
+      213: -2370927822808708201
+    second: intercomunicador-escena-pintado-v3_74
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_0
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1335
+        width: 107
+        height: 151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbff6deb2dcdb6650800000000000000
+      internalID: 6227313707472846781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_1
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 1297
+        width: 185
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a47f771b401b4ce0800000000000000
+      internalID: -1420023342802439000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_2
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1447
+        width: 23
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6a99f569e19fc90800000000000000
+      internalID: -7135638503394007319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_3
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1297
+        width: 265
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2f899385e7e3fe0800000000000000
+      internalID: -1207388732700167514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_4
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1359
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75eca34fbfe22110800000000000000
+      internalID: 1234812852606133631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_5
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 1358
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9c85a0b59251080800000000000000
+      internalID: -9217415591351498316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_6
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1367
+        width: 9
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fe4b77041e1bb50800000000000000
+      internalID: 6607309795331731286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_7
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1303
+        width: 131
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd06ab8124eae10c0800000000000000
+      internalID: -4603050170220125989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_8
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 1365
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd9ded56e0a4a330800000000000000
+      internalID: 3721276103393648123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_9
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1331
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec15257e6e6db200800000000000000
+      internalID: 197435379364994279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_10
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1351
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f66a4fd47f3af310800000000000000
+      internalID: 1439532802093246196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_11
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1341
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f209b48933055dc0800000000000000
+      internalID: -3651008377339182352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_12
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1341
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b278747279300260800000000000000
+      internalID: 7061707379460043440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_13
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1327
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3794aa6ff12d7c30800000000000000
+      internalID: 4358677395254056767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 1287
+        width: 45
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd912e0045553e80800000000000000
+      internalID: -8199553812954767927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_15
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1301
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060b1d44a16475160800000000000000
+      internalID: 7014152023290523744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_16
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 19
+        width: 957
+        height: 1253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9b9fcb06a727cb0800000000000000
+      internalID: -4867693691328153100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_17
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 1255
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322b742c4ef7616b0800000000000000
+      internalID: -5325928888830283229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_18
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 1125
+        width: 101
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a7ac9c55949d630800000000000000
+      internalID: 3952270780800858648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_19
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 1243
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fcd0da165a01e7e0800000000000000
+      internalID: -1738096616254939919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_20
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1199
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6ac794eb9b2bd50800000000000000
+      internalID: 6751663018309625587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_21
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1223
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 605830a4efd184c50800000000000000
+      internalID: 6649597827813180678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1071
+        width: 161
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4880568a1db04d530800000000000000
+      internalID: 3878738174174103684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_23
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 1167
+        width: 43
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903f91fabbfb855b0800000000000000
+      internalID: -5379338942076554487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_24
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 919
+        width: 47
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a3b14c40ca6e5f0800000000000000
+      internalID: -727705153303790978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_25
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 895
+        width: 65
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965b87d96d54ef180800000000000000
+      internalID: -9079743010665089687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_26
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1075
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e09373c959fd98c0800000000000000
+      internalID: -3990759530853855007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_27
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1061
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70533312dee7851a0800000000000000
+      internalID: -6820562078723263225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_28
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1046
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30f598255ea019350800000000000000
+      internalID: 6021606156819586819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_29
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1023
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53e0076c3046d400800000000000000
+      internalID: 348536649338119006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_30
+      rect:
+        serializedVersion: 2
+        x: 867
+        y: 982
+        width: 66
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9c76fc21504ac60800000000000000
+      internalID: 7828387630624000501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_31
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 809
+        width: 129
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9182697aa4b902aa0800000000000000
+      internalID: -6187775143065540583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_32
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 1005
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd49b27f1bd37e20800000000000000
+      internalID: 3347259876181626365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_33
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 961
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c14ee81526a2fbc0800000000000000
+      internalID: -3750752861383933504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_34
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 775
+        width: 91
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56163ae2f5bc5dfb0800000000000000
+      internalID: -4623565832761155227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_35
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 842
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f4dc2fca3c367a0800000000000000
+      internalID: -6385044699105898674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_36
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 661
+        width: 77
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be63c82d31f3f30b0800000000000000
+      internalID: -5746805245132130581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_37
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 775
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f5ac7533acd5230800000000000000
+      internalID: 3629279196595511101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_38
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 739
+        width: 43
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a53dd3e4e432270800000000000000
+      internalID: 8224503442460334724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_39
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 599
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f403c79e2e62590800000000000000
+      internalID: -7699217020504486098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_40
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 647
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5972e811b205340800000000000000
+      internalID: 4850424153077421483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_41
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 595
+        width: 37
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884f57466d14d2d30800000000000000
+      internalID: 4408251999329842312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_42
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 582
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3739ce3c0006751c0800000000000000
+      internalID: -4515034545012305037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_43
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 544
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0ee07ffc1a718e0800000000000000
+      internalID: -1722730417870675768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_44
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 501
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92de6fa3e63de5530800000000000000
+      internalID: 3845743602210106665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_45
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 479
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c992ae49970ffb00800000000000000
+      internalID: 864418008509094341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_46
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 445
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af492abeb2d404c80800000000000000
+      internalID: -8340581658857925382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_47
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 417
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d03f820d3955ec00800000000000000
+      internalID: 929247016692691158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_48
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 375
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b32b0acb146eb970800000000000000
+      internalID: 8772559194680927158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_49
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 377
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29756f14bf6e1650800000000000000
+      internalID: 6205520155974662445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_50
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 374
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a819549041412f80800000000000000
+      internalID: -8133147706431825754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_51
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 367
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7fe792640a4f9a0800000000000000
+      internalID: -6200154563777988625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_52
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 375
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9518225140dbed280800000000000000
+      internalID: -9016561578717052583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_53
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 367
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb9a3e509b8f33b0800000000000000
+      internalID: -5530548365215228946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_54
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 159
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e99a9c4484aad9d0800000000000000
+      internalID: -2748703734428427808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_55
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 181
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b86a374e23027c10800000000000000
+      internalID: 2049704277705386163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_56
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 167
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c52f299c96e308a0800000000000000
+      internalID: -6339970290148235831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_57
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 181
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbeee22d3a76c1900800000000000000
+      internalID: 656513598992871099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_58
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 145
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 369c295e2fe8b3750800000000000000
+      internalID: 6285774878810491235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_59
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 162
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e3723ed9df4aee0800000000000000
+      internalID: -1250595941939462537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_60
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 151
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6377ed6f566749540800000000000000
+      internalID: 5013762465475753782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_61
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 127
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b658d8c28cba9c20800000000000000
+      internalID: 3214088553983661753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_62
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 125
+        width: 65
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10024f6a29060e90800000000000000
+      internalID: -7059945287996800997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_63
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 132
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59285bcbc7f36bd30800000000000000
+      internalID: 4446811487049450133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_64
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 134
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d28ff6cd6b15410800000000000000
+      internalID: 1464152411759717682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_65
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 147
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae38ad69b3efc17b0800000000000000
+      internalID: -5252043533533412374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_66
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 121
+        width: 69
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc4abe7f43d2b2d0800000000000000
+      internalID: -3264314441508172586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_67
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 141
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b8c3e835996be60800000000000000
+      internalID: 7977732374081080119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_68
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 126
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae4a3674c6845eb0800000000000000
+      internalID: -4732009130104303957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_69
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 121
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24390ca0e5c8d4110800000000000000
+      internalID: 1246807007386702658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_70
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 129
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5081f48c39394c70800000000000000
+      internalID: 8955752266094182490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_71
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 134
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3e3c36c3f545ee0800000000000000
+      internalID: -1273288081662549022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_72
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 129
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc01c48b8ebdae90800000000000000
+      internalID: -7012739538309018446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_73
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 121
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2228193ee6220fc30800000000000000
+      internalID: 4391047496345944610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: intercomunicador-escena-pintado-v3_74
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 111
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b8565f4b5c81fd0800000000000000
+      internalID: -2370927822808708201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      intercomunicador-escena-pintado-v3_0: 6227313707472846781
+      intercomunicador-escena-pintado-v3_1: -1420023342802439000
+      intercomunicador-escena-pintado-v3_10: 1439532802093246196
+      intercomunicador-escena-pintado-v3_11: -3651008377339182352
+      intercomunicador-escena-pintado-v3_12: 7061707379460043440
+      intercomunicador-escena-pintado-v3_13: 4358677395254056767
+      intercomunicador-escena-pintado-v3_14: -8199553812954767927
+      intercomunicador-escena-pintado-v3_15: 7014152023290523744
+      intercomunicador-escena-pintado-v3_16: -4867693691328153100
+      intercomunicador-escena-pintado-v3_17: -5325928888830283229
+      intercomunicador-escena-pintado-v3_18: 3952270780800858648
+      intercomunicador-escena-pintado-v3_19: -1738096616254939919
+      intercomunicador-escena-pintado-v3_2: -7135638503394007319
+      intercomunicador-escena-pintado-v3_20: 6751663018309625587
+      intercomunicador-escena-pintado-v3_21: 6649597827813180678
+      intercomunicador-escena-pintado-v3_22: 3878738174174103684
+      intercomunicador-escena-pintado-v3_23: -5379338942076554487
+      intercomunicador-escena-pintado-v3_24: -727705153303790978
+      intercomunicador-escena-pintado-v3_25: -9079743010665089687
+      intercomunicador-escena-pintado-v3_26: -3990759530853855007
+      intercomunicador-escena-pintado-v3_27: -6820562078723263225
+      intercomunicador-escena-pintado-v3_28: 6021606156819586819
+      intercomunicador-escena-pintado-v3_29: 348536649338119006
+      intercomunicador-escena-pintado-v3_3: -1207388732700167514
+      intercomunicador-escena-pintado-v3_30: 7828387630624000501
+      intercomunicador-escena-pintado-v3_31: -6187775143065540583
+      intercomunicador-escena-pintado-v3_32: 3347259876181626365
+      intercomunicador-escena-pintado-v3_33: -3750752861383933504
+      intercomunicador-escena-pintado-v3_34: -4623565832761155227
+      intercomunicador-escena-pintado-v3_35: -6385044699105898674
+      intercomunicador-escena-pintado-v3_36: -5746805245132130581
+      intercomunicador-escena-pintado-v3_37: 3629279196595511101
+      intercomunicador-escena-pintado-v3_38: 8224503442460334724
+      intercomunicador-escena-pintado-v3_39: -7699217020504486098
+      intercomunicador-escena-pintado-v3_4: 1234812852606133631
+      intercomunicador-escena-pintado-v3_40: 4850424153077421483
+      intercomunicador-escena-pintado-v3_41: 4408251999329842312
+      intercomunicador-escena-pintado-v3_42: -4515034545012305037
+      intercomunicador-escena-pintado-v3_43: -1722730417870675768
+      intercomunicador-escena-pintado-v3_44: 3845743602210106665
+      intercomunicador-escena-pintado-v3_45: 864418008509094341
+      intercomunicador-escena-pintado-v3_46: -8340581658857925382
+      intercomunicador-escena-pintado-v3_47: 929247016692691158
+      intercomunicador-escena-pintado-v3_48: 8772559194680927158
+      intercomunicador-escena-pintado-v3_49: 6205520155974662445
+      intercomunicador-escena-pintado-v3_5: -9217415591351498316
+      intercomunicador-escena-pintado-v3_50: -8133147706431825754
+      intercomunicador-escena-pintado-v3_51: -6200154563777988625
+      intercomunicador-escena-pintado-v3_52: -9016561578717052583
+      intercomunicador-escena-pintado-v3_53: -5530548365215228946
+      intercomunicador-escena-pintado-v3_54: -2748703734428427808
+      intercomunicador-escena-pintado-v3_55: 2049704277705386163
+      intercomunicador-escena-pintado-v3_56: -6339970290148235831
+      intercomunicador-escena-pintado-v3_57: 656513598992871099
+      intercomunicador-escena-pintado-v3_58: 6285774878810491235
+      intercomunicador-escena-pintado-v3_59: -1250595941939462537
+      intercomunicador-escena-pintado-v3_6: 6607309795331731286
+      intercomunicador-escena-pintado-v3_60: 5013762465475753782
+      intercomunicador-escena-pintado-v3_61: 3214088553983661753
+      intercomunicador-escena-pintado-v3_62: -7059945287996800997
+      intercomunicador-escena-pintado-v3_63: 4446811487049450133
+      intercomunicador-escena-pintado-v3_64: 1464152411759717682
+      intercomunicador-escena-pintado-v3_65: -5252043533533412374
+      intercomunicador-escena-pintado-v3_66: -3264314441508172586
+      intercomunicador-escena-pintado-v3_67: 7977732374081080119
+      intercomunicador-escena-pintado-v3_68: -4732009130104303957
+      intercomunicador-escena-pintado-v3_69: 1246807007386702658
+      intercomunicador-escena-pintado-v3_7: -4603050170220125989
+      intercomunicador-escena-pintado-v3_70: 8955752266094182490
+      intercomunicador-escena-pintado-v3_71: -1273288081662549022
+      intercomunicador-escena-pintado-v3_72: -7012739538309018446
+      intercomunicador-escena-pintado-v3_73: 4391047496345944610
+      intercomunicador-escena-pintado-v3_74: -2370927822808708201
+      intercomunicador-escena-pintado-v3_8: 3721276103393648123
+      intercomunicador-escena-pintado-v3_9: 197435379364994279
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
