@@ -11,10 +11,10 @@
 
 | Dominio | 🟢 | 🟡 | 🔵 | ⚫ | total |
 |---|---|---|---|---|---|
-| escenarios | 9 | 7 | 0 | 0 | 16 |
-| personajes | 9 | 3 | 1 | 1 | 14 |
-| items | 6 | 6 | 0 | 11 | 23 |
-| puzzles | 5 | 15 | 0 | 4 | 24 |
+| escenarios | 9 | 6 | 0 | 3 | 18 |
+| personajes | 11 | 3 | 1 | 1 | 16 |
+| items | 6 | 7 | 0 | 11 | 24 |
+| puzzles | 5 | 14 | 0 | 6 | 25 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
 
@@ -22,20 +22,19 @@
 
 **🟢 Aprobado — la última versión aprobada**
 
-- `esc_ambulancia` — Interior de la ambulancia de traslado
 - `esc_bar_27` — BAR 27 — el bar de los muertos a los 27 · *R2*
+- `esc_casa_padres_cristian` — Casa de los papás de Cristian — Felipe Solá
 - `esc_cementerio_felipe_sola` — Cementerio de Felipe Solá · *R6*
+- `esc_felipe_sola_estacion_servicio` — Estación de servicio de Felipe Solá
 - `esc_impacto_fm` — IMPACTO FM — la antena y el modelo
 - `esc_la_sede` — La Sede — club de Felipe Solá · *R7*
 - `esc_la_tapera` — La tapera de Palito
-- `esc_lopez_lecube` — López Lecube — camino y parada de combustible · *R10*
 - `esc_morgue_penna` — Morgue del Hospital Penna · *R9*
 - `esc_playon_penna` — Playón de servicio del Hospital Penna
 
 **🟡 En discusión — estado actual según la última charla**
 
 - `esc_calle_cielo` — Calle principal del cielo de las muertes prematuras · De Inicio.pdf. En el demo es cinemática; si se hace jugable, es un escenario más.
-- `esc_casa_infancia` — Casa de la infancia de Tocho — Felipe Solá · Candidata a cortar si hay que bajar presupuesto de arte.
 - `esc_hospital_penna` — Hospital Penna — terapia intensiva · Quedó fuera del demo cuando la apertura pasó a la morgue (R9). Se conserva para el juego completo.
 - `esc_iglesia_lopez_lecube` — Iglesia de López Lecube — el portal · Órgano + tablilla de himnos como portal al BAR 27. Sin votar.
 - `esc_sierra_ventana` — Sierra de la Ventana — el debut mundial
@@ -54,7 +53,9 @@
 - `npc_kurt` — Kurt
 - `npc_maira` — Maira Menduca
 - `npc_palito` — Palito — el REMEMORANTE
+- `npc_pincho` — Pincho
 - `npc_tocho` — Cristian Gutiérrez, "Tocho" · *R25*
+- `npc_wip` — WIP — la planta de faso de Cristian
 
 **🟡 En discusión — estado actual según la última charla**
 
@@ -78,6 +79,7 @@
 - `item_disco_la_babosa` — Disco de La Babosa con las letras impresas · El objeto con el que se coteja el epitafio.
 - `item_gibson` — Gibson Les Paul de Tocho · Los instrumentos de Palito son de otros; esta es la suya.
 - `item_material_babosa` — Material de La Babosa — pósters, fotos, créditos
+- `item_pin_guitarra_electrica` — pin guitarra electrica · es el pin que viaja por el mapa. 2026-11-13 (autor): implementado en Unity: tras el video de la camilla, viaja por el mapa de Bahía Blanca a Felipe Solá (ViajeMapa, hijo de MainCamera en Morgue).
 - `item_porro_encendedor_y_cogolo` — porro encendedor y cogolo
 - `item_ropa_rockero` — Ropa de rockero — remeras del archivo de Palito · Acá pasa el cambio de voz de Tocho (R10).
 - `item_tarjeta_memoria` — Tarjeta de memoria con temas de bandas · 2026-11-04, Bandas en el juego (gdd/bandas_en_el_juego.md). microSD o pendrive con los temas de una o varias bandas reales. Se encuentran en los escenarios como coleccionables: cada una es una misión secundaria y carga temas nuevos en item_mp3. Las bandas que se suman después del lanzamiento llegan como tarjetas nuevas. Ninguna tarjeta es necesaria para avanzar: los parlantes que bloquean tienen su tema garantizado en el reproductor (cero dead ends). 2026-11-05: MP3 y MP4 son el mismo aparato, así que las tarjetas cargan en item_mp3.
@@ -94,12 +96,12 @@
 
 **🟡 En discusión — estado actual según la última charla**
 
-- `pz_bajarse_en_lopez_lecube` — Bajarse en la parada de combustible
 - `pz_el_apellido` — El pibe de los Kirchof
 - `pz_el_golpe_ritmico` — La puerta que solo abre a tiempo
 - `pz_el_portal` — Todavía no
 - `pz_el_tablado` — Para qué es esa madera
 - `pz_entrar_a_la_casa` — Entrar a la casa
+- `pz_escapar_de_la_ambulancia` — Escapar de la ambulancia sin que el chofer lo vea · 2026-11-13 (autor): el chofer carga nafta y la ambulancia está parada. Hay que distraerlo para salir sin que lo vea. Los puzzles están a definir.
 - `pz_la_camioneta` — La Kelin
 - `pz_la_pared_secreta` — La pared secreta · 🟡 2026-11-05: se sacó item_mp4 de lo que otorga, porque MP3 y MP4 son el mismo aparato y Cristian lo tiene desde el arranque. Falta decidir qué entrega Palito en su lugar.
 - `pz_la_prueba_de_palito` — ¿Y vos qué sabés de rock?
@@ -108,7 +110,6 @@
 - `pz_la_tumba_cuidada` — El único con flores
 - `pz_los_camilleros` — ¿No vio pasar un óbito?
 - `pz_prueba_de_kurt` — Completá la estrofa
-- `pz_seguir_muerto` — Seguir haciéndose el muerto
 
 ## Mapas
 

@@ -628,5 +628,12 @@
     "prompt_id": "mapa_general__mapa_general_v2",
     "herramienta": "gemini",
     "embebido": true
+  },
+  "output/items/item_pin_guitarra_electrica/exec-8cf35fdf-26c1-441e-ba3e-60afcda7901b.png": {
+    "origen": "subida desde la web",
+    "fecha": "2026-11-13",
+    "comentarios": [],
+    "prompt": "",
+    "prompt_origen": ""
   }
 }

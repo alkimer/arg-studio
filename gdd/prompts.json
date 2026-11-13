@@ -1101,5 +1101,18 @@
         "output/mapas/mapa_general/mapa-general-v2.png"
       ]
     }
+  ],
+  "esc_lopez_lecube": [
+    {
+      "id": "esc_lopez_lecube__fondo_v1_estacion_de_servicio",
+      "fecha": "2026-11-13",
+      "etiqueta": "fondo v1 · estación de servicio",
+      "herramienta": "midjourney",
+      "modelo": "v8.2",
+      "prompt": "Lonely old roadside gas station lost in the middle of the flat empty Argentine pampas, exterior, mid morning. Hand painted 2D game background, wide establishing shot, side view, eye level raised 15 degrees. Center: old boxy ambulance van parked in side profile beside a fuel pump, front facing right, rear doors closed facing left, red medical cross painted on its side. Above it a sagging concrete canopy on two crooked pillars, two rusty rounded vintage fuel pumps with a hanging rubber hose. Right: tiny run-down service shop with a dusty window, a crooked screen door, stacked oil cans and a worn tire leaning on the wall. Behind the shop a small separate restroom shack with a tin door. Left: the forecourt opens onto a dirt road that curves away through tall dry grass, and far away on the horizon at the end of that road a tall lonely gothic church spire stands alone against the sky. Leaning wooden electricity pole, sagging wires, blank faded sign post with no text. Cracked concrete and packed earth, oil stains. Strong morning sun from the left, hard light, long graphic shadows across the ground. Huge saturated sky with jagged graphic clouds. Clear walkable ground across lower third. Three depth planes, muted gouache texture, soft outlines.",
+      "estado": "descartado",
+      "nota": "Fondo base. Ambulancia de perfil con la cola a la izquierda; salida a la izquierda hacia la iglesia. DESCARTADO 2026-11-13: la estación pasó a Felipe Solá; ver esc_felipe_sola_estacion_servicio v2.",
+      "imagenes": []
+    }
   ]
 }

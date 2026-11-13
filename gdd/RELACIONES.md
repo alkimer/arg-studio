@@ -5,10 +5,10 @@
 
 ## Por escenario
 
-### `esc_ambulancia` — Interior de la ambulancia de traslado 🟢
+### `esc_ambulancia` — Interior de la ambulancia de traslado ⚫
 
-- **Puzzles:** `pz_bajarse_en_lopez_lecube` 🟡, `pz_seguir_muerto` 🟡
-- **NPCs:** `npc_chofer_ambulancia`, `npc_tocho`
+- **Puzzles:** `pz_seguir_muerto` ⚫
+- **NPCs:** —
 - **Items en juego:** —
 
 ### `esc_bar_27` — BAR 27 — el bar de los muertos a los 27 🟢
@@ -23,10 +23,16 @@
 - **NPCs:** `npc_captador`
 - **Items en juego:** —
 
-### `esc_casa_infancia` — Casa de la infancia de Tocho — Felipe Solá 🟡
+### `esc_casa_infancia` — Casa de la infancia de Tocho — Felipe Solá ⚫
+
+- **Puzzles:** —
+- **NPCs:** `npc_tocho`
+- **Items en juego:** —
+
+### `esc_casa_padres_cristian` — Casa de los papás de Cristian — Felipe Solá 🟢
 
 - **Puzzles:** `pz_entrar_a_la_casa` 🟡, `pz_la_tablatura` 🟡
-- **NPCs:** `npc_tocho`
+- **NPCs:** `npc_pincho`, `npc_tocho`, `npc_wip`
 - **Items en juego:** `item_gibson`, `item_llaves_casa`
 
 ### `esc_cementerio_felipe_sola` — Cementerio de Felipe Solá 🟢
@@ -34,6 +40,13 @@
 - **Puzzles:** `pz_la_tumba_cuidada` 🟡, `pz_los_camilleros` 🟡
 - **NPCs:** `npc_tocho`
 - **Items en juego:** `item_disco_la_babosa`
+
+### `esc_felipe_sola_estacion_servicio` — Estación de servicio de Felipe Solá 🟢
+
+- **Puzzles:** `pz_escapar_de_la_ambulancia` 🟡
+- **NPCs:** `npc_chofer_ambulancia`, `npc_tocho`
+- **Items en juego:** —
+- **Ficha:** `output/escenarios/esc_felipe_sola_estacion_servicio.md`
 
 ### `esc_hospital_penna` — Hospital Penna — terapia intensiva 🟡
 
@@ -65,10 +78,10 @@
 - **NPCs:** `npc_palito`, `npc_tocho`
 - **Items en juego:** `item_disco_la_babosa`, `item_material_babosa`, `item_ropa_rockero`
 
-### `esc_lopez_lecube` — López Lecube — camino y parada de combustible 🟢
+### `esc_lopez_lecube` — López Lecube — camino y parada de combustible ⚫
 
-- **Puzzles:** —
-- **NPCs:** `npc_tocho`
+- **Puzzles:** `pz_bajarse_en_lopez_lecube` ⚫
+- **NPCs:** —
 - **Items en juego:** —
 
 ### `esc_morgue_penna` — Morgue del Hospital Penna 🟢
@@ -122,6 +135,7 @@
 | `item_mp4` | ⚫ | — | — |
 | `item_ouija` | ⚫ | — | — |
 | `item_parlante1` | 🟢 | — | — |
+| `item_pin_guitarra_electrica` | 🟡 | — | — |
 | `item_porro_encendedor_y_cogolo` | 🟡 | — | — |
 | `item_ropa_rockero` | 🟡 | `pz_la_pared_secreta` | — |
 | `item_servilleta` | 🟢 | `pz_la_ropa`, `pz_prueba_de_kurt` | `pz_leer_la_planilla` |
@@ -138,7 +152,7 @@
 | `npc_albacea` | ⚫ | — | — |
 | `npc_bajista` | 🟡 | — | — |
 | `npc_captador` | 🟢 | `esc_calle_cielo` | — |
-| `npc_chofer_ambulancia` | 🟢 | `esc_ambulancia`, `esc_playon_penna` | — |
+| `npc_chofer_ambulancia` | 🟢 | `esc_felipe_sola_estacion_servicio`, `esc_playon_penna` | `pz_bajarse_en_lopez_lecube`, `pz_escapar_de_la_ambulancia` |
 | `npc_el_cabeza` | 🟢 | `esc_la_sede` | `pz_el_apellido`, `pz_el_tablado` |
 | `npc_juan_perez` | 🟢 | `esc_morgue_penna` | — |
 | `npc_kelin_duma` | 🟢 | `esc_impacto_fm`, `esc_sierra_ventana` | — |
@@ -146,9 +160,11 @@
 | `npc_maira` | 🟢 | `esc_hospital_penna` | `pz_el_traslado` |
 | `npc_melo` | 🟡 | — | — |
 | `npc_palito` | 🟢 | `esc_la_tapera` | `pz_el_golpe_ritmico`, `pz_la_camioneta`, `pz_la_pared_secreta`, `pz_la_prueba_de_palito` |
+| `npc_pincho` | 🟢 | `esc_casa_padres_cristian` | — |
 | `npc_quinto` | 🟡 | — | — |
-| `npc_tocho` | 🟢 | `esc_ambulancia`, `esc_bar_27`, `esc_casa_infancia`, `esc_cementerio_felipe_sola`, `esc_iglesia_lopez_lecube`, `esc_la_sede`, `esc_la_tapera`, `esc_lopez_lecube`, `esc_morgue_penna` | — |
+| `npc_tocho` | 🟢 | `esc_bar_27`, `esc_casa_infancia`, `esc_casa_padres_cristian`, `esc_cementerio_felipe_sola`, `esc_felipe_sola_estacion_servicio`, `esc_iglesia_lopez_lecube`, `esc_la_sede`, `esc_la_tapera`, `esc_morgue_penna` | — |
 | `npc_wason` | 🔵 | — | — |
+| `npc_wip` | 🟢 | `esc_casa_padres_cristian` | — |
 
 ## Por mapa
 
@@ -173,6 +189,7 @@ graph LR
   pz_el_tablado["Para qué es esa madera"]
   pz_el_traslado["Subirse al viaje"]
   pz_entrar_a_la_casa["Entrar a la casa"]
+  pz_escapar_de_la_ambulancia["Escapar de la ambulancia sin que el chofer lo vea"]
   pz_hacerse_cargo["Hacerse cargo — hacerse pasar por Juan Pérez"]
   pz_la_camioneta["La Kelin"]
   pz_la_pared_secreta["La pared secreta"]
@@ -195,6 +212,7 @@ graph LR
   pz_el_portal --> pz_el_golpe_ritmico
   pz_el_traslado --> pz_seguir_muerto
   pz_entrar_a_la_casa --> pz_la_tablatura
+  pz_escapar_de_la_ambulancia --> pz_entrar_a_la_casa
   pz_hacerse_cargo --> pz_el_traslado
   pz_la_camioneta --> pz_el_apellido
   pz_la_pared_secreta --> pz_la_camioneta

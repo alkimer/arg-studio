@@ -13,7 +13,7 @@
 - 📗 `npc_chofer_ambulancia`: no lleva pasajeros (reglamento, seguro); está **peleado con el camillero**; el
   smartwatch le avisa; no le mira la cara a nadie.
 - 📗 El camillero: **existe solo en boca del chofer** (no es personaje: se borró del registro el 2026-11-03). Acá está encerrado en el baño fumando.
-- 🟢 **El destino es López Lecube** (el autor, 2026-10-27), con **Juan Pérez**.
+- 🟢 **El destino es Felipe Solá** (el autor, 2026-11-13; antes López Lecube, 2026-10-27), con **Juan Pérez**. La planilla se corrigió: la fila de Juan (28372505, TODAY) dice Felipe Sola.
 - 📗 Tocho en la morgue habla en **registro oficinista**: de usted, con muletillas ("en principio", "a
   título informativo"). El chofer es el ácido; Cristian es el cortés que pregunta lo que no debe.
 

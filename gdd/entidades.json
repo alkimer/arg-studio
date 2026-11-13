@@ -65,16 +65,17 @@
     },
     "esc_ambulancia": {
       "nombre": "Interior de la ambulancia de traslado",
-      "estado": "aprobado",
+      "estado": "descartado",
       "en_demo": true,
-      "nota": "pz_el_traslado (aprobado) desemboca acá, así que no puede seguir propuesto. Cristian llega tapado con la sábana. APROBADO por el autor 2026-08-27 (R21)."
+      "nota": "DESCARTADO por el autor 2026-11-13: no hay escena jugable dentro de la ambulancia. Tras el video del chofer cargando a Cristian, un video del mapa visto desde arriba muestra la ambulancia yendo hacia López Lecube; se detiene en una estación de servicio perdida en la nada (esc_lopez_lecube) y ahí Cristian se escapa. Nota anterior: pz_el_traslado (aprobado) desemboca acá, así que no puede seguir propuesto. Cristian llega tapado con la sábana. APROBADO por el autor 2026-08-27 (R21)."
     },
     "esc_lopez_lecube": {
       "nombre": "López Lecube — camino y parada de combustible",
-      "estado": "aprobado",
+      "estado": "descartado",
       "ronda": "R10",
       "en_demo": true,
-      "locacion_real": true
+      "locacion_real": true,
+      "nota": "DESCARTADO 2026-11-13 (autor): la ambulancia ya no va a López Lecube sino a Felipe Solá, y la parada de combustible pasa a ser esc_felipe_sola_estacion_servicio. Nota anterior: 2026-11-13 (autor): estación de servicio vieja, perdida en el campo, en el camino a López Lecube. La ambulancia está parada y el chofer carga nafta. Cristian sale de la ambulancia sin que lo vea (cómo distraerlo: pendiente) y se va caminando hacia la iglesia. Prompt en output/escenarios/esc_lopez_lecube.md."
     },
     "esc_iglesia_lopez_lecube": {
       "nombre": "Iglesia de López Lecube — el portal",
@@ -98,10 +99,10 @@
     },
     "esc_casa_infancia": {
       "nombre": "Casa de la infancia de Tocho — Felipe Solá",
-      "estado": "propuesto",
+      "estado": "descartado",
       "en_demo": true,
       "locacion_real": true,
-      "nota": "Candidata a cortar si hay que bajar presupuesto de arte."
+      "nota": "DESCARTADO 2026-11-13 (autor): reemplazado por esc_casa_padres_cristian (la casa de los papás de Cristian en Felipe Solá). Sus puzzles se mudaron ahí. Nota anterior: Candidata a cortar si hay que bajar presupuesto de arte."
     },
     "esc_cementerio_felipe_sola": {
       "nombre": "Cementerio de Felipe Solá",
@@ -156,6 +157,37 @@
       "locacion_real": true,
       "en_demo": true,
       "imagen": "output/escenarios/esc_playon_penna/Alkimer_Ambulance_parking_yard_behind_an_public_ho_2.png"
+    },
+    "esc_felipe_sola_estacion_servicio": {
+      "nombre": "Estación de servicio de Felipe Solá",
+      "estado": "aprobado",
+      "en_demo": true,
+      "locacion_real": true,
+      "ficha": "output/escenarios/esc_felipe_sola_estacion_servicio.md",
+      "personajes": [
+        "npc_tocho",
+        "npc_chofer_ambulancia"
+      ],
+      "puzzles": [
+        "pz_escapar_de_la_ambulancia"
+      ],
+      "nota": "2026-11-13 (autor): la ambulancia va a Felipe Solá y para a cargar nafta en una estación vieja, perdida en la nada. Llega después del video del mapa (el pin item_pin_guitarra_electrica viaja de Bahía Blanca a Felipe Solá). Cristian escapa de la ambulancia sin que lo vea el chofer y va caminando a la casa de sus papás (esc_casa_padres_cristian). Los puzzles para escapar están a definir. Implementado en Unity 2026-11-13: escena Assets/ARG2026/Scenes/EstacionFelipeSola.unity con el fondo estacion-isaura-sin-chofer.png (el chofer va como sprite aparte). Al final del viaje en el mapa, Intercomunicador_Ready cambia a esta escena y Cristian aparece parado junto a la cola de la ambulancia. Todavía sin hotspots."
+    },
+    "esc_casa_padres_cristian": {
+      "nombre": "Casa de los papás de Cristian — Felipe Solá",
+      "estado": "aprobado",
+      "en_demo": true,
+      "locacion_real": true,
+      "personajes": [
+        "npc_tocho",
+        "npc_pincho",
+        "npc_wip"
+      ],
+      "puzzles": [
+        "pz_entrar_a_la_casa",
+        "pz_la_tablatura"
+      ],
+      "nota": "2026-11-13 (autor): después de escapar de la ambulancia, Cristian va a la casa de sus papás. Ahí se encuentra con Pincho (charlas y puzzles a definir) y se reencuentra con WIP, su planta de faso (a definir)."
     }
   },
   "personajes": {
@@ -168,13 +200,13 @@
       "escenarios": [
         "esc_bar_27",
         "esc_morgue_penna",
-        "esc_ambulancia",
-        "esc_lopez_lecube",
+        "esc_felipe_sola_estacion_servicio",
         "esc_iglesia_lopez_lecube",
         "esc_la_tapera",
         "esc_la_sede",
         "esc_casa_infancia",
-        "esc_cementerio_felipe_sola"
+        "esc_cementerio_felipe_sola",
+        "esc_casa_padres_cristian"
       ],
       "imagen": "output/personajes/npc_tocho/Hoja_de_poses_de_hombre_con_traje_desgastado.png"
     },
@@ -267,9 +299,9 @@
       "estado": "aprobado",
       "escenarios": [
         "esc_playon_penna",
-        "esc_ambulancia"
+        "esc_felipe_sola_estacion_servicio"
       ],
-      "nota": "Maneja el traslado de las 8:10. No lleva pasajeros: reglamento, seguro, la lista. ESTÁ PELEADO CON EL CAMILLERO y por eso montó la placa de peso conectada a su smartwatch: el camillero deja la camilla en la puerta y se va, él entra después y la busca, y no se tienen que ver nunca. Verifica el nombre del papel contra su lista. NO NECESITA WALK CYCLE: todo lo que hace del lado de adentro pasa con el jugador tapado por la sábana, a ciegas. APROBADO por el autor 2026-08-27 (R21). ASPECTO (autor, 2026-11-03): 50 años, medio gordito, uniforme de chofer de ambulancia azul marino. Ficha en gdd/personajes/secundarios.md; prompt de la hoja en output/personajes/npc_chofer_ambulancia/.",
+      "nota": "Maneja el traslado de las 8:10. No lleva pasajeros: reglamento, seguro, la lista. ESTÁ PELEADO CON EL CAMILLERO y por eso montó la placa de peso conectada a su smartwatch: el camillero deja la camilla en la puerta y se va, él entra después y la busca, y no se tienen que ver nunca. Verifica el nombre del papel contra su lista. NO NECESITA WALK CYCLE: todo lo que hace del lado de adentro pasa con el jugador tapado por la sábana, a ciegas. APROBADO por el autor 2026-08-27 (R21). ASPECTO (autor, 2026-11-03): 50 años, medio gordito, uniforme de chofer de ambulancia azul marino. Ficha en gdd/personajes/secundarios.md; prompt de la hoja en output/personajes/npc_chofer_ambulancia/. 2026-11-13: SE LO VE en la estación de servicio de esc_lopez_lecube cargando nafta, así que ahí sí necesita sprite en cuadro (al menos la pose de cargar combustible). 2026-11-13 (autor): EL DESTINO ES FELIPE SOLÁ (antes López Lecube). Carga nafta en esc_felipe_sola_estacion_servicio.",
       "ficha": "gdd/walkthroughs/morgue_v4.md"
     },
     "npc_juan_perez": {
@@ -280,6 +312,22 @@
       ],
       "nota": "Cadáver, desnudo, tapado con sábana, con etiqueta en el dedo y un papel pegado a su camilla. CERO animación, cero diálogo, cero walk cycle: es un prop con nombre. TRES FUNCIONES: (1) es la identidad que Cristian toma; (2) su papel es lo que el chofer verifica contra la lista; (3) SALE DEL HOSPITAL SIENDO CRISTIAN GUTIÉRREZ, lo que planta la lápida con el nombre de Tocho en esc_cementerio_felipe_sola. 🟡 'Juan Pérez' es el nombre genérico argentino, el equivalente a un NN. Si eso es deliberado —un cuerpo sin identificar al que el hospital le puso el nombre por defecto— entonces NADIE va a reclamarlo nunca, y con eso se cierra solo el agujero de que alguien descubra el cambio. Vale decidirlo. APROBADO por el autor 2026-08-27 (R21).",
       "ficha": "gdd/walkthroughs/morgue_v4.md"
+    },
+    "npc_pincho": {
+      "nombre": "Pincho",
+      "estado": "aprobado",
+      "escenarios": [
+        "esc_casa_padres_cristian"
+      ],
+      "nota": "2026-11-13 (autor): personaje homenaje — el papá del autor. En el juego, Cristian se lo encuentra en la casa de sus papás en Felipe Solá. Charlas y puzzles a definir. No inventar rasgos: preguntarle al autor."
+    },
+    "npc_wip": {
+      "nombre": "WIP — la planta de faso de Cristian",
+      "estado": "aprobado",
+      "escenarios": [
+        "esc_casa_padres_cristian"
+      ],
+      "nota": "2026-11-13 (autor): la planta de marihuana de Cristian, que lo espera en la casa de sus papás. Componente secundario esencial de todo el juego, como el Burro en Shrek: divertida, ocurrente, siempre fumada. El reencuentro y su rol están a definir."
     }
   },
   "items": {
@@ -406,6 +454,13 @@
       "inicial": true,
       "terminal": true,
       "nota": "MP3 y MP4 son el mismo aparato, decidido por el autor el 2026-11-05. 2026-11-05, pedido y decidido por el autor. Cristian lo tiene desde el arranque. Lee StreamingAssets/Musica/<Artista>/<tema>.mp3. No tiene parlante propio (decisión del autor, 2026-11-05): es un control remoto de los parlantes hackeados de la escena, y sin ninguno el tema queda seleccionado y no suena. Con el rayo hackea parlantes: Kelin Duma se apaga y suena el tema elegido, se guarda en la partida y se puede volver a cambiar. Implementado en Unity (item 9 de AC, menú ReproductorMP3). Todas las canciones disponibles desde el inicio por ahora; las tarjetas de memoria podrían restringirlas más adelante."
+    },
+    "item_pin_guitarra_electrica": {
+      "nombre": "pin guitarra electrica",
+      "estado": "propuesto",
+      "nota": "es el pin que viaja por el mapa. 2026-11-13 (autor): implementado en Unity: tras el video de la camilla, viaja por el mapa de Bahía Blanca a Felipe Solá (ViajeMapa, hijo de MainCamera en Morgue).",
+      "inicial": false,
+      "terminal": false
     }
   },
   "puzzles": {
@@ -509,7 +564,7 @@
     },
     "pz_seguir_muerto": {
       "nombre": "Seguir haciéndose el muerto",
-      "estado": "propuesto",
+      "estado": "descartado",
       "escenario": "esc_ambulancia",
       "dificultad": "media",
       "cadena": 2,
@@ -517,19 +572,23 @@
       "desbloquea": [
         "pz_bajarse_en_lopez_lecube"
       ],
-      "ficha": "gdd/demo_puzzles.md"
+      "ficha": "gdd/demo_puzzles.md",
+      "nota": "DESCARTADO 2026-11-13: era el puzzle del interior de la ambulancia, que se cayó (ver esc_ambulancia). El viaje es un video del mapa."
     },
     "pz_bajarse_en_lopez_lecube": {
       "nombre": "Bajarse en la parada de combustible",
-      "estado": "propuesto",
-      "escenario": "esc_ambulancia",
+      "estado": "descartado",
+      "escenario": "esc_lopez_lecube",
       "dificultad": "media",
       "cadena": 3,
-      "npcs": [],
+      "npcs": [
+        "npc_chofer_ambulancia"
+      ],
       "desbloquea": [
         "pz_la_tablilla"
       ],
-      "ficha": "gdd/demo_puzzles.md"
+      "ficha": "gdd/demo_puzzles.md",
+      "nota": "DESCARTADO 2026-11-13 (autor): la parada ya no es en López Lecube. Lo reemplaza pz_escapar_de_la_ambulancia, en la estación de servicio de Felipe Solá."
     },
     "pz_la_tablilla": {
       "nombre": "Números que son música",
@@ -647,7 +706,7 @@
     "pz_entrar_a_la_casa": {
       "nombre": "Entrar a la casa",
       "estado": "propuesto",
-      "escenario": "esc_casa_infancia",
+      "escenario": "esc_casa_padres_cristian",
       "dificultad": "facil",
       "cadena": 2,
       "items_requeridos": [
@@ -661,7 +720,7 @@
     "pz_la_tablatura": {
       "nombre": "El código es un riff",
       "estado": "propuesto",
-      "escenario": "esc_casa_infancia",
+      "escenario": "esc_casa_padres_cristian",
       "dificultad": "dificil",
       "cadena": 3,
       "items_otorgados": [
@@ -739,6 +798,18 @@
       ],
       "nota": "Los DOS PAPELES DE CAMILLA son props de la escena, no items de inventario: se cogen y se usan dentro del mismo puzzle y no salen del cuarto (hay techo de 10 items). La identificación en la carga es EL PAPEL, no la etiqueta del dedo. Cambiar los papeles de las dos camillas, Tirar el freno, Empujar la camilla hasta la placa, Usar la camilla (VESTIDO, R19), Usar la sábana. TIENE RED DE SEGURIDAD: si se sube sin cambiar el papel, el chofer entra, lee 'Cristian Gutiérrez', dice que no le figura en la lista, putea al camillero y DEVUELVE LA CAMILLA a su lugar. Cero dead end, y la regla se aprende viéndola en vez de deduciéndola. El jugador atento la saltea entera porque ya leyó el nombre en la planilla: el atento cobra, el distraído aprende. APROBADO por el autor 2026-08-27 (R21).",
       "ficha": "gdd/walkthroughs/morgue_v4.md"
+    },
+    "pz_escapar_de_la_ambulancia": {
+      "nombre": "Escapar de la ambulancia sin que el chofer lo vea",
+      "estado": "propuesto",
+      "escenario": "esc_felipe_sola_estacion_servicio",
+      "npcs": [
+        "npc_chofer_ambulancia"
+      ],
+      "desbloquea": [
+        "pz_entrar_a_la_casa"
+      ],
+      "nota": "2026-11-13 (autor): el chofer carga nafta y la ambulancia está parada. Hay que distraerlo para salir sin que lo vea. Los puzzles están a definir."
     }
   },
   "mapas": {
