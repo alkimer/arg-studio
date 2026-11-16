@@ -23,7 +23,7 @@
 ## 3. Diseño de voz y diálogo
 
 - **Registro y vocabulario** 🟡 — Barman de pueblo. Frases cortas, mucho silencio cómodo, y **genealogías**: ubica a todo el mundo por la familia y por la casa, no por el nombre. Habla de la gente en presente aunque estén muertos.
-- **Ritmo de habla** 🟡 — Lento, sin urgencia. Contesta lo que le preguntaste dos temas después. Es el contrapunto de Maira, que va tres pasos adelante.
+- **Ritmo de habla** 🟡 — Lento, sin urgencia. Contesta lo que le preguntaste dos temas después.
 - **Subtexto y tono** 🟡 — Cero hostilidad, cero misterio. Lo que dice es lo que hay. **Es el único personaje del juego que no está actuando.**
 - **Actitud hacia el protagonista** 🟡 — Lo reconoce en el momento. No como músico: como **el pibe de una casa**. Y eso es un golpe emocional grande para Tocho, que acaba de recuperar la memoria y descubre que el mundo se acuerda de él, pero recortado.
 - **Tres líneas de muestra** 🟡

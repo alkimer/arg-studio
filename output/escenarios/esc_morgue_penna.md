@@ -861,6 +861,10 @@ suciedad— el jugador cree que la diferencia importa.
 
 ### 2.e · Planilla
 
+> 📌 **2026-11-14 (autor):** la planilla lleva una columna más, **AVISADO**. Las filas avisadas tienen
+> una hojita de faso dibujada (🟡); la de *Gutiérrez, Cristian* está vacía; la de Juan Pérez dice
+> *"s/flia."*. Va todo en el pase de pintura, como el resto del texto.
+
 ```
 Isolated 2D game asset, a metal clipboard holding a blank printed form, seen from above at a
 slight angle on a plain mid grey field, the clip and the ruled empty form both visible.

@@ -7,12 +7,19 @@
 #
 # Configuración: .claude/ai_providers.json  (ignorado por git — lleva claves)
 # Plantilla:     .claude/ai_providers.example.json
+# Biblia:        .claude/gemini_biblia.md — system prompt fijo con el juego y el
+#                tono; va en TODAS las llamadas, antes del rol (-r) si lo hay.
+#
+# Modos (-m): cada proveedor puede declarar "modos" en el JSON. Gemini usa
+#   rapido   → Flash: iterar diálogos, chistes, nombres, variantes en segundos
+#   profundo → Pro/Argon: auditar trama, lógica de puzzles, cerrar documentos
 #
 set -euo pipefail
 
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 CONF="$REPO/.claude/ai_providers.json"
 OUTBASE="$REPO/gdd/opiniones"
+BIBLIA="$REPO/.claude/gemini_biblia.md"
 
 PROVIDER=""
 QUESTION=""
@@ -21,6 +28,8 @@ TEMA=""
 ROL=""
 SAVE=1
 SHOW_MODELS=0
+MODO=""
+USAR_BIBLIA=1
 
 usage() {
   cat <<'EOF'
@@ -29,24 +38,31 @@ askai.sh — pedir opinión a otras IA
 USO
   scripts/askai.sh --list
   scripts/askai.sh --modelos <ia>
-  scripts/askai.sh <ia> "pregunta" [-c archivo]... [-t tema] [--no-save]
+  scripts/askai.sh <ia> "pregunta" [-m modo] [-c archivo]... [-t tema] [--no-save]
 
 OPCIONES
   --list            lista las IA configuradas y si tienen clave
   --modelos <ia>    pregunta a la API qué modelos hay disponibles
+  -m MODO           rapido | profundo (los define el JSON), o un id de modelo
+                    literal. Sin -m usa el "modo_default" del proveedor.
+                      rapido   → iterar diálogos, chistes y variantes
+                      profundo → auditar coherencia, lógica de puzzles, cerrar docs
   -c ARCHIVO        archivo de contexto (se puede repetir)
   -t TEMA           slug para el nombre del archivo de salida
   -r ARCHIVO        rol: usa ese archivo como system prompt en vez del default.
                     Sirve para reutilizar los críticos: -r .claude/agents/critico-puzzles.md
                     (el frontmatter YAML se descarta solo)
   --no-save         no guarda la respuesta, solo la imprime
+  --sin-biblia      no manda .claude/gemini_biblia.md (preguntas técnicas sueltas)
   -h                esta ayuda
 
 EJEMPLOS
   scripts/askai.sh --list
   scripts/askai.sh --modelos gemini
   scripts/askai.sh gemini "¿El puzzle del ritmo se entiende sin tutorial?" \
-      -c gdd/demo_puzzles.md -t puzzle_ritmo
+      -m profundo -c gdd/demo_puzzles.md -t puzzle_ritmo
+  scripts/askai.sh gemini "8 respuestas de Tocho al policía del arte" \
+      -m rapido -c gdd/personajes/npc_tocho.md -t chistes_policia
 
 NOTA
   Esto pide OPINIÓN, no verdad. La respuesta queda en gdd/opiniones/ marcada
@@ -61,6 +77,8 @@ while [ $# -gt 0 ]; do
     -c) CONTEXT_FILES+=("$2"); shift 2 ;;
     -t) TEMA="$2"; shift 2 ;;
     -r) ROL="$2"; shift 2 ;;
+    -m) MODO="$2"; shift 2 ;;
+    --sin-biblia) USAR_BIBLIA=0; shift ;;
     --no-save) SAVE=0; shift ;;
     -h|--help) usage; exit 0 ;;
     -*) echo "opción desconocida: $1" >&2; exit 2 ;;
@@ -83,7 +101,7 @@ if [ "$PROVIDER" = "__list__" ]; then
   echo
   printf "  %-12s %-22s %-24s %s\n" "ID" "NOMBRE" "MODELO" "ESTADO"
   printf "  %-12s %-22s %-24s %s\n" "------------" "----------------------" "------------------------" "----------"
-  jq -r '.proveedores | to_entries[] | [.key, .value.nombre, .value.modelo, (if (.value.key // "") | length > 10 then "disponible" else "sin clave" end)] | @tsv' "$CONF" \
+  jq -r '.proveedores | to_entries[] | [.key, .value.nombre, (if .value.modos then (.value.modos | to_entries | map(.key + "=" + .value.modelo) | join(" ")) else .value.modelo end), (if (.value.key // "") | length > 10 then "disponible" else "sin clave" end)] | @tsv' "$CONF" \
     | while IFS=$'\t' read -r id nombre modelo estado; do
         printf "  %-12s %-22s %-24s %s\n" "$id" "$nombre" "$modelo" "$estado"
       done
@@ -99,7 +117,17 @@ P=$(jq -r --arg p "$PROVIDER" '.proveedores[$p] // empty' "$CONF")
 [ -z "$P" ] && { echo "IA desconocida: $PROVIDER  (probá --list)" >&2; exit 1; }
 
 NOMBRE=$(printf '%s' "$P" | jq -r '.nombre')
-MODELO=$(printf '%s' "$P" | jq -r '.modelo')
+# Modo → modelo + temperatura. -m acepta un modo declarado o un id literal.
+[ -z "$MODO" ] && MODO=$(printf '%s' "$P" | jq -r '.modo_default // empty')
+TEMP=0.7
+if [ -n "$MODO" ] && printf '%s' "$P" | jq -e --arg m "$MODO" '.modos[$m]' >/dev/null 2>&1; then
+  MODELO=$(printf '%s' "$P" | jq -r --arg m "$MODO" '.modos[$m].modelo')
+  TEMP=$(printf '%s' "$P" | jq -r --arg m "$MODO" '.modos[$m].temperatura // 0.7')
+elif [ -n "$MODO" ] && [ "$MODO" != "rapido" ] && [ "$MODO" != "profundo" ]; then
+  MODELO="$MODO"; MODO="literal"
+else
+  MODELO=$(printf '%s' "$P" | jq -r '.modelo'); MODO="${MODO:+$MODO (sin modos en el JSON)}"
+fi
 BASE=$(printf   '%s' "$P" | jq -r '.base')
 FORMATO=$(printf '%s' "$P" | jq -r '.formato')
 AUTH=$(printf   '%s' "$P" | jq -r '.auth')
@@ -153,7 +181,7 @@ for f in "${CONTEXT_FILES[@]:-}"; do
 $(cat "$f")"
 done
 
-SYSTEM='Sos un consultor de diseño de aventuras gráficas Point & Click. Te van a
+SYSTEM_DEFAULT='Sos un consultor de diseño de aventuras gráficas Point & Click. Te van a
 mostrar material de diseño de un juego en producción y una pregunta concreta.
 
 Reglas de tu respuesta:
@@ -163,6 +191,7 @@ Reglas de tu respuesta:
   con el caso concreto en que falla.
 - Si te falta información para opinar, decí qué te falta en vez de suponer.
 - Respondé en español rioplatense.'
+SYSTEM="$SYSTEM_DEFAULT"
 
 # -r permite reutilizar como system prompt cualquier archivo del repo, en
 # particular las definiciones de .claude/agents/critico-*.md, para que el criterio
@@ -176,6 +205,21 @@ Respondé en español rioplatense. Seguí exactamente el formato de salida que p
 tu definición de rol."
 fi
 
+# La biblia va siempre primero: el rol (default o -r) se apoya en ella.
+if [ "$USAR_BIBLIA" = 1 ] && [ -f "$BIBLIA" ]; then
+  SYSTEM="$(perl -0777 -pe 's{\A# .*?\n(?:>.*\n)+\n}{}s' "$BIBLIA")
+
+---
+
+# TU ROL EN ESTE ENCARGO
+
+$SYSTEM"
+fi
+
+USER_PROMPT="# PREGUNTA
+$QUESTION
+
+# MATERIAL DE DISEÑO$CTX"
 FULL_PROMPT="$SYSTEM
 
 # PREGUNTA
@@ -187,14 +231,14 @@ $QUESTION
 build_body() {
   case "$FORMATO" in
     gemini)
-      jq -n --arg t "$FULL_PROMPT" \
-        '{contents:[{role:"user",parts:[{text:$t}]}],generationConfig:{temperature:0.7}}' ;;
+      jq -n --arg s "$SYSTEM" --arg t "$USER_PROMPT" --argjson temp "$TEMP" \
+        '{systemInstruction:{parts:[{text:$s}]},contents:[{role:"user",parts:[{text:$t}]}],generationConfig:{temperature:$temp}}' ;;
     openai)
-      jq -n --arg t "$FULL_PROMPT" --arg m "$MODELO" \
-        '{model:$m,messages:[{role:"user",content:$t}]}' ;;
+      jq -n --arg s "$SYSTEM" --arg t "$USER_PROMPT" --arg m "$MODELO" \
+        '{model:$m,messages:[{role:"system",content:$s},{role:"user",content:$t}]}' ;;
     anthropic)
-      jq -n --arg t "$FULL_PROMPT" --arg m "$MODELO" \
-        '{model:$m,max_tokens:4096,messages:[{role:"user",content:$t}]}' ;;
+      jq -n --arg s "$SYSTEM" --arg t "$USER_PROMPT" --arg m "$MODELO" \
+        '{model:$m,max_tokens:4096,system:$s,messages:[{role:"user",content:$t}]}' ;;
   esac
 }
 
@@ -208,7 +252,7 @@ endpoint() {
 
 extract_text() {
   case "$FORMATO" in
-    gemini)    jq -r '.candidates[0].content.parts[]?.text // empty' ;;
+    gemini)    jq -r '.candidates[0].content.parts[]? | select(.thought != true) | .text // empty' ;;
     openai)    jq -r '.choices[0].message.content // empty' ;;
     anthropic) jq -r '.content[]?.text // empty' ;;
   esac
@@ -216,7 +260,8 @@ extract_text() {
 
 BODY=$(build_body)
 URL=$(endpoint)
-echo "▸ $NOMBRE ($MODELO)" >&2
+BIB_TXT=""; [ "$USAR_BIBLIA" = 1 ] && BIB_TXT=" · con biblia"
+echo "▸ $NOMBRE ($MODELO${MODO:+ · modo $MODO} · temp $TEMP$BIB_TXT)" >&2
 [ -n "$CTX" ] && echo "  contexto: ${#CONTEXT_FILES[@]} archivo(s), $(printf '%s' "$FULL_PROMPT" | wc -c | tr -d ' ') caracteres" >&2
 
 ANSWER=""
@@ -266,7 +311,8 @@ if [ "$SAVE" = 1 ]; then
     echo "| | |"
     echo "|---|---|"
     echo "| **IA** | $NOMBRE |"
-    echo "| **Modelo** | \`$MODELO\` |"
+    echo "| **Modelo** | \`$MODELO\`${MODO:+ (modo $MODO)} |"
+    echo "| **Biblia** | $( [ "$USAR_BIBLIA" = 1 ] && echo 'sí (`.claude/gemini_biblia.md`)' || echo 'no' ) |"
     echo "| **Fecha** | $(date +%F) |"
     echo "| **Contexto enviado** | ${CONTEXT_FILES[*]:-(ninguno)} |"
     echo

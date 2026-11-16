@@ -10,6 +10,10 @@ Nada de esto es canon. 📗 del material · 🟡 propuesta · 🔵 en banco · �
 ## Huecos sin personaje
 
 ### `npc_quinto` — el 5º miembro de La Babosa
+⚫ **DESCARTADO por el autor el 2026-11-14.** La Babosa es de 4: Tocho (voz y guitarra), Frames
+(segunda guitarra), Jim (batería) y Axel (bajo). **Hay dos rescates, Frames y Jim.** Esto reemplaza
+la regla de R1. *Lo de abajo es histórico:*
+
 🔴 **Sin definir.** Decidido en R1: La Babosa tuvo **5 miembros y hay 3 rescates**. Constan Tocho
 (voz y 1ª guitarra), Axel/Kelin (2ª guitarra), Maira (batería) y el bajista. **Falta uno, y es un
 rescate entero: el tercero, el más difícil.**

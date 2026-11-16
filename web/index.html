@@ -260,6 +260,15 @@ ul.plain li { margin: 3px 0; font-size: 13.5px; }
                 font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lb-barra .saved { color: #7ddf9a; }
 .hero, .thumb img { cursor: zoom-in; }
+/* botón flotante "copiar path" sobre cualquier imagen */
+.copiar-path {
+  position: fixed; z-index: 150; transform: translateX(-100%);
+  padding: 3px 8px; font-size: 12px; border-radius: 6px; cursor: pointer;
+  background: #000000c8; color: #fff; border: 1px solid #ffffff40;
+  opacity: 0; pointer-events: none; transition: opacity .12s;
+}
+.copiar-path.visible { opacity: 1; pointer-events: auto; }
+.copiar-path:hover { background: #000; }
 /* en la tira el clic selecciona, no amplía: el cursor no debe prometer zoom */
 .strip button { cursor: pointer; }
 

@@ -57,6 +57,8 @@ const EN = {
   "no pude abrir {x}: ": "couldn't open {x}: ",
   // lightbox
   "copiar ruta": "copy path", "copiar ruta completa": "copy full path",
+  "copiar path": "copy path", "copiado": "copied",
+  "clic: ruta completa · Shift+clic: ruta del repo": "click: full path · Shift+click: repo path",
   "ruta del repo copiada": "repo path copied", "ruta completa copiada": "full path copied",
   "clic para ver a pantalla completa": "click to view full screen", "sin imagen": "no image",
   // estados
@@ -315,6 +317,55 @@ function lightbox(path, titulo) {
   document.addEventListener("keydown", alTeclado);
   document.body.append(ov);
 }
+
+// ── "Copiar path" en TODAS las imágenes y videos del visor: un único botón flotante
+// que aparece arriba a la derecha de la imagen bajo el mouse. Va en <body>, fuera
+// de la imagen, para no tocar el layout de ninguna tarjeta ni robarle el clic a
+// los botones que contienen miniaturas (la tira de candidatas).
+// Clic → ruta completa (para pegar en el Finder, la terminal o Claude);
+// Shift+clic → ruta del repo (la que se cita en las fichas).
+(() => {
+  let actual = null, ocultarT = null;
+  const boton = el("button", { class: "copiar-path", type: "button" }, "📋 " + t("copiar path"));
+  const rutaDe = (n) => {
+    const src = n.getAttribute("src") || "";
+    if (!src.startsWith("/file?")) return null;
+    return new URLSearchParams(src.slice(src.indexOf("?") + 1)).get("path");
+  };
+  const ocultar = () => { boton.classList.remove("visible"); actual = null; };
+  boton.title = t("clic: ruta completa · Shift+clic: ruta del repo");
+  boton.addEventListener("mouseenter", () => clearTimeout(ocultarT));
+  boton.addEventListener("mouseleave", () => { ocultarT = setTimeout(ocultar, 150); });
+  boton.addEventListener("click", (e) => {
+    e.preventDefault(); e.stopPropagation();
+    if (!actual) return;
+    const rel = rutaDe(actual);
+    const txt = e.shiftKey ? rel : ((D && D.repo) ? D.repo + "/" : "") + rel;
+    navigator.clipboard.writeText(txt).then(() => {
+      boton.textContent = "✓ " + t("copiado");
+      setTimeout(() => { boton.textContent = "📋 " + t("copiar path"); }, 1400);
+    });
+  });
+  document.addEventListener("mouseover", (e) => {
+    const n = e.target.closest && e.target.closest("img, video");
+    if (!n || n.closest(".lightbox") || !rutaDe(n)) return;
+    clearTimeout(ocultarT);
+    actual = n;
+    const r = n.getBoundingClientRect();
+    if (r.width < 40 || r.height < 30) return;
+    if (!boton.isConnected) document.body.append(boton);
+    boton.style.top = `${Math.max(r.top, 0) + 6}px`;
+    boton.style.left = `${r.right - 6}px`;
+    if (!boton.textContent.startsWith("✓")) boton.textContent = "📋 " + t("copiar path");
+    boton.title = t("clic: ruta completa · Shift+clic: ruta del repo");
+    boton.classList.add("visible");
+  });
+  document.addEventListener("mouseout", (e) => {
+    if (e.target === actual && e.relatedTarget !== boton) ocultarT = setTimeout(ocultar, 150);
+  });
+  window.addEventListener("scroll", ocultar, { passive: true, capture: true });
+  window.addEventListener("hashchange", ocultar);
+})();
 
 const ESTADOS = {
   aprobado:   { icono: "●", txt: "aprobado" },

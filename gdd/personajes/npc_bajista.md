@@ -1,9 +1,14 @@
 # `npc_bajista` — *(sin nombre)*
 
+> ⚫ **DESCARTADO por el autor el 2026-11-14:** *"Axel es el bajista, es KELIN DUMA".* El bajista
+> deja de ser un personaje aparte y se fusiona en `npc_kelin_duma`. Se caen con él el rescate 2, el
+> "hippie capitalista" y el programador. La ficha queda como histórico. Lo único que puede
+> sobrevivir es la envidia a Tocho, ahora en Axel (🟡, ver `npc_kelin_duma.md` sección 4).
+
 | | |
 |---|---|
 | **id** | `npc_bajista` |
-| **Estado** | 🟡 propuesto — **sin nombre en el material** (`Nombre: xxxx` en `CHARACTERS.docx`) |
+| **Estado** | ⚫ descartado (2026-11-14), fusionado en `npc_kelin_duma` |
 | **Rol** | Miembro de La Babosa · segundo rescate · **el que le tira la línea del Evento** *(R24)* |
 | **Aparece en** | 🔴 sin decidir. Candidata: `esc_uns` si se conserva que hoy es programador |
 

@@ -9,11 +9,24 @@
   "proveedores": {
     "gemini": {
       "nombre": "Google Gemini",
-      "modelo": "gemini-2.5-pro",
+      "modelo": "gemini-4-argon",
       "base": "https://generativelanguage.googleapis.com/v1beta",
       "formato": "gemini",
       "auth": "header_key",
-      "key": "PONER_LA_CLAVE_ACA"
+      "key": "PONER_LA_CLAVE_ACA",
+      "modo_default": "profundo",
+      "modos": {
+        "rapido": {
+          "modelo": "gemini-3.8-flash",
+          "temperatura": 1.0,
+          "para": "iterar diálogos, chistes, nombres y variantes en segundos"
+        },
+        "profundo": {
+          "modelo": "gemini-4-argon",
+          "temperatura": 0.7,
+          "para": "auditar coherencia de trama, lógica de puzzles, cerrar documentos maestros"
+        }
+      }
     },
     "openai": {
       "nombre": "OpenAI",

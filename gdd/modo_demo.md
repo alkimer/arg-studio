@@ -1,5 +1,9 @@
 # MODO DEMO — versión reducida para fundraising
 
+> ⚫ **2026-11-14: Maira está descartada** (la batería de La Babosa es Jim) y **el bajista es Axel**.
+> Todo lo que este documento dice de Maira es histórico. La demo vigente (`morgue_v4.md`) ya no la
+> usaba desde la R21.
+>
 > **Qué es.** Un recorte jugable del primer acto, pensado para conseguir financiación y terminar
 > el juego completo. **No es "los primeros 40 minutos"**: es una máquina de demostrar.
 >
@@ -73,6 +77,12 @@ vuelven a cobrar. Plazo: el debut de Kelin. Si falla, lo reubican en **el cielo 
 
 Acá **recupera toda su memoria de golpe** 📗. Se va con la **servilleta** del bar: la misión, el
 nombre de **Palito**, y *"cerca de la iglesia de López Lecube"*.
+
+> 📗 **Actualizado (autor, 2026-11-14):** la servilleta dice que **en la casa de sus papás en Felipe
+> Solá está Wipi, que no fue afectado por el Evento y es el único que puede ayudarlo a encontrar la
+> tapera.** Es el motivo del viaje a Felipe Solá. **Nombra solo a Wipi**: Palito y López Lecube ya no
+> están escritos ahí. Ver `gdd/personajes/npc_wip.md`.
+
 
 ### Nudo — la morgue del Penna
 
@@ -163,8 +173,8 @@ desglose real de esa fila (4 nodos, 2 escenarios).
 ambulancia es un interior mínimo: coste real ≈ 7 escenarios. A 2 días por fondo (dato de *Day of the
 Tentacle*), son **≈18 días solo de arte de fondo**.
 
-**Personajes:** Tocho · Kurt · el captador · Maira · el camillero · los dos camilleros del traslado · Palito · El Cabeza · MELO (solo voz) · Kelin Duma (solo en pantallas).
-**Solo Tocho y Maira necesitan walk cycle.**
+**Personajes:** Tocho · Kurt · el captador · ~~Maira~~ ⚫ · el camillero · los dos camilleros del traslado · Palito · El Cabeza · MELO (solo voz) · Kelin Duma (solo en pantallas).
+**Solo Tocho necesita walk cycle** (Maira se descartó el 2026-11-14).
 
 ## 4. La intro — decisión del autor: **cinemática animada** 🟢
 

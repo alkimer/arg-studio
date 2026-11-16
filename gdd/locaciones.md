@@ -21,9 +21,9 @@ Los `id` son los que usarán Adventure Creator y los agentes de arte. `snake_cas
 
 | id | Lugar | Qué es | Candidato a |
 |----|-------|--------|-------------|
-| `esc_hospital_penna` | **Hospital Penna** | Hospital público de Bahía Blanca | 🟡 **La escena 1**: terapia intensiva donde despierta Tocho tras la reanimación, y donde trabaja Maira de enfermera. Encaje directo con el material |
+| `esc_hospital_penna` | **Hospital Penna** | Hospital público de Bahía Blanca | 🟡 **La escena 1**: terapia intensiva donde despierta Tocho tras la reanimación, (⚫ antes también era donde trabajaba Maira de enfermera; Maira se descartó el 2026-11-14). Encaje directo con el material |
 | `esc_teatro_municipal` | **Teatro Municipal** | Teatro de la ciudad | 🟡 Sala de recital · rescate de un miembro que hoy trabaja ahí · o el escenario del debut de Kelin |
-| `esc_uns` | **Universidad Nacional del Sur** | Universidad de Bahía Blanca | 🟡 Rescate del bajista, si se conserva la idea de que hoy es programador · o donde se consigue el equipo técnico para intervenir la emisión |
+| `esc_uns` | **Universidad Nacional del Sur** | Universidad de Bahía Blanca | ⚫ ~~Rescate del bajista programador~~ (el bajista pasó a ser Axel, 2026-11-14) · o donde se consigue el equipo técnico para intervenir la emisión |
 | 🔴 | *(calle a definir por el autor)* | Calle del accidente del piano. **No hace falta que sea empinada** | 🟢 El piano **cae** desde un piso alto mientras la policía lo baja con grúa o aparejo. Sirve cualquier calle con un edificio de varias plantas |
 
 ### Zona de influencia
@@ -35,6 +35,7 @@ Los `id` son los que usarán Adventure Creator y los agentes de arte. `snake_cas
 | `esc_la_sede` | **La Sede** — **Felipe Solá** | Club del pueblo: fichines, pooles, y a veces tocaba alguien | 🟢 *(R7)* Ahí está **`npc_el_cabeza`**, dueño y barman, la memoria del pueblo: es el que manda a Tocho al cementerio. 🟡 Candidata a **estudio de grabación** de LA CANCIÓN. 🟡 Tiene un **tablado al fondo** que El Cabeza usa para apilar sillas, sin saber para qué es |
 | `esc_casa_infancia` | **Antigua casa del autor** — **Felipe Solá** | La casa donde nació el autor | 🟡 La vieja habitación en casa de los padres: la ropa, la guitarra, las letras, las direcciones. Aunque sea al pasar |
 | `esc_sierra_ventana` | **Sierra de la Ventana** | Zona turística de sierras | 🟡 Sede de un recital masivo — el **debut mundial en vivo de Kelin** |
+| `esc_casa_jim` | **Lo de Jim** — **Felipe Solá** | La casa de Jim, donde siempre se juntan los amigos a charlar, escuchar música y tomar mate | 🟢 **Decidido por el autor (2026-11-14):** ahí Cristian encuentra a Frames y a Jim, los dos rescates de La Babosa. 🔴 Dirección real y puzzles a definir |
 | `esc_impacto_fm` | **IMPACTO FM** — **Felipe Solá** | Radio local | 🟢 **Decidido por el autor: es RADIO 1**, la radio maldita que emite las ondas de la amnesia. Aquí está el modelo de IA / Amnesia Soundwave |
 | `esc_cementerio_felipe_sola` | **Cementerio de Felipe Solá** | Cementerio del pueblo | 🟢 **Decidido por el autor (R6):** aquí está la **lápida de Axel Kirchof**. Tocho la encuentra y cree que murió. La tumba es **falsa**: Axel se borró a sí mismo con su propia máquina |
 
@@ -92,7 +93,7 @@ Simuladores reparte a los cinco entre los dos sitios: unos en el escenario, otro
 - [ ] **Kelin Duma vive en Miami** (`CHARACTERS.docx`) pero la máquina está en Felipe Solá.
       ¿Aparece solo al final, en persona, para el debut? ¿O está presente por holograma o por
       pantalla hasta el clímax?
-- [ ] **Qué locación es cada uno de los 3 rescates.** Hay tres candidatas urbanas (Teatro
+- [ ] **Qué locación es cada uno de los 2 rescates (Frames y Jim, 2026-11-14; antes eran 3).** Hay tres candidatas urbanas (Teatro
       Municipal, UNS, y una tercera a definir) para tres miembros.
 - [ ] **Nombres en el juego.** ¿Se conservan los nombres reales (Hospital Penna, IMPACTO FM) o
       se deforman? Afecta a carteles, prensa y arte.
@@ -112,6 +113,12 @@ registro** (`gdd/entidades.json`) y por tanto en `gdd/RELACIONES.md`:
 | `esc_morgue_penna` | Morgue del Penna. Es un interior del hospital real, no una locación propia |
 | `esc_playon_penna` | Playón de servicio del Penna (R21). Es un exterior del hospital real, no una locación propia |
 | `esc_lopez_lecube` | El camino y la parada de combustible. La **iglesia** sí es locación real |
+
+## Lugares nombrados que no son escenario
+
+- **Darregueira** — pueblo pasando Felipe Solá. 📗 *(autor, 2026-11-14)* Es el destino del traslado del
+  cuerpo de Juan Pérez en la planilla de la morgue. La ambulancia para a mitad de camino, en Felipe
+  Solá, a cargar combustible y descansar. No se visita.
 
 ## Referencias visuales
 

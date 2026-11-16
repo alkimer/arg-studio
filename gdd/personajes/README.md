@@ -6,15 +6,23 @@ Creator y los agentes de arte: `snake_case`, sin acentos. **Un id, un asset.**
 **Estados:** 🟢 activo (está en la historia) · 🟡 propuesto (sin aprobar) · 🔵 banco (creado pero
 sin usar todavía) · ⚫ descartado (se conserva la ficha con el motivo).
 
+## La Babosa (2026-11-14)
+
+**Tocho** (voz y guitarra) · **Frames** (segunda guitarra) · **Jim** (batería) · **Axel** (bajo, hoy
+Kelin Duma). **Dos rescates: Frames y Jim.** Axel es el villano y le dice a Tocho la línea del Evento en el clímax.
+
 ## Reparto
 
 | id | Nombre | Rol | Estado | Ficha |
 |----|--------|-----|--------|-------|
 | `npc_tocho` | Cristian "Tocho" | Protagonista | 🟢 | [ficha](npc_tocho.md) |
-| `npc_kelin_duma` | Axel Kirchof / Kelin Duma | Antagonista | 🟢 | [ficha](npc_kelin_duma.md) |
-| `npc_maira` | Maira Menduca | Batería · rescate 1 | 🟢 | [ficha](npc_maira.md) |
-| `npc_bajista` | *(sin nombre)* | Bajo · rescate 2 | 🟡 | [ficha](npc_bajista.md) |
-| `npc_quinto` | *(sin definir)* | 5º miembro · rescate 3 | 🔴 | [banco](banco.md) |
+| `npc_kelin_duma` | Axel Kirchof / Kelin Duma | Antagonista · ex bajista de La Babosa | 🟢 | [ficha](npc_kelin_duma.md) |
+| `npc_frames` | Frames | Segunda guitarra de La Babosa · rescate · homenaje | 🟢 | [ficha](npc_frames.md) |
+| `npc_jim` | Jim | Batería de La Babosa · rescate · homenaje | 🟢 | [ficha](npc_jim.md) |
+| `npc_pincho` | Pincho | Papá de Cristian · homenaje | 🟢 | [ficha](npc_pincho.md) |
+| `npc_nancy` | Nancy | Mamá de Cristian · homenaje | 🟢 | [ficha](npc_nancy.md) |
+| `npc_flato` | Flato | Geólogo conspiranoico · homenaje · rol sin definir | 🟢 | [ficha](npc_flato.md) |
+| `npc_wip` | WIP | La planta de faso de Cristian, su mejor amigo · va siempre con él | 🟢 | [ficha](npc_wip.md) |
 | `npc_palito` | Palito | Soporte clave — el REMEMORANTE | 🟢 | [ficha](npc_palito.md) |
 | `npc_el_cabeza` | "El Cabeza" | Soporte — memoria de Felipe Solá, dueño de La Sede | 🟢 | [ficha](npc_el_cabeza.md) |
 | `npc_kurt` | Kurt | Mentor — encarga la misión | 🟢 | [ficha](npc_kurt.md) |
@@ -24,9 +32,11 @@ sin usar todavía) · ⚫ descartado (se conserva la ficha con el motivo).
 | — | Cameos del cielo (Poe, Van Gogh, el Salón de los Decapitados…) | Color | 🟢 | [secundarios](secundarios.md) |
 | — | Acompañante de Kelin | Color | 🟡 en revisión | [secundarios](secundarios.md) |
 | `npc_wason` | Wason | 2º REMEMORANTE cumbiero | 🔵 | [banco](banco.md) |
-| — | "La planta de faso" | Mejor amiga de Tocho | 🔵 (relación 🟢) | [banco](banco.md) |
 | `npc_melo` | MELO | Interfaz del modelo — contingente | 🔵 | [banco](banco.md) |
 | `npc_albacea` | El albacea | Del BAR 27 — descartado en R5 | ⚫ | [banco](banco.md) |
+| `npc_maira` | Maira Menduca | Ex batería — descartada el 2026-11-14, la batería pasa a Jim | ⚫ | [ficha](npc_maira.md) |
+| `npc_bajista` | *(sin nombre)* | Ex bajo — descartado el 2026-11-14, el bajista es Axel | ⚫ | [ficha](npc_bajista.md) |
+| `npc_quinto` | *(sin definir)* | Ex 5º miembro — descartado el 2026-11-14, la banda es de 4 | ⚫ | [banco](banco.md) |
 
 ## Cómo se trabaja
 

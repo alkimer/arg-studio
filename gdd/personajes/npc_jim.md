@@ -1,0 +1,92 @@
+# `npc_jim` — Jim
+
+> **Personaje homenaje: amigo del autor, ya fallecido. En el juego está vivo** (decisión del autor,
+> 2026-11-14). Se trata con respeto y cariño. Solo es canon lo que cuenta el autor (📗). Lo que propone
+> la IA va con 🟡 hasta que el autor lo apruebe. Nada de rasgos inventados presentados como hechos.
+
+| | |
+|---|---|
+| **id** | `npc_jim` |
+| **Estado** | 🟢 activo (2026-11-14) |
+| **Rol** | 📗 baterista de La Babosa. **Rescate** (uno de los dos: Frames y Jim, 2026-11-14) |
+| **Aparece en** | 📗 `esc_casa_jim`, su casa en Felipe Solá, el lugar de reunión de los amigos |
+
+## 1. Perfil conceptual
+
+- **Logline:** 🔴
+- **Rol narrativo:** 📗 baterista de La Babosa. Reemplaza a Maira, descartada por el autor el 2026-11-14.
+- **Arquetipo y subversión:** 🔴
+
+## 2. Psicología y motivación
+
+- **Carácter:** 📗 bastante mujeriego. Cuando se aburre compra por internet cosas que no necesita.
+- **Motivación principal:** 🔴
+- **Conflicto interno / defecto:** 🔴
+- **Miedos y deseos:** 🔴
+
+## 3. Diseño de voz y diálogo
+
+- **Registro y vocabulario:** 🔴
+- **Tres líneas de muestra:** 🔴
+- **Qué nunca diría:** 🔴
+- **Línea de rechazo:** 🔴
+
+## 4. Trasfondo
+
+- **Edad:** 📗 45 años.
+- **Hoy, después del Evento:** 📗 trabaja en la municipalidad del pueblo: corta el pasto y
+  pinta.
+- **Gustos:** 📗 fanático de Jim Morrison y The Doors, y de Intoxicados. Ama los perros, las motos y
+  los autos.
+- **Saber:** 📗 sabe electrónica.
+- **Su casa:** 📗 es el punto de reunión de todos los amigos, para charlar, tomar mate y escuchar
+  música. Es un escenario del juego (`esc_casa_jim`), y ahí Cristian los encuentra a él y a Frames.
+  🟡 En un mundo sin música, que "escuchar música" sea lo que se hacía ahí es parte del chiste o de
+  la herida: ¿qué escuchan hoy en lo de Jim?
+- **Relaciones:**
+  - 📗 **Frames (`npc_frames`)**, su mejor amigo.
+  - 🟡 **Morrison**, uno de los cinco del BAR 27 (`secundarios.md`). Jim es fanático suyo. Si algún
+    día se cruzan, el chiste se arma solo.
+
+## 5. Expresión visual y comportamiento
+
+- **Rasgo físico distintivo:** 📗 pelado. 🔴 El resto.
+- 🟡 **Su casa como retrato:** perros, alguna moto, y cajas de compras por internet sin abrir.
+- **Lenguaje corporal y postura:** 🔴
+- **Tics / gestos característicos:** 🔴
+
+## 6. Función en el juego
+
+- 🟡 **Ganchos de puzzle que ya trae:** sabe electrónica (puede arreglar o armar un aparato), y las
+  compras que no necesita son un inventario de objetos absurdos. Uno de esos trastos inútiles puede
+  ser justo lo que el jugador necesita.
+- 🟡 **Habilidad que aporta, por el trabajo municipal:** el que corta el pasto y pinta para la
+  municipalidad entra a todos lados en el pueblo sin que nadie pregunte (plazas, el cementerio,
+  edificios públicos), tiene la camioneta, las herramientas y la pintura. Con pintura y un overol
+  municipal, cualquiera pasa desapercibido.
+- **Qué bloquea:** 🔴
+- **Qué entrega:** 🔴
+
+## 7. Estados y assets
+
+🔴
+
+## 8. Anti-referencias
+
+🔴
+
+## 9. Sensibilidad y humor
+
+- 📗 Homenaje a una persona real: se ríe con él, nunca de él.
+- 🟡 Lo mujeriego es un rasgo que contó el autor. El chiste apunta a él (cómo encara, cómo le va), no
+  a las mujeres.
+
+## 10. Procedencia y decisiones
+
+- **Del autor (2026-11-14):** baterista de La Babosa, mejor amigo de Frames, Morrison/The Doors e
+  Intoxicados, perros, motos y autos, su casa es el punto de reunión, mujeriego, compras inútiles por
+  internet, sabe electrónica, pelado, 45 años.
+- **Del autor (2026-11-14):** Jim es el baterista de La Babosa y Maira queda descartada.
+- **Del autor (2026-11-14, tercera tanda):** falleció y en el juego está vivo · trabaja en la
+  municipalidad, corta el pasto y pinta · su casa es un escenario de Felipe Solá.
+- **Abierto:** todo lo marcado 🔴.

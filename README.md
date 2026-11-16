@@ -137,7 +137,7 @@ the user approves. Each point ends up as ✅ apply · ❌ rejected · ⚖️ the
 | `cortar_spritesheet.py` | Cuts a sprite sheet into individual frames, by grid or by auto-detection (numpy + Pillow + scipy). Makes them all the same size and **aligned by the feet**. Used from the viewer or the terminal. |
 | `embed_prompt_metadata.py` | Embeds the Midjourney prompt **inside** the PNG/JPEG (plus a `.prompt.json` sidecar). Without this, three months later nobody knows which prompt made that image. |
 | `prompts_registro.py` | Prompt history per entity, and which prompt generated each image (→ `gdd/prompts.json`). |
-| `askai.sh` | Asks another AI for its opinion. `-r` reuses a critic as the system prompt. Answers go to `gdd/opiniones/`, marked as external and **not approved**. |
+| `askai.sh` | Asks another AI for its opinion. `-m rapido|profundo` picks the model (Flash to iterate dialogue and jokes, Argon to audit). Always sends `.claude/gemini_biblia.md` (the game and its tone). `-r` reuses a critic as the system prompt. Answers go to `gdd/opiniones/`, marked as external and **not approved**. |
 | `refimg.sh` | Downloads reference images (URL, YouTube by scene cut, or search) and logs where each one came from in `_fuentes.tsv`. |
 | `pinterest_dl.py` | Downloads every image of a Pinterest board at the highest resolution available. |
 | `sprites_video.py` | Builds character sprites from green-screen videos, reading only the frames each cycle uses with ffmpeg. |

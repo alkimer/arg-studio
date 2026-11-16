@@ -66,9 +66,9 @@ línea es un regalo, no un parche.
 
 | Paso | Acción | Resultado |
 |------|--------|-----------|
-| 1 | **`Mirar`** la planilla | *"8:10 — Juan Pérez — destino Felipe Solá, con parada en López Lecube a cargar combustible."* |
-| 2 | **`Mirar`** la servilleta del BAR 27 | *"López Lecube. Eso lo leí hoy."* |
-| 3 | *(automático)* | Objetivo: **subirse al traslado de las 8:10** |
+| 1 | **`Mirar`** la planilla | 📗 *(autor, 2026-11-14)* Dos filas importan: ***Gutiérrez, Cristian* — destino Bahía Blanca.** ***Pérez, Juan* — 8:10 — destino Darregueira.** 📗 Cristian: *"A mí me dejan acá. Y Darregueira… eso queda pasando Felipe Solá."* |
+| 2 | **`Mirar`** la servilleta del BAR 27 | 📗 *"Felipe Solá. Y el único que sale para ese lado es Juan Pérez."* Todavía **no** aparece el objetivo: falta saber si el traslado para en Felipe Solá (lo dice el chofer, nodo 3) |
+| 4 | *(en el mismo `Mirar`)* | La planilla tiene una columna **AVISADO** 📗 *(autor, 2026-11-14)*. En las filas de los demás hay una marca. **En la de *Gutiérrez, Cristian* está vacía.** En la de Juan Pérez, un *"s/flia."* |
 | — | **`Mirar`** el reloj *(opcional)* | *"Las ocho. O las ocho de ayer, andá a saber."* Da la hora y **mata la expectativa de cronómetro** |
 
 ---
@@ -93,7 +93,8 @@ hospital público no llama la atención — parece personal, o un familiar.
 |------|--------|-----------|
 | 1 | **`Mirar`** el piso de la puerta de servicio | Se nota un **desnivel**, una marca en el piso: *"No sé… esa parte se nota distinta. Como si hubiera un mecanismo abajo."* |
 | 2 | **`Abrir`** la puerta | → `esc_playon_penna` |
-| 3 | **`Hablar con`** el chofer | Espera el cuerpo que va a Felipe Solá. Se le pide que lo lleve: **no puede.** Reglamento, seguro, la lista |
+| 3 | **`Hablar con`** el chofer | Espera el cuerpo que va a **Darregueira**. 📗 *(autor, 2026-11-14)* **Para en Felipe Solá, que queda a mitad de camino, a cargar combustible y a descansar un rato.** Se le pide que lo lleve: **no puede.** Reglamento, seguro, la lista |
+| 3b | *(automático, si ya leyó la planilla)* | 📗 **Cristian se da cuenta de que tiene que hacerse pasar por Juan Pérez.** 📗 *"Si no me lleva vivo… me lleva Juan Pérez."* *(aprobado por el autor, 2026-11-14)* Objetivo: **subirse al traslado de las 8:10 como Juan Pérez** |
 | 4 | Preguntarle por la marca del piso | **Y acá está todo** |
 
 ### Lo que explica el chofer, que es el puzzle entero sin resolverlo
@@ -111,6 +112,44 @@ Y eso resuelve, sin un solo puzzle, el problema que hundió doce versiones anter
 hay que sacarlo de la habitación, porque nunca está.** No está por procedimiento.
 
 📌 **La placa pide camilla + peso**, no solo peso: cierra solo el atajo de pararse encima.
+
+### Lo que explica el chofer del camillero 📗 *(autor, 2026-11-14)*
+
+Si se le pregunta por el camillero (o por la planilla): **el camillero, el fumón, es el que les avisa
+a las familias de los fallecimientos.** Se droga tanto que lo anota en la columna **AVISADO** de la
+planilla, para no avisar dos veces.
+
+Con eso el jugador entiende el peligro sin que nadie lo diga: **la fila de Cristian está sin marcar,
+así que alguien va a llamar a su casa.** Ver el nodo 3b.
+
+---
+
+## Nodo 3b · `pz_familia_avisada` — "Que nadie avise" · cadena 2
+
+📗 **Decisión del autor (2026-11-14):** antes de irse en la ambulancia, Cristian **marca en la planilla
+que su familia ya fue avisada.** Así nadie llama, nadie se entera, y **Cristian desaparece de la morgue
+sin dejar rastro**: en Felipe Solá nadie sabe que murió.
+
+🟡 **Propuesta de mecánica** (falta que el autor la apruebe):
+
+| Paso | Acción | Resultado |
+|------|--------|-----------|
+| 1 | **`Mirar`** la planilla *(nodo 2)* | La columna AVISADO: su fila, vacía |
+| 2 | **`Hablar con`** el chofer *(nodo 3)* | El fumón avisa a las familias y lo anota para no avisar dos veces |
+| 3 | **`Mirar`** el guardapolvo del camillero, colgado en el perchero | En el bolsillo: **una birome** (y un porro, un encendedor y un cogollo: ver abajo) |
+| 4 | **`Coger`** la birome | Prop de escena, como los papeles: no sale del cuarto |
+| 5 | **`Usar`** la birome **con** la planilla | Marca su fila. *"Familia avisada. Técnicamente, me avisé a mí mismo."* |
+
+- 🟡 **La marca del fumón:** las filas marcadas no tienen una tilde sino **una hojita de faso dibujada**.
+  Cristian la copia igual. Es gratis, es un chiste visual y le pone cara al camillero sin mostrarlo.
+- 🟡 **El bolsillo del guardapolvo** es un buen origen para `item_porro_encendedor_y_cogolo`, que está
+  propuesto y sin cablear: Cristian se lo lleva, y en Felipe Solá **es el regalo de reencuentro para
+  Wipi**.
+- 📌 **Es obligatorio, no opcional.** Si el jugador intenta subirse a la camilla sin haber marcado la
+  planilla, Tocho se frena: *"Pará. Si me voy así, a mi vieja le llaman al Negocio."* Sin dead end: no
+  se pierde nada, solo no lo deja avanzar.
+- 💰 **Coste:** un hotspot nuevo (el guardapolvo en el perchero) y la columna AVISADO en el arte de la
+  planilla (`output/escenarios/esc_morgue_penna.md`, el asset 2.e).
 
 ---
 
@@ -187,9 +226,9 @@ rampa, las puertas de atrás.
 
 ```
 pz_la_ropa ──┬──→ pz_leer_la_planilla ──┐
- (aprobado)  │       (aprobado)          │
-             │                           ↓
-             └──→ pz_la_placa ─────────────→ pz_hacerse_cargo ──→ pz_el_traslado
+ (aprobado)  │       (aprobado)          ├──→ pz_familia_avisada ──┐
+             │                           │    (autor, 2026-11-14)   ↓
+             └──→ pz_la_placa ───────────┴───────────────────────→ pz_hacerse_cargo ──→ pz_el_traslado
                   (el chofer explica         (con red de seguridad:
                    la placa y la lista)        el intento fallido enseña)
 ```
@@ -237,6 +276,12 @@ puerta de servicio por el otro.
      se contradicen y el sistema le cree al papel. O se acepta como parte del chiste —**falla el
      sistema**— o se cambian también las etiquetas, que es un clic más.
 5. 📗 **La servilleta está en el pantalón** *(R21)*. Cerrado.
+
+6. 📗 **Nadie se entera de la muerte de Cristian** *(autor, 2026-11-14)*: la planilla queda marcada
+   como AVISADO (nodo 3b). En Felipe Solá nadie lo sabe.
+   - 🔴 **Fleco:** el cuerpo de Juan Pérez quedó en la morgue con el papel de Cristian, y el hospital lo
+     sigue registrando como Cristian Gutiérrez. ¿Qué pasa con ese cuerpo? Si se entierra con su nombre
+     sin avisar a nadie, la lápida del punto 4 sigue disponible. Falta decidir.
 
 ## Lo único que queda pendiente
 

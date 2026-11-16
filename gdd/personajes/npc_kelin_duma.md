@@ -7,11 +7,16 @@
 | **Rol** | Antagonista |
 | **Aparece en** | En pantallas todo el juego (TV, garchify, carteles) · `esc_sierra_ventana` (debut mundial) · `esc_impacto_fm` (el modelo y la antena) |
 
+> 📌 **2026-11-14 (autor): Axel era el BAJISTA de La Babosa, no la segunda guitarra.** La segunda
+> guitarra es Frames (`npc_frames`). Axel absorbe al bajista sin nombre (`npc_bajista`, descartado).
+> Formación de La Babosa: **Tocho** (voz y guitarra) · **Frames** (segunda guitarra) · **Jim**
+> (batería, `npc_jim`) · **Axel** (bajo).
+
 ## 1. Perfil conceptual
 
 - **Logline** 📗 *(R6)* — Un músico mediocre que nunca quiso la música, solo la fama, encontró en la deep web el atajo definitivo: un modelo que compone por él, y un mundo que se olvidó de todos los que podían compararlo.
 - **Rol narrativo** 📗 — Antagonista. Cara visible del monopolio y dueño del modelo.
-- **Arquetipo y subversión** 📗 *(R6)* — El ídolo pop vacío. Doble subversión: **el vacío no es una metáfora, es literal** —lo que canta no lo escribió nadie— y **es el compañero de banda**, el segundo guitarrista que estuvo al lado de Tocho en el mismo escenario.
+- **Arquetipo y subversión** 📗 *(R6)* — El ídolo pop vacío. Doble subversión: **el vacío no es una metáfora, es literal** —lo que canta no lo escribió nadie— y **es el compañero de banda**, el bajista que estuvo al lado de Tocho en el mismo escenario.
 
 ## 2. Psicología y motivación
 
@@ -45,7 +50,7 @@
   - 🟡 **Y explica por qué la máquina está en IMPACTO FM.** Un tipo de un pueblo se quedó con la música del planeta **desde la FM de su propio pueblo**: conoce el lugar, nadie mira ahí, y probablemente es la radio que escuchaba de chico. La antena más poderosa del mundo está en un caserío porque el dueño es de ahí.
   - 🟡 **El pueblo lo recuerda como persona, no como músico.** La amnesia borró la música, no a la gente. 📗 *(R7)* **Los Kirchof son los padres de Axel: el pueblo los recuerda perfectamente y nunca aparecen en el juego.** Nadie recuerda que Axel tocaba la guitarra, porque eso lo olvidaron todos.
   - 📗 *(R7)* **`npc_el_cabeza`**, dueño de La Sede, es el que le dice a Tocho que Axel murió y dónde está la lápida. Lo cree de verdad: es un narrador fiable de un hecho falso.
-- **Pasado** 📗 — **Axel Kirchof**, ex **segunda guitarra** de **La Babosa**. 📗 *(R6)* Pasó por **varias bandas** antes y después, siempre buscando llegar.
+- **Pasado** 📗 — **Axel Kirchof**, ex **bajista** de **La Babosa** (2026-11-14; antes figuraba como segunda guitarra). 📗 *(R6)* Pasó por **varias bandas** antes y después, siempre buscando llegar.
 - **El atajo** 📗 *(R6)* — Encontró en la **deep web** un **modelo único de IA** que genera canciones **adictivas y únicas**. **Es el único que lo tiene.** Con eso se hizo famoso, y es el hombre más rico del mundo por las regalías. Con ese dinero **soborna a la policía del arte** 📗.
 - **Quién construyó el modelo** 📗 *(R6)* — **No se sabe.** Misterio deliberado: nadie en el juego lo averigua.
   - ⚠️ *Nota:* para que funcione como misterio y no como olvido, **ningún personaje debe preguntarlo con demasiada insistencia**. Si alguien lo señala dos veces y no se responde, la ausencia se vuelve un agujero. Una mención al pasar, y nada más.
@@ -53,7 +58,7 @@
   - 🟡 La tumba es el lugar donde plantar una pista: demasiado nueva, demasiado cuidada para una que nadie visita, o una fecha que no cierra.
   - **Ironía estructural gratis:** la tumba falsa está en el pueblo natal de Tocho, a unas cuadras de la antena donde Axel está vivo y trabajando.
 - **Secretos / información clave** 📗 — Su identidad. 🟡 Y que él sabe perfectamente quién es Tocho, aunque el mundo no.
-- **Relaciones** — **Tocho**: 📗 *(R7)* **los dos nacieron en Felipe Solá**, así que se conocen de pibes, no de la banda. Rencor asimétrico: Tocho lo trata como un compañero más y para Axel eso es la humillación original 🟡 · **Maira y el bajista**: ex compañeros 🟡 · **La policía del arte**: comprada 📗 · 🟡 **Su familia en Felipe Solá**: los Kirchof. Sin definir si viven y si aparecen.
+- **Relaciones** — **Tocho**: 📗 *(R7)* **los dos nacieron en Felipe Solá**, así que se conocen de pibes, no de la banda. Rencor asimétrico: Tocho lo trata como un compañero más y para Axel eso es la humillación original 🟡 · **Frames y Jim**: ex compañeros de banda 📗 (2026-11-14). 🔴 Cómo se llevaban · **La policía del arte**: comprada 📗 · 📗 *(2026-11-14, del autor)* **Hereda del bajista descartado la envidia a Tocho, la del que tenía la voz y no la gastaba** (R24), y es **quien le dice la línea del Evento en el clímax**, ya sin la máscara: *"Igual te vino bien el Evento. Ya no te quedaban excusas para no subir a tocar."* Ver `npc_tocho.md` sección 2 · 🟡 **Su familia en Felipe Solá**: los Kirchof. Sin definir si viven y si aparecen.
 
 ## 5. Expresión visual y comportamiento
 
@@ -68,7 +73,7 @@
 
 - **Qué bloquea** 📗 — El acceso al modelo y a la emisión: `esc_impacto_fm`.
 - **Qué entrega** — Nada voluntariamente.
-- **Habilidad que aporta** 🟡 — Era la **segunda guitarra**. Ver sección 7 y la pregunta abierta sobre el agujero en LA CANCIÓN.
+- **Habilidad que aporta** 🟡 — Era el **bajista** (2026-11-14). Ver sección 7 y la pregunta abierta sobre el agujero en LA CANCIÓN.
 - **Qué le devuelve la memoria** 📗 — **Nada: nunca olvidó.** Es el único lúcido del planeta junto a Palito y, tras el BAR 27, Tocho. Y a diferencia de ellos, lo eligió.
 
 ## 7. Estados y assets
@@ -151,7 +156,7 @@ con la banda que traicionó.
 | E | **En el cielo, Axel figura como muerto y nunca se presentó**: expediente abierto con la anotación *no se presentó* | Puzzle burocrático | Cero — usa una regla ya fijada |
 | F | **Una canción humana en el catálogo**, con errores, y con 4 oyentes mensuales | Hard, identificable por un músico | Audio |
 | G | **Un tema de Kelin nombra Felipe Solá** y obsesiona a Palito | Motor de trama: es la razón para ir al pueblo | Audio |
-| H | **Todos los temas esquivan el mismo acorde**, porque Axel elige qué se publica | Oído por Maira o Palito | Cero |
+| H | **Todos los temas esquivan el mismo acorde**, porque Axel elige qué se publica | Oído por Frames, Jim o Palito | Cero |
 | I | **Una bailarina lleva una remera de La Babosa** como estética retro | Visual de fondo | Cero |
 | J | **Nunca tocó en vivo** — y a nadie le parece raro | Prensa, zócalo de TV | Cero |
 | K | **La firma del merch** es la misma letra que un setlist viejo del archivo | Cotejo de inventario | Dos assets 2D |
@@ -163,7 +168,7 @@ inventario, una que empuje la trama, una barata de fondo y una de oído por un m
 
 ## 11. Procedencia y decisiones
 
-- **Del material original:** nombre real y artístico, ex segunda guitarra, dueño de lo que se emite, el más rico del mundo, soborno a la policía, y que **solo se le ve bien la cara al final**.
+- **Del material original:** nombre real y artístico, ex segunda guitarra (cambiado a bajista por el autor el 2026-11-14), dueño de lo que se emite, el más rico del mundo, soborno a la policía, y que **solo se le ve bien la cara al final**.
 - **Cerradas en R6 (esta ronda):** estética **pop vacío, comercial y opulento** (Lali / Madonna / algo reggaetonero vacío) · **tiene cuerpo, y es el de Axel**, disfrazado por atuendos · **se quita los atuendos en el clímax**, y se enteran Tocho y el jugador **a la vez** · **quién hizo el modelo: no se sabe**, misterio deliberado · **su motivo: siempre fue un resentido, estuvo en varias bandas por fama y dinero, y encontró el atajo** · **se borró a sí mismo con su propia máquina y montó una lápida falsa** en el cementerio de Felipe Solá · **Axel no sabe que Tocho volvió hasta el clímax** · **sigue siendo segunda guitarra**, y el chiste del miembro que falta pasa a ser un power trio (*"Nirvana eran tres"*).
 - **Cerradas antes:** el enemigo es la música generada, no el reggaetón (R5) · modelo único de la deep web, y modelo = Amnesia Soundwave (R5) · una sola revelación y es la personal (R2) · el plazo es su debut mundial (R2) · la máquina está en IMPACTO FM, Felipe Solá.
 

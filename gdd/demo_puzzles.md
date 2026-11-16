@@ -60,7 +60,13 @@ etiquetas de botellas.
 completa la estrofa, Tocho recuerda todo. Mecánica y relato son la misma cosa, sin cutscene.
 
 **Se va con:** `item_servilleta` — la cuenta del bar con la letra de Kurt al dorso: la misión, el
-nombre de **Palito**, y *"cerca de la iglesia de López Lecube"*. **Es el diario de misión del juego**,
+nombre de **Palito**, y *"cerca de la iglesia de López Lecube"*.
+
+> 📗 **Actualizado (autor, 2026-11-14):** la servilleta dice que **en la casa de sus papás en Felipe
+> Solá está Wipi, que no fue afectado por el Evento y es el único que puede ayudarlo a encontrar la
+> tapera.** Es el motivo del viaje a Felipe Solá. **Nombra solo a Wipi**: Palito y López Lecube ya no
+> están escritos ahí. Ver `gdd/personajes/npc_wip.md`.
+ **Es el diario de misión del juego**,
 y de paso activa el contrato-servilleta que estaba propuesto sin función desde R2.
 
 ---

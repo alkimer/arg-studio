@@ -29,11 +29,23 @@
 - **NPCs:** `npc_tocho`
 - **Items en juego:** —
 
-### `esc_casa_padres_cristian` — Casa de los papás de Cristian — Felipe Solá 🟢
+### `esc_casa_jim` — Lo de Jim — Felipe Solá 🟢
 
-- **Puzzles:** `pz_entrar_a_la_casa` 🟡, `pz_la_tablatura` 🟡
+- **Puzzles:** —
+- **NPCs:** `npc_frames`, `npc_jim`, `npc_tocho`
+- **Items en juego:** —
+
+### `esc_casa_padres_cristian` — Casa de los papás de Cristian — interior (Felipe Solá) 🟢
+
+- **Puzzles:** `pz_la_tablatura` ⚫, `pz_por_una_cabeza` 🟢
 - **NPCs:** `npc_pincho`, `npc_tocho`, `npc_wip`
-- **Items en juego:** `item_gibson`, `item_llaves_casa`
+- **Items en juego:** `item_gibson`, `item_llaves_camioncito`, `item_mp3`, `item_pendrive`
+
+### `esc_casa_padres_cristian_frente` — Casa de los papás de Cristian — frente (Felipe Solá) 🟢
+
+- **Puzzles:** `pz_el_camioncito` 🟢, `pz_entrar_a_la_casa` 🟡
+- **NPCs:** —
+- **Items en juego:** `item_bidon`, `item_llaves_camioncito`, `item_llaves_casa`, `item_pendrive`
 
 ### `esc_cementerio_felipe_sola` — Cementerio de Felipe Solá 🟢
 
@@ -54,9 +66,9 @@
 - **NPCs:** `npc_maira`
 - **Items en juego:** —
 
-### `esc_iglesia_lopez_lecube` — Iglesia de López Lecube — el portal 🟡
+### `esc_iglesia_lopez_lecube` — Iglesia de López Lecube — el portal 🟢
 
-- **Puzzles:** `pz_el_portal` 🟡, `pz_la_tablilla` 🟡
+- **Puzzles:** `pz_el_organo` 🟢, `pz_el_portal` 🟡, `pz_la_tablilla` 🟡
 - **NPCs:** `npc_tocho`
 - **Items en juego:** —
 
@@ -86,7 +98,7 @@
 
 ### `esc_morgue_penna` — Morgue del Hospital Penna 🟢
 
-- **Puzzles:** `pz_cambio_de_etiqueta` ⚫, `pz_el_silencio` ⚫, `pz_el_traslado` 🟢, `pz_hacerse_cargo` 🟢, `pz_la_ropa` 🟢, `pz_leer_la_planilla` 🟢, `pz_los_zapatos` ⚫, `pz_ponerse_frio` ⚫
+- **Puzzles:** `pz_cambio_de_etiqueta` ⚫, `pz_el_silencio` ⚫, `pz_el_traslado` 🟢, `pz_familia_avisada` 🟢, `pz_hacerse_cargo` 🟢, `pz_la_ropa` 🟢, `pz_leer_la_planilla` 🟢, `pz_los_zapatos` ⚫, `pz_ponerse_frio` ⚫
 - **NPCs:** `npc_juan_perez`, `npc_tocho`
 - **Items en juego:** `item_etiqueta_cristian`, `item_etiqueta_juan_perez`, `item_llaves_casa`, `item_servilleta`, `item_zapatos_muerto`
 - **Ficha:** `output/escenarios/esc_morgue_penna.md`
@@ -121,6 +133,7 @@
 | item | estado | lo entrega | lo pide |
 |---|---|---|---|
 | `item_barra_busqueda` | ⚫ | — | — |
+| `item_bidon` | 🟢 | `pz_entrar_a_la_casa` | `pz_el_camioncito` |
 | `item_contrato_2019` | ⚫ | — | — |
 | `item_cuerda_cortada` | ⚫ | — | — |
 | `item_disco_la_babosa` | 🟡 | `pz_la_pared_secreta` | `pz_la_tumba_cuidada` |
@@ -129,12 +142,14 @@
 | `item_gallo` | ⚫ | — | — |
 | `item_gibson` | 🟡 | `pz_la_tablatura` | — |
 | `item_la_babosa_banda` | 🟢 | — | — |
+| `item_llaves_camioncito` | 🟢 | `pz_por_una_cabeza` | `pz_el_camioncito` |
 | `item_llaves_casa` | 🟢 | `pz_la_ropa` | `pz_entrar_a_la_casa` |
 | `item_material_babosa` | 🟡 | `pz_la_pared_secreta` | `pz_el_apellido` |
-| `item_mp3` | 🟢 | *inicial* | — |
+| `item_mp3` | 🟢 | *inicial* | `pz_por_una_cabeza` |
 | `item_mp4` | ⚫ | — | — |
 | `item_ouija` | ⚫ | — | — |
 | `item_parlante1` | 🟢 | — | — |
+| `item_pendrive` | 🟢 | `pz_entrar_a_la_casa` | `pz_por_una_cabeza` |
 | `item_pin_guitarra_electrica` | 🟡 | — | — |
 | `item_porro_encendedor_y_cogolo` | 🟡 | — | — |
 | `item_ropa_rockero` | 🟡 | `pz_la_pared_secreta` | — |
@@ -150,21 +165,25 @@
 | personaje | estado | escenarios | puzzles donde interviene |
 |---|---|---|---|
 | `npc_albacea` | ⚫ | — | — |
-| `npc_bajista` | 🟡 | — | — |
+| `npc_bajista` | ⚫ | — | — |
 | `npc_captador` | 🟢 | `esc_calle_cielo` | — |
-| `npc_chofer_ambulancia` | 🟢 | `esc_felipe_sola_estacion_servicio`, `esc_playon_penna` | `pz_bajarse_en_lopez_lecube`, `pz_escapar_de_la_ambulancia` |
+| `npc_chofer_ambulancia` | 🟢 | `esc_felipe_sola_estacion_servicio`, `esc_playon_penna` | `pz_bajarse_en_lopez_lecube`, `pz_el_camioncito`, `pz_escapar_de_la_ambulancia` |
 | `npc_el_cabeza` | 🟢 | `esc_la_sede` | `pz_el_apellido`, `pz_el_tablado` |
+| `npc_flato` | 🟢 | — | — |
+| `npc_frames` | 🟢 | `esc_casa_jim` | — |
+| `npc_jim` | 🟢 | `esc_casa_jim` | — |
 | `npc_juan_perez` | 🟢 | `esc_morgue_penna` | — |
 | `npc_kelin_duma` | 🟢 | `esc_impacto_fm`, `esc_sierra_ventana` | — |
 | `npc_kurt` | 🟢 | `esc_bar_27` | `pz_prueba_de_kurt` |
-| `npc_maira` | 🟢 | `esc_hospital_penna` | `pz_el_traslado` |
+| `npc_maira` | ⚫ | `esc_hospital_penna` | — |
 | `npc_melo` | 🟡 | — | — |
+| `npc_nancy` | 🟢 | — | — |
 | `npc_palito` | 🟢 | `esc_la_tapera` | `pz_el_golpe_ritmico`, `pz_la_camioneta`, `pz_la_pared_secreta`, `pz_la_prueba_de_palito` |
-| `npc_pincho` | 🟢 | `esc_casa_padres_cristian` | — |
-| `npc_quinto` | 🟡 | — | — |
-| `npc_tocho` | 🟢 | `esc_bar_27`, `esc_casa_infancia`, `esc_casa_padres_cristian`, `esc_cementerio_felipe_sola`, `esc_felipe_sola_estacion_servicio`, `esc_iglesia_lopez_lecube`, `esc_la_sede`, `esc_la_tapera`, `esc_morgue_penna` | — |
+| `npc_pincho` | 🟢 | `esc_casa_padres_cristian` | `pz_el_camioncito`, `pz_por_una_cabeza` |
+| `npc_quinto` | ⚫ | — | — |
+| `npc_tocho` | 🟢 | `esc_bar_27`, `esc_casa_infancia`, `esc_casa_jim`, `esc_casa_padres_cristian`, `esc_cementerio_felipe_sola`, `esc_felipe_sola_estacion_servicio`, `esc_iglesia_lopez_lecube`, `esc_la_sede`, `esc_la_tapera`, `esc_morgue_penna` | — |
 | `npc_wason` | 🔵 | — | — |
-| `npc_wip` | 🟢 | `esc_casa_padres_cristian` | — |
+| `npc_wip` | 🟢 | `esc_casa_padres_cristian` | `pz_por_una_cabeza` |
 
 ## Por mapa
 
@@ -183,13 +202,16 @@ graph LR
   pz_bajarse_en_lopez_lecube["Bajarse en la parada de combustible"]
   pz_cambio_de_etiqueta["Dejar de ser Cristian"]
   pz_el_apellido["El pibe de los Kirchof"]
+  pz_el_camioncito["Sin una gota de gasoil"]
   pz_el_golpe_ritmico["La puerta que solo abre a tiempo"]
+  pz_el_organo["El tango del caballo"]
   pz_el_portal["Todavía no"]
   pz_el_silencio["Nadie escuchó silencio en diez años"]
   pz_el_tablado["Para qué es esa madera"]
   pz_el_traslado["Subirse al viaje"]
   pz_entrar_a_la_casa["Entrar a la casa"]
   pz_escapar_de_la_ambulancia["Escapar de la ambulancia sin que el chofer lo vea"]
+  pz_familia_avisada["Que nadie avise — marcar AVISADO en la planilla"]
   pz_hacerse_cargo["Hacerse cargo — hacerse pasar por Juan Pérez"]
   pz_la_camioneta["La Kelin"]
   pz_la_pared_secreta["La pared secreta"]
@@ -203,16 +225,19 @@ graph LR
   pz_los_camilleros["¿No vio pasar un óbito?"]
   pz_los_zapatos["Los zapatos de un muerto"]
   pz_ponerse_frio["Estás tibio"]
+  pz_por_una_cabeza["Por una cabeza"]
   pz_prueba_de_kurt["Completá la estrofa"]
   pz_seguir_muerto["Seguir haciéndose el muerto"]
   pz_bajarse_en_lopez_lecube --> pz_la_tablilla
   pz_el_apellido --> pz_el_tablado
-  pz_el_apellido --> pz_entrar_a_la_casa
+  pz_el_camioncito --> pz_el_organo
   pz_el_golpe_ritmico --> pz_la_prueba_de_palito
+  pz_el_organo --> pz_el_golpe_ritmico
   pz_el_portal --> pz_el_golpe_ritmico
   pz_el_traslado --> pz_seguir_muerto
-  pz_entrar_a_la_casa --> pz_la_tablatura
+  pz_entrar_a_la_casa --> pz_por_una_cabeza
   pz_escapar_de_la_ambulancia --> pz_entrar_a_la_casa
+  pz_familia_avisada --> pz_hacerse_cargo
   pz_hacerse_cargo --> pz_el_traslado
   pz_la_camioneta --> pz_el_apellido
   pz_la_pared_secreta --> pz_la_camioneta
@@ -223,6 +248,7 @@ graph LR
   pz_la_tablilla --> pz_el_portal
   pz_leer_la_planilla --> pz_hacerse_cargo
   pz_los_camilleros --> pz_la_tumba_cuidada
+  pz_por_una_cabeza --> pz_el_camioncito
   pz_prueba_de_kurt --> pz_leer_la_planilla
   pz_seguir_muerto --> pz_bajarse_en_lopez_lecube
 ```

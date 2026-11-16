@@ -131,7 +131,7 @@ usuario aprueba. Cada punto queda como ✅ aplicar · ❌ rechazado · ⚖️ de
 | `cortar_spritesheet.py` | Corta una hoja de sprites en frames sueltos, por grilla o detectándolos solo (numpy + Pillow + scipy). Los deja del mismo tamaño y **alineados por los pies**. Se usa desde el visor o desde la terminal. |
 | `embed_prompt_metadata.py` | Embebe el prompt de Midjourney **dentro** del PNG/JPEG (más un sidecar `.prompt.json`). Sin esto, a los tres meses nadie sabe con qué prompt salió esa imagen. |
 | `prompts_registro.py` | Historial de prompts por entidad, y de qué prompt salió cada imagen (→ `gdd/prompts.json`). |
-| `askai.sh` | Pide opinión a otra IA. `-r` reutiliza un crítico como system prompt. Las respuestas van a `gdd/opiniones/` marcadas como externas y **no aprobadas**. |
+| `askai.sh` | Pide opinión a otra IA. `-m rapido|profundo` elige el modelo (Flash para iterar diálogos y chistes, Argon para auditar). Siempre manda `.claude/gemini_biblia.md` (el juego y el tono). `-r` reutiliza un crítico como system prompt. Las respuestas van a `gdd/opiniones/` marcadas como externas y **no aprobadas**. |
 | `refimg.sh` | Descarga imágenes de referencia (URL, YouTube por corte de escena, o búsqueda) y registra de dónde salió cada una en `_fuentes.tsv`. |
 | `pinterest_dl.py` | Baja todas las imágenes de un board de Pinterest en la máxima resolución disponible. |
 | `sprites_video.py` | Arma los sprites de un personaje a partir de videos sobre verde, leyendo con ffmpeg solo los cuadros que usa cada ciclo. |

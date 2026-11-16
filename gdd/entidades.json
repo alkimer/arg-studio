@@ -40,18 +40,20 @@
       "puzzles": [
         "pz_la_ropa",
         "pz_leer_la_planilla",
+        "pz_familia_avisada",
         "pz_hacerse_cargo"
       ],
       "hotspots": [
         "la etiqueta del dedo de Cristian (Mirar → número 14)",
         "pared de 10 cajones de pertenencias numerados (Abrir el 14)",
-        "escritorio con la planilla de salida de óbitos (Mirar)",
+        "escritorio con la planilla de salida de óbitos, con la columna AVISADO (Mirar; Usar birome)",
         "reloj de pared parado en las 8:00 (Mirar)",
         "camilla de Cristian + su papel pegado + freno (Coger / Tirar / Empujar / Usar)",
         "camilla de Juan Pérez + su papel pegado (Coger)",
         "sábana (Usar)",
         "puerta de servicio (Abrir → esc_playon_penna)",
-        "desnivel/marca en el piso junto a la puerta: la PLACA DE PESO (Mirar)"
+        "desnivel/marca en el piso junto a la puerta: la PLACA DE PESO (Mirar)",
+        "guardapolvo del camillero colgado en un perchero: birome en el bolsillo (Mirar / Coger) — 🟡 propuesta 2026-11-14"
       ],
       "nota": "⚠️ EL PROMPT DE ARTE ESTÁ DESACTUALIZADO: fue escrito para el diseño descartado. Ver output/escenarios/esc_morgue_penna.md.",
       "imagen": "output/escenarios/esc_morgue_penna/Sala_de_Morgue_Teal_con_Camillas_Realistas.png"
@@ -79,10 +81,13 @@
     },
     "esc_iglesia_lopez_lecube": {
       "nombre": "Iglesia de López Lecube — el portal",
-      "estado": "propuesto",
+      "estado": "aprobado",
       "en_demo": true,
       "locacion_real": true,
-      "nota": "Órgano + tablilla de himnos como portal al BAR 27. Sin votar."
+      "nota": "2026-11-14 (autor): hotspots: libro de partituras fáciles con notación numérica (en el atril) y el órgano con las teclas numeradas. || 2026-11-14 (autor): tecleando en el órgano la melodía de 'Por una cabeza' (Gardel) se abre la entrada a la tapera. Minijuego del órgano: una tecla le da al fuelle y la otra toca la melodía. La escena está en el recorrido pedido por el autor (casa → iglesia → tapera). || Órgano + tablilla de himnos como portal al BAR 27: eso sigue SIN VOTAR.",
+      "puzzles": [
+        "pz_el_organo"
+      ]
     },
     "esc_la_tapera": {
       "nombre": "La tapera de Palito",
@@ -174,7 +179,7 @@
       "nota": "2026-11-13 (autor): la ambulancia va a Felipe Solá y para a cargar nafta en una estación vieja, perdida en la nada. Llega después del video del mapa (el pin item_pin_guitarra_electrica viaja de Bahía Blanca a Felipe Solá). Cristian escapa de la ambulancia sin que lo vea el chofer y va caminando a la casa de sus papás (esc_casa_padres_cristian). Los puzzles para escapar están a definir. Implementado en Unity 2026-11-13: escena Assets/ARG2026/Scenes/EstacionFelipeSola.unity con el fondo estacion-isaura-sin-chofer.png (el chofer va como sprite aparte). Al final del viaje en el mapa, Intercomunicador_Ready cambia a esta escena y Cristian aparece parado junto a la cola de la ambulancia. Todavía sin hotspots."
     },
     "esc_casa_padres_cristian": {
-      "nombre": "Casa de los papás de Cristian — Felipe Solá",
+      "nombre": "Casa de los papás de Cristian — interior (Felipe Solá)",
       "estado": "aprobado",
       "en_demo": true,
       "locacion_real": true,
@@ -184,10 +189,36 @@
         "npc_wip"
       ],
       "puzzles": [
-        "pz_entrar_a_la_casa",
-        "pz_la_tablatura"
+        "pz_por_una_cabeza"
       ],
-      "nota": "2026-11-13 (autor): después de escapar de la ambulancia, Cristian va a la casa de sus papás. Ahí se encuentra con Pincho (charlas y puzzles a definir) y se reencuentra con WIP, su planta de faso (a definir)."
+      "nota": "2026-11-14 (autor): LA CASA SON DOS ESCENARIOS. Este es el INTERIOR: Pincho mirando la tele, Wipi y las demás cosas (el parlante de Pincho con Kelin, el cajón con el mp3 del tango, el disco de Gardel). El frente es esc_casa_padres_cristian_frente. || 2026-11-13 (autor): después de escapar de la ambulancia, Cristian va a la casa de sus papás. Ahí se encuentra con Pincho (charlas y puzzles a definir) y se reencuentra con WIP, su planta de faso (a definir).",
+      "imagen": "output/escenarios/esc_casa_padres_cristian/living-trazo-alkimer.png"
+    },
+    "esc_casa_padres_cristian_frente": {
+      "nombre": "Casa de los papás de Cristian — frente (Felipe Solá)",
+      "estado": "aprobado",
+      "en_demo": true,
+      "locacion_real": true,
+      "personajes": [
+        "npc_tocho"
+      ],
+      "puzzles": [
+        "pz_entrar_a_la_casa",
+        "pz_el_camioncito"
+      ],
+      "nota": "2026-11-14 (autor): vista de frente. La puerta de entrada: se entra con llave. Se puede tocar el timbre, pero Pincho no escucha porque tiene la tele fuertísima. Estacionado afuera, el camioncito de Pincho (Ford 4000 / F-4000 gasolero, blanco, con caja térmica). Walkthrough: gdd/walkthroughs/felipe_sola_v1.md."
+    },
+    "esc_casa_jim": {
+      "nombre": "Lo de Jim — Felipe Solá",
+      "estado": "aprobado",
+      "locacion_real": true,
+      "personajes": [
+        "npc_tocho",
+        "npc_jim",
+        "npc_frames"
+      ],
+      "puzzles": [],
+      "nota": "2026-11-14 (autor): la casa de Jim en Felipe Solá, el lugar donde siempre se juntan los amigos a charlar, escuchar música y tomar mate. Ahí Cristian encuentra a Frames y a Jim, los dos rescates. Puzzles a definir."
     }
   },
   "personajes": {
@@ -206,7 +237,8 @@
         "esc_la_sede",
         "esc_casa_infancia",
         "esc_cementerio_felipe_sola",
-        "esc_casa_padres_cristian"
+        "esc_casa_padres_cristian",
+        "esc_casa_jim"
       ],
       "imagen": "output/personajes/npc_tocho/Hoja_de_poses_de_hombre_con_traje_desgastado.png"
     },
@@ -222,16 +254,16 @@
         "esc_impacto_fm",
         "esc_sierra_ventana"
       ],
-      "nota": "Un solo cuerpo, dos sets de vestuario. `npc_axel` es el estado revelado."
+      "nota": "2026-11-14 (autor): AXEL KIRCHOF ERA EL BAJISTA DE LA BABOSA (antes figuraba como segunda guitarra, que ahora es Frames). Absorbe a npc_bajista, descartado. Formación de La Babosa: Tocho (voz y guitarra), Frames (segunda guitarra), Jim (batería), Axel (bajo). 2026-11-14 (autor): Axel es quien le dice a Tocho la línea del Evento (\"igual te vino bien, ya no te quedaban excusas para no subir a tocar\"), en el clímax, ya sin la máscara. Hereda la envidia del bajista descartado. || Un solo cuerpo, dos sets de vestuario. `npc_axel` es el estado revelado."
     },
     "npc_maira": {
       "nombre": "Maira Menduca",
-      "estado": "aprobado",
+      "estado": "descartado",
       "ficha": "gdd/personajes/npc_maira.md",
       "escenarios": [
         "esc_hospital_penna"
       ],
-      "nota": "R21: NO BAJA A LA MORGUE. Con la placa de peso y la lista del chofer no hace falta para ningún puzzle, y el beat emocional no vale el minuto del tutorial. SU REENCUENTRO CON TOCHO QUEDA ENTERO PARA DESPUÉS, que es mejor: no se gasta en la primera habitación. ⚠️ Su ficha dice que es 'la enfermera que vamos a encontrar cuando nos despertamos' — eso ahora pasa en esc_hospital_penna, no en la morgue."
+      "nota": "DESCARTADO 2026-11-14 (autor): \"Maira olvidala\". La batería de La Babosa pasa a Jim (npc_jim), personaje homenaje a un amigo del autor. Nota anterior: R21: NO BAJA A LA MORGUE. Con la placa de peso y la lista del chofer no hace falta para ningún puzzle, y el beat emocional no vale el minuto del tutorial. SU REENCUENTRO CON TOCHO QUEDA ENTERO PARA DESPUÉS, que es mejor: no se gasta en la primera habitación. ⚠️ Su ficha dice que es 'la enfermera que vamos a encontrar cuando nos despertamos' — eso ahora pasa en esc_hospital_penna, no en la morgue."
     },
     "npc_palito": {
       "nombre": "Palito — el REMEMORANTE",
@@ -269,15 +301,15 @@
     },
     "npc_bajista": {
       "nombre": "(sin nombre) — bajista de La Babosa",
-      "estado": "propuesto",
+      "estado": "descartado",
       "ficha": "gdd/personajes/npc_bajista.md",
-      "nota": "🔴 sin nombre. Rescate 2 del juego completo. R24/R25: FUNCIÓN NARRATIVA NUEVA — es el que le tira a Tocho la línea del Evento ('igual te vino bien, ya no te quedaban excusas para no subir a tocar'). Golpe bajo, no diagnóstico: el Evento fue un golpe para todos y el juego no valida la línea. Paga la envidia vieja (del que tenía la voz y no la gastaba) y es la única fricción de La Babosa que sobrevive a la amnesia. Va en el tercer acto, después de su rescate, cerca del tramo en que Tocho toca en vivo. Le tiene que costar decirlo: le teme al conflicto directo y nunca dice 'me equivoqué'."
+      "nota": "DESCARTADO 2026-11-14 (autor): \"Axel es el bajista, es KELIN DUMA\". El bajista de La Babosa deja de ser un personaje aparte y se fusiona en npc_kelin_duma. Se caen con él el rescate 2, el \"hippie capitalista\" y el programador. Queda ABIERTO quién dice ahora la línea del Evento (ver npc_tocho.md). Nota anterior: 🔴 sin nombre. Rescate 2 del juego completo. R24/R25: FUNCIÓN NARRATIVA NUEVA — es el que le tira a Tocho la línea del Evento ('igual te vino bien, ya no te quedaban excusas para no subir a tocar'). Golpe bajo, no diagnóstico: el Evento fue un golpe para todos y el juego no valida la línea. Paga la envidia vieja (del que tenía la voz y no la gastaba) y es la única fricción de La Babosa que sobrevive a la amnesia. Va en el tercer acto, después de su rescate, cerca del tramo en que Tocho toca en vivo. Le tiene que costar decirlo: le teme al conflicto directo y nunca dice 'me equivoqué'."
     },
     "npc_quinto": {
       "nombre": "(sin definir) — 5º miembro de La Babosa",
-      "estado": "propuesto",
+      "estado": "descartado",
       "ficha": "gdd/personajes/banco.md",
-      "nota": "🔴 vacío. Es un rescate entero del juego completo."
+      "nota": "DESCARTADO 2026-11-14 (autor): La Babosa queda en 4 miembros (Tocho, Frames, Jim, Axel) y 2 rescates (Frames y Jim). No hay quinto miembro. Reemplaza la regla de R1 (5 miembros, 3 rescates)."
     },
     "npc_melo": {
       "nombre": "MELO — el asistente",
@@ -301,7 +333,7 @@
         "esc_playon_penna",
         "esc_felipe_sola_estacion_servicio"
       ],
-      "nota": "Maneja el traslado de las 8:10. No lleva pasajeros: reglamento, seguro, la lista. ESTÁ PELEADO CON EL CAMILLERO y por eso montó la placa de peso conectada a su smartwatch: el camillero deja la camilla en la puerta y se va, él entra después y la busca, y no se tienen que ver nunca. Verifica el nombre del papel contra su lista. NO NECESITA WALK CYCLE: todo lo que hace del lado de adentro pasa con el jugador tapado por la sábana, a ciegas. APROBADO por el autor 2026-08-27 (R21). ASPECTO (autor, 2026-11-03): 50 años, medio gordito, uniforme de chofer de ambulancia azul marino. Ficha en gdd/personajes/secundarios.md; prompt de la hoja en output/personajes/npc_chofer_ambulancia/. 2026-11-13: SE LO VE en la estación de servicio de esc_lopez_lecube cargando nafta, así que ahí sí necesita sprite en cuadro (al menos la pose de cargar combustible). 2026-11-13 (autor): EL DESTINO ES FELIPE SOLÁ (antes López Lecube). Carga nafta en esc_felipe_sola_estacion_servicio.",
+      "nota": "Maneja el traslado de las 8:10. No lleva pasajeros: reglamento, seguro, la lista. ESTÁ PELEADO CON EL CAMILLERO y por eso montó la placa de peso conectada a su smartwatch: el camillero deja la camilla en la puerta y se va, él entra después y la busca, y no se tienen que ver nunca. Verifica el nombre del papel contra su lista. NO NECESITA WALK CYCLE: todo lo que hace del lado de adentro pasa con el jugador tapado por la sábana, a ciegas. APROBADO por el autor 2026-08-27 (R21). ASPECTO (autor, 2026-11-03): 50 años, medio gordito, uniforme de chofer de ambulancia azul marino. Ficha en gdd/personajes/secundarios.md; prompt de la hoja en output/personajes/npc_chofer_ambulancia/. 2026-11-13: SE LO VE en la estación de servicio de esc_lopez_lecube cargando nafta, así que ahí sí necesita sprite en cuadro (al menos la pose de cargar combustible). 2026-11-13 (autor): EL DESTINO ES FELIPE SOLÁ (antes López Lecube). Carga nafta en esc_felipe_sola_estacion_servicio. 2026-11-14 (autor): explica que el camillero, el fumón, es el que avisa a las familias de los fallecidos y lo anota en la columna AVISADO de la planilla para no avisar dos veces. || 2026-11-14 (autor, APROBADO): la estación de Felipe Solá no tiene playero; el chofer tiene DOS TRABAJOS (no hay tantos muertos para trasladar y no le alcanza) y atiende la estación, que es la suya (por eso la ambulancia para ahí). Ahí le vende el gasoil a Cristian en el puzzle del camioncito (gdd/debates/2026-11-14_hilo_felipe_sola.md). || 2026-11-14 (autor): el traslado de Juan Pérez va a DARREGUEIRA (pueblo pasando Felipe Solá); el chofer para en Felipe Solá, a mitad de camino, a cargar combustible y descansar un rato (en su propia estación).",
       "ficha": "gdd/walkthroughs/morgue_v4.md"
     },
     "npc_juan_perez": {
@@ -319,7 +351,9 @@
       "escenarios": [
         "esc_casa_padres_cristian"
       ],
-      "nota": "2026-11-13 (autor): personaje homenaje — el papá del autor. En el juego, Cristian se lo encuentra en la casa de sus papás en Felipe Solá. Charlas y puzzles a definir. No inventar rasgos: preguntarle al autor."
+      "nota": "2026-11-14 (autor, 3): VA AL SHOW FINAL a ver a su hijo tocar en vivo por primera vez. || 2026-11-14 (autor, 2): recupera TODA la memoria con 'Por una cabeza' (Gardel), que está en un pendrive en la casa; queda REMEMORANTE. La misma melodía, tecleada en el órgano de la iglesia de López Lecube, abre la entrada a la tapera. || 2026-11-14 (autor): ES AMNÉSICO y recupera la memoria cuando Cristian le pone un tango con el MP3 en el parlante donde suena Kelin Duma; eso le da a Cristian la plata para el gasoil del camioncito (Ford 4000 gasolero, blanco, caja térmica). || 2026-11-14 (autor): Cristian NO le cuenta que se murió; Pincho no sabe nada. Le dio las cajas de La Babosa a Palito (el loco de los fierros viejos) y Wipi lo vio. || 2026-11-13 (autor): personaje homenaje — el papá del autor. En el juego, Cristian se lo encuentra en la casa de sus papás en Felipe Solá. Charlas y puzzles a definir. No inventar rasgos: preguntarle al autor.",
+      "ficha": "gdd/personajes/npc_pincho.md",
+      "imagen": "output/personajes/npc_pincho/referencias/pincho-concept-v4.png"
     },
     "npc_wip": {
       "nombre": "WIP — la planta de faso de Cristian",
@@ -327,7 +361,40 @@
       "escenarios": [
         "esc_casa_padres_cristian"
       ],
-      "nota": "2026-11-13 (autor): la planta de marihuana de Cristian, que lo espera en la casa de sus papás. Componente secundario esencial de todo el juego, como el Burro en Shrek: divertida, ocurrente, siempre fumada. El reencuentro y su rol están a definir."
+      "nota": "2026-11-14 (autor, 3): sabe de la tapera porque vio desde la pieza cuando Pincho le dio las cajas de La Babosa a Palito. La tapera queda cerca de la iglesia de López Lecube pero no se ve entre los campos: en la iglesia se descubre el camino o la entrada. || 2026-11-14 (autor, 2): WIPI ES EL GUÍA DE LA MISIÓN: va a ayudar a Cristian a conseguir instrumentos y a recuperar su vieja banda (requisito para grabar LA CANCIÓN). Es él quien le dice que el único lugar que conoce donde todavía quedan instrumentos, equipos y algo de material es LA TAPERA, y los ayuda a llegar. || 2026-11-14 (autor): NO FUE AFECTADO POR EL EVENTO (recuerda la música) y es EL ÚNICO QUE PUEDE AYUDAR A CRISTIAN A ENCONTRAR LA TAPERA. Lo dice la servilleta del BAR 27: es el motivo del viaje a Felipe Solá. || 2026-11-14 (autor): ES VARÓN (\"Wipi\"), voz de jamaiquino, medio drogado y colgado pero divertido y entusiasmado. Lo escuchan todos. Después del reencuentro va SIEMPRE con Cristian. Fue su confidente y amigo; cuando Cristian se fue a Bahía Blanca lo dejó en su habitación de Felipe Solá y Wipi a veces le recrimina el abandono. Lo cuidó Pincho. Función más allá del humor: a definir (el autor evalúa meterle una IA que ayude). || 2026-11-13 (autor): la planta de marihuana de Cristian, que lo espera en la casa de sus papás. Componente secundario esencial de todo el juego, como el Burro en Shrek.",
+      "ficha": "gdd/personajes/npc_wip.md"
+    },
+    "npc_nancy": {
+      "nombre": "Nancy",
+      "estado": "aprobado",
+      "escenarios": [],
+      "nota": "2026-11-14 (autor): personaje homenaje — la mamá del autor. En el juego es la mamá de Cristian y la esposa de Pincho (npc_pincho). No está en la casa de los papás: está \"en el Negocio\", el mercadito de la familia. No inventar rasgos: preguntarle al autor.",
+      "ficha": "gdd/personajes/npc_nancy.md"
+    },
+    "npc_frames": {
+      "nombre": "Frames",
+      "estado": "aprobado",
+      "escenarios": [
+        "esc_casa_jim"
+      ],
+      "nota": "2026-11-14 (autor): personaje homenaje — amigo del autor, ya fallecido (en el juego está vivo). SEGUNDA GUITARRA DE LA BABOSA (Tocho es voz y guitarra). RESCATE de La Babosa (son dos: Frames y Jim, autor 2026-11-14). No inventar rasgos: preguntarle al autor.",
+      "ficha": "gdd/personajes/npc_frames.md"
+    },
+    "npc_flato": {
+      "nombre": "Flato",
+      "estado": "aprobado",
+      "escenarios": [],
+      "nota": "2026-11-14 (autor): personaje homenaje — amigo del autor, ya fallecido (en el juego está vivo). Geólogo, delirante, le interesan los ovnis y los reptilianos. Rol y ubicación a definir. No inventar rasgos: preguntarle al autor.",
+      "ficha": "gdd/personajes/npc_flato.md"
+    },
+    "npc_jim": {
+      "nombre": "Jim",
+      "estado": "aprobado",
+      "escenarios": [
+        "esc_casa_jim"
+      ],
+      "nota": "2026-11-14 (autor): personaje homenaje — amigo del autor, ya fallecido (en el juego está vivo), mejor amigo de Frames. El autor también le dijo \"July\": es la misma persona, queda Jim. BATERISTA DE LA BABOSA (reemplaza a npc_maira, descartada el mismo día). RESCATE de La Babosa (son dos: Frames y Jim, autor 2026-11-14). No inventar rasgos: preguntarle al autor.",
+      "ficha": "gdd/personajes/npc_jim.md"
     }
   },
   "items": {
@@ -338,7 +405,7 @@
         "item_servilleta_contrato"
       ],
       "inicial": false,
-      "nota": "R21: ESTÁ EN EL PANTALÓN DE CRISTIAN. Aparece al vestirse, en pz_la_ropa — un solo puzzle le devuelve la ropa, las llaves y la misión. Y como el pantalón estuvo guardado en el cajón 14 del hospital, la servilleta no debería estar ahí: ES LA PRUEBA FÍSICA DE QUE EL BAR 27 PASÓ DE VERDAD y no fue una alucinación de agonía. 🟡 Pide una línea de Tocho al encontrarla."
+      "nota": "2026-11-14 (autor): LA SERVILLETA DICE QUE EN LA CASA DE SUS PAPÁS EN FELIPE SOLÁ ESTÁ WIPI, QUE NO FUE AFECTADO POR EL EVENTO Y ES EL ÚNICO QUE PUEDE AYUDARLO A ENCONTRAR LA TAPERA. Ese es el motivo por el que Cristian va a Felipe Solá. Reemplaza el contenido anterior: la servilleta NOMBRA SOLO A WIPI (ni Palito ni López Lecube). Wipi es quien lo va a ayudar a conseguir instrumentos y a recuperar su vieja banda, que es el requisito para grabar LA CANCIÓN. 🟡 Redacción exacta a definir. || R21: ESTÁ EN EL PANTALÓN DE CRISTIAN. Aparece al vestirse, en pz_la_ropa — un solo puzzle le devuelve la ropa, las llaves y la misión. Y como el pantalón estuvo guardado en el cajón 14 del hospital, la servilleta no debería estar ahí: ES LA PRUEBA FÍSICA DE QUE EL BAR 27 PASÓ DE VERDAD y no fue una alucinación de agonía. 🟡 Pide una línea de Tocho al encontrarla."
     },
     "item_etiqueta_cristian": {
       "nombre": "Etiqueta de óbito — CRISTIAN GUTIÉRREZ",
@@ -395,7 +462,7 @@
       "nombre": "Gibson Les Paul de Tocho",
       "estado": "propuesto",
       "terminal": true,
-      "nota": "Los instrumentos de Palito son de otros; esta es la suya."
+      "nota": "2026-11-14 (autor): NO está en la casa de los papás. Dónde está, a definir. || Los instrumentos de Palito son de otros; esta es la suya."
     },
     "item_ouija": {
       "nombre": "La ouija — generador jailbreakeado",
@@ -461,6 +528,24 @@
       "nota": "es el pin que viaja por el mapa. 2026-11-13 (autor): implementado en Unity: tras el video de la camilla, viaja por el mapa de Bahía Blanca a Felipe Solá (ViajeMapa, hijo de MainCamera en Morgue).",
       "inicial": false,
       "terminal": false
+    },
+    "item_pendrive": {
+      "nombre": "Pendrive con muchos tangos (en un cajón)",
+      "estado": "aprobado",
+      "nota": "2026-11-14 (autor, definitivo): un PENDRIVE CON MUCHOS TANGOS guardado en un cajón de la casa. Se carga en el reproductor (item_mp3) y entre ellos está 'Por una cabeza'. Cualquiera de esos tangos, puesto en el parlante kelindumizado de Pincho, le devuelve la memoria. || 2026-11-14 (autor): el tango está en un mp3 guardado EN UN CAJÓN de la casa; se carga en el reproductor (item_mp3) y el reproductor hackea el parlante de Pincho. Reemplaza 'el pendrive enchufado atrás de un parlante'. 🟡 Podría fusionarse con item_tarjeta_memoria. || 2026-11-14 (autor): está enchufado en la parte de atrás de un parlante en la casa de los papás. Tiene 'Por una cabeza' (Gardel). Se carga en el MP3.",
+      "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
+    },
+    "item_bidon": {
+      "nombre": "Bidón de gasoil",
+      "estado": "aprobado",
+      "nota": "2026-11-14 (autor): hay que conseguir un bidón, llenarlo de gasoil en la estación y cargárselo al camioncito de Pincho. 🟡 Está vacío en la caja térmica del camioncito.",
+      "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
+    },
+    "item_llaves_camioncito": {
+      "nombre": "Llaves del camioncito de Pincho",
+      "estado": "aprobado",
+      "nota": "2026-11-14: el Ford 4000 gasolero de Pincho, blanco, con caja térmica (autor). 🟡 Se las da Pincho.",
+      "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
     }
   },
   "puzzles": {
@@ -494,7 +579,20 @@
         "pz_hacerse_cargo"
       ],
       "ficha": "gdd/walkthroughs/morgue_v2.md",
-      "nota": "Mirar la planilla + Mirar la servilleta = aparece el objetivo 'subirse al traslado de las 8:10'. El reloj parado da la hora y mata la expectativa de cronómetro. APROBADO por el autor 2026-08-27 (R18)."
+      "nota": "2026-11-14 (autor): LA PLANILLA DICE que a Cristian lo trasladan a BAHÍA BLANCA (no le sirve) y que a Juan Pérez lo trasladan a DARREGUEIRA, un pueblo pasando Felipe Solá. El objetivo 'hacerse pasar por Juan Pérez' aparece recién cuando el chofer cuenta que para en Felipe Solá (pz_la_placa). || Mirar la planilla + Mirar la servilleta = aparece el objetivo 'subirse al traslado de las 8:10'. El reloj parado da la hora y mata la expectativa de cronómetro. APROBADO por el autor 2026-08-27 (R18)."
+    },
+    "pz_familia_avisada": {
+      "nombre": "Que nadie avise — marcar AVISADO en la planilla",
+      "estado": "aprobado",
+      "escenario": "esc_morgue_penna",
+      "dificultad": "facil",
+      "cadena": 2,
+      "items_requeridos": [],
+      "desbloquea": [
+        "pz_hacerse_cargo"
+      ],
+      "ficha": "gdd/walkthroughs/morgue_v4.md",
+      "nota": "DECISIÓN DEL AUTOR 2026-11-14: la planilla de traslados tiene una columna AVISADO (familia ya notificada). La fila de Cristian está sin marcar. El chofer explica que el camillero, el fumón, es el que avisa a las familias y se droga tanto que lo anota en la planilla para no avisar dos veces. Antes de irse en la ambulancia, Cristian marca su fila: nadie avisa, nadie se entera, Cristian desaparece de la morgue sin dejar rastro. 🟡 Mecánica propuesta, sin aprobar: birome en el bolsillo del guardapolvo del camillero (perchero), Usar birome con planilla; la marca del fumón es una hojita de faso; en el mismo bolsillo está item_porro_encendedor_y_cogolo. Es obligatorio antes de pz_hacerse_cargo."
     },
     "pz_cambio_de_etiqueta": {
       "nombre": "Dejar de ser Cristian",
@@ -553,9 +651,7 @@
       "dificultad": "media_alta",
       "cadena": 4,
       "items_requeridos": [],
-      "npcs": [
-        "npc_maira"
-      ],
+      "npcs": [],
       "desbloquea": [
         "pz_seguir_muerto"
       ],
@@ -687,10 +783,10 @@
         "item_material_babosa"
       ],
       "desbloquea": [
-        "pz_el_tablado",
-        "pz_entrar_a_la_casa"
+        "pz_el_tablado"
       ],
-      "ficha": "gdd/demo_puzzles.md"
+      "ficha": "gdd/demo_puzzles.md",
+      "nota": "2026-11-14: ya no desbloquea pz_entrar_a_la_casa — con el hilo nuevo la casa va ANTES de la tapera (gdd/walkthroughs/felipe_sola_v1.md)."
     },
     "pz_el_tablado": {
       "nombre": "Para qué es esa madera",
@@ -706,20 +802,24 @@
     "pz_entrar_a_la_casa": {
       "nombre": "Entrar a la casa",
       "estado": "propuesto",
-      "escenario": "esc_casa_padres_cristian",
+      "escenario": "esc_casa_padres_cristian_frente",
       "dificultad": "facil",
       "cadena": 2,
       "items_requeridos": [
         "item_llaves_casa"
       ],
       "desbloquea": [
-        "pz_la_tablatura"
+        "pz_por_una_cabeza"
       ],
-      "ficha": "gdd/demo_puzzles.md"
+      "ficha": "gdd/demo_puzzles.md",
+      "items_otorgados": [
+        "item_pendrive",
+        "item_bidon"
+      ]
     },
     "pz_la_tablatura": {
       "nombre": "El código es un riff",
-      "estado": "propuesto",
+      "estado": "descartado",
       "escenario": "esc_casa_padres_cristian",
       "dificultad": "dificil",
       "cadena": 3,
@@ -729,7 +829,8 @@
       "desbloquea": [
         "pz_los_camilleros"
       ],
-      "ficha": "gdd/demo_puzzles.md"
+      "ficha": "gdd/demo_puzzles.md",
+      "nota": "2026-11-14 (autor): LA GIBSON NO SIGUE EN LA CASA, así que no hay estuche ni candado con tablatura. El hilo de la casa pasó a ser Wipi + el pendrive de 'Por una cabeza' + la memoria de Pincho (ver gdd/walkthroughs/felipe_sola_v1.md)."
     },
     "pz_los_camilleros": {
       "nombre": "¿No vio pasar un óbito?",
@@ -783,7 +884,7 @@
       "desbloquea": [
         "pz_hacerse_cargo"
       ],
-      "nota": "Mirar el desnivel del piso: 'esa parte se nota distinta, como si hubiera un mecanismo abajo'. Hablar con el chofer lo explica: placa de peso que pide CAMILLA + PESO —las dos cosas, lo que cierra el atajo de pararse encima— y le avisa al smartwatch. Nodo de información puro: el chofer da el mecanismo y la regla de la lista sin resolver nada. APROBADO por el autor 2026-08-27 (R21).",
+      "nota": "2026-11-14 (autor): el chofer espera el cuerpo que va a Darregueira y cuenta que PARA EN FELIPE SOLÁ, a mitad de camino, a cargar combustible y a descansar un rato. Con eso + la planilla, Cristian se da cuenta de que tiene que hacerse pasar por Juan Pérez. || Mirar el desnivel del piso: 'esa parte se nota distinta, como si hubiera un mecanismo abajo'. Hablar con el chofer lo explica: placa de peso que pide CAMILLA + PESO —las dos cosas, lo que cierra el atajo de pararse encima— y le avisa al smartwatch. Nodo de información puro: el chofer da el mecanismo y la regla de la lista sin resolver nada. APROBADO por el autor 2026-08-27 (R21).",
       "ficha": "gdd/walkthroughs/morgue_v4.md"
     },
     "pz_hacerse_cargo": {
@@ -810,6 +911,61 @@
         "pz_entrar_a_la_casa"
       ],
       "nota": "2026-11-13 (autor): el chofer carga nafta y la ambulancia está parada. Hay que distraerlo para salir sin que lo vea. Los puzzles están a definir."
+    },
+    "pz_por_una_cabeza": {
+      "nombre": "Por una cabeza",
+      "estado": "aprobado",
+      "escenario": "esc_casa_padres_cristian",
+      "dificultad": "media",
+      "cadena": 3,
+      "npcs": [
+        "npc_pincho",
+        "npc_wip"
+      ],
+      "items_requeridos": [
+        "item_pendrive",
+        "item_mp3"
+      ],
+      "desbloquea": [
+        "pz_el_camioncito"
+      ],
+      "nota": "2026-11-14 (autor, definitivo): Wipi sabe que la clave es 'un tango de un caballo' pero no cuál. Pincho no sabe qué es un tango. Hay que devolverle la memoria CON UN TANGO (otra música no destraba): cualquier tango del pendrive del cajón, cargado en el reproductor, hackeando su parlante kelindumizado. Recuperado, a 'un tango de un caballo' responde 'Por una cabeza, de Gardel', que ya está en el reproductor. || 2026-11-14 (autor, 2): el tango sale de un mp3 que está en un cajón; se carga al reproductor y el reproductor hackea el parlante de Pincho (uso 'Hacer recordar' de Bandas en el juego). || 2026-11-14 (autor): Cristian le pone 'Por una cabeza' (del pendrive) con el MP3 en el parlante donde suena Kelin Duma; Pincho recupera TODA la memoria y queda rememorante. 🟡 Descifra 'el tango del caballo' (pista de Palito que guardó Wipi) y recuerda dónde escondió la plata.",
+      "ficha": "gdd/walkthroughs/felipe_sola_v1.md",
+      "items_otorgados": [
+        "item_llaves_camioncito"
+      ]
+    },
+    "pz_el_camioncito": {
+      "nombre": "Sin una gota de gasoil",
+      "estado": "aprobado",
+      "escenario": "esc_casa_padres_cristian_frente",
+      "dificultad": "media",
+      "cadena": 4,
+      "npcs": [
+        "npc_pincho",
+        "npc_chofer_ambulancia"
+      ],
+      "items_requeridos": [
+        "item_bidon",
+        "item_llaves_camioncito"
+      ],
+      "desbloquea": [
+        "pz_el_organo"
+      ],
+      "nota": "2026-11-14 (autor): el camioncito (Ford 4000 gasolero) no tiene combustible: bidón, volver a la estación de servicio, llenarlo (lo atiende el chofer de la ambulancia, que tiene dos trabajos), cargarlo y viajar a López Lecube.",
+      "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
+    },
+    "pz_el_organo": {
+      "nombre": "El tango del caballo",
+      "estado": "aprobado",
+      "escenario": "esc_iglesia_lopez_lecube",
+      "dificultad": "media",
+      "cadena": 2,
+      "desbloquea": [
+        "pz_el_golpe_ritmico"
+      ],
+      "nota": "2026-11-14 (autor): en la iglesia hay un LIBRO DE PARTITURAS FÁCILES con notación numérica (1, 2, 3, 4… una cifra por nota); entre ellas está 'Por una cabeza'. LAS TECLAS DEL ÓRGANO TIENEN LOS NÚMEROS para seguir el orden: lo puede tocar cualquiera que no sepa música. || 2026-11-14 (autor): minijuego en el órgano: una tecla le da al fuelle y la otra toca la melodía de 'Por una cabeza' (unas 8 notas, la primera frase). Abre la entrada a la tapera.",
+      "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
     }
   },
   "mapas": {

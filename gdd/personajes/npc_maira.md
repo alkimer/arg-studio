@@ -1,9 +1,12 @@
 # `npc_maira` — Maira Menduca
 
+> ⚫ **DESCARTADA por el autor el 2026-11-14** ("Maira olvidala"). La batería de La Babosa pasa a
+> Jim (`npc_jim`). La ficha se conserva como histórico: no se usa.
+
 | | |
 |---|---|
 | **id** | `npc_maira` |
-| **Estado** | 🟢 activo |
+| **Estado** | ⚫ descartado (2026-11-14) |
 | **Rol** | Deuteragonista · primer rescate |
 | **Aparece en** | `esc_hospital_penna` — terapia intensiva (juego completo). 🔴 **No en el demo**: `gdd/walkthroughs/morgue_v4.md` (R21) sacó su bajada a firmar el papeleo del difunto; su reencuentro con Tocho queda para después de la demo. |
 

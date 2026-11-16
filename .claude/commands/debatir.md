@@ -22,7 +22,7 @@ Tema a debatir: **$ARGUMENTS**
 **Elegí el crítico.** Por defecto **`gemini`**. El usuario puede pedir otro con `--critico <ia>`, o
 `--critico local` para usar el subagente de Claude.
 
-- **Externo (default):** `scripts/askai.sh <ia> "<el pedido>" -r .claude/agents/critico-X.md -c <ctx>… -t debate_<tema> --no-save`
+- **Externo (default):** `scripts/askai.sh <ia> "<el pedido>" -m profundo -r .claude/agents/critico-X.md -c <ctx>… -t debate_<tema> --no-save` (criticar es auditar: siempre `profundo`; la biblia del juego va sola, el `-r` se suma encima)
   Usá `--no-save` porque el registro del debate ya guarda todo; no hace falta duplicarlo en `gdd/opiniones/`.
   **Si falla por red o por clave, decilo y ofrecé seguir con `--critico local`.** No inventes la crítica.
 - **Local:** invocá el subagente crítico con la herramienta Task.
