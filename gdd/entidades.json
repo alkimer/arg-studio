@@ -362,7 +362,8 @@
         "esc_casa_padres_cristian"
       ],
       "nota": "2026-11-14 (autor, 3): sabe de la tapera porque vio desde la pieza cuando Pincho le dio las cajas de La Babosa a Palito. La tapera queda cerca de la iglesia de López Lecube pero no se ve entre los campos: en la iglesia se descubre el camino o la entrada. || 2026-11-14 (autor, 2): WIPI ES EL GUÍA DE LA MISIÓN: va a ayudar a Cristian a conseguir instrumentos y a recuperar su vieja banda (requisito para grabar LA CANCIÓN). Es él quien le dice que el único lugar que conoce donde todavía quedan instrumentos, equipos y algo de material es LA TAPERA, y los ayuda a llegar. || 2026-11-14 (autor): NO FUE AFECTADO POR EL EVENTO (recuerda la música) y es EL ÚNICO QUE PUEDE AYUDAR A CRISTIAN A ENCONTRAR LA TAPERA. Lo dice la servilleta del BAR 27: es el motivo del viaje a Felipe Solá. || 2026-11-14 (autor): ES VARÓN (\"Wipi\"), voz de jamaiquino, medio drogado y colgado pero divertido y entusiasmado. Lo escuchan todos. Después del reencuentro va SIEMPRE con Cristian. Fue su confidente y amigo; cuando Cristian se fue a Bahía Blanca lo dejó en su habitación de Felipe Solá y Wipi a veces le recrimina el abandono. Lo cuidó Pincho. Función más allá del humor: a definir (el autor evalúa meterle una IA que ayude). || 2026-11-13 (autor): la planta de marihuana de Cristian, que lo espera en la casa de sus papás. Componente secundario esencial de todo el juego, como el Burro en Shrek.",
-      "ficha": "gdd/personajes/npc_wip.md"
+      "ficha": "gdd/personajes/npc_wip.md",
+      "imagen": "output/personajes/npc_wip/referencias/wipi-cuerpo-entero-repintado.png"
     },
     "npc_nancy": {
       "nombre": "Nancy",

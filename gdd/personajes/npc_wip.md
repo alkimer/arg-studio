@@ -60,6 +60,9 @@
 
 - **Aspecto:** 📗 una planta en maceta, con cara, **ojos rojos** y **gorrito rasta**. 🔴 La maceta
   es especial, pero falta definir cómo.
+- **Boceto del autor (2026-11-16):** 📗 cabeza verde oliva con rastas oscuras, párpados caídos,
+  sonrisa relajada, tallo curvo y hojas de cannabis que gesticulan como brazos. Wipi es un
+  varón y tiene buena onda.
 - **Tics / gestos característicos:** 🔴
 
 ## 6. Función en el juego
@@ -94,7 +97,14 @@
 
 ## 7. Estados y assets
 
-🔴
+- **Concept v1 (2026-11-16):** 🟡 [Lámina de Wipi](../../output/personajes/npc_wip/referencias/wipi-concept-v1.png),
+  con vistas de frente, tres cuartos y perfil, y un primer plano. Usa el trazo pictórico y las
+  sombras facetadas de la lámina del chofer de ambulancia como referencia de estilo.
+- **Maceta del concept:** 🟡 terracota gastada con borde grueso y tierra visible.
+- **Ilustración individual:** 🟡 [Wipi de frente, de cuerpo entero con su maceta](../../output/personajes/npc_wip/referencias/wipi-cuerpo-entero.png).
+- **Repintado de la ilustración individual:** 🟡 [Wipi con el acabado visual de La Babosa](../../output/personajes/npc_wip/referencias/wipi-cuerpo-entero-repintado.png).
+  Mantiene la pose y el diseño con pinceladas angulares, sombras más definidas, verdes fríos y
+  terracota cálida sobre fondo gris neutro.
 
 ## 8. Anti-referencias
 
