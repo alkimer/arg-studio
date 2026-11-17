@@ -1142,5 +1142,28 @@
         "output/escenarios/esc_casa_padres_cristian_frente/frente-ford-f4000-v2.png"
       ]
     }
+  ],
+  "npc_pincho": [
+    {
+      "id": "npc_pincho__hoja_de_personaje_v1",
+      "fecha": "2026-11-17",
+      "etiqueta": "hoja de personaje v1",
+      "herramienta": "midjourney",
+      "modelo": "V8.2",
+      "prompt": "Character design sheet for a 2D point and click adventure game. Pincho, a kind Argentine grandfather from a small country town, 75 years old, tall and lean, about 1.80 m, narrow waist, upper back slightly broad and a little rounded with age, long arms and big working hands. Wide high clear forehead, short sparse white hair only around the sides and back of the head, light grey blue eyes with an attentive warm gaze, deep laugh lines and crow's feet, a faint gentle smile, short white stubble on the chin, large ears. Thick dark charcoal grey ribbed knit sweater with a front zipper and a high folded collar, ribbed cuffs and hem, muted dusty blue work trousers slightly loose at the knees, worn dark brown lace up boots. In his right hand a black gourd of yerba mate with a shiny metal bombilla. Calm, sober, quiet presence, a man who listens more than he talks. Three full body views side by side on the same baseline and the same scale: front, three quarter, side profile, plus one close up of the head with a warm nostalgic smile. Hand painted 2D digital illustration with simplified planar shapes, angular gouache shadow blocks, fine dark charcoal contours, soft muted earthy palette, slightly stylized proportions like classic 90s graphic adventure games, respectful and dignified, not a caricature. Colors: charcoal grey, dusty blue, warm weathered skin, white hair, a small accent of yerba green and silver. Isolated on a flat light grey background, no floor shadow, no text, no logos.",
+      "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "npc_pincho__hoja_de_personaje_v2",
+      "fecha": "2026-11-17",
+      "etiqueta": "hoja de personaje v2",
+      "herramienta": "midjourney",
+      "modelo": "V8.2",
+      "prompt": "Character design sheet for a 2D point and click adventure game. Pincho, a kind Argentine grandfather from a small country town, 70 years old, tall and lean, about 1.80 m, narrow waist, upper back slightly broad, still upright, long arms and big working hands. Wide high clear forehead, short sparse white hair only around the sides and back of the head, light grey blue eyes with an attentive warm gaze, marked laugh lines and crow's feet, a faint gentle smile, short white stubble on the chin, large ears. Thick dark charcoal grey ribbed knit sweater with a front zipper and a high folded collar, ribbed cuffs and hem, muted dusty blue work trousers slightly loose at the knees, worn dark brown lace up boots. Empty relaxed hands, arms resting naturally at his sides. Calm, sober, quiet presence, a man who listens more than he talks. Three full body views side by side on the same baseline and the same scale: front, three quarter, side profile, plus one close up of the head with a warm nostalgic smile. Hand painted 2D digital illustration with simplified planar shapes, angular gouache shadow blocks, fine dark charcoal contours, soft muted earthy palette, slightly stylized proportions like classic 90s graphic adventure games, respectful and dignified, not a caricature. Colors: charcoal grey, dusty blue, warm weathered skin, white hair. Isolated on a flat light grey background, no floor shadow, no text, no logos.",
+      "estado": "pendiente",
+      "nota": "v1 sin mate y 5 años más joven",
+      "imagenes": []
+    }
   ]
 }

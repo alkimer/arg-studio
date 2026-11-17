@@ -84,6 +84,8 @@
 
 ## 7. Estados y assets
 
+- **Referencia de puesta en escena:** 🟡 [Pincho junto al fogón](../../output/escenarios/esc_casa_padres_cristian/living-pincho-junto-al-fogon.png), de pie, con las manos libres y mirando hacia la puerta de entrada.
+
 | Estado | Cuándo | Qué cambia visualmente | Qué cambia en diálogo |
 |--------|--------|------------------------|-----------------------|
 | 🔴 | | | |
