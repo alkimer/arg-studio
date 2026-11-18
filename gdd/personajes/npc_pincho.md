@@ -85,6 +85,8 @@
 ## 7. Estados y assets
 
 - **Referencia de puesta en escena:** 🟡 [Pincho junto al fogón](../../output/escenarios/esc_casa_padres_cristian/living-pincho-junto-al-fogon.png), de pie, con las manos libres y mirando hacia la puerta de entrada.
+- **Referencia de puesta en escena:** 🟡 [Pincho en el sillón individual](../../output/escenarios/esc_casa_padres_cristian/living-pincho-sillon-individual.png), sentado bajo la ventana y mirando hacia la tele, con Wipi en su maceta junto al mueble.
+- **Sprite compuesto:** 🟡 [Pincho sentado en el sillón](../../output/personajes/npc_pincho/referencias/pincho-sentado-sillon.png), en PNG transparente, con las partes que tapaba la mesita reconstruidas.
 
 | Estado | Cuándo | Qué cambia visualmente | Qué cambia en diálogo |
 |--------|--------|------------------------|-----------------------|
