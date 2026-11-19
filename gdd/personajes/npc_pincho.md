@@ -50,6 +50,7 @@
   indemnización puso un supermercado de pueblo con su esposa, Nancy.
 - **Gustos:** 📗 los caballos de carrera, el tango (sobre todo Carlos Gardel) y Atahualpa Yupanqui.
   Escucha una radio vieja todo el día y mira mucha televisión.
+- **Kelin en la casa:** 📗 (autor, 2026-11-18) en el interior **Kelin sale por la tele**. Al recuperar la memoria, Pincho apaga la tele y suelta el control: *"No la prendo más."*
 - **La radio en el mundo del juego:** 📗 (2026-11-14, opción a) su radio vieja ya solo pasa la música
   de plástico de la IA, como todas. Pincho la deja prendida igual, puteándola, porque es la
   costumbre de toda su vida. Lo que ama, Gardel y Yupanqui, ya no suena por ningún lado.

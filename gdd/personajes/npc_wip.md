@@ -10,6 +10,8 @@
 | **Rol** | 📗 compañero de Cristian durante todo el juego, como el Burro de Shrek. Su confidente y mejor amigo |
 | **Aparece en** | 📗 `esc_casa_padres_cristian` (el reencuentro). Después **va siempre con Cristian** |
 
+> 📗 **Wipi es él, un hombre** (autor, 2026-11-18). El autor a veces le dice "la" porque es una planta.
+
 ## 1. Perfil conceptual
 
 - **Logline:** 🔴

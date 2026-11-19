@@ -1165,5 +1165,57 @@
       "nota": "v1 sin mate y 5 años más joven",
       "imagenes": []
     }
+  ],
+  "item_pendrive": [
+    {
+      "id": "item_pendrive__icono_inventario_v1",
+      "fecha": "2026-11-19",
+      "etiqueta": "ícono inventario v1",
+      "herramienta": "chatgpt",
+      "modelo": "gpt-image (ChatGPT)",
+      "prompt": "Create ONE standalone inventory sprite for this hand-painted 2D adventure game, matching the existing inventory icons: painted texture, dark contours, subtle amber highlight from left and teal fill from right, slightly overhead three-quarter view. Object centered, large with comfortable transparent margin, entire silhouette visible, square canvas. GENUINE transparent alpha background outside the object; clean cutout edges with NO background debris, NO colored haze, NO glow, NO ground or cast shadow outside silhouette. No text, no UI. OBJECT: an old cheap USB PENDRIVE, worn black plastic body with a scratched metal connector and a removable cap hanging from a short cord. A strip of yellowed masking tape wrapped around the body with an illegible marker scribble and a tiny hand-drawn bandoneon doodle. Diagonal orientation, connector toward upper right. Only the pendrive.",
+      "estado": "generado",
+      "nota": "Generada por el autor en ChatGPT: https://chatgpt.com/s/m_6aff1e1e94b081918f4656004757c9af",
+      "imagenes": [
+        "output/items/item_pendrive/pendrive.png"
+      ]
+    }
+  ],
+  "item_control_remoto": [
+    {
+      "id": "item_control_remoto__icono_inventario_v1_con_pilas",
+      "fecha": "2026-11-19",
+      "etiqueta": "ícono inventario v1 · con pilas",
+      "herramienta": "midjourney",
+      "prompt": "Inventory icon for a hand painted 2D point and click adventure game: an old worn television remote control from the early 2000s, chunky black plastic body slightly scuffed and shiny from years of use, grey rubber number buttons with faded numerals, one red power button at the top, a small infrared window at the front edge, a strip of yellowed tape holding the battery cover on the back. Seen from slightly above in three quarter view, diagonal, top pointing to the upper right, the whole object visible and centered with generous empty margin. Painted texture with fine dark charcoal contours, angular gouache shading, warm amber highlight from the left and cool teal fill from the right, classic 90s graphic adventure style. Isolated on a flat plain light grey background, no shadow on the ground, no hands, no text, no logos.",
+      "estado": "generado",
+      "imagenes": [
+        "output/items/item_control_remoto/control_remoto_frente_transparente.png"
+      ]
+    },
+    {
+      "id": "item_control_remoto__icono_inventario_v1_sin_pilas",
+      "fecha": "2026-11-19",
+      "etiqueta": "ícono inventario v1 · sin pilas",
+      "herramienta": "midjourney",
+      "prompt": "Inventory icon for a hand painted 2D point and click adventure game: the back side of an old worn black plastic television remote control from the early 2000s, its battery cover removed and the battery compartment open and EMPTY, showing the two empty slots with small metal spring contacts and tiny plus and minus marks molded in the plastic, a strip of yellowed tape hanging loose from the edge. Seen from slightly above in three quarter view, diagonal, top pointing to the upper right, the whole object visible and centered with generous empty margin. Painted texture with fine dark charcoal contours, angular gouache shading, warm amber highlight from the left and cool teal fill from the right, classic 90s graphic adventure style. Isolated on a flat plain light grey background, no shadow on the ground, no batteries, no hands, no text, no logos.",
+      "estado": "generado",
+      "imagenes": [
+        "output/items/item_control_remoto/control_remoto_reverso_sin_pilas_sin_tapa_transparente.png"
+      ]
+    }
+  ],
+  "item_pilas": [
+    {
+      "id": "item_pilas__icono_inventario_v1",
+      "fecha": "2026-11-19",
+      "etiqueta": "ícono inventario v1",
+      "herramienta": "midjourney",
+      "prompt": "Inventory icon for a hand painted 2D point and click adventure game: two used AA batteries lying side by side and slightly crossed, generic cylindrical cells with a worn copper and black wrapper, scratched metal tips, one a little dented, no brand. Seen from slightly above in three quarter view, diagonal, positive ends pointing to the upper right, both batteries fully visible and centered with generous empty margin. Painted texture with fine dark charcoal contours, angular gouache shading, warm amber highlight from the left and cool teal fill from the right, classic 90s graphic adventure style. Isolated on a flat plain light grey background, no shadow on the ground, no hands, no text, no logos, no labels.",
+      "estado": "generado",
+      "imagenes": [
+        "output/items/item_control_remoto/dos_pilas_aaa_transparente.png"
+      ]
+    }
   ]
 }

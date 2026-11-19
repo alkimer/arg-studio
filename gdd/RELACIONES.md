@@ -31,9 +31,9 @@
 
 ### `esc_casa_jim` — Lo de Jim — Felipe Solá 🟢
 
-- **Puzzles:** —
+- **Puzzles:** `pz_el_control_de_la_mesa` 🟢
 - **NPCs:** `npc_frames`, `npc_jim`, `npc_tocho`
-- **Items en juego:** —
+- **Items en juego:** `item_bomba_pecera`, `item_control_remoto`
 
 ### `esc_casa_padres_cristian` — Casa de los papás de Cristian — interior (Felipe Solá) 🟢
 
@@ -55,9 +55,9 @@
 
 ### `esc_felipe_sola_estacion_servicio` — Estación de servicio de Felipe Solá 🟢
 
-- **Puzzles:** `pz_escapar_de_la_ambulancia` 🟡
+- **Puzzles:** `pz_el_muerto_que_habla` ⚫, `pz_escapar_de_la_ambulancia` 🟡, `pz_la_llamada_falsa` 🟡
 - **NPCs:** `npc_chofer_ambulancia`, `npc_tocho`
-- **Items en juego:** —
+- **Items en juego:** `item_bidon`, `item_bidon_con_bomba`, `item_bomba_pecera`, `item_control_remoto`, `item_pilas`
 - **Ficha:** `output/escenarios/esc_felipe_sola_estacion_servicio.md`
 
 ### `esc_hospital_penna` — Hospital Penna — terapia intensiva 🟡
@@ -133,8 +133,11 @@
 | item | estado | lo entrega | lo pide |
 |---|---|---|---|
 | `item_barra_busqueda` | ⚫ | — | — |
-| `item_bidon` | 🟢 | `pz_entrar_a_la_casa` | `pz_el_camioncito` |
+| `item_bidon` | 🟢 | `pz_entrar_a_la_casa` | `pz_el_camioncito`, `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` |
+| `item_bidon_con_bomba` | 🟢 | `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` | — |
+| `item_bomba_pecera` | 🟢 | `pz_el_control_de_la_mesa`, `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` | `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` |
 | `item_contrato_2019` | ⚫ | — | — |
+| `item_control_remoto` | 🟢 | `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` | `pz_el_control_de_la_mesa` |
 | `item_cuerda_cortada` | ⚫ | — | — |
 | `item_disco_la_babosa` | 🟡 | `pz_la_pared_secreta` | `pz_la_tumba_cuidada` |
 | `item_etiqueta_cristian` | 🟢 | *inicial* | `pz_cambio_de_etiqueta`, `pz_la_ropa` |
@@ -150,6 +153,7 @@
 | `item_ouija` | ⚫ | — | — |
 | `item_parlante1` | 🟢 | — | — |
 | `item_pendrive` | 🟢 | `pz_entrar_a_la_casa` | `pz_por_una_cabeza` |
+| `item_pilas` | 🟢 | `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` | `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` |
 | `item_pin_guitarra_electrica` | 🟡 | — | — |
 | `item_porro_encendedor_y_cogolo` | 🟡 | — | — |
 | `item_ropa_rockero` | 🟡 | `pz_la_pared_secreta` | — |
@@ -166,12 +170,13 @@
 |---|---|---|---|
 | `npc_albacea` | ⚫ | — | — |
 | `npc_bajista` | ⚫ | — | — |
+| `npc_big_head` | 🟡 | — | — |
 | `npc_captador` | 🟢 | `esc_calle_cielo` | — |
-| `npc_chofer_ambulancia` | 🟢 | `esc_felipe_sola_estacion_servicio`, `esc_playon_penna` | `pz_bajarse_en_lopez_lecube`, `pz_el_camioncito`, `pz_escapar_de_la_ambulancia` |
+| `npc_chofer_ambulancia` | 🟢 | `esc_felipe_sola_estacion_servicio`, `esc_playon_penna` | `pz_bajarse_en_lopez_lecube`, `pz_el_camioncito`, `pz_el_muerto_que_habla`, `pz_escapar_de_la_ambulancia`, `pz_la_llamada_falsa` |
 | `npc_el_cabeza` | 🟢 | `esc_la_sede` | `pz_el_apellido`, `pz_el_tablado` |
 | `npc_flato` | 🟢 | — | — |
-| `npc_frames` | 🟢 | `esc_casa_jim` | — |
-| `npc_jim` | 🟢 | `esc_casa_jim` | — |
+| `npc_frames` | 🟢 | `esc_casa_jim` | `pz_el_control_de_la_mesa` |
+| `npc_jim` | 🟢 | `esc_casa_jim` | `pz_el_control_de_la_mesa`, `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` |
 | `npc_juan_perez` | 🟢 | `esc_morgue_penna` | — |
 | `npc_kelin_duma` | 🟢 | `esc_impacto_fm`, `esc_sierra_ventana` | — |
 | `npc_kurt` | 🟢 | `esc_bar_27` | `pz_prueba_de_kurt` |
@@ -179,11 +184,12 @@
 | `npc_melo` | 🟡 | — | — |
 | `npc_nancy` | 🟢 | — | — |
 | `npc_palito` | 🟢 | `esc_la_tapera` | `pz_el_golpe_ritmico`, `pz_la_camioneta`, `pz_la_pared_secreta`, `pz_la_prueba_de_palito` |
-| `npc_pincho` | 🟢 | `esc_casa_padres_cristian` | `pz_el_camioncito`, `pz_por_una_cabeza` |
+| `npc_pincho` | 🟢 | `esc_casa_padres_cristian` | `pz_el_camioncito`, `pz_el_muerto_que_habla`, `pz_la_llamada_falsa`, `pz_por_una_cabeza` |
 | `npc_quinto` | ⚫ | — | — |
+| `npc_tatuana` | 🟡 | — | — |
 | `npc_tocho` | 🟢 | `esc_bar_27`, `esc_casa_infancia`, `esc_casa_jim`, `esc_casa_padres_cristian`, `esc_cementerio_felipe_sola`, `esc_felipe_sola_estacion_servicio`, `esc_iglesia_lopez_lecube`, `esc_la_sede`, `esc_la_tapera`, `esc_morgue_penna` | — |
 | `npc_wason` | 🔵 | — | — |
-| `npc_wip` | 🟢 | `esc_casa_padres_cristian` | `pz_por_una_cabeza` |
+| `npc_wip` | 🟢 | `esc_casa_padres_cristian` | `pz_el_muerto_que_habla`, `pz_la_llamada_falsa`, `pz_por_una_cabeza` |
 
 ## Por mapa
 
@@ -203,7 +209,9 @@ graph LR
   pz_cambio_de_etiqueta["Dejar de ser Cristian"]
   pz_el_apellido["El pibe de los Kirchof"]
   pz_el_camioncito["Sin una gota de gasoil"]
+  pz_el_control_de_la_mesa["El control de la mesa"]
   pz_el_golpe_ritmico["La puerta que solo abre a tiempo"]
+  pz_el_muerto_que_habla["El muerto que habla"]
   pz_el_organo["El tango del caballo"]
   pz_el_portal["Todavía no"]
   pz_el_silencio["Nadie escuchó silencio en diez años"]
@@ -214,6 +222,7 @@ graph LR
   pz_familia_avisada["Que nadie avise — marcar AVISADO en la planilla"]
   pz_hacerse_cargo["Hacerse cargo — hacerse pasar por Juan Pérez"]
   pz_la_camioneta["La Kelin"]
+  pz_la_llamada_falsa["La llamada falsa"]
   pz_la_pared_secreta["La pared secreta"]
   pz_la_placa["La placa de peso"]
   pz_la_prueba_de_palito["¿Y vos qué sabés de rock?"]
@@ -231,7 +240,9 @@ graph LR
   pz_bajarse_en_lopez_lecube --> pz_la_tablilla
   pz_el_apellido --> pz_el_tablado
   pz_el_camioncito --> pz_el_organo
+  pz_el_control_de_la_mesa --> pz_la_llamada_falsa
   pz_el_golpe_ritmico --> pz_la_prueba_de_palito
+  pz_el_muerto_que_habla --> pz_el_camioncito
   pz_el_organo --> pz_el_golpe_ritmico
   pz_el_portal --> pz_el_golpe_ritmico
   pz_el_traslado --> pz_seguir_muerto
@@ -240,6 +251,7 @@ graph LR
   pz_familia_avisada --> pz_hacerse_cargo
   pz_hacerse_cargo --> pz_el_traslado
   pz_la_camioneta --> pz_el_apellido
+  pz_la_llamada_falsa --> pz_el_camioncito
   pz_la_pared_secreta --> pz_la_camioneta
   pz_la_placa --> pz_hacerse_cargo
   pz_la_prueba_de_palito --> pz_la_pared_secreta
@@ -248,6 +260,8 @@ graph LR
   pz_la_tablilla --> pz_el_portal
   pz_leer_la_planilla --> pz_hacerse_cargo
   pz_los_camilleros --> pz_la_tumba_cuidada
+  pz_por_una_cabeza --> pz_el_control_de_la_mesa
+  pz_por_una_cabeza --> pz_la_llamada_falsa
   pz_por_una_cabeza --> pz_el_camioncito
   pz_prueba_de_kurt --> pz_leer_la_planilla
   pz_seguir_muerto --> pz_bajarse_en_lopez_lecube

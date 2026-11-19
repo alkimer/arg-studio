@@ -1,5 +1,9 @@
 # Walkthrough · Felipe Solá → la tapera · v1
 
+> **Tramo del gasoil actualizado.** El autor eligió desarrollar la distracción telefónica en lugar
+> del fantasma. Ver el [walkthrough completo de la casa al bidón lleno](felipe_sola_gasoil_walkthrough_completo.md).
+> Las menciones a «El muerto que habla» de este documento conservan el desarrollo anterior.
+
 > Paso a paso, verbo y objeto. 📗 decisión del autor · 🟡 propuesta de Claude, sin aprobar · 🔴 vacío.
 > Sale de la charla del 2026-11-14. El historial de cómo se llegó está en
 > `gdd/debates/2026-11-14_hilo_felipe_sola.md`, que queda como archivo de debate.
@@ -62,7 +66,7 @@ el claroscuro ámbar con azul petróleo siguen el interior original de Alkimer.
 
 | Paso | Acción | Resultado |
 |------|--------|-----------|
-| 1 | *(al entrar)* | Pincho mirando la tele, la radio pasando **Kelin Duma**. La putea sin saber por qué 📗 |
+| 1 | *(al entrar)* | Pincho mirando la tele, que pasa **Kelin Duma** 📗 *(autor, 2026-11-18: por la tele, no la radio)*. La putea sin saber por qué 📗 |
 | 2 | **`Hablar con`** Pincho | Callado, seco, cariñoso sin decirlo. Pincho **es amnésico** 📗: siente que le falta algo y no sabe qué |
 | 3 | **`Hablar con`** Wipi | El reencuentro. Le recrimina el abandono 📗. 🟡 **`Dar`** el porro a Wipi para que se ablande |
 | 4 | **`Hablar con`** Wipi sobre la tapera | 📗 Vio desde la pieza cuando Pincho le dio las cajas de La Babosa a Palito. 📗 **Wipi sabe que la clave es "un tango de un caballo", pero no sabe cuál** es el que nombró Palito para entrar a la tapera por la iglesia |
@@ -73,7 +77,7 @@ el claroscuro ámbar con azul petróleo siguen el interior original de Alkimer.
 | 9 | **`Usar`** reproductor con **el parlante kelindumizado de Pincho** | `pz_por_una_cabeza` 📗: **tiene que ser un tango. Con cualquier tango del pendrive Pincho recupera TODA la memoria** y queda **rememorante**. 📗 **Con otra música no se destraba.** 🟡 Reacción si no es tango (sin dead end): rock → *"Apagá eso, nene."*; otra cosa → mira el parlante, frunce, vuelve a la tele |
 | 10 | **`Hablar con`** Pincho sobre "un tango de un caballo" | 📗 *"Por una cabeza, de Gardel."* Ya está en el reproductor. Objetivo: **el órgano de la iglesia de López Lecube** |
 | 11 | **`Hablar con`** Pincho → *"Necesito ir a López Lecube."* | 📗 El camioncito. 🟡 Le da las llaves: *"Llevalo. Pero no tiene una gota de gasoil."* |
-| 12 | 🔴 La plata del gasoil | **A rediseñar.** ⚫ *Descartado por el autor (2026-11-14): que Pincho recuerde dónde escondió la plata, "muy forzado".* 🟡 Candidata: la cartera de Nancy, tirada en cualquier lado con los lentes. Otras en `gdd/opiniones/2026-11-14_pincho_memoria_plata_gemini.md` |
+| 12 | 📗 El gasoil, sin plata | **Resuelto (autor, 2026-11-18): `pz_el_muerto_que_habla`**, ver `gasoil_felipe_sola_v1.md`. Al terminar el tango Pincho apaga la tele y suelta el control (las pilas). *Historial:* ⚫ *Descartado por el autor (2026-11-14): que Pincho recuerde dónde escondió la plata, "muy forzado".* 🟡 Candidata: la cartera de Nancy, tirada en cualquier lado con los lentes. Otras en `gdd/opiniones/2026-11-14_pincho_memoria_plata_gemini.md` |
 
 ### 🟡 Para qué sirve que Pincho quede rememorante (propuesta de Claude)
 
@@ -90,6 +94,9 @@ el claroscuro ámbar con azul petróleo siguen el interior original de Alkimer.
 algodón en los oídos, tarareando bajito. Gag recurrente cada vez que Cristian vuelve a la casa.
 
 ## 3 · `pz_el_camioncito` — sin una gota de gasoil 📗
+
+> 📗 **Reemplazado (2026-11-18)** por el walkthrough `gasoil_felipe_sola_v1.md`, propuesta 1: la
+> estación no tiene gasoil y se sifonea la ambulancia. La tabla de abajo queda como historial.
 
 El camioncito: **Ford 4000 gasolero, blanco, con caja térmica**, como una F-100 con caja grande 📗.
 

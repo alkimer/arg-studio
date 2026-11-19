@@ -12,9 +12,9 @@
 | Dominio | 🟢 | 🟡 | 🔵 | ⚫ | total |
 |---|---|---|---|---|---|
 | escenarios | 12 | 5 | 0 | 3 | 20 |
-| personajes | 14 | 1 | 1 | 4 | 20 |
-| items | 9 | 7 | 0 | 11 | 27 |
-| puzzles | 9 | 13 | 0 | 7 | 29 |
+| personajes | 14 | 3 | 1 | 4 | 22 |
+| items | 13 | 7 | 0 | 11 | 31 |
+| puzzles | 10 | 14 | 0 | 8 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
 
@@ -64,13 +64,18 @@
 
 **🟡 En discusión — estado actual según la última charla**
 
+- `npc_big_head` — big Head · Atiende un club llamado "La sede club social" , es medio mala onda, militante politico, tiene anteojos , la esposa está re buena, es de boca, prepara tragos, vende fichas para los videojuegos.
 - `npc_melo` — MELO — el asistente · Interfaz del modelo. Solo voz. Nace de la línea 1 de Inicio.pdf.
+- `npc_tatuana` — Tatuana · Es una chica de 18 años, flaca, toda tatuada, ex groupie, ahora ya no sabe quién es luego del Evento.
 
 ## Items
 
 **🟢 Aprobado — la última versión aprobada**
 
 - `item_bidon` — Bidón de gasoil
+- `item_bidon_con_bomba` — Bidón con la bomba de pecera
+- `item_bomba_pecera` — Bomba de pecera a pilas (de Jim)
+- `item_control_remoto` — Control remoto de la tele de Pincho
 - `item_etiqueta_cristian` — Etiqueta de óbito — CRISTIAN GUTIÉRREZ
 - `item_la_babosa_banda` — la_babosa_banda
 - `item_llaves_camioncito` — Llaves del camioncito de Pincho
@@ -78,6 +83,7 @@
 - `item_mp3` — Reproductor MP3 de Cristian (también "el MP4": mismo aparato)
 - `item_parlante1` — parlante1
 - `item_pendrive` — Pendrive con muchos tangos (en un cajón)
+- `item_pilas` — Pilas (del control remoto)
 - `item_servilleta` — Servilleta del BAR 27 — el diario de misión
 
 **🟡 En discusión — estado actual según la última charla**
@@ -95,6 +101,7 @@
 **🟢 Aprobado — la última versión aprobada**
 
 - `pz_el_camioncito` — Sin una gota de gasoil
+- `pz_el_control_de_la_mesa` — El control de la mesa
 - `pz_el_organo` — El tango del caballo
 - `pz_el_traslado` — Subirse al viaje
 - `pz_familia_avisada` — Que nadie avise — marcar AVISADO en la planilla
@@ -111,8 +118,9 @@
 - `pz_el_portal` — Todavía no
 - `pz_el_tablado` — Para qué es esa madera
 - `pz_entrar_a_la_casa` — Entrar a la casa
-- `pz_escapar_de_la_ambulancia` — Escapar de la ambulancia sin que el chofer lo vea · 2026-11-13 (autor): el chofer carga nafta y la ambulancia está parada. Hay que distraerlo para salir sin que lo vea. Los puzzles están a definir.
+- `pz_escapar_de_la_ambulancia` — Escapar de la ambulancia sin que el chofer lo vea · 2026-11-13 (autor): el chofer carga gasoil y la ambulancia está parada. Hay que distraerlo para salir sin que lo vea. Los puzzles están a definir.
 - `pz_la_camioneta` — La Kelin
+- `pz_la_llamada_falsa` — La llamada falsa · 2026-11-18 (autor): 📗 núcleo elegido por el autor, reemplaza a pz_el_muerto_que_habla. La estación NO tiene gasoil; el último está en la ambulancia. Cristian llama a la estación desde el teléfono público de Jim, con la voz cambiada, haciéndose pasar por la distribuidora por el gasoil que falta; el chofer entra al local a atender y deja de ver el tanque. Como Cristian queda atado al teléfono, deja a Wipi sosteniendo la llamada ("Lo paso con Despacho"), va solo a la estación y llena el bidón con la bomba de Jim. 2026-11-19 (autor, APROBADO): el préstamo de la bomba se resuelve con pz_el_control_de_la_mesa. 🟡 Pendientes: el nombre del proveedor, la pizarra y los diálogos.
 - `pz_la_pared_secreta` — La pared secreta · 🟡 2026-11-05: se sacó item_mp4 de lo que otorga, porque MP3 y MP4 son el mismo aparato y Cristian lo tiene desde el arranque. Falta decidir qué entrega Palito en su lugar.
 - `pz_la_prueba_de_palito` — ¿Y vos qué sabés de rock?
 - `pz_la_tablilla` — Números que son música

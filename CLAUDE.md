@@ -64,6 +64,13 @@ proyecto"**, y los verbos viven en una subsección adentro. `§10` obligaba a bu
 
 ## Reglas del repo que no son obvias
 
+- **Todo puzzle necesita una motivación lógica y deducible** (autor, 2026-11-18). Antes de proponer
+  una acción, explicar qué quiere conseguir Cristian, qué sabe el jugador en ese momento y qué
+  pista observable permite pensar que esa acción servirá. Las reacciones de los NPCs deben seguir
+  sus conocimientos y motivaciones. El absurdo y el humor tienen que respetar la lógica interna
+  de la situación. Una combinación de inventario debe permitir anticipar su propósito antes del
+  clic. Si necesita una explicación posterior para justificar una actuación sorpresa, revisar el
+  planteo y las pistas. Aplicar este criterio a todos los puzzles futuros.
 - **El juego salva LA MÚSICA, no solo el rock.** Está centrado en el rock, pero lo perdido es la
   música real de todos los géneros: la IA (música de plástico, sin alma) monopolizó radios, redes y
   plataformas y, con la antena que emite las ondas, la hizo desaparecer. En diálogos y textos sobre

@@ -174,9 +174,10 @@
         "npc_chofer_ambulancia"
       ],
       "puzzles": [
-        "pz_escapar_de_la_ambulancia"
+        "pz_escapar_de_la_ambulancia",
+        "pz_la_llamada_falsa"
       ],
-      "nota": "2026-11-13 (autor): la ambulancia va a Felipe Solá y para a cargar nafta en una estación vieja, perdida en la nada. Llega después del video del mapa (el pin item_pin_guitarra_electrica viaja de Bahía Blanca a Felipe Solá). Cristian escapa de la ambulancia sin que lo vea el chofer y va caminando a la casa de sus papás (esc_casa_padres_cristian). Los puzzles para escapar están a definir. Implementado en Unity 2026-11-13: escena Assets/ARG2026/Scenes/EstacionFelipeSola.unity con el fondo estacion-isaura-sin-chofer.png (el chofer va como sprite aparte). Al final del viaje en el mapa, Intercomunicador_Ready cambia a esta escena y Cristian aparece parado junto a la cola de la ambulancia. Todavía sin hotspots."
+      "nota": "2026-11-18 (autor): pz_el_muerto_que_habla, descartado; lo reemplaza pz_la_llamada_falsa. 🟡 Hotspots propuestos: teléfono al fondo del local (al atender, el chofer no ve el tanque), pizarra del proveedor y cartel con el teléfono de la estación. El combustible es SIEMPRE gasoil. || 2026-11-18 (autor, propuesta 1): el surtidor tiene un cartel SIN GASOIL; el último gasoil está en la ambulancia, que queda estacionada. Hotspots nuevos: surtidor con cartel, tanque de la ambulancia, puerta trasera. || 2026-11-13 (autor): la ambulancia va a Felipe Solá y para a cargar gasoil en una estación vieja, perdida en la nada. Llega después del video del mapa (el pin item_pin_guitarra_electrica viaja de Bahía Blanca a Felipe Solá). Cristian escapa de la ambulancia sin que lo vea el chofer y va caminando a la casa de sus papás (esc_casa_padres_cristian). Los puzzles para escapar están a definir. Implementado en Unity 2026-11-13: escena Assets/ARG2026/Scenes/EstacionFelipeSola.unity con el fondo estacion-isaura-sin-chofer.png (el chofer va como sprite aparte). Al final del viaje en el mapa, Intercomunicador_Ready cambia a esta escena y Cristian aparece parado junto a la cola de la ambulancia. Todavía sin hotspots."
     },
     "esc_casa_padres_cristian": {
       "nombre": "Casa de los papás de Cristian — interior (Felipe Solá)",
@@ -191,7 +192,7 @@
       "puzzles": [
         "pz_por_una_cabeza"
       ],
-      "nota": "2026-11-14 (autor): LA CASA SON DOS ESCENARIOS. Este es el INTERIOR: Pincho mirando la tele, Wipi y las demás cosas (el parlante de Pincho con Kelin, el cajón con el mp3 del tango, el disco de Gardel). El frente es esc_casa_padres_cristian_frente. || 2026-11-13 (autor): después de escapar de la ambulancia, Cristian va a la casa de sus papás. Ahí se encuentra con Pincho (charlas y puzzles a definir) y se reencuentra con WIP, su planta de faso (a definir).",
+      "nota": "2026-11-18 (autor): Kelin Duma sale por LA TELE, no por la radio. Hotspots: tele, control remoto (apoyabrazos → mesita), cajón del aparador con el pendrive. || 2026-11-14 (autor): LA CASA SON DOS ESCENARIOS. Este es el INTERIOR: Pincho mirando la tele, Wipi y las demás cosas (el parlante de Pincho con Kelin, el cajón con el mp3 del tango, el disco de Gardel). El frente es esc_casa_padres_cristian_frente. || 2026-11-13 (autor): después de escapar de la ambulancia, Cristian va a la casa de sus papás. Ahí se encuentra con Pincho (charlas y puzzles a definir) y se reencuentra con WIP, su planta de faso (a definir).",
       "imagen": "output/escenarios/esc_casa_padres_cristian/living-trazo-alkimer.png"
     },
     "esc_casa_padres_cristian_frente": {
@@ -217,8 +218,11 @@
         "npc_jim",
         "npc_frames"
       ],
-      "puzzles": [],
-      "nota": "2026-11-14 (autor): la casa de Jim en Felipe Solá, el lugar donde siempre se juntan los amigos a charlar, escuchar música y tomar mate. Ahí Cristian encuentra a Frames y a Jim, los dos rescates. Puzzles a definir."
+      "puzzles": [
+        "pz_el_control_de_la_mesa",
+        "pz_la_llamada_falsa"
+      ],
+      "nota": "2026-11-19 (autor, APROBADO): pz_el_control_de_la_mesa. Bomba bajo pata de mesita del mate; se sustituye por control vacío. Teléfono público separado de las reposeras. || 2026-11-18 (autor): 🟡 teléfono público que compró Jim por internet, afuera y con una repisa donde se apoya la maceta de Wipi (idea del autor). Desde ahí sale la llamada de pz_la_llamada_falsa. || 2026-11-18 (autor, propuesta 1): Jim le da a Cristian la bomba de pecera a pilas para sifonear la ambulancia. || 2026-11-14 (autor): la casa de Jim en Felipe Solá, el lugar donde siempre se juntan los amigos a charlar, escuchar música y tomar mate. Ahí Cristian encuentra a Frames y a Jim, los dos rescates. Puzzles a definir."
     }
   },
   "personajes": {
@@ -333,7 +337,7 @@
         "esc_playon_penna",
         "esc_felipe_sola_estacion_servicio"
       ],
-      "nota": "Maneja el traslado de las 8:10. No lleva pasajeros: reglamento, seguro, la lista. ESTÁ PELEADO CON EL CAMILLERO y por eso montó la placa de peso conectada a su smartwatch: el camillero deja la camilla en la puerta y se va, él entra después y la busca, y no se tienen que ver nunca. Verifica el nombre del papel contra su lista. NO NECESITA WALK CYCLE: todo lo que hace del lado de adentro pasa con el jugador tapado por la sábana, a ciegas. APROBADO por el autor 2026-08-27 (R21). ASPECTO (autor, 2026-11-03): 50 años, medio gordito, uniforme de chofer de ambulancia azul marino. Ficha en gdd/personajes/secundarios.md; prompt de la hoja en output/personajes/npc_chofer_ambulancia/. 2026-11-13: SE LO VE en la estación de servicio de esc_lopez_lecube cargando nafta, así que ahí sí necesita sprite en cuadro (al menos la pose de cargar combustible). 2026-11-13 (autor): EL DESTINO ES FELIPE SOLÁ (antes López Lecube). Carga nafta en esc_felipe_sola_estacion_servicio. 2026-11-14 (autor): explica que el camillero, el fumón, es el que avisa a las familias de los fallecidos y lo anota en la columna AVISADO de la planilla para no avisar dos veces. || 2026-11-14 (autor, APROBADO): la estación de Felipe Solá no tiene playero; el chofer tiene DOS TRABAJOS (no hay tantos muertos para trasladar y no le alcanza) y atiende la estación, que es la suya (por eso la ambulancia para ahí). Ahí le vende el gasoil a Cristian en el puzzle del camioncito (gdd/debates/2026-11-14_hilo_felipe_sola.md). || 2026-11-14 (autor): el traslado de Juan Pérez va a DARREGUEIRA (pueblo pasando Felipe Solá); el chofer para en Felipe Solá, a mitad de camino, a cargar combustible y descansar un rato (en su propia estación).",
+      "nota": "2026-11-18 (autor): se cae el fantasma (pz_el_muerto_que_habla, descartado). Ahora lo saca de su puesto una llamada falsa del proveedor de gasoil (pz_la_llamada_falsa). El combustible es SIEMPRE gasoil; donde las notas viejas decían nafta era un error. || 2026-11-18 (autor, propuesta 1): en su estación no hay gasoil; el último se lo cargó a la ambulancia. Cree que el muerto que perdió anda suelto; Wipi le hace el fantasma desde la puerta trasera y él se mete a revisar. || Maneja el traslado de las 8:10. No lleva pasajeros: reglamento, seguro, la lista. ESTÁ PELEADO CON EL CAMILLERO y por eso montó la placa de peso conectada a su smartwatch: el camillero deja la camilla en la puerta y se va, él entra después y la busca, y no se tienen que ver nunca. Verifica el nombre del papel contra su lista. NO NECESITA WALK CYCLE: todo lo que hace del lado de adentro pasa con el jugador tapado por la sábana, a ciegas. APROBADO por el autor 2026-08-27 (R21). ASPECTO (autor, 2026-11-03): 50 años, medio gordito, uniforme de chofer de ambulancia azul marino. Ficha en gdd/personajes/secundarios.md; prompt de la hoja en output/personajes/npc_chofer_ambulancia/. 2026-11-13: SE LO VE en la estación de servicio de esc_lopez_lecube cargando gasoil, así que ahí sí necesita sprite en cuadro (al menos la pose de cargar combustible). 2026-11-13 (autor): EL DESTINO ES FELIPE SOLÁ (antes López Lecube). Carga gasoil en esc_felipe_sola_estacion_servicio. 2026-11-14 (autor): explica que el camillero, el fumón, es el que avisa a las familias de los fallecidos y lo anota en la columna AVISADO de la planilla para no avisar dos veces. || 2026-11-14 (autor, APROBADO): la estación de Felipe Solá no tiene playero; el chofer tiene DOS TRABAJOS (no hay tantos muertos para trasladar y no le alcanza) y atiende la estación, que es la suya (por eso la ambulancia para ahí). Ahí le vende el gasoil a Cristian en el puzzle del camioncito (gdd/debates/2026-11-14_hilo_felipe_sola.md). || 2026-11-14 (autor): el traslado de Juan Pérez va a DARREGUEIRA (pueblo pasando Felipe Solá); el chofer para en Felipe Solá, a mitad de camino, a cargar combustible y descansar un rato (en su propia estación).",
       "ficha": "gdd/walkthroughs/morgue_v4.md"
     },
     "npc_juan_perez": {
@@ -361,7 +365,7 @@
       "escenarios": [
         "esc_casa_padres_cristian"
       ],
-      "nota": "2026-11-14 (autor, 3): sabe de la tapera porque vio desde la pieza cuando Pincho le dio las cajas de La Babosa a Palito. La tapera queda cerca de la iglesia de López Lecube pero no se ve entre los campos: en la iglesia se descubre el camino o la entrada. || 2026-11-14 (autor, 2): WIPI ES EL GUÍA DE LA MISIÓN: va a ayudar a Cristian a conseguir instrumentos y a recuperar su vieja banda (requisito para grabar LA CANCIÓN). Es él quien le dice que el único lugar que conoce donde todavía quedan instrumentos, equipos y algo de material es LA TAPERA, y los ayuda a llegar. || 2026-11-14 (autor): NO FUE AFECTADO POR EL EVENTO (recuerda la música) y es EL ÚNICO QUE PUEDE AYUDAR A CRISTIAN A ENCONTRAR LA TAPERA. Lo dice la servilleta del BAR 27: es el motivo del viaje a Felipe Solá. || 2026-11-14 (autor): ES VARÓN (\"Wipi\"), voz de jamaiquino, medio drogado y colgado pero divertido y entusiasmado. Lo escuchan todos. Después del reencuentro va SIEMPRE con Cristian. Fue su confidente y amigo; cuando Cristian se fue a Bahía Blanca lo dejó en su habitación de Felipe Solá y Wipi a veces le recrimina el abandono. Lo cuidó Pincho. Función más allá del humor: a definir (el autor evalúa meterle una IA que ayude). || 2026-11-13 (autor): la planta de marihuana de Cristian, que lo espera en la casa de sus papás. Componente secundario esencial de todo el juego, como el Burro en Shrek.",
+      "nota": "2026-11-18 (autor): en pz_la_llamada_falsa se queda en la repisa del teléfono de Jim sosteniendo la llamada (\"Despacho\") mientras Cristian va a la estación; después Cristian vuelve a buscarlo. || 2026-11-18 (autor): WIPI ES ÉL, un hombre. El autor a veces dice \"la\" porque es una planta, pero el personaje es masculino. || 2026-11-14 (autor, 3): sabe de la tapera porque vio desde la pieza cuando Pincho le dio las cajas de La Babosa a Palito. La tapera queda cerca de la iglesia de López Lecube pero no se ve entre los campos: en la iglesia se descubre el camino o la entrada. || 2026-11-14 (autor, 2): WIPI ES EL GUÍA DE LA MISIÓN: va a ayudar a Cristian a conseguir instrumentos y a recuperar su vieja banda (requisito para grabar LA CANCIÓN). Es él quien le dice que el único lugar que conoce donde todavía quedan instrumentos, equipos y algo de material es LA TAPERA, y los ayuda a llegar. || 2026-11-14 (autor): NO FUE AFECTADO POR EL EVENTO (recuerda la música) y es EL ÚNICO QUE PUEDE AYUDAR A CRISTIAN A ENCONTRAR LA TAPERA. Lo dice la servilleta del BAR 27: es el motivo del viaje a Felipe Solá. || 2026-11-14 (autor): ES VARÓN (\"Wipi\"), voz de jamaiquino, medio drogado y colgado pero divertido y entusiasmado. Lo escuchan todos. Después del reencuentro va SIEMPRE con Cristian. Fue su confidente y amigo; cuando Cristian se fue a Bahía Blanca lo dejó en su habitación de Felipe Solá y Wipi a veces le recrimina el abandono. Lo cuidó Pincho. Función más allá del humor: a definir (el autor evalúa meterle una IA que ayude). || 2026-11-13 (autor): la planta de marihuana de Cristian, que lo espera en la casa de sus papás. Componente secundario esencial de todo el juego, como el Burro en Shrek.",
       "ficha": "gdd/personajes/npc_wip.md",
       "imagen": "output/personajes/npc_wip/referencias/wipi-cuerpo-entero-repintado.png"
     },
@@ -394,8 +398,18 @@
       "escenarios": [
         "esc_casa_jim"
       ],
-      "nota": "2026-11-14 (autor): personaje homenaje — amigo del autor, ya fallecido (en el juego está vivo), mejor amigo de Frames. El autor también le dijo \"July\": es la misma persona, queda Jim. BATERISTA DE LA BABOSA (reemplaza a npc_maira, descartada el mismo día). RESCATE de La Babosa (son dos: Frames y Jim, autor 2026-11-14). No inventar rasgos: preguntarle al autor.",
+      "nota": "2026-11-19 (autor, APROBADO): presta la bomba al reemplazar la calza de su mesita por el control vacío de Pincho; ver pz_el_control_de_la_mesa. || 2026-11-18 (autor, propuesta 1): en lo de Jim le da a Cristian una bomba de pecera a pilas que compró por internet sin tener pecera (sale de su rasgo 📗: compra cosas que no necesita). || 2026-11-14 (autor): personaje homenaje — amigo del autor, ya fallecido (en el juego está vivo), mejor amigo de Frames. El autor también le dijo \"July\": es la misma persona, queda Jim. BATERISTA DE LA BABOSA (reemplaza a npc_maira, descartada el mismo día). RESCATE de La Babosa (son dos: Frames y Jim, autor 2026-11-14). No inventar rasgos: preguntarle al autor.",
       "ficha": "gdd/personajes/npc_jim.md"
+    },
+    "npc_tatuana": {
+      "nombre": "Tatuana",
+      "estado": "propuesto",
+      "nota": "Es una chica de 18 años, flaca, toda tatuada, ex groupie, ahora ya no sabe quién es luego del Evento."
+    },
+    "npc_big_head": {
+      "nombre": "big Head",
+      "estado": "propuesto",
+      "nota": "Atiende un club llamado \"La sede club social\" , es medio mala onda, militante politico, tiene anteojos , la esposa está re buena, es de boca, prepara tragos, vende fichas para los videojuegos."
     }
   },
   "items": {
@@ -539,7 +553,7 @@
     "item_bidon": {
       "nombre": "Bidón de gasoil",
       "estado": "aprobado",
-      "nota": "2026-11-14 (autor): hay que conseguir un bidón, llenarlo de gasoil en la estación y cargárselo al camioncito de Pincho. 🟡 Está vacío en la caja térmica del camioncito.",
+      "nota": "2026-11-18 (autor, propuesta 1): sale de la caja térmica del camioncito (Pincho: \"Bidón hay en la caja térmica\"). Se llena sifoneando el tanque de la ambulancia con la bomba de Jim: la estación NO tiene gasoil. || 2026-11-14 (autor): hay que conseguir un bidón, llenarlo de gasoil en la estación y cargárselo al camioncito de Pincho. 🟡 Está vacío en la caja térmica del camioncito.",
       "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
     },
     "item_llaves_camioncito": {
@@ -547,6 +561,30 @@
       "estado": "aprobado",
       "nota": "2026-11-14: el Ford 4000 gasolero de Pincho, blanco, con caja térmica (autor). 🟡 Se las da Pincho.",
       "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
+    },
+    "item_bomba_pecera": {
+      "nombre": "Bomba de pecera a pilas (de Jim)",
+      "estado": "aprobado",
+      "nota": "2026-11-19 (autor, APROBADO): se obtiene en pz_el_control_de_la_mesa. Estaba calzando la mesita de Jim; se reemplaza por el control vacío. Se entrega con manguerita y se alimenta con las dos AA del control. || 2026-11-18 (autor eligió la propuesta 1): última compra inútil de Jim por internet. \"No tengo pecera. Estaba en oferta.\" Viene sin pilas; con item_pilas anda. Se combina con item_bidon → item_bidon_con_bomba.",
+      "ficha": "gdd/walkthroughs/felipe_sola_gasoil_walkthrough_completo.md"
+    },
+    "item_control_remoto": {
+      "nombre": "Control remoto de la tele de Pincho",
+      "estado": "aprobado",
+      "nota": "2026-11-19 (autor, APROBADO): doble función en pz_el_control_de_la_mesa. Se extraen sus pilas y la carcasa cerrada reemplaza a la bomba bajo la pata. Queda en lo de Jim como calza. Si se coloca todavía con pilas, se retiran durante la secuencia. || 2026-11-18 (autor, propuesta 1): antes de que Pincho recuerde, \"El control no se toca\". Rememorante, apaga la tele (Kelin) y lo deja en la mesita: \"Llevátelo. No la prendo más.\" Abrir → item_pilas.",
+      "ficha": "gdd/walkthroughs/felipe_sola_gasoil_walkthrough_completo.md"
+    },
+    "item_pilas": {
+      "nombre": "Pilas (del control remoto)",
+      "estado": "aprobado",
+      "nota": "2026-11-19 (autor, APROBADO): dos AA extraídas antes o durante el cambio de calza. Quedan con Cristian cuando deja el control en lo de Jim y se instalan en la bomba. || 2026-11-18 (autor, propuesta 1): salen del control de Pincho; van en item_bomba_pecera.",
+      "ficha": "gdd/walkthroughs/felipe_sola_gasoil_walkthrough_completo.md"
+    },
+    "item_bidon_con_bomba": {
+      "nombre": "Bidón con la bomba de pecera",
+      "estado": "aprobado",
+      "nota": "2026-11-18 (autor, propuesta 1): bidón + bomba con pilas. Usado con el tanque de la ambulancia cuando el chofer no mira → bidón lleno de gasoil.",
+      "ficha": "gdd/walkthroughs/gasoil_felipe_sola_v1.md"
     }
   },
   "puzzles": {
@@ -911,7 +949,7 @@
       "desbloquea": [
         "pz_entrar_a_la_casa"
       ],
-      "nota": "2026-11-13 (autor): el chofer carga nafta y la ambulancia está parada. Hay que distraerlo para salir sin que lo vea. Los puzzles están a definir."
+      "nota": "2026-11-13 (autor): el chofer carga gasoil y la ambulancia está parada. Hay que distraerlo para salir sin que lo vea. Los puzzles están a definir."
     },
     "pz_por_una_cabeza": {
       "nombre": "Por una cabeza",
@@ -928,9 +966,11 @@
         "item_mp3"
       ],
       "desbloquea": [
+        "pz_el_control_de_la_mesa",
+        "pz_la_llamada_falsa",
         "pz_el_camioncito"
       ],
-      "nota": "2026-11-14 (autor, definitivo): Wipi sabe que la clave es 'un tango de un caballo' pero no cuál. Pincho no sabe qué es un tango. Hay que devolverle la memoria CON UN TANGO (otra música no destraba): cualquier tango del pendrive del cajón, cargado en el reproductor, hackeando su parlante kelindumizado. Recuperado, a 'un tango de un caballo' responde 'Por una cabeza, de Gardel', que ya está en el reproductor. || 2026-11-14 (autor, 2): el tango sale de un mp3 que está en un cajón; se carga al reproductor y el reproductor hackea el parlante de Pincho (uso 'Hacer recordar' de Bandas en el juego). || 2026-11-14 (autor): Cristian le pone 'Por una cabeza' (del pendrive) con el MP3 en el parlante donde suena Kelin Duma; Pincho recupera TODA la memoria y queda rememorante. 🟡 Descifra 'el tango del caballo' (pista de Palito que guardó Wipi) y recuerda dónde escondió la plata.",
+      "nota": "2026-11-18 (autor): el control que suelta Pincho lo usa pz_la_llamada_falsa (pz_el_muerto_que_habla, descartado). || 2026-11-18 (autor): Kelin sale por LA TELE de Pincho; se hackea la tele con el reproductor. Al terminar el tango, Pincho apaga la tele y suelta el control (lo usa pz_el_muerto_que_habla). || 2026-11-14 (autor, definitivo): Wipi sabe que la clave es 'un tango de un caballo' pero no cuál. Pincho no sabe qué es un tango. Hay que devolverle la memoria CON UN TANGO (otra música no destraba): cualquier tango del pendrive del cajón, cargado en el reproductor, hackeando su parlante kelindumizado. Recuperado, a 'un tango de un caballo' responde 'Por una cabeza, de Gardel', que ya está en el reproductor. || 2026-11-14 (autor, 2): el tango sale de un mp3 que está en un cajón; se carga al reproductor y el reproductor hackea el parlante de Pincho (uso 'Hacer recordar' de Bandas en el juego). || 2026-11-14 (autor): Cristian le pone 'Por una cabeza' (del pendrive) con el MP3 en el parlante donde suena Kelin Duma; Pincho recupera TODA la memoria y queda rememorante. 🟡 Descifra 'el tango del caballo' (pista de Palito que guardó Wipi) y recuerda dónde escondió la plata.",
       "ficha": "gdd/walkthroughs/felipe_sola_v1.md",
       "items_otorgados": [
         "item_llaves_camioncito"
@@ -953,8 +993,8 @@
       "desbloquea": [
         "pz_el_organo"
       ],
-      "nota": "2026-11-14 (autor): el camioncito (Ford 4000 gasolero) no tiene combustible: bidón, volver a la estación de servicio, llenarlo (lo atiende el chofer de la ambulancia, que tiene dos trabajos), cargarlo y viajar a López Lecube.",
-      "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
+      "nota": "2026-11-18 (autor): el gasoil se consigue con pz_la_llamada_falsa (pz_el_muerto_que_habla, descartado). No hace falta plata. || 2026-11-18 (autor): el gasoil se consigue con pz_el_muerto_que_habla (no hace falta plata). || 2026-11-14 (autor): el camioncito (Ford 4000 gasolero) no tiene combustible: bidón, volver a la estación de servicio, llenarlo (lo atiende el chofer de la ambulancia, que tiene dos trabajos), cargarlo y viajar a López Lecube.",
+      "ficha": "gdd/walkthroughs/gasoil_felipe_sola_v1.md"
     },
     "pz_el_organo": {
       "nombre": "El tango del caballo",
@@ -967,6 +1007,86 @@
       ],
       "nota": "2026-11-14 (autor): en la iglesia hay un LIBRO DE PARTITURAS FÁCILES con notación numérica (1, 2, 3, 4… una cifra por nota); entre ellas está 'Por una cabeza'. LAS TECLAS DEL ÓRGANO TIENEN LOS NÚMEROS para seguir el orden: lo puede tocar cualquiera que no sepa música. || 2026-11-14 (autor): minijuego en el órgano: una tecla le da al fuelle y la otra toca la melodía de 'Por una cabeza' (unas 8 notas, la primera frase). Abre la entrada a la tapera.",
       "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
+    },
+    "pz_el_muerto_que_habla": {
+      "nombre": "El muerto que habla",
+      "estado": "descartado",
+      "escenario": "esc_felipe_sola_estacion_servicio",
+      "dificultad": "media",
+      "cadena": 5,
+      "npcs": [
+        "npc_chofer_ambulancia",
+        "npc_wip",
+        "npc_jim",
+        "npc_pincho"
+      ],
+      "items_requeridos": [
+        "item_bidon",
+        "item_bomba_pecera",
+        "item_pilas"
+      ],
+      "items_otorgados": [
+        "item_bomba_pecera",
+        "item_control_remoto",
+        "item_pilas",
+        "item_bidon_con_bomba"
+      ],
+      "desbloquea": [
+        "pz_el_camioncito"
+      ],
+      "nota": "2026-11-18 (autor): DESCARTADO. Motivo: el autor eligió la distracción telefónica (pz_la_llamada_falsa): Cristian llama a la estación haciéndose pasar por el proveedor y Wipi sostiene la llamada mientras él llena el bidón. Se cae el fantasma de Wipi en la puerta trasera. Se conservan la bomba de Jim, las pilas del control, el bidón y el chiste de la manguera (\"Ya estuve muerto una vez hoy\"). || 2026-11-18 (autor eligió la propuesta 1 de tres; las otras dos, la libreta de fiado y Flato y la piedra, quedan descartadas por esa elección). La estación NO tiene gasoil: el último se lo cargó el chofer a la ambulancia. Chupar la manguera: \"Ya estuve muerto una vez hoy\". Jim da una bomba de pecera a pilas; las pilas salen del control que Pincho, rememorante, deja al apagar la tele. Al intentar sifonear, el chofer grita (\"se me escapó el muerto de atrás\"); Wipi propone hacerle el fantasma desde la puerta trasera; el chofer se mete a revisar (\"¿Juan Pérez era jamaiquino?\") y Cristian llena el bidón. No hace falta plata: cierra el pendiente de la plata del gasoil.",
+      "ficha": "gdd/walkthroughs/gasoil_felipe_sola_v1.md"
+    },
+    "pz_la_llamada_falsa": {
+      "nombre": "La llamada falsa",
+      "estado": "propuesto",
+      "escenario": "esc_felipe_sola_estacion_servicio",
+      "dificultad": "media",
+      "cadena": 5,
+      "npcs": [
+        "npc_chofer_ambulancia",
+        "npc_wip",
+        "npc_jim",
+        "npc_pincho"
+      ],
+      "items_requeridos": [
+        "item_bidon",
+        "item_bomba_pecera",
+        "item_pilas"
+      ],
+      "items_otorgados": [
+        "item_bomba_pecera",
+        "item_control_remoto",
+        "item_pilas",
+        "item_bidon_con_bomba"
+      ],
+      "desbloquea": [
+        "pz_el_camioncito"
+      ],
+      "nota": "2026-11-18 (autor): 📗 núcleo elegido por el autor, reemplaza a pz_el_muerto_que_habla. La estación NO tiene gasoil; el último está en la ambulancia. Cristian llama a la estación desde el teléfono público de Jim, con la voz cambiada, haciéndose pasar por la distribuidora por el gasoil que falta; el chofer entra al local a atender y deja de ver el tanque. Como Cristian queda atado al teléfono, deja a Wipi sosteniendo la llamada (\"Lo paso con Despacho\"), va solo a la estación y llena el bidón con la bomba de Jim. 2026-11-19 (autor, APROBADO): el préstamo de la bomba se resuelve con pz_el_control_de_la_mesa. 🟡 Pendientes: el nombre del proveedor, la pizarra y los diálogos.",
+      "ficha": "gdd/walkthroughs/felipe_sola_gasoil_walkthrough_completo.md"
+    },
+    "pz_el_control_de_la_mesa": {
+      "nombre": "El control de la mesa",
+      "estado": "aprobado",
+      "escenario": "esc_casa_jim",
+      "dificultad": "facil",
+      "cadena": 3,
+      "npcs": [
+        "npc_jim",
+        "npc_frames"
+      ],
+      "items_requeridos": [
+        "item_control_remoto"
+      ],
+      "items_otorgados": [
+        "item_bomba_pecera"
+      ],
+      "desbloquea": [
+        "pz_la_llamada_falsa"
+      ],
+      "nota": "2026-11-19 (autor, APROBADO): alternativa 6. Jim calza una pata de la mesita del mate con la carcasa de su bomba. Cristian extrae las dos AA del control de Pincho y usa el control vacío como reemplazo bajo la pata. Jim sostiene la mesa durante el intercambio. El control queda como calza, las pilas quedan con Cristian y recibe la bomba con su manguerita. Se puede resolver antes de agotar diálogos. Si se usa el control con las pilas dentro, se extraen durante la secuencia sin duplicarlas. Las pilas alimentan la bomba para el trasvase de gasoil.",
+      "ficha": "gdd/walkthroughs/felipe_sola_gasoil_walkthrough_completo.md"
     }
   },
   "mapas": {

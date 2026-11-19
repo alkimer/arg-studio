@@ -24,6 +24,14 @@
       "area": "ILUMINACION ASSETS",
       "que_paso": "",
       "leccion": "VER ILUMINACION"
+    },
+    {
+      "id": "L-008",
+      "fecha": "2026-11-19",
+      "titulo": "Al mover tiras del VSE por script, Blender ya arrastra sus keyframes",
+      "area": "blender",
+      "que_paso": "Para alargar 1 s la placa #SAVETHEMUSIC de la intro se corrieron +24 cuadros todas las tiras posteriores y, además, sus keyframes a mano. Blender ya los había movido con la tira: quedaron +48, todos los fundidos 1 s tarde, y el video exportado tenía casi un segundo de negro en varios cortes. Costó un render entero.",
+      "leccion": "No sumes el desplazamiento a los keyframes después de mover una tira (frame_start). Anotá los cuadros originales antes de mover y, después, dejalos en original + desplazamiento en absoluto (así da igual si Blender los arrastró o no, como pasa con los efectos que siguen a su entrada). Antes de renderizar, compará los keyframes del .blend nuevo contra el original. Ver output/cinematicas/savethemusic_largo_blender.py."
     }
   ]
 }

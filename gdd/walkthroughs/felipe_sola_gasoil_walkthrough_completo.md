@@ -1,0 +1,803 @@
+# Felipe Solá — walkthrough completo del gasoil
+
+> **Versión de trabajo del 18 de noviembre de 2026.** Desde el frente de la casa de los padres de Cristian hasta llenar el bidón, recuperar a Wipi y dejar el camioncito listo para López Lecube.
+>
+> 📗 indica decisiones expresadas por el autor. 🟡 indica una propuesta de escritura o diseño pendiente de aprobación. Los diálogos son borradores. El recorrido desarrolla una solución completa para discutir y producir, con las decisiones pendientes identificadas al final.
+>
+> El Ford 4000 usa **gasoil**. Ese es el combustible que se busca en este tramo. 📗 Es siempre gasoil: si alguna nota vieja dice nafta, es un error.
+>
+> **Verbos:** los seis de la rueda implementada en Adventure Creator — `Mirar`, `Examinar`, `Usar`, `Empujar`, `Hablar` y `Agarrar`. Abrir un cajón, una caja o una tapa se hace con `Usar`. Combinar es `Usar` *objeto* con *objeto*.
+>
+> **Revisión 4, 19 de noviembre de 2026 — alternativa 6 aprobada por el autor.** El control de Pincho reemplaza a la bomba que calzaba la mesa de Jim. Sus pilas alimentan la bomba. Los pasos 19 a 27 desarrollan la solución vigente. El teléfono público está separado de las reposeras y su repisa sirve para la llamada de Wipi.
+
+## 1. Punto de partida y decisiones de esta versión
+
+Cristian llegó a Felipe Solá escondido en la ambulancia y salió sin que el chofer lo viera. La estación pertenece al chofer, que también trabaja trasladando cuerpos. El chofer cree que perdió al muerto que llevaba. Cristian se dirige a la casa de sus padres porque la servilleta del BAR 27 le indicó que buscara a Wipi.
+
+### Base de la historia 📗
+
+- Wipi no fue afectado por el Evento. Conoce la existencia de la tapera y sabe que allí quedan instrumentos y equipos.
+- Wipi vio que Pincho entregó las cajas de La Babosa a Palito. Recuerda que la entrada se relaciona con «un tango de un caballo», pero olvidó el título.
+- Pincho es amnésico. Cualquier tango del pendrive del cajón puede devolverle la memoria. Entonces identifica *Por una cabeza*.
+- El reproductor de Cristian puede reemplazar a Kelin en los aparatos del escenario. En esta casa, Kelin suena en la tele.
+- Pincho presta el camioncito, un Ford 4000 gasolero con caja térmica. Está sin combustible.
+- La estación está sin gasoil. La ambulancia tiene combustible y se obtiene con la bomba que entrega Jim.
+- Jim y Frames toman mate afuera de la casa de Jim. Jim sabe electrónica y compra por internet cosas que no necesita.
+- 📗 **Alternativa 6, aprobada el 19 de noviembre de 2026.** La bomba calza una pata de su mesita. Cristian la sustituye por el control vacío de Pincho, conserva las pilas y obtiene la bomba con su manguerita.
+- El autor eligió desarrollar una llamada de falso proveedor. Cristian necesita dejar a Wipi manteniendo la conversación para poder ir solo a la estación.
+- El autor sugirió un teléfono público afuera de lo de Jim, comprado por él.
+- El fantasma de Wipi en la puerta trasera (`pz_el_muerto_que_habla`) quedó **descartado**. La llamada es `pz_la_llamada_falsa`.
+
+### Resoluciones de trabajo para completar el recorrido 🟡
+
+| Elemento | Elección para este documento |
+|---|---|
+| Bomba de Jim | 📗 Mini bomba de trasvase con carcasa rígida que Jim usa como calza de una mesita. Admite las dos AA del control e incluye su manguerita. |
+| Destrabe de la bomba | 📗 «El control de la mesa». Usar el control sin pilas con la pata mantiene firme la mesa y libera la bomba. Jim ayuda sosteniendo la esquina durante el intercambio. |
+| Proveedor | Distribuidora de combustible «La Reserva», nombre ficticio provisional. |
+| Información para el engaño | Nombre de la distribuidora y entrega pendiente de 2.000 litros de gasoil. Se conocen por el chofer o una pizarra. |
+| Teléfono de Jim | Viejo teléfono público conectado a la casa. Jim anuló el monedero. |
+| Teléfono de la estación | Está dentro del local, suficientemente al fondo para que al atender el chofer deje de ver el tanque. |
+| Duración de la distracción | Wipi mantiene la llamada hasta que Cristian vuelve a buscarlo. La actividad se sostiene por estado de escena. |
+
+## 2. Inventario y objetivos al empezar
+
+**Inventario inicial** — servilleta del BAR 27, llaves de la casa y reproductor de Cristian. El reproductor tiene música de su catálogo base. Los tangos se consiguen en la casa.
+
+**Objetivo inicial** — encontrar a Wipi y averiguar dónde conseguir instrumentos.
+
+El jugador se mueve mediante el mapa del pueblo. La casa y la estación ya son lugares conocidos. Lo de Jim se puede habilitar cuando Wipi lo nombra. Si el diseño del mapa deja entrar desde el comienzo, también se aceptan las visitas anticipadas.
+
+## 3. Frente de la casa — volver a entrar
+
+### Paso 1 — Mirar la casa y el camioncito
+
+**Acción** — `Mirar` la puerta y el Ford 4000 estacionado en la calle.
+
+Se oye la tele desde afuera. El camioncito tiene la caja térmica cerrada.
+
+> **Cristian** — El camioncito del viejo. Sigue teniendo mejor lugar en la calle que yo en la casa.
+
+**Función** — presentar el futuro transporte antes de necesitarlo.
+
+**Chiste alternativo, opcional**
+
+> **Cristian** — Si arranca, es patrimonio histórico. Si no arranca, también.
+
+### Paso 2 — Probar el timbre, opcional
+
+**Acción** — `Usar` el timbre.
+
+Suena adentro. La tele continúa a todo volumen y nadie abre.
+
+> **Cristian** — Lo debe tener de adorno.
+
+Este intento muestra por qué tiene sentido usar las llaves que Cristian ya lleva.
+
+### Paso 3 — Entrar
+
+**Acción** — `Usar` las llaves de la casa con la puerta.
+
+Cristian entra. Pincho está sentado mirando Kelin Duma. Wipi está en su maceta.
+
+> **Pincho**, sin darse vuelta — Cerrá, que entra frío.
+
+Si se abre antes la caja térmica y se encuentra el bidón, se permite recogerlo. En ese caso se omite su adquisición más adelante.
+
+## 4. Interior — Wipi, la tapera y el tango
+
+### Paso 4 — Reencontrarse con Wipi
+
+**Acción** — `Hablar` con Wipi.
+
+> **Wipi** — Mirá quién volvió. El que se fue a Bahía y me dejó acá con el viejo.
+>
+> **Cristian** — La servilleta dice que sos el único que puede ayudarme.
+>
+> **Wipi** — Soy el único al que no tocó el Evento, man. Para las mudanzas también era el único al que no tocabas.
+
+La primera parte establece el vínculo y el dato de la servilleta. El remate de la mudanza es opcional y puede reemplazarse si recarga el reencuentro.
+
+### Paso 5 — Preguntar por instrumentos
+
+**Acción** — en la charla, elegir «Necesito instrumentos. ¿Dónde consigo?».
+
+> **Wipi** — En la tapera, cerca de la iglesia de López Lecube. Tu viejo le dio las cajas de La Babosa a Palito. Lo vi desde acá.
+>
+> **Cristian** — ¿Y cómo entro?
+>
+> **Wipi** — Palito dijo que la llave era un tango. Uno de un caballo… Se me fue el nombre.
+>
+> **Cristian** — ¿El viejo se acordará?
+>
+> **Wipi** — Antes te decía hasta quién había tosido en la grabación.
+
+**Lo que puede deducir el jugador** — Pincho es una fuente razonable para identificar el tango. El destino es López Lecube porque allí está la entrada que lleva a los instrumentos.
+
+### Paso 6 — Llevar a Wipi
+
+**Acción** — `Agarrar` Wipi.
+
+Antes de recogerlo, Wipi dice en la charla de despedida que quiere acompañar a Cristian.
+
+> **Wipi** — Y esta vez me llevás. Ya me dejaste una vez.
+>
+> **Cristian** — Dale.
+>
+> **Wipi** — Cuidado con las hojas, hermano.
+
+Wipi pasa al inventario. Se puede `Hablar` con él desde allí. Si se intenta salir sin recogerlo, llama a Cristian y permite volver a buscarlo.
+
+### Paso 7 — Preguntar a Pincho por el tango
+
+**Acción** — `Hablar` con Pincho y elegir «¿Te acordás de un tango de un caballo?».
+
+> **Pincho** — ¿Un qué?
+>
+> **Cristian** — Un tango. Gardel.
+>
+> **Pincho** — Gardel… Me suena el nombre.
+
+Se hace visible la pérdida de memoria. La respuesta no revela el título que busca el jugador.
+
+**Pista contextual al preguntar a Wipi cómo ayudarlo**
+
+> **Wipi** — Ponía tangos todas las tardes. Tenía un pendrive en ese cajón.
+
+Se puede descubrir el pendrive mirando y abriendo el mueble antes de pedir la pista.
+
+### Paso 8 — Encontrar los tangos
+
+**Acciones** — `Usar` el cajón del mueble para abrirlo y `Agarrar` el pendrive.
+
+> **Cristian** — Tangos. Acá están todos.
+
+**Acción** — `Usar` el pendrive con el reproductor.
+
+Se agregan los tangos al catálogo, incluido *Por una cabeza*. La interfaz confirma que se cargaron y permite volver a elegir una canción.
+
+### Paso 9 — Ponerle un tango a Pincho
+
+**Acción** — `Usar` el reproductor con la tele y elegir cualquier tango del pendrive.
+
+Se reemplaza Kelin. Pincho deja de mirar la pantalla como antes y reconoce la música.
+
+> **Pincho** — …¿Cuánto hace que no escuchaba esto?
+
+Pincho queda rememorante. La escena no obliga a escuchar el tema completo para avanzar. Al cerrar la breve secuencia, vuelve por un instante el audio de la tele y Pincho la apaga.
+
+> **Pincho** — ¿Y yo escuchaba esto todo el día?
+
+Deja el control sobre la mesita.
+
+**Intento alternativo** — si se pone rock antes que un tango, Pincho dice «Apagá eso, nene». El reproductor y sus canciones siguen disponibles para probar otra opción.
+
+### Paso 10 — Obtener el título y el transporte
+
+**Acción** — `Hablar` con Pincho sobre el tango del caballo.
+
+> **Pincho** — *Por una cabeza*. Gardel.
+>
+> **Wipi** — ¡Esa! Esa dijo Palito.
+
+**Objetivo actualizado** — llegar a López Lecube y tocar *Por una cabeza* en el órgano para descubrir la entrada a la tapera.
+
+**Acción** — elegir «Necesito ir a López Lecube».
+
+> **Pincho** — Llevate el camioncito. Pero no tiene una gota de gasoil. Y plata no tengo. Bidón hay en la caja térmica.
+
+Pincho entrega las llaves del camioncito.
+
+**Objetivo inmediato** — conseguir gasoil para el Ford 4000.
+
+### Paso 11 — El control, adquisición opcional anticipada
+
+**Acciones** — `Mirar` el control en la mesita, `Agarrar` el control y, en el inventario, `Usar` el control para abrir la tapa.
+
+> **Pincho** — Llevátelo. No la prendo más.
+>
+> **Cristian**, al abrirlo — Dos pilas AA.
+
+El jugador obtiene las pilas. Antes de que Pincho apague la tele, intentar agarrarlo produce «El control no se toca».
+
+Si el jugador lo deja, más adelante descubrirá para qué necesita las pilas y tendrá una razón para regresar. El recorrido acepta ambas conductas.
+
+## 5. Frente — conseguir el bidón
+
+### Paso 12 — Abrir la caja térmica
+
+**Acciones** — salir de la casa, `Usar` la caja térmica para abrirla y `Agarrar` el bidón vacío.
+
+> **Cristian** — Vacío. Y con olor a pescado.
+>
+> **Wipi**, opcional — El viejo guarda los recuerdos por aroma.
+
+El olor queda como detalle costumbrista. El objeto se presenta como un bidón de combustible vacío que estaba en la caja térmica.
+
+### Paso 13 — Comprobar el camioncito, opcional
+
+**Acción** — `Usar` las llaves con el Ford 4000.
+
+El motor intenta arrancar y no enciende.
+
+> **Cristian** — Tenía razón el viejo.
+
+El jugador ya conoce la causa. Se puede ir directamente a la estación sin hacer esta comprobación.
+
+## 6. Estación — descubrir el combustible y la oportunidad
+
+### Paso 14 — Leer el cartel del surtidor
+
+**Acción** — `Mirar` el cartel **SIN GASOIL**.
+
+> **Cristian** — Arrancamos bien.
+
+Se ve la ambulancia, la misma que trajo a Cristian. El chofer atiende afuera y puede ver a cualquiera que se acerque al tanque.
+
+### Paso 15 — Preguntar por el combustible
+
+**Acción** — `Hablar` con el chofer y elegir «Necesito gasoil».
+
+> **Chofer** — No hay. Lo último se lo cargué a la ambulancia cuando llegué. Nafta tengo.
+>
+> **Cristian** — ¿Y cuándo traen?
+>
+> **Chofer** — Los de La Reserva me trajeron la nafta y se olvidaron de los dos mil litros de gasoil. Espero que llamen de reparto para decir cuándo vienen.
+
+**Lo que aprende el jugador** — el gasoil disponible está en la ambulancia y el chofer tiene interés en una llamada de la distribuidora.
+
+**Una línea que planta la conducta durante la llamada**
+
+> **Chofer** — Ayer me dejaron colgado veinte minutos. Si vuelven a llamar, esta vez me van a escuchar.
+
+Esto justifica que reclame atención activa cuando Cristian trate de dejarlo esperando.
+
+**Pedir del tanque de la ambulancia** — la opción «¿Y no me vendés un poco del de la ambulancia?».
+
+> **Cristian** — ¿Y no me vendés un poco del de la ambulancia?
+>
+> **Chofer** — Ese es para el traslado. Si aparece el que traslado. ¿Y con qué me lo pagás?
+>
+> **Cristian** — …Con simpatía.
+>
+> **Chofer** — La simpatía no la acepta el surtidor.
+
+Cierra la vía directa: el chofer no lo vende y Cristian no tiene plata. Queda claro que hay que sacarlo del tanque sin que él mire.
+
+**Charla opcional sobre la ambulancia**
+
+> **Chofer** — Encima se me perdió el que llevaba atrás.
+>
+> **Cristian** — ¿Un pasajero?
+>
+> **Chofer** — Ojalá.
+
+Cristian mantiene oculta su muerte. El comentario paga el tramo de la morgue y no es una pista de la distracción telefónica.
+
+### Paso 16 — Leer los datos visibles
+
+**Acción** — `Mirar` la pizarra de trabajo propuesta, accesible desde fuera del local.
+
+Texto de la pizarra:
+
+```text
+LA RESERVA
+Nafta — entregada ✓
+Gasoil — 2.000 litros — FALTA
+Llamar otra vez
+Llamar otra vez
+```
+
+La pizarra permite obtener proveedor y faltante por observación. La charla del paso anterior aporta la misma información. Cualquiera de las dos vías sirve.
+
+**Acción** — `Mirar` el cartel comercial con el teléfono de la estación.
+
+El número queda disponible como destino en los teléfonos del juego. El arte usará un número ficticio que se defina para producción. La interfaz de la llamada muestra «Estación de Felipe Solá», sin pedir al jugador que memorice cifras.
+
+### Paso 17 — Mirar el tanque de la ambulancia
+
+**Acción** — `Mirar` el tanque o `Usar` el bidón vacío con él.
+
+> **Cristian** — Gasoil tiene. Lo clásico es chuparlo con una manguera… No tengo manguera. Y ya estuve muerto una vez hoy.
+
+Se conserva el chiste canónico de la manguera. Descarta sifonear con la boca y deja planteado el problema: hace falta algo que pase el líquido solo.
+
+### Paso 18 — Averiguar quién podría tener una bomba
+
+**Acción** — `Hablar` con Wipi y preguntar «¿Quién puede tener una bomba para pasar líquidos?».
+
+> **Wipi** — Preguntale a Jim. Si lo venden por internet, lo compró.
+
+Se habilita lo de Jim en el mapa si aún no estaba disponible.
+
+Wipi da una dirección útil. Las conexiones del control con las pilas y del teléfono con la distracción quedan para que las haga el jugador.
+
+**Intentar tocar el tanque ante el chofer**
+
+> **Chofer** — ¡Eh! La ambulancia no se toca.
+
+Cristian se aparta y conserva los objetos. La respuesta presenta el segundo problema, el equipo por sí solo no alcanza mientras el chofer esté mirando.
+
+## 7. Lo de Jim — el control de la mesa 📗
+
+> **Solución aprobada por el autor el 19 de noviembre de 2026, alternativa 6.** Registro `pz_el_control_de_la_mesa`. Los diálogos siguientes reproducen el diseño aprobado. La colocación concreta y las animaciones se ajustarán al producir la escena.
+
+### Paso 19 — Presentar la vereda y el apoyo improvisado
+
+Jim y Frames toman mate en reposeras junto a una mesita de camping. Una pata perdió su taco y está apoyada sobre la carcasa rígida de una mini bomba de trasvase. La manguerita asoma por debajo. El termo y el mate están sobre la mesa y se usan a mano.
+
+El teléfono público que compró Jim está afuera de la casa, separado de las reposeras. Su repisa tiene lugar para la maceta de Wipi cuando atienda después. El parlante pasa Kelin.
+
+> **Jim** — Mirá quién apareció.
+>
+> **Frames** — Buenas tardes, desaparecido.
+
+La vista general deja reconocer el apoyo bajo la pata. Al dejar el mate se ve que la mesa está firme gracias a esa calza. La bomba es de carcasa plana y la mesita es pequeña, para que la función resulte visualmente creíble.
+
+### Paso 20 — Examinar el teléfono público
+
+**Acción** — `Mirar` el teléfono y `Hablar` con Jim sobre él.
+
+> **Cristian** — ¿Eso es un teléfono público?
+>
+> **Jim** — Lo compré por internet. Funciona. Le anulé el monedero.
+>
+> **Cristian** — ¿Y por qué lo pusiste afuera?
+>
+> **Jim** — Porque es público.
+
+Se establece que está conectado y se puede llamar sin monedas. Su ubicación queda separada de la mesa del mate.
+
+### Paso 21 — Reconocer la bomba y pedirla
+
+**Acción** — `Mirar` la bomba que asoma bajo la pata y `Hablar` con Jim.
+
+> **Cristian** — ¿Eso no es una bomba?
+>
+> **Jim** — La compré para una pecera.
+>
+> **Cristian** — ¿Tenés pecera?
+>
+> **Jim** — Tengo mesa.
+
+**Acción** — pedirle la bomba para llenar el bidón.
+
+> **Jim** — Llevátela, pero dejame algo que calce. Si la saco, se nos va el mate.
+
+**Objetivo local** — sustituir la calza de la pata para poder retirar la bomba. Jim explica la función que necesita conservar y se ofrece a prestar el aparato cuando se resuelva.
+
+### Paso 22 — Examinar el apoyo y la alimentación
+
+**Acción** — `Examinar` la bomba bajo la mesa.
+
+El acercamiento muestra la carcasa rígida y plana sosteniendo la pata, la manguerita y la indicación de **dos pilas AA**. Se puede examinar sin sacarla.
+
+> **Cristian** — Le calza justo a la pata. Y para andar necesita dos AA.
+
+**Intento opcional** — `Agarrar` la bomba antes de tener reemplazo. La mesa se inclina ligeramente; Jim sostiene la esquina y Cristian vuelve a colocarla.
+
+> **Jim** — Primero dejame algo abajo.
+
+El jugador conserva todos sus objetos. El intento muestra por qué hace falta reemplazar el apoyo. Se puede resolver sin probar este fallo.
+
+**Deducción disponible** — el control de Pincho tiene una carcasa firme de grosor parecido. Sus pilas pueden alimentar la bomba y el cuerpo vacío puede seguir sosteniendo la pata.
+
+### Paso 23 — Preparar el control de Pincho
+
+**Acción** — `Usar` el control en inventario para abrir la tapa y extraer las pilas. La interacción lo vuelve a cerrar y conserva el cuerpo como **Control sin pilas**.
+
+> **Cristian** — Las pilas para la bomba. Y esto todavía sirve de calza.
+
+Si el control quedó en la casa, el jugador vuelve a buscarlo ahora. Desde que Pincho apagó la tele está sobre la mesita y permite llevárselo. Esta visita tiene una motivación concreta, conseguir el reemplazo y la energía que acaba de descubrir.
+
+Si ya extrajo las pilas al principio, puede usar el cuerpo vacío directamente. Si intenta colocar el control completo bajo la pata, la secuencia del intercambio muestra la extracción antes de dejarlo. Se conserva el mismo resultado y nunca quedan las pilas bloqueadas debajo de la mesa.
+
+### Paso 24 — Cambiar el apoyo y obtener la bomba
+
+**Acción** — `Usar` el control sin pilas con la pata de la mesa. Se admite también usarlo con la bomba instalada, entendiendo la intención del reemplazo.
+
+> **Cristian** — Probá con esto. Es del mismo alto.
+
+Jim sostiene la esquina. Cristian retira la bomba y coloca el control vacío debajo. La mesa queda firme. El control queda visible en el escenario y la bomba con manguerita pasa al inventario.
+
+La sustitución se ejecuta completa después del clic. No exige sostener una esquina manualmente ni acertar un momento preciso. Se acepta aunque el jugador haya deducido el intercambio sin agotar la charla.
+
+**Remate aprobado dentro de la alternativa**
+
+Frames pulsa un botón del control bajo la pata.
+
+> **Jim** — ¿Qué hacés?
+>
+> **Frames** — Quiero bajar la mesa un poquito.
+
+**Resultado** — préstamo resuelto. La mesa conserva su función, Cristian obtiene la bomba y mantiene las pilas. El control vacío queda en lo de Jim como calza. La reunión musical y el rescate de Jim siguen en su arco posterior.
+
+### Respuestas y orden del intercambio
+
+| Intento | Resultado |
+|---|---|
+| Agarrar la bomba sin reemplazo | Breve inclinación y vuelta a colocarla. Jim recuerda que necesita una calza. |
+| Usar control con pilas todavía dentro | Cristian extrae las pilas durante la secuencia y deja la carcasa cerrada. Las pilas se agregan una sola vez. |
+| Usar control después de haber sacado las pilas | Intercambio directo. Se conserva la unidad de pilas que ya tenía. |
+| Colocar el control sin examinar la bomba primero | Se acepta. Durante la secuencia se muestra el compartimento de dos AA y se guardan las pilas si hacía falta extraerlas. |
+| Pedir nuevamente la bomba después del intercambio | Jim señala que Cristian ya la tiene. |
+| Intentar recoger el control que quedó como calza | Jim advierte que la mesa volvería a inclinarse. El control permanece en su sitio. |
+| Usar otro objeto firme y con grosor adecuado, si se incorpora al inventario | Se evalúa como reemplazo equivalente por sus propiedades. El diseño de producción debe contemplar los objetos realmente disponibles. |
+
+## 8. Alimentar la bomba y preparar el bidón
+
+### Paso 25 — Examinar la bomba recibida
+
+**Acción** — `Examinar` la bomba en inventario.
+
+> **Cristian** — Dos AA, una manguerita y el botón. Con esto puedo pasar el gasoil al bidón.
+
+El compartimento sigue visible. La manguerita pertenece al mismo objeto y llegó con él. El cuerpo del control está bajo la mesa de Jim y sus pilas están en el inventario de Cristian.
+
+### Paso 26 — Colocar las pilas
+
+**Acción** — `Usar` las pilas con la bomba.
+
+La bomba hace *bzzzz*. El estado cambia a bomba preparada y las pilas quedan instaladas. No se generan pilas ni bombas adicionales al repetir la interacción.
+
+### Paso 27 — Montar el equipo con el bidón
+
+**Acción** — `Usar` la bomba preparada con el bidón vacío.
+
+El inventario muestra el equipo listo.
+
+> **Cristian** — Ahora me falta que el dueño mire para otro lado.
+
+La frase se usa si el chofer ya advirtió a Cristian al acercarse al tanque. Si aún no ocurrió, puede decir «Con esto puedo pasarlo al bidón».
+
+También se acepta usar la bomba preparada directamente con el tanque teniendo el bidón en inventario. La interacción coloca el recipiente automáticamente. El puzzle siguiente es mantener al chofer ocupado al teléfono mientras se consigue el gasoil.
+
+## 9. La primera llamada — aprender el problema del relevo
+
+### Paso 28 — Llamar a la estación desde lo de Jim
+
+**Acción** — `Usar` el teléfono público y elegir «Estación de Felipe Solá».
+
+Con los datos aprendidos se ofrece «Hacerse pasar por La Reserva, por el gasoil pendiente».
+
+Cristian cambia la voz: se aprieta la nariz y pone tono de oficina. El chofer lo acaba de escuchar en la estación, así que el disfraz de voz tiene un motivo que el jugador ve.
+
+> **Cristian**, con voz nasal de oficina — Hablo de La Reserva, por los dos mil litros de gasoil que quedaron pendientes.
+>
+> **Chofer** — ¡Por fin! Anote, porque tengo tres reclamos.
+
+Un corte breve de cámara muestra al chofer entrar al local y levantar el teléfono. Se vuelve a la vereda de Jim. La información visual confirma que el plan sirve para alejarlo de la ambulancia.
+
+El teléfono de la estación está al fondo del local. Su ubicación tiene que dejar el tanque fuera de la vista del chofer. La puesta debe mostrar esto de forma consistente.
+
+### Paso 29 — Intentar dejarlo esperando
+
+**Acción** — elegir «Aguarde un momento, voy a consultar el reparto».
+
+> **Chofer** — ¡Otra vez no! Ayer me dejaron veinte minutos hasta que se cortó. Atiéndame usted.
+
+El jugador sigue teniendo tres opciones claras, continuar atendiendo, intentar irse o terminar la llamada.
+
+### Paso 30 — Intentar irse, opcional
+
+**Acción** — elegir «Apoyar el auricular e ir a la estación».
+
+Se representa una secuencia breve. Cristian apoya el auricular y da unos pasos.
+
+> **Chofer**, desde el auricular — ¿Hola? ¿Hay alguien? …Estos tipos.
+
+Se oye que cuelga. Cristian sigue en lo de Jim. El intento terminó sin perder objetos.
+
+> **Cristian** — Conseguí que entre. Pero mientras hablo, estoy atado acá.
+
+**Lo que acaba de aprender el jugador** — el chofer necesita que alguien siga contestando. Cristian debe ir a la estación. Wipi puede permanecer junto al teléfono.
+
+La secuencia responde a elegir irse. El tiempo que el jugador tarda en leer o pensar no hace fallar la llamada.
+
+## 10. Wipi al teléfono — la solución que permite ir solo
+
+### Paso 31 — Proponer el relevo
+
+**Acción** — `Usar` Wipi con el teléfono. También se puede `Hablar` con Wipi y elegir «Necesito que sigas con la llamada». Las dos opciones están disponibles siempre, también antes de la primera llamada (ver la solución anticipada del Paso 32).
+
+Antes de colocarlo se representa la propuesta.
+
+> **Cristian** — ¿Lo mantenés hablando mientras voy a buscar el gasoil?
+>
+> **Wipi** — ¿Tengo que resolverle algo?
+>
+> **Cristian** — Con que lo escuches alcanza.
+>
+> **Wipi** — Ah, atención al cliente. Puedo.
+
+**Diálogo de vínculo, opcional**
+
+> **Wipi** — Pero esta vez volvés a buscarme.
+>
+> **Cristian** — Esta vez vuelvo.
+
+Wipi acepta quedarse. Su separación temporal es parte de un plan compartido y el regreso por él cierra el pequeño arco.
+
+Cristian coloca la maceta en la repisa del teléfono. El auricular queda junto a la cara de Wipi. El objeto sale del inventario y el personaje aparece en la escena.
+
+### Paso 32 — Repetir la llamada y pasarla a Despacho
+
+**Acción** — `Usar` el teléfono y repetir la presentación con los datos de La Reserva, con la voz cambiada.
+
+> **Cristian**, con voz nasal — Por el gasoil pendiente. Lo paso con Despacho.
+>
+> **Chofer** — Pero no me deje colgado.
+>
+> **Wipi** — Despacho, buenas. Cuénteme desde el principio.
+>
+> **Chofer** — ¡Mire, hace tres días que…!
+
+La transferencia explica por qué cambia la voz. Wipi sostiene una charla activa mientras Cristian recupera el movimiento libre.
+
+**Solución anticipada** — si el jugador propuso a Wipi antes de llamar, se ejecuta directamente esta presentación. Si lo hace durante el primer intento, Cristian puede anunciar la transferencia sin cortar. El fallo del paso 30 es opcional.
+
+### Paso 33 — Salir solo hacia la estación
+
+**Acción** — caminar a la salida y elegir la estación en el mapa.
+
+Wipi queda en la repisa. La llamada continúa. Se oye un último intercambio al salir.
+
+> **Wipi** — ¿El gasoil es para la estación?
+>
+> **Chofer** — Sí.
+>
+> **Wipi** — ¿La de servicio?
+>
+> **Chofer** — ¿A cuál cree que estoy llamando?
+
+La gracia aparece después de que el jugador eligió el plan. El uso del personaje ya tiene un propósito comprensible antes de escuchar el chiste.
+
+## 11. Estación — llenar el bidón
+
+### Paso 34 — Verificar que la distracción funcionó
+
+Cristian vuelve solo. El chofer está dentro del local, al teléfono. El sitio desde donde vigilaba la ambulancia queda vacío. Su pose o silueta interior lo muestra de espaldas, con el auricular.
+
+Se oye una frase breve desde adentro.
+
+> **Chofer** — ¡Eso ya se lo expliqué al otro!
+
+El jugador puede explorar y pensar. La llamada se mantiene hasta que la termine al recuperar a Wipi.
+
+### Paso 35 — Llenar el bidón
+
+**Acción** — `Usar` el bidón con bomba preparada con el tanque de la ambulancia.
+
+Cristian coloca el equipo. Una secuencia corta muestra la extracción y el cambio de estado del bidón. El sonido del teléfono sigue dentro del local. El plano no necesita explicar procedimientos técnicos reales.
+
+**Resultado** — bidón lleno con suficiente gasoil para el trayecto del juego. La ambulancia conserva combustible. Se retira la bomba con su manguerita, que vuelve al inventario como objeto separado para no dejarla dentro del vehículo.
+
+> **Cristian**, al mirar el bidón — Ahora sí.
+
+**Chiste alternativo, opcional**
+
+> **Cristian** — Ida y vuelta en ambulancia. La segunda parte la hago en bidón.
+
+El chiste se puede sustituir por silencio para que el éxito tenga una pausa breve.
+
+### Paso 36 — Salir de la estación
+
+**Acción** — caminar a la salida y volver a lo de Jim.
+
+Si el jugador intenta extraer más, Cristian indica que ya tiene lo que necesita. El inventario conserva un solo bidón lleno.
+
+Si intenta ir directamente al camioncito, puede cargarlo, pero antes de partir recuerda que Wipi sigue esperando en lo de Jim. Puede ir a buscarlo libremente.
+
+## 12. Recuperar a Wipi — terminar la llamada
+
+### Paso 37 — Volver al teléfono de Jim
+
+Wipi sigue en la repisa, escuchando al chofer. Jim y Frames continúan en la vereda.
+
+> **Wipi**, al teléfono — Entiendo. ¿Y eso fue antes o después de quedarse sin gasoil?
+
+Cuando ve a Cristian, le pregunta por lo bajo si ya está. El jugador puede elegir «Ya está, podemos cortar» o «Seguí un poco más».
+
+Si se vuelve antes de llenar el bidón, se puede mantener la llamada o cancelarla y volver a empezar después.
+
+### Paso 38 — Cerrar y recoger a Wipi
+
+**Acción** — `Hablar` con Wipi y elegir «Ya está, podemos cortar». `Agarrar` Wipi produce el mismo cierre si el bidón está lleno o el jugador confirma cancelar el intento.
+
+> **Wipi**, al chofer — El horario se lo confirma Reparto. Gracias por explicármelo.
+>
+> **Chofer** — ¡Pero si usted era de…!
+
+Wipi cuelga y Cristian levanta la maceta. La llamada termina y el chofer vuelve a su puesto. El pedido auténtico sigue pendiente.
+
+**Remate de vínculo, opcional**
+
+> **Wipi** — Volviste.
+>
+> **Cristian** — Te dije.
+>
+> **Wipi** — Bueno. Ahora sacame de Despacho.
+
+El remate reconoce que Cristian cumplió su promesa y que Wipi participó en la solución.
+
+## 13. Cierre en la casa — el camioncito queda listo
+
+### Paso 39 — Cargar el Ford 4000
+
+**Acción** — volver al frente de la casa y `Usar` el bidón lleno con el camioncito.
+
+Cristian carga el combustible. El bidón queda vacío. La bomba con su manguerita permanece en el inventario. Wipi ya está con Cristian.
+
+### Paso 40 — Arrancar
+
+**Acción** — `Usar` las llaves con el camioncito.
+
+El motor arranca. Se abre la transición de viaje por el mapa a López Lecube.
+
+> **Wipi**, opcional — ¿Te acordás de lo que había que tocar?
+>
+> **Cristian** — *Por una cabeza*.
+>
+> **Wipi** — Esa. Yo me la acuerdo hasta la iglesia. Después vemos.
+
+El jugador sale del tramo con su objetivo narrativo claro, encontrar la entrada a la tapera mediante el órgano de la iglesia.
+
+## 14. Recorrido resumido por acciones
+
+| Tramo | Acciones principales | Recompensa o conocimiento |
+|---|---|---|
+| Frente | Usar llaves con puerta | Entrar a casa |
+| Casa | Hablar con Wipi y agarrarlo | Tapera, iglesia, tango del caballo y compañero |
+| Casa | Hablar con Pincho, abrir cajón, agarrar pendrive, cargar tangos y reproducir uno | Pincho recuerda |
+| Casa | Preguntar por tango y viaje | *Por una cabeza*, llaves del Ford y objetivo del gasoil |
+| Casa/frente | Agarrar control si se desea, abrirlo, abrir caja térmica y agarrar bidón | Pilas anticipadas y recipiente vacío |
+| Estación | Mirar cartel, hablar con chofer, leer pizarra y teléfono | Gasoil en ambulancia, La Reserva, faltante y número de estación |
+| Estación | Mirar tanque y preguntar a Wipi por una bomba | Lo de Jim |
+| Jim | Mirar teléfono y preguntar por él | Llamadas gratuitas desde una ubicación fija |
+| Jim | Pedir bomba, examinar la calza, sacar pilas del control y usar su carcasa con la pata | Bomba con manguerita y pilas conservadas |
+| Inventario | Instalar las pilas y montar la bomba con el bidón | Equipo de extracción |
+| Jim | Llamar al falso proveedor e intentar irse | Descubrir que alguien tiene que continuar hablando |
+| Jim | Usar Wipi con teléfono y transferir a Despacho | Chofer ocupado dentro del local |
+| Estación | Usar equipo con tanque | Bidón lleno |
+| Jim | Terminar llamada y agarrar Wipi | Compañero recuperado |
+| Frente | Cargar Ford y usar llaves | Viaje a López Lecube |
+
+## 15. Intentos alternativos y respuestas
+
+| Intento del jugador | Respuesta y continuidad |
+|---|---|
+| Agarrar el control antes del tango | Pincho lo impide. Después de apagar la tele queda disponible. |
+| Encontrar antes el pendrive o el bidón | Se pueden recoger y usar cuando corresponda. Se omiten pistas ya resueltas. |
+| Elegir otro tango del pendrive | Pincho recuerda igual. Él identifica el título específico al preguntarle por el caballo. |
+| Pedirle combustible al chofer para el Ford | Cristian no tiene plata. Chofer — «Nafta tengo, pero se paga. Y ese Ford es gasolero». No pasa nada más. |
+| Usar bidón sin equipo | Cristian expresa que necesita una forma de pasar el líquido. |
+| Usar bomba sin pilas | Se indica el compartimento para dos AA. Los objetos siguen disponibles. |
+| Usar equipo preparado ante el chofer | El chofer lo frena. No pierde equipo ni combustible. |
+| Llamar antes de aprender el proveedor y el faltante | Se puede hablar normalmente con la estación y colgar. No aparece una mentira con datos que Cristian desconoce. |
+| Dejar auricular apoyado o junto a música | El chofer exige una respuesta y corta durante la secuencia de intento de salida. La música puede ambientar la charla activa. |
+| Resolver el relevo antes del primer fallo | Funciona. Wipi se puede preparar de antemano o recibir la primera llamada. |
+| Intentar agarrar Wipi durante la llamada | Se pregunta si se quiere terminar. Al aceptar, se cuelga y el chofer vuelve al puesto. |
+| Volver a Jim sin gasoil | Wipi puede seguir o terminar la llamada. Se puede repetir la operación sin consumos. |
+| Colgar tras haber llenado el bidón | El combustible obtenido se conserva. El chofer vuelve al puesto y no se reinicia el éxito. |
+| Irse a López Lecube sin Wipi | Cristian recuerda que tiene que recogerlo. Se permite volver a Jim. |
+| Ir al teléfono con el bidón ya lleno | La llamada de distracción no se vuelve a iniciar. |
+
+### Jim y Frames como interlocutores alternativos
+
+> 🟡 **INCONCLUSO — en charla con el autor (2026-11-18).** Falta definir qué contestan Jim y Frames si se les pide que atiendan el teléfono.
+
+El recorrido principal utiliza a Wipi, compañero que se lleva y se coloca desde el inventario. No requiere establecer que Jim o Frames sean incapaces de hablar por teléfono. Si se ofrecen opciones explícitas para pedirles ese mismo favor, hay que definir una respuesta coherente o aceptar una solución alternativa. Esa rama sigue abierta y no condiciona la ejecución principal de este documento.
+
+## 16. Pistas opcionales graduadas
+
+Las pistas salen al pedir ayuda o inspeccionar. Se omiten si el jugador ya resolvió el paso.
+
+| Atasco | Primera pista | Pista más explícita al volver a preguntar |
+|---|---|---|
+| Memoria de Pincho | «Antes ponía tangos todas las tardes». | «El pendrive estaba en ese cajón». |
+| Conseguir bomba | «Jim vive comprando aparatos». | «Preguntale por algo para pasar líquidos». |
+| Bomba como calza | Jim necesita que la mesa siga firme. | Examinar el control describe su cuerpo rígido y un extremo de grosor adecuado. |
+| Alimentar bomba | Mirar indica dos AA. | Mirar el control de la casa describe el mismo tipo de pilas. |
+| Sacar al chofer de su puesto | El chofer explica que espera llamada de reparto. | Mirar el teléfono recuerda que el número de la estación ya está aprendido. |
+| Dejar la llamada | El chofer necesita respuestas. | Cristian dice «Mientras hablo estoy atado acá». |
+| Recuperar Wipi | Su maceta aparece en la repisa al volver a Jim. | Al intentar arrancar, Cristian recuerda que sigue allí. |
+
+## 17. Banco de chistes para elegir
+
+Estos remates son opciones de escritura. Conviene seleccionar pocos y dejar respirar la escena.
+
+| Momento | Remate posible |
+|---|---|
+| Timbre que Pincho no escucha | «Lo debe tener de adorno». |
+| Bidón con olor a pescado | Wipi — «El viejo guarda los recuerdos por aroma». |
+| Estación con dos trabajos | Chofer — «Acá el negocio es que alguien se quede. Sin nafta o para siempre». Usar solo si se quiere un tono más negro. |
+| Teléfono público de Jim | «¿Por qué afuera?» «Porque es público». |
+| Bomba de pecera | «La compré para una pecera». «¿Tenés pecera?». «Tengo mesa». |
+| Control como calza | Frames pulsa un botón. «Quiero bajar la mesa un poquito». |
+| Kelin de fondo en la llamada | Chofer — «Hasta para reclamar tengo que escuchar a esta». Puede sonar otro parlante de fondo durante la charla, sin deshacer la música que el jugador dejó en lo de Jim. |
+| Wipi como Despacho | «Cuénteme desde el principio». |
+| Reclamo interminable | Wipi — «Espere, me perdí en la parte donde usted llamó otra vez». |
+| El chofer exige hablar con alguien superior | Wipi — «Puedo subir la maceta, pero lo sigo atendiendo yo». Es una alternativa más absurda que arriesga revelar la planta, a evaluar por tono. |
+| Fin de llamada | Wipi — «Ahora sacame de Despacho». |
+
+El remate de la maceta es prescindible si hace que el chofer deba sospechar demasiado para sostener la escena. El funcionamiento principal se apoya en el reclamo real que quiere resolver.
+
+## 18. Objetos, decorado y estados para producir
+
+### Inventario
+
+| Objeto | Origen | Uso en el tramo |
+|---|---|---|
+| Llaves de casa | Ya las tiene Cristian | Entrar |
+| Servilleta | BAR 27 | Motivación de buscar a Wipi |
+| Reproductor | Ya lo tiene Cristian | Cargar tangos y recordar a Pincho; música general del escenario de Jim |
+| Pendrive de tangos | Cajón | Agregar canciones |
+| Wipi | Casa | Compañero y relevo en la llamada |
+| Llaves del Ford | Pincho | Arrancar el vehículo |
+| Bidón | Caja térmica | Vacío, equipo preparado, lleno y vacío después de cargar |
+| Control | Mesita tras el tango | Extraer las pilas y dejar la carcasa cerrada como calza en lo de Jim |
+| Dos pilas AA | Control | Alimentar bomba |
+| Bomba con manguerita | Bajo la pata de la mesita de Jim | Retirarla al reemplazarla por el control. Trasvasar después de instalar las pilas |
+
+Los datos telefónicos se conservan en el menú de llamadas. El control mantiene su identidad de objeto, con estados con pilas, sin pilas y colocado bajo la mesa; su carcasa no requiere otro objeto de inventario.
+
+### Escenarios y elementos de escena
+
+| Lugar | Elementos necesarios |
+|---|---|
+| Casa | Tele con Kelin y apagada, Pincho, Wipi recogible, cajón con pendrive, control antes y después del tango |
+| Frente | Ford 4000, caja térmica abrible, bidón recogible, estado de combustible |
+| Estación | SIN GASOIL, número de teléfono, pizarra, chofer afuera y adentro, teléfono interior, tanque interactuable |
+| Vereda de Jim | Jim y Frames, mesita con pata corta, bomba como calza y control como reemplazo, termo común, parlante, teléfono público separado de las reposeras y repisa para Wipi |
+| Mapa | Casa, estación, Jim y transición final a López Lecube |
+
+### Persistencia y continuidad
+
+Los estados mínimos distinguen a Pincho rememorante, tele apagada, tangos cargados, clave del órgano conocida, llaves disponibles, datos del proveedor aprendidos, número de estación aprendido, control vacío colocado bajo la mesa, pilas extraídas, bomba recibida y preparada, llamada inactiva o atendida por Wipi, ubicación de Wipi, bidón lleno y Ford cargado.
+
+Mientras Cristian habla activamente con el chofer, la conversación ofrece la opción de transferencia. Si hay que usar inventario durante la llamada, se cierra la interfaz de conversación y se conserva el estado correspondiente antes de habilitar la interacción. Tras el relevo de Wipi, Cristian recupera navegación y verbos normales mientras la llamada existe como estado del mundo. Se implementa mediante las herramientas nativas de Adventure Creator descritas en `docs/ADVENTURE_CREATOR.md`.
+
+Al cargar una partida o volver de otra escena se reconstruyen la ubicación de la maceta, el auricular, la pose del chofer, la música local, los objetos recogidos y el estado del bidón. Las secuencias saltables deben terminar con los mismos estados lógicos y visuales que las completas.
+
+## 19. Qué comprobar jugando
+
+- El jugador entiende por qué va a López Lecube antes de ocuparse del combustible.
+- Mirar el tanque descarta chupar con manguera («Ya estuve muerto una vez hoy») y lleva a buscar algo que pase el líquido solo.
+- La bomba bajo la pata se reconoce como calza y su compartimento muestra dos AA.
+- El control tiene una carcasa con grosor adecuado para mantener firme la mesita.
+- Se acepta el reemplazo directo sin haber agotado diálogos ni intentos fallidos.
+- Se pueden sacar las pilas antes del intercambio o durante su secuencia, conservándolas una sola vez.
+- El control permanece como apoyo y la bomba permanece en inventario al salir, volver, guardar y cargar.
+- El teléfono público está separado de Jim y Frames y su repisa permite colocar a Wipi.
+- Los datos de la distribuidora están disponibles por charla y observación.
+- El teléfono de Jim se presenta como utilizable y conectado antes de pedir el relevo.
+- La primera llamada muestra la necesidad de alguien que siga respondiendo.
+- La solución anticipada con Wipi se acepta.
+- El chofer queda fuera de la vista del tanque cuando está dentro del local.
+- El jugador puede pensar y explorar durante la llamada sin sufrir un corte por tiempo.
+- Volver sin llenar el bidón, terminar y repetir la llamada conserva todo coherentemente.
+- Se puede guardar y cargar con Wipi en lo de Jim y Cristian en la estación.
+- Llenar el bidón una vez conserva el resultado aunque la llamada termine después.
+- El cierre recupera a Wipi antes del viaje y recuerda la pista de *Por una cabeza*.
+
+## 20. Decisiones que quedan para el autor
+
+1. Producir la puesta del puzzle aprobado «El control de la mesa», con bomba rígida, mesita pequeña y control de grosor adecuado. La solución está aprobada; falta su producción visual.
+2. Preparar los sprites de la bomba sin pilas y lista, y el control con pilas, vacío y colocado como calza.
+3. Elegir el nombre final del proveedor y confirmar si la pizarra muestra 2.000 litros como faltante.
+4. Definir dónde se ve el número comercial ficticio de la estación.
+5. Aprobar los diálogos del primer intento, la transferencia y el regreso por Wipi.
+6. Ajustar el teléfono público y su repisa en el fondo de Jim, y el teléfono interior en la estación.
+7. Elegir los chistes finales.
+8. 🟡 **INCONCLUSO** — qué contestan Jim y Frames si se les pide que atiendan el teléfono.
+
+## 21. Procedencia
+
+- [Recorrido original del gasoil](gasoil_felipe_sola_v1.md).
+- [Revisión anterior de Jim y el ensayo, superada en este tramo](gasoil_felipe_sola_v3_propuesta.md).
+- [Variante anterior de la bomba por gravedad, retirada](../debates/2026-11-18_bomba_mate_por_gravedad.md).
+- [Debate del Termo-Matic y The Doors](../debates/2026-11-18_jim_bomba_doors.md).
+- [Desarrollo de la llamada y el relevo](../debates/2026-11-18_distraccion_chofer_musica_espera.md).
+- [Recorrido de Felipe Solá hacia la tapera](felipe_sola_v1.md).
+
+Este documento consolida la conversación hasta el 19 de noviembre de 2026 y la aprobación de la alternativa 6 para obtener la bomba. La distracción telefónica es el núcleo elegido para continuar el diseño. Las versiones anteriores del fantasma y del pedido en el cesto quedan como historial de lo que se cambió durante la charla.

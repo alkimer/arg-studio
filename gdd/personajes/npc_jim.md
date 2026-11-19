@@ -52,6 +52,10 @@
 
 - **Rasgo físico distintivo:** 📗 pelado. 🔴 El resto.
 - 🟡 **Su casa como retrato:** perros, alguna moto, y cajas de compras por internet sin abrir.
+- 🟡 **Teléfono público en la vereda** (idea del autor, 2026-11-18): otra de sus compras. Se propone
+  que Jim lo haya conectado a su línea y anulado el monedero. Sirve para llamar al chofer y dejar a
+  Wipi sosteniendo la conversación mientras Cristian busca gasoil. Desarrollo pendiente de
+  aprobación en [la distracción telefónica](../debates/2026-11-18_distraccion_chofer_musica_espera.md).
 - **Lenguaje corporal y postura:** 🔴
 - **Tics / gestos característicos:** 🔴
 
@@ -64,8 +68,8 @@
   municipalidad entra a todos lados en el pueblo sin que nadie pregunte (plazas, el cementerio,
   edificios públicos), tiene la camioneta, las herramientas y la pintura. Con pintura y un overol
   municipal, cualquiera pasa desapercibido.
-- **Qué bloquea:** 🔴
-- **Qué entrega:** 🔴
+- **Qué bloquea:** 📗 la bomba calza la pata de su mesita. Jim necesita mantener firme la mesa mientras toman mate (autor, 2026-11-19).
+- **Qué entrega:** 📗 la bomba con manguerita cuando Cristian la reemplaza por el control vacío de Pincho. Las pilas del control quedan con Cristian para alimentar la bomba. Ver `pz_el_control_de_la_mesa` en el [walkthrough completo](../walkthroughs/felipe_sola_gasoil_walkthrough_completo.md).
 
 ## 7. Estados y assets
 
@@ -89,4 +93,5 @@
 - **Del autor (2026-11-14):** Jim es el baterista de La Babosa y Maira queda descartada.
 - **Del autor (2026-11-14, tercera tanda):** falleció y en el juego está vivo · trabaja en la
   municipalidad, corta el pasto y pinta · su casa es un escenario de Felipe Solá.
+- **Del autor (2026-11-19):** aprobó la alternativa 6, «El control de la mesa», para prestar la bomba.
 - **Abierto:** todo lo marcado 🔴.
