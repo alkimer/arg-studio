@@ -42,7 +42,7 @@ ambulancia**. Y la ambulancia es justo la que no lo quiso llevar.
 |---|---|---|---|
 | 1 | Frente | **`Abrir`** la caja térmica · **`Coger`** el bidón | Bidón vacío, con olor a pescado. 🟡 |
 | 2 | Estación | **`Usar`** el bidón con la ambulancia | *"Ni loco chupo la manguera. Ya estuve muerto una vez hoy."* Objetivo: algo que chupe por mí |
-| 3 | Casa | Pincho, ya rememorante | **Apaga la tele para escuchar a Gardel** (por fin baja el volumen). Deja el control en el sillón. **`Coger`** el control · **`Abrir`** el control → **pilas** |
+| 3 | Casa | Papá Cristian, ya rememorante | **Apaga la tele para escuchar a Gardel** (por fin baja el volumen). Deja el control en el sillón. **`Coger`** el control · **`Abrir`** el control → **pilas** |
 | 4 | Lo de Jim | **`Hablar con`** Jim sobre una manguera | Le da su última compra inútil por internet: **una bomba de pecera a pilas, sin pecera**. *"Estaba en oferta."* Viene sin pilas |
 | 5 | Inventario | **`Usar`** pilas con la bomba | La bomba anda: *bzzzz* |
 | 6 | Estación | **`Usar`** la bomba con la ambulancia | El chofer, desde la casilla: *"¡Eh! ¿Qué hacés con mi ambulancia?"* No hay dead end: Cristian se aleja |
@@ -54,8 +54,8 @@ ambulancia**. Y la ambulancia es justo la que no lo quiso llevar.
 - Las tres herramientas salen de rasgos 📗:
   - el chofer no mira la cara de los muertos;
   - Jim compra cosas que no necesita;
-  - la tele de Pincho está fuertísima.
-- **Le da a Pincho rememorante el segundo destrabe que faltaba**: apaga la tele, con lo que se paga
+  - la tele de Papá Cristian está fuertísima.
+- **Le da a Papá Cristian rememorante el segundo destrabe que faltaba**: apaga la tele, con lo que se paga
   el gag del timbre.
 - Wipi tiene un rol activo hecho con su carácter (colgada, se olvida de la letra).
 - Precedentes: los piojos de MI3, el sifón de Full Throttle y el hámster de DOTT.
@@ -79,7 +79,7 @@ mamá: **paga con la deuda**.
 | # | Dónde | Acción | Resultado |
 |---|---|---|---|
 | 1 | Estación | **`Hablar con`** el chofer | No fía. Se le escapa que le debe a medio pueblo |
-| 2 | Casa | **`Hablar con`** Pincho sobre el chofer *(rememorante, conoce a todo el pueblo)* | *"¿Ese? Le debe a tu madre más que el Estado. Está en la libreta."* Y *"Tu madre se olvidó la cartera… en el club, creo."* (📗 Nancy deja la cartera en cualquier lado) |
+| 2 | Casa | **`Hablar con`** Papá Cristian sobre el chofer *(rememorante, conoce a todo el pueblo)* | *"¿Ese? Le debe a tu madre más que el Estado. Está en la libreta."* Y *"Tu madre se olvidó la cartera… en el club, creo."* (📗 Nancy deja la cartera en cualquier lado) |
 | 3 | La Sede | **`Hablar con`** El Cabeza | Tiene la cartera atrás de la barra y no la suelta: *"A la seño se la doy en mano. Vos te fuiste."* (lo mala onda viene del rencor porque Cristian se fue) |
 | 4 | La Sede | **`Dar`** las llaves de la casa a El Cabeza | El llavero de Cristian es el gemelo del de la cartera (🟡, se planta al `Mirar` la cartera detrás de la barra). *"…Sos de la casa. Tomá."* |
 | 5 | Inventario | **`Abrir`** la cartera | Plata no hay: hay lentes, caramelos y **la libreta de fiado**. Si quiere sacarle algo más: *"Le saco la libreta, no la plata. Tengo códigos."* |
@@ -89,7 +89,7 @@ mamá: **paga con la deuda**.
 - Es el más deducible: la necesidad ("no fío") y la llave (la deuda) se dicen en voz alta, como la
   olla de MI1.
 - Usa a Nancy sin escena propia, riéndose con ella y no de ella.
-- Le da a Pincho rememorante su rol de guía del pueblo.
+- Le da a Papá Cristian rememorante su rol de guía del pueblo.
 - Le da a La Sede un uso real.
 
 **Riesgos:**

@@ -58,7 +58,7 @@
 - `npc_kurt` — Kurt
 - `npc_nancy` — Nancy
 - `npc_palito` — Palito — el REMEMORANTE
-- `npc_pincho` — Pincho
+- `npc_papa_cristian` — Papá Cristian
 - `npc_tocho` — Cristian Gutiérrez, "Tocho" · *R25*
 - `npc_wip` — WIP — la planta de faso de Cristian
 
@@ -75,10 +75,10 @@
 - `item_bidon` — Bidón de gasoil
 - `item_bidon_con_bomba` — Bidón con la bomba de pecera
 - `item_bomba_pecera` — Bomba de pecera a pilas (de Jim)
-- `item_control_remoto` — Control remoto de la tele de Pincho
+- `item_control_remoto` — Control remoto de la tele de Papá Cristian
 - `item_etiqueta_cristian` — Etiqueta de óbito — CRISTIAN GUTIÉRREZ
 - `item_la_babosa_banda` — la_babosa_banda
-- `item_llaves_camioncito` — Llaves del camioncito de Pincho
+- `item_llaves_camioncito` — Llaves del camioncito de Papá Cristian
 - `item_llaves_casa` — Llaves de la casa de los padres
 - `item_mp3` — Reproductor MP3 de Cristian (también "el MP4": mismo aparato)
 - `item_parlante1` — parlante1

@@ -31,7 +31,7 @@ Inventory icon for a hand painted 2D point and click adventure game: an old worn
 Inventory icon for a hand painted 2D point and click adventure game: the back side of an old worn black plastic television remote control from the early 2000s, its battery cover removed and the battery compartment open and EMPTY, showing the two empty slots with small metal spring contacts and tiny plus and minus marks molded in the plastic, a strip of yellowed tape hanging loose from the edge. Seen from slightly above in three quarter view, diagonal, top pointing to the upper right, the whole object visible and centered with generous empty margin. Painted texture with fine dark charcoal contours, angular gouache shading, warm amber highlight from the left and cool teal fill from the right, classic 90s graphic adventure style. Isolated on a flat plain light grey background, no shadow on the ground, no batteries, no hands, no text, no logos.
 ```
 
-**Por qué cada cosa:** control de tele viejo y gastado, como el que Pincho tiene hace años. La cinta en la tapa anticipa que se abre. La versión sin pilas se ve de atrás, con el compartimento vacío, para que el cambio se entienda en el inventario. El fondo es gris liso porque Midjourney no genera transparencia. La luz ámbar y verde azulada es la misma de los íconos del cajón de la morgue.
+**Por qué cada cosa:** control de tele viejo y gastado, como el que Papá Cristian tiene hace años. La cinta en la tapa anticipa que se abre. La versión sin pilas se ve de atrás, con el compartimento vacío, para que el cambio se entienda en el inventario. El fondo es gris liso porque Midjourney no genera transparencia. La luz ámbar y verde azulada es la misma de los íconos del cajón de la morgue.
 
 ## Versiones anteriores
 

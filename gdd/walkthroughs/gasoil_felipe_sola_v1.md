@@ -19,7 +19,7 @@
 
 ## Punto de partida (autor, 2026-11-18)
 
-Cristian ya entró con la llave. **Interior:** Pincho sentado en el sillón, **la tele pasando Kelin
+Cristian ya entró con la llave. **Interior:** Papá Cristian sentado en el sillón, **la tele pasando Kelin
 Duma** a todo volumen, Wipi en su maceta al lado.
 Inventario: `item_servilleta` · `item_llaves_casa` · `item_mp3` (con su música de siempre, sin tangos).
 
@@ -35,22 +35,22 @@ por la calle desde el frente. Destinos: **Casa** · **Estación** · **Lo de Jim
 
 | # | Acción | Quién dice qué (necesario) | Resultado |
 |---|---|---|---|
-| T1 | *(al entrar, automático)* | Tele a todo volumen: Kelin Duma. **Pincho**, sin darse vuelta: "Cerrá, que entra frío." | Presenta la escena |
+| T1 | *(al entrar, automático)* | Tele a todo volumen: Kelin Duma. **Papá Cristian**, sin darse vuelta: "Cerrá, que entra frío." | Presenta la escena |
 | T2 | **`Hablar con`** Wipi | **Wipi:** "Mirá quién volvió. El que se fue a Bahía y me dejó acá con el viejo." · **Cristian:** "La servilleta dice que sos el único que me puede ayudar." · **Wipi:** "Soy el único que no tocó el Evento, man." | Reencuentro y reproche 📗 |
 | T3 | *(misma charla)* → "Necesito instrumentos" | **Wipi:** "Hay un lugar: la tapera, cerca de la iglesia de López Lecube. Vi desde acá cuando tu viejo le dio las cajas de La Babosa a Palito." · **Cristian:** "¿Cómo se entra?" · **Wipi:** "Palito dijo que la llave era un tango. Un tango de un caballo… ¿cuál era? Se me fue." | **Objetivo: averiguar qué tango** 📗 |
 | T4 | *(misma charla)* | **Wipi:** "Y de acá no salís sin mí. Ya me dejaste una vez." | Planta la condición |
 | T5 | Intentar salir sin Wipi | **Wipi:** "¿Otra vez, hermano? ¡Llevame!" | Bloqueo sin dead end |
 | T6 | **`Coger`** Wipi | **Wipi:** "Cuidado con las hojas." | Wipi en el inventario 📗; se le habla ahí |
-| T7 | **`Coger`** el control *(en el apoyabrazos)* | **Pincho:** "El control no se toca." | Planta el control (propuesta 1) |
-| T8 | **`Hablar con`** Pincho → "¿Te acordás de un tango de un caballo?" | **Pincho:** "¿Un qué?" · **Cristian:** "Un tango, papá. Gardel." · **Pincho:** "Gardel… sé quién era. El tango… ¿cómo era eso?" | Pincho amnésico 📗. **Objetivo: devolverle la memoria** |
+| T7 | **`Coger`** el control *(en el apoyabrazos)* | **Papá Cristian:** "El control no se toca." | Planta el control (propuesta 1) |
+| T8 | **`Hablar con`** Papá Cristian → "¿Te acordás de un tango de un caballo?" | **Papá Cristian:** "¿Un qué?" · **Cristian:** "Un tango, papá. Gardel." · **Papá Cristian:** "Gardel… sé quién era. El tango… ¿cómo era eso?" | Papá Cristian amnésico 📗. **Objetivo: devolverle la memoria** |
 | T9 | *(Wipi salta sola al cerrar la charla)* **[G]** | **Wipi:** "Lo borraron como a todos. Hay que hacerlo recordar con un tango; con otra cosa no vuelve. Me ponía tangos todas las tardes, de un pendrive… del cajón, creo." | Pista del pendrive y de la regla 📗 |
-| T10 | **`Usar`** el reproductor con la tele *antes del pendrive* **[G]** | Suena rock. **Pincho:** "Apagá eso, nene." | Falla sin dead end; enseña la regla |
+| T10 | **`Usar`** el reproductor con la tele *antes del pendrive* **[G]** | Suena rock. **Papá Cristian:** "Apagá eso, nene." | Falla sin dead end; enseña la regla |
 | T11 | **`Abrir`** el cajón del aparador · **`Coger`** el pendrive | **Cristian:** "Tangos. Un montón de tangos." | `item_pendrive` 📗 |
 | T12 | **`Usar`** el pendrive con el reproductor | — | Se cargan los tangos, entre ellos *Por una cabeza* 📗 |
-| T13 | **`Usar`** el reproductor con la tele | Se corta Kelin. Suena un tango. Pincho se queda quieto. **Pincho:** "…¿Cuánto hace que no escuchaba esto?" | Pincho recupera TODA la memoria: **rememorante** 📗 |
-| T14 | *(automático, al terminar el tema)* | Vuelve Kelin. **Pincho:** "¿Y yo escuché esta porquería todo este tiempo?" Apaga la tele y **deja el control en la mesita**. Silencio | 🟡 Libera el control (propuesta 1) |
-| T15 | **`Hablar con`** Pincho → "un tango de un caballo" | **Pincho:** "Por una cabeza. Gardel. Un burro que pierde por una cabeza." · **Wipi:** "¡Esa! Esa dijo Palito." | **Objetivo: tocar *Por una cabeza* en el órgano de López Lecube** 📗 |
-| T16 | **`Hablar con`** Pincho → "Necesito ir a López Lecube" | **Pincho:** "Llevate el camioncito. Pero no tiene una gota de gasoil. Y plata no tengo. **Bidón hay en la caja térmica.**" **[G]** | `item_llaves_camioncito`. **Objetivo: conseguir gasoil.** Se habilita "Quiero gasoil" en la estación |
+| T13 | **`Usar`** el reproductor con la tele | Se corta Kelin. Suena un tango. Papá Cristian se queda quieto. **Papá Cristian:** "…¿Cuánto hace que no escuchaba esto?" | Papá Cristian recupera TODA la memoria: **rememorante** 📗 |
+| T14 | *(automático, al terminar el tema)* | Vuelve Kelin. **Papá Cristian:** "¿Y yo escuché esta porquería todo este tiempo?" Apaga la tele y **deja el control en la mesita**. Silencio | 🟡 Libera el control (propuesta 1) |
+| T15 | **`Hablar con`** Papá Cristian → "un tango de un caballo" | **Papá Cristian:** "Por una cabeza. Gardel. Un burro que pierde por una cabeza." · **Wipi:** "¡Esa! Esa dijo Palito." | **Objetivo: tocar *Por una cabeza* en el órgano de López Lecube** 📗 |
+| T16 | **`Hablar con`** Papá Cristian → "Necesito ir a López Lecube" | **Papá Cristian:** "Llevate el camioncito. Pero no tiene una gota de gasoil. Y plata no tengo. **Bidón hay en la caja térmica.**" **[G]** | `item_llaves_camioncito`. **Objetivo: conseguir gasoil.** Se habilita "Quiero gasoil" en la estación |
 | T17 | Frente · **`Usar`** llaves con el camioncito *(opcional)* | **Cristian:** "Tenía razón el viejo." | Confirma el objetivo |
 | T18 | Frente · **`Abrir`** la caja térmica · **`Coger`** el bidón | **Cristian:** "Vacío. Y con olor a pescado." | `item_bidon` (vacío). **El bidón sale de acá en las tres propuestas** **[G]** |
 
@@ -72,7 +72,7 @@ ambulancia. No hace falta plata.
 | 1.3 | *(misma charla)* → "Dame nafta" | **Wipi:** "Hermano, el viejo dijo gasoil. Con nafta lo fundís." | Gag, sin dead end |
 | 1.4 | Estación | **`Usar`** el bidón con el tanque de la ambulancia | **Cristian:** "Tendría que chupar la manguera. Ni loco. Ya estuve muerto una vez hoy." · **Wipi** (salta sola): "Jim compra cualquier cosa por internet, man. Algo que chupe va a tener." | **Objetivo: algo que chupe.** Aparece **Lo de Jim** en el mapa |
 | 1.5 | Lo de Jim | **`Hablar con`** Jim → "¿Tenés una bomba, una manguera?" | **Jim:** "Algo tengo." Revuelve las cajas. "Una bomba de pecera a pilas. No tengo pecera. Estaba en oferta. Pilas no tiene." **Wipi:** "El control de tu viejo, man. Ya no mira más la tele." **[G]** | `item_bomba_pecera` (sin pilas). Pista de las pilas |
-| 1.6 | Casa | **`Coger`** el control de la mesita | **Pincho:** "Llevátelo. No la prendo más." | `item_control_remoto` |
+| 1.6 | Casa | **`Coger`** el control de la mesita | **Papá Cristian:** "Llevátelo. No la prendo más." | `item_control_remoto` |
 | 1.7 | Inventario | **`Abrir`** el control | — | `item_pilas` |
 | 1.8 | Inventario | **`Usar`** las pilas con la bomba | *bzzzz* | Bomba con pilas |
 | 1.9 | Inventario | **`Usar`** la bomba con el bidón **[G]** | — | `item_bidon_con_bomba` |
@@ -90,7 +90,7 @@ ambulancia. No hace falta plata.
 **Necesitás:**
 - **Personajes:**
   - chofer ✔ (sprite en la estación; nueva animación: entra y sale por la puerta trasera);
-  - Wipi y Pincho ✔;
+  - Wipi y Papá Cristian ✔;
   - **Jim**: sprite nuevo, quieto entre cajas.
 - **Escenarios:** interior ✔ · frente ✔ · estación ✔ (le falta el cartel "SIN GASOIL") · **Lo de Jim** (nuevo) · **mapa** (nuevo).
 - **Items nuevos:**
@@ -104,7 +104,7 @@ ambulancia. No hace falta plata.
   - en la casa: caja térmica, mesita con el control;
   - en lo de Jim: las cajas.
 - **Variables de AC:**
-  - `pincho_rememorante`;
+  - `papa_cristian_rememorante`;
   - `tele_apagada`;
   - `necesita_gasoil`;
   - `chofer_grito` (habilita usar a Wipi con la puerta).
@@ -119,7 +119,7 @@ el Negocio de Nancy.
 | # | Dónde | Acción | Quién dice qué (necesario) | Resultado |
 |---|---|---|---|---|
 | 2.1 | Estación | **`Dar`** el bidón al chofer | **Chofer:** "Son veinte litros. ¿Plata?" · **Cristian:** "Fiame." · **Chofer:** "No fío. Bastante con lo que me fían a mí: el almacén, la carnicería, medio pueblo." | **Objetivo: plata.** Planta la deuda |
-| 2.2 | Casa | **`Hablar con`** Pincho → "¿El chofer de la ambulancia?" *(aparece después de 2.1)* **[G]** | **Pincho:** "¿Ese? Le debe a tu madre más que el Estado. Está todo en la libreta del fiado. Tu madre la lleva en la cartera. Y la cartera… vaya a saber. Siempre la deja en algún lado." · **Wipi** (salta sola): "Ayer vino a buscarla. Dijo 'la habré dejado en el club'." **[G]** | **Objetivo: la libreta.** Aparece **La Sede** en el mapa |
+| 2.2 | Casa | **`Hablar con`** Papá Cristian → "¿El chofer de la ambulancia?" *(aparece después de 2.1)* **[G]** | **Papá Cristian:** "¿Ese? Le debe a tu madre más que el Estado. Está todo en la libreta del fiado. Tu madre la lleva en la cartera. Y la cartera… vaya a saber. Siempre la deja en algún lado." · **Wipi** (salta sola): "Ayer vino a buscarla. Dijo 'la habré dejado en el club'." **[G]** | **Objetivo: la libreta.** Aparece **La Sede** en el mapa |
 | 2.3 | La Sede | **`Mirar`** atrás de la barra | **Cristian:** "La cartera de mi vieja. Con el llavero del caballito, igual al mío." | Planta el llavero |
 | 2.4 | La Sede | **`Hablar con`** El Cabeza → "Esa cartera es de mi vieja" | **El Cabeza:** "Ya sé quién sos. Pero te fuiste hace mil años. A la seño se la doy en mano… salvo que me muestres que seguís entrando a esa casa." **[G]** | La pista apunta a las llaves |
 | 2.5 | La Sede | **`Dar`** las llaves de la casa a El Cabeza | **El Cabeza:** "El caballito de los Gutiérrez… Tomá. Decile que me debe dos cafés." | `item_cartera_nancy`; las llaves vuelven |
@@ -181,6 +181,6 @@ no se mueve de ahí.
 
 | | Propuesta | Por qué | Costo |
 |---|---|---|---|
-| 🥇 | **1 · El muerto que habla** | Mezcla inventario, diálogo y puesta en escena. Wipi activo. Paga la memoria de Pincho con un segundo destrabe (la tele apagada). Remata la morgue (el muerto perdido sos vos) | Medio-bajo: Jim + Lo de Jim + mapa + 4 items |
+| 🥇 | **1 · El muerto que habla** | Mezcla inventario, diálogo y puesta en escena. Wipi activo. Paga la memoria de Papá Cristian con un segundo destrabe (la tele apagada). Remata la morgue (el muerto perdido sos vos) | Medio-bajo: Jim + Lo de Jim + mapa + 4 items |
 | 🥈 | **2 · La libreta de fiado** | La más costumbrista y deducible | Bajo: El Cabeza + La Sede + mapa + 2 items. Tiene poco ingenio mecánico |
 | 🥉 | **3 · Flato y la piedra** | Le da rol a Flato | Alto: 4 personajes y un walk cycle |

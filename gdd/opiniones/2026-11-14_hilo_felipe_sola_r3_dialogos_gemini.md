@@ -9,7 +9,7 @@
 | **Modelo** | `gemini-3.8-flash` (modo rapido) |
 | **Biblia** | sí (`.claude/gemini_biblia.md`) |
 | **Fecha** | 2026-11-14 |
-| **Contexto enviado** | /private/tmp/claude-501/-Users-marcoustarroz-PycharmProjects-arg-studio/b31610f7-a042-453a-bf1e-388223fc9c38/scratchpad/encargo_hilo_r3.md gdd/personajes/npc_pincho.md gdd/personajes/npc_wip.md |
+| **Contexto enviado** | /private/tmp/claude-501/-Users-marcoustarroz-PycharmProjects-arg-studio/b31610f7-a042-453a-bf1e-388223fc9c38/scratchpad/encargo_hilo_r3.md gdd/personajes/npc_papa_cristian.md gdd/personajes/npc_wip.md |
 
 ## Pregunta
 
@@ -45,26 +45,26 @@ Acá van las propuestas para cada bloque pedido, diseñadas con lógica de avent
 
 ### 2. Cómo se hace oír en la puerta (paso 2)
 
-Pincho tiene la tele y la radio a fondo, el pasador puesto y no atiende timbres ni golpes comunes. 
+Papá Cristian tiene la tele y la radio a fondo, el pasador puesto y no atiende timbres ni golpes comunes. 
 
 * **Propuesta 1 (Musical / El silbido):**
   * **Acción:** `Usar` labios / boca (o interactuar con la hendidura de la ventana/buzón) para silbar las primeras notas de *«Volver»* de Gardel desafinando a propósito en el mismo compás donde Cristian erraba de chico con la guitarra.
-  * **Lógica:** A Pincho no lo mueve un golpe seco, pero la aberración de escuchar un tango mal medido en su vereda lo saca de quicio: abre la mirilla para putear al ignorante y ve a Tocho.
+  * **Lógica:** A Papá Cristian no lo mueve un golpe seco, pero la aberración de escuchar un tango mal medido en su vereda lo saca de quicio: abre la mirilla para putear al ignorante y ve a Tocho.
 * **Propuesta 2 (La del turf / Los caballos):**
   * **Acción:** `Mirar` la pizarra de la gomería o el diario de ayer en el piso para ver qué caballo ganó en Palermo, y `Usar` megáfono improvisado (o gritar por el caño de bajada pluvial): *«¡Entró pagando catorce el 7 en la novena!»*
-  * **Lógica:** Información que Pincho no puede ignorar ni con la tele prendida; salta del sillón a validar el dato del hipódromo.
+  * **Lógica:** Información que Papá Cristian no puede ignorar ni con la tele prendida; salta del sillón a validar el dato del hipódromo.
 * **Propuesta 3 (El documento / Fecha de nacimiento):**
   * **Acción:** `Empujar` por debajo de la puerta una tarjeta de saludo que dice: *«Feliz cumpleaños, 26 de julio»*.
-  * **Lógica:** El pueblo entero lo saluda el 27 (la fecha trucha del Registro Civil). La única persona viva que se acuerda de corregir el error y saludarlo el 26 es su propio hijo. Pincho ve el papel, reconoce la letra y descorre el pasador al instante.
+  * **Lógica:** El pueblo entero lo saluda el 27 (la fecha trucha del Registro Civil). La única persona viva que se acuerda de corregir el error y saludarlo el 26 es su propio hijo. Papá Cristian ve el papel, reconoce la letra y descorre el pasador al instante.
 * **Propuesta 4 (Mecánica doméstica pura):**
   * **Acción:** `Usar` llave térmica / disyuntor exterior (cortar la luz de la casa desde el pilar municipal).
-  * **Lógica:** La radio y la tele se apagan en seco; el teléfono fijo —que anda por par de cobre sin tensión de línea— sigue sonando en el silencio absoluto. Pincho se levanta a putear la térmica y Cristian aprovecha que se arrima a la entrada.
+  * **Lógica:** La radio y la tele se apagan en seco; el teléfono fijo —que anda por par de cobre sin tensión de línea— sigue sonando en el silencio absoluto. Papá Cristian se levanta a putear la térmica y Cristian aprovecha que se arrima a la entrada.
 
 > **La mejor es la 1 (El silbido de Gardel).** Resuelve el requerimiento orgánicamente, enlaza con la temática del juego (la música rescatada contra el ruido de plástico de la radio) y establece la complicidad padre-hijo sin necesidad de conseguir tres ítems de inventario antes de entrar a la casa.
 
 ---
 
-### 3. Líneas de Pincho (pasos 3, 6 y 8)
+### 3. Líneas de Papá Cristian (pasos 3, 6 y 8)
 
 1. *(Paso 3 - Tras el llamado de la morgue, sin despegar el ojo de la tele):*
    «Menos mal que atendiste vos. Si llamaban al Negocio, a tu vieja le daba un síncope y después me tocaba a mí descargar los cajones de soda.»
@@ -83,7 +83,7 @@ Pincho tiene la tele y la radio a fondo, el pasador puesto y no atiende timbres 
 8. *(Paso 8 - Despedida seca y afectuosa):*
    «Andá tranquilo. A tu vieja le digo que pasaste apurado a buscar unas zapatillas viejas. Si le digo la verdad, me hace lavar los platos.»
 
-> **La mejor línea es la 3 (el alcohol):** Da en el clavo con el tono de Pincho. No romantiza el vicio, deja claro el esfuerzo de su sobriedad («hace quince años») y resuelve el shock de ver a su hijo presuntamente muerto con una ironía filosa y doméstica.
+> **La mejor línea es la 3 (el alcohol):** Da en el clavo con el tono de Papá Cristian. No romantiza el vicio, deja claro el esfuerzo de su sobriedad («hace quince años») y resuelve el shock de ver a su hijo presuntamente muerto con una ironía filosa y doméstica.
 
 ---
 
@@ -99,7 +99,7 @@ Pincho tiene la tele y la radio a fondo, el pasador puesto y no atiende timbres 
 7. «Agarrame con cuidado, man, que tengo los tallos sensibles con el cambio de estación.»
 8. «Bueno, dale, poneme en la mochila y salgamos a meterle un poco de onda a este páramo, que acá las baldosas ya se estaban aburriendo.»
 
-> **La mejor del reencuentro es la 3:** Mete el reproche desde su perspectiva vegetal («me ahogaba las raíces»), rescata con afecto la torpeza de Pincho y suena natural en la voz de alguien que estuvo secuestrado por la rutina del pueblo.
+> **La mejor del reencuentro es la 3:** Mete el reproche desde su perspectiva vegetal («me ahogaba las raíces»), rescata con afecto la torpeza de Papá Cristian y suena natural en la voz de alguien que estuvo secuestrado por la rutina del pueblo.
 
 #### Comentarios de inventario en la Iglesia de López Lecube
 1. *(Mirar la iglesia):* «Mucha piedra, man, pero acá falta un buen coro góspel para levantar la vibración de las vigas.»
@@ -111,17 +111,17 @@ Pincho tiene la tele y la radio a fondo, el pasador puesto y no atiende timbres 
 
 ---
 
-### 5. El chiste: Pincho regándolo sin saber qué era (5 remates)
+### 5. El chiste: Papá Cristian regándolo sin saber qué era (5 remates)
 
 * **Remate 1 (El ficus raro):**
-  * **Pincho:** «Nancy me decía que era un ficus japonés de hojas estrelladas. Yo le echaba fertilizante para tomate porque lo veía medio amarillento. Mirá vos la verdura que cuidaba.»
+  * **Papá Cristian:** «Nancy me decía que era un ficus japonés de hojas estrelladas. Yo le echaba fertilizante para tomate porque lo veía medio amarillento. Mirá vos la verdura que cuidaba.»
 * **Remate 2 (El aroma de pueblo):**
-  * **Pincho:** «Yo sentía ese olor a zorrino quemado cuando le daba el sol de la tarde, pero pensé que era el escape del tractor del vecino. Andan con naftas muy raras ahora.»
+  * **Papá Cristian:** «Yo sentía ese olor a zorrino quemado cuando le daba el sol de la tarde, pero pensé que era el escape del tractor del vecino. Andan con naftas muy raras ahora.»
 * **Remate 3 (El té medicinal):**
-  * **Pincho:** «Una vuelta me dolía la cintura y estuve a dos hojas de meterme un par en el mate para la artrosis. Menos mal que me acordé de que las cosas de Cristian no se tocan.»
+  * **Papá Cristian:** «Una vuelta me dolía la cintura y estuve a dos hojas de meterme un par en el mate para la artrosis. Menos mal que me acordé de que las cosas de Cristian no se tocan.»
 * **Remate 4 (El crecimiento milagroso):**
-  * **Pincho:** «Le hablé todas las mañanas de la campaña de Boca del 69. Creció como dos metros. Andá a saber si le gustaba el fútbol o me pedía clemencia.»
+  * **Papá Cristian:** «Le hablé todas las mañanas de la campaña de Boca del 69. Creció como dos metros. Andá a saber si le gustaba el fútbol o me pedía clemencia.»
 * **Remate 5 (La botánica pragmática):**
-  * **Pincho:** «En el campo verde que no da grano ni se lo come la vaca es yuyo. Pero como lo tenías vos en esa latita limpia, pensé que era un helecho fino de la capital.»
+  * **Papá Cristian:** «En el campo verde que no da grano ni se lo come la vaca es yuyo. Pero como lo tenías vos en esa latita limpia, pensé que era un helecho fino de la capital.»
 
-> **El mejor remate es el 3 (el té medicinal):** Es costumbrista, creíble para un jubilado de pueblo («meter hojas en el termo para la artrosis») y roza el peligro cómico de un Pincho drogado por error que zafó únicamente por su respeto ermitaño a no revolver las cosas de su hijo.
+> **El mejor remate es el 3 (el té medicinal):** Es costumbrista, creíble para un jubilado de pueblo («meter hojas en el termo para la artrosis») y roza el peligro cómico de un Papá Cristian drogado por error que zafó únicamente por su respeto ermitaño a no revolver las cosas de su hijo.

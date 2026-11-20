@@ -10,13 +10,13 @@ La servilleta del BAR 27 le deja el aviso: *«Buscá a Palito. Iglesia de López
 
 ## La casa de sus padres
 
-Pincho tiene la radio de siempre encendida, con música de plástico. Ve a Cristian con el traje hecho bolsa y lo recibe como a un hijo que cayó sin avisar. Cuando Cristian le pide el papel del recital, Pincho le dice que lo guardó con sus cosas porque ahí figuraba su nombre. Wipi vio dónde lo puso y, cuando lo encuentran en el cuarto, quiere irse con él.
+Papá Cristian tiene la radio de siempre encendida, con música de plástico. Ve a Cristian con el traje hecho bolsa y lo recibe como a un hijo que cayó sin avisar. Cuando Cristian le pide el papel del recital, Papá Cristian le dice que lo guardó con sus cosas porque ahí figuraba su nombre. Wipi vio dónde lo puso y, cuando lo encuentran en el cuarto, quiere irse con él.
 
-> **Pincho:** «Te guardé el programa. Total, para escuchar cómo había salido no tenía a quién preguntarle».
+> **Papá Cristian:** «Te guardé el programa. Total, para escuchar cómo había salido no tenía a quién preguntarle».
 >
 > **Wipi:** «¿Me vas a dejar acá otra vez? La última vez dijiste “vuelvo el domingo”. Todavía estamos negociando cuál».
 
-Al examinar el programa, el jugador ve el apunte de sonido en el reverso, con la tecla marcada en un pequeño dibujo del teclado. Wipi recuerda el papel y la espera, cosas que vivió ahí. Pincho guardó el programa y cuidó la planta. Antes de irse, Cristian puede contarle a qué va. Pincho baja el volumen de la radio: *«Si encontrás algo de Gardel, traelo»*. Pincho todavía ignora qué planta estuvo regando. La Gibson y el estuche pueden quedar en el cuarto para su propio momento. Como salida hacia la iglesia, Pincho puede prestarle el auto y el viaje se resuelve en el mapa.
+Al examinar el programa, el jugador ve el apunte de sonido en el reverso, con la tecla marcada en un pequeño dibujo del teclado. Wipi recuerda el papel y la espera, cosas que vivió ahí. Papá Cristian guardó el programa y cuidó la planta. Antes de irse, Cristian puede contarle a qué va. Papá Cristian baja el volumen de la radio: *«Si encontrás algo de Gardel, traelo»*. Papá Cristian todavía ignora qué planta estuvo regando. La Gibson y el estuche pueden quedar en el cuarto para su propio momento. Como salida hacia la iglesia, Papá Cristian puede prestarle el auto y el viaje se resuelve en el mapa.
 
 ## López Lecube y la tapera
 
@@ -36,9 +36,9 @@ La iglesia hace avanzar el viaje hacia Palito. El acceso al BAR 27 desde el órg
 | Cristian y el BAR 27 | Saben que murió y volvió. |
 | Personal del Penna | Registró el ingreso de Cristian a la morgue. Puede descubrir más tarde que falta su cuerpo y que los papeles se cruzaron. |
 | Chofer | Cree que lleva a Juan Pérez. Tras la fuga descubre que le falta el cuerpo del traslado. |
-| Pincho, Nancy y el pueblo | Todavía ignoran lo ocurrido. Pincho ve a su hijo llegar de visita. |
+| Papá Cristian, Nancy y el pueblo | Todavía ignoran lo ocurrido. Papá Cristian ve a su hijo llegar de visita. |
 
-El trámite pendiente es parte de la cronología del guion. El jugador puede explorar a su ritmo. Si más adelante se quiere cobrar el chiste, a Pincho le llega la llamada cuando ya vio a Cristian y puede responder *«Qué raro. Recién se fue»*. La lápida que importa en este tramo sigue siendo la de Axel.
+El trámite pendiente es parte de la cronología del guion. El jugador puede explorar a su ritmo. Si más adelante se quiere cobrar el chiste, a Papá Cristian le llega la llamada cuando ya vio a Cristian y puede responder *«Qué raro. Recién se fue»*. La lápida que importa en este tramo sigue siendo la de Axel.
 
 ## Qué salió de las tres rondas
 
@@ -53,7 +53,7 @@ La API configurada en el repo no resolvió el dominio. Las tres rondas se hicier
 ## Pendiente de aprobación
 
 - Encargo de Palito y texto de la servilleta.
-- Recital suspendido en la iglesia, programa de Pincho y acción del órgano.
+- Recital suspendido en la iglesia, programa de Papá Cristian y acción del órgano.
 - Notificación pendiente, uso del auto y momento de entrega de la primera canción.
 
-Si se aprueba, cruzar el cambio con `modo_demo.md`, `demo_puzzles.md`, `walkthroughs/morgue_v4.md`, las fichas de Pincho, Wipi y Palito, y el registro de entidades. El orden de La Sede y el cementerio sigue abierto en esta propuesta. El punto de partida para el cierre es la decisión ya registrada de mostrar el epitafio de Axel después de la tapera.
+Si se aprueba, cruzar el cambio con `modo_demo.md`, `demo_puzzles.md`, `walkthroughs/morgue_v4.md`, las fichas de Papá Cristian, Wipi y Palito, y el registro de entidades. El orden de La Sede y el cementerio sigue abierto en esta propuesta. El punto de partida para el cierre es la decisión ya registrada de mostrar el epitafio de Axel después de la tapera.

@@ -69,7 +69,7 @@
   edificios públicos), tiene la camioneta, las herramientas y la pintura. Con pintura y un overol
   municipal, cualquiera pasa desapercibido.
 - **Qué bloquea:** 📗 la bomba calza la pata de su mesita. Jim necesita mantener firme la mesa mientras toman mate (autor, 2026-11-19).
-- **Qué entrega:** 📗 la bomba con manguerita cuando Cristian la reemplaza por el control vacío de Pincho. Las pilas del control quedan con Cristian para alimentar la bomba. Ver `pz_el_control_de_la_mesa` en el [walkthrough completo](../walkthroughs/felipe_sola_gasoil_walkthrough_completo.md).
+- **Qué entrega:** 📗 la bomba con manguerita cuando Cristian la reemplaza por el control vacío de Papá Cristian. Las pilas del control quedan con Cristian para alimentar la bomba. Ver `pz_el_control_de_la_mesa` en el [walkthrough completo](../walkthroughs/felipe_sola_gasoil_walkthrough_completo.md).
 
 ## 7. Estados y assets
 

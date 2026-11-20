@@ -107,7 +107,7 @@ Jim compró una bomba portátil con asistente online. Al pulsarla, el aparato ex
 
 La caja anuncia «Dos modos. Asistente online y control local sin conexión». Un diagrama muestra que, al quedar sin red, se enciende un botón físico de control local que se puede pulsar para aceptar el cambio de modo. El router de Jim está a la vista o se puede pedir a Frames que pause la conexión. Frames ya instala internet en el pueblo, dato del autor.
 
-El jugador conecta la publicidad del modo local con el bloqueo del asistente. Puede desconectar el router o pedir la pausa, y después usar el botón local encendido. Se oye la bomba pasar agua en una demostración breve. Al recuperar su modo manual, el módulo se puede llevar con su manguerita. Para el funcionamiento portátil conserva el requisito de las pilas del control de Pincho.
+El jugador conecta la publicidad del modo local con el bloqueo del asistente. Puede desconectar el router o pedir la pausa, y después usar el botón local encendido. Se oye la bomba pasar agua en una demostración breve. Al recuperar su modo manual, el módulo se puede llevar con su manguerita. Para el funcionamiento portátil conserva el requisito de las pilas del control de Papá Cristian.
 
 La prueba se realiza con la alimentación doméstica disponible en lo de Jim. Se puede comprobar la función antes de obtener las pilas. El router puede volver a conectarse después del cambio; el modo manual elegido permanece hasta que el usuario decida cambiarlo.
 
@@ -148,7 +148,7 @@ Al examinar el caño se identifica el corcho del llavero y que está flotando. L
 3. Usar el bidón vacío con la canilla exterior para llenarlo de agua. Estado temporal del recipiente.
 4. Usar el bidón con agua con el caño para llenarlo. La secuencia muestra cómo el corcho y la llave suben. El bidón queda vacío.
 5. Agarrar el llavero que flota al alcance y dar la llave a Jim. También se puede ofrecer directamente que Jim lo recoja durante la secuencia de llenado.
-6. Jim apaga, desconecta y entrega su bomba con la manguerita. La tarea que le impedía prestarla terminó. Para el uso portátil se mantienen las pilas del control de Pincho.
+6. Jim apaga, desconecta y entrega su bomba con la manguerita. La tarea que le impedía prestarla terminó. Para el uso portátil se mantienen las pilas del control de Papá Cristian.
 
 Se puede verter el agua directamente desde el bidón. La resolución no exige usar la bomba para hacer un trasvase que el mismo bidón ya permite. El agua se mantiene al nivel alcanzado y la llave queda accesible hasta recogerla, sin cronómetro. No se pierde al volver a probar ni se puede llenar un bidón con gasoil mientras aún contenga agua. En la secuencia principal el bidón se vacía al llenar el caño.
 
@@ -214,7 +214,7 @@ Es una deducción inversa de dificultad corta, centrada en un objeto pequeño y 
 
 ## Alternativa 6 — el control de la mesa 📗 APROBADA
 
-**Aprobada expresamente por el autor el 19 de noviembre de 2026**, «me gustó la alternativa 6, apruebo esa». Reemplaza las candidatas anteriores como solución vigente para obtener la bomba. El autor pidió combinar un objeto del inventario con algo del escenario de Jim. Se reutiliza el control de Pincho con dos funciones complementarias.
+**Aprobada expresamente por el autor el 19 de noviembre de 2026**, «me gustó la alternativa 6, apruebo esa». Reemplaza las candidatas anteriores como solución vigente para obtener la bomba. El autor pidió combinar un objeto del inventario con algo del escenario de Jim. Se reutiliza el control de Papá Cristian con dos funciones complementarias.
 
 ### Escena y necesidad
 
@@ -226,7 +226,7 @@ Jim accede al préstamo si Cristian deja la mesa firme. «Llevátela, pero dejam
 
 Mirar la bomba bajo la pata identifica el aparato. Examinarla permite ver que tiene carcasa plana y rígida, que cumple la función de calza, y que el compartimento portátil indica dos AA. Si se intenta agarrarla sin reemplazo, una animación corta muestra a Jim sosteniendo la mesa al inclinarse y volviendo a colocarla. La demostración es reversible y prescindible.
 
-El control de Pincho tiene una carcasa rígida cuyo extremo grueso ofrece una altura equivalente para esa mesa. El arte debe mostrar esa posibilidad sin un ajuste milimétrico. Después de extraer las pilas, el jugador sigue conservando la carcasa con su tapa cerrada en el inventario. El nombre y el icono pueden distinguir «Control sin pilas».
+El control de Papá Cristian tiene una carcasa rígida cuyo extremo grueso ofrece una altura equivalente para esa mesa. El arte debe mostrar esa posibilidad sin un ajuste milimétrico. Después de extraer las pilas, el jugador sigue conservando la carcasa con su tapa cerrada en el inventario. El nombre y el icono pueden distinguir «Control sin pilas».
 
 ### Acciones y resultados
 

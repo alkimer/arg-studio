@@ -22,7 +22,7 @@ Acá tenés la auditoría completa del tramo, revisando la jugabilidad real con 
 ---
 
 ## Lo que hay que defender
-- **El Tronco Común (T6–T16) — La curación de Pincho con el tango:** Funciona bárbaro porque el diseño es cerrado (un solo cuarto), la pista de Wipi ("del cajón, creo") dirige la mirada sin regalar la combinación, y el paso T12 (probar otra música y fallar) le enseña al jugador qué está buscando sin penalizarlo. No se toca.
+- **El Tronco Común (T6–T16) — La curación de Papá Cristian con el tango:** Funciona bárbaro porque el diseño es cerrado (un solo cuarto), la pista de Wipi ("del cajón, creo") dirige la mirada sin regalar la combinación, y el paso T12 (probar otra música y fallar) le enseña al jugador qué está buscando sin penalizarlo. No se toca.
 - **El paso 1.14 (Propuesta 1) — Wipi haciéndose pasar por el muerto:** Es el mejor gag jugable de las tres propuestas. Usa a Wipi como objeto físico en el mundo (no solo como un botón de pistas en el inventario), aprovecha el *lore* inmediato de la morgue y resuelve un puzzle de sigilo sin necesidad de cronómetros.
 - **La cadena de deuda (Propuesta 2, pasos 2.2 a 2.4 y 2.10):** A nivel narrativo es impecable. Pagar gasoil tachando una deuda ajena en una libreta de almacén es 100% pueblo bonaerense, tiene lógica interna perfecta y no requiere combinar objetos raros, sino entender las relaciones del pueblo.
 
@@ -55,8 +55,8 @@ Acá tenés la auditoría completa del tramo, revisando la jugabilidad real con 
 
 ### H4 · Propuestas 1 y 2 (1.6 y 2.5): "Wipi-dependencia" sin disparador · 🟠 medio
 - **Qué falla:** El destrabe del mapa depende de que al jugador se le ocurra hacer `Hablar con` Wipi adentro del inventario después de rebotar en el mundo, sin nada que se lo sugiera.
-- **Caso concreto:** En 2.4 Pincho dice *"Siempre la deja en algún lado"*. El jugador sale a la calle, abre el mapa y solo ve **Casa** y **Estación**. Va a la estación, no hay cartera. Vuelve a la casa, revisa todos los muebles, no hay cartera. Se traba porque no adivinó que Wipi (que es una planta en su bolsillo) escuchó a Nancy el día anterior.
-- **Propuesta:** En los momentos bisagra (1.6 al fallar con el tanque y 2.4 cuando Pincho dice que no sabe dónde está la cartera), como Wipi ya está en el inventario, **que salte ella sola en la conversación** (igual que salta en T15 cuando Pincho nombra el tango o en 1.4 con la nafta). En 2.4, apenas Pincho dice *"vaya a saber"*, Wipi mete bocado: *"Ayer vino a buscarla y dijo que la dejó en el club, man"*. Te ahorrás un paso de inventario aburrido y cero jugadores trabados.
+- **Caso concreto:** En 2.4 Papá Cristian dice *"Siempre la deja en algún lado"*. El jugador sale a la calle, abre el mapa y solo ve **Casa** y **Estación**. Va a la estación, no hay cartera. Vuelve a la casa, revisa todos los muebles, no hay cartera. Se traba porque no adivinó que Wipi (que es una planta en su bolsillo) escuchó a Nancy el día anterior.
+- **Propuesta:** En los momentos bisagra (1.6 al fallar con el tanque y 2.4 cuando Papá Cristian dice que no sabe dónde está la cartera), como Wipi ya está en el inventario, **que salte ella sola en la conversación** (igual que salta en T15 cuando Papá Cristian nombra el tango o en 1.4 con la nafta). En 2.4, apenas Papá Cristian dice *"vaya a saber"*, Wipi mete bocado: *"Ayer vino a buscarla y dijo que la dejó en el club, man"*. Te ahorrás un paso de inventario aburrido y cero jugadores trabados.
 - **Coste:** Eliminar el paso 2.5 como acción manual y pegarlo al final del diálogo 2.4 (igual que ya está hecho en 1.6).
 - **¿Toca canon?:** No.
 
@@ -78,23 +78,23 @@ Acá tenés la auditoría completa del tramo, revisando la jugabilidad real con 
 
 ## Punto 2 · Estados del mundo y secuencias fuera de orden
 
-Como desde T6 el jugador ya puede salir de la casa (porque tiene a Wipi encima), un jugador curioso **va a salir a la calle antes de curar a Pincho (T13) o antes de pedirle el camioncito (T16)**. Qué tiene que pasar en cada cruce para que no se rompa nada:
+Como desde T6 el jugador ya puede salir de la casa (porque tiene a Wipi encima), un jugador curioso **va a salir a la calle antes de curar a Papá Cristian (T13) o antes de pedirle el camioncito (T16)**. Qué tiene que pasar en cada cruce para que no se rompa nada:
 
 | Acción fuera de orden | Qué pasa hoy si no se cubre | Qué tiene que responder el juego |
 |---|---|---|
 | **Salir al Frente e intentar abrir la caja térmica / agarrar el bidón antes de T16** (Prop. 1 y 2) | Se lleva el bidón sin saber para qué, o el bidón aparece en el inventario antes de tener el objetivo del gasoil. | **Permitirlo.** Es un clásico de LucasArts agarrar todo lo que no esté clavado al piso. Al hacer `Coger` bidón antes de T16: *"Un bidón vacío con olor a pescado. Por las dudas me lo llevo"*. Cuando llega a T16, ya tiene la mitad del problema resuelto. |
 | **Ir a la Estación antes de T16 (sin saber que necesita gasoil)** | Habla con el chofer y en el árbol de diálogo aparece *"Quiero gasoil"* cuando Cristian todavía no sabe que el camioncito está seco. | **Ocultar la línea `"Quiero gasoil"` hasta que se cumpla T16** (o hasta que el jugador intente arrancar el camioncito en el Frente con las llaves). Antes de eso, el chofer solo tiene el diálogo de presentación (*"Bastante tengo con que se me perdió un muerto"*), que encima sirve para ir plantando el tema temprano. |
-| **Prop. 1: Ir a la Casa a agarrar el control después de T14, pero antes de hablar con Jim (1.7)** | En T14 Pincho ya dejó el control en la mesita. El jugador lo ve suelto y hace `Coger` antes de saber que necesita pilas. | **Permitirlo siempre que T14 haya ocurrido.** Si Pincho ya apagó la tele, el control está libre. Si el jugador lo agarra temprano y encima lo abre (`Abrir` control en el inventario → `item_pilas`), cuando Jim le da la bomba sin pilas en 1.7, el jugador se siente un genio porque ya las tiene. (En ese caso, la pista 1.8 de Wipi se desactiva sola). |
-| **Prop. 1: Intentar `Coger` el control antes de T14, pero después de 1.7 (fue a lo de Jim sin curar a Pincho)** | No puede pasar si *Lo de Jim* solo se destraba con el objetivo del gasoil (que requiere T16, que requiere T13/T14). | Está blindado por el grafo: sin curar a Pincho (T13) no hay llaves del camioncito (T16), sin T16 no hay necesidad de gasoil, sin eso no se habilita *Lo de Jim*. |
+| **Prop. 1: Ir a la Casa a agarrar el control después de T14, pero antes de hablar con Jim (1.7)** | En T14 Papá Cristian ya dejó el control en la mesita. El jugador lo ve suelto y hace `Coger` antes de saber que necesita pilas. | **Permitirlo siempre que T14 haya ocurrido.** Si Papá Cristian ya apagó la tele, el control está libre. Si el jugador lo agarra temprano y encima lo abre (`Abrir` control en el inventario → `item_pilas`), cuando Jim le da la bomba sin pilas en 1.7, el jugador se siente un genio porque ya las tiene. (En ese caso, la pista 1.8 de Wipi se desactiva sola). |
+| **Prop. 1: Intentar `Coger` el control antes de T14, pero después de 1.7 (fue a lo de Jim sin curar a Papá Cristian)** | No puede pasar si *Lo de Jim* solo se destraba con el objetivo del gasoil (que requiere T16, que requiere T13/T14). | Está blindado por el grafo: sin curar a Papá Cristian (T13) no hay llaves del camioncito (T16), sin T16 no hay necesidad de gasoil, sin eso no se habilita *Lo de Jim*. |
 | **Prop. 1: Hacer 1.14 (esconder a Wipi atrás de la ambulancia) ANTES de tener la bomba con pilas (1.11)** | El chofer se mete atrás de la ambulancia, pero Cristian no tiene con qué sacar el gasoil. Cuando se va a buscar las pilas, ¿el chofer queda encerrado para siempre o el puzzle se gasta y hay dead end? | **Regla de reseteo o bloqueo:** O bien al hacer `Usar` Wipi con la puerta sin tener `item_bomba_pecera (con pilas)` Wipi te frena (*"Pará, man, primero conseguí con qué chupar el gasoil, no voy a hacer el show al pedo"* — **la opción más barata en animaciones**), o el gag es repetible todas las veces que quieras. Recomiendo que Wipi te frene: ahorrás estados de escena. |
-| **Prop. 2:Hablar con Pincho sobre el chofer (2.4) antes de haber ido a la estación (2.2)** | El jugador no conoce al chofer todavía. | La opción de diálogo `"¿El chofer de la ambulancia?"` en Pincho solo se activa con la variable `chofer_no_fia = true` (paso 2.2/2.3). |
+| **Prop. 2:Hablar con Papá Cristian sobre el chofer (2.4) antes de haber ido a la estación (2.2)** | El jugador no conoce al chofer todavía. | La opción de diálogo `"¿El chofer de la ambulancia?"` en Papá Cristian solo se activa con la variable `chofer_no_fia = true` (paso 2.2/2.3). |
 | **Prop. 3: Agarrar y lavar el bidón en lo de Jim (3.7 y 3.8) después de mandar a Flato a la estación (3.9)** | En 3.9 Flato se va a la estación y en 3.10 el chofer se va al fondo. Si el jugador fue a la estación sin haber agarrado el bidón en lo de Jim, habilita el surtidor (3.11), vuelve a lo de Jim por el bidón y al regresar a la estación ¿siguen en el fondo eternamente? | Una vez disparado 3.10, **Flato y el chofer quedan clavados en el fondo hablando de ovnis de forma permanente** por el resto del capítulo (loop de fondo o fuera de cámara con globos de texto saliendo de atrás del galpón). Así el jugador puede ir y venir a buscar el bidón sin riesgo de dead end ni timers. |
 
 ---
 
 ## Punto 3 · Resumen de diálogos que faltan o sobran
 
-* **Tronco común:** En **T16**, falta una línea de Cristian o Wipi que conecte el patio/frente con el contenedor: cuando Pincho dice *"no tiene una gota de gasoil"*, que agregue: *"Fijate en la heladerita de pesca de afuera si quedó el bidón"*. Sin eso, abrir una conservadora de telgopor para buscar un bidón de combustible es poco intuitivo.
+* **Tronco común:** En **T16**, falta una línea de Cristian o Wipi que conecte el patio/frente con el contenedor: cuando Papá Cristian dice *"no tiene una gota de gasoil"*, que agregue: *"Fijate en la heladerita de pesca de afuera si quedó el bidón"*. Sin eso, abrir una conservadora de telgopor para buscar un bidón de combustible es poco intuitivo.
 * **Propuesta 1:**
   * **Sobra/Confunde en 1.13:** El mini-puzzle de "tres descripciones del muerto" si el chofer igual te contesta *"No les miro la cara"* y encima no sale de la casilla. Es un árbol de diálogo que no da recompensa ni cambia el estado. Achicalo a una sola línea donde Cristian le dice que vio al fiambre rondando la ambulancia.
   * **Falta entre 1.13 y 1.14:** La línea de Wipi proponiendo esconderse atrás (ver **H1**).
@@ -129,10 +129,10 @@ Acá va el ranking de mejor a peor para construir e incluir en la demo:
 * **Por qué gana para la demo:**
   1. **Variedad mecánica y ritmo:** Es la única que combina los tres tipos de puzzles clásicos sin repetir: inventario puro (control → pilas → bomba), diálogo/información (el chofer y el muerto) y puesta en escena en el mundo (usar a Wipi en la puerta de la ambulancia).
   2. **Aprovecha el gancho del juego:** Conecta directamente con el comienzo en la morgue (el muerto perdido sos vos) y le da a Wipi un rol activo brillantísimo. Un jugador que prueba esta demo se acuerda del chiste de la planta jamaiquina haciéndose pasar por cadáver adentro de la ambulancia.
-  3. **Reutiliza el Interior de la Casa:** El regreso a buscar el control remoto (1.9) hace que el cambio de estado de Pincho (T14, apagar la tele) tenga una recompensa mecánica real y no sea solo cosmético.
+  3. **Reutiliza el Interior de la Casa:** El regreso a buscar el control remoto (1.9) hace que el cambio de estado de Papá Cristian (T14, apagar la tele) tenga una recompensa mecánica real y no sea solo cosmético.
 * **Costo de producción:** **MEDIO-BAJO.**
   * *Escenarios nuevos:* 2 (`esc_casa_jim`, `esc_mapa_felipe_sola`).
-  * *Personajes nuevos:* **1 solo sprite estático** (`npc_jim` sentado/parado entre cajas). El chofer, Pincho y Wipi ya existen.
+  * *Personajes nuevos:* **1 solo sprite estático** (`npc_jim` sentado/parado entre cajas). El chofer, Papá Cristian y Wipi ya existen.
   * *Ítems de inventario nuevos:* 3 (`item_bomba_pecera`, `item_control_remoto`, `item_pilas`) + `item_bidon` que comparte con las otras.
 
 ### 🥈 2º Puesto: PROPUESTA 2 ("La libreta de fiado")
@@ -160,4 +160,4 @@ Acá va el ranking de mejor a peor para construir e incluir en la demo:
 
 ## Lo que no pude evaluar / Fuera de alcance
 - No tengo a la vista las fichas detalladas de `npc_jim`, `npc_flato` ni `npc_el_cabeza` (solo lo que el documento de walkthrough cita de ellas), así que evalué su tono por lo que está escrito en las tablas.
-- Queda fuera de alcance cómo consiguió Cristian `item_llaves_casa` y cómo llegó del escape de la ambulancia a la puerta de lo de Pincho, que el documento da por resuelto en el punto de partida.
+- Queda fuera de alcance cómo consiguió Cristian `item_llaves_casa` y cómo llegó del escape de la ambulancia a la puerta de lo de Papá Cristian, que el documento da por resuelto en el punto de partida.

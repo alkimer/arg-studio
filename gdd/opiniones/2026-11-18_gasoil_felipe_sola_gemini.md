@@ -47,10 +47,10 @@ Acá tenés la auditoría de los tres borradores y las propuestas nuevas, calzad
 
 ### H3 · Borrador C ("La bomba de Jim"): Cadena lineal aburrida y contradicción del chofer · 🟠 medio
 - **Qué falla:** Es un *fetch quest* de recadero sin fricción mental y contradice el estado del chofer en los otros borradores.
-- **Caso concreto:** En el borrador A el chofer vigila desde la casilla; en el C "duerme la siesta". Si duerme la siesta, ¿por qué Cristian no entra a la casilla y habilita el surtidor y listo? Por otro lado, la cadena `Ver ambulancia -> Ir a lo de Jim -> Pedir bomba -> Ir a lo de Pincho -> Sacar pilas del control -> Volver a la estación` tiene **cero ingenio en la combinación**: todo el mundo sabe que las pilas van en los aparatos a pilas y que las están en los controles remotos. Además, en `esc_casa_padres_cristian`, ¿por qué Pincho te dejaría sacarle las pilas a la tele si la está mirando fuerte? Si no hay resistencia, es pasear por el mapa.
-- **Propuesta:** Que la bomba de Jim no sea a pilas AA comunes, o que el control remoto esté "defendido" por la sordera/costumbre de Pincho (solo suelta el control si en la tele o en el ambiente suena Gardel vía MP3, dejándolo embobado). Y que la bomba no sea una bomba de trasvase obvia, sino una **compra inútil y ridícula de Jim** (ej. un "inflador/extractor eléctrico para pelopincho USB" o un "ordeñador portátil para bonsáis").
+- **Caso concreto:** En el borrador A el chofer vigila desde la casilla; en el C "duerme la siesta". Si duerme la siesta, ¿por qué Cristian no entra a la casilla y habilita el surtidor y listo? Por otro lado, la cadena `Ver ambulancia -> Ir a lo de Jim -> Pedir bomba -> Ir a lo de Papá Cristian -> Sacar pilas del control -> Volver a la estación` tiene **cero ingenio en la combinación**: todo el mundo sabe que las pilas van en los aparatos a pilas y que las están en los controles remotos. Además, en `esc_casa_padres_cristian`, ¿por qué Papá Cristian te dejaría sacarle las pilas a la tele si la está mirando fuerte? Si no hay resistencia, es pasear por el mapa.
+- **Propuesta:** Que la bomba de Jim no sea a pilas AA comunes, o que el control remoto esté "defendido" por la sordera/costumbre de Papá Cristian (solo suelta el control si en la tele o en el ambiente suena Gardel vía MP3, dejándolo embobado). Y que la bomba no sea una bomba de trasvase obvia, sino una **compra inútil y ridícula de Jim** (ej. un "inflador/extractor eléctrico para pelopincho USB" o un "ordeñador portátil para bonsáis").
 - **Coste:** Ajustar el item de Jim y poner una condición al control remoto.
-- **¿Toca canon?:** No, de hecho refuerza el canon de Jim ("compra cosas que no necesita") y Pincho (el tango).
+- **¿Toca canon?:** No, de hecho refuerza el canon de Jim ("compra cosas que no necesita") y Papá Cristian (el tango).
 
 ### H4 · Inventario fantasma: El porro huérfano · 🟡 menor
 - **Qué falla:** `item_porro_encendedor_y_cogolo` está en la lista de items en alcance y no se usa en ninguno de los tres borradores.
@@ -63,22 +63,22 @@ Acá tenés la auditoría de los tres borradores y las propuestas nuevas, calzad
 
 ## 2. Dos alternativas nuevas (con precedentes clásicos)
 
-### Alternativa D · "El parte médico trucho y la cartera de Nancy" (Estación + Casa de Pincho)
+### Alternativa D · "El parte médico trucho y la cartera de Nancy" (Estación + Casa de Papá Cristian)
 - **Precedente clásico:** *Day of the Tentacle* — cuando Bernard necesita el corrector líquido o las llaves y manipula las reacciones automáticas de un NPC obsesivo/distraído mediante un estímulo falso, combinado con *Monkey Island 1* (el ciudadano de Mêlée Island / el vendedor de mapas al que le sacás algo aprovechando su distracción rutinaria). Más preciso aún: **Sam & Max Hit the Road**, el puzzle del baño portátil / la multa o los turistas, donde cruzás la burocracia de un empleado con un objeto olvidado por otro NPC.
 - **Cómo funciona:**
-  1. En la estación (o en la mesa de La Sede / Casa de Pincho), está olvidada **la cartera de Nancy** (canon: *"deja la cartera con plata en cualquier lado"*). Pero Cristian es buen pibe y el pueblo lo conoce: si intentás `Abrir` o `Coger` plata de la cartera de Nancy, Cristian dice *"No le voy a chorear a Nancy, me conoce desde que usaba jardinero"* (bloqueo moral lógico).
+  1. En la estación (o en la mesa de La Sede / Casa de Papá Cristian), está olvidada **la cartera de Nancy** (canon: *"deja la cartera con plata en cualquier lado"*). Pero Cristian es buen pibe y el pueblo lo conoce: si intentás `Abrir` o `Coger` plata de la cartera de Nancy, Cristian dice *"No le voy a chorear a Nancy, me conoce desde que usaba jardinero"* (bloqueo moral lógico).
   2. El chofer de la ambulancia no te fía gasoil porque no sos del rubro médico ni tenés plata, y no suelta la casilla porque está llenando la planilla de viáticos.
   3. Hablando con el chofer, te enterás de que se le escapó el fiambre ("Juan Pérez"). Cristian usa el **engaño del Borrador A**: le dice que vio al muerto yendo para atrás del galpón/baño de la estación (se describe a sí mismo).
   4. El chofer no quiere ir porque tiene miedo de que sea un zombie o un loco, a menos que haya "humo para desinfectar/ahuyentar" o alguien vigile. No: mejor y más limpio → El chofer **sale corriendo hacia el fondo de la estación** a buscar a su muerto prófugo para no perder el bono del traslado, dejando la ventana de la casilla abierta por un momento, PERO el surtidor pide una ficha/clave o el bidón está vacío y el surtidor tiene candado.
   5. **Giro mejorado sin robo:** Nancy dejó la cartera en la estación cuando fue a cargar. Cristian le da la cartera al chofer diciendo *"El muerto que buscás se descartó esto en la zanja"*. El chofer, desesperado por cerrar el caso de Juan Pérez y cobrar el traslado sin que lo echen, agarra la cartera como "pertenencia del occiso" o te da una "carga de gasoil oficial de emergencia" a cambio de que vos y Wipi firmen como testigos de que el muerto se fue caminando solo (así él no devuelve la plata del viaje a la morgue).
   - *Revisión dura:* Es más redondo el **Alternativa D2 (abajo)** para usar los 9 verbos sin tanto diálogo.
 
-### Alternativa D (Definitiva) · "El flete de Gardel y la cartera de Nancy" (Estación + Casa de Pincho)
+### Alternativa D (Definitiva) · "El flete de Gardel y la cartera de Nancy" (Estación + Casa de Papá Cristian)
 - **Precedente clásico:** *Full Throttle* — el puzzle del **remolque de combustible en la torre de agua (Fuel Tower)** + el viejo de los recuerdos (hacer sonar la sirena para que el guardia abandone el puesto y chupar el combustible con la manguera).
 - **Paso a paso:**
   1. El surtidor de gasoil de la estación está **sin corriente/bloqueado desde adentro** y el chofer solo carga "a vehículos oficiales o pago contado".
   2. En el mostrador de la estación quedó **la cartera de Nancy** (canon). Cristian no le quiere robar la plata a una maestra del pueblo, pero al `Mirar` la cartera ve que asoma un **"Vale por 20 litros de Gasoil Municipal"** (o la plata justa, pero solo la usaría si puede reponerla o si es un vale que a Nancy no le sirve porque tiene auto a nafta). Si querés usar la plata directo: el chofer no te deja tocar la cartera porque *"la dejó la seño Nancy y yo la cuido"*.
-  3. Para sacar al chofer de la casilla, usás el **Borrador A mejorado**: le decís que viste a su muerto ("Juan Pérez") metiéndose en la caja térmica del **camioncito Ford 4000 de Pincho** (o atrás de la estación) y te describís a vos mismo.
+  3. Para sacar al chofer de la casilla, usás el **Borrador A mejorado**: le decís que viste a su muerto ("Juan Pérez") metiéndose en la caja térmica del **camioncito Ford 4000 de Papá Cristian** (o atrás de la estación) y te describís a vos mismo.
   4. El chofer igual duda en ir solo porque es cagón y medio vago. Acá entra **Wipi**: Cristian usa a Wipi escondida cerca de la ambulancia (o desde el inventario) para gritar con voz de ultratumba jamaiquina: *"¡Devolveme los zapatos, gordo, que en el más allá hace frío!"* (en la morgue suelen sacarles cosas, o simplemente *"¡Soy Juan Pérez, llevame a Bahía!"*).
   5. El chofer escucha una voz saliendo de la nada, entra en pánico burocrático (*"¡Se despertó el traslado!"*), sale corriendo de la casilla hacia la ruta/ambulancia, y Cristian entra a la casilla a **Tirar de la palanca del surtidor** (o **Coger las llaves del candado del surtidor**) y llena el `item_bidon`.
 
@@ -89,7 +89,7 @@ Acá tenés la auditoría de los tres borradores y las propuestas nuevas, calzad
   2. La tapa del tanque de la ambulancia está del lado de la ventana de la casilla: el chofer te ve si te acercás con el bidón. Además, el chofer escucha por el parlante de la estación a **Kelin Duma (música IA)** que lo mantiene despierto en su doble turno.
   3. Vas a **Lo de Jim**. Jim compró por internet un **"Sifoneador Automático USB para Acuarios"** (porque estaba en oferta y pensó que servía para enfriar la birra, aunque no tiene peces). Te lo da si lo ayudás o después de hackear el parlante de lo de Jim con el `item_mp3`.
   4. El sifoneador USB no tiene dónde enchufarse en la calle... salvo en el **puerto USB del estéreo de la ambulancia** (o conectándolo al propio `item_mp3` de Cristian como batería portátil: `Usar MP3 con Sifoneador`).
-  5. En la estación, usás el `item_mp3` (o le pedís a Pincho un cassette/tema de **Gardel** cuando Pincho recupera la memoria en su casa) en el parlante de la estación. En vez de rock, ponés un **tango lentísimo o un nocturno** (o Wipi usa el `item_porro_encendedor_y_cogolo` cerca de la ventilación de la casilla). El chofer, agotado por sus dos trabajos y sin el ritmo artificial de Kelin Duma, cabecea y se duerme sobre el mostrador.
+  5. En la estación, usás el `item_mp3` (o le pedís a Papá Cristian un cassette/tema de **Gardel** cuando Papá Cristian recupera la memoria en su casa) en el parlante de la estación. En vez de rock, ponés un **tango lentísimo o un nocturno** (o Wipi usa el `item_porro_encendedor_y_cogolo` cerca de la ventilación de la casilla). El chofer, agotado por sus dos trabajos y sin el ritmo artificial de Kelin Duma, cabecea y se duerme sobre el mostrador.
   6. Usás el sifoneador de Jim + `item_bidon` en el tanque de la ambulancia (`Cristian: "Ya estuve muerto una vez hoy, ni loco chupo la manguera"`).
 
 ---
@@ -102,13 +102,13 @@ Comparando contra el benchmark (*Monkey Island 1* tiene ~1,3 puzzles por escenar
   - **Por qué:** Meter 5 NPCs nuevos con árboles de diálogo y trasfondo (y encima amigos reales del autor a los que vas a querer escribirles mucho texto) para sacar **un solo ítem** (la bomba o ganar al truco) te hunde la densidad a **0,3 puzzles por pantalla**. El jugador se va a comer 25 minutos de cháchara en un club y en un patio tomando mate y se va a olvidar de que tenía que poner en marcha un camión.
 - **Veredicto de alcance:**
   1. **NO sumes `esc_la_sede` ahora**, salvo que ahí también se resuelva otro objetivo troncal (como conseguir un instrumento o a un miembro de la banda).
-  2. **Elegí UNO solo de los dos escenarios nuevos, y mi voto es `esc_casa_jim`**, pero **solo si en Lo de Jim ya están Jim y Frames y ese escenario sirve TAMBIÉN para el objetivo de "recuperar la vieja banda"**. Si Lo de Jim cumple doble función (conseguir la herramienta para el gasoil + reclutar/despertar a los músicos con el MP3), la densidad sube a 2 o 3 puzzles en esa pantalla y ahí sí rinde como en *Day of the Tentacle*. Si en cambio los músicos recién se reclutan en otro capítulo, resolvé todo el gasoil entre **Casa de Pincho (`esc_casa_padres_cristian`) y la Estación (`esc_felipe_sola_estacion_servicio`)**.
+  2. **Elegí UNO solo de los dos escenarios nuevos, y mi voto es `esc_casa_jim`**, pero **solo si en Lo de Jim ya están Jim y Frames y ese escenario sirve TAMBIÉN para el objetivo de "recuperar la vieja banda"**. Si Lo de Jim cumple doble función (conseguir la herramienta para el gasoil + reclutar/despertar a los músicos con el MP3), la densidad sube a 2 o 3 puzzles en esa pantalla y ahí sí rinde como en *Day of the Tentacle*. Si en cambio los músicos recién se reclutan en otro capítulo, resolvé todo el gasoil entre **Casa de Papá Cristian (`esc_casa_padres_cristian`) y la Estación (`esc_felipe_sola_estacion_servicio`)**.
 
 ---
 
-## 4. La combinación recomendada (3+ pasos con Wipi y Pincho)
+## 4. La combinación recomendada (3+ pasos con Wipi y Papá Cristian)
 
-Esta es la arquitectura que te recomiendo dejar en el GDD porque **no tiene moon logic, usa tus mejores chistes de los borradores A y C, respeta los 9 verbos e involucra a Pincho y a Wipi de forma obligatoria**:
+Esta es la arquitectura que te recomiendo dejar en el GDD porque **no tiene moon logic, usa tus mejores chistes de los borradores A y C, respeta los 9 verbos e involucra a Papá Cristian y a Wipi de forma obligatoria**:
 
 ### Nombre del Macro-Puzzle: `"El tanque oficial y la voz del más allá"`
 **Escenarios:** `esc_casa_padres_cristian` (+ `_frente`), `esc_felipe_sola_estacion_servicio` y `esc_casa_jim`.
@@ -116,9 +116,9 @@ Esta es la arquitectura que te recomiendo dejar en el GDD porque **no tiene moon
 1. **El problema claro (Estación):** Cristian necesita gasoil para el Ford 4000. En la estación, el surtidor de gasoil tiene un cartel de *"SIN GASOIL HASTA EL MARTES (solo nafta)"*. Pero ahí estacionada está la **ambulancia**, que es gasolera y el chofer acaba de llenarle el tanque con el último fondo de reserva. El objetivo real es **sifonear la ambulancia**, pero:
    - a) El chofer está al lado vigilando.
    - b) Cristian se niega a chupar la manguera a pulmón (*"Ya estuve muerto una vez hoy"*).
-2. **Paso 1 — Pincho y las pilas / la pera de goma (Casa de Pincho):**
-   - Para que Pincho reaccione y suelte lo que tiene en la mano (el control remoto de la tele que está al mango, o las llaves del galpón/camioncito), Cristian usa el `item_mp3` en el parlante de la casa para sacar a Kelin Duma y poner el tango que escuchaba con Wipi.
-   - Pincho recuerda la música, se emociona con Gardel, deja de mirar la tele fija y te habilita las `item_llaves_camioncito`, el `item_bidon` vacío y el **control remoto (con pilas)** (y de paso baja el volumen infernal de la tele, gran micro-recompensa).
+2. **Paso 1 — Papá Cristian y las pilas / la pera de goma (Casa de Papá Cristian):**
+   - Para que Papá Cristian reaccione y suelte lo que tiene en la mano (el control remoto de la tele que está al mango, o las llaves del galpón/camioncito), Cristian usa el `item_mp3` en el parlante de la casa para sacar a Kelin Duma y poner el tango que escuchaba con Wipi.
+   - Papá Cristian recuerda la música, se emociona con Gardel, deja de mirar la tele fija y te habilita las `item_llaves_camioncito`, el `item_bidon` vacío y el **control remoto (con pilas)** (y de paso baja el volumen infernal de la tele, gran micro-recompensa).
 3. **Paso 2 — La compra inútil de Jim (Lo de Jim):**
    - En lo de Jim, Cristian intenta pedir una manguera. Jim le da su última compra compulsiva de internet: una **bomba de trasvase a pilas** (nueva en caja, sin pilas).
    - En el inventario: `Usar Control Remoto (o Pilas) con Bomba de Trasvase` -> tenés la bomba andando.
@@ -133,9 +133,9 @@ Esta es la arquitectura que te recomiendo dejar en el GDD porque **no tiene moon
 
 **Por qué esta combinación gana:**
 - Usa el **mejor diálogo del Borrador A** (describirse a uno mismo) sin la estupidez de dejar una maceta atendiendo una YPF.
-- Usa la **cadena física del Borrador C** (bomba de Jim + pilas de Pincho + chiste de no chupar manguera) que es jugabilidad pura de inventario, no solo cháchara.
+- Usa la **cadena física del Borrador C** (bomba de Jim + pilas de Papá Cristian + chiste de no chupar manguera) que es jugabilidad pura de inventario, no solo cháchara.
 - Le da a **Wipi** un rol activo que explota su naturaleza (hablar sin que sospechen que el sonido viene de una planta) en vez de un minijuego de truco confuso.
-- Le da a **Pincho** un beat emotivo con el tango que encima destraba dos cosas (camioncito + pilas).
+- Le da a **Papá Cristian** un beat emotivo con el tango que encima destraba dos cosas (camioncito + pilas).
 
 ---
 

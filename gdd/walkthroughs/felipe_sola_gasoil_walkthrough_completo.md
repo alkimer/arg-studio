@@ -8,7 +8,9 @@
 >
 > **Verbos:** los seis de la rueda implementada en Adventure Creator — `Mirar`, `Examinar`, `Usar`, `Empujar`, `Hablar` y `Agarrar`. Abrir un cajón, una caja o una tapa se hace con `Usar`. Combinar es `Usar` *objeto* con *objeto*.
 >
-> **Revisión 4, 19 de noviembre de 2026 — alternativa 6 aprobada por el autor.** El control de Pincho reemplaza a la bomba que calzaba la mesa de Jim. Sus pilas alimentan la bomba. Los pasos 19 a 27 desarrollan la solución vigente. El teléfono público está separado de las reposeras y su repisa sirve para la llamada de Wipi.
+> **Revisión 4, 19 de noviembre de 2026 — alternativa 6 aprobada por el autor.** El control de Papá Cristian reemplaza a la bomba que calzaba la mesa de Jim. Sus pilas alimentan la bomba. Los pasos 19 a 27 desarrollan la solución vigente. El teléfono público está separado de las reposeras y su repisa sirve para la llamada de Wipi.
+>
+> **Revisión 5, 20 de noviembre de 2026 — flujo C del living aprobado por el autor.** 📗 Se hackea el **parlante** del papá, no la tele. La tele solo pasa a Kelin y se apaga con su botón rojo, porque la tecla del control no anda. Con rock, Pincho pide cortarlo y la tele sigue prendida. Con un tango, Pincho pide apretar el botón rojo; con la tele apagada recupera la memoria y recién ahí suelta el control. Se agregaron tres pistas para el móvil del tango: Pincho casi tararea, Wipi une la tele con el olvido y Cristian dice el plan al cargar el pendrive. Discusión en `gdd/opiniones/2026-11-20_control_tele_parlante_living_gemini.md`. Pasos 7 a 9 y 11, y las tablas de las secciones 14 y 15.
 
 ## 1. Punto de partida y decisiones de esta versión
 
@@ -17,13 +19,13 @@ Cristian llegó a Felipe Solá escondido en la ambulancia y salió sin que el ch
 ### Base de la historia 📗
 
 - Wipi no fue afectado por el Evento. Conoce la existencia de la tapera y sabe que allí quedan instrumentos y equipos.
-- Wipi vio que Pincho entregó las cajas de La Babosa a Palito. Recuerda que la entrada se relaciona con «un tango de un caballo», pero olvidó el título.
-- Pincho es amnésico. Cualquier tango del pendrive del cajón puede devolverle la memoria. Entonces identifica *Por una cabeza*.
+- Wipi vio que Papá Cristian entregó las cajas de La Babosa a Palito. Recuerda que la entrada se relaciona con «un tango de un caballo», pero olvidó el título.
+- Papá Cristian es amnésico. Cualquier tango del pendrive del cajón puede devolverle la memoria. Entonces identifica *Por una cabeza*.
 - El reproductor de Cristian puede reemplazar a Kelin en los aparatos del escenario. En esta casa, Kelin suena en la tele.
-- Pincho presta el camioncito, un Ford 4000 gasolero con caja térmica. Está sin combustible.
+- Papá Cristian presta el camioncito, un Ford 4000 gasolero con caja térmica. Está sin combustible.
 - La estación está sin gasoil. La ambulancia tiene combustible y se obtiene con la bomba que entrega Jim.
 - Jim y Frames toman mate afuera de la casa de Jim. Jim sabe electrónica y compra por internet cosas que no necesita.
-- 📗 **Alternativa 6, aprobada el 19 de noviembre de 2026.** La bomba calza una pata de su mesita. Cristian la sustituye por el control vacío de Pincho, conserva las pilas y obtiene la bomba con su manguerita.
+- 📗 **Alternativa 6, aprobada el 19 de noviembre de 2026.** La bomba calza una pata de su mesita. Cristian la sustituye por el control vacío de Papá Cristian, conserva las pilas y obtiene la bomba con su manguerita.
 - El autor eligió desarrollar una llamada de falso proveedor. Cristian necesita dejar a Wipi manteniendo la conversación para poder ir solo a la estación.
 - El autor sugirió un teléfono público afuera de lo de Jim, comprado por él.
 - El fantasma de Wipi en la puerta trasera (`pz_el_muerto_que_habla`) quedó **descartado**. La llamada es `pz_la_llamada_falsa`.
@@ -78,9 +80,9 @@ Este intento muestra por qué tiene sentido usar las llaves que Cristian ya llev
 
 **Acción** — `Usar` las llaves de la casa con la puerta.
 
-Cristian entra. Pincho está sentado mirando Kelin Duma. Wipi está en su maceta.
+Cristian entra. Papá Cristian está sentado mirando Kelin Duma. Wipi está en su maceta.
 
-> **Pincho**, sin darse vuelta — Cerrá, que entra frío.
+> **Papá Cristian**, sin darse vuelta — Cerrá, que entra frío.
 
 Si se abre antes la caja térmica y se encuentra el bidón, se permite recogerlo. En ese caso se omite su adquisición más adelante.
 
@@ -112,7 +114,7 @@ La primera parte establece el vínculo y el dato de la servilleta. El remate de 
 >
 > **Wipi** — Antes te decía hasta quién había tosido en la grabación.
 
-**Lo que puede deducir el jugador** — Pincho es una fuente razonable para identificar el tango. El destino es López Lecube porque allí está la entrada que lleva a los instrumentos.
+**Lo que puede deducir el jugador** — Papá Cristian es una fuente razonable para identificar el tango. El destino es López Lecube porque allí está la entrada que lleva a los instrumentos.
 
 ### Paso 6 — Llevar a Wipi
 
@@ -128,55 +130,88 @@ Antes de recogerlo, Wipi dice en la charla de despedida que quiere acompañar a 
 
 Wipi pasa al inventario. Se puede `Hablar` con él desde allí. Si se intenta salir sin recogerlo, llama a Cristian y permite volver a buscarlo.
 
-### Paso 7 — Preguntar a Pincho por el tango
+### Paso 7 — Preguntar a Papá Cristian por el tango
 
-**Acción** — `Hablar` con Pincho y elegir «¿Te acordás de un tango de un caballo?».
+**Acción** — `Hablar` con Papá Cristian y elegir «¿Te acordás de un tango de un caballo?».
 
-> **Pincho** — ¿Un qué?
+> **Papá Cristian** — ¿Un qué?
 >
 > **Cristian** — Un tango. Gardel.
 >
-> **Pincho** — Gardel… Me suena el nombre.
+> **Papá Cristian** — Gardel… Me suena el nombre. Me suena… ta-ra-rá, ta-ra… No. Se fue.
+>
+> **Wipi** — Ponía tangos todas las tardes. Tenía un pendrive en ese cajón. Desde que la tele le pasa a ese Kelin, no se acuerda ni de lo que cenó.
 
 Se hace visible la pérdida de memoria. La respuesta no revela el título que busca el jugador.
 
-**Pista contextual al preguntar a Wipi cómo ayudarlo**
-
-> **Wipi** — Ponía tangos todas las tardes. Tenía un pendrive en ese cajón.
+📗 **El móvil del tango** (2026-11-20). El tarareo muestra que la música sigue adentro de Pincho y que algo la puede despertar. Wipi une la tele de Kelin con el olvido y señala el cajón. El jugador deduce: si el viejo escucha sus tangos, se puede acordar del título. Leer los títulos no alcanza, porque *Por una cabeza* no dice «caballo»: eso lo sabe Pincho.
 
 Se puede descubrir el pendrive mirando y abriendo el mueble antes de pedir la pista.
 
 ### Paso 8 — Encontrar los tangos
 
-**Acciones** — `Usar` el cajón del mueble para abrirlo y `Agarrar` el pendrive.
+**Acción** — `Usar` el cajón del mueble. El cajón tiene `Mirar`, `Examinar` y `Usar`; no tiene `Agarrar`.
 
-> **Cristian** — Tangos. Acá están todos.
+Se ve el primer plano del cajón abierto con el pendrive.
 
-**Acción** — `Usar` el pendrive con el reproductor.
+> **Cristian** — El pendrive de tangos de mi papá. Me lo llevo.
 
-Se agregan los tangos al catálogo, incluido *Por una cabeza*. La interfaz confirma que se cargaron y permite volver a elegir una canción.
+Dos segundos después suena el ruido del inventario, el pendrive pasa a Cristian y el primer plano cambia al cajón vacío.
 
-### Paso 9 — Ponerle un tango a Pincho
+📗 **Pista del puerto** (autor, 2026-11-20) — `Examinar` el reproductor en el inventario, en cualquier momento:
 
-**Acción** — `Usar` el reproductor con la tele y elegir cualquier tango del pendrive.
+> **Cristian** — Mi reproductor. Tiene un puerto USB al costado: se le puede cargar música desde un pendrive.
 
-Se reemplaza Kelin. Pincho deja de mirar la pantalla como antes y reconoce la música.
+Con los tangos ya cargados dice «Ya tiene los tangos del viejo, cargados desde el pendrive.» `Usar` el pendrive solo responde «Así solo no suena. Tiene que ir al reproductor.»
 
-> **Pincho** — …¿Cuánto hace que no escuchaba esto?
+**Acción** — `Usar` el pendrive con el reproductor. Se carga el tango de Gardel (`StreamingAssets/Musica/Tangos/CARLOS GARDEL – tango.mp3`).
 
-Pincho queda rememorante. La escena no obliga a escuchar el tema completo para avanzar. Al cerrar la breve secuencia, vuelve por un instante el audio de la tele y Pincho la apaga.
+> **Cristian** — Tangos cargados. Si el viejo los escucha, capaz se acuerda del del caballo.
 
-> **Pincho** — ¿Y yo escuchaba esto todo el día?
+Se agregan los tangos al catálogo, incluido *Por una cabeza*. Cristian dice el plan en voz alta: el jugador confirma que va por buen camino.
 
-Deja el control sobre la mesita.
+### Paso 9 — Ponerle un tango a Papá Cristian 📗 (flujo C, 2026-11-20)
 
-**Intento alternativo** — si se pone rock antes que un tango, Pincho dice «Apagá eso, nene». El reproductor y sus canciones siguen disponibles para probar otra opción.
+**Acción** — con el reproductor, tirarle el rayo al **parlante** del mueble y elegir cualquier tango del pendrive. El parlante empieza a sonar y le salen ondas.
+
+> **Papá Cristian** — Pará… ¿qué es eso? Apretá el botón rojo de la tele, que la tecla del control no funciona.
+
+**Acción** — `Usar` la tele.
+
+> **Cristian** — Botón rojo. Chau, Kelin.
+
+La tele queda negra y muda. Solo se oye el tango.
+
+> **Papá Cristian** — …Ahora sí. Ahora se escucha.
+>
+> **Papá Cristian** — Esto es un tango. Con bandoneón y todo.
+>
+> **Papá Cristian** — Yo esto lo bailaba con tu vieja en el club. Los sábados.
+>
+> **Papá Cristian** — ¿Cuánto hace que no escuchaba música, nene? ¿Qué me pasó?
+>
+> **Cristian** — Kelin Duma te pasó, pa.
+>
+> **Papá Cristian** — Años mirando a ese Kelin… y me olvidé de lo que era la música.
+
+Papá Cristian recupera la memoria. La escena no obliga a escuchar el tema completo.
+
+**Intentos alternativos**
+
+| Intento | Respuesta |
+|---|---|
+| Rock (u otra música que no sea tango) en el parlante | **Papá Cristian** — ¿Qué es ese ruido a lata? ¿Es lo nuevo de Kelin Duma? En mi época la música tenía bandoneón. ¡Cortá eso, nene! **Cristian** — Bueno, bueno… Cristian corta el parlante y la tele sigue con Kelin. «Bandoneón» empuja hacia el tango. |
+| `Usar` la tele antes de que Pincho lo pida | **Papá Cristian** — No me la apagues, que estoy mirando. |
+| Tirarle el rayo a la tele, o `Usar` el reproductor con la tele | **Cristian** — El rayo rebota en la tele. El parlante del viejo, en cambio… |
+| Examinar el parlante | **Cristian** — Enchufado y prendido. Lo único que le falta es música. |
+
+Qué cuenta como tango: cualquier tema de la carpeta *Tangos* o con «tango» en el nombre del archivo.
 
 ### Paso 10 — Obtener el título y el transporte
 
-**Acción** — `Hablar` con Pincho sobre el tango del caballo.
+**Acción** — `Hablar` con Papá Cristian sobre el tango del caballo.
 
-> **Pincho** — *Por una cabeza*. Gardel.
+> **Papá Cristian** — *Por una cabeza*. Gardel.
 >
 > **Wipi** — ¡Esa! Esa dijo Palito.
 
@@ -184,21 +219,33 @@ Deja el control sobre la mesita.
 
 **Acción** — elegir «Necesito ir a López Lecube».
 
-> **Pincho** — Llevate el camioncito. Pero no tiene una gota de gasoil. Y plata no tengo. Bidón hay en la caja térmica.
+> **Papá Cristian** — Llevate el camioncito. Pero no tiene una gota de gasoil. Y plata no tengo. Bidón hay en la caja térmica.
 
-Pincho entrega las llaves del camioncito.
+Papá Cristian entrega las llaves del camioncito.
 
 **Objetivo inmediato** — conseguir gasoil para el Ford 4000.
 
 ### Paso 11 — El control, adquisición opcional anticipada
 
-**Acciones** — `Mirar` el control en la mesita, `Agarrar` el control y, en el inventario, `Usar` el control para abrir la tapa.
+El control está a la vista sobre la mesita, al lado del sillón, desde el principio.
 
-> **Pincho** — Llevátelo. No la prendo más.
+**Acción** — `Examinar` el control.
+
+> **Cristian** — El control de la tele. Tiene la tecla roja hundida hasta el fondo, como si hubieran querido matar a Kelin Duma con el pulgar.
+
+Planta que la tecla de apagar no anda.
+
+**Antes del tango** — `Agarrar` el control:
+
+> **Papá Cristian** — Dejalo ahí, che. Es lo único que me queda para bajarle el volumen cuando este muchacho grita mucho.
+
+**Después del tango** — `Agarrar` el control y, en el inventario, `Usar` el control para abrir la tapa. `Examinar` en el inventario muestra el reverso con las dos pilas.
+
+> **Papá Cristian** — Llevátelo. No la prendo más.
 >
 > **Cristian**, al abrirlo — Dos pilas AA.
 
-El jugador obtiene las pilas. Antes de que Pincho apague la tele, intentar agarrarlo produce «El control no se toca».
+El jugador obtiene las pilas.
 
 Si el jugador lo deja, más adelante descubrirá para qué necesita las pilas y tendrá una razón para regresar. El recorrido acepta ambas conductas.
 
@@ -326,7 +373,7 @@ Cristian se aparta y conserva los objetos. La respuesta presenta el segundo prob
 
 Jim y Frames toman mate en reposeras junto a una mesita de camping. Una pata perdió su taco y está apoyada sobre la carcasa rígida de una mini bomba de trasvase. La manguerita asoma por debajo. El termo y el mate están sobre la mesa y se usan a mano.
 
-El teléfono público que compró Jim está afuera de la casa, separado de las reposeras. Su repisa tiene lugar para la maceta de Wipi cuando atienda después. El parlante pasa Kelin.
+El teléfono público azul y turquesa que compró Jim está al lado del árbol, separado de las reposeras y de frente a la cámara. Su cable se ve en la vereda y se mete por debajo de la persiana metálica de la casa. El teléfono deja libre el paso por la reja lateral. La repisa azul con el logo de Entel es horizontal y tiene suficiente profundidad para apoyar la maceta de Wipi. Al principio está vacía. El parlante pasa Kelin.
 
 > **Jim** — Mirá quién apareció.
 >
@@ -380,15 +427,15 @@ El acercamiento muestra la carcasa rígida y plana sosteniendo la pata, la mangu
 
 El jugador conserva todos sus objetos. El intento muestra por qué hace falta reemplazar el apoyo. Se puede resolver sin probar este fallo.
 
-**Deducción disponible** — el control de Pincho tiene una carcasa firme de grosor parecido. Sus pilas pueden alimentar la bomba y el cuerpo vacío puede seguir sosteniendo la pata.
+**Deducción disponible** — el control de Papá Cristian tiene una carcasa firme de grosor parecido. Sus pilas pueden alimentar la bomba y el cuerpo vacío puede seguir sosteniendo la pata.
 
-### Paso 23 — Preparar el control de Pincho
+### Paso 23 — Preparar el control de Papá Cristian
 
 **Acción** — `Usar` el control en inventario para abrir la tapa y extraer las pilas. La interacción lo vuelve a cerrar y conserva el cuerpo como **Control sin pilas**.
 
 > **Cristian** — Las pilas para la bomba. Y esto todavía sirve de calza.
 
-Si el control quedó en la casa, el jugador vuelve a buscarlo ahora. Desde que Pincho apagó la tele está sobre la mesita y permite llevárselo. Esta visita tiene una motivación concreta, conseguir el reemplazo y la energía que acaba de descubrir.
+Si el control quedó en la casa, el jugador vuelve a buscarlo ahora. Desde que Papá Cristian apagó la tele está sobre la mesita y permite llevárselo. Esta visita tiene una motivación concreta, conseguir el reemplazo y la energía que acaba de descubrir.
 
 Si ya extrajo las pilas al principio, puede usar el cuerpo vacío directamente. Si intenta colocar el control completo bajo la pata, la secuencia del intercambio muestra la extracción antes de dejarlo. Se conserva el mismo resultado y nunca quedan las pilas bloqueadas debajo de la mesa.
 
@@ -518,7 +565,7 @@ Antes de colocarlo se representa la propuesta.
 
 Wipi acepta quedarse. Su separación temporal es parte de un plan compartido y el regreso por él cierra el pequeño arco.
 
-Cristian coloca la maceta en la repisa del teléfono. El auricular queda junto a la cara de Wipi. El objeto sale del inventario y el personaje aparece en la escena.
+Cristian coloca la maceta en la repisa del teléfono. El auricular queda junto a la cara de Wipi. El objeto sale del inventario y el personaje aparece en la escena. Wipi sostendrá la llamada para mantener ocupados al chofer de la ambulancia y al vendedor de combustible mientras Cristian va por el gasoil.
 
 ### Paso 32 — Repetir la llamada y pasarla a Despacho
 
@@ -648,7 +695,7 @@ El jugador sale del tramo con su objetivo narrativo claro, encontrar la entrada 
 |---|---|---|
 | Frente | Usar llaves con puerta | Entrar a casa |
 | Casa | Hablar con Wipi y agarrarlo | Tapera, iglesia, tango del caballo y compañero |
-| Casa | Hablar con Pincho, abrir cajón, agarrar pendrive, cargar tangos y reproducir uno | Pincho recuerda |
+| Casa | Hablar con Papá Cristian, usar el cajón, cargar el pendrive, tirarle un tango al parlante y apagar la tele con el botón rojo | Papá Cristian recuerda |
 | Casa | Preguntar por tango y viaje | *Por una cabeza*, llaves del Ford y objetivo del gasoil |
 | Casa/frente | Agarrar control si se desea, abrirlo, abrir caja térmica y agarrar bidón | Pilas anticipadas y recipiente vacío |
 | Estación | Mirar cartel, hablar con chofer, leer pizarra y teléfono | Gasoil en ambulancia, La Reserva, faltante y número de estación |
@@ -666,9 +713,11 @@ El jugador sale del tramo con su objetivo narrativo claro, encontrar la entrada 
 
 | Intento del jugador | Respuesta y continuidad |
 |---|---|
-| Agarrar el control antes del tango | Pincho lo impide. Después de apagar la tele queda disponible. |
+| Agarrar el control antes del tango | Papá Cristian lo impide: lo usa para el volumen. Queda disponible cuando recupera la memoria. |
+| Poner rock en el parlante | Papá Cristian pide cortarlo («En mi época la música tenía bandoneón»). Cristian lo corta y la tele sigue prendida. |
+| Apagar la tele antes del tango | «No me la apagues, que estoy mirando.» |
 | Encontrar antes el pendrive o el bidón | Se pueden recoger y usar cuando corresponda. Se omiten pistas ya resueltas. |
-| Elegir otro tango del pendrive | Pincho recuerda igual. Él identifica el título específico al preguntarle por el caballo. |
+| Elegir otro tango del pendrive | Papá Cristian recuerda igual. Él identifica el título específico al preguntarle por el caballo. |
 | Pedirle combustible al chofer para el Ford | Cristian no tiene plata. Chofer — «Nafta tengo, pero se paga. Y ese Ford es gasolero». No pasa nada más. |
 | Usar bidón sin equipo | Cristian expresa que necesita una forma de pasar el líquido. |
 | Usar bomba sin pilas | Se indica el compartimento para dos AA. Los objetos siguen disponibles. |
@@ -694,7 +743,7 @@ Las pistas salen al pedir ayuda o inspeccionar. Se omiten si el jugador ya resol
 
 | Atasco | Primera pista | Pista más explícita al volver a preguntar |
 |---|---|---|
-| Memoria de Pincho | «Antes ponía tangos todas las tardes». | «El pendrive estaba en ese cajón». |
+| Memoria de Papá Cristian | «Antes ponía tangos todas las tardes». | «El pendrive estaba en ese cajón». |
 | Conseguir bomba | «Jim vive comprando aparatos». | «Preguntale por algo para pasar líquidos». |
 | Bomba como calza | Jim necesita que la mesa siga firme. | Examinar el control describe su cuerpo rígido y un extremo de grosor adecuado. |
 | Alimentar bomba | Mirar indica dos AA. | Mirar el control de la casa describe el mismo tipo de pilas. |
@@ -708,7 +757,7 @@ Estos remates son opciones de escritura. Conviene seleccionar pocos y dejar resp
 
 | Momento | Remate posible |
 |---|---|
-| Timbre que Pincho no escucha | «Lo debe tener de adorno». |
+| Timbre que Papá Cristian no escucha | «Lo debe tener de adorno». |
 | Bidón con olor a pescado | Wipi — «El viejo guarda los recuerdos por aroma». |
 | Estación con dos trabajos | Chofer — «Acá el negocio es que alguien se quede. Sin nafta o para siempre». Usar solo si se quiere un tono más negro. |
 | Teléfono público de Jim | «¿Por qué afuera?» «Porque es público». |
@@ -730,10 +779,10 @@ El remate de la maceta es prescindible si hace que el chofer deba sospechar dema
 |---|---|---|
 | Llaves de casa | Ya las tiene Cristian | Entrar |
 | Servilleta | BAR 27 | Motivación de buscar a Wipi |
-| Reproductor | Ya lo tiene Cristian | Cargar tangos y recordar a Pincho; música general del escenario de Jim |
+| Reproductor | Ya lo tiene Cristian | Cargar tangos y recordar a Papá Cristian; música general del escenario de Jim |
 | Pendrive de tangos | Cajón | Agregar canciones |
 | Wipi | Casa | Compañero y relevo en la llamada |
-| Llaves del Ford | Pincho | Arrancar el vehículo |
+| Llaves del Ford | Papá Cristian | Arrancar el vehículo |
 | Bidón | Caja térmica | Vacío, equipo preparado, lleno y vacío después de cargar |
 | Control | Mesita tras el tango | Extraer las pilas y dejar la carcasa cerrada como calza en lo de Jim |
 | Dos pilas AA | Control | Alimentar bomba |
@@ -745,7 +794,7 @@ Los datos telefónicos se conservan en el menú de llamadas. El control mantiene
 
 | Lugar | Elementos necesarios |
 |---|---|
-| Casa | Tele con Kelin y apagada, Pincho, Wipi recogible, cajón con pendrive, control antes y después del tango |
+| Casa | Tele con Kelin y apagada, Papá Cristian, Wipi recogible, cajón con pendrive, control antes y después del tango |
 | Frente | Ford 4000, caja térmica abrible, bidón recogible, estado de combustible |
 | Estación | SIN GASOIL, número de teléfono, pizarra, chofer afuera y adentro, teléfono interior, tanque interactuable |
 | Vereda de Jim | Jim y Frames, mesita con pata corta, bomba como calza y control como reemplazo, termo común, parlante, teléfono público separado de las reposeras y repisa para Wipi |
@@ -753,7 +802,7 @@ Los datos telefónicos se conservan en el menú de llamadas. El control mantiene
 
 ### Persistencia y continuidad
 
-Los estados mínimos distinguen a Pincho rememorante, tele apagada, tangos cargados, clave del órgano conocida, llaves disponibles, datos del proveedor aprendidos, número de estación aprendido, control vacío colocado bajo la mesa, pilas extraídas, bomba recibida y preparada, llamada inactiva o atendida por Wipi, ubicación de Wipi, bidón lleno y Ford cargado.
+Los estados mínimos distinguen a Papá Cristian rememorante, tele apagada, tangos cargados, clave del órgano conocida, llaves disponibles, datos del proveedor aprendidos, número de estación aprendido, control vacío colocado bajo la mesa, pilas extraídas, bomba recibida y preparada, llamada inactiva o atendida por Wipi, ubicación de Wipi, bidón lleno y Ford cargado.
 
 Mientras Cristian habla activamente con el chofer, la conversación ofrece la opción de transferencia. Si hay que usar inventario durante la llamada, se cierra la interfaz de conversación y se conserva el estado correspondiente antes de habilitar la interacción. Tras el relevo de Wipi, Cristian recupera navegación y verbos normales mientras la llamada existe como estado del mundo. Se implementa mediante las herramientas nativas de Adventure Creator descritas en `docs/ADVENTURE_CREATOR.md`.
 

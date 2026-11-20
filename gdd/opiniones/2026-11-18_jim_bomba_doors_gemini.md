@@ -97,7 +97,7 @@ Si lo rescatás del todo acá, perdés por goleada por tres motivos de diseño:
 2. **Desaprovechás la dupla con Frames:** Están sentados juntos. Si rescatás a Jim del todo y a Frames lo dejás lobotomizado al lado, la escena queda renga.
 3. **Cómo funciona como Primer Paso (y qué gana el juego):**
    - **Paso 1 (Acá, buscando la bomba):** El tema de The Doors / Intoxicados le **rompe la hipnosis de Kelin Duma**. Jim recupera su pulso, su carácter, se acuerda de por qué le dicen Jim y te da `item_bomba_pecera`. Pero todavía **no tiene su instrumento / no se acuerda de LA CANCIÓN o de La Babosa completa**. Queda en un estado de *"Che, me dejaste re manija con ese tema... siento que me falta algo en las manos"*.
-   - **Paso 2 (El rescate de la banda, más adelante):** Cuando ya resolviste lo de Pincho/la ambulancia y venís a armar la banda en serio para ir a la tapera, tenés que rescatar a **Jim y a Frames como dupla** (donde entra el chiste ya plantado de Guns N' Roses que lo hacía calentar a Frames). Ahí el jugador siente que lo que hizo en el Paso 1 tuvo consecuencias y preparó el terreno.
+   - **Paso 2 (El rescate de la banda, más adelante):** Cuando ya resolviste lo de Papá Cristian/la ambulancia y venís a armar la banda en serio para ir a la tapera, tenés que rescatar a **Jim y a Frames como dupla** (donde entra el chiste ya plantado de Guns N' Roses que lo hacía calentar a Frames). Ahí el jugador siente que lo que hizo en el Paso 1 tuvo consecuencias y preparó el terreno.
 
 ---
 

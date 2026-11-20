@@ -38,7 +38,7 @@
 ### `esc_casa_padres_cristian` — Casa de los papás de Cristian — interior (Felipe Solá) 🟢
 
 - **Puzzles:** `pz_la_tablatura` ⚫, `pz_por_una_cabeza` 🟢
-- **NPCs:** `npc_pincho`, `npc_tocho`, `npc_wip`
+- **NPCs:** `npc_papa_cristian`, `npc_tocho`, `npc_wip`
 - **Items en juego:** `item_gibson`, `item_llaves_camioncito`, `item_mp3`, `item_pendrive`
 
 ### `esc_casa_padres_cristian_frente` — Casa de los papás de Cristian — frente (Felipe Solá) 🟢
@@ -184,7 +184,7 @@
 | `npc_melo` | 🟡 | — | — |
 | `npc_nancy` | 🟢 | — | — |
 | `npc_palito` | 🟢 | `esc_la_tapera` | `pz_el_golpe_ritmico`, `pz_la_camioneta`, `pz_la_pared_secreta`, `pz_la_prueba_de_palito` |
-| `npc_pincho` | 🟢 | `esc_casa_padres_cristian` | `pz_el_camioncito`, `pz_el_muerto_que_habla`, `pz_la_llamada_falsa`, `pz_por_una_cabeza` |
+| `npc_papa_cristian` | 🟢 | `esc_casa_padres_cristian` | `pz_el_camioncito`, `pz_el_muerto_que_habla`, `pz_la_llamada_falsa`, `pz_por_una_cabeza` |
 | `npc_quinto` | ⚫ | — | — |
 | `npc_tatuana` | 🟡 | — | — |
 | `npc_tocho` | 🟢 | `esc_bar_27`, `esc_casa_infancia`, `esc_casa_jim`, `esc_casa_padres_cristian`, `esc_cementerio_felipe_sola`, `esc_felipe_sola_estacion_servicio`, `esc_iglesia_lopez_lecube`, `esc_la_sede`, `esc_la_tapera`, `esc_morgue_penna` | — |

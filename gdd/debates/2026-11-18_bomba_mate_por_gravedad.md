@@ -34,6 +34,6 @@ El termo debe ser un dispensador grande con canilla. La repisa lateral queda jun
 
 ## Qué se eligió para esta propuesta
 
-Se pasó a una deducción espacial corta. La cadena general del gasoil ya contiene el tango de Pincho, las pilas del control y la llamada al proveedor. El episodio de la bomba resuelve una necesidad de Jim mediante observación y manipulación. La recuperación musical de Jim sigue formando parte del arco del personaje y no es un requisito nuevo del préstamo en esta variante.
+Se pasó a una deducción espacial corta. La cadena general del gasoil ya contiene el tango de Papá Cristian, las pilas del control y la llamada al proveedor. El episodio de la bomba resuelve una necesidad de Jim mediante observación y manipulación. La recuperación musical de Jim sigue formando parte del arco del personaje y no es un requisito nuevo del préstamo en esta variante.
 
 El autor aún debe evaluar esta propuesta. El walkthrough desarrolla todas sus acciones y consecuencias, y conserva el resto del recorrido de la revisión anterior.

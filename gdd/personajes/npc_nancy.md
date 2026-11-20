@@ -14,7 +14,7 @@
 ## 1. Perfil conceptual
 
 - **Logline:** 🔴
-- **Rol narrativo:** 📗 la mamá de Cristian y la esposa de Pincho (`npc_pincho`). Cuando Cristian
+- **Rol narrativo:** 📗 la mamá de Cristian y la esposa de Papá Cristian (`npc_papa_cristian`). Cuando Cristian
   vuelve a la casa de sus papás, ella no está: está en el Negocio.
 - **Arquetipo y subversión:** 🔴
 
@@ -41,11 +41,11 @@
 ## 4. Trasfondo
 
 - **Trabajo:** 📗 es docente y además atiende el negocio de la familia. Trabaja todo el día.
-- **El Negocio:** 📗 el supermercado de pueblo que puso con Pincho con la plata de la indemnización
-  de él (ver `npc_pincho.md` sección 4).
+- **El Negocio:** 📗 el supermercado de pueblo que puso con Papá Cristian con la plata de la indemnización
+  de él (ver `npc_papa_cristian.md` sección 4).
 - **Secretos / información clave:** 🔴
 - **Relaciones:**
-  - 📗 **Pincho (`npc_pincho`)**, su esposo.
+  - 📗 **Papá Cristian (`npc_papa_cristian`)**, su esposo.
   - 📗 **Cristian (`npc_tocho`)**, su hijo. 🔴 Cómo es la relación.
 
 ## 5. Expresión visual y comportamiento

@@ -186,13 +186,13 @@
       "locacion_real": true,
       "personajes": [
         "npc_tocho",
-        "npc_pincho",
+        "npc_papa_cristian",
         "npc_wip"
       ],
       "puzzles": [
         "pz_por_una_cabeza"
       ],
-      "nota": "2026-11-18 (autor): Kelin Duma sale por LA TELE, no por la radio. Hotspots: tele, control remoto (apoyabrazos → mesita), cajón del aparador con el pendrive. || 2026-11-14 (autor): LA CASA SON DOS ESCENARIOS. Este es el INTERIOR: Pincho mirando la tele, Wipi y las demás cosas (el parlante de Pincho con Kelin, el cajón con el mp3 del tango, el disco de Gardel). El frente es esc_casa_padres_cristian_frente. || 2026-11-13 (autor): después de escapar de la ambulancia, Cristian va a la casa de sus papás. Ahí se encuentra con Pincho (charlas y puzzles a definir) y se reencuentra con WIP, su planta de faso (a definir).",
+      "nota": "2026-11-18 (autor): Kelin Duma sale por LA TELE, no por la radio. Hotspots: tele, control remoto (apoyabrazos → mesita), cajón del aparador con el pendrive. || 2026-11-14 (autor): LA CASA SON DOS ESCENARIOS. Este es el INTERIOR: Papá Cristian mirando la tele, Wipi y las demás cosas (el parlante de Papá Cristian con Kelin, el cajón con el mp3 del tango, el disco de Gardel). El frente es esc_casa_padres_cristian_frente. || 2026-11-13 (autor): después de escapar de la ambulancia, Cristian va a la casa de sus papás. Ahí se encuentra con Papá Cristian (charlas y puzzles a definir) y se reencuentra con WIP, su planta de faso (a definir).",
       "imagen": "output/escenarios/esc_casa_padres_cristian/living-trazo-alkimer.png"
     },
     "esc_casa_padres_cristian_frente": {
@@ -207,7 +207,7 @@
         "pz_entrar_a_la_casa",
         "pz_el_camioncito"
       ],
-      "nota": "2026-11-14 (autor): vista de frente. La puerta de entrada: se entra con llave. Se puede tocar el timbre, pero Pincho no escucha porque tiene la tele fuertísima. Estacionado afuera, el camioncito de Pincho (Ford 4000 / F-4000 gasolero, blanco, con caja térmica). Walkthrough: gdd/walkthroughs/felipe_sola_v1.md."
+      "nota": "2026-11-14 (autor): vista de frente. La puerta de entrada: se entra con llave. Se puede tocar el timbre, pero Papá Cristian no escucha porque tiene la tele fuertísima. Estacionado afuera, el camioncito de Papá Cristian (Ford 4000 / F-4000 gasolero, blanco, con caja térmica). Walkthrough: gdd/walkthroughs/felipe_sola_v1.md."
     },
     "esc_casa_jim": {
       "nombre": "Lo de Jim — Felipe Solá",
@@ -222,7 +222,7 @@
         "pz_el_control_de_la_mesa",
         "pz_la_llamada_falsa"
       ],
-      "nota": "2026-11-19 (autor, APROBADO): pz_el_control_de_la_mesa. Bomba bajo pata de mesita del mate; se sustituye por control vacío. Teléfono público separado de las reposeras. || 2026-11-18 (autor): 🟡 teléfono público que compró Jim por internet, afuera y con una repisa donde se apoya la maceta de Wipi (idea del autor). Desde ahí sale la llamada de pz_la_llamada_falsa. || 2026-11-18 (autor, propuesta 1): Jim le da a Cristian la bomba de pecera a pilas para sifonear la ambulancia. || 2026-11-14 (autor): la casa de Jim en Felipe Solá, el lugar donde siempre se juntan los amigos a charlar, escuchar música y tomar mate. Ahí Cristian encuentra a Frames y a Jim, los dos rescates. Puzzles a definir."
+      "nota": "2026-11-20 (autor): en el exterior, el teléfono público azul y turquesa queda al lado del árbol, de frente a la cámara. El cable pasa por debajo de la persiana metálica de la casa. La repisa se ve vacía al principio y luego recibe la maceta de Wipi para sostener la llamada y distraer al chofer de la ambulancia y al vendedor de combustible. El paso por la reja lateral queda libre. || 2026-11-19 (autor, APROBADO): pz_el_control_de_la_mesa. Bomba bajo pata de mesita del mate; se sustituye por control vacío. Teléfono público separado de las reposeras. || 2026-11-18 (autor): 🟡 teléfono público que compró Jim por internet, afuera y con una repisa donde se apoya la maceta de Wipi (idea del autor). Desde ahí sale la llamada de pz_la_llamada_falsa. || 2026-11-18 (autor, propuesta 1): Jim le da a Cristian la bomba de pecera a pilas para sifonear la ambulancia. || 2026-11-14 (autor): la casa de Jim en Felipe Solá, el lugar donde siempre se juntan los amigos a charlar, escuchar música y tomar mate. Ahí Cristian encuentra a Frames y a Jim, los dos rescates. Puzzles a definir."
     }
   },
   "personajes": {
@@ -349,15 +349,15 @@
       "nota": "Cadáver, desnudo, tapado con sábana, con etiqueta en el dedo y un papel pegado a su camilla. CERO animación, cero diálogo, cero walk cycle: es un prop con nombre. TRES FUNCIONES: (1) es la identidad que Cristian toma; (2) su papel es lo que el chofer verifica contra la lista; (3) SALE DEL HOSPITAL SIENDO CRISTIAN GUTIÉRREZ, lo que planta la lápida con el nombre de Tocho en esc_cementerio_felipe_sola. 🟡 'Juan Pérez' es el nombre genérico argentino, el equivalente a un NN. Si eso es deliberado —un cuerpo sin identificar al que el hospital le puso el nombre por defecto— entonces NADIE va a reclamarlo nunca, y con eso se cierra solo el agujero de que alguien descubra el cambio. Vale decidirlo. APROBADO por el autor 2026-08-27 (R21).",
       "ficha": "gdd/walkthroughs/morgue_v4.md"
     },
-    "npc_pincho": {
-      "nombre": "Pincho",
+    "npc_papa_cristian": {
+      "nombre": "Papá Cristian",
       "estado": "aprobado",
       "escenarios": [
         "esc_casa_padres_cristian"
       ],
-      "nota": "2026-11-14 (autor, 3): VA AL SHOW FINAL a ver a su hijo tocar en vivo por primera vez. || 2026-11-14 (autor, 2): recupera TODA la memoria con 'Por una cabeza' (Gardel), que está en un pendrive en la casa; queda REMEMORANTE. La misma melodía, tecleada en el órgano de la iglesia de López Lecube, abre la entrada a la tapera. || 2026-11-14 (autor): ES AMNÉSICO y recupera la memoria cuando Cristian le pone un tango con el MP3 en el parlante donde suena Kelin Duma; eso le da a Cristian la plata para el gasoil del camioncito (Ford 4000 gasolero, blanco, caja térmica). || 2026-11-14 (autor): Cristian NO le cuenta que se murió; Pincho no sabe nada. Le dio las cajas de La Babosa a Palito (el loco de los fierros viejos) y Wipi lo vio. || 2026-11-13 (autor): personaje homenaje — el papá del autor. En el juego, Cristian se lo encuentra en la casa de sus papás en Felipe Solá. Charlas y puzzles a definir. No inventar rasgos: preguntarle al autor.",
-      "ficha": "gdd/personajes/npc_pincho.md",
-      "imagen": "output/personajes/npc_pincho/referencias/pincho-concept-v4.png"
+      "nota": "2026-11-14 (autor, 3): VA AL SHOW FINAL a ver a su hijo tocar en vivo por primera vez. || 2026-11-14 (autor, 2): recupera TODA la memoria con 'Por una cabeza' (Gardel), que está en un pendrive en la casa; queda REMEMORANTE. La misma melodía, tecleada en el órgano de la iglesia de López Lecube, abre la entrada a la tapera. || 2026-11-14 (autor): ES AMNÉSICO y recupera la memoria cuando Cristian le pone un tango con el MP3 en el parlante donde suena Kelin Duma; eso le da a Cristian la plata para el gasoil del camioncito (Ford 4000 gasolero, blanco, caja térmica). || 2026-11-14 (autor): Cristian NO le cuenta que se murió; Papá Cristian no sabe nada. Le dio las cajas de La Babosa a Palito (el loco de los fierros viejos) y Wipi lo vio. || 2026-11-13 (autor): personaje homenaje — el papá del autor. En el juego, Cristian se lo encuentra en la casa de sus papás en Felipe Solá. Charlas y puzzles a definir. No inventar rasgos: preguntarle al autor.",
+      "ficha": "gdd/personajes/npc_papa_cristian.md",
+      "imagen": "output/personajes/npc_papa_cristian/referencias/papa-cristian-concept-v4.png"
     },
     "npc_wip": {
       "nombre": "WIP — la planta de faso de Cristian",
@@ -365,7 +365,7 @@
       "escenarios": [
         "esc_casa_padres_cristian"
       ],
-      "nota": "2026-11-18 (autor): en pz_la_llamada_falsa se queda en la repisa del teléfono de Jim sosteniendo la llamada (\"Despacho\") mientras Cristian va a la estación; después Cristian vuelve a buscarlo. || 2026-11-18 (autor): WIPI ES ÉL, un hombre. El autor a veces dice \"la\" porque es una planta, pero el personaje es masculino. || 2026-11-14 (autor, 3): sabe de la tapera porque vio desde la pieza cuando Pincho le dio las cajas de La Babosa a Palito. La tapera queda cerca de la iglesia de López Lecube pero no se ve entre los campos: en la iglesia se descubre el camino o la entrada. || 2026-11-14 (autor, 2): WIPI ES EL GUÍA DE LA MISIÓN: va a ayudar a Cristian a conseguir instrumentos y a recuperar su vieja banda (requisito para grabar LA CANCIÓN). Es él quien le dice que el único lugar que conoce donde todavía quedan instrumentos, equipos y algo de material es LA TAPERA, y los ayuda a llegar. || 2026-11-14 (autor): NO FUE AFECTADO POR EL EVENTO (recuerda la música) y es EL ÚNICO QUE PUEDE AYUDAR A CRISTIAN A ENCONTRAR LA TAPERA. Lo dice la servilleta del BAR 27: es el motivo del viaje a Felipe Solá. || 2026-11-14 (autor): ES VARÓN (\"Wipi\"), voz de jamaiquino, medio drogado y colgado pero divertido y entusiasmado. Lo escuchan todos. Después del reencuentro va SIEMPRE con Cristian. Fue su confidente y amigo; cuando Cristian se fue a Bahía Blanca lo dejó en su habitación de Felipe Solá y Wipi a veces le recrimina el abandono. Lo cuidó Pincho. Función más allá del humor: a definir (el autor evalúa meterle una IA que ayude). || 2026-11-13 (autor): la planta de marihuana de Cristian, que lo espera en la casa de sus papás. Componente secundario esencial de todo el juego, como el Burro en Shrek.",
+      "nota": "2026-11-18 (autor): en pz_la_llamada_falsa se queda en la repisa del teléfono de Jim sosteniendo la llamada (\"Despacho\") mientras Cristian va a la estación; después Cristian vuelve a buscarlo. || 2026-11-18 (autor): WIPI ES ÉL, un hombre. El autor a veces dice \"la\" porque es una planta, pero el personaje es masculino. || 2026-11-14 (autor, 3): sabe de la tapera porque vio desde la pieza cuando Papá Cristian le dio las cajas de La Babosa a Palito. La tapera queda cerca de la iglesia de López Lecube pero no se ve entre los campos: en la iglesia se descubre el camino o la entrada. || 2026-11-14 (autor, 2): WIPI ES EL GUÍA DE LA MISIÓN: va a ayudar a Cristian a conseguir instrumentos y a recuperar su vieja banda (requisito para grabar LA CANCIÓN). Es él quien le dice que el único lugar que conoce donde todavía quedan instrumentos, equipos y algo de material es LA TAPERA, y los ayuda a llegar. || 2026-11-14 (autor): NO FUE AFECTADO POR EL EVENTO (recuerda la música) y es EL ÚNICO QUE PUEDE AYUDAR A CRISTIAN A ENCONTRAR LA TAPERA. Lo dice la servilleta del BAR 27: es el motivo del viaje a Felipe Solá. || 2026-11-14 (autor): ES VARÓN (\"Wipi\"), voz de jamaiquino, medio drogado y colgado pero divertido y entusiasmado. Lo escuchan todos. Después del reencuentro va SIEMPRE con Cristian. Fue su confidente y amigo; cuando Cristian se fue a Bahía Blanca lo dejó en su habitación de Felipe Solá y Wipi a veces le recrimina el abandono. Lo cuidó Papá Cristian. Función más allá del humor: a definir (el autor evalúa meterle una IA que ayude). || 2026-11-13 (autor): la planta de marihuana de Cristian, que lo espera en la casa de sus papás. Componente secundario esencial de todo el juego, como el Burro en Shrek.",
       "ficha": "gdd/personajes/npc_wip.md",
       "imagen": "output/personajes/npc_wip/referencias/wipi-cuerpo-entero-repintado.png"
     },
@@ -373,7 +373,7 @@
       "nombre": "Nancy",
       "estado": "aprobado",
       "escenarios": [],
-      "nota": "2026-11-14 (autor): personaje homenaje — la mamá del autor. En el juego es la mamá de Cristian y la esposa de Pincho (npc_pincho). No está en la casa de los papás: está \"en el Negocio\", el mercadito de la familia. No inventar rasgos: preguntarle al autor.",
+      "nota": "2026-11-14 (autor): personaje homenaje — la mamá del autor. En el juego es la mamá de Cristian y la esposa de Papá Cristian (npc_papa_cristian). No está en la casa de los papás: está \"en el Negocio\", el mercadito de la familia. No inventar rasgos: preguntarle al autor.",
       "ficha": "gdd/personajes/npc_nancy.md"
     },
     "npc_frames": {
@@ -398,7 +398,7 @@
       "escenarios": [
         "esc_casa_jim"
       ],
-      "nota": "2026-11-19 (autor, APROBADO): presta la bomba al reemplazar la calza de su mesita por el control vacío de Pincho; ver pz_el_control_de_la_mesa. || 2026-11-18 (autor, propuesta 1): en lo de Jim le da a Cristian una bomba de pecera a pilas que compró por internet sin tener pecera (sale de su rasgo 📗: compra cosas que no necesita). || 2026-11-14 (autor): personaje homenaje — amigo del autor, ya fallecido (en el juego está vivo), mejor amigo de Frames. El autor también le dijo \"July\": es la misma persona, queda Jim. BATERISTA DE LA BABOSA (reemplaza a npc_maira, descartada el mismo día). RESCATE de La Babosa (son dos: Frames y Jim, autor 2026-11-14). No inventar rasgos: preguntarle al autor.",
+      "nota": "2026-11-19 (autor, APROBADO): presta la bomba al reemplazar la calza de su mesita por el control vacío de Papá Cristian; ver pz_el_control_de_la_mesa. || 2026-11-18 (autor, propuesta 1): en lo de Jim le da a Cristian una bomba de pecera a pilas que compró por internet sin tener pecera (sale de su rasgo 📗: compra cosas que no necesita). || 2026-11-14 (autor): personaje homenaje — amigo del autor, ya fallecido (en el juego está vivo), mejor amigo de Frames. El autor también le dijo \"July\": es la misma persona, queda Jim. BATERISTA DE LA BABOSA (reemplaza a npc_maira, descartada el mismo día). RESCATE de La Babosa (son dos: Frames y Jim, autor 2026-11-14). No inventar rasgos: preguntarle al autor.",
       "ficha": "gdd/personajes/npc_jim.md"
     },
     "npc_tatuana": {
@@ -547,19 +547,19 @@
     "item_pendrive": {
       "nombre": "Pendrive con muchos tangos (en un cajón)",
       "estado": "aprobado",
-      "nota": "2026-11-14 (autor, definitivo): un PENDRIVE CON MUCHOS TANGOS guardado en un cajón de la casa. Se carga en el reproductor (item_mp3) y entre ellos está 'Por una cabeza'. Cualquiera de esos tangos, puesto en el parlante kelindumizado de Pincho, le devuelve la memoria. || 2026-11-14 (autor): el tango está en un mp3 guardado EN UN CAJÓN de la casa; se carga en el reproductor (item_mp3) y el reproductor hackea el parlante de Pincho. Reemplaza 'el pendrive enchufado atrás de un parlante'. 🟡 Podría fusionarse con item_tarjeta_memoria. || 2026-11-14 (autor): está enchufado en la parte de atrás de un parlante en la casa de los papás. Tiene 'Por una cabeza' (Gardel). Se carga en el MP3.",
+      "nota": "2026-11-14 (autor, definitivo): un PENDRIVE CON MUCHOS TANGOS guardado en un cajón de la casa. Se carga en el reproductor (item_mp3) y entre ellos está 'Por una cabeza'. Cualquiera de esos tangos, puesto en el parlante kelindumizado de Papá Cristian, le devuelve la memoria. || 2026-11-14 (autor): el tango está en un mp3 guardado EN UN CAJÓN de la casa; se carga en el reproductor (item_mp3) y el reproductor hackea el parlante de Papá Cristian. Reemplaza 'el pendrive enchufado atrás de un parlante'. 🟡 Podría fusionarse con item_tarjeta_memoria. || 2026-11-14 (autor): está enchufado en la parte de atrás de un parlante en la casa de los papás. Tiene 'Por una cabeza' (Gardel). Se carga en el MP3.",
       "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
     },
     "item_bidon": {
       "nombre": "Bidón de gasoil",
       "estado": "aprobado",
-      "nota": "2026-11-18 (autor, propuesta 1): sale de la caja térmica del camioncito (Pincho: \"Bidón hay en la caja térmica\"). Se llena sifoneando el tanque de la ambulancia con la bomba de Jim: la estación NO tiene gasoil. || 2026-11-14 (autor): hay que conseguir un bidón, llenarlo de gasoil en la estación y cargárselo al camioncito de Pincho. 🟡 Está vacío en la caja térmica del camioncito.",
+      "nota": "2026-11-18 (autor, propuesta 1): sale de la caja térmica del camioncito (Papá Cristian: \"Bidón hay en la caja térmica\"). Se llena sifoneando el tanque de la ambulancia con la bomba de Jim: la estación NO tiene gasoil. || 2026-11-14 (autor): hay que conseguir un bidón, llenarlo de gasoil en la estación y cargárselo al camioncito de Papá Cristian. 🟡 Está vacío en la caja térmica del camioncito.",
       "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
     },
     "item_llaves_camioncito": {
-      "nombre": "Llaves del camioncito de Pincho",
+      "nombre": "Llaves del camioncito de Papá Cristian",
       "estado": "aprobado",
-      "nota": "2026-11-14: el Ford 4000 gasolero de Pincho, blanco, con caja térmica (autor). 🟡 Se las da Pincho.",
+      "nota": "2026-11-14: el Ford 4000 gasolero de Papá Cristian, blanco, con caja térmica (autor). 🟡 Se las da Papá Cristian.",
       "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
     },
     "item_bomba_pecera": {
@@ -569,15 +569,15 @@
       "ficha": "gdd/walkthroughs/felipe_sola_gasoil_walkthrough_completo.md"
     },
     "item_control_remoto": {
-      "nombre": "Control remoto de la tele de Pincho",
+      "nombre": "Control remoto de la tele de Papá Cristian",
       "estado": "aprobado",
-      "nota": "2026-11-19 (autor, APROBADO): doble función en pz_el_control_de_la_mesa. Se extraen sus pilas y la carcasa cerrada reemplaza a la bomba bajo la pata. Queda en lo de Jim como calza. Si se coloca todavía con pilas, se retiran durante la secuencia. || 2026-11-18 (autor, propuesta 1): antes de que Pincho recuerde, \"El control no se toca\". Rememorante, apaga la tele (Kelin) y lo deja en la mesita: \"Llevátelo. No la prendo más.\" Abrir → item_pilas.",
+      "nota": "2026-11-20 (autor, APROBADO, flujo C): a la vista en la mesita desde el principio. Antes del tango Pincho no lo suelta porque lo usa para el volumen; la tecla roja está hundida y no anda. Se libera cuando Pincho recupera la memoria. Examinar en el inventario muestra el reverso con las dos AA. || 2026-11-19 (autor, APROBADO): doble función en pz_el_control_de_la_mesa. Se extraen sus pilas y la carcasa cerrada reemplaza a la bomba bajo la pata. Queda en lo de Jim como calza. Si se coloca todavía con pilas, se retiran durante la secuencia. || 2026-11-18 (autor, propuesta 1): antes de que Papá Cristian recuerde, \"El control no se toca\". Rememorante, apaga la tele (Kelin) y lo deja en la mesita: \"Llevátelo. No la prendo más.\" Abrir → item_pilas.",
       "ficha": "gdd/walkthroughs/felipe_sola_gasoil_walkthrough_completo.md"
     },
     "item_pilas": {
       "nombre": "Pilas (del control remoto)",
       "estado": "aprobado",
-      "nota": "2026-11-19 (autor, APROBADO): dos AA extraídas antes o durante el cambio de calza. Quedan con Cristian cuando deja el control en lo de Jim y se instalan en la bomba. || 2026-11-18 (autor, propuesta 1): salen del control de Pincho; van en item_bomba_pecera.",
+      "nota": "2026-11-19 (autor, APROBADO): dos AA extraídas antes o durante el cambio de calza. Quedan con Cristian cuando deja el control en lo de Jim y se instalan en la bomba. || 2026-11-18 (autor, propuesta 1): salen del control de Papá Cristian; van en item_bomba_pecera.",
       "ficha": "gdd/walkthroughs/felipe_sola_gasoil_walkthrough_completo.md"
     },
     "item_bidon_con_bomba": {
@@ -869,7 +869,7 @@
         "pz_los_camilleros"
       ],
       "ficha": "gdd/demo_puzzles.md",
-      "nota": "2026-11-14 (autor): LA GIBSON NO SIGUE EN LA CASA, así que no hay estuche ni candado con tablatura. El hilo de la casa pasó a ser Wipi + el pendrive de 'Por una cabeza' + la memoria de Pincho (ver gdd/walkthroughs/felipe_sola_v1.md)."
+      "nota": "2026-11-14 (autor): LA GIBSON NO SIGUE EN LA CASA, así que no hay estuche ni candado con tablatura. El hilo de la casa pasó a ser Wipi + el pendrive de 'Por una cabeza' + la memoria de Papá Cristian (ver gdd/walkthroughs/felipe_sola_v1.md)."
     },
     "pz_los_camilleros": {
       "nombre": "¿No vio pasar un óbito?",
@@ -958,7 +958,7 @@
       "dificultad": "media",
       "cadena": 3,
       "npcs": [
-        "npc_pincho",
+        "npc_papa_cristian",
         "npc_wip"
       ],
       "items_requeridos": [
@@ -970,7 +970,7 @@
         "pz_la_llamada_falsa",
         "pz_el_camioncito"
       ],
-      "nota": "2026-11-18 (autor): el control que suelta Pincho lo usa pz_la_llamada_falsa (pz_el_muerto_que_habla, descartado). || 2026-11-18 (autor): Kelin sale por LA TELE de Pincho; se hackea la tele con el reproductor. Al terminar el tango, Pincho apaga la tele y suelta el control (lo usa pz_el_muerto_que_habla). || 2026-11-14 (autor, definitivo): Wipi sabe que la clave es 'un tango de un caballo' pero no cuál. Pincho no sabe qué es un tango. Hay que devolverle la memoria CON UN TANGO (otra música no destraba): cualquier tango del pendrive del cajón, cargado en el reproductor, hackeando su parlante kelindumizado. Recuperado, a 'un tango de un caballo' responde 'Por una cabeza, de Gardel', que ya está en el reproductor. || 2026-11-14 (autor, 2): el tango sale de un mp3 que está en un cajón; se carga al reproductor y el reproductor hackea el parlante de Pincho (uso 'Hacer recordar' de Bandas en el juego). || 2026-11-14 (autor): Cristian le pone 'Por una cabeza' (del pendrive) con el MP3 en el parlante donde suena Kelin Duma; Pincho recupera TODA la memoria y queda rememorante. 🟡 Descifra 'el tango del caballo' (pista de Palito que guardó Wipi) y recuerda dónde escondió la plata.",
+      "nota": "2026-11-20 (autor, APROBADO, flujo C): se hackea el PARLANTE del papá, no la tele. Rock: Pincho pide cortarlo y la tele sigue con Kelin. Tango: Pincho pide apretar el botón rojo de la tele (la tecla del control no anda); con la tele apagada recupera la memoria. Móvil del tango: Pincho casi tararea, Wipi une la tele con el olvido y señala el cajón, Cristian dice el plan al cargar el pendrive. Ver walkthrough rev 5. || 2026-11-18 (autor): el control que suelta Papá Cristian lo usa pz_la_llamada_falsa (pz_el_muerto_que_habla, descartado). || 2026-11-18 (autor): Kelin sale por LA TELE de Papá Cristian; se hackea la tele con el reproductor. Al terminar el tango, Papá Cristian apaga la tele y suelta el control (lo usa pz_el_muerto_que_habla). || 2026-11-14 (autor, definitivo): Wipi sabe que la clave es 'un tango de un caballo' pero no cuál. Papá Cristian no sabe qué es un tango. Hay que devolverle la memoria CON UN TANGO (otra música no destraba): cualquier tango del pendrive del cajón, cargado en el reproductor, hackeando su parlante kelindumizado. Recuperado, a 'un tango de un caballo' responde 'Por una cabeza, de Gardel', que ya está en el reproductor. || 2026-11-14 (autor, 2): el tango sale de un mp3 que está en un cajón; se carga al reproductor y el reproductor hackea el parlante de Papá Cristian (uso 'Hacer recordar' de Bandas en el juego). || 2026-11-14 (autor): Cristian le pone 'Por una cabeza' (del pendrive) con el MP3 en el parlante donde suena Kelin Duma; Papá Cristian recupera TODA la memoria y queda rememorante. 🟡 Descifra 'el tango del caballo' (pista de Palito que guardó Wipi) y recuerda dónde escondió la plata.",
       "ficha": "gdd/walkthroughs/felipe_sola_v1.md",
       "items_otorgados": [
         "item_llaves_camioncito"
@@ -983,7 +983,7 @@
       "dificultad": "media",
       "cadena": 4,
       "npcs": [
-        "npc_pincho",
+        "npc_papa_cristian",
         "npc_chofer_ambulancia"
       ],
       "items_requeridos": [
@@ -1018,7 +1018,7 @@
         "npc_chofer_ambulancia",
         "npc_wip",
         "npc_jim",
-        "npc_pincho"
+        "npc_papa_cristian"
       ],
       "items_requeridos": [
         "item_bidon",
@@ -1034,7 +1034,7 @@
       "desbloquea": [
         "pz_el_camioncito"
       ],
-      "nota": "2026-11-18 (autor): DESCARTADO. Motivo: el autor eligió la distracción telefónica (pz_la_llamada_falsa): Cristian llama a la estación haciéndose pasar por el proveedor y Wipi sostiene la llamada mientras él llena el bidón. Se cae el fantasma de Wipi en la puerta trasera. Se conservan la bomba de Jim, las pilas del control, el bidón y el chiste de la manguera (\"Ya estuve muerto una vez hoy\"). || 2026-11-18 (autor eligió la propuesta 1 de tres; las otras dos, la libreta de fiado y Flato y la piedra, quedan descartadas por esa elección). La estación NO tiene gasoil: el último se lo cargó el chofer a la ambulancia. Chupar la manguera: \"Ya estuve muerto una vez hoy\". Jim da una bomba de pecera a pilas; las pilas salen del control que Pincho, rememorante, deja al apagar la tele. Al intentar sifonear, el chofer grita (\"se me escapó el muerto de atrás\"); Wipi propone hacerle el fantasma desde la puerta trasera; el chofer se mete a revisar (\"¿Juan Pérez era jamaiquino?\") y Cristian llena el bidón. No hace falta plata: cierra el pendiente de la plata del gasoil.",
+      "nota": "2026-11-18 (autor): DESCARTADO. Motivo: el autor eligió la distracción telefónica (pz_la_llamada_falsa): Cristian llama a la estación haciéndose pasar por el proveedor y Wipi sostiene la llamada mientras él llena el bidón. Se cae el fantasma de Wipi en la puerta trasera. Se conservan la bomba de Jim, las pilas del control, el bidón y el chiste de la manguera (\"Ya estuve muerto una vez hoy\"). || 2026-11-18 (autor eligió la propuesta 1 de tres; las otras dos, la libreta de fiado y Flato y la piedra, quedan descartadas por esa elección). La estación NO tiene gasoil: el último se lo cargó el chofer a la ambulancia. Chupar la manguera: \"Ya estuve muerto una vez hoy\". Jim da una bomba de pecera a pilas; las pilas salen del control que Papá Cristian, rememorante, deja al apagar la tele. Al intentar sifonear, el chofer grita (\"se me escapó el muerto de atrás\"); Wipi propone hacerle el fantasma desde la puerta trasera; el chofer se mete a revisar (\"¿Juan Pérez era jamaiquino?\") y Cristian llena el bidón. No hace falta plata: cierra el pendiente de la plata del gasoil.",
       "ficha": "gdd/walkthroughs/gasoil_felipe_sola_v1.md"
     },
     "pz_la_llamada_falsa": {
@@ -1047,7 +1047,7 @@
         "npc_chofer_ambulancia",
         "npc_wip",
         "npc_jim",
-        "npc_pincho"
+        "npc_papa_cristian"
       ],
       "items_requeridos": [
         "item_bidon",
@@ -1085,7 +1085,7 @@
       "desbloquea": [
         "pz_la_llamada_falsa"
       ],
-      "nota": "2026-11-19 (autor, APROBADO): alternativa 6. Jim calza una pata de la mesita del mate con la carcasa de su bomba. Cristian extrae las dos AA del control de Pincho y usa el control vacío como reemplazo bajo la pata. Jim sostiene la mesa durante el intercambio. El control queda como calza, las pilas quedan con Cristian y recibe la bomba con su manguerita. Se puede resolver antes de agotar diálogos. Si se usa el control con las pilas dentro, se extraen durante la secuencia sin duplicarlas. Las pilas alimentan la bomba para el trasvase de gasoil.",
+      "nota": "2026-11-19 (autor, APROBADO): alternativa 6. Jim calza una pata de la mesita del mate con la carcasa de su bomba. Cristian extrae las dos AA del control de Papá Cristian y usa el control vacío como reemplazo bajo la pata. Jim sostiene la mesa durante el intercambio. El control queda como calza, las pilas quedan con Cristian y recibe la bomba con su manguerita. Se puede resolver antes de agotar diálogos. Si se usa el control con las pilas dentro, se extraen durante la secuencia sin duplicarlas. Las pilas alimentan la bomba para el trasvase de gasoil.",
       "ficha": "gdd/walkthroughs/felipe_sola_gasoil_walkthrough_completo.md"
     }
   },

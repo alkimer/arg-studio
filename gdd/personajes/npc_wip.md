@@ -51,12 +51,12 @@
 - **El nombre:** 📗 en el material original figura como *"WIP: planta de faso, mejor amiga de
   Tocho... o el bajista.. ver"*. 📗 **WIP viene de *work in progress***: era una nota del material de
   trabajo y se quedó como nombre (2026-11-14).
-- **Quién lo cuidó:** 📗 Pincho, el papá de Cristian, todos estos años, **sin saber qué planta era**.
+- **Quién lo cuidó:** 📗 Papá Cristian, el papá de Cristian, todos estos años, **sin saber qué planta era**.
   🟡 Chiste disponible: el señor más sobrio y ermitaño del pueblo cultivó faso durante años sin
   enterarse.
 - **Relaciones:**
   - 📗 **Cristian (`npc_tocho`)**, su mejor amigo, que lo abandonó al irse a Bahía Blanca.
-  - 📗 **Pincho (`npc_pincho`)**, que lo regó y lo cuidó.
+  - 📗 **Papá Cristian (`npc_papa_cristian`)**, que lo regó y lo cuidó.
 
 ## 5. Expresión visual y comportamiento
 
@@ -82,7 +82,7 @@
   - 🟡 **Por qué no lo afectó:** la Amnesia Soundwave entra por el oído, y una planta no tiene; o
     estaba tan fumado que la onda le pasó de largo. Es un REMEMORANTE con maceta.
   - 📗 **Por qué sabe de la tapera** (aprobado por el autor, 2026-11-14): estaba en la pieza cuando
-    Pincho le dio las cajas de La Babosa al "loco de los fierros viejos" (Palito). Vio todo, oyó
+    Papá Cristian le dio las cajas de La Babosa al "loco de los fierros viejos" (Palito). Vio todo, oyó
     todo, y nadie se cuida de lo que dice delante de una planta.
   - 📗 **Por qué pasan por la iglesia** (opción a, autor, 2026-11-14): Wipi sabe que la tapera queda
     cerca de la iglesia de López Lecube, pero entre los campos no se ve. **En la iglesia se descubre
@@ -125,9 +125,9 @@
   Cristian, es un secundario esencial de todo el juego, como el Burro de Shrek (2026-11-13) · es
   varón, "Wipi", voz de jamaiquino, drogado, colgado, divertido y entusiasmado · lo escuchan todos ·
   va siempre con Cristian después del reencuentro · fue su confidente y le recrimina que lo dejó al
-  irse a Bahía Blanca · lo cuidó Pincho (2026-11-14).
+  irse a Bahía Blanca · lo cuidó Papá Cristian (2026-11-14).
 - **Del autor (2026-11-14, segunda tanda):** maceta con cara, ojos rojos, gorrito rasta, maceta
-  especial a definir · Pincho no sabía qué planta era · WIP viene de *work in progress*.
+  especial a definir · Papá Cristian no sabía qué planta era · WIP viene de *work in progress*.
 - **Del autor (2026-11-14, la trama):** no fue afectado por el Evento · es el único que puede
   ayudar a Cristian a encontrar la tapera · lo dice la servilleta, y es el motivo del viaje a Felipe
   Solá.

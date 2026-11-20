@@ -10,7 +10,7 @@
 
 - **La idea central ya funciona.** La ambulancia que trajo a Cristian es la única fuente conocida de gasoil. El chofer está buscando al muerto que llevaba, que era Cristian. Wipi puede aprovecharlo. El remate nace de lo que pasó en la morgue.
 - **Wipi entrega tres soluciones seguidas.** Indica quién tiene la bomba, de dónde sacar las pilas y dónde esconderlo para hacer de fantasma. Que sugiera a Jim por sus compras y que actúe en el engaño. Las pilas y el escondite se deducen mirando el escenario.
-- **Jim repite el puzzle de Pincho.** A Pincho cualquier tango le devuelve la memoria y abre la pista del órgano. En lo de Jim se puede usar el mismo reproductor para una acción distinta: hacer que retome su parte en una grabación. Adivinar quién es el Rey Lagarto y probar temas del catálogo son atajos que dejan la vereda sin función. Que el apodo venga de Morrison queda abierto.
+- **Jim repite el puzzle de Papá Cristian.** A Papá Cristian cualquier tango le devuelve la memoria y abre la pista del órgano. En lo de Jim se puede usar el mismo reproductor para una acción distinta: hacer que retome su parte en una grabación. Adivinar quién es el Rey Lagarto y probar temas del catálogo son atajos que dejan la vereda sin función. Que el apodo venga de Morrison queda abierto.
 - **El Termo-Matic necesita una fuente de alimentación.** En lo de Jim funciona conectado. Al sacarlo, va en el inventario como bomba portátil sin pilas. Pilas visibles y compatibles con el control. El chiste de que compró tres se reemplaza por el de una sola bomba sin pecera.
 - **El engaño necesita un estado jugable.** Si el chofer revisa atrás, el jugador necesita saber qué quedó fuera de su vista. Si puede irse, el intento se puede reiniciar con Wipi de vuelta en el inventario. Se mantiene la elipsis de la extracción y se llevan unos litros para el viaje.
 
@@ -18,9 +18,9 @@
 
 | Acción | Qué ve, oye o consigue el jugador |
 |---|---|
-| **`Usar`** el pendrive con el reproductor · **`Usar`** el reproductor con la tele y reproducir un tango | Pincho recuerda. Al volver Kelin, apaga la tele y deja el control a mano. Al preguntarle por el caballo, identifica *Por una cabeza*. |
-| **`Coger`** el control · **`Abrir`** la tapa *(se puede hacer en cualquier momento desde que Pincho lo deja)* | Dos pilas AA. La tapa del control y el compartimento de la bomba muestran el mismo tipo de pila. |
-| **`Hablar con`** Pincho sobre ir a López Lecube · **`Abrir`** la caja térmica · **`Coger`** el bidón | Llaves y bidón vacío. **Cristian:** «Vacío. Y con olor a pescado». Objetivo visible: *Conseguir gasoil para el camioncito*. |
+| **`Usar`** el pendrive con el reproductor · **`Usar`** el reproductor con la tele y reproducir un tango | Papá Cristian recuerda. Al volver Kelin, apaga la tele y deja el control a mano. Al preguntarle por el caballo, identifica *Por una cabeza*. |
+| **`Coger`** el control · **`Abrir`** la tapa *(se puede hacer en cualquier momento desde que Papá Cristian lo deja)* | Dos pilas AA. La tapa del control y el compartimento de la bomba muestran el mismo tipo de pila. |
+| **`Hablar con`** Papá Cristian sobre ir a López Lecube · **`Abrir`** la caja térmica · **`Coger`** el bidón | Llaves y bidón vacío. **Cristian:** «Vacío. Y con olor a pescado». Objetivo visible: *Conseguir gasoil para el camioncito*. |
 | **`Mirar`** el surtidor · **`Hablar con`** el chofer | **SIN GASOIL**. «Lo último se lo cargué a la ambulancia cuando llegué. ¿Vos no viste salir a nadie de atrás?». Se unifica como gasoil la carga de la ambulancia al llegar a la estación. |
 | **`Mirar`** el tanque o **`Usar`** el bidón vacío con él | El tanque da al ventanal de la casilla. «Ni loco chupo una manguera. Ya estuve muerto una vez hoy». **Wipi** puede sugerir lo de Jim cuando le preguntan por una bomba: «Preguntale a Jim. Si lo venden por internet, lo compró». Desde el mapa también se puede habilitar su casa mediante esa charla con Wipi antes de ir a la estación. |
 

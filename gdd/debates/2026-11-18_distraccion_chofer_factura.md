@@ -12,11 +12,11 @@ El autor rechazó el engaño del muerto que habla y la variante del chofer asust
 
 La estación tiene un mostrador con un cartel de FACTURACIÓN y una exhibición de productos. Estos elementos son incorporaciones propuestas que requieren ajustar la puesta al fondo real. El chofer tiene una regla de atención que se planta al hablar con él. «Mientras atiendo a un cliente, los demás esperan».
 
-Cristian descubre una lata barata de fertilizante para plantas entre los productos automotores. Está fuera de lugar, como remate visual. El chofer explica «Me la dejaron con el pedido. No la compra nadie». Wipi la quiere. La compra es una operación a cuenta de Pincho, autorizada por el chofer para ese producto, que él quiere sacar del stock. El gasoil sigue agotado. La pregunta por el fiado y su respuesta se pueden obtener mirando la lata y hablando con el chofer antes de poner a Wipi en el mostrador.
+Cristian descubre una lata barata de fertilizante para plantas entre los productos automotores. Está fuera de lugar, como remate visual. El chofer explica «Me la dejaron con el pedido. No la compra nadie». Wipi la quiere. La compra es una operación a cuenta de Papá Cristian, autorizada por el chofer para ese producto, que él quiere sacar del stock. El gasoil sigue agotado. La pregunta por el fiado y su respuesta se pueden obtener mirando la lata y hablando con el chofer antes de poner a Wipi en el mostrador.
 
 El jugador coloca a Wipi en el mostrador y le propone que se haga atender mientras Cristian carga el bidón. Wipi pide la lata, exige factura y dicta sus datos. El chofer queda en el mostrador, de espaldas a la ambulancia, ocupado con el formulario. Wipi le hace corregir el nombre y la clasificación del producto. «¿Consumidor final?» «Espero que no, hermano». «¿Domicilio?» «Maceta». «¿Número?» «Una. Pero me queda chica».
 
-El diálogo se mantiene por estado hasta que Cristian llena el bidón y vuelve a buscar a Wipi. El chofer termina entonces la factura y anota la lata a cuenta de Pincho. Si Cristian vuelve antes, Wipi puede continuar con su pedido. Si abandona la estación se recupera a Wipi y el intento se reinicia sin consumos ni duplicados.
+El diálogo se mantiene por estado hasta que Cristian llena el bidón y vuelve a buscar a Wipi. El chofer termina entonces la factura y anota la lata a cuenta de Papá Cristian. Si Cristian vuelve antes, Wipi puede continuar con su pedido. Si abandona la estación se recupera a Wipi y el intento se reinicia sin consumos ni duplicados.
 
 ## Evaluación pendiente
 

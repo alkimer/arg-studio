@@ -31,8 +31,8 @@ Babosa, un resentido sin talento que encontró el modelo de IA en la deep web.
 
 **La Babosa** (2026-11-14) es de cuatro: **Tocho** (voz y guitarra), **Frames** (segunda guitarra),
 **Jim** (batería) y **Axel** (bajo, hoy Kelin Duma). **Hay dos rescates: Frames y Jim.** Los papás
-de Tocho, **Pincho** y **Nancy**, viven en Felipe Solá. **Wipi** es su planta de faso parlante, que lo
-acompaña todo el juego. Pincho, Nancy, Frames, Jim y Flato son homenajes a familiares y amigos del
+de Tocho, **Papá Cristian** y **Nancy**, viven en Felipe Solá. **Wipi** es su planta de faso parlante, que lo
+acompaña todo el juego. Papá Cristian, Nancy, Frames, Jim y Flato son homenajes a familiares y amigos del
 autor.
 
 ## Reglas del mundo que no se rompen
