@@ -187,9 +187,9 @@ Se agregan los tangos al catálogo, incluido *Por una cabeza*. Cristian dice el 
 
 **Acción** — con el reproductor, tirarle el rayo al **parlante** del mueble y elegir cualquier tango del pendrive. El parlante empieza a sonar y le salen ondas.
 
-> **Papá Cristian** — Pará… ¿qué es eso? Apretá el botón rojo de la tele, que la tecla del control no funciona.
+> **Papá Cristian** — ¿Qué es eso? ¡Qué hermoso! Apagá esa tele de porquería, nene.
 
-**Acción** — `Usar` la tele.
+📗 (autor, 2026-11-25) Cristian va solo hasta la tele y la apaga con el botón rojo; el jugador no tiene que hacerlo a mano. Si la tele ya estaba apagada, Papá Cristian pasa directo a escuchar.
 
 > **Cristian** — Botón rojo. Chau, Kelin.
 
@@ -727,7 +727,7 @@ El jugador sale del tramo con su objetivo narrativo claro, encontrar la entrada 
 |---|---|---|
 | Frente | Usar llaves con puerta | Entrar a casa |
 | Casa | Hablar con Wipi y agarrarlo | Tapera, iglesia, tango del caballo, compañero y Lo de Jim en el mapa |
-| Casa | Hablar con Papá Cristian, usar el cajón, cargar el pendrive, tirarle un tango al parlante y apagar la tele con el botón rojo | Papá Cristian recuerda |
+| Casa | Hablar con Papá Cristian, usar el cajón, cargar el pendrive, tirarle un tango al parlante (Cristian apaga la tele cuando Papá se lo pide) | Papá Cristian recuerda |
 | Casa | Preguntar por tango y viaje | *Por una cabeza*, llaves del Ford y objetivo del gasoil |
 | Casa/frente | Agarrar control si se desea, abrirlo, abrir caja térmica y agarrar bidón | Pilas anticipadas y recipiente vacío |
 | Estación | Mirar cartel, hablar con chofer, leer pizarra y teléfono | Gasoil en ambulancia, La Reserva, faltante y número de estación |
