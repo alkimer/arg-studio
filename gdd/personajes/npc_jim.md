@@ -71,10 +71,11 @@
   edificios públicos), tiene la camioneta, las herramientas y la pintura. Con pintura y un overol
   municipal, cualquiera pasa desapercibido.
 - **Qué bloquea:** 📗 la bomba calza la mesa del mate. Jim necesita mantener firme la mesa mientras toman mate (autor, 2026-11-19). La mesa es un carrete de madera y la bomba calza un borde desnivelado de su base circular (autor, 2026-11-25).
-- **Qué entrega:** 📗 la bomba con manguerita cuando Cristian la reemplaza por el control vacío de Papá Cristian. Las pilas del control quedan con Cristian para alimentar la bomba. Ver `pz_el_control_de_la_mesa` en el [walkthrough completo](../walkthroughs/felipe_sola_gasoil_walkthrough_completo.md).
+- **Qué entrega:** 📗 la bomba con sus dos mangueras (la larga chupa del tanque, la corta larga al bidón) cuando Cristian la reemplaza por el control vacío de Papá Cristian. Las pilas del control quedan con Cristian para alimentar la bomba. Ver `pz_el_control_de_la_mesa` en el [walkthrough completo](../walkthroughs/felipe_sola_gasoil_walkthrough_completo.md).
 
 ## 7. Estados y assets
 
+- [Jim sentado · sprite del taller](../../output/personajes/npc_jim/jim-sentado-taller-transparente.png). PNG transparente para montar sobre la silla del taller. Las partes ocultas por la mesa se reconstruyeron.
 - 🟡 [Full body v1](../../output/personajes/npc_jim/jim-full-body-v1.png). Gorra blanca hacia atrás, remera blanca y pantalón claro, según la foto.
 
 ## 8. Anti-referencias

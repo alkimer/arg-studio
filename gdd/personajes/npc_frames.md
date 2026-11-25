@@ -62,6 +62,7 @@
 
 ## 7. Estados y assets
 
+- [Frames sentado con mate · sprite del taller](../../output/personajes/npc_frames/frames-sentado-con-mate-transparente.png). PNG transparente para montar sobre la silla del taller. Las partes ocultas por la mesa se reconstruyeron.
 - 🟡 [Full body v5 · mod cut](../../output/personajes/npc_frames/frames-full-body-v5-mod-cut.png). Prueba de peinado con flequillo recto, patillas definidas y nuca ligeramente más larga.
 - [Full body v4](../../output/personajes/npc_frames/frames-full-body-v4.png). Para distinguir a Frames de Jim, se retomó la foto grupal como referencia: cara más ovalada, mandíbula más suave, cejas más rectas y pelo peinado hacia un costado.
 - [Full body v3](../../output/personajes/npc_frames/frames-full-body-v3.png). Afeitado, cabeza más pequeña y pelo ligeramente más largo.

@@ -8,4 +8,6 @@
 
 Las pilas instaladas siguen el diseño del [reverso del control remoto](../item_control_remoto/control_remoto_reverso_con_pilas_sin_tapa_transparente.png), con el cuerpo negro gastado y los extremos cobrizos.
 
+Los tres estados muestran dos mangueras transparentes del mismo grosor. La corta forma una curva debajo de la carcasa y la larga va enrollada por encima.
+
 [Walkthrough de El control de la mesa](../../../gdd/walkthroughs/felipe_sola_gasoil_walkthrough_completo.md#7-lo-de-jim--el-control-de-la-mesa-)

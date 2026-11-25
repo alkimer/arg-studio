@@ -1275,6 +1275,17 @@
       "prompt": "Full-body character concept for a hand-painted 2D point-and-click adventure game. Jim, a 45-year-old Argentine man based on the man on the right in the reference photo. Preserve his facial structure, brow, nose and light stubble. Bald beneath a worn off-white baseball cap worn backward. Plain white short-sleeved T-shirt, loose light stone work trousers and worn gray sneakers. Natural proportions, relaxed shoulders and an easy, understated expression. Single standing figure in a slight front three-quarter view, arms relaxed with both hands visible, framed from cap to soles with space around the silhouette. Plain warm-gray background, soft even lighting and a faint contact shadow. Fine dark contours, angular matte gouache shapes and restrained brush texture. No props or lettering --ar 2:3",
       "estado": "pendiente",
       "imagenes": []
+    },
+    {
+      "id": "npc_jim__jim_sentado_sprite_del_taller",
+      "fecha": "2026-11-25",
+      "etiqueta": "Jim sentado · sprite del taller",
+      "herramienta": "imagegen",
+      "prompt": "The ONLY character to extract is JIM, the man at the LEFT of the wooden table, wearing the identical backward off-white cap, pale t-shirt, beige pants and sneakers, facing toward screen right with his forearms folded and resting at tabletop height. Keep the forearms together in the same exact pose so the surface can be composited beneath them. He has the same short dark stubble and cap. The man on the right is to be omitted entirely. Jim holds no objects. Extract the seated character as a single full-body game layer from this exact painting. Match its original 3/4 side view and slightly elevated game camera, and keep each originally visible pixel as visually faithful as possible: no character redesign, no face changes, no change to existing pose, hair, clothes, color, existing amber highlights or painted gouache linework. Remove the entire workshop, tabletop, chair, ground and all unheld props, casting no shadow outside the character. Reconstruct ONLY the small body/clothing portions that were hidden behind the table or chair, following anatomically continuous seated posture and preserving the original visible placement of upper body, knees, ankles, shoes and hands: this is for compositing back with a separate chair and foreground table in exactly this pose. Leave open space between body, limbs and ground fully alpha transparent. Use real transparent alpha beyond the whole silhouette, no opaque backdrop, no colored halo, no vignette. Show full silhouette uncropped with comfortable padding. One single character, no ground, no labels or framing.",
+      "estado": "generado",
+      "imagenes": [
+        "output/personajes/npc_jim/jim-sentado-taller-transparente.png"
+      ]
     }
   ],
   "npc_frames": [
@@ -1341,6 +1352,17 @@
       "estado": "generado",
       "imagenes": [
         "output/personajes/npc_frames/frames-full-body-v5-mod-cut.png"
+      ]
+    },
+    {
+      "id": "npc_frames__frames_sentado_con_mate_sprite_del_talle",
+      "fecha": "2026-11-25",
+      "etiqueta": "Frames sentado con mate · sprite del taller",
+      "herramienta": "imagegen",
+      "prompt": "The ONLY character to extract is FRAMES, the clean-shaven black-haired man with mod-cut fringe on the RIGHT of the wooden table, looking toward screen left, wearing exactly his black graphic T-shirt, muted olive charcoal trousers and light gray sneakers. He is seated, with the hand on screen left holding his existing brown mate gourd and thin metal bombilla, both retained together with the fingers as part of the one sprite. His arm at screen right stays bent and draped across the same invisible chair-back height with hand hanging naturally, same bent knees and foot positions. The man with the cap and white shirt on the left is to be omitted entirely. Extract the seated character as a single full-body game layer from this exact painting. Match its original 3/4 side view and slightly elevated game camera, and keep each originally visible pixel as visually faithful as possible: no character redesign, no face changes, no change to existing pose, hair, clothes, color, existing amber highlights or painted gouache linework. Remove the entire workshop, tabletop, chair, ground and all unheld props, casting no shadow outside the character. Reconstruct ONLY the small body/clothing portions that were hidden behind the table or chair, following anatomically continuous seated posture and preserving the original visible placement of upper body, knees, ankles, shoes and hands: this is for compositing back with a separate chair and foreground table in exactly this pose. Leave open space between body, limbs and ground fully alpha transparent. Use real transparent alpha beyond the whole silhouette, no opaque backdrop, no colored halo, no vignette. Show full silhouette uncropped with comfortable padding. One single character, no ground, no labels or framing.",
+      "estado": "generado",
+      "imagenes": [
+        "output/personajes/npc_frames/frames-sentado-con-mate-transparente.png"
       ]
     }
   ],
@@ -1519,9 +1541,7 @@
       "prompt": "Create ONE standalone inventory item sprite for La Babosa, a hand-painted 2D point-and-click adventure. The attached workshop image is the design reference, specifically the small flat dark rectangular pump directly under the front-left wooden table leg, about a quarter of the image width from the left and just below two-thirds of the image height. Recreate that exact pocket-sized battery-powered liquid transfer pump as a larger, more detailed close-up product-style drawing, not a larger physical machine. Keep the squat low-profile rectangular dark graphite gray hard plastic casing, flat upper surface that can serve as a shim, subtly beveled corners, side outlet and one short clear soft hose curling gently to the right in an open arc as seen in the reference. Add believable discreet close-up details to the existing design: small recessed on/off rocker, simple closed two-AA battery hatch seam, miniature mounting screws, a faintly ribbed hose barb collar, subtle seams and light scuffs. No batteries visible. Render from a slightly elevated front three-quarter view with readable top and near side. Use muted charcoal and slate planes, small soft warm beige highlights, fine painterly dark contours, clean gouache edges and limited directional lighting compatible with the scene. Treat the hose as clear translucent vinyl with paired ivory highlights and muted blue-gray contour so it remains legible on different inventory backgrounds. Center the entire object and the full hose, no cropping, fill roughly 80 percent of a square canvas. Genuine transparent alpha behind it, no table leg, no floor, no pedestal, no backdrop, no cast shadow outside its silhouette, no text, no arrows, no logos, no person or other item. Avoid tall industrial pumps, handles, rigid pipes, pressure gauges, wires and oversized knobs. A single coherent pump-and-hose game sprite.",
       "estado": "generado",
       "nota": "Ampliación del diseño que aparece bajo la pata de la mesa del taller de Jim.",
-      "imagenes": [
-        "output/items/item_bomba_pecera/bomba-jim-inventario-transparente.png"
-      ]
+      "imagenes": []
     },
     {
       "id": "item_bomba_pecera__bomba_abierta_sin_pilas",
@@ -1530,9 +1550,7 @@
       "herramienta": "imagegen",
       "prompt": "Edit this exact isolated video game pump PNG. Remove both batteries from the front compartment, leave the compartment open exactly where it is, and show the two molded empty horizontal channels. The upper slot has its metal coil spring at right and flat plate at left, lower slot spring at left and plate at right, matching the pictured copper positive ends (opposite the spring). Preserve all existing geometry, object position, scale, angle, proportions, plastic wear, curved translucent hose and art style. Export with production-quality clean transparency. Every pixel outside the solid pump and curved hose silhouette must have alpha 0. This is particularly important in the entire negative space INSIDE the arc of the hose: clean cutout, no colored speckles, red or yellow fringes, floating shapes, echoes or haze there, no halo, no gray contact shadow. Keep the hose itself fully drawn with gray ivory highlights and crisp antialiased edges, no spill. Do not add anything, no lid, no loose batteries, no floor, no labels. Same square canvas and exact framing.",
       "estado": "generado",
-      "imagenes": [
-        "output/items/item_bomba_pecera/bomba-jim-abierta-sin-pilas-transparente.png"
-      ]
+      "imagenes": []
     },
     {
       "id": "item_bomba_pecera__bomba_abierta_con_las_pilas_del_control",
@@ -1540,6 +1558,64 @@
       "etiqueta": "Bomba abierta · con las pilas del control",
       "herramienta": "imagegen",
       "prompt": "Edit the first reference, the single isolated graphite mini pump with curling transparent hose, into an open battery compartment state. Only modify the small rectangular CLOSED battery hatch already located on the front face immediately to the right of its rocker switch. Remove this hatch completely, no loose lid anywhere. Expose a slightly recessed opening in the exact hatch footprint, holding EXACTLY TWO slim small cylindrical batteries stacked horizontally one above the other along the face, side by side in parallel channels, opposite polarities (copper positive ends on opposite sides). Copy their visual design precisely from references 2 and 3: worn graphite-black wrappers with the same muted copper end sections around one third length, silver terminals and subtle scratches. Show both batteries clearly fitted inside, not protruding and not loose. Keep the original first image exactly: square canvas, relative object scale, camera, front/back orientation, all other casing geometry and scuffs, switch, screws, distal tubing curve, black/gray paint color, gouache shading and off-white hose highlights. The device sits in the exact same place and the entire object is visible. True transparent alpha behind the item, no floor, new objects, writing, arrows or labels. Compact paired states need to swap in game.",
+      "estado": "generado",
+      "imagenes": []
+    },
+    {
+      "id": "item_bomba_pecera__bomba_cerrada_dos_mangueras",
+      "fecha": "2026-11-25",
+      "etiqueta": "Bomba cerrada · dos mangueras",
+      "herramienta": "imagegen",
+      "prompt": "Edit the attached original square transparent sprite of a charcoal pump with one short hose. Add ONE additional much longer transparent hose using empty space above the casing. IMPORTANT drawable geometry: no coils, circles or loops. The second hose makes one single broad sweeping open inverted U arch: the new coupling is on the upper back-right edge of the gray body, the hose extends up on the right, bends left once over the pump and reaches the upper-left corner where it ends in one visibly open tube mouth. Use an open arch with no crossing, no spirals, no floating rings, no other lines. Extend the hose at the top along a gentle wave to appear at least 1.7 times as long as the short hose. Slightly narrower gauge than the first hose so it reads clearly. The two hoses are entirely separate, each with one attachment to the housing and one visible open loose end. Keep the old short hose curling downward unchanged. Preserve the old pump, original short hose, viewpoint, rocker switch, closed battery hatch and gouache material rendering. Both hoses are in frame. No other props. True transparent alpha exterior, a clean cutout with no shadows, speckles, halos or dark backdrop. Same 1254 by 1254 square framing if possible.",
+      "estado": "generado",
+      "imagenes": []
+    },
+    {
+      "id": "item_bomba_pecera__bomba_abierta_vacia_dos_mangueras",
+      "fecha": "2026-11-25",
+      "etiqueta": "Bomba abierta vacía · dos mangueras",
+      "herramienta": "imagegen",
+      "prompt": "Edit Image 1 only. PRECISION LOCAL EDIT, keep Image 1 as the exact full sprite, pixel-aligned, same square canvas, same object scale and position. ONLY open the front battery hatch directly to the right of the switch, remove the cover and show the compartment state from image 2 in that opening. Two EMPTY parallel horizontal battery channels with silver coil spring contacts at the opposite ends, exactly like image 2. Zero batteries. Image 2 is a local front battery-bay reference only, not an object or hose reference. KEEP EXACTLY BOTH HOSES in Image 1 in their own unaltered locations, width, contour, geometry and orientation: the long upper arch with its visible free tip at upper left and separate rear-right attachment, and the short lower looping foreground tube. Do not crop, zoom, reframe, redraw or move these hoses, the casing or switch. Preserve angular gouache and transparent cutout. Outside the object, fully transparent, no haze or color fringe. Full object, only the rectangular hatch changes. Exact same square canvas dimensions as image 1.",
+      "estado": "generado",
+      "imagenes": []
+    },
+    {
+      "id": "item_bomba_pecera__bomba_abierta_con_pilas_dos_mangueras",
+      "fecha": "2026-11-25",
+      "etiqueta": "Bomba abierta con pilas · dos mangueras",
+      "herramienta": "imagegen",
+      "prompt": "Edit Image 1 only. PRECISION LOCAL EDIT, keep Image 1 as the exact full sprite, pixel-aligned, same square canvas, same object scale and position. ONLY open the front battery hatch directly to the right of the switch, remove the cover and show the compartment state from image 2 in that opening. Two used black-and-copper AA cells from Image 2 fitted in the two horizontal channels with the copper ends opposite. Image 2 is a local front battery-bay reference only, not an object or hose reference. KEEP EXACTLY BOTH HOSES in Image 1 in their own unaltered locations, width, contour, geometry and orientation: the long upper arch with its visible free tip at upper left and separate rear-right attachment, and the short lower looping foreground tube. Do not crop, zoom, reframe, redraw or move these hoses, the casing or switch. Preserve angular gouache and transparent cutout. Outside the object, fully transparent, no haze or color fringe. Full object, only the rectangular hatch changes. Exact same square canvas dimensions as image 1.",
+      "estado": "generado",
+      "imagenes": []
+    },
+    {
+      "id": "item_bomba_pecera__bomba_cerrada_mangueras_del_mismo_grosor",
+      "fecha": "2026-11-25",
+      "etiqueta": "Bomba cerrada · mangueras del mismo grosor",
+      "herramienta": "imagegen",
+      "prompt": "Revise this FIRST coiled-hose design of the two-hose graphite mini-pump. Keep the exact pump body, closed rectangular battery cover, switch, screws, perspective, short hose in foreground and wide upper coiled shape. Both hoses must have EXACTLY the SAME diameter and wall thickness, identical clear soft vinyl and same width across their entirety, matching the thicker short foreground hose when compared in the same plane. Critical: exactly TWO separate hoses total, exactly two attached ends at the two side fittings and exactly two open free ends. Make the upper long hose a continuous visibly connected open spiral with roughly one and a half turns: it comes from the higher right-side fitting, follows the broad swoop over the top, turns smoothly inward in a visibly seamless bend at the upper-left, and then follows an inner coil toward a visible hollow tip around upper-middle. No disconnected ring or closed loop anywhere. The lower short hose remains in its original C curve and geometry. Maintain the same matte gouache, compact square composition and clean true transparent alpha in gaps, no halos or color fragments. Full sprite 1254 x 1254 if possible, generous margin. No other changes.",
+      "estado": "generado",
+      "imagenes": [
+        "output/items/item_bomba_pecera/bomba-jim-inventario-transparente.png"
+      ]
+    },
+    {
+      "id": "item_bomba_pecera__bomba_abierta_vacia_mangueras_del_mismo_",
+      "fecha": "2026-11-25",
+      "etiqueta": "Bomba abierta vacía · mangueras del mismo grosor",
+      "herramienta": "imagegen",
+      "prompt": "Precision local edit of image 1. Use image 1 as the exact base; preserve 1254 x 1254 canvas, framing and all pixels except the dark rectangular battery door to the right of the switch. Replace that door with exactly the open compartment from image 2: two empty horizontal channels with spring contacts at opposite ends. Image 2 is solely to identify the hatch detail, not the hoses or their position. Keep the two hoses in image 1 unchanged, both broad and of matching gauge, with the upper continuous coiled route and the short lower curved route. Preserve exact body silhouette, texture and lighting, fitting positions, location on canvas, absence of background, transparent PNG. No other edit.",
+      "estado": "generado",
+      "imagenes": [
+        "output/items/item_bomba_pecera/bomba-jim-abierta-sin-pilas-transparente.png"
+      ]
+    },
+    {
+      "id": "item_bomba_pecera__bomba_abierta_con_pilas_mangueras_del_mi",
+      "fecha": "2026-11-25",
+      "etiqueta": "Bomba abierta con pilas · mangueras del mismo grosor",
+      "herramienta": "imagegen",
+      "prompt": "Precision local edit of image 1. Use image 1 as the exact base; preserve 1254 x 1254 canvas, framing and all pixels except the dark rectangular battery door to the right of the switch. Replace that door with exactly the open compartment from image 2: two worn black-and-copper cells set in opposite directions. Image 2 is solely to identify the hatch detail, not the hoses or their position. Keep the two hoses in image 1 unchanged, both broad and of matching gauge, with the upper continuous coiled route and the short lower curved route. Preserve exact body silhouette, texture and lighting, fitting positions, location on canvas, absence of background, transparent PNG. No other edit.",
       "estado": "generado",
       "imagenes": [
         "output/items/item_bomba_pecera/bomba-jim-abierta-con-pilas-transparente.png"
@@ -1556,6 +1632,32 @@
       "estado": "generado",
       "imagenes": [
         "output/personajes/npc_ray/ray-dormido-transparente.png"
+      ]
+    }
+  ],
+  "item_termo": [
+    {
+      "id": "item_termo__termo_blanco_sprite_transparente_de_la_m",
+      "fecha": "2026-11-25",
+      "etiqueta": "Termo blanco · sprite transparente de la mesa",
+      "herramienta": "imagegen",
+      "prompt": "Extract only the white ivory insulated mate thermos standing on the tabletop, in the supplied painterly scene at roughly x=535 y=320. Render it as a clean standalone game-prop sprite for La Babosa. Faithfully match this specific object, maintaining the original near-frontal, slightly elevated angle: a modest tall cylindrical cream-white thermos with relatively straight sides and light wear, dark charcoal stepped screw-on cap with a small red-orange cap button visible at the very top, narrow dark band(s) around the cap, dark low protective base, and the narrow side handles visible in its actual silhouette, with their negative spaces cut out. Dominant body pale warm ivory, subtle amber highlights from screen left and cooler muted shadow on the right, slight age scuffs. Replicate the original angular matte hand-painted gouache and fine contours, natural simple detailing, no brand, lettering, ornament, or redesign. Keep fully upright, whole object centered with comfortable margins, no perspective distortion. Only the thermos, no mate cup or bombilla, table, floor, ambient glow, shadows outside object, background or other props. Genuine transparent PNG with clean alpha outside the object and through the handle holes, no fringe or checkerboard drawn.",
+      "estado": "generado",
+      "imagenes": [
+        "output/items/item_termo/termo-blanco-transparente.png"
+      ]
+    }
+  ],
+  "item_bidon": [
+    {
+      "id": "item_bidon__bidon_de_gasoil_viejo_sprite_transparent",
+      "fecha": "2026-11-25",
+      "etiqueta": "Bidón de gasoil viejo · sprite transparente",
+      "herramienta": "imagegen",
+      "prompt": "Create exactly one standalone game inventory sprite of an old well-used diesel fuel jerrycan for La Babosa, a hand-painted 2D point-and-click adventure in rural Argentina. Vintage practical molded opaque plastic rectangular jerrycan, weathered faded muted mustard yellow with dirty gray-brown grease marks, dark oily drip streaks around the capped neck and along the lower side, embedded workshop dirt, rough scuffs and shallow nicks, still structurally intact. Flat stable bottom, rounded industrial corners, a slightly skewed rectangular side panel with simple shallow molded ribs, one sturdy molded top carry handle with a clear alpha cutout inside its grip, small dark charcoal screw cap with worn ridges and no spout attached. A squat portable can that fits in a truck storage box. Three-quarter front view from slightly above like a classic illustrated adventure-game inventory prop, to show the top cap, handle and two side planes. Angular matte hand-painted gouache, restrained fine dark contours, weathered and tactile but not photoreal, subtly warm highlights and muted cool shadows painted only on the object. Fully isolated with clean genuine PNG transparency in all surrounding pixels and inside the handle, no floor, no ground shadow, no color halo, no additional objects, no hose, no fuel puddle, no legend, logo, interface or typography. Centered, uncropped, generous transparent padding, visually legible at small inventory size.",
+      "estado": "generado",
+      "imagenes": [
+        "output/items/item_bidon/bidon-gasoil-viejo-transparente.png"
       ]
     }
   ]

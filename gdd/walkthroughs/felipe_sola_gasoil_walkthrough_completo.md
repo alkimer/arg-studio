@@ -27,7 +27,7 @@ Cristian llegó a Felipe Solá escondido en la ambulancia y salió sin que el ch
 - Papá Cristian presta el camioncito, un Ford 4000 gasolero con caja térmica. Está sin combustible.
 - La estación está sin gasoil. La ambulancia tiene combustible y se obtiene con la bomba que entrega Jim.
 - Jim y Frames toman mate afuera de la casa de Jim. Jim sabe electrónica y compra por internet cosas que no necesita.
-- 📗 **Alternativa 6, aprobada el 19 de noviembre de 2026.** La bomba calza la mesa del mate. Cristian la sustituye por el control vacío de Papá Cristian, conserva las pilas y obtiene la bomba con su manguerita.
+- 📗 **Alternativa 6, aprobada el 19 de noviembre de 2026.** La bomba calza la mesa del mate. Cristian la sustituye por el control vacío de Papá Cristian, conserva las pilas y obtiene la bomba con sus dos mangueras.
 - 📗 **La mesa es el carrete de madera** (autor, 25 de noviembre de 2026). No se cambia por una mesita con patas ni se pasa la calza a una silla. La bomba calza un borde desnivelado de la base circular del carrete.
 - El autor eligió desarrollar una llamada de falso proveedor. Cristian necesita dejar a Wipi manteniendo la conversación para poder ir solo a la estación.
 - El autor sugirió un teléfono público afuera de lo de Jim, comprado por él.
@@ -37,7 +37,7 @@ Cristian llegó a Felipe Solá escondido en la ambulancia y salió sin que el ch
 
 | Elemento | Elección para este documento |
 |---|---|
-| Bomba de Jim | 📗 Mini bomba de trasvase con carcasa rígida que Jim usa como calza de la mesa de carrete. Admite las dos AA del control e incluye su manguerita. |
+| Bomba de Jim | 📗 Mini bomba de trasvase con carcasa rígida que Jim usa como calza de la mesa de carrete. Admite las dos AA del control e incluye dos mangueras transparentes del mismo grosor, una corta y una larga: la larga chupa del tanque y la corta larga al bidón. |
 | Destrabe de la bomba | 📗 «El control de la mesa». Usar el control sin pilas con el borde del carrete mantiene firme la mesa y libera la bomba. Jim ayuda levantando ese borde durante el intercambio. |
 | Proveedor | Distribuidora de combustible «La Reserva», nombre ficticio provisional. |
 | Información para el engaño | Nombre de la distribuidora y entrega pendiente de 2.000 litros de gasoil. Se conocen por el chofer o una pizarra. |
@@ -409,7 +409,7 @@ El teléfono público azul y turquesa que compró Jim queda en la vereda, al lad
 >
 > **Frames** — Buenas tardes, desaparecido.
 
-📗 **Puesta con el carrete** (autor, 2026-11-25): la bomba de carcasa plana queda a la vista bajo un borde desnivelado de la base circular, del lado que mira a cámara, y asoma su manguerita. El control vacío reemplaza la calza en ese mismo punto.
+📗 **Puesta con el carrete** (autor, 2026-11-25): la bomba de carcasa plana queda a la vista bajo un borde desnivelado de la base circular, del lado que mira a cámara, y asoman sus dos mangueras. El control vacío reemplaza la calza en ese mismo punto.
 
 🟡 **Por qué baila un carrete tan pesado** (pista observable): la base circular apoya sobre el ripio y le falta un pedazo de tabla en ese borde, así que el carrete se hamaca hacia ese lado. Sin calza, el termo arriba queda torcido. Bomba y control van como sprites encima del fondo, porque cambian de estado.
 
@@ -449,7 +449,7 @@ Se establece que está conectado y se puede llamar sin monedas. Su ubicación qu
 
 **Acción** — `Examinar` la bomba bajo la mesa.
 
-El acercamiento muestra la carcasa rígida y plana sosteniendo el borde del carrete, la manguerita y la indicación de **dos pilas AA**. Se puede examinar sin sacarla.
+El acercamiento muestra la carcasa rígida y plana sosteniendo el borde del carrete, las dos mangueras y la indicación de **dos pilas AA**. Se puede examinar sin sacarla.
 
 > **Cristian** — Le calza justo al carrete. Y para andar necesita dos AA.
 
@@ -477,7 +477,7 @@ Si ya extrajo las pilas al principio, puede usar el cuerpo vacío directamente. 
 
 > **Cristian** — Probá con esto. Es del mismo alto.
 
-Jim levanta el borde del carrete. Cristian retira la bomba y coloca el control vacío debajo. La mesa queda firme. El control queda visible en el escenario y la bomba con manguerita pasa al inventario.
+Jim levanta el borde del carrete. Cristian retira la bomba y coloca el control vacío debajo. La mesa queda firme. El control queda visible en el escenario y la bomba con las dos mangueras pasa al inventario.
 
 La sustitución se ejecuta completa después del clic. No exige sostener el carrete manualmente ni acertar un momento preciso. Se acepta aunque el jugador haya deducido el intercambio sin agotar la charla.
 
@@ -509,9 +509,9 @@ Frames pulsa un botón del control que quedó bajo el carrete.
 
 **Acción** — `Examinar` la bomba en inventario.
 
-> **Cristian** — Dos AA, una manguerita y el botón. Con esto puedo pasar el gasoil al bidón.
+> **Cristian** — Es la bomba de succión de la pecera de Jim. Por esta manguera chupa y por esta otra sale. Pero le faltan las baterías: dos AA.
 
-El compartimento sigue visible. La manguerita pertenece al mismo objeto y llegó con él. El cuerpo del control está bajo la mesa de Jim y sus pilas están en el inventario de Cristian.
+El compartimento sigue visible. Las dos mangueras pertenecen a la bomba y llegan con ella: la larga chupa del tanque y la corta larga al bidón. El cuerpo del control está bajo la mesa de Jim y sus pilas están en el inventario de Cristian.
 
 ### Paso 26 — Colocar las pilas
 
@@ -523,7 +523,7 @@ La bomba hace *bzzzz*. El estado cambia a bomba preparada y las pilas quedan ins
 
 **Acción** — `Usar` la bomba preparada con el bidón vacío.
 
-El inventario muestra el equipo listo.
+La manguera corta entra en el pico del bidón y la larga queda libre para meterla en el tanque. El inventario muestra el equipo listo.
 
 > **Cristian** — Ahora me falta que el dueño mire para otro lado.
 
@@ -647,9 +647,9 @@ El jugador puede explorar y pensar. La llamada se mantiene hasta que la termine 
 
 **Acción** — `Usar` el bidón con bomba preparada con el tanque de la ambulancia.
 
-Cristian coloca el equipo. Una secuencia corta muestra la extracción y el cambio de estado del bidón. El sonido del teléfono sigue dentro del local. El plano no necesita explicar procedimientos técnicos reales.
+Cristian mete la manguera larga en el tanque; la corta sigue en el pico del bidón. Una secuencia corta muestra la extracción y el cambio de estado del bidón. El sonido del teléfono sigue dentro del local. El plano no necesita explicar procedimientos técnicos reales.
 
-**Resultado** — bidón lleno con suficiente gasoil para el trayecto del juego. La ambulancia conserva combustible. Se retira la bomba con su manguerita, que vuelve al inventario como objeto separado para no dejarla dentro del vehículo.
+**Resultado** — bidón lleno con suficiente gasoil para el trayecto del juego. La ambulancia conserva combustible. Se retira la bomba con sus mangueras, que vuelve al inventario como objeto separado para no dejarla dentro del vehículo.
 
 > **Cristian**, al mirar el bidón — Ahora sí.
 
@@ -705,7 +705,7 @@ El remate reconoce que Cristian cumplió su promesa y que Wipi participó en la 
 
 **Acción** — volver al frente de la casa y `Usar` el bidón lleno con el camioncito.
 
-Cristian carga el combustible. El bidón queda vacío. La bomba con su manguerita permanece en el inventario. Wipi ya está con Cristian.
+Cristian carga el combustible. El bidón queda vacío. La bomba con sus mangueras permanece en el inventario. Wipi ya está con Cristian.
 
 ### Paso 40 — Arrancar
 
@@ -733,7 +733,7 @@ El jugador sale del tramo con su objetivo narrativo claro, encontrar la entrada 
 | Estación | Mirar cartel, hablar con chofer, leer pizarra y teléfono | Gasoil en ambulancia, La Reserva, faltante y número de estación |
 | Estación | Mirar tanque (y, si hace falta, preguntar a Wipi por una bomba) | Se puede pedir la bomba en lo de Jim |
 | Jim | Mirar teléfono y preguntar por él | Llamadas gratuitas desde una ubicación fija |
-| Jim | Pedir bomba, examinar la calza, sacar pilas del control y usar su carcasa como calza del carrete | Bomba con manguerita y pilas conservadas |
+| Jim | Pedir bomba, examinar la calza, sacar pilas del control y usar su carcasa como calza del carrete | Bomba con sus mangueras y pilas conservadas |
 | Inventario | Instalar las pilas y montar la bomba con el bidón | Equipo de extracción |
 | Jim | Llamar al falso proveedor e intentar irse | Descubrir que alguien tiene que continuar hablando |
 | Jim | Usar Wipi con teléfono y transferir a Despacho | Chofer ocupado dentro del local |
@@ -818,7 +818,7 @@ El remate de la maceta es prescindible si hace que el chofer deba sospechar dema
 | Bidón | Caja térmica | Vacío, equipo preparado, lleno y vacío después de cargar |
 | Control | Mesita tras el tango | Extraer las pilas y dejar la carcasa cerrada como calza en lo de Jim |
 | Dos pilas AA | Control | Alimentar bomba |
-| Bomba con manguerita | Bajo el borde de la mesa de carrete de Jim | Retirarla al reemplazarla por el control. Trasvasar después de instalar las pilas |
+| Bomba con dos mangueras | Bajo el borde de la mesa de carrete de Jim | Retirarla al reemplazarla por el control. Trasvasar después de instalar las pilas |
 
 Los datos telefónicos se conservan en el menú de llamadas. El control mantiene su identidad de objeto, con estados con pilas, sin pilas y colocado bajo la mesa; su carcasa no requiere otro objeto de inventario.
 

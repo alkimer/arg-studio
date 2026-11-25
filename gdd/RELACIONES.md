@@ -173,6 +173,7 @@
 | `item_servilleta` | 🟢 | `pz_la_ropa`, `pz_prueba_de_kurt` | `pz_leer_la_planilla` |
 | `item_silla_cruje` | ⚫ | — | — |
 | `item_tarjeta_memoria` | 🟡 | — | — |
+| `item_termo` | 🟢 | — | — |
 | `item_toma_falsa` | ⚫ | — | — |
 | `item_tos` | ⚫ | — | — |
 | `item_zapatos_muerto` | ⚫ | `pz_los_zapatos` | — |
