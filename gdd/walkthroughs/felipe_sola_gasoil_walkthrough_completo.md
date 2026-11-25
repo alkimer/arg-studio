@@ -11,6 +11,8 @@
 > **Revisión 4, 19 de noviembre de 2026 — alternativa 6 aprobada por el autor.** El control de Papá Cristian reemplaza a la bomba que calzaba la mesa de Jim. Sus pilas alimentan la bomba. Los pasos 19 a 27 desarrollan la solución vigente. El teléfono público está separado de las reposeras y su repisa sirve para la llamada de Wipi.
 >
 > **Revisión 5, 20 de noviembre de 2026 — flujo C del living aprobado por el autor.** 📗 Se hackea el **parlante** del papá, no la tele. La tele solo pasa a Kelin y se apaga con su botón rojo, porque la tecla del control no anda. Con rock, Pincho pide cortarlo y la tele sigue prendida. Con un tango, Pincho pide apretar el botón rojo; con la tele apagada recupera la memoria y recién ahí suelta el control. Se agregaron tres pistas para el móvil del tango: Pincho casi tararea, Wipi une la tele con el olvido y Cristian dice el plan al cargar el pendrive. Discusión en `gdd/opiniones/2026-11-20_control_tele_parlante_living_gemini.md`. Pasos 7 a 9 y 11, y las tablas de las secciones 14 y 15.
+>
+> **Revisión 6, 24 de noviembre de 2026 — cuándo se habilita lo de Jim, aprobado por el autor.** 📗 Lo de Jim aparece en el mapa **en el paso 6, al llevarse a Wipi**: Cristian pregunta por Jim y Frames porque la misión es rearmar La Babosa. La línea de Wipi del paso 18 queda como **pista de respaldo**, no como lo que abre el lugar. Lo que habilita *llevarse* la bomba es haber visto el tanque de la ambulancia (paso 17). 📗 **Jim y Frames están afectados por el Evento**: no se acuerdan de La Babosa y escuchan Kelin Duma. Discusión en `gdd/opiniones/2026-11-24_habilitar_casa_jim_mapa_gemini.md` y una segunda opinión externa que el autor pegó. Sección 2, pasos 6 y 18, y la nueva «Visita temprana» de la sección 7.
 
 ## 1. Punto de partida y decisiones de esta versión
 
@@ -25,7 +27,8 @@ Cristian llegó a Felipe Solá escondido en la ambulancia y salió sin que el ch
 - Papá Cristian presta el camioncito, un Ford 4000 gasolero con caja térmica. Está sin combustible.
 - La estación está sin gasoil. La ambulancia tiene combustible y se obtiene con la bomba que entrega Jim.
 - Jim y Frames toman mate afuera de la casa de Jim. Jim sabe electrónica y compra por internet cosas que no necesita.
-- 📗 **Alternativa 6, aprobada el 19 de noviembre de 2026.** La bomba calza una pata de su mesita. Cristian la sustituye por el control vacío de Papá Cristian, conserva las pilas y obtiene la bomba con su manguerita.
+- 📗 **Alternativa 6, aprobada el 19 de noviembre de 2026.** La bomba calza la mesa del mate. Cristian la sustituye por el control vacío de Papá Cristian, conserva las pilas y obtiene la bomba con su manguerita.
+- 📗 **La mesa es el carrete de madera** (autor, 25 de noviembre de 2026). No se cambia por una mesita con patas ni se pasa la calza a una silla. La bomba calza un borde desnivelado de la base circular del carrete.
 - El autor eligió desarrollar una llamada de falso proveedor. Cristian necesita dejar a Wipi manteniendo la conversación para poder ir solo a la estación.
 - El autor sugirió un teléfono público afuera de lo de Jim, comprado por él.
 - El fantasma de Wipi en la puerta trasera (`pz_el_muerto_que_habla`) quedó **descartado**. La llamada es `pz_la_llamada_falsa`.
@@ -34,8 +37,8 @@ Cristian llegó a Felipe Solá escondido en la ambulancia y salió sin que el ch
 
 | Elemento | Elección para este documento |
 |---|---|
-| Bomba de Jim | 📗 Mini bomba de trasvase con carcasa rígida que Jim usa como calza de una mesita. Admite las dos AA del control e incluye su manguerita. |
-| Destrabe de la bomba | 📗 «El control de la mesa». Usar el control sin pilas con la pata mantiene firme la mesa y libera la bomba. Jim ayuda sosteniendo la esquina durante el intercambio. |
+| Bomba de Jim | 📗 Mini bomba de trasvase con carcasa rígida que Jim usa como calza de la mesa de carrete. Admite las dos AA del control e incluye su manguerita. |
+| Destrabe de la bomba | 📗 «El control de la mesa». Usar el control sin pilas con el borde del carrete mantiene firme la mesa y libera la bomba. Jim ayuda levantando ese borde durante el intercambio. |
 | Proveedor | Distribuidora de combustible «La Reserva», nombre ficticio provisional. |
 | Información para el engaño | Nombre de la distribuidora y entrega pendiente de 2.000 litros de gasoil. Se conocen por el chofer o una pizarra. |
 | Teléfono de Jim | Viejo teléfono público conectado a la casa. Jim anuló el monedero. |
@@ -48,7 +51,7 @@ Cristian llegó a Felipe Solá escondido en la ambulancia y salió sin que el ch
 
 **Objetivo inicial** — encontrar a Wipi y averiguar dónde conseguir instrumentos.
 
-El jugador se mueve mediante el mapa del pueblo. La casa y la estación ya son lugares conocidos. Lo de Jim se puede habilitar cuando Wipi lo nombra. Si el diseño del mapa deja entrar desde el comienzo, también se aceptan las visitas anticipadas.
+El jugador se mueve mediante el mapa del pueblo. La casa y la estación ya son lugares conocidos. 📗 Lo de Jim se habilita en el paso 6, cuando Cristian se lleva a Wipi y pregunta por Jim y Frames (variable global `LoDeJimEnMapa`). Desde ahí es un destino opcional en paralelo al tango del papá.
 
 ## 3. Frente de la casa — volver a entrar
 
@@ -129,6 +132,16 @@ Antes de recogerlo, Wipi dice en la charla de despedida que quiere acompañar a 
 > **Wipi** — Cuidado con las hojas, hermano.
 
 Wipi pasa al inventario. Se puede `Hablar` con él desde allí. Si se intenta salir sin recogerlo, llama a Cristian y permite volver a buscarlo.
+
+📗 **Al llevárselo, Cristian pregunta por el resto de la banda** (revisión 6):
+
+> **Cristian** — Che, ¿y Jim y Frames? ¿Siguen haciendo guardia con el mate en lo de Jim?
+>
+> **Wipi** — Firme como siempre. Pero ahorrate el discurso de La Babosa: el Evento les lavó el bocho y ahora no salen de Kelin Duma.
+>
+> **Cristian** — ¿Kelin qué? Dejá, cuando pase por ahí los despabilo de un sopapo.
+
+**Resultado** — se habilita **Lo de Jim** en el mapa del pueblo (`LoDeJimEnMapa = true`). Cristian conoce la casa de su baterista de toda la vida; lo que le da Wipi es el motivo para ir ahora: ver si a sus compañeros también los alcanzó el Evento. Ir es opcional y no compite con el tango del papá.
 
 ### Paso 7 — Preguntar a Papá Cristian por el tango
 
@@ -355,7 +368,7 @@ Se conserva el chiste canónico de la manguera. Descarta sifonear con la boca y 
 
 > **Wipi** — Preguntale a Jim. Si lo venden por internet, lo compró.
 
-Se habilita lo de Jim en el mapa si aún no estaba disponible.
+📗 **Pista de respaldo** (revisión 6). Lo de Jim ya está en el mapa desde el paso 6; esta línea es para el jugador que no conectó la bomba bajo el carrete con el tanque. Ver el tanque (paso 17) ya alcanza para poder llevarse la bomba: no hace falta preguntarle a Wipi.
 
 Wipi da una dirección útil. Las conexiones del control con las pilas y del teléfono con la distracción quedan para que las haga el jugador.
 
@@ -369,21 +382,40 @@ Cristian se aparta y conserva los objetos. La respuesta presenta el segundo prob
 
 > **Solución aprobada por el autor el 19 de noviembre de 2026, alternativa 6.** Registro `pz_el_control_de_la_mesa`. Los diálogos siguientes reproducen el diseño aprobado. La colocación concreta y las animaciones se ajustarán al producir la escena.
 
-### Paso 19 — Presentar la vereda y el apoyo improvisado
+### Visita temprana — antes de ver el tanque de la ambulancia 📗
 
-Jim y Frames toman mate en reposeras junto a una mesita de camping. Una pata perdió su taco y está apoyada sobre la carcasa rígida de una mini bomba de trasvase. La manguerita asoma por debajo. El termo y el mate están sobre la mesa y se usan a mano.
+> **Aprobado por el autor el 24 de noviembre de 2026 (revisión 6).** Diálogos 🟡: son borradores.
 
-El teléfono público azul y turquesa que compró Jim está al lado del árbol, separado de las reposeras y de frente a la cámara. Su cable se ve en la vereda y se mete por debajo de la persiana metálica de la casa. El teléfono deja libre el paso por la reja lateral. La repisa azul con el logo de Entel es horizontal y tiene suficiente profundidad para apoyar la maceta de Wipi. Al principio está vacía. El parlante pasa Kelin.
+Como Lo de Jim se abre en el paso 6, el jugador puede llegar antes de saber que necesita una bomba. Esta visita presenta a Jim y a Frames y **siembra el arco de rescate sin resolverlo**: Cristian intenta hablarles de La Babosa, ellos no se acuerdan y le hablan de Kelin Duma. Con charla sola no los recupera, igual que con su papá: hace falta música real.
+
+Todo se resuelve con una variable global, `SabeDelCombustibleAmbulancia`, que se activa en el paso 17 al mirar el tanque.
+
+| Objeto | Antes del paso 17 | Desde el paso 17 |
+|---|---|---|
+| La bomba bajo el carrete | `Mirar`/`Hablar`: Jim se jacta de la oferta online y cuenta que calza justo («La compré para una pecera» / «Tengo mesa»). `Agarrar`: 🟡 «¿Para qué corno quiero una bomba de líquidos ahora? Además, si la saco les tiro el mate al piso». | Se abre «Necesito la bomba» y el intercambio de los pasos 21 a 24. No hace falta que Wipi diga nada. |
+| El control con el carrete | 🟡 «No le voy a cambiar el control de mi viejo por una bombita china que ni necesito». | Funciona el paso 24. |
+| El teléfono público | `Mirar`: 🟡 «Un teléfono público que todavía anda en pleno Felipe Solá. Lástima que no tengo a quién joder todavía». No hay número ni motivo para llamar. | Con el número de la estación (paso 16) se habilita la llamada. |
+| Volver por segunda vez | Un saludo corto en vez de la presentación. | Igual. |
+
+Ver la bomba y el teléfono antes de necesitarlos **es la pista plantada**: al mirar el tanque, el jugador que estuvo en lo de Jim conecta solo. Wipi en el paso 18 cubre al que no lo hizo.
+
+### Paso 19 — Entrar al pasillo y ver el apoyo improvisado
+
+Desde la vereda (`esc_casa_jim_exterior`), Cristian cruza la reja abierta hacia `esc_pasillo_casa_jim`. Jim, con gorra, y Frames están sentados tomando mate en una mesa hecha con un carrete grande de madera. El termo y el mate están sobre la mesa. El parlante pasa Kelin.
+
+El teléfono público azul y turquesa que compró Jim queda en la vereda, al lado del árbol y de frente a la cámara. Su cable se mete por debajo de la persiana metálica de la casa. Debajo del auricular hay un estante rectangular y horizontal, del mismo azul que el teléfono, para apoyar la maceta de Wipi. Al principio está vacío.
 
 > **Jim** — Mirá quién apareció.
 >
 > **Frames** — Buenas tardes, desaparecido.
 
-La vista general deja reconocer el apoyo bajo la pata. Al dejar el mate se ve que la mesa está firme gracias a esa calza. La bomba es de carcasa plana y la mesita es pequeña, para que la función resulte visualmente creíble.
+📗 **Puesta con el carrete** (autor, 2026-11-25): la bomba de carcasa plana queda a la vista bajo un borde desnivelado de la base circular, del lado que mira a cámara, y asoma su manguerita. El control vacío reemplaza la calza en ese mismo punto.
+
+🟡 **Por qué baila un carrete tan pesado** (pista observable): la base circular apoya sobre el ripio y le falta un pedazo de tabla en ese borde, así que el carrete se hamaca hacia ese lado. Sin calza, el termo arriba queda torcido. Bomba y control van como sprites encima del fondo, porque cambian de estado.
 
 ### Paso 20 — Examinar el teléfono público
 
-**Acción** — `Mirar` el teléfono y `Hablar` con Jim sobre él.
+**Acción** — `Mirar` el teléfono en el frente y `Hablar` con Jim en el pasillo sobre él.
 
 > **Cristian** — ¿Eso es un teléfono público?
 >
@@ -397,7 +429,7 @@ Se establece que está conectado y se puede llamar sin monedas. Su ubicación qu
 
 ### Paso 21 — Reconocer la bomba y pedirla
 
-**Acción** — `Mirar` la bomba que asoma bajo la pata y `Hablar` con Jim.
+**Acción** — `Mirar` la bomba que asoma bajo el borde del carrete y `Hablar` con Jim.
 
 > **Cristian** — ¿Eso no es una bomba?
 >
@@ -411,23 +443,23 @@ Se establece que está conectado y se puede llamar sin monedas. Su ubicación qu
 
 > **Jim** — Llevátela, pero dejame algo que calce. Si la saco, se nos va el mate.
 
-**Objetivo local** — sustituir la calza de la pata para poder retirar la bomba. Jim explica la función que necesita conservar y se ofrece a prestar el aparato cuando se resuelva.
+**Objetivo local** — sustituir la calza del carrete para poder retirar la bomba. Jim explica la función que necesita conservar y se ofrece a prestar el aparato cuando se resuelva.
 
 ### Paso 22 — Examinar el apoyo y la alimentación
 
 **Acción** — `Examinar` la bomba bajo la mesa.
 
-El acercamiento muestra la carcasa rígida y plana sosteniendo la pata, la manguerita y la indicación de **dos pilas AA**. Se puede examinar sin sacarla.
+El acercamiento muestra la carcasa rígida y plana sosteniendo el borde del carrete, la manguerita y la indicación de **dos pilas AA**. Se puede examinar sin sacarla.
 
-> **Cristian** — Le calza justo a la pata. Y para andar necesita dos AA.
+> **Cristian** — Le calza justo al carrete. Y para andar necesita dos AA.
 
-**Intento opcional** — `Agarrar` la bomba antes de tener reemplazo. La mesa se inclina ligeramente; Jim sostiene la esquina y Cristian vuelve a colocarla.
+**Intento opcional** — `Agarrar` la bomba antes de tener reemplazo. El carrete se hamaca y el termo se tuerce; Jim sostiene el borde y Cristian vuelve a colocarla.
 
 > **Jim** — Primero dejame algo abajo.
 
 El jugador conserva todos sus objetos. El intento muestra por qué hace falta reemplazar el apoyo. Se puede resolver sin probar este fallo.
 
-**Deducción disponible** — el control de Papá Cristian tiene una carcasa firme de grosor parecido. Sus pilas pueden alimentar la bomba y el cuerpo vacío puede seguir sosteniendo la pata.
+**Deducción disponible** — el control de Papá Cristian tiene una carcasa firme de grosor parecido. Sus pilas pueden alimentar la bomba y el cuerpo vacío puede seguir sosteniendo el borde del carrete.
 
 ### Paso 23 — Preparar el control de Papá Cristian
 
@@ -437,21 +469,21 @@ El jugador conserva todos sus objetos. El intento muestra por qué hace falta re
 
 Si el control quedó en la casa, el jugador vuelve a buscarlo ahora. Desde que Papá Cristian apagó la tele está sobre la mesita y permite llevárselo. Esta visita tiene una motivación concreta, conseguir el reemplazo y la energía que acaba de descubrir.
 
-Si ya extrajo las pilas al principio, puede usar el cuerpo vacío directamente. Si intenta colocar el control completo bajo la pata, la secuencia del intercambio muestra la extracción antes de dejarlo. Se conserva el mismo resultado y nunca quedan las pilas bloqueadas debajo de la mesa.
+Si ya extrajo las pilas al principio, puede usar el cuerpo vacío directamente. Si intenta colocar el control completo bajo el carrete, la secuencia del intercambio muestra la extracción antes de dejarlo. Se conserva el mismo resultado y nunca quedan las pilas bloqueadas debajo de la mesa.
 
 ### Paso 24 — Cambiar el apoyo y obtener la bomba
 
-**Acción** — `Usar` el control sin pilas con la pata de la mesa. Se admite también usarlo con la bomba instalada, entendiendo la intención del reemplazo.
+**Acción** — `Usar` el control sin pilas con el borde del carrete. Se admite también usarlo con la bomba instalada, entendiendo la intención del reemplazo.
 
 > **Cristian** — Probá con esto. Es del mismo alto.
 
-Jim sostiene la esquina. Cristian retira la bomba y coloca el control vacío debajo. La mesa queda firme. El control queda visible en el escenario y la bomba con manguerita pasa al inventario.
+Jim levanta el borde del carrete. Cristian retira la bomba y coloca el control vacío debajo. La mesa queda firme. El control queda visible en el escenario y la bomba con manguerita pasa al inventario.
 
-La sustitución se ejecuta completa después del clic. No exige sostener una esquina manualmente ni acertar un momento preciso. Se acepta aunque el jugador haya deducido el intercambio sin agotar la charla.
+La sustitución se ejecuta completa después del clic. No exige sostener el carrete manualmente ni acertar un momento preciso. Se acepta aunque el jugador haya deducido el intercambio sin agotar la charla.
 
 **Remate aprobado dentro de la alternativa**
 
-Frames pulsa un botón del control bajo la pata.
+Frames pulsa un botón del control que quedó bajo el carrete.
 
 > **Jim** — ¿Qué hacés?
 >
@@ -639,7 +671,7 @@ Si intenta ir directamente al camioncito, puede cargarlo, pero antes de partir r
 
 ### Paso 37 — Volver al teléfono de Jim
 
-Wipi sigue en la repisa, escuchando al chofer. Jim y Frames continúan en la vereda.
+Wipi sigue en el estante del teléfono, escuchando al chofer. Jim y Frames continúan en el pasillo.
 
 > **Wipi**, al teléfono — Entiendo. ¿Y eso fue antes o después de quedarse sin gasoil?
 
@@ -694,14 +726,14 @@ El jugador sale del tramo con su objetivo narrativo claro, encontrar la entrada 
 | Tramo | Acciones principales | Recompensa o conocimiento |
 |---|---|---|
 | Frente | Usar llaves con puerta | Entrar a casa |
-| Casa | Hablar con Wipi y agarrarlo | Tapera, iglesia, tango del caballo y compañero |
+| Casa | Hablar con Wipi y agarrarlo | Tapera, iglesia, tango del caballo, compañero y Lo de Jim en el mapa |
 | Casa | Hablar con Papá Cristian, usar el cajón, cargar el pendrive, tirarle un tango al parlante y apagar la tele con el botón rojo | Papá Cristian recuerda |
 | Casa | Preguntar por tango y viaje | *Por una cabeza*, llaves del Ford y objetivo del gasoil |
 | Casa/frente | Agarrar control si se desea, abrirlo, abrir caja térmica y agarrar bidón | Pilas anticipadas y recipiente vacío |
 | Estación | Mirar cartel, hablar con chofer, leer pizarra y teléfono | Gasoil en ambulancia, La Reserva, faltante y número de estación |
-| Estación | Mirar tanque y preguntar a Wipi por una bomba | Lo de Jim |
+| Estación | Mirar tanque (y, si hace falta, preguntar a Wipi por una bomba) | Se puede pedir la bomba en lo de Jim |
 | Jim | Mirar teléfono y preguntar por él | Llamadas gratuitas desde una ubicación fija |
-| Jim | Pedir bomba, examinar la calza, sacar pilas del control y usar su carcasa con la pata | Bomba con manguerita y pilas conservadas |
+| Jim | Pedir bomba, examinar la calza, sacar pilas del control y usar su carcasa como calza del carrete | Bomba con manguerita y pilas conservadas |
 | Inventario | Instalar las pilas y montar la bomba con el bidón | Equipo de extracción |
 | Jim | Llamar al falso proveedor e intentar irse | Descubrir que alguien tiene que continuar hablando |
 | Jim | Usar Wipi con teléfono y transferir a Despacho | Chofer ocupado dentro del local |
@@ -786,7 +818,7 @@ El remate de la maceta es prescindible si hace que el chofer deba sospechar dema
 | Bidón | Caja térmica | Vacío, equipo preparado, lleno y vacío después de cargar |
 | Control | Mesita tras el tango | Extraer las pilas y dejar la carcasa cerrada como calza en lo de Jim |
 | Dos pilas AA | Control | Alimentar bomba |
-| Bomba con manguerita | Bajo la pata de la mesita de Jim | Retirarla al reemplazarla por el control. Trasvasar después de instalar las pilas |
+| Bomba con manguerita | Bajo el borde de la mesa de carrete de Jim | Retirarla al reemplazarla por el control. Trasvasar después de instalar las pilas |
 
 Los datos telefónicos se conservan en el menú de llamadas. El control mantiene su identidad de objeto, con estados con pilas, sin pilas y colocado bajo la mesa; su carcasa no requiere otro objeto de inventario.
 
@@ -797,7 +829,8 @@ Los datos telefónicos se conservan en el menú de llamadas. El control mantiene
 | Casa | Tele con Kelin y apagada, Papá Cristian, Wipi recogible, cajón con pendrive, control antes y después del tango |
 | Frente | Ford 4000, caja térmica abrible, bidón recogible, estado de combustible |
 | Estación | SIN GASOIL, número de teléfono, pizarra, chofer afuera y adentro, teléfono interior, tanque interactuable |
-| Vereda de Jim | Jim y Frames, mesita con pata corta, bomba como calza y control como reemplazo, termo común, parlante, teléfono público separado de las reposeras y repisa para Wipi |
+| Vereda de Jim | Teléfono público con estante para Wipi, cable bajo la persiana y reja abierta hacia el pasillo |
+| Pasillo de Jim | Jim y Frames, dos sillas, mesa de carrete, termo, mate y parlante. Bomba como calza y control como reemplazo |
 | Mapa | Casa, estación, Jim y transición final a López Lecube |
 
 ### Persistencia y continuidad
@@ -812,8 +845,8 @@ Al cargar una partida o volver de otra escena se reconstruyen la ubicación de l
 
 - El jugador entiende por qué va a López Lecube antes de ocuparse del combustible.
 - Mirar el tanque descarta chupar con manguera («Ya estuve muerto una vez hoy») y lleva a buscar algo que pase el líquido solo.
-- La bomba bajo la pata se reconoce como calza y su compartimento muestra dos AA.
-- El control tiene una carcasa con grosor adecuado para mantener firme la mesita.
+- La bomba bajo el borde del carrete se reconoce como calza y su compartimento muestra dos AA.
+- El control tiene una carcasa con grosor adecuado para mantener firme el carrete.
 - Se acepta el reemplazo directo sin haber agotado diálogos ni intentos fallidos.
 - Se pueden sacar las pilas antes del intercambio o durante su secuencia, conservándolas una sola vez.
 - El control permanece como apoyo y la bomba permanece en inventario al salir, volver, guardar y cargar.
@@ -831,7 +864,7 @@ Al cargar una partida o volver de otra escena se reconstruyen la ubicación de l
 
 ## 20. Decisiones que quedan para el autor
 
-1. Producir la puesta del puzzle aprobado «El control de la mesa», con bomba rígida, mesita pequeña y control de grosor adecuado. La solución está aprobada; falta su producción visual.
+1. Producir la puesta del puzzle aprobado «El control de la mesa», con bomba rígida bajo el borde del carrete y control de grosor adecuado. La solución está aprobada; falta su producción visual.
 2. Preparar los sprites de la bomba sin pilas y lista, y el control con pilas, vacío y colocado como calza.
 3. Elegir el nombre final del proveedor y confirmar si la pizarra muestra 2.000 litros como faltante.
 4. Definir dónde se ve el número comercial ficticio de la estación.

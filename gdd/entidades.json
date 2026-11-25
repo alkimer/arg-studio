@@ -209,20 +209,46 @@
       ],
       "nota": "2026-11-14 (autor): vista de frente. La puerta de entrada: se entra con llave. Se puede tocar el timbre, pero Papá Cristian no escucha porque tiene la tele fuertísima. Estacionado afuera, el camioncito de Papá Cristian (Ford 4000 / F-4000 gasolero, blanco, con caja térmica). Walkthrough: gdd/walkthroughs/felipe_sola_v1.md."
     },
-    "esc_casa_jim": {
-      "nombre": "Lo de Jim — Felipe Solá",
+    "esc_casa_jim_exterior": {
+      "nombre": "Lo de Jim — exterior (Felipe Solá)",
+      "imagen": "output/escenarios/esc_casa_jim_exterior/frente-casa-jim-telefono-publico-estante-azul.png",
       "estado": "aprobado",
       "locacion_real": true,
+      "personajes": [
+        "npc_tocho"
+      ],
+      "puzzles": [
+        "pz_la_llamada_falsa"
+      ],
+      "nota": "2026-11-24 (autor): la reja lateral abierta comunica con esc_pasillo_casa_jim. El teléfono público queda en el frente. || 2026-11-24 (autor, APROBADO): se habilita en el mapa de Felipe Solá en el paso 6, al llevarse a Wipi (variable global LoDeJimEnMapa); la línea de Wipi del paso 18 queda como pista de respaldo. Llevarse la bomba requiere haber visto el tanque de la ambulancia (SabeDelCombustibleAmbulancia, paso 17). Escena Unity CasaJimExterior creada con el fondo, vereda caminable, salida al pueblo y su propio mapa. || 2026-11-20 (autor): en el exterior, el teléfono público azul y turquesa queda al lado del árbol, de frente a la cámara. El cable pasa por debajo de la persiana metálica de la casa. El estante rectangular y horizontal, del mismo azul que el teléfono, se ve vacío al principio y luego recibe la maceta de Wipi para sostener la llamada y distraer al chofer de la ambulancia y al vendedor de combustible. El paso por la reja lateral queda libre. || 2026-11-19 (autor, APROBADO): pz_el_control_de_la_mesa. Bomba bajo pata de mesita del mate; se sustituye por control vacío. Teléfono público separado de las reposeras. || 2026-11-18 (autor): 🟡 teléfono público que compró Jim por internet, afuera y con una repisa donde se apoya la maceta de Wipi (idea del autor). Desde ahí sale la llamada de pz_la_llamada_falsa. || 2026-11-18 (autor, propuesta 1): Jim le da a Cristian la bomba de pecera a pilas para sifonear la ambulancia. || 2026-11-14 (autor): la casa de Jim en Felipe Solá, el lugar donde siempre se juntan los amigos a charlar, escuchar música y tomar mate. Ahí Cristian encuentra a Frames y a Jim, los dos rescates. Puzzles a definir."
+    },
+    "esc_casa_jim_interior": {
+      "nombre": "Lo de Jim — interior (Felipe Solá)",
+      "ficha": "output/escenarios/esc_casa_jim_interior/esc_casa_jim_interior.md",
+      "imagen": "output/escenarios/esc_casa_jim_interior/taller-jim-border-collie.png",
+      "personajes": [
+        "npc_jim",
+        "npc_frames",
+        "npc_ray"
+      ],
+      "estado": "propuesto",
+      "locacion_real": true,
+      "nota": "2026-11-24 (autor): alternativa a esc_pasillo_casa_jim. Cristian entra por las puertas vidriadas del frente, con panel inferior crema y persiana enrollable arriba. Desde dentro, la ventana grande a la derecha de la puerta da al árbol de flores rojas. Jim y Frames toman mate adentro. Plano general profundo del taller doméstico de electrónica. Se sientan a una mesa de madera cuya pata corta se calza con la bomba de agua. Hay repisas con electrodomésticos y televisores reparados, una tele desarmada en el banco de trabajo y una moto rutera estacionada al costado. En primer plano a la derecha, Ray, el border collie blanco y negro, duerme en el piso con un hueso al lado. Fondo sin personajes: output/escenarios/esc_casa_jim_interior/taller-jim-sin-personajes.png."
+    },
+    "esc_pasillo_casa_jim": {
+      "nombre": "Lo de Jim — pasillo (Felipe Solá)",
+      "estado": "aprobado",
+      "locacion_real": true,
+      "imagen": "output/escenarios/esc_pasillo_casa_jim/pasillo-casa-jim-mesa-carrete.png",
       "personajes": [
         "npc_tocho",
         "npc_jim",
         "npc_frames"
       ],
       "puzzles": [
-        "pz_el_control_de_la_mesa",
-        "pz_la_llamada_falsa"
+        "pz_el_control_de_la_mesa"
       ],
-      "nota": "2026-11-20 (autor): en el exterior, el teléfono público azul y turquesa queda al lado del árbol, de frente a la cámara. El cable pasa por debajo de la persiana metálica de la casa. La repisa se ve vacía al principio y luego recibe la maceta de Wipi para sostener la llamada y distraer al chofer de la ambulancia y al vendedor de combustible. El paso por la reja lateral queda libre. || 2026-11-19 (autor, APROBADO): pz_el_control_de_la_mesa. Bomba bajo pata de mesita del mate; se sustituye por control vacío. Teléfono público separado de las reposeras. || 2026-11-18 (autor): 🟡 teléfono público que compró Jim por internet, afuera y con una repisa donde se apoya la maceta de Wipi (idea del autor). Desde ahí sale la llamada de pz_la_llamada_falsa. || 2026-11-18 (autor, propuesta 1): Jim le da a Cristian la bomba de pecera a pilas para sifonear la ambulancia. || 2026-11-14 (autor): la casa de Jim en Felipe Solá, el lugar donde siempre se juntan los amigos a charlar, escuchar música y tomar mate. Ahí Cristian encuentra a Frames y a Jim, los dos rescates. Puzzles a definir."
+      "nota": "2026-11-25 (autor, APROBADO): la mesa del mate es el carrete de madera del pasillo; no se cambia por una mesita con patas ni la calza pasa a una silla. La bomba calza un borde desnivelado de la base circular, del lado que mira a cámara; el control vacío la reemplaza en ese punto y Jim levanta el borde durante el intercambio. || 2026-11-24 (autor): se entra por la reja abierta del frente de la casa de Jim. En el pasillo, Jim (con gorra) y Frames toman mate sentados a una mesa hecha con un carrete grande de madera. El fondo se guarda sin personajes. Propuesta de puesta para el puzzle: calzar un borde desnivelado de la base circular del carrete."
     }
   },
   "personajes": {
@@ -242,7 +268,8 @@
         "esc_casa_infancia",
         "esc_cementerio_felipe_sola",
         "esc_casa_padres_cristian",
-        "esc_casa_jim"
+        "esc_casa_jim_exterior",
+        "esc_pasillo_casa_jim"
       ],
       "imagen": "output/personajes/npc_tocho/Hoja_de_poses_de_hombre_con_traje_desgastado.png"
     },
@@ -380,9 +407,10 @@
       "nombre": "Frames",
       "estado": "aprobado",
       "escenarios": [
-        "esc_casa_jim"
+        "esc_pasillo_casa_jim",
+        "esc_casa_jim_interior"
       ],
-      "nota": "2026-11-14 (autor): personaje homenaje — amigo del autor, ya fallecido (en el juego está vivo). SEGUNDA GUITARRA DE LA BABOSA (Tocho es voz y guitarra). RESCATE de La Babosa (son dos: Frames y Jim, autor 2026-11-14). No inventar rasgos: preguntarle al autor.",
+      "nota": "2026-11-24 (autor): AFECTADO POR EL EVENTO — no se acuerda de La Babosa y escucha Kelin Duma. || 2026-11-14 (autor): personaje homenaje — amigo del autor, ya fallecido (en el juego está vivo). SEGUNDA GUITARRA DE LA BABOSA (Tocho es voz y guitarra). RESCATE de La Babosa (son dos: Frames y Jim, autor 2026-11-14). No inventar rasgos: preguntarle al autor.",
       "ficha": "gdd/personajes/npc_frames.md"
     },
     "npc_flato": {
@@ -396,10 +424,20 @@
       "nombre": "Jim",
       "estado": "aprobado",
       "escenarios": [
-        "esc_casa_jim"
+        "esc_pasillo_casa_jim",
+        "esc_casa_jim_interior"
       ],
-      "nota": "2026-11-19 (autor, APROBADO): presta la bomba al reemplazar la calza de su mesita por el control vacío de Papá Cristian; ver pz_el_control_de_la_mesa. || 2026-11-18 (autor, propuesta 1): en lo de Jim le da a Cristian una bomba de pecera a pilas que compró por internet sin tener pecera (sale de su rasgo 📗: compra cosas que no necesita). || 2026-11-14 (autor): personaje homenaje — amigo del autor, ya fallecido (en el juego está vivo), mejor amigo de Frames. El autor también le dijo \"July\": es la misma persona, queda Jim. BATERISTA DE LA BABOSA (reemplaza a npc_maira, descartada el mismo día). RESCATE de La Babosa (son dos: Frames y Jim, autor 2026-11-14). No inventar rasgos: preguntarle al autor.",
+      "nota": "2026-11-25 (autor, APROBADO): la mesa del mate es el carrete de madera del pasillo; no se cambia por una mesita con patas ni la calza pasa a una silla. La bomba calza un borde desnivelado de la base circular, del lado que mira a cámara; el control vacío la reemplaza en ese punto y Jim levanta el borde durante el intercambio. || 2026-11-24 (autor): AFECTADO POR EL EVENTO — no se acuerda de La Babosa y escucha Kelin Duma. || 2026-11-19 (autor, APROBADO): presta la bomba al reemplazar la calza de su mesita por el control vacío de Papá Cristian; ver pz_el_control_de_la_mesa. || 2026-11-18 (autor, propuesta 1): en lo de Jim le da a Cristian una bomba de pecera a pilas que compró por internet sin tener pecera (sale de su rasgo 📗: compra cosas que no necesita). || 2026-11-14 (autor): personaje homenaje — amigo del autor, ya fallecido (en el juego está vivo), mejor amigo de Frames. El autor también le dijo \"July\": es la misma persona, queda Jim. BATERISTA DE LA BABOSA (reemplaza a npc_maira, descartada el mismo día). RESCATE de La Babosa (son dos: Frames y Jim, autor 2026-11-14). No inventar rasgos: preguntarle al autor.",
       "ficha": "gdd/personajes/npc_jim.md"
+    },
+    "npc_ray": {
+      "nombre": "Ray",
+      "estado": "aprobado",
+      "escenarios": [
+        "esc_casa_jim_interior"
+      ],
+      "nota": "2026-11-25 (autor): border collie blanco y negro del taller de Jim. En el plano de referencia duerme a la derecha, con un hueso al lado.",
+      "ficha": "gdd/personajes/npc_ray.md"
     },
     "npc_tatuana": {
       "nombre": "Tatuana",
@@ -564,9 +602,10 @@
     },
     "item_bomba_pecera": {
       "nombre": "Bomba de pecera a pilas (de Jim)",
+      "imagen": "output/items/item_bomba_pecera/bomba-jim-inventario-transparente.png",
       "estado": "aprobado",
-      "nota": "2026-11-19 (autor, APROBADO): se obtiene en pz_el_control_de_la_mesa. Estaba calzando la mesita de Jim; se reemplaza por el control vacío. Se entrega con manguerita y se alimenta con las dos AA del control. || 2026-11-18 (autor eligió la propuesta 1): última compra inútil de Jim por internet. \"No tengo pecera. Estaba en oferta.\" Viene sin pilas; con item_pilas anda. Se combina con item_bidon → item_bidon_con_bomba.",
-      "ficha": "gdd/walkthroughs/felipe_sola_gasoil_walkthrough_completo.md"
+      "nota": "2026-11-25 (autor, APROBADO): la mesa del mate es el carrete de madera del pasillo; no se cambia por una mesita con patas ni la calza pasa a una silla. La bomba calza un borde desnivelado de la base circular, del lado que mira a cámara; el control vacío la reemplaza en ese punto y Jim levanta el borde durante el intercambio. || 2026-11-19 (autor, APROBADO): se obtiene en pz_el_control_de_la_mesa. Estaba calzando la mesita de Jim; se reemplaza por el control vacío. Se entrega con manguerita y se alimenta con las dos AA del control. || 2026-11-18 (autor eligió la propuesta 1): última compra inútil de Jim por internet. \"No tengo pecera. Estaba en oferta.\" Viene sin pilas; con item_pilas anda. Se combina con item_bidon → item_bidon_con_bomba.",
+      "ficha": "output/items/item_bomba_pecera/item_bomba_pecera.md"
     },
     "item_control_remoto": {
       "nombre": "Control remoto de la tele de Papá Cristian",
@@ -1069,7 +1108,7 @@
     "pz_el_control_de_la_mesa": {
       "nombre": "El control de la mesa",
       "estado": "aprobado",
-      "escenario": "esc_casa_jim",
+      "escenario": "esc_pasillo_casa_jim",
       "dificultad": "facil",
       "cadena": 3,
       "npcs": [
@@ -1085,7 +1124,7 @@
       "desbloquea": [
         "pz_la_llamada_falsa"
       ],
-      "nota": "2026-11-19 (autor, APROBADO): alternativa 6. Jim calza una pata de la mesita del mate con la carcasa de su bomba. Cristian extrae las dos AA del control de Papá Cristian y usa el control vacío como reemplazo bajo la pata. Jim sostiene la mesa durante el intercambio. El control queda como calza, las pilas quedan con Cristian y recibe la bomba con su manguerita. Se puede resolver antes de agotar diálogos. Si se usa el control con las pilas dentro, se extraen durante la secuencia sin duplicarlas. Las pilas alimentan la bomba para el trasvase de gasoil.",
+      "nota": "2026-11-25 (autor, APROBADO): la mesa del mate es el carrete de madera del pasillo; no se cambia por una mesita con patas ni la calza pasa a una silla. La bomba calza un borde desnivelado de la base circular, del lado que mira a cámara; el control vacío la reemplaza en ese punto y Jim levanta el borde durante el intercambio. || 2026-11-19 (autor, APROBADO): alternativa 6. Jim calza una pata de la mesita del mate con la carcasa de su bomba. Cristian extrae las dos AA del control de Papá Cristian y usa el control vacío como reemplazo bajo la pata. Jim sostiene la mesa durante el intercambio. El control queda como calza, las pilas quedan con Cristian y recibe la bomba con su manguerita. Se puede resolver antes de agotar diálogos. Si se usa el control con las pilas dentro, se extraen durante la secuencia sin duplicarlas. Las pilas alimentan la bomba para el trasvase de gasoil.",
       "ficha": "gdd/walkthroughs/felipe_sola_gasoil_walkthrough_completo.md"
     }
   },

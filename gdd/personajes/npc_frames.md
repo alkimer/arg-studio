@@ -9,7 +9,7 @@
 | **id** | `npc_frames` |
 | **Estado** | 🟢 activo (2026-11-14) |
 | **Rol** | 📗 miembro de La Babosa. **Rescate** (uno de los dos: Frames y Jim, 2026-11-14) |
-| **Aparece en** | 📗 `esc_casa_jim`, lo de Jim en Felipe Solá: ahí lo encuentra Cristian |
+| **Aparece en** | 📗 `esc_pasillo_casa_jim`, lo de Jim en Felipe Solá: ahí lo encuentra Cristian |
 
 ## 1. Perfil conceptual
 
@@ -37,6 +37,8 @@
 
 - **Edad:** 📗 45 años.
 - **Hoy, después del Evento:** 📗 instala internet inalámbrico en Felipe Solá.
+- **Afectado por el Evento:** 📗 sí (autor, 2026-11-24). No se acuerda de La Babosa y escucha Kelin Duma.
+  Con charla sola Cristian no lo recupera: es la siembra de su arco de rescate.
 - **Gustos:** 📗 fanático de Guns N' Roses, de La guerra de las galaxias y del gaming.
 - **Relaciones:**
   - 📗 **Jim (`npc_jim`)**, su mejor amigo.
@@ -44,7 +46,7 @@
 
 ## 5. Expresión visual y comportamiento
 
-- **Rasgo físico distintivo:** 📗 1,70 m, piel blanca, pelo negro.
+- **Rasgo físico distintivo:** 📗 1,70 m, piel blanca, pelo negro. En el dibujo se ve más bajo que en la versión anterior, de contextura flaca, con poca musculatura y remera negra. Va afeitado, con la cabeza más proporcionada al cuerpo y el pelo ligeramente más largo (ajustes del autor, 2026-11-25).
 - **Lenguaje corporal y postura:** 🔴
 - **Tics / gestos característicos:** 🔴
 
@@ -60,7 +62,11 @@
 
 ## 7. Estados y assets
 
-🔴
+- 🟡 [Full body v5 · mod cut](../../output/personajes/npc_frames/frames-full-body-v5-mod-cut.png). Prueba de peinado con flequillo recto, patillas definidas y nuca ligeramente más larga.
+- [Full body v4](../../output/personajes/npc_frames/frames-full-body-v4.png). Para distinguir a Frames de Jim, se retomó la foto grupal como referencia: cara más ovalada, mandíbula más suave, cejas más rectas y pelo peinado hacia un costado.
+- [Full body v3](../../output/personajes/npc_frames/frames-full-body-v3.png). Afeitado, cabeza más pequeña y pelo ligeramente más largo.
+- [Full body v2](../../output/personajes/npc_frames/frames-full-body-v2.png). Ajuste de contextura, estatura aparente y color de la remera.
+- 🟡 [Full body v1](<../../output/personajes/npc_frames/FRAMES FULL BODY.png>). Se tomó como referencia al hombre en primer plano, a la izquierda, con pelo negro, remera oscura y pantalón verde oliva.
 
 ## 8. Anti-referencias
 

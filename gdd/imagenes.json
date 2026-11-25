@@ -787,5 +787,235 @@
     "prompt_id": "item_pilas__icono_inventario_v1",
     "herramienta": "midjourney",
     "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_exterior/frente-casa-jim-telefono-publico-estante-azul.png": {
+    "comentarios": [],
+    "fecha": "2026-11-24",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Surgical image edit of the supplied annotated game background. The red outline on the right identifies the sloped blue logo tray just beneath the public phone handset. Completely remove the ENTIRE sloping tray including its green border, its lower white Entel lettering, and the red markup, then replace with a physically DIFFERENT shelf: a plain blue horizontal rectangular cantilevered metal slab, like a small tabletop attached to the front face of the payphone pedestal just below the telephone. The new shelf is LEVEL parallel to the ground, perpendicular at a literal 90 degree angle to the vertical pedestal, with a clean straight flat front edge, flat completely unlettered blue top, no lips or rims at all, and square corners. Lower the new shelf slightly (about 15-20 image pixels) from the old tray so it is visually distinct and can hold an upright flowerpot. The flat shelf is approximately 50 cm wide and 30 cm deep, blue all over including the thin visible edge, exact same deep muted worn cobalt blue as the lower pedestal and matching the base gouache texture and afternoon lighting. Because the camera is near eye height, the top surface is a shallow receding trapezoid with only a small amount of top plane visible, NOT an oblique billboard facing the camera. Repaint the upright booth behind where the old tray was removed, smoothly continuing the blue paint. Preserve the Entel logo on the UPPER vertical panel above the handset, preserve turquoise canopy, cable, house and every other part of the base image. Keep the shelf empty, no flowerpot yet, no red outlines or annotation, exact composition and aspect ratio unchanged.",
+    "prompt_origen": "el historial de prompts (Teléfono público con estante azul)",
+    "prompt_id": "esc_casa_jim_exterior__telefono_publico_con_estante_azul",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_pasillo_casa_jim/pasillo-casa-jim-mesa-carrete.png": {
+    "comentarios": [],
+    "fecha": "2026-11-24",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Create one full bleed 16:9 painted 2D point-and-click adventure game background for La Babosa. Photo reference is layout/local architecture only. The existing painted scene is the exact visual style, daylight, colors, brushwork, perspective, plausible world continuity. New camera now stands just INSIDE the OPEN pedestrian side gate seen to the right of that exterior, looking along the narrow residential passage toward grass and foliage at the far end. Camera at approximately 2.4 m height angled a little down. Both weathered cream stucco walls visibly frame image: Jim's wall at left has the same worn muted rust-red base from his facade; neighboring boundary/wall to right is gray-cream with simple shuttered detail. Narrow gravel and packed earth or old uneven paving, sparse grass, warm filtered daylight and cooler naturally shaded walls, foliage in background. Main prop in middle ground is a large repurposed GREEN-painted scuffed solid wooden cable reel on its axis, its circular green top around seated-table height and its cylindrical slatted core and round bottom flange unmistakable. Small chipped or slightly uneven outer edge of its bottom flange visible in foreground for a game interaction; leave ground contact visible there and do not draw any pump, shim or remote. Next to it ONLY two plain mismatched wooden chairs, empty, positioned as the spots where two friends will sit on either side facing across the table, slightly staggered so their heads and bodies will later be visible. Let the oversized spool, chairs and passage be readable; position furniture toward one side, leaving a continuous clear walking lane from lower foreground to beside the table and toward garden, with accessible space in the foreground between camera and table. Show a pale used thermos and simple mate gourd with metal bombilla on the tabletop as in the photo. Argentine rural small town, humble intimate space, no people, no dogs, no silhouettes, no phone in this new view, no signs, no UI, no photo artifacts. Gentle rectilinear perspective, 2D hand-painted gouache matching the exterior illustration, selective brick and plaster texture, defined detail and muted natural palette. Make a polished usable finished background.",
+    "prompt_origen": "el historial de prompts (Pasillo con mesa de carrete)",
+    "prompt_id": "esc_pasillo_casa_jim__pasillo_con_mesa_de_carrete",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/personajes/npc_jim/jim-full-body-v1.png": {
+    "comentarios": [],
+    "fecha": "2026-11-24",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Create a single standing head-to-toe full body character concept for the Argentine 2D point-and-click game La Babosa. Image 1 is the real identity and clothing reference, image 2 is ONLY the rendering style from this game's ambulance driver, do not borrow his facial features, mustache, uniform, or body type. Design JIM, the man at the right of photo 1 with a white baseball cap worn BACKWARD, plain white short-sleeved tee and pale off-white work trousers. Preserve the reference's recognizable head structure, nose, brow, lower face and light stubble, build and clothing. Argentine man age 45, bald under the cap with no hair spilling out, compact ordinary build as evidenced by the photo, relaxed sociable expression. Plain lived-in light gray everyday sneakers where footwear is missing in the photograph, no logos. Fixed neutral slightly three-quarter frontal stance, both arms naturally relaxed with fingers visible, feet planted on one level ground line, centered with comfortable head and foot margins, camera level and minimally foreshortened. One character only, portrait canvas, plain matte warm-gray ground/background and very subtle contact shadow, no objects or text. Style strictly matches the driver: fine dark outer contours with selective fine internal line accents, angular matte gouache color planes, restrained dry brush, sculpted shadows, moderate natural anatomy, muted colors, no orange rim light, no heavy outline, no photorealism.",
+    "prompt_origen": "el historial de prompts (Full body v1 de Jim)",
+    "prompt_id": "npc_jim__full_body_v1_de_jim",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/personajes/npc_frames/frames-full-body-v1.png": {
+    "comentarios": [],
+    "fecha": "2026-11-24",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Create a single standing head-to-toe full body character concept for the Argentine 2D point-and-click game La Babosa. Image 1 is the real identity and clothing reference, image 2 is ONLY the rendering style from this game's ambulance driver, do not borrow his facial features, mustache, uniform, or body type. Design FRAMES, specifically the man in the foreground at the FAR LEFT of photo 1, sitting nearest the camera facing to the right with short black hair, faded charcoal/navy short-sleeved tee and olive green roomy trousers. Completely ignore the center man with long hair and the man wearing a cap on the right. Keep the foreground left man's distinctive head/face shape, dark hairline, straight short black hair, brows and nose based on the visible profile; light skin, age 45, approximately 170 cm, grounded ordinary build. Understated alert expression. Use faded charcoal tee with only a tiny abstract faded chest graphic if needed, olive trousers and worn gray sneakers consistent with the partly visible footwear, no caps or logos. Fixed neutral slightly three-quarter frontal stance, both arms naturally relaxed with fingers visible, feet planted on one level ground line, centered with comfortable head and foot margins, camera level and minimally foreshortened. One character only, portrait canvas, plain matte warm-gray ground/background and very subtle contact shadow, no objects or text. Style strictly matches the driver: fine dark outer contours with selective fine internal line accents, angular matte gouache color planes, restrained dry brush, sculpted shadows, moderate natural anatomy, muted colors, no orange rim light, no heavy outline, no photorealism.",
+    "prompt_origen": "el historial de prompts (Full body v1 de Frames)",
+    "prompt_id": "npc_frames__full_body_v1_de_frames",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_interior/taller-jim-plano-general.png": {
+    "comentarios": [],
+    "fecha": "2026-11-24",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Edit only the table leg and the oversized object touching the floor directly beneath it in this exact 16:9 hand-painted game scene. Keep absolutely everything else in place, including the huge area of empty walkable floor, the camera, people and motorcycle. Replace the oversized bulky toolbox-like pump with a small low rectangular battery-powered mini liquid transfer pump, only about the footprint and thickness of a stocky TV remote control: rigid dark charcoal-gray rectangular horizontal casing about 15 cm long, 6 cm wide and 3 cm high. The small pump is visibly supporting the same front-left table leg like a shim. Extend that leg naturally downward to meet its new lower support while still looking slightly shorter than the other legs. The thin clear tube is only about pencil thickness and emerges at floor level, curls a short way past the side of the leg, and remains legible under a spot of warm light. The tiny device has no carry handle, no bulky motor, and no industrial metal frame. Preserve full scene and exact composition. One single full-bleed 16:9 image.",
+    "prompt_origen": "el historial de prompts (Plano general lejano con bomba compacta)",
+    "prompt_id": "esc_casa_jim_interior__plano_general_lejano_con_bomba_compacta",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_interior/taller-jim-plano-general-ambar-petroleo.png": {
+    "comentarios": [],
+    "fecha": "2026-11-24",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Restyle image 1, the high-camera wide landscape workshop scene, into the aesthetic of image 2. Image 1 is the mandatory exact composition and geometry to paint over. Image 2 is STYLE ONLY. Match image 2's distinctive hand-painted angular 2D gouache and graphic graphic-novel rendering, bold flat blocks of color, irregular chiseled brush shapes, simplified detail, deep blue-green petroleum teal and dark navy shadow families, sharp glowing amber and ochre sunlight through the yellow doors, cool shelves and dark silhouettes with selective warm edges, luminous warm terra-cotta floor where sunlight falls. Strong warm/cool separation, rich but restrained colors, controlled local contrast. Absolutely keep the wide, distant slightly elevated camera of image 1 with identical perspective, wide lens, character size, distances, placement and floor area, same abundant empty walking space in foreground and to right of table. Jim in backward ivory cap and white shirt and Frames in dark blue shirt sit at their same table drinking mate; their designs and positions come from image 1. Same small flat mini pump directly supporting nearest table leg, remote-control size with a short transparent tube, keep visible and make it read against floor. Same yellow glazed door on left, furniture and dishes, CRT televisions and repaired appliances along back wall, disassembled TV on workbench, entire touring motorcycle parked against right wall. Maintain furniture and figures identically positioned, do not add, remove, enlarge, relocate, or duplicate objects. Borrow from image 2 ONLY the stylized color, lighting, brushwork, and sharp plane changes, not the close low-angle camera, its character poses or its large pump. Keep puzzle objects readable in shadow. One edge-to-edge 16:9 widescreen background; no black bars, no letterboxing, no border, no lettering.",
+    "prompt_origen": "el historial de prompts (Plano general · estilo ámbar y azul petróleo)",
+    "prompt_id": "esc_casa_jim_interior__plano_general_estilo_ambar_y_azul_petrol",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/personajes/npc_frames/frames-full-body-v2.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Edit the attached exact full-body Frames character concept in place. Change only his body build, apparent stature, and color of his existing T-shirt. Make him noticeably slimmer and much less muscular: narrow shoulder span, smaller chest and waist, thin upper arms and forearms without defined muscles, leaner thighs and calves, a believable naturally slight adult male silhouette. Also make him a little shorter, by shortening the legs subtly and the torso a touch relative to the existing head and shoes; retain adult proportions and preserve his head at the same scale, do not merely shrink the entire figure uniformly. Preserve the original feet alignment with the ground and leave a little more breathing room above his head as necessary. Repaint the existing faded dark blue T-shirt in neutral matte soft BLACK with dark neutral-gray highlights, no navy or blue in the shirt. Retain the original worn abstract chest mark and short-sleeve cut. Preserve exactly the reference facial identity, head shape, expression, black hairstyle, stubble, skin tones, hand and shoe shapes, olive-charcoal trousers, worn gray sneakers, pose, camera, portrait framing, neutral taupe background, and fine dark outlines and angular hand-painted gouache aesthetics. Same single standing subject visible head to toe. No added objects or text.",
+    "prompt_origen": "el historial de prompts (Full body v2 · contextura flaca y remera negra)",
+    "prompt_id": "npc_frames__full_body_v2_contextura_flaca_y_remera_n",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/personajes/npc_frames/frames-full-body-v3.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Make a highly localized head edit to this exact full-body portrait of Frames. Give him a completely clean shave: no beard, no mustache, no stubble, and no gray beard shadow on cheeks, jaw or upper lip; preserve his existing facial features, brows, age, skin texture and expression. The head currently reads as too large: reduce the cranial and face silhouette approximately 8–10% in both axes while keeping the neck anchored naturally at the same shoulders. Keep the black hair only a little longer than the reference, relaxed straight slightly tousled locks at top and sides, loose strands just brushing the upper ears and gentle extra length at the nape, low volume so it does not visually enlarge the head. Keep his lean, short adult body, arms, stance, face orientation, black shirt and exact chest print, pants, shoes, neutral backdrop, full-body framing, lighting, linework, and hand-painted gouache rendering. Only revise beard, head scale and hair length. Keep the same canvas composition and single standing subject.",
+    "prompt_origen": "el historial de prompts (Full body v3 · afeitado y pelo más largo)",
+    "prompt_id": "npc_frames__full_body_v3_afeitado_y_pelo_mas_largo",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/personajes/npc_frames/frames-full-body-v4.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Create a localized face and hairstyle revision of Image 1, the existing standing full-body Frames character. Return only Frames. Image 2 is Jim and is a NEGATIVE comparison only: do not copy his face, the strong arched thick eyebrows, angular jaw, intense stare, prominent angular nose, beard or cap. Image 3 is the historical photo and POSITIVE likeness reference: Frames is only the short dark-haired man seated in the far left foreground in the dark T-shirt and olive pants, seen in profile. Ignore the other two men. Give the painted Frames in Image 1 an individually distinctive face inspired by the left foreground man in Image 3: softer oval facial outline, gently fuller cheeks, a tapered but gently rounded chin with a less angular jaw and less pronounced brow ridge, medium substantially less heavy straight eyebrows, slightly relaxed upper eyelids and a rounded natural nose tip. Keep him recognizable as the same adult age and as an individual different from Jim, with the face fully clean-shaven and no beard shadow. Black straight hair a little longer, matte, with casually side-swept fringe that lies toward one side of the forehead and some length at the temples and nape, no big volume or spiky quiff. Keep the head small and well proportioned, no bigger than Image 1. Keep the existing short slim frame, shoulders, arms, relaxed exact pose, black shirt and its print, trousers, shoes, full body crop, ground alignment, warm taupe background and angular matte 2D painterly character style of Image 1. Change only face shape, facial details and hair. One character, upright, no extra views or text.",
+    "prompt_origen": "el historial de prompts (Full body v4 · rasgos propios de Frames)",
+    "prompt_id": "npc_frames__full_body_v4_rasgos_propios_de_frames",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/personajes/npc_frames/frames-full-body-v5-mod-cut.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Edit this exact full-body character artwork of Frames from La Babosa, changing the hairstyle only. Give him a recognizable understated British mod cut: the straight black hair combed forward into a short, almost horizontal textured fringe falling across the upper forehead and stopping distinctly above the eyebrows; neatly layered sides with tapered, defined sideburns and a slightly longer nape. Soft, low-volume, close-fitting crown and individually painted matte black strands, slightly tousled texture so the edge stays natural. Keep his head silhouette and proportions compact, with the face unobstructed and the ears partly visible. Maintain the exact oval clean-shaven face with soft jaw, straight eyebrows, relaxed eyes, same nose, expression, character identity, head scale and camera angle. Preserve his slender slightly short silhouette, pose, shirt and artwork on it, trousers, sneakers, warm neutral background, full-body framing and hand-painted fine dark outlines. No additional characters, panel, text or props.",
+    "prompt_origen": "el historial de prompts (Full body v5 · prueba de mod cut)",
+    "prompt_id": "npc_frames__full_body_v5_prueba_de_mod_cut",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_interior/taller-jim-frames-mod-cut.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Remake Image 1 as a production-ready, full-bleed 16:9 static 2D point-and-click adventure game scene for La Babosa. Reference roles: Image 1 is the source of all workshop layout and object placement; Image 2 is the exact updated identity of Frames; Images 3, 4 and 5 (the morgue, fuel station and house living room) are the style references only. Keep Jim, on the left, sitting in his white shirt and backward pale cap with light stubble, preserving his design. Replace ONLY the right seated man holding the mate with exact Frames from image 2: distinct soft oval completely clean-shaven face, straight eyebrows, slim narrow build and slender arms, black mod haircut with a clearly readable forward short even fringe, layered sideburns and a slightly longer nape; true matte black tee with the exact small distressed cream and gray chest graphic, olive charcoal trousers and gray sneakers. Seat him naturally looking slightly three-quarter left toward Jim, showing enough of his face and straight fringe so he is recognizable at gameplay scale. No extra characters. Exact scene continuity: open glazed yellow door and reachable threshold on the left, the two chairs and wooden four-legged table with a thermos and mate in the left midground, the little dark gray low flat mini pump directly shimmed under the nearest short table leg and its short clear hose, back shelving with repaired CRTs, radios, fan and appliances, workbench with the disassembled CRT, whole touring motorcycle with cases on the right. Keep two distant landscape paintings where they existed. Pump is about the size of a chunky remote, in physical contact with the leg, and visible through a narrow natural patch of light. Adopt the consistent painting language of images 3–5: layered hand-painted gouache, angular but more varied brush shapes, finer selective outlines and edge accents on wood grain, chipped plaster and hardware, darker neutral shadows and subtle cool green-blue ambient bounce, warm controlled amber light concentrated at the doorway and bench, natural muted material colors. Avoid an exaggerated saturated orange and teal split: floor is weathered burnt terracotta, paint and wood have varied neutral midtones, the back wall remains readable in cool shadow. Camera is a fixed slightly elevated wide three-quarter point-and-click perspective with straight verticals, roughly 2.5 m high, gently looking down, distance close to image 1, no low cinematic angle, no ultra-wide distortion, no Dutch tilt. Keep about the lower 40 percent as clear continuous traversable floor, with believable diminishing tile size, robust foreground/background depth and clearly separated NPC silhouettes and landmarks. Maintain a visible walking lane from the door's threshold around the front of the table and onward to the workbench and motorcycle. Do not sacrifice legibility to dark lighting. One 16:9 scene, no letterbox bars, no UI, no graphic hotspot markers and no decorative borders.",
+    "prompt_origen": "el historial de prompts (Plano general · Frames mod cut y consistencia visual)",
+    "prompt_id": "esc_casa_jim_interior__plano_general_frames_mod_cut_y_consisten",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_interior/taller-jim-continuidad-fachada.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Surgical continuity edit of image 1 (interior of Jim's workshop), using image 2 (same building exterior) as exact architectural reference. Preserve image 1's fixed wide elevated 16:9 point-and-click camera, open floor, all existing furniture and its placement, Jim on the left and updated slim clean-shaven black-haired mod-cut Frames on the right, table and mate, the compact mini pump and clear hose touching the nearest table leg, shelves, CRT workbench, touring motorcycle, and the landscape painting on the FAR RIGHT. Change only the far left street-facing wall and its direct natural light. FIRST replace the left-edge generic bright yellow full-glazed door with the actual entrance from image 2 seen from INSIDE: a narrow pair of old cream/ochre painted metal doors, each with a solid rectangular bottom panel, glass only in the upper half split into horizontal panes by thin metal bars, worn pale cream paint, one leaf partly open with a clear visible threshold and the other leaf in place. Show the same wood-toned horizontal roll-up shutter slats partly lowered ABOVE the glazed tops of these doors, just like the actual entrance opening. This is the small slatted shutter over the pedestrian entrance, not the wide garage shutter farther away. SECOND remove only the framed picture on the wall immediately to the right of that doorway in image 1, and put a truly large rectangular, recessed exterior window in its place on the same facade wall. Its cream frame is functional, flush with the same front wall, sized about as wide as the door or wider, foreshortened naturally and with a visible sill and unobtrusive mullions. Through this window unmistakably see a dense real outdoor hibiscus shrub with abundant red five-petal flowers and green leaves close to the glass, as shown in image 2; red flowers are outside, not painted on a picture, no vase. Door and window are side by side on the same street-facing wall, door on the image left and window immediately to its right in this reverse, interior view; the same window appears to the left of the door when viewed from outside. Preserve the painterly interior palette of deep cool shadows and amber afternoon sun. Let dappled red-flower foliage and mullions cast a little warm light on nearby wall and floor only. Maintain visual floor access and all puzzle details. Full-bleed 16:9, no bars, no UI, no text.",
+    "prompt_origen": "el historial de prompts (Plano general · continuidad de puerta y ventana)",
+    "prompt_id": "esc_casa_jim_interior__plano_general_continuidad_de_puerta_y_ve",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_interior/taller-jim-border-collie.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Edit the wide 16:9 painterly workshop from the earlier conversation, which shows two seated men at a wooden table, a large reddish tile floor, cream glazed door and window with red flowers on the left, and a touring motorcycle on the right. That wide illustration is the exact composition to preserve; the attached outdoor photo is the reference for the breed and black-and-white coat only. Add ONE natural adult medium-sized border collie sleeping directly on the terracotta floor in the empty lower-right quadrant, somewhat forward and left of the motorcycle, with comfortable space from the bottom and right edges. Its body is loosely curled, closed eyes, head on its front paws, relaxed ears, white throat and collar chest patch, white muzzle blaze, white front paws and white tail tip, mostly black coat. Place one modest off-white chew bone beside the muzzle, separately legible and close to the dog. Dog and bone occupy about 18 percent of the full image width, with correct scale, perspective, and soft contact shadows. Leave the central and left routes across the floor clear, including the route from the doorway to the table and the vacuum gap around the short table leg and visible mini pump. Match the existing game scene's angular hand-painted matte gouache exactly, with warm amber reflected light on the dog and muted dark teal shadows, no photographic fur or modern graphic accents. Preserve literally everything else including the exact fixed wide camera, both seated men and their outfits and faces, entrance shutter, cream glazed door, blooming red flowers seen through the window, shelves, open CRT, bike and right-side painting. No bed, no rug, no toys other than the one bone, no other new objects. One full-bleed widescreen image.",
+    "prompt_origen": "el historial de prompts (Plano general · border collie dormido)",
+    "prompt_id": "esc_casa_jim_interior__plano_general_border_collie_dormido",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_interior/taller-jim-sin-personajes.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Make a surgical clean background plate from the supplied exact full-bleed 16:9 hand-painted workshop image. Completely remove only three living figures: the seated left man in the pale cap, the seated right man in the black shirt, and the sleeping black-and-white dog in the lower right. Remove their cast shadows while retaining all existing furniture and object shadows. Reconstruct only areas where those figures occluded the environment: both wooden chairs must remain, in exactly the same positions and orientations, now fully empty, and show natural visible legs, seats and backs behind the tabletop. Keep the wooden table exact, the thermos exactly where it is, and place the mate gourd with its metal straw upright on the tabletop at right near where the second man was holding it. THE SMALL BONE MUST REMAIN lying on exactly the same spot on the terracotta floor, now with clear empty floor around it. Fill dog area with precisely aligned terracotta tile grid, matching tile texture, shading and painterly brushwork. Retain the mini pump and clear hose under the front short leg, the yellow glazed entrance and shutter, flowering shrub through the large window, shelves, tools, workshop bench, disassembled CRT, the picture on the right wall and the motorcycle. Lock camera position, frame, geometry, lighting, shadows from fixed objects, and color palette. Do not redesign, recrop, or zoom. Zero people, zero animals, no UI. Preserve the original render style and layout strictly for use as an interchangeable point-and-click background plate.",
+    "prompt_origen": "el historial de prompts (Fondo del taller sin Ray, Frames ni Jim)",
+    "prompt_id": "esc_casa_jim_interior__fondo_del_taller_sin_ray_frames_ni_jim",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/items/item_bomba_pecera/bomba-jim-inventario-transparente.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Create ONE standalone inventory item sprite for La Babosa, a hand-painted 2D point-and-click adventure. The attached workshop image is the design reference, specifically the small flat dark rectangular pump directly under the front-left wooden table leg, about a quarter of the image width from the left and just below two-thirds of the image height. Recreate that exact pocket-sized battery-powered liquid transfer pump as a larger, more detailed close-up product-style drawing, not a larger physical machine. Keep the squat low-profile rectangular dark graphite gray hard plastic casing, flat upper surface that can serve as a shim, subtly beveled corners, side outlet and one short clear soft hose curling gently to the right in an open arc as seen in the reference. Add believable discreet close-up details to the existing design: small recessed on/off rocker, simple closed two-AA battery hatch seam, miniature mounting screws, a faintly ribbed hose barb collar, subtle seams and light scuffs. No batteries visible. Render from a slightly elevated front three-quarter view with readable top and near side. Use muted charcoal and slate planes, small soft warm beige highlights, fine painterly dark contours, clean gouache edges and limited directional lighting compatible with the scene. Treat the hose as clear translucent vinyl with paired ivory highlights and muted blue-gray contour so it remains legible on different inventory backgrounds. Center the entire object and the full hose, no cropping, fill roughly 80 percent of a square canvas. Genuine transparent alpha behind it, no table leg, no floor, no pedestal, no backdrop, no cast shadow outside its silhouette, no text, no arrows, no logos, no person or other item. Avoid tall industrial pumps, handles, rigid pipes, pressure gauges, wires and oversized knobs. A single coherent pump-and-hose game sprite.",
+    "prompt_origen": "el historial de prompts (Sprite de inventario · bomba con manguera)",
+    "prompt_id": "item_bomba_pecera__sprite_de_inventario_bomba_con_manguera",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/items/item_bomba_pecera/bomba-jim-abierta-sin-pilas-transparente.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Edit this exact isolated video game pump PNG. Remove both batteries from the front compartment, leave the compartment open exactly where it is, and show the two molded empty horizontal channels. The upper slot has its metal coil spring at right and flat plate at left, lower slot spring at left and plate at right, matching the pictured copper positive ends (opposite the spring). Preserve all existing geometry, object position, scale, angle, proportions, plastic wear, curved translucent hose and art style. Export with production-quality clean transparency. Every pixel outside the solid pump and curved hose silhouette must have alpha 0. This is particularly important in the entire negative space INSIDE the arc of the hose: clean cutout, no colored speckles, red or yellow fringes, floating shapes, echoes or haze there, no halo, no gray contact shadow. Keep the hose itself fully drawn with gray ivory highlights and crisp antialiased edges, no spill. Do not add anything, no lid, no loose batteries, no floor, no labels. Same square canvas and exact framing.",
+    "prompt_origen": "el historial de prompts (Bomba abierta · sin pilas)",
+    "prompt_id": "item_bomba_pecera__bomba_abierta_sin_pilas",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/items/item_bomba_pecera/bomba-jim-abierta-con-pilas-transparente.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Edit the first reference, the single isolated graphite mini pump with curling transparent hose, into an open battery compartment state. Only modify the small rectangular CLOSED battery hatch already located on the front face immediately to the right of its rocker switch. Remove this hatch completely, no loose lid anywhere. Expose a slightly recessed opening in the exact hatch footprint, holding EXACTLY TWO slim small cylindrical batteries stacked horizontally one above the other along the face, side by side in parallel channels, opposite polarities (copper positive ends on opposite sides). Copy their visual design precisely from references 2 and 3: worn graphite-black wrappers with the same muted copper end sections around one third length, silver terminals and subtle scratches. Show both batteries clearly fitted inside, not protruding and not loose. Keep the original first image exactly: square canvas, relative object scale, camera, front/back orientation, all other casing geometry and scuffs, switch, screws, distal tubing curve, black/gray paint color, gouache shading and off-white hose highlights. The device sits in the exact same place and the entire object is visible. True transparent alpha behind the item, no floor, new objects, writing, arrows or labels. Compact paired states need to swap in game.",
+    "prompt_origen": "el historial de prompts (Bomba abierta · con las pilas del control)",
+    "prompt_id": "item_bomba_pecera__bomba_abierta_con_las_pilas_del_control",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_interior/taller-jim-fondo-vacio.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Perform a highly localized perspective repair on this exact wide painted workshop background. EDIT ONLY the lower-left doorway/floor transition and the base of the adjacent left wall, in the leftmost 14% of the image below the window sill. Main defect: a broad wedge of gray outdoor paving incorrectly projects diagonally into the room from the threshold, and a black crooked boundary at its right edge makes the wall appear skewed. Erase the gray strip on the INTERIOR side (the wedge from x≈0 to 175 at the bottom-left): replace with existing terracotta floor, extending the existing nearby tile grid and highlights along their inferred original vanishing directions all the way to the real door threshold and the wall base. Leave only a narrow straight worn stone sill directly beneath the doorway opening aligned with the door jamb footprints. Any glimpsed outdoor paving stays entirely beyond that sill, at the exterior side, with a clean readable threshold. Align the adjacent red tile baseboard along the same straight wall plane that already runs under the flowering window, to terminate cleanly against the door jamb. If the jamb needs repair, keep it geometrically straight and stable with the room's existing verticals; no kink, twisting, abrupt change in wall angle, diagonal crevice, displaced grout or awkward ramp. Door leaves stay in their existing positions including their glazing, hardware and opening. Preserve the same wall depth and silhouettes and the scale, colors, warm sunlight and gouache texture. This is an exact continuity patch only; no repositioning or recoloring outside that local area, no shifts in camera, furniture, shelving, window, flowering tree, right wall, or contents. Same full-frame 16:9 composition.",
+    "prompt_origen": "el historial de prompts (Fondo vacío · umbral y piso corregidos)",
+    "prompt_id": "esc_casa_jim_interior__fondo_vacio_umbral_y_piso_corregidos",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_interior/mesa-jim-pata-corta-transparente.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Edit this existing table sprite for clean game layering. Keep the same wooden tabletop, four legs, illustrated wood and angle. Two precise changes: (1) remove the entire blurry brown backdrop and orange glow, including every pixel between all the legs, around the tabletop and below the feet. Make outside silhouette fully transparent alpha zero, no shadows or haze beyond the table, clean tight antialiased contour. The RGB illumination is only painted on existing solid wood. (2) Trim about 30 pixels off the bottom of the bright closest leg, identifiable as the left-of-center leg joining the foreground corner that currently reaches almost to the bottom of the image. Cut a small flat horizontal wood end at a believable angle, with open transparent space directly beneath it. This one slightly shortened leg must be able to sit above a separately drawn thin TV remote control, like a small shim. Keep the other three legs exactly as they are. Do not add a shim, pump, chairs, objects, floor line, backdrop or art beyond the table. Preserve all other geometry, composition and palette. Make a production-quality transparent PNG cutout.",
+    "prompt_origen": "el historial de prompts (Mesa con pata delantera corta)",
+    "prompt_id": "esc_casa_jim_interior__mesa_con_pata_delantera_corta",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_interior/silla-jim-izquierda-transparente.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Isolate and reconstruct only the left wooden chair beside the table in the supplied workshop scene as a usable PNG for a 2D point-and-click adventure game. Match the real visible seat and backrest style and wood tone exactly: plain orange-brown worn patinated wood, thin vertical slats on its tall curved rectangular back, a solid flat seat, four straight legs and support rungs. Reconstruct occluded parts behind the table. The viewing angle must match this same room angle and THIS specific chair orientation, chair by the window, behind the left side of the table, its seat pointing diagonally forward and right; a gentle elevated three-quarter view, authentic worn amber strokes, deep muted wood, and fine angular gouache from this scene. Show complete chair centered big and uncropped. NO portion of table, no other chair, no objects, no background, no ground shadow. Flat fully transparent alpha everywhere outside the wood and in all gaps, no halo or gradient. One single chair sprite.",
+    "prompt_origen": "el historial de prompts (Silla izquierda del taller)",
+    "prompt_id": "esc_casa_jim_interior__silla_izquierda_del_taller",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_interior/silla-jim-derecha-transparente.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Isolate and reconstruct only the right wooden chair beside the table in the supplied workshop scene as a usable PNG for a 2D point-and-click adventure game. Match the real visible seat and backrest style and wood tone exactly: plain orange-brown worn patinated wood, thin vertical slats on its tall curved rectangular back, a solid flat seat, four straight legs and support rungs. Reconstruct occluded parts behind the table. The viewing angle must match this same room angle and THIS specific chair orientation, the chair at the right end of the table, seat extends leftward from the high chair back; a gentle elevated three-quarter view, authentic worn amber strokes, deep muted wood, and fine angular gouache from this scene. Show complete chair centered big and uncropped. NO portion of table, no other chair, no objects, no background, no ground shadow. Flat fully transparent alpha everywhere outside the wood and in all gaps, no halo or gradient. One single chair sprite.",
+    "prompt_origen": "el historial de prompts (Silla derecha del taller)",
+    "prompt_id": "esc_casa_jim_interior__silla_derecha_del_taller",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_interior/moto-jim-transparente.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Extract ONLY the touring motorbike parked at the far right of this reference image as one complete full-size game sprite. Reconstruct hidden or clipped details if needed, 3/4 angle the same as in the reference, front tire at left, silver-blue body, windshield, same touring cases, kickstand, saddle and wheels, all of the original design. Each wheel and mirror must be fully visible. Exact muted colors and detailed worn angular hand-painted gouache, no photo. Center it, neatly isolated with genuine alpha transparency everywhere outside the motorbike and inside obvious open gaps. No background color, garage, floor, ground shadow, ambient glow, wood, vignette, text, or other objects. This is Jim's workshop, a fixed-camera 2D point-and-click game environment in matte angular hand-painted gouache with warm amber strokes and blue-green shadow edges. Match existing camera angle, palette, stylization and perspective.",
+    "prompt_origen": "el historial de prompts (Moto rutera de Jim)",
+    "prompt_id": "esc_casa_jim_interior__moto_rutera_de_jim",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/personajes/npc_ray/ray-dormido-transparente.png": {
+    "comentarios": [],
+    "fecha": "2026-11-25",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Extract ONLY Ray, the sleeping black and white border collie at bottom right, as a standalone exact sprite. Same curling silhouette, angle and resting position with head on both paws facing screen left, shut eyes, black back, white blaze, ruff and paws and carefully match actual marking distribution, tail curl, proportions and painted texture. Maintain slight amber light on fur, no floor or lighting painted outside fur. Whole dog at a larger sprite scale, completely in frame. Isolate with TRUE CLEAN ALPHA TRANSPARENCY around the entire silhouette, no bone, props, bed, ground, floor shadow, backdrop, or photo style.",
+    "prompt_origen": "el historial de prompts (Ray dormido · sprite de escena)",
+    "prompt_id": "npc_ray__ray_dormido_sprite_de_escena",
+    "herramienta": "imagegen",
+    "embebido": true
   }
 }

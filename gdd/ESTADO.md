@@ -11,8 +11,8 @@
 
 | Dominio | 🟢 | 🟡 | 🔵 | ⚫ | total |
 |---|---|---|---|---|---|
-| escenarios | 12 | 5 | 0 | 3 | 20 |
-| personajes | 14 | 3 | 1 | 4 | 22 |
+| escenarios | 13 | 6 | 0 | 3 | 22 |
+| personajes | 15 | 3 | 1 | 4 | 23 |
 | items | 13 | 7 | 0 | 11 | 31 |
 | puzzles | 10 | 14 | 0 | 8 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
@@ -23,7 +23,7 @@
 **🟢 Aprobado — la última versión aprobada**
 
 - `esc_bar_27` — BAR 27 — el bar de los muertos a los 27 · *R2*
-- `esc_casa_jim` — Lo de Jim — Felipe Solá
+- `esc_casa_jim_exterior` — Lo de Jim — exterior (Felipe Solá)
 - `esc_casa_padres_cristian` — Casa de los papás de Cristian — interior (Felipe Solá)
 - `esc_casa_padres_cristian_frente` — Casa de los papás de Cristian — frente (Felipe Solá)
 - `esc_cementerio_felipe_sola` — Cementerio de Felipe Solá · *R6*
@@ -33,11 +33,13 @@
 - `esc_la_sede` — La Sede — club de Felipe Solá · *R7*
 - `esc_la_tapera` — La tapera de Palito
 - `esc_morgue_penna` — Morgue del Hospital Penna · *R9*
+- `esc_pasillo_casa_jim` — Lo de Jim — pasillo (Felipe Solá)
 - `esc_playon_penna` — Playón de servicio del Hospital Penna
 
 **🟡 En discusión — estado actual según la última charla**
 
 - `esc_calle_cielo` — Calle principal del cielo de las muertes prematuras · De Inicio.pdf. En el demo es cinemática; si se hace jugable, es un escenario más.
+- `esc_casa_jim_interior` — Lo de Jim — interior (Felipe Solá) · 2026-11-24 (autor): alternativa a esc_pasillo_casa_jim. Cristian entra por las puertas vidriadas del frente, con panel inferior crema y persiana enrollable arriba. Desde dentro, la ventana grande a la derecha de la puerta da al árbol de flores rojas. Jim y Frames toman mate adentro. Plano general profundo del taller doméstico de electrónica. Se sientan a una mesa de madera cuya pata corta se calza con la bomba de agua. Hay repisas con electrodomésticos y televisores reparados, una tele desarmada en el banco de trabajo y una moto rutera estacionada al costado. En primer plano a la derecha, Ray, el border collie blanco y negro, duerme en el piso con un hueso al lado. Fondo sin personajes: output/escenarios/esc_casa_jim_interior/taller-jim-sin-personajes.png.
 - `esc_hospital_penna` — Hospital Penna — terapia intensiva · Quedó fuera del demo cuando la apertura pasó a la morgue (R9). Se conserva para el juego completo.
 - `esc_sierra_ventana` — Sierra de la Ventana — el debut mundial
 - `esc_teatro_municipal` — Teatro Municipal de Bahía Blanca
@@ -59,6 +61,7 @@
 - `npc_nancy` — Nancy
 - `npc_palito` — Palito — el REMEMORANTE
 - `npc_papa_cristian` — Papá Cristian
+- `npc_ray` — Ray
 - `npc_tocho` — Cristian Gutiérrez, "Tocho" · *R25*
 - `npc_wip` — WIP — la planta de faso de Cristian
 

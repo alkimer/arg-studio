@@ -19,6 +19,7 @@ Kelin Duma). **Dos rescates: Frames y Jim.** Axel es el villano y le dice a Toch
 | `npc_kelin_duma` | Axel Kirchof / Kelin Duma | Antagonista · ex bajista de La Babosa | 🟢 | [ficha](npc_kelin_duma.md) |
 | `npc_frames` | Frames | Segunda guitarra de La Babosa · rescate · homenaje | 🟢 | [ficha](npc_frames.md) |
 | `npc_jim` | Jim | Batería de La Babosa · rescate · homenaje | 🟢 | [ficha](npc_jim.md) |
+| `npc_ray` | Ray | Border collie del taller de Jim | 🟢 | [ficha](npc_ray.md) |
 | `npc_papa_cristian` | Papá Cristian | Papá de Cristian · homenaje | 🟢 | [ficha](npc_papa_cristian.md) |
 | `npc_nancy` | Nancy | Mamá de Cristian · homenaje | 🟢 | [ficha](npc_nancy.md) |
 | `npc_flato` | Flato | Geólogo conspiranoico · homenaje · rol sin definir | 🟢 | [ficha](npc_flato.md) |

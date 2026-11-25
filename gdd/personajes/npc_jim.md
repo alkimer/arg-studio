@@ -9,7 +9,7 @@
 | **id** | `npc_jim` |
 | **Estado** | 🟢 activo (2026-11-14) |
 | **Rol** | 📗 baterista de La Babosa. **Rescate** (uno de los dos: Frames y Jim, 2026-11-14) |
-| **Aparece en** | 📗 `esc_casa_jim`, su casa en Felipe Solá, el lugar de reunión de los amigos |
+| **Aparece en** | 📗 `esc_pasillo_casa_jim`, su casa en Felipe Solá, el lugar de reunión de los amigos |
 
 ## 1. Perfil conceptual
 
@@ -36,11 +36,13 @@
 - **Edad:** 📗 45 años.
 - **Hoy, después del Evento:** 📗 trabaja en la municipalidad del pueblo: corta el pasto y
   pinta.
+- **Afectado por el Evento:** 📗 sí (autor, 2026-11-24). No se acuerda de La Babosa y escucha Kelin Duma.
+  Con charla sola Cristian no lo recupera: es la siembra de su arco de rescate.
 - **Gustos:** 📗 fanático de Jim Morrison y The Doors, y de Intoxicados. Ama los perros, las motos y
   los autos.
 - **Saber:** 📗 sabe electrónica.
 - **Su casa:** 📗 es el punto de reunión de todos los amigos, para charlar, tomar mate y escuchar
-  música. Es un escenario del juego (`esc_casa_jim`), y ahí Cristian los encuentra a él y a Frames.
+  música. Es un escenario del juego (`esc_pasillo_casa_jim`), y ahí Cristian los encuentra a él y a Frames.
   🟡 En un mundo sin música, que "escuchar música" sea lo que se hacía ahí es parte del chiste o de
   la herida: ¿qué escuchan hoy en lo de Jim?
 - **Relaciones:**
@@ -68,12 +70,12 @@
   municipalidad entra a todos lados en el pueblo sin que nadie pregunte (plazas, el cementerio,
   edificios públicos), tiene la camioneta, las herramientas y la pintura. Con pintura y un overol
   municipal, cualquiera pasa desapercibido.
-- **Qué bloquea:** 📗 la bomba calza la pata de su mesita. Jim necesita mantener firme la mesa mientras toman mate (autor, 2026-11-19).
+- **Qué bloquea:** 📗 la bomba calza la mesa del mate. Jim necesita mantener firme la mesa mientras toman mate (autor, 2026-11-19). La mesa es un carrete de madera y la bomba calza un borde desnivelado de su base circular (autor, 2026-11-25).
 - **Qué entrega:** 📗 la bomba con manguerita cuando Cristian la reemplaza por el control vacío de Papá Cristian. Las pilas del control quedan con Cristian para alimentar la bomba. Ver `pz_el_control_de_la_mesa` en el [walkthrough completo](../walkthroughs/felipe_sola_gasoil_walkthrough_completo.md).
 
 ## 7. Estados y assets
 
-🔴
+- 🟡 [Full body v1](../../output/personajes/npc_jim/jim-full-body-v1.png). Gorra blanca hacia atrás, remera blanca y pantalón claro, según la foto.
 
 ## 8. Anti-referencias
 
@@ -94,4 +96,5 @@
 - **Del autor (2026-11-14, tercera tanda):** falleció y en el juego está vivo · trabaja en la
   municipalidad, corta el pasto y pinta · su casa es un escenario de Felipe Solá.
 - **Del autor (2026-11-19):** aprobó la alternativa 6, «El control de la mesa», para prestar la bomba.
+- **Del autor (2026-11-25):** la mesa del puzzle es el carrete de madera; no se cambia por una mesita ni se usa una silla.
 - **Abierto:** todo lo marcado 🔴.

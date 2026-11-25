@@ -29,11 +29,18 @@
 - **NPCs:** `npc_tocho`
 - **Items en juego:** —
 
-### `esc_casa_jim` — Lo de Jim — Felipe Solá 🟢
+### `esc_casa_jim_exterior` — Lo de Jim — exterior (Felipe Solá) 🟢
 
-- **Puzzles:** `pz_el_control_de_la_mesa` 🟢
-- **NPCs:** `npc_frames`, `npc_jim`, `npc_tocho`
-- **Items en juego:** `item_bomba_pecera`, `item_control_remoto`
+- **Puzzles:** —
+- **NPCs:** `npc_tocho`
+- **Items en juego:** —
+
+### `esc_casa_jim_interior` — Lo de Jim — interior (Felipe Solá) 🟡
+
+- **Puzzles:** —
+- **NPCs:** `npc_frames`, `npc_jim`, `npc_ray`
+- **Items en juego:** —
+- **Ficha:** `output/escenarios/esc_casa_jim_interior/esc_casa_jim_interior.md`
 
 ### `esc_casa_padres_cristian` — Casa de los papás de Cristian — interior (Felipe Solá) 🟢
 
@@ -102,6 +109,12 @@
 - **NPCs:** `npc_juan_perez`, `npc_tocho`
 - **Items en juego:** `item_etiqueta_cristian`, `item_etiqueta_juan_perez`, `item_llaves_casa`, `item_servilleta`, `item_zapatos_muerto`
 - **Ficha:** `output/escenarios/esc_morgue_penna.md`
+
+### `esc_pasillo_casa_jim` — Lo de Jim — pasillo (Felipe Solá) 🟢
+
+- **Puzzles:** `pz_el_control_de_la_mesa` 🟢
+- **NPCs:** `npc_frames`, `npc_jim`, `npc_tocho`
+- **Items en juego:** `item_bomba_pecera`, `item_control_remoto`
 
 ### `esc_playon_penna` — Playón de servicio del Hospital Penna 🟢
 
@@ -175,8 +188,8 @@
 | `npc_chofer_ambulancia` | 🟢 | `esc_felipe_sola_estacion_servicio`, `esc_playon_penna` | `pz_bajarse_en_lopez_lecube`, `pz_el_camioncito`, `pz_el_muerto_que_habla`, `pz_escapar_de_la_ambulancia`, `pz_la_llamada_falsa` |
 | `npc_el_cabeza` | 🟢 | `esc_la_sede` | `pz_el_apellido`, `pz_el_tablado` |
 | `npc_flato` | 🟢 | — | — |
-| `npc_frames` | 🟢 | `esc_casa_jim` | `pz_el_control_de_la_mesa` |
-| `npc_jim` | 🟢 | `esc_casa_jim` | `pz_el_control_de_la_mesa`, `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` |
+| `npc_frames` | 🟢 | `esc_casa_jim_interior`, `esc_pasillo_casa_jim` | `pz_el_control_de_la_mesa` |
+| `npc_jim` | 🟢 | `esc_casa_jim_interior`, `esc_pasillo_casa_jim` | `pz_el_control_de_la_mesa`, `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` |
 | `npc_juan_perez` | 🟢 | `esc_morgue_penna` | — |
 | `npc_kelin_duma` | 🟢 | `esc_impacto_fm`, `esc_sierra_ventana` | — |
 | `npc_kurt` | 🟢 | `esc_bar_27` | `pz_prueba_de_kurt` |
@@ -186,8 +199,9 @@
 | `npc_palito` | 🟢 | `esc_la_tapera` | `pz_el_golpe_ritmico`, `pz_la_camioneta`, `pz_la_pared_secreta`, `pz_la_prueba_de_palito` |
 | `npc_papa_cristian` | 🟢 | `esc_casa_padres_cristian` | `pz_el_camioncito`, `pz_el_muerto_que_habla`, `pz_la_llamada_falsa`, `pz_por_una_cabeza` |
 | `npc_quinto` | ⚫ | — | — |
+| `npc_ray` | 🟢 | `esc_casa_jim_interior` | — |
 | `npc_tatuana` | 🟡 | — | — |
-| `npc_tocho` | 🟢 | `esc_bar_27`, `esc_casa_infancia`, `esc_casa_jim`, `esc_casa_padres_cristian`, `esc_cementerio_felipe_sola`, `esc_felipe_sola_estacion_servicio`, `esc_iglesia_lopez_lecube`, `esc_la_sede`, `esc_la_tapera`, `esc_morgue_penna` | — |
+| `npc_tocho` | 🟢 | `esc_bar_27`, `esc_casa_infancia`, `esc_casa_jim_exterior`, `esc_casa_padres_cristian`, `esc_cementerio_felipe_sola`, `esc_felipe_sola_estacion_servicio`, `esc_iglesia_lopez_lecube`, `esc_la_sede`, `esc_la_tapera`, `esc_morgue_penna`, `esc_pasillo_casa_jim` | — |
 | `npc_wason` | 🔵 | — | — |
 | `npc_wip` | 🟢 | `esc_casa_padres_cristian` | `pz_el_muerto_que_habla`, `pz_la_llamada_falsa`, `pz_por_una_cabeza` |
 
