@@ -1086,6 +1086,17 @@
       "imagenes": [
         "output/items/item_mp3/mp3_player.png"
       ]
+    },
+    {
+      "id": "item_mp3__carga_desde_usb_01_barra_vacia",
+      "fecha": "2026-11-26",
+      "etiqueta": "Carga desde USB · 01 · barra vacía",
+      "herramienta": "imagegen",
+      "prompt": "Make a precise asset edit of image 1, the rugged black graphite MP3 player with large dark teal LCD, red circular knob, white lightning bolt, and short red/black top-left cable. Keep it at the exact frontal view, preserve each original design and alignment including the bezel, knob, corner bumpers, top-left cable, button and bolt. Replace only the content INSIDE the active display: erase all menus, headings, symbols, and song list. Center an EXACT single line of legible uppercase cream LCD text that reads 'LOADING MP3 FROM USB' (letter for letter, no quotation marks). Directly below it, add a long horizontal slim progress-bar outline in the same pale cream, entirely EMPTY inside, just the same dark muted teal as the screen at zero percent with no filled portion, segment, or numerals. Use the same restrained backlit screen aesthetic. On the RIGHT outer edge of the player, beside the joint roughly level with the red knob, insert the USB flash drive from image 2. Use the same dark graphite drive, torn beige masking tape with worn scribble and original small wrist strap. Rotate and scale it naturally such that its USB-A metal tip points LEFT into and is mostly hidden by a correctly aligned little side port; the dark wrapped body and loop extend horizontally RIGHT from the device. Keep it realistically small, the USB body about one sixth of the player width, and ensure its body is physically plugged in flush rather than floating, with matching perspective and no cables or adapter between them. Keep both devices fully in the frame with transparent margins and consistent hand-painted game sprite rendering, no floor, no shadows outside the silhouette, neither transparent screen nor tinted glow. Full-size transparent RGBA PNG on original wide composition.",
+      "estado": "generado",
+      "imagenes": [
+        "output/items/item_mp3/mp3-player-loading-01.png"
+      ]
     }
   ],
   "mapa_general": [
@@ -1141,6 +1152,16 @@
       "imagenes": [
         "output/escenarios/esc_casa_padres_cristian_frente/frente-ford-f4000-v2.png"
       ]
+    },
+    {
+      "id": "esc_casa_padres_cristian_frente__prueba_estilo_gouache_estacion_pampa",
+      "fecha": "2026-11-25",
+      "etiqueta": "prueba estilo gouache (estación pampa)",
+      "herramienta": "midjourney",
+      "prompt": "Low one story house at the edge of a small Argentine pampas village, exterior, late afternoon. Hand painted 2D game background, wide establishing shot, side view, eye level raised 15 degrees. Center: plain rectangular flat roof house, huge off-white blank parapet panel framed by thick charcoal gray trim, two closed wooden roller shutters on either side of a narrow recessed dark brown wooden door with a small upper glass pane, doorbell beside the frame, one shallow step, dark gray plinth. Right: white single cab Ford F-4000 diesel truck with a refrigerated box body parked at the curb, front facing left; leafy tree overhanging from the right edge. Left: leaning wooden electricity pole, sagging wires, barbed wire fence, open yellow grass field to the horizon. Short concrete path from the curb to the door, raised curb, narrow grass verge, dry tufts. Wide empty asphalt village street in the foreground. Strong afternoon sun from left, hard light, long graphic shadows. Huge saturated blue sky, jagged graphic clouds. Clear walkable lower third. Three depth planes, muted gouache texture, soft outlines.",
+      "estado": "pendiente",
+      "nota": "Prueba de estilo 2026-11-25: misma fórmula que el prompt de la estación (sol duro, sombras gráficas, cielo saturado, gouache)",
+      "imagenes": []
     }
   ],
   "npc_papa_cristian": [
@@ -1229,6 +1250,16 @@
       "imagenes": [
         "output/escenarios/esc_casa_jim_exterior/frente-casa-jim-telefono-publico-estante-azul.png"
       ]
+    },
+    {
+      "id": "esc_casa_jim_exterior__prueba_estilo_gouache_estacion_pampa",
+      "fecha": "2026-11-25",
+      "etiqueta": "prueba estilo gouache (estación pampa)",
+      "herramienta": "midjourney",
+      "prompt": "Front of a modest house on a quiet street of a small Argentine pampas village, exterior, late afternoon. Hand painted 2D game background, wide establishing shot, side view, eye level raised 15 degrees. Center: open glazed wooden double door with cream lower panels under a half rolled wooden shutter, shelves of old appliances glimpsed inside; beside it a wide closed metal roller shutter with a phone cable running under it. Right: blue public payphone booth with a turquoise canopy facing camera, a plain flat blue empty shelf below the handset; open side metal gate to a narrow passage between houses; big leafy street tree. Left: flowering shrub with red blossoms against the wall, window behind it. Weathered cream stucco facade with a worn rust red base. Wide tiled sidewalk, grass verge, low curb, edge of asphalt. Strong late afternoon sun from left, hard light, long graphic shadows, dappled leaf shadows on the wall. Saturated blue sky strip, jagged graphic clouds. Clear walkable lower third. Three depth planes, muted gouache texture, soft outlines.",
+      "estado": "pendiente",
+      "nota": "Prueba de estilo 2026-11-25: misma fórmula que el prompt de la estación (sol duro, sombras gráficas, cielo saturado, gouache)",
+      "imagenes": []
     }
   ],
   "esc_pasillo_casa_jim": [
@@ -1251,6 +1282,16 @@
       "parametros": "--ar 16:9",
       "prompt": "Hand-painted 2D point-and-click adventure game background, a narrow residential passage in Felipe Solá, rural Argentina. View from just inside the open side gate, looking toward a small leafy garden. Slightly elevated fixed camera, gentle downward angle, straight architectural lines, and a wide foreground with a continuous clear walking lane along the left. Weathered cream stucco walls, faded brick-red base on the left, simple shuttered window on the right, gravel and packed earth with sparse grass. On the right side of the passage, a large reclaimed wooden cable spool turned upright into a table, with a round worn olive-green top, a slatted cylindrical core and a visible circular base. Two empty mismatched wooden chairs, one on each side, an old cream thermos and a mate gourd with a metal bombilla on the table. Dappled warm sunlight, cooler soft shadows, muted earth and olive tones, textured gouache brushwork and restrained linework. Wide environmental composition with no people --ar 16:9",
       "estado": "pendiente",
+      "imagenes": []
+    },
+    {
+      "id": "esc_pasillo_casa_jim__prueba_estilo_gouache_estacion_pampa",
+      "fecha": "2026-11-25",
+      "etiqueta": "prueba estilo gouache (estación pampa)",
+      "herramienta": "midjourney",
+      "prompt": "Narrow side passage between two old houses in a small Argentine pampas village, exterior, afternoon. Hand painted 2D game background, wide establishing shot, eye level raised 15 degrees, looking down the passage. Center: large green painted wooden cable reel used as a table, chipped uneven edge on its bottom flange facing camera, white thermos and a mate gourd with metal straw on top; two empty mismatched wooden bentwood chairs on either side. Left: weathered cream stucco wall with a worn rust red base. Right: gray cream wall, window with a closed white louvered shutter, downpipe. Far end: back garden lawn, a tree and a shrub with red blossoms. Gravel and packed earth, weeds along the walls, fallen leaves. Strong afternoon sun from left above the wall, hard light, long graphic shadows, dappled leaf shadows. Saturated sky glimpse, jagged graphic clouds. Clear walkable lower third. Three depth planes, muted gouache texture, soft outlines.",
+      "estado": "pendiente",
+      "nota": "Prueba de estilo 2026-11-25: misma fórmula que el prompt de la estación (sol duro, sombras gráficas, cielo saturado, gouache)",
       "imagenes": []
     }
   ],
@@ -1530,6 +1571,16 @@
       "imagenes": [
         "output/escenarios/esc_casa_jim_interior/taller-jim-fondo-vacio.png"
       ]
+    },
+    {
+      "id": "esc_casa_jim_interior__prueba_estilo_gouache_estacion_pampa",
+      "fecha": "2026-11-25",
+      "etiqueta": "prueba estilo gouache (estación pampa)",
+      "herramienta": "midjourney",
+      "prompt": "Home electronics repair workshop inside an old house in a small Argentine village, interior, afternoon. Hand painted 2D game background, wide establishing shot, side view, eye level raised 15 degrees. Center: tall metal shelving packed with repaired CRT televisions, radios, boom boxes, blenders, kettles and toolboxes. Right: wooden workbench with a disassembled CRT television under an anglepoise lamp, pegboard of screwdrivers and coiled cables, small parts drawers; big touring motorcycle with side cases parked against the wall; framed pampas landscape painting. Left: open glazed wooden double door with a rolled shutter above, large window onto a shrub with red blossoms; plain wooden table with one short front leg not touching the floor, two empty wooden chairs, white thermos and mate gourd on top. Small bone on the floor. Teal plaster walls, terracotta tile floor. Strong afternoon sun from left through the window, hard light, long graphic shadows, warm light patches on the tiles. Saturated color blocks. Clear walkable lower third. Three depth planes, muted gouache texture, soft outlines.",
+      "estado": "pendiente",
+      "nota": "Prueba de estilo 2026-11-25: misma fórmula que el prompt de la estación (sol duro, sombras gráficas, cielo saturado, gouache)",
+      "imagenes": []
     }
   ],
   "item_bomba_pecera": [
@@ -1659,6 +1710,54 @@
       "imagenes": [
         "output/items/item_bidon/bidon-gasoil-viejo-transparente.png"
       ]
+    }
+  ],
+  "esc_casa_padres_cristian": [
+    {
+      "id": "esc_casa_padres_cristian__prueba_estilo_gouache_estacion_pampa",
+      "fecha": "2026-11-25",
+      "etiqueta": "prueba estilo gouache (estación pampa)",
+      "herramienta": "midjourney",
+      "prompt": "Living room of a modest old house in a small Argentine village, interior, evening. Hand painted 2D game background, wide establishing shot, side view, eye level raised 15 degrees. Center: wide doorway with open glazed wooden double doors into a small dining room with a round table, bentwood chairs and a hanging lamp. Left: plain wooden door, framed painting of a sad clown, worn brown leather sofa. Right: brick corner fireplace with a crackling log fire; old wooden sideboard with a closed drawer, a flat screen television glowing on top beside an old radio; dark leather armchair facing the television, TV remote resting on its armrest, low wooden side table. Dark wood wainscoting, dusty pink plaster walls, ceramic tile floor. Hard warm firelight from right, cold blue television glow, long graphic shadows across the tiles. Saturated warm color blocks. Clear walkable lower third. Three depth planes, muted gouache texture, soft outlines.",
+      "estado": "pendiente",
+      "nota": "Prueba de estilo 2026-11-25: misma fórmula que el prompt de la estación (sol duro, sombras gráficas, cielo saturado, gouache)",
+      "imagenes": []
+    }
+  ],
+  "esc_felipe_sola_estacion_servicio": [
+    {
+      "id": "esc_felipe_sola_estacion_servicio__prueba_estilo_gouache_estacion_pampa",
+      "fecha": "2026-11-25",
+      "etiqueta": "prueba estilo gouache (estación pampa)",
+      "herramienta": "midjourney",
+      "prompt": "Lonely old roadside gas station, flat Argentine pampas, exterior, mid morning. Hand painted 2D game background, wide establishing shot, side view, eye level raised 15 degrees. Center: old boxy ambulance van in side profile beside a fuel pump, front facing right, red medical cross on its side; sagging concrete canopy on two crooked pillars, two rusty rounded vintage pumps with hanging rubber hose, a hand lettered cardboard sign hung on the nearest pump. Right: run down service shop, dusty window, crooked screen door, stacked oil cans, worn tire; behind it a small restroom shack with tin door. Left: forecourt opens to a dirt road curving through tall dry grass; distant gothic church spire alone on the horizon. Leaning wooden electricity pole, sagging wires, blank faded signpost. Cracked concrete, packed earth, oil stains. Strong morning sun from left, hard light, long graphic shadows. Huge saturated sky, jagged graphic clouds. Clear walkable lower third. Three depth planes, muted gouache texture, soft outlines.",
+      "estado": "pendiente",
+      "nota": "Prueba de estilo 2026-11-25: misma fórmula que el prompt de la estación (sol duro, sombras gráficas, cielo saturado, gouache)",
+      "imagenes": []
+    }
+  ],
+  "esc_morgue_penna": [
+    {
+      "id": "esc_morgue_penna__prueba_estilo_gouache_estacion_pampa",
+      "fecha": "2026-11-25",
+      "etiqueta": "prueba estilo gouache (estación pampa)",
+      "herramienta": "midjourney",
+      "prompt": "Basement morgue of an old Argentine public hospital, interior, night. Hand painted 2D game background, wide establishing shot, side view, eye level raised 15 degrees. Center: two steel gurneys on casters side by side, the left one empty with a rumpled white sheet, the right one with a draped covered body, bare feet with a paper tag on the toe. Back wall: stainless steel wall of ten small numbered belongings lockers, one door ajar; round wall clock stopped at eight o'clock. Left: worn metal desk with a clipboard ledger and a ballpoint pen; coat rack with a hanging white lab coat; interior window glowing warm amber into a small office. Right: heavy swinging service door with a push bar; square metal floor plate set into the tiles in front of it. Exposed pipes along the ceiling, peeling paint, wet stained linoleum, drain grate. Hard cold light from two fluorescent ceiling tubes, one warm pool from the amber window, long graphic shadows under the gurneys. Deep teal and sickly green palette, saturated shadows, one warm accent. Clear walkable lower third. Three depth planes, muted gouache texture, soft outlines.",
+      "estado": "pendiente",
+      "nota": "Prueba de estilo 2026-11-25: misma fórmula que el prompt de la estación (sol duro, sombras gráficas, cielo saturado, gouache)",
+      "imagenes": []
+    }
+  ],
+  "esc_playon_penna": [
+    {
+      "id": "esc_playon_penna__prueba_estilo_gouache_estacion_pampa",
+      "fecha": "2026-11-25",
+      "etiqueta": "prueba estilo gouache (estación pampa)",
+      "herramienta": "midjourney",
+      "prompt": "Ambulance parking yard behind an old Argentine public hospital, exterior, early morning. Hand painted 2D game background, wide establishing shot, side view, eye level raised 15 degrees. Left: heavy boxy industrial service door standing wide open in a stained concrete wall, cold teal fluorescent light spilling from the dark basement beyond, short concrete loading ramp at the threshold. Center: old boxy ambulance van backed in rear first, red medical cross on its side, both rear doors swung open showing a bare stretcher interior. Right: rusted downpipe, chain link fence, the yard edge dropping toward the city downhill, distant rooftops and water tanks. Cracked pavement, oil stains, weeds in the joints. Low raking dawn sun from right, hard light, long graphic shadows across the ground. Huge saturated orange sky, jagged graphic clouds. Clear walkable lower third. Three depth planes, muted gouache texture, soft outlines.",
+      "estado": "pendiente",
+      "nota": "Prueba de estilo 2026-11-25: misma fórmula que el prompt de la estación (sol duro, sombras gráficas, cielo saturado, gouache)",
+      "imagenes": []
     }
   ]
 }

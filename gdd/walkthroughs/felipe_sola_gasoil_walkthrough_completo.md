@@ -13,6 +13,12 @@
 > **Revisión 5, 20 de noviembre de 2026 — flujo C del living aprobado por el autor.** 📗 Se hackea el **parlante** del papá, no la tele. La tele solo pasa a Kelin y se apaga con su botón rojo, porque la tecla del control no anda. Con rock, Pincho pide cortarlo y la tele sigue prendida. Con un tango, Pincho pide apretar el botón rojo; con la tele apagada recupera la memoria y recién ahí suelta el control. Se agregaron tres pistas para el móvil del tango: Pincho casi tararea, Wipi une la tele con el olvido y Cristian dice el plan al cargar el pendrive. Discusión en `gdd/opiniones/2026-11-20_control_tele_parlante_living_gemini.md`. Pasos 7 a 9 y 11, y las tablas de las secciones 14 y 15.
 >
 > **Revisión 6, 24 de noviembre de 2026 — cuándo se habilita lo de Jim, aprobado por el autor.** 📗 Lo de Jim aparece en el mapa **en el paso 6, al llevarse a Wipi**: Cristian pregunta por Jim y Frames porque la misión es rearmar La Babosa. La línea de Wipi del paso 18 queda como **pista de respaldo**, no como lo que abre el lugar. Lo que habilita *llevarse* la bomba es haber visto el tanque de la ambulancia (paso 17). 📗 **Jim y Frames están afectados por el Evento**: no se acuerdan de La Babosa y escuchan Kelin Duma. Discusión en `gdd/opiniones/2026-11-24_habilitar_casa_jim_mapa_gemini.md` y una segunda opinión externa que el autor pegó. Sección 2, pasos 6 y 18, y la nueva «Visita temprana» de la sección 7.
+>
+> **Revisión 7, 26 de noviembre de 2026 — casa y frente, indicado por el autor.** 📗 El **bidón está tirado en la vereda**, al lado del camioncito, no en la caja térmica. 📗 **Wipi cree que a Cristian también lo tomó el Evento**: en la charla se da cuenta de que no y se alegra. Recién ahí Cristian le dice que es una larga historia, que tiene que recuperar a su vieja banda y que necesita instrumentos. 📗 Wipi abre con «Mirá quién volvió. El que se fue y me dejó acá… Igual sin rencores. ¡ALL GREEN!». 🟡 Se aclara **por qué gasoil y cuándo da Papá las llaves**: en la charla con Papá, después de *Por una cabeza*. Pasos 1, 3, 4, 5, 10 y 12, y las tablas.
+>
+> **Revisión 9, 26 de noviembre de 2026 (autor).** 📗 López Lecube se activa en el **mapa grande del inventario**, no en el mapa de Felipe Solá. 📗 Lo de Jim sí va en el mapa de Felipe Solá. 📗 Wipi dice «tu vieja guitarra», no «Telecaster».
+>
+> **Revisión 8, 26 de noviembre de 2026 — implementado en Unity, indicado por el autor.** 📗 **Cada lugar nuevo que aparece en una charla abre el mapa y resalta el destino** (López Lecube en la charla de la tapera, lo de Jim al llevarse a Wipi). 📗 **No hay ítem de llaves del camioncito**: Papá dice que tiene la llave puesta. 📗 El pedido del camioncito **nace en el mapa**: al elegir López Lecube, Cristian dice que es demasiado lejos para ir caminando, y recién ahí se le puede pedir el camioncito a Papá. 📗 Si se le pide la moto a Jim, **está rota**. 📗 Mirar el camioncito: «El camioncito de reparto de mi viejo»; Usar: «Si lo necesito, se lo voy a pedir a mi viejo». La alegría de Wipi (hojas, humo verde) queda **pendiente**. Pasos 5, 6, 10, 13 y la nueva sección «López Lecube en el mapa».
 
 ## 1. Punto de partida y decisiones de esta versión
 
@@ -59,9 +65,9 @@ El jugador se mueve mediante el mapa del pueblo. La casa y la estación ya son l
 
 **Acción** — `Mirar` la puerta y el Ford 4000 estacionado en la calle.
 
-Se oye la tele desde afuera. El camioncito tiene la caja térmica cerrada.
+Se oye la tele desde afuera. 📗 Contra el paredón de la vereda, al lado del camioncito, hay un bidón de gasoil viejo tirado (revisión 7).
 
-> **Cristian** — El camioncito del viejo. Sigue teniendo mejor lugar en la calle que yo en la casa.
+> **Cristian** — El camioncito de reparto de mi viejo. 📗
 
 **Función** — presentar el futuro transporte antes de necesitarlo.
 
@@ -87,7 +93,7 @@ Cristian entra. Papá Cristian está sentado mirando Kelin Duma. Wipi está en s
 
 > **Papá Cristian**, sin darse vuelta — Cerrá, que entra frío.
 
-Si se abre antes la caja térmica y se encuentra el bidón, se permite recogerlo. En ese caso se omite su adquisición más adelante.
+El bidón de la vereda se puede agarrar antes de entrar (ver paso 12). En ese caso Papá no lo menciona en el paso 10.
 
 ## 4. Interior — Wipi, la tapera y el tango
 
@@ -95,27 +101,55 @@ Si se abre antes la caja térmica y se encuentra el bidón, se permite recogerlo
 
 **Acción** — `Hablar` con Wipi.
 
-> **Wipi** — Mirá quién volvió. El que se fue a Bahía y me dejó acá con el viejo.
->
-> **Cristian** — La servilleta dice que sos el único que puede ayudarme.
->
-> **Wipi** — Soy el único al que no tocó el Evento, man. Para las mudanzas también era el único al que no tocabas.
+📗 **El beat** (autor, 26 de noviembre de 2026): Wipi cree que a Cristian también lo tomó el Evento. En la charla se da cuenta de que no, y se alegra. Recién ahí Cristian le cuenta que es una larga historia, que tiene que recuperar a su vieja banda y que necesita instrumentos.
 
-La primera parte establece el vínculo y el dato de la servilleta. El remate de la mudanza es opcional y puede reemplazarse si recarga el reencuentro.
+> **Wipi** — Mirá quién volvió. El que se fue y me dejó acá… Igual sin rencores. ¡ALL GREEN! 📗
+>
+> **Wipi**, bajando el humo — Aunque… vos también venís con el bocho lavado, ¿no? Como todos. A ver, decime: ¿quién es Kelin Duma?
+
+🟡 **Opciones de Cristian** (las tres sirven; ninguna es un callejón):
+
+| Opción | Respuesta |
+|---|---|
+| «Una licuadora con autotune.» | **Wipi** — ¿Licuadora? … ¿LICUADORA? |
+| «El que tiene al viejo hipnotizado.» | **Wipi** — Hipnotizado. Dijiste hipnotizado. Los tomados dicen «un artista». |
+| «Ni idea. ¿Uno que grita en la tele?» | **Wipi** — ¿Ni idea? Hermano, los tomados lo tienen de fondo de pantalla en el alma. |
+
+Las tres terminan igual:
+
+> **Wipi** — ¡No te tocó! ¡Volviste, hermano, volviste de verdad! *(las hojas se le sacuden; larga una bocanada de humo verde)* Acá soy el único al que no tocó el Evento, man. Pensé que me quedaba solo con el viejo y la tele.
+>
+> **Cristian** — Es una larga historia. Pero tengo que recuperar a mi vieja banda. Y para eso necesito instrumentos.
+
+**Por qué Wipi se da cuenta** — los que tomó el Evento solo conocen a Kelin y lo admiran; Cristian se burla de él. La prueba sale de lo que Wipi ve todos los días en el living: Papá mirando a Kelin sin pestañear.
+
+🟡 Se sacan del texto anterior «La servilleta dice que sos el único que puede ayudarme» y el remate de la mudanza: el reencuentro ya tiene su chiste con el ALL GREEN y la prueba.
 
 ### Paso 5 — Preguntar por instrumentos
 
-**Acción** — en la charla, elegir «Necesito instrumentos. ¿Dónde consigo?».
+**Acción** — la charla sigue sola desde «necesito instrumentos». Si se corta, `Hablar` con Wipi otra vez y elegir «Necesito instrumentos. ¿Dónde consigo?».
 
-> **Wipi** — En la tapera, cerca de la iglesia de López Lecube. Tu viejo le dio las cajas de La Babosa a Palito. Lo vi desde acá.
+> **Wipi** — Uh, hermano. Eso está bravísimo. La policía del arte confisca y destruye todo lo que huela a música de verdad.
 >
-> **Cristian** — ¿Y cómo entro?
+> **Wipi** — Quedan poquitos a los que no tocó el Evento y todavía guardan cosas. Palito, por ejemplo. Vino a esta casa unos días después del Evento y, con un verso, se llevó cosas de La Babosa. Tu vieja guitarra, equipos, material.
 >
-> **Wipi** — Palito dijo que la llave era un tango. Uno de un caballo… Se me fue el nombre.
+> **Cristian** — ¿Mi guitarra? ¿Y adónde se la llevó?
+>
+> **Wipi** — Armó un escondite con todo lo que pudo rescatar y le dice La Tapera.
+>
+> **Cristian** — ¿Y cómo llego?
+>
+> **Wipi** — Queda cerca de la iglesia de López Lecube. Parece que la entrada está en la iglesia misma, pero es supersecreta.
+
+📗 **Se abre el mapa grande** (el ítem Mapa del inventario, no el de Felipe Solá; revisión 9): López Lecube parpadea con un anillo amarillo y Cristian dice «López Lecube. Queda lejos, pero ya está en el mapa.» Se cierra el mapa y la charla sigue:
+
+> **Wipi** — A tu viejo le habló de un órgano… y de un tango. Uno de un caballo. Se me fue el nombre.
 >
 > **Cristian** — ¿El viejo se acordará?
 >
-> **Wipi** — Antes te decía hasta quién había tosido en la grabación.
+> **Wipi** — Antes te decía hasta quién había tosido en la grabación. Ahora no se acuerda ni de lo que cenó. Pero escuché a Palito decir que a uno le devolvió la memoria haciéndole escuchar otra vez la música que le gustaba.
+>
+> **Cristian** — Al viejo le gustaban los tangos…
 
 **Lo que puede deducir el jugador** — Papá Cristian es una fuente razonable para identificar el tango. El destino es López Lecube porque allí está la entrada que lleva a los instrumentos.
 
@@ -140,6 +174,8 @@ Wipi pasa al inventario. Se puede `Hablar` con él desde allí. Si se intenta sa
 > **Wipi** — Firme como siempre. Pero ahorrate el discurso de La Babosa: el Evento les lavó el bocho y ahora no salen de Kelin Duma.
 >
 > **Cristian** — ¿Kelin qué? Dejá, cuando pase por ahí los despabilo de un sopapo.
+
+📗 **Se abre el mapa y se resalta lo de Jim** con el anillo. **Cristian** — Lo de Jim. Donde siempre.
 
 **Resultado** — se habilita **Lo de Jim** en el mapa del pueblo (`LoDeJimEnMapa = true`). Cristian conoce la casa de su baterista de toda la vida; lo que le da Wipi es el motivo para ir ahora: ver si a sus compañeros también los alcanzó el Evento. Ir es opcional y no compite con el tango del papá.
 
@@ -179,7 +215,11 @@ Con los tangos ya cargados dice «Ya tiene los tangos del viejo, cargados desde 
 
 **Acción** — `Usar` el pendrive con el reproductor. Se carga el tango de Gardel (`StreamingAssets/Musica/Tangos/CARLOS GARDEL – tango.mp3`).
 
-> **Cristian** — Tangos cargados. Si el viejo los escucha, capaz se acuerda del del caballo.
+📗 (autor, 26 de noviembre de 2026) Se muestra el reproductor con el pendrive enchufado (`output/items/item_mp3/mp3-player-loading-01.png`, *LOADING MP3 FROM USB*). La barra vacía se llena en diez tramos, con un pitido cada uno; al 100 % suena un pitido doble, se cierra la imagen y:
+
+> **Cristian** — Listo. Tangos cargados.
+
+No se explica para qué: que el tango le devuelve la memoria al viejo ya lo dijo Wipi.
 
 Se agregan los tangos al catálogo, incluido *Por una cabeza*. Cristian dice el plan en voz alta: el jugador confirma que va por buen camino.
 
@@ -230,13 +270,45 @@ Qué cuenta como tango: cualquier tema de la carpeta *Tangos* o con «tango» en
 
 **Objetivo actualizado** — llegar a López Lecube y tocar *Por una cabeza* en el órgano para descubrir la entrada a la tapera.
 
-**Acción** — elegir «Necesito ir a López Lecube».
+### Paso 10b — López Lecube en el mapa: «demasiado lejos» 📗
 
-> **Papá Cristian** — Llevate el camioncito. Pero no tiene una gota de gasoil. Y plata no tengo. Bidón hay en la caja térmica.
+**Acción** — `Examinar` el **Mapa** del inventario (el mapa grande de la zona) y hacer clic en **López Lecube** (se puede desde el paso 5, en cualquier escena).
 
-Papá Cristian entrega las llaves del camioncito.
+> **Cristian** — No puedo ir caminando, es demasiado lejos. Necesito algo que me lleve.
 
-**Objetivo inmediato** — conseguir gasoil para el Ford 4000.
+El mapa sigue abierto y Cristian no viaja. **Desde acá** (`NecesitaTransporte`) aparecen dos pedidos:
+
+| Dónde | Opción | Respuesta |
+|---|---|---|
+| Papá, en el living | «Pa, ¿me prestás el camioncito?» | Ver abajo. |
+| Jim, en el taller | «Jim, ¿me prestás la moto?» | **Jim** — Está rota. **Cristian** — ¿No era nueva? **Jim** — Usada. Vino rota. Por eso estaba en oferta. **Frames** — Todo lo que compra viene roto, Cristian. Es su modelo de negocios. |
+
+**Acción** — `Hablar` con Papá Cristian y elegir «Pa, ¿me prestás el camioncito?».
+
+> **Cristian** — Pa, tengo que ir a López Lecube. ¿Me prestás el camioncito?
+
+Si Papá todavía no recuperó la memoria:
+
+> **Papá Cristian** — Shh. Después, nene, que está hablando Kelin.
+
+Si ya la recuperó:
+
+> **Papá Cristian** — Llevátelo. Tiene la llave puesta, como siempre. 📗
+>
+> **Papá Cristian** — Pero no tiene una gota de gasoil, eh. Y plata no tengo.
+>
+> **Papá Cristian** — Y es gasolero. Nafta no le pongas, que me lo fundís.
+
+Si Cristian todavía no agarró el bidón: **Papá Cristian** — Afuera, contra el paredón, hay un bidón viejo. Para algo tiene que servir.
+Si ya lo tiene: **Cristian** — Bidón ya tengo. **Papá Cristian** — Mirá vos. Lo que no tenés es gasoil.
+
+> **Cristian** — Gasoil, en Felipe Solá, sin un peso. Arrancamos bien.
+
+📗 **No hay ítem de llaves** (`item_llaves_camioncito` descartado): la llave está puesta en el camioncito. Se activa `PapaPrestoCamioncito`. Si se le vuelve a pedir: «Ya te lo presté, nene. Lo que le falta es gasoil, no permiso.»
+
+**Objetivo inmediato** — conseguir gasoil para el Ford 4000. Gasoil, no nafta, porque el camioncito es gasolero y Papá lo dice; eso deja preparado el «Nafta tengo» del chofer en la estación.
+
+Desde ahí, elegir López Lecube en el mapa dice: «El camioncito del viejo me lleva… cuando tenga gasoil.»
 
 ### Paso 11 — El control, adquisición opcional anticipada
 
@@ -264,25 +336,30 @@ Si el jugador lo deja, más adelante descubrirá para qué necesita las pilas y 
 
 ## 5. Frente — conseguir el bidón
 
-### Paso 12 — Abrir la caja térmica
+### Paso 12 — Agarrar el bidón de la vereda 📗
 
-**Acciones** — salir de la casa, `Usar` la caja térmica para abrirla y `Agarrar` el bidón vacío.
+📗 (autor, 26 de noviembre de 2026) El bidón está tirado en la vereda, contra el paredón, al lado del camioncito. No está en la caja térmica. Se puede agarrar en cualquier momento, también antes de entrar a la casa.
 
-> **Cristian** — Vacío. Y con olor a pescado.
+**Acciones** — salir de la casa, `Mirar`/`Examinar` el bidón y `Agarrar` el bidón.
+
+> **Cristian**, al mirarlo — Un bidón de combustible, tirado contra el paredón. 📗
 >
-> **Wipi**, opcional — El viejo guarda los recuerdos por aroma.
+> **Cristian**, al examinarlo — Lo muevo con el pie: suena hueco. Vacío. Para el camioncito del viejo me viene bárbaro… si consigo con qué llenarlo.
+>
+> **Cristian**, al agarrarlo — Un bidón de combustible, vacío. 📗
 
-El olor queda como detalle costumbrista. El objeto se presenta como un bidón de combustible vacío que estaba en la caja térmica.
+📗 (autor, 26 de noviembre de 2026) Fuera el «olor a pescado»: es directamente un bidón de combustible, vacío.
 
-### Paso 13 — Comprobar el camioncito, opcional
+Las líneas son las que están en Unity.
 
-**Acción** — `Usar` las llaves con el Ford 4000.
+### Paso 13 — El camioncito 📗
 
-El motor intenta arrancar y no enciende.
-
-> **Cristian** — Tenía razón el viejo.
-
-El jugador ya conoce la causa. Se puede ir directamente a la estación sin hacer esta comprobación.
+| Acción | Antes de que Papá lo preste | Después |
+|---|---|---|
+| `Mirar` | «El camioncito de reparto de mi viejo.» 📗 | Igual. |
+| `Examinar` | «El camioncito de reparto de mi viejo. Un Ford 4000 blanco, con caja térmica. Mitad camión, mitad heladera.» | Igual. |
+| `Usar` | «Si lo necesito, se lo voy a pedir a mi viejo.» 📗 | «Tiene la llave puesta, como dijo el viejo. Pero sin gasoil no arranca ni a empujones.» |
+| `Usar` bidón vacío | «¿Y qué le cargo? ¿Aire? Primero hay que llenar el bidón.» | Igual. |
 
 ## 6. Estación — descubrir el combustible y la oportunidad
 
@@ -709,7 +786,7 @@ Cristian carga el combustible. El bidón queda vacío. La bomba con sus manguera
 
 ### Paso 40 — Arrancar
 
-**Acción** — `Usar` las llaves con el camioncito.
+**Acción** — `Usar` el camioncito (la llave está puesta).
 
 El motor arranca. Se abre la transición de viaje por el mapa a López Lecube.
 
@@ -726,10 +803,10 @@ El jugador sale del tramo con su objetivo narrativo claro, encontrar la entrada 
 | Tramo | Acciones principales | Recompensa o conocimiento |
 |---|---|---|
 | Frente | Usar llaves con puerta | Entrar a casa |
-| Casa | Hablar con Wipi y agarrarlo | Tapera, iglesia, tango del caballo, compañero y Lo de Jim en el mapa |
+| Casa | Hablar con Wipi (pasar su prueba de Kelin) y agarrarlo | Wipi sabe que Cristian no está tomado; tapera, iglesia, tango del caballo, compañero y Lo de Jim en el mapa |
 | Casa | Hablar con Papá Cristian, usar el cajón, cargar el pendrive, tirarle un tango al parlante (Cristian apaga la tele cuando Papá se lo pide) | Papá Cristian recuerda |
-| Casa | Preguntar por tango y viaje | *Por una cabeza*, llaves del Ford y objetivo del gasoil |
-| Casa/frente | Agarrar control si se desea, abrirlo, abrir caja térmica y agarrar bidón | Pilas anticipadas y recipiente vacío |
+| Casa | Preguntar por el tango; elegir López Lecube en el mapa («demasiado lejos») y pedirle el camioncito a Papá | *Por una cabeza*, permiso para el camioncito (llave puesta) y objetivo del gasoil |
+| Casa/frente | Agarrar control si se desea, abrirlo, agarrar el bidón de la vereda | Pilas anticipadas y recipiente vacío |
 | Estación | Mirar cartel, hablar con chofer, leer pizarra y teléfono | Gasoil en ambulancia, La Reserva, faltante y número de estación |
 | Estación | Mirar tanque (y, si hace falta, preguntar a Wipi por una bomba) | Se puede pedir la bomba en lo de Jim |
 | Jim | Mirar teléfono y preguntar por él | Llamadas gratuitas desde una ubicación fija |
@@ -748,7 +825,7 @@ El jugador sale del tramo con su objetivo narrativo claro, encontrar la entrada 
 | Agarrar el control antes del tango | Papá Cristian lo impide: lo usa para el volumen. Queda disponible cuando recupera la memoria. |
 | Poner rock en el parlante | Papá Cristian pide cortarlo («En mi época la música tenía bandoneón»). Cristian lo corta y la tele sigue prendida. |
 | Apagar la tele antes del tango | «No me la apagues, que estoy mirando.» |
-| Encontrar antes el pendrive o el bidón | Se pueden recoger y usar cuando corresponda. Se omiten pistas ya resueltas. |
+| Encontrar antes el pendrive o el bidón | Se pueden recoger y usar cuando corresponda. Se omiten pistas ya resueltas (Papá no menciona el bidón si ya lo tiene). |
 | Elegir otro tango del pendrive | Papá Cristian recuerda igual. Él identifica el título específico al preguntarle por el caballo. |
 | Pedirle combustible al chofer para el Ford | Cristian no tiene plata. Chofer — «Nafta tengo, pero se paga. Y ese Ford es gasolero». No pasa nada más. |
 | Usar bidón sin equipo | Cristian expresa que necesita una forma de pasar el líquido. |
@@ -790,7 +867,6 @@ Estos remates son opciones de escritura. Conviene seleccionar pocos y dejar resp
 | Momento | Remate posible |
 |---|---|
 | Timbre que Papá Cristian no escucha | «Lo debe tener de adorno». |
-| Bidón con olor a pescado | Wipi — «El viejo guarda los recuerdos por aroma». |
 | Estación con dos trabajos | Chofer — «Acá el negocio es que alguien se quede. Sin nafta o para siempre». Usar solo si se quiere un tono más negro. |
 | Teléfono público de Jim | «¿Por qué afuera?» «Porque es público». |
 | Bomba de pecera | «La compré para una pecera». «¿Tenés pecera?». «Tengo mesa». |
@@ -814,8 +890,7 @@ El remate de la maceta es prescindible si hace que el chofer deba sospechar dema
 | Reproductor | Ya lo tiene Cristian | Cargar tangos y recordar a Papá Cristian; música general del escenario de Jim |
 | Pendrive de tangos | Cajón | Agregar canciones |
 | Wipi | Casa | Compañero y relevo en la llamada |
-| Llaves del Ford | Papá Cristian | Arrancar el vehículo |
-| Bidón | Caja térmica | Vacío, equipo preparado, lleno y vacío después de cargar |
+| Bidón | Vereda, contra el paredón, al lado del camioncito | Vacío, equipo preparado, lleno y vacío después de cargar |
 | Control | Mesita tras el tango | Extraer las pilas y dejar la carcasa cerrada como calza en lo de Jim |
 | Dos pilas AA | Control | Alimentar bomba |
 | Bomba con dos mangueras | Bajo el borde de la mesa de carrete de Jim | Retirarla al reemplazarla por el control. Trasvasar después de instalar las pilas |
@@ -827,7 +902,7 @@ Los datos telefónicos se conservan en el menú de llamadas. El control mantiene
 | Lugar | Elementos necesarios |
 |---|---|
 | Casa | Tele con Kelin y apagada, Papá Cristian, Wipi recogible, cajón con pendrive, control antes y después del tango |
-| Frente | Ford 4000, caja térmica abrible, bidón recogible, estado de combustible |
+| Frente | Ford 4000, bidón recogible en la vereda, estado de combustible |
 | Estación | SIN GASOIL, número de teléfono, pizarra, chofer afuera y adentro, teléfono interior, tanque interactuable |
 | Vereda de Jim | Teléfono público con estante para Wipi, cable bajo la persiana y reja abierta hacia el pasillo |
 | Pasillo de Jim | Jim y Frames, dos sillas, mesa de carrete, termo, mate y parlante. Bomba como calza y control como reemplazo |

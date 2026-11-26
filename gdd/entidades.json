@@ -592,13 +592,13 @@
       "nombre": "Bidón de gasoil",
       "imagen": "output/items/item_bidon/bidon-gasoil-viejo-transparente.png",
       "estado": "aprobado",
-      "nota": "2026-11-18 (autor, propuesta 1): sale de la caja térmica del camioncito (Papá Cristian: \"Bidón hay en la caja térmica\"). Se llena sifoneando el tanque de la ambulancia con la bomba de Jim: la estación NO tiene gasoil. || 2026-11-14 (autor): hay que conseguir un bidón, llenarlo de gasoil en la estación y cargárselo al camioncito de Papá Cristian. 🟡 Está vacío en la caja térmica del camioncito.",
+      "nota": "2026-11-26 (autor): el bidón está TIRADO EN LA VEREDA, al lado del camioncito (contra el paredón), NO en la caja térmica. Se agarra directo en el frente. || 2026-11-18 (autor, propuesta 1, superado el 2026-11-26): sale de la caja térmica del camioncito (Papá Cristian: \"Bidón hay en la caja térmica\"). Se llena sifoneando el tanque de la ambulancia con la bomba de Jim: la estación NO tiene gasoil. || 2026-11-14 (autor): hay que conseguir un bidón, llenarlo de gasoil en la estación y cargárselo al camioncito de Papá Cristian. 🟡 Está vacío en la caja térmica del camioncito.",
       "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
     },
     "item_llaves_camioncito": {
       "nombre": "Llaves del camioncito de Papá Cristian",
-      "estado": "aprobado",
-      "nota": "2026-11-14: el Ford 4000 gasolero de Papá Cristian, blanco, con caja térmica (autor). 🟡 Se las da Papá Cristian.",
+      "estado": "descartado",
+      "nota": "2026-11-26 (autor): DESCARTADO. No hace falta ítem de llaves: Papá dice que el camioncito tiene la llave puesta. El permiso se registra con la variable PapaPrestoCamioncito. || 2026-11-14: el Ford 4000 gasolero de Papá Cristian, blanco, con caja térmica (autor). 🟡 Se las da Papá Cristian.",
       "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
     },
     "item_bomba_pecera": {
@@ -1019,9 +1019,7 @@
       ],
       "nota": "2026-11-20 (autor, APROBADO, flujo C): se hackea el PARLANTE del papá, no la tele. Rock: Pincho pide cortarlo y la tele sigue con Kelin. Tango: Pincho pide apretar el botón rojo de la tele (la tecla del control no anda); con la tele apagada recupera la memoria. Móvil del tango: Pincho casi tararea, Wipi une la tele con el olvido y señala el cajón, Cristian dice el plan al cargar el pendrive. Ver walkthrough rev 5. || 2026-11-18 (autor): el control que suelta Papá Cristian lo usa pz_la_llamada_falsa (pz_el_muerto_que_habla, descartado). || 2026-11-18 (autor): Kelin sale por LA TELE de Papá Cristian; se hackea la tele con el reproductor. Al terminar el tango, Papá Cristian apaga la tele y suelta el control (lo usa pz_el_muerto_que_habla). || 2026-11-14 (autor, definitivo): Wipi sabe que la clave es 'un tango de un caballo' pero no cuál. Papá Cristian no sabe qué es un tango. Hay que devolverle la memoria CON UN TANGO (otra música no destraba): cualquier tango del pendrive del cajón, cargado en el reproductor, hackeando su parlante kelindumizado. Recuperado, a 'un tango de un caballo' responde 'Por una cabeza, de Gardel', que ya está en el reproductor. || 2026-11-14 (autor, 2): el tango sale de un mp3 que está en un cajón; se carga al reproductor y el reproductor hackea el parlante de Papá Cristian (uso 'Hacer recordar' de Bandas en el juego). || 2026-11-14 (autor): Cristian le pone 'Por una cabeza' (del pendrive) con el MP3 en el parlante donde suena Kelin Duma; Papá Cristian recupera TODA la memoria y queda rememorante. 🟡 Descifra 'el tango del caballo' (pista de Palito que guardó Wipi) y recuerda dónde escondió la plata.",
       "ficha": "gdd/walkthroughs/felipe_sola_v1.md",
-      "items_otorgados": [
-        "item_llaves_camioncito"
-      ]
+      "items_otorgados": []
     },
     "pz_el_camioncito": {
       "nombre": "Sin una gota de gasoil",
@@ -1034,13 +1032,12 @@
         "npc_chofer_ambulancia"
       ],
       "items_requeridos": [
-        "item_bidon",
-        "item_llaves_camioncito"
+        "item_bidon"
       ],
       "desbloquea": [
         "pz_el_organo"
       ],
-      "nota": "2026-11-18 (autor): el gasoil se consigue con pz_la_llamada_falsa (pz_el_muerto_que_habla, descartado). No hace falta plata. || 2026-11-18 (autor): el gasoil se consigue con pz_el_muerto_que_habla (no hace falta plata). || 2026-11-14 (autor): el camioncito (Ford 4000 gasolero) no tiene combustible: bidón, volver a la estación de servicio, llenarlo (lo atiende el chofer de la ambulancia, que tiene dos trabajos), cargarlo y viajar a López Lecube.",
+      "nota": "2026-11-26 (autor): el pedido nace en el MAPA GRANDE del inventario (no en el de Felipe Solá): al elegir López Lecube, Cristian dice que es demasiado lejos para ir caminando; entonces se le pide el camioncito a Papá (rememorante), que dice que tiene la llave puesta pero no gasoil. Jim no presta la moto: está rota. || 2026-11-18 (autor): el gasoil se consigue con pz_la_llamada_falsa (pz_el_muerto_que_habla, descartado). No hace falta plata. || 2026-11-18 (autor): el gasoil se consigue con pz_el_muerto_que_habla (no hace falta plata). || 2026-11-14 (autor): el camioncito (Ford 4000 gasolero) no tiene combustible: bidón, volver a la estación de servicio, llenarlo (lo atiende el chofer de la ambulancia, que tiene dos trabajos), cargarlo y viajar a López Lecube.",
       "ficha": "gdd/walkthroughs/gasoil_felipe_sola_v1.md"
     },
     "pz_el_organo": {

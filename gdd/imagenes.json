@@ -1057,5 +1057,15 @@
     "prompt_id": "item_bidon__bidon_de_gasoil_viejo_sprite_transparent",
     "herramienta": "imagegen",
     "embebido": true
+  },
+  "output/items/item_mp3/mp3-player-loading-01.png": {
+    "comentarios": [],
+    "fecha": "2026-11-26",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Make a precise asset edit of image 1, the rugged black graphite MP3 player with large dark teal LCD, red circular knob, white lightning bolt, and short red/black top-left cable. Keep it at the exact frontal view, preserve each original design and alignment including the bezel, knob, corner bumpers, top-left cable, button and bolt. Replace only the content INSIDE the active display: erase all menus, headings, symbols, and song list. Center an EXACT single line of legible uppercase cream LCD text that reads 'LOADING MP3 FROM USB' (letter for letter, no quotation marks). Directly below it, add a long horizontal slim progress-bar outline in the same pale cream, entirely EMPTY inside, just the same dark muted teal as the screen at zero percent with no filled portion, segment, or numerals. Use the same restrained backlit screen aesthetic. On the RIGHT outer edge of the player, beside the joint roughly level with the red knob, insert the USB flash drive from image 2. Use the same dark graphite drive, torn beige masking tape with worn scribble and original small wrist strap. Rotate and scale it naturally such that its USB-A metal tip points LEFT into and is mostly hidden by a correctly aligned little side port; the dark wrapped body and loop extend horizontally RIGHT from the device. Keep it realistically small, the USB body about one sixth of the player width, and ensure its body is physically plugged in flush rather than floating, with matching perspective and no cables or adapter between them. Keep both devices fully in the frame with transparent margins and consistent hand-painted game sprite rendering, no floor, no shadows outside the silhouette, neither transparent screen nor tinted glow. Full-size transparent RGBA PNG on original wide composition.",
+    "prompt_origen": "el historial de prompts (Carga desde USB · 01 · barra vacía)",
+    "prompt_id": "item_mp3__carga_desde_usb_01_barra_vacia",
+    "herramienta": "imagegen",
+    "embebido": true
   }
 }

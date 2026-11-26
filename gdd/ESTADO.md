@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | escenarios | 13 | 6 | 0 | 3 | 22 |
 | personajes | 15 | 3 | 1 | 4 | 23 |
-| items | 14 | 7 | 0 | 11 | 32 |
+| items | 13 | 7 | 0 | 12 | 32 |
 | puzzles | 10 | 14 | 0 | 8 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
@@ -81,7 +81,6 @@
 - `item_control_remoto` — Control remoto de la tele de Papá Cristian
 - `item_etiqueta_cristian` — Etiqueta de óbito — CRISTIAN GUTIÉRREZ
 - `item_la_babosa_banda` — la_babosa_banda
-- `item_llaves_camioncito` — Llaves del camioncito de Papá Cristian
 - `item_llaves_casa` — Llaves de la casa de los padres
 - `item_mp3` — Reproductor MP3 de Cristian (también "el MP4": mismo aparato)
 - `item_parlante1` — parlante1

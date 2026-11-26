@@ -46,13 +46,13 @@
 
 - **Puzzles:** `pz_la_tablatura` ⚫, `pz_por_una_cabeza` 🟢
 - **NPCs:** `npc_papa_cristian`, `npc_tocho`, `npc_wip`
-- **Items en juego:** `item_gibson`, `item_llaves_camioncito`, `item_mp3`, `item_pendrive`
+- **Items en juego:** `item_gibson`, `item_mp3`, `item_pendrive`
 
 ### `esc_casa_padres_cristian_frente` — Casa de los papás de Cristian — frente (Felipe Solá) 🟢
 
 - **Puzzles:** `pz_el_camioncito` 🟢, `pz_entrar_a_la_casa` 🟡
 - **NPCs:** —
-- **Items en juego:** `item_bidon`, `item_llaves_camioncito`, `item_llaves_casa`, `item_pendrive`
+- **Items en juego:** `item_bidon`, `item_llaves_casa`, `item_pendrive`
 
 ### `esc_cementerio_felipe_sola` — Cementerio de Felipe Solá 🟢
 
@@ -158,7 +158,7 @@
 | `item_gallo` | ⚫ | — | — |
 | `item_gibson` | 🟡 | `pz_la_tablatura` | — |
 | `item_la_babosa_banda` | 🟢 | — | — |
-| `item_llaves_camioncito` | 🟢 | `pz_por_una_cabeza` | `pz_el_camioncito` |
+| `item_llaves_camioncito` | ⚫ | — | — |
 | `item_llaves_casa` | 🟢 | `pz_la_ropa` | `pz_entrar_a_la_casa` |
 | `item_material_babosa` | 🟡 | `pz_la_pared_secreta` | `pz_el_apellido` |
 | `item_mp3` | 🟢 | *inicial* | `pz_por_una_cabeza` |
