@@ -595,6 +595,13 @@
       "nota": "2026-11-26 (autor): el bidón está TIRADO EN LA VEREDA, al lado del camioncito (contra el paredón), NO en la caja térmica. Se agarra directo en el frente. || 2026-11-18 (autor, propuesta 1, superado el 2026-11-26): sale de la caja térmica del camioncito (Papá Cristian: \"Bidón hay en la caja térmica\"). Se llena sifoneando el tanque de la ambulancia con la bomba de Jim: la estación NO tiene gasoil. || 2026-11-14 (autor): hay que conseguir un bidón, llenarlo de gasoil en la estación y cargárselo al camioncito de Papá Cristian. 🟡 Está vacío en la caja térmica del camioncito.",
       "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
     },
+    "item_remito_para_pegar": {
+      "nombre": "Remito-para-pegar",
+      "estado": "aprobado",
+      "escenario": "esc_felipe_sola_estacion_servicio",
+      "imagen": "output/items/item_remito_para_pegar/remito-isaura-pedido-3421.png",
+      "nota": "2026-11-26 (autor): remito de Isaura Felipe Sola con el teléfono impreso 492012 y la anotación manuscrita YPF - 2000L GASOIL - PEDIDO 3421. El ítem reúne la versión grande y transparente para inventario y el fondo completo con el remito pegado al surtidor derecho."
+    },
     "item_llaves_camioncito": {
       "nombre": "Llaves del camioncito de Papá Cristian",
       "estado": "descartado",

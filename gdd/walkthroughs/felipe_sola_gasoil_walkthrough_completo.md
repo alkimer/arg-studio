@@ -624,7 +624,7 @@ Cristian cambia la voz: se aprieta la nariz y pone tono de oficina. El chofer lo
 >
 > **Chofer** — ¡Por fin! Anote, porque tengo tres reclamos.
 
-Un corte breve de cámara muestra al chofer entrar al local y levantar el teléfono. Se vuelve a la vereda de Jim. La información visual confirma que el plan sirve para alejarlo de la ambulancia.
+Un corte breve de cámara muestra al chofer entrar al local y levantar el teléfono. La [ilustración de la llamada en pantalla dividida](../../output/escenarios/esc_felipe_sola_estacion_servicio/llamada-cristian-chofer-pantalla-dividida.png) muestra en primer plano a Cristian a la izquierda, con el teléfono público de lo de Jim, y al chofer a la derecha, con las estanterías de la estación desenfocadas. Se vuelve a la vereda de Jim. La información visual confirma que el plan sirve para alejarlo de la ambulancia.
 
 El teléfono de la estación está al fondo del local. Su ubicación tiene que dejar el tanque fuera de la vista del chofer. La puesta debe mostrar esto de forma consistente.
 
@@ -690,7 +690,7 @@ Cristian coloca la maceta en la repisa del teléfono. El auricular queda junto a
 >
 > **Chofer** — ¡Mire, hace tres días que…!
 
-La transferencia explica por qué cambia la voz. Wipi sostiene una charla activa mientras Cristian recupera el movimiento libre.
+La transferencia explica por qué cambia la voz. En la [pantalla dividida de la transferencia](../../output/escenarios/esc_felipe_sola_estacion_servicio/llamada-wipi-chofer-telefono-con-vidrios.png), Wipi reemplaza a Cristian en la mitad izquierda, con la maceta sobre la repisa azul y el tubo en la mano. Wipi sostiene la charla mientras Cristian recupera el movimiento libre.
 
 **Solución anticipada** — si el jugador propuso a Wipi antes de llamar, se ejecuta directamente esta presentación. Si lo hace durante el primer intento, Cristian puede anunciar la transferencia sin cortar. El fallo del paso 30 es opcional.
 

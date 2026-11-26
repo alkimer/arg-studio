@@ -135,3 +135,34 @@ Volver a lo de Jim y `Hablar` con Wipi → «Ya está, podemos cortar» (Wipi vu
 - **Wipi, sin repetir «Ya me dejaste una vez»:** al agarrarla, *«Esta vez me llevás, hermano. Get up, stand up!»*; en la puerta sin ella, *«¡Ey, ey! ¿Y yo qué? ¿Te vas así nomás, con un «gracias totales»?»*
 - **El rayo rebota en la tele:** se queda (el MP3 tira rayos).
 - **Pasillo de lo de Jim:** queda por ahora, sin función.
+
+## Estación y llamada — diseño del autor 2026-11-26 📗 (maqueta implementada en Unity)
+
+Reemplaza los pasos 23–28 y 40–44 donde choquen.
+
+**Afuera de la estación (sin escenario interior).** El chofer está afuera, al lado de la ambulancia.
+- `Hablar` con el chofer: «Necesito gasoil» · «¿No me vendés del de la ambulancia?» · **«¿Para quién trabajás?»** — *es ambulanciero y además atiende la estación hace diez años; no le alcanza «por culpa del presidente Milei».* — **Cristian:** *«Pero Milei hace tres años que está.»* — el chofer cambia de tema. · Chau.
+- `Mirar` la pizarra: *LA RESERVA — Gasoil 2.000 litros — FALTA*. Solo da la pista.
+- `Mirar` el cartel con el teléfono de la estación: el número queda agendado.
+
+**La llamada (teléfono público de lo de Jim).** `Usar` el teléfono → «Estación» (solo con el número agendado). En la [pantalla partida](../../output/escenarios/esc_felipe_sola_estacion_servicio/llamada-cristian-chofer-pantalla-dividida.png), Cristian llama desde el teléfono público a la izquierda y el chofer atiende desde el local de la estación a la derecha, ambos en primer plano.
+- **¿De parte de quién?** — La Reserva · La Tosca · El intendente · Heather Brooks · otras pavadas. Solo «La Reserva» sigue; cualquier otra → corta.
+- **¿Cuánto?** — 1.000 · 2.000 · 5.000 litros. Solo 2.000 sigue.
+- **¿Gasoil o nafta?** — Solo gasoil sigue.
+- Las opciones correctas aparecen solo si Cristian leyó la pizarra; sin leerla, todo lo que dice son pavadas que no llevan a nada.
+- Si falla algo, el chofer corta y vuelve afuera.
+- Si acierta todo, el chofer queda enganchado: *«Mientras hablo, estoy atado acá.»* Pero Cristian tiene que cortar para ir a la estación, y al cortar el chofer vuelve afuera. **Esa es la pista para Wipi.**
+- **Con Wipi:** después de acertar todo aparece «Te paso con Despacho». Cristian deja a Wipi en la repisa azul del teléfono, con el tubo. En la [pantalla partida de la transferencia](../../output/escenarios/esc_felipe_sola_estacion_servicio/llamada-wipi-chofer-telefono-con-vidrios.png), Wipi ocupa la mitad izquierda y el chofer sigue a la derecha. — **Wipi:** *«Despacho, buenas. Cuénteme desde el principio.»*
+
+**Gasoil.** Mapa → Estación: el chofer no se ve; se lo oye desde la oficina (*«¡Eso ya se lo expliqué al otro!»*). `Usar` el bidón con bomba con el tanque de la ambulancia → **bidón lleno**. Volver a lo de Jim y `Agarrar` a Wipi de la repisa: corta la llamada y vuelve a la pantalla. El chofer vuelve a estar afuera.
+
+### Implementado en Unity (maqueta, 2026-11-26)
+
+- **Chofer** con el sprite fijo `cuerpo-entero-sin-cigarro` sin fondo, al lado de la ambulancia. Sin animaciones: cuando está atendiendo, el sprite se oculta y se lo oye desde la oficina.
+- **Charla del chofer:** «Necesito gasoil.» · «¿No me vendés un poco del de la ambulancia?» · «¿Para quién trabajás?» (Milei) · «¿Y la ambulancia?» · «Nada, gracias.».
+- **Pizarra y cartel del teléfono** como objetos provisorios dibujados aparte (*ISAURA — TEL. 491-2000*). Pizarra → `LeyoPizarra`; cartel → `NumeroEstacion`.
+- **Llamada:** pantalla partida con `chofer-telefono-estacion-primer-plano` a la izquierda. Tres preguntas; con error, corta. Al acertar todo: «Le paso con Despacho» (Wipi a la repisa) o «Mejor corto».
+- **Gasoil:** con Wipi en la repisa, el bidón con bomba sobre el tanque da el **Bidón con gasoil** (ítem 19). Sin Wipi: *«¡Eh! La ambulancia no se toca.»*
+- **Volver por Wipi:** con el bidón lleno, Wipi cierra la llamada y vuelve a la pantalla. Sin el bidón, sigue atendiendo.
+- **Camioneta:** bidón con gasoil → cargada; `Usar` → arranca, charla del tango con Wipi y *«López Lecube, allá vamos.»* (falta la escena de López Lecube). Si Wipi sigue en el teléfono, Cristian no se va sin ella.
+- **Pistas de Wipi** para bomba, número, pizarra, llamada, relevo, bidón y camioneta.

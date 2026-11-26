@@ -1072,6 +1072,17 @@
       "estado": "pendiente",
       "nota": "Adjuntar como referencia de estilo la hoja de Cristian (La_Babosa__Hoja_de_Disen_o_de_Cristian.png)",
       "imagenes": []
+    },
+    {
+      "id": "npc_chofer_ambulancia__primer_plano_llamada_en_la_estacion",
+      "fecha": "2026-11-26",
+      "etiqueta": "Primer plano · llamada en la estación",
+      "herramienta": "imagegen",
+      "prompt": "Create a single cinematic 16:9 close-up cutaway shot for the hand-painted 2D adventure La Babosa. Image 1 is the exact ambulance driver identity and costume: preserve his broad heavy square face, swept short salt-and-pepper brown hair, thick dark brows, slightly tired eyes, broad nose, signature thick curved mustache, mature age and heavyset neck and shoulders. Same dark navy work shirt with the same collar and understated shoulder patch. Tight close-up from the upper chest to just above his hair, face large in the frame, slight front three-quarter angle with his gaze just off-camera. He is in the middle of speaking into a worn old-fashioned BLACK corded landline telephone receiver held naturally against his ear in one hand, earpiece fitted against ear and mouthpiece near the corner of his slightly open mouth, visible curled black handset cord falling out of the frame. Keep his mustache and mouth clearly visible, mildly serious focused expression, no cigarette. The entire background is softly blurred deep shelves inside a humble small-town Argentine gas station shop, with indistinct faded cans, oil bottles and cartons; no recognizable labels, nobody else, no vehicles or view outdoors. Use image 2 only to set the gas station's palette and environment: warm amber window/shop light with soft cool teal shadow accents. Sharp painted face, hands and phone with the same stylized fine contours and angular matte gouache as image 1. Soft atmospheric depth separation in the painted shelves, not photographic rendering. Full-bleed 16:9, no subtitles, lettering, bars, borders or UI.",
+      "estado": "generado",
+      "imagenes": [
+        "output/personajes/npc_chofer_ambulancia/chofer-telefono-estacion-primer-plano.png"
+      ]
     }
   ],
   "item_mp3": [
@@ -1745,6 +1756,98 @@
       "estado": "pendiente",
       "nota": "Prueba de estilo 2026-11-25: misma fórmula que el prompt de la estación (sol duro, sombras gráficas, cielo saturado, gouache)",
       "imagenes": []
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__llamada_de_cristian_y_el_chofer_en_panta",
+      "fecha": "2026-11-26",
+      "etiqueta": "Llamada de Cristian y el chofer en pantalla dividida",
+      "herramienta": "imagegen",
+      "prompt": "Make one full-bleed 16:9 gameplay cutaway for La Babosa, a SPLIT SCREEN telephone conversation with exactly two equal vertical halves and a crisp thin dark straight separator at the exact horizontal midpoint x=50%. Mandatory LEFT HALF: Cristian, precisely the slim younger dark-haired man in the attached full-body black suit reference, wearing the same white shirt, loosened thin black tie, small tie clip and black jacket. Chest-up close-up, hair fully visible, angled slightly toward screen right/center. He has a hand holding the lifted dark receiver from the attached reference BLUE ENTEL outdoor public telephone with turquoise hood and shelf. A recognizable portion of that same blue cabinet, cream logo, and turquoise hood is visible behind him toward the LEFT side of the frame, at tangible human scale; handset cord curls back down toward the actual unit, open air and warm leafy small-town facade behind. He speaks covertly, subtle serious expression. Mandatory RIGHT HALF: the existing mustached ambulance driver from the immediately prior close-up: broad heavyset square face, short swept brown and gray hair, thick dark eyebrows, big gray-brown mustache and dark navy uniform. Put him in the RIGHT half ONLY, upper-chest close-up matching the visual scale of the left half, facing slightly left toward center. Keep the same antique black corded landline handheld receiver directly at his ear, slightly open mouth as he speaks, a coiled cord hanging down, and the same softly blurred shelves of cans and supplies inside a rural fuel station shop behind him. Use the existing driver call portrait as paint/style and identity reference, not as a full-canvas composition. Both panels in consistent detailed angular hand-painted matte gouache, expressive fine contours, warm amber highlights and muted teal shadows, credible anatomy. Make both faces, hair and receivers immediately readable, with comfortable headroom. Precise equal 50/50 side-by-side design with no overlapping or blended scenery at seam, no third person, no titles, subtitles, lettering overlays, exterior frame or black bars. Keep the cyan-blue Entel telephone recognizable on Cristian's side. Output one art image only.",
+      "estado": "generado",
+      "imagenes": [
+        "output/escenarios/esc_felipe_sola_estacion_servicio/llamada-cristian-chofer-pantalla-dividida.png"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__llamada_de_wipi_y_el_chofer_en_pantalla_",
+      "fecha": "2026-11-26",
+      "etiqueta": "Llamada de Wipi y el chofer en pantalla dividida",
+      "herramienta": "imagegen",
+      "prompt": "Make the follow-up game cutaway of La Babosa, a 1672x941 approximately 16:9 illustration split at the exact midline into two equal vertical panels. The MOST RECENT USER-ATTACHED split-screen image showing Cristian and the mustached driver is the exact visual style, lighting and RIGHT PANEL master. Preserve its right half and centered thin black separator: same tight warm-lit close-up, exact driver haircut and thick curled mustache, dark navy collared shirt, dark landline receiver and amber window behind the blurred shelves. Change the left half to Wipi taking over the call. Use the earlier generated Wipi panel as his character reference: olive green potted plant with black dreadlocks, knitted green-yellow-red beanie, half-lidded eyes, curving stem, leaf hands and terracotta pot. Wipi speaks into the actual lifted black phone handset attached by a metal cord to the blue Entel cabinet. CRITICAL CORRECTION OF THE SHELF: use the earlier slim reference photo/illustration of the Entel on the street for cabinet construction. Show it oriented frontally or slightly three-quarter and centered in the left panel, with both side edges visible at the height of the shelf. The little horizontal blue ledge is attached to the front of the cabinet, and is EXACTLY THE WIDTH OF THE BLUE CABINET BODY at that level. Its left and right endpoints align in perspective with the two cabinet side edges. It projects forward a short distance only, like a compact shallow metal lip. It does not extend sideways beyond the cabinet on either side, does not balloon out, is not a table, has a straight thin front edge, straight parallel sides and clean solid geometry. To fit, SCALE WIPI DOWN and CENTER his pot over the cabinet front, not next to the cabinet; let his plant occupy the middle of the left panel and overlap the cabinet naturally in front of it, pot base sitting squarely on top of the small shelf with a contact shadow, colorful beanie and both edges of the pot fully visible. Keep the handset connector, turquoise canopy, cabinet profile and street visible. Do not widen the shelf to make room for Wipi. Use the MOST RECENT Cristian-and-driver attachment for precise hand-painted angular brushwork, finely drawn outlines, dense matte texture and amber afternoon color with deep teal shadows, no redesign of the driver. No Cristian in the final artwork, no subtitles or extra framing.",
+      "estado": "generado",
+      "nota": "Repisa del ancho del gabinete. La mitad derecha conserva el plano del chofer de la referencia de estilo del autor.",
+      "imagenes": [
+        "output/escenarios/esc_felipe_sola_estacion_servicio/llamada-wipi-chofer-pantalla-dividida.png"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__llamada_de_wipi_y_el_chofer_con_fondos_d",
+      "fecha": "2026-11-26",
+      "etiqueta": "Llamada de Wipi y el chofer con fondos desenfocados",
+      "herramienta": "imagegen",
+      "prompt": "Edit this exact split-screen game cutaway with one localized change ONLY: add very strong shallow depth-of-field blur to the existing background scenery on BOTH SIDES, outdoor foliage, facade, window and ground on the left and shelves, products and amber window on the right. Make background objects unrecognizable, reduced to smooth soft defocused color and muted bokeh, amber and foliage olive on left, near-black teal and amber on right, consistent with the original scene lighting. The ENTIRE blue Entel payphone cabinet, including teal hood, its existing logotype and keypad, and the compact straight blue shelf EXACTLY the width of its cabinet, stays as crisp and geometrically unchanged as the source. Keep Wipi including face, beanie, leaves, flowerpot, receiver and silver cable all sharp, with the original position, size, expression, painting style and details. Keep the anatomy, pose, facial likeness, big mustache, clothing, hands, receiver and hair of the driver on the right exactly the same and sharp. Keep the original exact two halves, center vertical line, frame and 1672 x 941 proportions. Preserve foreground pixels as closely as possible, no foreground repainting; this is a depth blur applied behind established subjects only. No other changes, no added elements.",
+      "estado": "generado",
+      "imagenes": [
+        "output/escenarios/esc_felipe_sola_estacion_servicio/llamada-wipi-chofer-fondo-desenfocado.png"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__llamada_de_wipi_con_telefono_publico_de_",
+      "fecha": "2026-11-26",
+      "etiqueta": "Llamada de Wipi con teléfono público de mayor tamaño y vidrios laterales",
+      "herramienta": "imagegen",
+      "prompt": "Edit the first image, the approved La Babosa split-screen illustration of Wipi and the ambulance driver. Make changes ONLY to the Entel public phone on the left. The payphone's actual wall-mounted hardware (the original tall rectangular brushed-metal control plate, small display, keypad, black handset cradle, orange button and lower coin return) is currently too small and narrow. Scale that whole metal payphone assembly up about 1.6× in WIDTH and about 1.3× in HEIGHT, as a full-size tall assembly occupying a majority of the cabinet backboard width under the original Entel sign. It should read immediately as a life-size old public payphone. Its right portion can and should be naturally hidden BEHIND Wipi's head, stem or leaves; do not shrink it to make it all visible and never move or shrink Wipi. Add TWO distinct clear glass lateral side panels, one on EACH side of the blue cabinet's open front, mounted from under the turquoise canopy down to the level of the blue shelf. These are shallow rectangular vertical transparent side shields aligned with the cabinet's outer edges, extending forward like a real three-sided public telephone shelter. Show their thin metal edges and restrained warm highlights and faint translucent reflections, visibly on both sides, with the background visible through the glass. Use perspective consistent with the existing front-facing cabinet; if needed the clearly seen glass side returns may frame a slightly recessed backboard. There is no front glass, nothing covering Wipi's face. The hood, weathered blue cabinet and straight shelf must keep their present width and geometry; no sideways extension of the shelf. The silver armored cord still attaches to the large payphone and leads to the lifted dark receiver in Wipi's hand. Keep the exact dark strongly blurred backgrounds, Wipi's expression and position in his terracotta pot, original gouache style, full canvas exactly 16:9, the exact center divider and especially the entire right half with the chofer exactly as in the first image. Reference two is for the blue unit located outside Jim's workshop.",
+      "estado": "generado",
+      "imagenes": [
+        "output/escenarios/esc_felipe_sola_estacion_servicio/llamada-wipi-chofer-telefono-con-vidrios.png"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__estacion_isaura_sin_chofer_con_manguera_",
+      "fecha": "2026-11-26",
+      "etiqueta": "Estación Isaura sin chofer con manguera enrollada en el surtidor",
+      "herramienta": "imagegen",
+      "prompt": "Precisely edit only the right-hand fuel dispenser hose in this existing frame for La Babosa. Everything else should match the supplied illustration pixel-for-pixel wherever possible. The long black fuel hose currently leaves the right-hand dispenser, lies across the wet pavement and plugs into the left side of the ambulance. Remove that entire trailing section from the pavement, remove the nozzle and hose from the ambulance fuel inlet, and place that very same black rubber hose neatly coiled into two compact vertical loops directly against the side of the right-hand fuel dispenser, with the metal fuel nozzle clicked into the dispenser's original cradle. All the tubing must stay at the dispenser; no hose on the pavement anywhere between the pump and ambulance. Restore the same ground, moisture reflections, curb markings and small section of the ambulance body revealed by the removed hose. Keep unchanged the left dispenser's hose, both dispensers, ambulance placement, closed ambulance doors, absence of people, facade and Isaura Felipe Sola sign, background, canopy, twilight lighting and exact framing. Same realistic hand-painted matte gouache brushwork, no camera shift, no new objects. This is a restrained inpainting edit of the existing image, not a redesign.",
+      "estado": "generado",
+      "imagenes": [
+        "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-sin-chofer-manguera-enrollada.png"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__estacion_isaura_sin_combustible_con_cono",
+      "fecha": "2026-11-26",
+      "etiqueta": "Estación Isaura sin combustible con conos en los accesos",
+      "herramienta": "imagegen",
+      "prompt": "Make a very localized inpainting edit to this exact existing 1672×941 game background. Add only several standard orange traffic cones, realistic human scale roughly 60cm tall with narrow faded white safety bands and dark square rubber bases, arranged as small spaced rows across BOTH vehicle access routes into the fuel forecourt. On the left, add three cones across the wet driveway in the gap on the pavement between the two existing low yellow barriers, around x 100–126, y 326–343 in an 840x472 preview. On the right, add three cones across the wide paved vehicle approach in the foreground just right of the long yellow barrier, ahead of the ambulance, around x 380–530, y 355–385 in that preview. Cone spacing, base contact and shadows should be believable in the wide shot, with subtle orange reflections on wet ground. The grouping should visually signal that no fuel is available and vehicle access to pumps is closed. Keep the cone locations on existing pavement, away from the doorway and the ambulance. No signs, text, tape, people, or new props other than the cones. Preserve exact original composition, dimensions, all existing pixels as far as possible outside of cone locations and shadows, the closed ambulance doors and position, the right fuel hose already neatly coiled in place, both pumps, building, signs, existing low yellow guardrails, wet ground and twilight lighting. Match the original painted game art.",
+      "estado": "generado",
+      "nota": "Los conos naranjas en ambas entradas indican que la estación no tiene combustible.",
+      "imagenes": [
+        "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-sin-combustible-conos.png"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__remito_de_isaura_felipe_sola_con_pedido_",
+      "fecha": "2026-11-26",
+      "etiqueta": "Remito de Isaura Felipe Sola con pedido 3421",
+      "herramienta": "imagegen",
+      "prompt": "Create a single game inventory / readable clue prop for the hand-painted Argentine adventure game La Babosa. One moderately worn pale warm ivory paper fuel delivery slip (Argentine hoja de remito), portrait orientation, fully inside frame, viewed directly from above square to camera, flat and large, no perspective or desk. Genuine transparent background outside the page silhouette. Match the attached reference sign's faded vintage 'isaura' bold italic wordmark with its right arrow and 'Felipe Sola' below in muted dark green, use it as the printed ink letterhead on this sheet. Print the phone number exactly '492012' below, small but clearly legible, and a restrained printed heading 'REMITO' with subtle preprinted blank form rulings. Below the header, on the paper, put this exact handwritten note in dark blue ballpoint, in legible handwritten print capitals: 'YPF - 2000L GASOIL - PEDIDO 3421'. It may wrap into three handwritten lines, keeping the exact sequence and numbers, preferably two dash separators, and should be the most prominent clue. Clean open area so the digits 492012 and 3421 are unmistakable, no other numbers or filled-in notes, no invented data. Realistic stylized 2D gouache, aged slightly gray-brown corners, a faint crease and some handling but restrained so readability remains, regional completely mundane vintage stationery, cropped closely with all four edges visible.",
+      "estado": "generado",
+      "nota": "Teléfono impreso 492012. Anotación manuscrita: YPF - 2000L GASOIL - PEDIDO 3421.",
+      "imagenes": [
+        "output/escenarios/esc_felipe_sola_estacion_servicio/remito-isaura-pedido-3421.png"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__estacion_isaura_con_remito_pegado_al_sur",
+      "fecha": "2026-11-26",
+      "etiqueta": "Estación Isaura con remito pegado al surtidor derecho",
+      "herramienta": "imagegen",
+      "prompt": "Make a tightly localized 2D game background edit to the first reference, full original 1672×941 station exterior with cones. Preserve the whole existing camera, composition and art. Add exactly one small copy of the worn portrait-format remito in the second reference to the FRONT face of the RIGHT of the two fuel dispensers, the dispenser beside the brick pillar with its black hose coiled along its right side. Its rectangular cream-painted lower front face is approximately x=555–603 y=486–613 in the full original frame. Position the note fully against that face, directly under the meter, roughly centered at x=579 y=520, around 29–33 pixels wide and 43–46 pixels high in a 1672px wide shot, with a modest slight tilt. Do not cover the meter, put it on the hose, pillar or left pump, or scale it into a large poster. The tiny paper should match the supplied design (old pale ivory, dark Isaura Felipe Sola printed header with number 492012 and blue handwritten 'YPF - 2000L GASOIL - PEDIDO 3421', details can naturally be small in this wide image). Attach it carelessly with two torn small strips of pale yellowed masking tape, one crooked across each upper corner, tape overlaps both the paper and painted metal, with one lower paper edge curling slightly and a soft contact shadow. Match the twilight warm lighting and the surrounding 2D gouache texture. Keep the scenario untouched outside that single localized paper and tape placement, including cones, ambulance, rolled hose, architecture and foreground.",
+      "estado": "generado",
+      "nota": "El remito del pedido 3421 está pegado con cinta al surtidor con manguera enrollada.",
+      "imagenes": [
+        "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-conos-y-remito.png"
+      ]
     }
   ],
   "esc_morgue_penna": [
@@ -1769,6 +1872,32 @@
       "estado": "pendiente",
       "nota": "Prueba de estilo 2026-11-25: misma fórmula que el prompt de la estación (sol duro, sombras gráficas, cielo saturado, gouache)",
       "imagenes": []
+    }
+  ],
+  "item_remito_para_pegar": [
+    {
+      "id": "item_remito_para_pegar__remito_grande_para_inventario",
+      "fecha": "2026-11-26",
+      "etiqueta": "Remito grande para inventario",
+      "herramienta": "imagegen",
+      "prompt": "Create a single game inventory / readable clue prop for the hand-painted Argentine adventure game La Babosa. One moderately worn pale warm ivory paper fuel delivery slip (Argentine hoja de remito), portrait orientation, fully inside frame, viewed directly from above square to camera, flat and large, no perspective or desk. Genuine transparent background outside the page silhouette. Match the attached reference sign's faded vintage 'isaura' bold italic wordmark with its right arrow and 'Felipe Sola' below in muted dark green, use it as the printed ink letterhead on this sheet. Print the phone number exactly '492012' below, small but clearly legible, and a restrained printed heading 'REMITO' with subtle preprinted blank form rulings. Below the header, on the paper, put this exact handwritten note in dark blue ballpoint, in legible handwritten print capitals: 'YPF - 2000L GASOIL - PEDIDO 3421'. It may wrap into three handwritten lines, keeping the exact sequence and numbers, preferably two dash separators, and should be the most prominent clue. Clean open area so the digits 492012 and 3421 are unmistakable, no other numbers or filled-in notes, no invented data. Realistic stylized 2D gouache, aged slightly gray-brown corners, a faint crease and some handling but restrained so readability remains, regional completely mundane vintage stationery, cropped closely with all four edges visible.",
+      "estado": "generado",
+      "nota": "Teléfono impreso 492012. Anotación manuscrita: YPF - 2000L GASOIL - PEDIDO 3421.",
+      "imagenes": [
+        "output/items/item_remito_para_pegar/remito-isaura-pedido-3421.png"
+      ]
+    },
+    {
+      "id": "item_remito_para_pegar__escenario_con_remito_pegado_al_surtidor",
+      "fecha": "2026-11-26",
+      "etiqueta": "Escenario con remito pegado al surtidor",
+      "herramienta": "imagegen",
+      "prompt": "Make a tightly localized 2D game background edit to the first reference, full original 1672×941 station exterior with cones. Preserve the whole existing camera, composition and art. Add exactly one small copy of the worn portrait-format remito in the second reference to the FRONT face of the RIGHT of the two fuel dispensers, the dispenser beside the brick pillar with its black hose coiled along its right side. Its rectangular cream-painted lower front face is approximately x=555–603 y=486–613 in the full original frame. Position the note fully against that face, directly under the meter, roughly centered at x=579 y=520, around 29–33 pixels wide and 43–46 pixels high in a 1672px wide shot, with a modest slight tilt. Do not cover the meter, put it on the hose, pillar or left pump, or scale it into a large poster. The tiny paper should match the supplied design (old pale ivory, dark Isaura Felipe Sola printed header with number 492012 and blue handwritten 'YPF - 2000L GASOIL - PEDIDO 3421', details can naturally be small in this wide image). Attach it carelessly with two torn small strips of pale yellowed masking tape, one crooked across each upper corner, tape overlaps both the paper and painted metal, with one lower paper edge curling slightly and a soft contact shadow. Match the twilight warm lighting and the surrounding 2D gouache texture. Keep the scenario untouched outside that single localized paper and tape placement, including cones, ambulance, rolled hose, architecture and foreground.",
+      "estado": "generado",
+      "nota": "El remito del pedido 3421 está pegado con cinta al surtidor con manguera enrollada.",
+      "imagenes": [
+        "output/items/item_remito_para_pegar/estacion-isaura-conos-y-remito.png"
+      ]
     }
   ]
 }
