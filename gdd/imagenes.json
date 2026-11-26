@@ -1067,5 +1067,15 @@
     "prompt_id": "item_mp3__carga_desde_usb_01_barra_vacia",
     "herramienta": "imagegen",
     "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_interior/radiograbador-jim-transparente.png": {
+    "comentarios": [],
+    "fecha": "2026-11-26",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Extract and enlarge exactly the red-circled compact vintage stereo radio cassette recorder from the supplied La Babosa workshop painting. Read its silhouette: the silver-charcoal rectangular boombox on the shelf, a raised squared slim warm brushed-metal carrying handle, black horizontal radio tuner band across the top front, two dark round speaker grilles at left and right, and single central cassette deck. Keep frontal view with the same subtle top plane visible, same compact proportions, no modern features. Redraw the small object at rich inventory close-up resolution, resolving tiny original details as fine circular punched holes in the speakers, a clearly closed smoked cassette window and two small reel circles, worn mechanical keys above, fine tuner ticks and needle, tiny dull screws, soft chipped edges and shallow scuffs on old silver-dark plastic. Keep rusty-amber rim highlights and cool blue-green shadows painted only on the object, detailed matte angular gouache and thin contours identical to the scene, no photorealism or brand insignia. Entire object and raised handle uncropped, one sprite centered with breathable padding. Outdoor background, workshop, shelf, adjacent radios, red selection circle and all surroundings disappear entirely. Absolutely true transparent PNG alpha outside the object and through the carry handle. No floor, external shadow, backdrop or glow. One isolated radiograbador.",
+    "prompt_origen": "el historial de prompts (Radiograbador de la estantería · sprite ampliado)",
+    "prompt_id": "esc_casa_jim_interior__radiograbador_de_la_estanteria_sprite_am",
+    "herramienta": "imagegen",
+    "embebido": true
   }
 }

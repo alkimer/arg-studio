@@ -11,6 +11,7 @@
 | Jim sentado · sprite del taller | [jim-sentado-taller-transparente.png](../../personajes/npc_jim/jim-sentado-taller-transparente.png) |
 | Frames sentado con mate · sprite del taller | [frames-sentado-con-mate-transparente.png](../../personajes/npc_frames/frames-sentado-con-mate-transparente.png) |
 | Termo blanco | [termo-blanco-transparente.png](../../items/item_termo/termo-blanco-transparente.png) |
+| Radiograbador de la estantería | [radiograbador-jim-transparente.png](radiograbador-jim-transparente.png) |
 
 El fondo conserva el banco de trabajo, la estantería y la arquitectura. La [escena armada](taller-jim-border-collie.png) sirve como referencia de ubicación y escala para montar los sprites. Los recortes tienen encuadres individuales.
 
