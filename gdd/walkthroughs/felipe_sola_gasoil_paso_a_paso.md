@@ -160,9 +160,21 @@ Reemplaza los pasos 23–28 y 40–44 donde choquen.
 
 - **Chofer** con el sprite fijo `cuerpo-entero-sin-cigarro` sin fondo, al lado de la ambulancia. Sin animaciones: cuando está atendiendo, el sprite se oculta y se lo oye desde la oficina.
 - **Charla del chofer:** «Necesito gasoil.» · «¿No me vendés un poco del de la ambulancia?» · «¿Para quién trabajás?» (Milei) · «¿Y la ambulancia?» · «Nada, gracias.».
-- **Pizarra y cartel del teléfono** como objetos provisorios dibujados aparte (*ISAURA — TEL. 491-2000*). Pizarra → `LeyoPizarra`; cartel → `NumeroEstacion`.
+- ~~Pizarra y cartel del teléfono~~ — **reemplazados por el remito** (ver abajo).
 - **Llamada:** pantalla partida con `chofer-telefono-estacion-primer-plano` a la izquierda. Tres preguntas; con error, corta. Al acertar todo: «Le paso con Despacho» (Wipi a la repisa) o «Mejor corto».
 - **Gasoil:** con Wipi en la repisa, el bidón con bomba sobre el tanque da el **Bidón con gasoil** (ítem 19). Sin Wipi: *«¡Eh! La ambulancia no se toca.»*
 - **Volver por Wipi:** con el bidón lleno, Wipi cierra la llamada y vuelve a la pantalla. Sin el bidón, sigue atendiendo.
 - **Camioneta:** bidón con gasoil → cargada; `Usar` → arranca, charla del tango con Wipi y *«López Lecube, allá vamos.»* (falta la escena de López Lecube). Si Wipi sigue en el teléfono, Cristian no se va sin ella.
 - **Pistas de Wipi** para bomba, número, pizarra, llamada, relevo, bidón y camioneta.
+
+### Remito en el surtidor (autor, 2026-11-26) 📗
+
+- **No hay pizarra ni cartel.** El dato está en el **remito** pegado con cinta al surtidor de la derecha: *Isaura · Felipe Sola · 492012 — REMITO — YPF – 2000 L GASOIL – PEDIDO 3421*.
+- **Primera visita** (llega en la ambulancia, `CasaPadresReencuentroVisto` apagada): se ve `surtidor-manguera-extendida`, con la manguera cargando la ambulancia. No hay remito.
+- **Al volver después de la casa:** `surtidor-manguera-recogida` + `remito-isaura-cinta`. El chofer (el ambulanciero, que también atiende la estación) está afuera.
+- **Remito:**
+  - `Mirar`: *«Un papel pegado con cinta en el surtidor. Un remito.»*
+  - `Examinar`: se ve en grande (*Handwritten Gasoil Delivery Slip*) y deja agendado el teléfono (`LeyoRemito` + `NumeroEstacion`). *«YPF, dos mil litros de gasoil, pedido 3421. Y arriba, el teléfono de la estación: 492012.»*
+  - `Agarrar`: el chofer no lo deja: *«¡Eh, eh! El remito no se toca. Es lo único que prueba que me deben ese gasoil.»*
+- **La llamada repite el remito, en orden:** quién (**YPF**) → cuánto (**2.000 litros**) → qué (**gasoil**) → número de pedido (**3421**; las otras opciones son 3412, 1234 y «no tengo el número a mano»). Si erra en algo, corta: *«Tengo que decirle exactamente lo que dice el remito.»*
+- La distribuidora pasa a ser **YPF** en todos los diálogos (antes, La Reserva).
