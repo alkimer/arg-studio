@@ -13,42 +13,42 @@
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 1 | Mil litros. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 2 | Dos mil litros. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 3 | Cinco mil litros. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 1 | Mil litros. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 2 | Dos mil litros. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 3 | Cinco mil litros. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
 
 ### Llamada: final
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 1 | Le paso con Despacho. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | `WipiEnTelefono` = sí |
-| 2 | Mejor corto. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 1 | Le paso con Despacho. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | `WipiEnTelefono` = sí |
+| 2 | Mejor corto. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
 
 ### Llamada: pedido
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 1 | Pedido 3412. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 2 | Pedido 3421. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | `LlamadaFallida` = sí |
-| 3 | Pedido 1234. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 4 | Eh… no tengo el número a mano. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 1 | Pedido 3412. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 2 | Pedido 3421. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | `LlamadaFallida` = sí |
+| 3 | Pedido 1234. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 4 | Eh… no tengo el número a mano. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
 
 ### Llamada: quién
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 1 | …YPF. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` (lo prende *Telefono publico: Usar*); se apaga en Telefono publico: Usar | — |
-| 2 | …La Tosca. | NO tiene «Bidón con gasoil» y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 3 | …el intendente. | NO tiene «Bidón con gasoil» y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 4 | …Heather Brooks. | NO tiene «Bidón con gasoil» y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 5 | …su tía. | NO tiene «Bidón con gasoil» y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 1 | …YPF. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` (lo prende *Telefono publico: Usar*); se apaga en Telefono publico: Usar | — |
+| 2 | …La Tosca. | NO tiene «Bidón con gasoil» y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 3 | …el intendente. | NO tiene «Bidón con gasoil» y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 4 | …Heather Brooks. | NO tiene «Bidón con gasoil» y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 5 | …su tía. | NO tiene «Bidón con gasoil» y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
 
 ### Llamada: qué
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 1 | De nafta. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 2 | De gasoil. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 1 | De nafta. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 2 | De gasoil. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
 
 ## CasaJimInterior
 
@@ -157,7 +157,8 @@
 | 32 | `LeyoRemito` | EstacionFelipeSola/Remito: Examinar | CasaJimExterior/Llamada: corta, CasaJimExterior/Telefono publico: Usar, assets/WipiHUD_Pista |  |
 | 33 | `NumeroEstacion` | EstacionFelipeSola/Remito: Examinar | CasaJimExterior/Telefono publico: Usar, assets/WipiHUD_Pista | Leyó el remito: pedido 3421 y teléfono de la estación 492012 |
 | 34 | `WipiEnTelefono` | CasaJimExterior/Llamada final: Le paso con Despacho., CasaJimExterior/Wipi teléfono: Agarrar | CasaJimExterior/Cutscene: OnStart, CasaJimExterior/Mapa: quedarse en lo de Jim, CasaJimExterior/Telefono publico: Usar, CasaPadresCristianFrente/Camioneta: Usar, EstacionFelipeSola/Cutscene: OnStart, EstacionFelipeSola/Mapa: quedarse en la estacion, EstacionFelipeSola/Puerta oficina: Usar, EstacionFelipeSola/Remito: Agarrar, EstacionFelipeSola/Surtidores: Mirar, EstacionFelipeSola/Surtidores: Usar, EstacionFelipeSola/Surtidores: Usar Bidón, EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar, EstacionFelipeSola/Tanque: Usar Bidón con bomba, EstacionFelipeSola/Telefono: temporizador, EstacionFelipeSola/Ventana: Examinar |  |
-| 35 | `CamionetaConGasoil` | CasaPadresCristianFrente/Camioneta: Usar Bidón lleno | CasaPadresCristianFrente/Camioneta: Usar, assets/Examinar_mapa_grande, assets/WipiHUD_Pista |  |
+| 35 | `CamionetaConGasoil` | CasaPadresCristianFrente/Camioneta: Usar Bidón lleno | CasaJimExterior/Wipi teléfono: Agarrar, CasaPadresCristianFrente/Camioneta: Usar, assets/Examinar_mapa_grande, assets/WipiHUD_Pista |  |
 | 36 | `LlamadaFallida` | CasaJimExterior/Llamada pedido: 3421 | assets/WipiHUD_Pista |  |
 | 37 | `WipiMandoALoDeJim` | assets/Wipi_pista_Jim | assets/Wipi_pista_Jim | Wipi le dijo que Jim vive comprando porquerías por internet y que lo visite para conseguir algo que pase el gasoil (Wipi_pista_Jim, después de fallar con el tanque de la ambulancia) |
 | 38 | `VioQueElTelefonoLoDistrae` | EstacionFelipeSola/Telefono: suena | EstacionFelipeSola/Telefono: suena | Cuando suena el teléfono del kiosco, el chofer larga todo y entra a atender: llamándolo se lo puede sacar de al lado de la ambulancia (Telefono: suena, la primera vez) |
+| 39 | `NumeroDiscado` | CasaJimExterior/Telefono publico: Usar, assets/Telefono_Llamar | CasaJimExterior/Telefono publico: Usar |  |

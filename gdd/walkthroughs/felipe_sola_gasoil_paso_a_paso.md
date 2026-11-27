@@ -93,7 +93,7 @@
 
 ## Lo de Jim — la llamada
 
-40. `Usar` el teléfono público → **Estación** (solo con el número agendado). Pantalla partida: Cristian llama, el chofer atiende. Cuatro preguntas, todas sacadas del remito: quién habla (**…YPF.**), cuánto (**dos mil litros**), de qué (**gasoil**) y el **pedido 3421**. Con un error, el chofer corta.
+40. `Usar` el teléfono público (solo con el número agendado): 📗 se abre el **teclado del teléfono** y hay que **discar 492012** (el número del remito) y apretar LLAMAR. Con otro número suena **ocupado**: *«Ocupado.» «(Ese no es. El número de la estación estaba en el remito.)»*. Con el correcto suena el discado y atiende la estación. Pantalla partida: Cristian llama, el chofer atiende. Cuatro preguntas, todas sacadas del remito: quién habla (**…YPF.**), cuánto (**dos mil litros**), de qué (**gasoil**) y el **pedido 3421**. Con un error, el chofer corta.
 41. Con todo acertado: **«Le paso con Despacho.»** — Cristian deja a Wipi en la repisa con el tubo (`WipiEnTelefono`). — **Wipi:** *«Despacho, buenas. Cuénteme desde el principio.»* El chofer queda adentro, al teléfono, lejos de la ambulancia. *(Si elige «Mejor corto», el chofer sale; la pista de Wipi: «Si cortás, sale. Alguien tiene que seguir hablando con ese hombre…»)*
 
 42. Mapa → **Estación**.
@@ -102,7 +102,7 @@
 
 43. El chofer está adentro, de espaldas, al teléfono. — *«¡Eso ya se lo expliqué al otro!»*
 44. `Usar` el bidón con bomba con el tanque de la ambulancia. Cristian mete la manguera larga en el tanque; el bidón se llena.
-    — *«Ahora sí.»*
+    — *«Ahora sí.»* … 📗 *«Listo, ya tenemos el gasoil. Ahora, a buscar a Wipi.»*
 
 **🛢️ Bidón lleno de gasoil.**
 
@@ -110,7 +110,7 @@
 
 ### Lo que sigue (fuera de este tramo)
 
-Volver a lo de Jim y `Agarrar` a Wipi de la repisa (corta la llamada y Wipi vuelve a su lugar en la pantalla) → Casa → `Usar` el bidón lleno con la camioneta → `Usar` la camioneta → López Lecube.
+Volver a lo de Jim y `Agarrar` a Wipi de la repisa (corta la llamada y Wipi vuelve a su lugar en la pantalla). 📗 Mientras Cristian no tenga el gasoil (bidón lleno o ya cargado en la camioneta), Wipi sigue al teléfono y no se lo puede agarrar; y sin Wipi la camioneta no sale para López Lecube → Casa → `Usar` el bidón lleno con la camioneta → `Usar` la camioneta → López Lecube.
 
 
 ## Agregados 2026-11-26 — estante de radios de lo de Jim 🟡
@@ -233,4 +233,14 @@ Después de la charla de la camioneta, Agarrar lo levanta directo, sin preguntar
 - **Chofer:** «Necesito gasoil.» ya contestaba *«No hay. Lo último se lo cargué a la ambulancia cuando llegué.»* (sin cambios).
 - **Tanque de la ambulancia** (`Mirar` y ahora también `Examinar`): manguera + *«no lo chupo ni muerto»*; la línea del chofer mirando solo sale en el seteo 2 sin Wipi al teléfono. `Usar` el bidón vacío con el tanque: *«Está buena la idea, pero necesito una manera de pasar el gasoil de un lado al otro.»* Los dos prenden `SabeDelCombustibleAmbulancia` y corren `ActionLists/Wipi_pista_Jim`.
 - **Wipi manda a lo de Jim** (`Wipi_pista_Jim`): una sola vez (`WipiMandoALoDeJim`), solo si Wipi ya está en pantalla y Cristian todavía no tiene la bomba. Prende `LoDeJimEnMapa`. La pista de «¿Qué hago ahora?» (`WipiHUD_Pista`) dice lo mismo mientras falte la bomba y Cristian ya sepa lo del tanque.
-- **Teléfono del kiosco:** `Telefono: temporizador` (en segundo plano, arranca en el OnStart del seteo 2 si Wipi no está al teléfono) espera 20 s y, si no hay subtítulos, charla, mapa, rueda de verbos ni ítem en grande, corre `Telefono: suena`: sonido `Audio/SFX/telefono_ring.wav` + «¡RIIIINNG! ¡RIIIINNG!», el chofer: *«¡Ya va, ya va! ¡Ese tiene que ser YPF!»*, camina a la puerta de la oficina, desaparece 3 s, vuelve a su lugar (`Marker puesto chofer`) y se queja de las estafas telefónicas. La primera vez Cristian saca la conclusión (`VioQueElTelefonoLoDistrae`). Se corta cuando Wipi queda al teléfono (`WipiEnTelefono`).
+- **Teléfono del kiosco:** `Telefono: temporizador` (en segundo plano, arranca en el OnStart del seteo 2 si Wipi no está al teléfono) espera 40 s la primera vez y después 2 minutos entre llamadas (📗 autor, 2026-11-27; antes 20 s) y, si no hay subtítulos, charla, mapa, rueda de verbos ni ítem en grande, corre `Telefono: suena`: sonido `Audio/SFX/telefono_ring.wav` + «¡RIIIINNG! ¡RIIIINNG!» (📗 el texto sale desde la puerta del kiosco: lo dice el NPC invisible `Teléfono` y lo muestra el menú `SubtitlesTelefono`), el chofer: *«¡Ya va, ya va! ¡Ese tiene que ser YPF!»*, camina a la puerta de la oficina, desaparece 3 s, vuelve a su lugar (`Marker puesto chofer`) y se queja de las estafas telefónicas. La primera vez Cristian saca la conclusión (`VioQueElTelefonoLoDistrae`). Se corta cuando Wipi queda al teléfono (`WipiEnTelefono`).
+
+### Teléfono con teclado, ocupado, remito y Wipi (autor, 2026-11-27) 📗 — aplicado en Unity
+
+- **«Usar X con Y»:** el texto del cursor con un objeto agarrado arriba de otro ahora dice *Usar <objeto> con <hotspot>* (prefijos del Cursor Manager; *Dar … a …* para dar).
+- **Discar:** `Usar` el teléfono público abre el menú `Telefono` (`UI/Telefono/TelefonoUI.prefab`, copia del de la cajonera, seis dígitos). LLAMAR corre `ActionLists/Telefono_Llamar` (guarda el número en la global `NumeroDiscado`); la Interaction espera a que se cierre el menú: **492012** → discado (`telefono_discado.wav`) y atiende la estación; otro número → `telefono_ocupado.wav` + *«Ocupado.» «(Ese no es. El número de la estación estaba en el remito.)»*; COLGAR sin número → nada.
+- **Timbre del kiosco:** 40 s la primera vez, después cada 2 minutos. El *«¡RIIIINNG!»* sale desde la puerta del kiosco.
+- **Remito sin respuesta con Wipi al teléfono:** era la zona de clic de los surtidores, que tapaba la del remito; AC agarra un solo collider y a veces ganaba el de los surtidores. Ahora la zona de los surtidores tiene un hueco donde está el remito.
+- **Wipi se queda al teléfono** hasta tener el gasoil: `Agarrar` a Wipi solo funciona con el bidón lleno **o** con la camioneta ya cargada (`CamionetaConGasoil`). Antes, si se cargaba la camioneta primero, Wipi quedaba atrapado y la camioneta no salía: un dead end.
+- **Bidón lleno:** *«Listo, ya tenemos el gasoil. Ahora, a buscar a Wipi.»* La camioneta sigue sin salir mientras Wipi esté al teléfono (*«¿Y Wipi? Sigue atendiendo el teléfono en lo de Jim…»*).
+
