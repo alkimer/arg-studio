@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | escenarios | 13 | 6 | 0 | 3 | 22 |
 | personajes | 15 | 3 | 1 | 4 | 23 |
-| items | 13 | 7 | 0 | 12 | 32 |
+| items | 15 | 7 | 0 | 12 | 34 |
 | puzzles | 10 | 14 | 0 | 8 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
@@ -86,7 +86,9 @@
 - `item_parlante1` — parlante1
 - `item_pendrive` — Pendrive con muchos tangos (en un cajón)
 - `item_pilas` — Pilas (del control remoto)
+- `item_remito_para_pegar` — Remito-para-pegar
 - `item_servilleta` — Servilleta del BAR 27 — el diario de misión
+- `item_surtidor` — Surtidor
 - `item_termo` — Termo blanco de Jim
 
 **🟡 En discusión — estado actual según la última charla**

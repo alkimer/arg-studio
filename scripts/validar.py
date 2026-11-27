@@ -9,6 +9,10 @@ relaciones. Los .md son la fuente de verdad del *contenido*. Este script:
      inventario abiertas, estados incoherentes, convención de nombres.
   2. Genera `gdd/RELACIONES.md` y `gdd/ESTADO.md`. Esos dos archivos NO se
      editan a mano: se regeneran.
+  3. Si el proyecto de Unity está en la máquina, genera `gdd/DIALOGOS.md` (mapa de
+     diálogos: cuándo aparece cada opción y qué activa) y avisa de opciones que nadie
+     prende, variables que nadie activa y saberes de `gdd/saberes.json` usados antes
+     de tiempo. Ver `scripts/dialogos.py`.
 
   python3 scripts/validar.py            valida y regenera
   python3 scripts/validar.py --check     solo valida (para hooks)
@@ -50,7 +54,7 @@ ESTADOS_SOLIDOS = {"aprobado"}
 #     estrena ids que todavía no existen. Es su trabajo.
 DIRS_PROSA = ["gdd", "output"]
 EXCLUIR_PROSA = re.compile(
-    r"(gdd/(RELACIONES|ESTADO)\.md|gdd/entidades\.json|gdd/ideas/idea_v0[1-5]\.md"
+    r"(gdd/(RELACIONES|ESTADO|DIALOGOS)\.md|gdd/entidades\.json|gdd/ideas/idea_v0[1-5]\.md"
     r"|gdd/referencias/|gdd/debates/|gdd/opiniones/|gdd/walkthroughs/|_plantilla\.md)"
 )
 
@@ -575,6 +579,18 @@ def main() -> int:
     val_meta(reg)
     val_versionado_prompts()
 
+    # Diálogos de Unity (opcional: solo si el proyecto de Unity está en esta máquina).
+    dlg = None
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import dialogos
+        dlg = dialogos.analizar()
+        if dlg:
+            for a in dlg[1]:
+                avi(a)
+    except Exception as e:  # nunca bloquea la validación del GDD
+        avi(f"Diálogos: no pude leer el proyecto de Unity ({type(e).__name__}: {e})")
+
     if errores:
         print(f"\n❌ {len(errores)} ERROR(ES)\n")
         for e in errores:
@@ -588,6 +604,9 @@ def main() -> int:
         (REPO / "gdd" / "RELACIONES.md").write_text(gen_relaciones(reg, idx), encoding="utf-8")
         (REPO / "gdd" / "ESTADO.md").write_text(gen_estado(reg), encoding="utf-8")
         print("\n⚙️  Regenerados gdd/RELACIONES.md y gdd/ESTADO.md")
+        if dlg:
+            (REPO / "gdd" / "DIALOGOS.md").write_text(dialogos.generar_md(*dlg), encoding="utf-8")
+            print("⚙️  Regenerado gdd/DIALOGOS.md")
 
     if errores:
         return 1

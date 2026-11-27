@@ -178,3 +178,42 @@ Reemplaza los pasos 23–28 y 40–44 donde choquen.
   - `Agarrar`: el chofer no lo deja: *«¡Eh, eh! El remito no se toca. Es lo único que prueba que me deben ese gasoil.»*
 - **La llamada repite el remito, en orden:** quién (**YPF**) → cuánto (**2.000 litros**) → qué (**gasoil**) → número de pedido (**3421**; las otras opciones son 3412, 1234 y «no tengo el número a mano»). Si erra en algo, corta: *«Tengo que decirle exactamente lo que dice el remito.»*
 - La distribuidora pasa a ser **YPF** en todos los diálogos (antes, La Reserva).
+
+### Dos seteos de la estación y charla del chofer (autor, 2026-11-27) 📗 — aplicado en Unity
+
+- **Seteo 1** (llegada en la ambulancia, y mientras `PapaPrestoCamioncito` = falso): manguera puesta en la ambulancia, **el chofer no está** (está adentro del kiosco). Sin remito.
+  - Mirar/Examinar la ventana: «Aceite, galletitas, un teléfono al fondo. Y alguien de espaldas, con la radio a todo volumen.»
+  - Usar la puerta: «Está cerrada. Adentro se escucha una radio y alguien que canta bastante mal.»
+  - Usar los surtidores: «La manguera está puesta en la ambulancia. Mejor no toco nada.»
+- **Seteo 2** (desde que el papá le presta la camioneta y le avisa que no tiene gasoil: `PapaPrestoCamioncito` = verdadero, en "Opción: camioneta" del living): manguera recogida, remito pegado y **el chofer afuera**. Mientras está afuera:
+  - Surtidores (Mirar, Usar, Usar Bidón) → Chofer: «Si necesitás combustible, no hay.»
+  - Usar la puerta de la estación → Chofer: «¡Ey! ¿Dónde vas? Si necesitás algo, preguntame a mí. Yo soy el que atiende ahora.»
+  - Examinar la ventana del kiosco → Chofer: «¿Necesitás algo?»
+- **Charla nueva con el chofer:**
+  - Cristian: «¿Dónde está la persona que atiende acá?»
+  - Chofer: «La tenés enfrente.»
+  - Cristian: «¿Vos? ¿No eras el de la ambulancia?»
+  - Chofer: «De día, la ambulancia. De tarde, la estación. Los fines de semana, Uber.»
+  - Chofer: «Y a la noche, OnlyFans de osos.»
+  - Cristian: «…¿De osos?»
+  - Chofer: «Hay público para todo. Y pelo me sobra.»
+  - Cristian: «(Hay preguntas que uno no hace dos veces.)»
+- **Mapa del pueblo:** al abrirlo se apagan todos los hotspots de la escena de atrás, para que no se abra la rueda de verbos encima del mapa. Al quedarse, se reponen según el estado. Corregido en la estación, en lo de Jim y en la casa de los padres.
+- **Zona prohibida en el seteo 1** (autor, 2026-11-27): el trigger `trigger-zona-prohibida` (entre la ambulancia y el resto de la estación) está prendido solo en el seteo 1. Si Cristian intenta pasar: «Mejor no. Creo que el chofer está dentro de ese kiosco y me vería por la ventana.», y vuelve caminando al `Marker zona prohibida`. Así, al llegar, la única salida es el mapa del pueblo. En el seteo 2 el trigger se apaga.
+- **Corrección 2026-11-27 (autor):** el seteo 2 no se activa por haber ido a la casa (`CasaPadresReencuentroVisto`) sino por `PapaPrestoCamioncito`. Agarrar el bidón y volver deja la estación en el seteo 1. Además, el OnStart de las tres escenas con mapa (estación, lo de Jim, frente de la casa de los padres) ahora cierra el mapa, apaga sus destinos, prende los hotspots de la escena y desbloquea el movimiento: AC recordaba el estado "mapa abierto" con el que se salió de la escena y al volver quedaba todo trabado.
+
+### Bidón antes de tiempo (autor, 2026-11-27) 📗 — aplicado en Unity
+
+Si Cristian agarra el bidón del frente de la casa **antes** de que el papá le preste la camioneta (`PapaPrestoCamioncito` = falso), rompe la cuarta pared:
+
+- Cristian: «Entiendo que estamos en una aventura gráfica, y tiene sentido guardarse todo para más tarde, "por las dudas". Y la verdad es que sí, lo vas a necesitar. Pero bueno, ¿cómo querés? ¿Lo recogemos ahora o querés esperar a entender para qué lo vas a necesitar?»
+- Opción 1: «Sí, recogerlo igual. Me importa un carajo el plot, soy ansioso y quiero que todo esto se termine. Es más, si hay un video con un walkthrough en 2X, prefiero mirarlo porque estoy apurado (?)» → lo agarra (Cristian no repite la opción).
+- Opción 2: «No, dejalo. Lo voy a recoger cuando lo necesite de verdad. Soy re Lisa Simpson en la vida, hago todo lo correcto.» → el bidón queda donde está (sin repetir la opción).
+
+Después de la charla de la camioneta, Agarrar lo levanta directo, sin preguntar.
+
+### Correcciones del living (autor, 2026-11-27) 📗 — aplicado en Unity
+
+- La pregunta al papá «¿Te acordás de un tango de un caballo?» solo aparece después de que Wipi cuenta lo de La Tapera y el tango (`WipiContoTapera`). Antes estaba disponible desde el principio y Cristian preguntaba por algo que todavía no sabía.
+- Escala de Cristian en el living recalibrada contra las puertas (≈141 % al fondo, ≈203 % adelante) y orden de dibujado corregido: ya no queda encima del sillón ni detrás de la chimenea.
+- Charla con el chofer: «¿No me vendés un poco del de la ambulancia?» aparece recién cuando Cristian sabe que el gasoil se lo cargaron a la ambulancia (`SabeDelCombustibleAmbulancia`): después de elegir «Necesito gasoil.» (aparece en el mismo menú) o de mirar el tanque de la ambulancia. «Necesito gasoil.» no necesita condición: el chofer solo está afuera en el seteo 2, cuando el papá ya le dijo que la camioneta no tiene gasoil.

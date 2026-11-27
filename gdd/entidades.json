@@ -168,7 +168,7 @@
       "estado": "aprobado",
       "en_demo": true,
       "locacion_real": true,
-      "ficha": "output/escenarios/esc_felipe_sola_estacion_servicio.md",
+      "ficha": "gdd/walkthroughs/felipe_sola_gasoil_paso_a_paso.md",
       "personajes": [
         "npc_tocho",
         "npc_chofer_ambulancia"

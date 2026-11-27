@@ -1,0 +1,99 @@
+{
+  "_doc": "Registro de lo que Cristian SABE. Cada saber es una variable global de Adventure Creator que se activa cuando Cristian se entera de algo. Toda opción de diálogo o línea de Cristian que mencione alguna de las 'palabras' (expresiones regulares, en minúscula y sin tildes) tiene que estar condicionada a esa variable (o a una de 'tambien_vale', que solo pueden activarse después). Lo controla scripts/dialogos.py desde validar.py. Las variables nuevas de este tipo se nombran Sabe<Algo> (convención desde 2026-11-27); las viejas conservan su nombre. 'exentas' = listas donde la mención es legítima aunque el validador no pueda probarlo (por ejemplo, un hotspot que solo existe después de cierto paso, o un ítem que solo se tiene al final de la cadena); cada una lleva su motivo.",
+  "saberes": [
+    {
+      "var": "WipiContoTapera",
+      "que_sabe": "Wipi le contó de La Tapera y del tango del caballo que el papá recuerda (el gusto del papá por el tango en general no cuenta: Cristian lo sabe de siempre)",
+      "palabras": [
+        "tango (de un|del) caballo",
+        "\\btapera",
+        "\\borganos?\\b"
+      ],
+      "tambien_vale": [
+        "PapaRecuerda",
+        "LopezLecubeEnMapa"
+      ]
+    },
+    {
+      "var": "LopezLecubeEnMapa",
+      "que_sabe": "Wipi le dijo que La Tapera queda en López Lecube, cerca de la iglesia",
+      "palabras": [
+        "lopez lecube",
+        "\\biglesia"
+      ],
+      "tambien_vale": [
+        "WipiContoTapera",
+        "NecesitaTransporte",
+        "PapaPrestoCamioncito",
+        "CamionetaConGasoil",
+        "WipiEnTelefono"
+      ],
+      "exentas": [
+        {
+          "lista": "MapaGrande_mostrar_LopezLecube",
+          "motivo": "es la revelación misma: la corre 'Wipi: cuenta la tapera', donde Cristian se entera"
+        },
+        {
+          "lista": "Examinar_bidon_lleno",
+          "motivo": "el Bidón con gasoil solo se consigue con WipiEnTelefono, que exige el remito (seteo 2, PapaPrestoCamioncito), que exige NecesitaTransporte, que exige López Lecube en el mapa"
+        }
+      ]
+    },
+    {
+      "var": "SabeDelCombustibleAmbulancia",
+      "que_sabe": "En la estación no hay gasoil: YPF le debe dos mil litros al chofer, y la ambulancia tiene el tanque cargado",
+      "palabras": [
+        "(dos mil|2\\.?000) litros",
+        "del de la ambulancia|tanque de la ambulancia"
+      ],
+      "tambien_vale": [
+        "LeyoRemito",
+        "NumeroEstacion"
+      ]
+    },
+    {
+      "var": "NumeroEstacion",
+      "que_sabe": "Leyó el remito: pedido 3421 y teléfono de la estación 492012",
+      "palabras": [
+        "3421",
+        "492012"
+      ],
+      "tambien_vale": [
+        "LeyoRemito"
+      ]
+    },
+    {
+      "var": "JimPidioCalza",
+      "que_sabe": "La bomba calza la mesa del mate: para llevarla hay que dejar algo que calce (lo dice Jim al pedírsela, o Cristian al intentar agarrarla)",
+      "palabras": [
+        "\\bcalz(a|ar|o)\\b"
+      ],
+      "tambien_vale": [
+        "BombaDeJimCambiada",
+        "SabeDelCombustibleAmbulancia"
+      ],
+      "exentas": [
+        {
+          "lista": "Billetera calza: Mirar",
+          "motivo": "el hotspot de la billetera calzando solo se prende al hacer el cambio (BombaDeJimCambiada)"
+        }
+      ]
+    },
+    {
+      "var": "ChoferExplicoSistema",
+      "que_sabe": "El chofer le explicó el sistema de la camilla, la plataforma, la luz y el READY",
+      "palabras": [
+        "\\bready\\b",
+        "\\bdetector\\b"
+      ],
+      "tambien_vale": [
+        "CamillaEnPlataforma"
+      ]
+    }
+  ],
+  "variables_externas": [
+    "MP3 Tangos",
+    "MP3 tema sonando",
+    "MP3 carpeta sonando"
+  ]
+}

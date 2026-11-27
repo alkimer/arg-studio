@@ -51,8 +51,24 @@ proyecto"**, y los verbos viven en una subsección adentro. `§10` obligaba a bu
 
 ## Antes de tocar `gdd/` o `output/`
 
-`python3 scripts/validar.py` — 11 validaciones, y regenera `gdd/RELACIONES.md` y `gdd/ESTADO.md`, que
-**nunca se editan a mano**. Corre solo en un hook PostToolUse y en el pre-commit.
+`python3 scripts/validar.py` — 11 validaciones, y regenera `gdd/RELACIONES.md`, `gdd/ESTADO.md` y
+`gdd/DIALOGOS.md`, que **nunca se editan a mano**. Corre solo en un hook PostToolUse y en el pre-commit.
+
+## Diálogos: precondiciones y saberes (autor, 2026-11-27)
+
+Para que Cristian no pregunte por algo que todavía no sabe (pasó con el tango del caballo):
+
+- **`gdd/DIALOGOS.md`** se genera leyendo las escenas de Unity (`scripts/dialogos.py`, lo llama
+  `validar.py`). Por cada conversación: cuándo aparece cada opción y qué activa al elegirla, más el
+  registro de variables (quién las activa, quién las consulta). **Después de tocar diálogos en Unity,
+  correr `validar.py`** y leer los avisos `Diálogos:` / `Saberes:`.
+- **`gdd/saberes.json`** registra lo que Cristian sabe: variable global + palabras que lo delatan.
+  Toda opción o línea de Cristian que mencione esas palabras tiene que estar condicionada a la
+  variable, o el validador avisa.
+- **Al agregar algo que Cristian se entera en una charla:** crear la global `Sabe<Algo>`, activarla en
+  la charla donde se entera, registrarla en `saberes.json`, y prender las opciones que lo usan con
+  `Dialogue: Toggle option` detrás de un `Variable: Check` (opción apagada de arranque). Es el patrón
+  de "Papá: Hablar".
 
 ## Lecciones aprendidas y Manual de Adventure Creator: leelos antes de trabajar
 

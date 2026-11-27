@@ -65,7 +65,7 @@
 - **Puzzles:** `pz_el_muerto_que_habla` ⚫, `pz_escapar_de_la_ambulancia` 🟡, `pz_la_llamada_falsa` 🟡
 - **NPCs:** `npc_chofer_ambulancia`, `npc_tocho`
 - **Items en juego:** `item_bidon`, `item_bidon_con_bomba`, `item_bomba_pecera`, `item_control_remoto`, `item_pilas`
-- **Ficha:** `output/escenarios/esc_felipe_sola_estacion_servicio.md`
+- **Ficha:** `gdd/walkthroughs/felipe_sola_gasoil_paso_a_paso.md`
 
 ### `esc_hospital_penna` — Hospital Penna — terapia intensiva 🟡
 
@@ -169,9 +169,11 @@
 | `item_pilas` | 🟢 | `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` | `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` |
 | `item_pin_guitarra_electrica` | 🟡 | — | — |
 | `item_porro_encendedor_y_cogolo` | 🟡 | — | — |
+| `item_remito_para_pegar` | 🟢 | — | — |
 | `item_ropa_rockero` | 🟡 | `pz_la_pared_secreta` | — |
 | `item_servilleta` | 🟢 | `pz_la_ropa`, `pz_prueba_de_kurt` | `pz_leer_la_planilla` |
 | `item_silla_cruje` | ⚫ | — | — |
+| `item_surtidor` | 🟢 | — | — |
 | `item_tarjeta_memoria` | 🟡 | — | — |
 | `item_termo` | 🟢 | — | — |
 | `item_toma_falsa` | ⚫ | — | — |
