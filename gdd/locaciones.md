@@ -36,7 +36,7 @@ Los `id` son los que usarán Adventure Creator y los agentes de arte. `snake_cas
 | `esc_casa_infancia` | **Antigua casa del autor** — **Felipe Solá** | La casa donde nació el autor | 🟡 La vieja habitación en casa de los padres: la ropa, la guitarra, las letras, las direcciones. Aunque sea al pasar |
 | `esc_sierra_ventana` | **Sierra de la Ventana** | Zona turística de sierras | 🟡 Sede de un recital masivo — el **debut mundial en vivo de Kelin** |
 | `esc_casa_jim_exterior` | **Lo de Jim — exterior** — **Felipe Solá** | Frente y vereda de la casa, con el teléfono público | 🟢 Acceso al pasillo por la reja lateral abierta |
-| `esc_pasillo_casa_jim` | **Lo de Jim — pasillo** — **Felipe Solá** | Pasillo detrás de la reja, con dos sillas y una mesa de carrete de madera | 🟢 Cristian encuentra a Jim y Frames tomando mate |
+| `esc_pasillo_casa_jim` | **Lo de Jim — pasillo** — **Felipe Solá** | Pasillo detrás de la reja, con dos sillas y una mesa de carrete de madera (arte viejo) | 🟢 por ahora sin función: 📗 desde 2026-11-27 Jim y Frames toman mate **adentro de la casa**, en una mesa de madera con una pata corta (ya no hay mesa de carrete) |
 | `esc_impacto_fm` | **IMPACTO FM** — **Felipe Solá** | Radio local | 🟢 **Decidido por el autor: es RADIO 1**, la radio maldita que emite las ondas de la amnesia. Aquí está el modelo de IA / Amnesia Soundwave |
 | `esc_cementerio_felipe_sola` | **Cementerio de Felipe Solá** | Cementerio del pueblo | 🟢 **Decidido por el autor (R6):** aquí está la **lápida de Axel Kirchof**. Tocho la encuentra y cree que murió. La tumba es **falsa**: Axel se borró a sí mismo con su propia máquina |
 

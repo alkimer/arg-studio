@@ -87,7 +87,7 @@ lo nuevo de Van Gogh"*, y **EDGAR ALLAN POE** recitando sobre una tarima ante mu
 
 ## `npc_chofer_ambulancia` — El chofer de la ambulancia
 
-🟢 activo · Guardián de puzzle · `esc_morgue_penna` (por el intercomunicador) · `esc_playon_penna` · `esc_ambulancia`
+🟢 activo · Guardián de puzzle · `esc_morgue_penna` (por el intercomunicador) · `esc_playon_penna` · `esc_ambulancia` · `esc_felipe_sola_estacion_servicio` (también atiende la estación)
 
 - **Logline** 🟡 — Treinta años manejando muertos porque no hablan, no piden música y no paran a hacer pis; armó un sistema entero para no verle la cara a nadie, y por eso se lleva a un vivo sin enterarse.
 - **Función** 📗 (R21) — Maneja el traslado de Juan Pérez. No lleva pasajeros (reglamento, seguro, la lista). Peleado con el camillero, montó la placa de peso + el detector + el smartwatch para no cruzárselo. Verifica el papel de la camilla contra su lista y nunca mira la cara. 🟡 En Unity explica el sistema **por el intercomunicador** (`2026-10-29_morgue_charla_chofer_intercomunicador.md`, sin aprobar).
@@ -102,5 +102,5 @@ lo nuevo de Van Gogh"*, y **EDGAR ALLAN POE** recitando sobre una tarima ante mu
   - *"El detector no pregunta quién la puso. Por eso lo quiero más que a mi familia."*
 - **Qué nunca diría** 🟡 — nada amable dicho en serio, ni una pregunta personal: no quiere saber de nadie.
 - **Línea de rechazo** 🟡 — *"No, gracias. Yo acepto cuerpos, no regalos."*
-- **Assets** 📗 — **Sin walk cycle** (R21): todo lo que hace adentro pasa con el jugador bajo la sábana. 🟡 La hoja de personaje sirve para el trailer, el playón (quieto, fumando) y `esc_ambulancia`. Prompt: `output/personajes/npc_chofer_ambulancia/npc_chofer_ambulancia.md`.
+- **Assets** 📗 — **Sin walk cycle** (R21) en la morgue y la ambulancia: todo lo que hace adentro pasa con el jugador bajo la sábana. 📗 *(2026-11-27, autor)* En la **estación de Felipe Solá** sí camina: cada 20 s suena el teléfono del kiosco, va a atender y vuelve quejándose de las estafas telefónicas mientras espera la llamada de YPF (usa la maqueta con `walk` de Unity). 🟡 La hoja de personaje sirve para el trailer, el playón (quieto, fumando) y `esc_ambulancia`. Prompt: `output/personajes/npc_chofer_ambulancia/npc_chofer_ambulancia.md`.
 - **Abierto** — 🔴 sin nombre (como el camillero; el chofer le dice *fumanchero* y nadie le dice nada a él).

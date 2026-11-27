@@ -1,11 +1,12 @@
 # Felipe Solá — paso a paso: de la casa al gasoil
 
 > 🟡 **Walkthrough de jugador, 26 de noviembre de 2026.** Es la solución acción por acción (verbo y
-> objeto) del diseño vigente en [el walkthrough completo](felipe_sola_gasoil_walkthrough_completo.md),
-> revisión 6. No agrega decisiones nuevas: si algo choca, manda el completo. Los diálogos son
-> borradores, salvo lo marcado 📗 allá.
+> objeto) del diseño de [el walkthrough completo](felipe_sola_gasoil_walkthrough_completo.md).
+> 📗 **Desde el 27 de noviembre de 2026, este paso a paso y `gdd/DIALOGOS.md` (generado desde Unity) son la
+> referencia vigente**: el cuerpo del completo conserva partes viejas (camioncito, control como calza,
+> La Reserva y pizarra, Wipi en el inventario). Si algo choca, mandan Unity y este archivo.
 >
-> **Revisión 26 de noviembre de 2026 (autor), implementada en Unity:** bidón en la vereda; Wipi cree que a Cristian lo tomó el Evento y se alegra al ver que no; cada lugar nuevo de una charla abre el mapa y lo resalta (López Lecube en el mapa grande del inventario, lo de Jim en el de Felipe Solá); el camioncito se pide después de intentar ir a López Lecube desde el mapa grande; no hay ítem de llaves (está puesta); la moto de Jim está rota.
+> **Revisión 26 de noviembre de 2026 (autor), implementada en Unity:** bidón en la vereda; Wipi cree que a Cristian lo tomó el Evento y se alegra al ver que no; cada lugar nuevo de una charla abre el mapa y lo resalta (López Lecube en el mapa grande del inventario, lo de Jim en el de Felipe Solá); el camioncito se pide después de que Wipi avisa que a López Lecube no se llega caminando (antes: después de intentar ir desde el mapa grande; cambiado el 2026-11-27); no hay ítem de llaves (está puesta); la moto de Jim está rota.
 >
 > **Revisión 26 de noviembre de 2026 (autor), segunda tanda:** el camioncito ahora es **la camioneta** de Papá; vocabulario neutro (sin argentinismos, con voseo); Wipi prueba a Cristian con **«¿Quién es Charly García?» — «Dios.»**; Wipi deja de estar en el inventario y queda **siempre visible abajo a la derecha**, animada, y se le habla con un clic (habla en un globo de humo rasta); la calza de la mesa de Jim es **la billetera vacía**, no el control; el comedor responde *«Por el momento no hay nada que me interese ahí.»*; el cursor cambia sobre los destinos habilitados de los dos mapas. 📗 Todo lo que se recoge **titila** sobre el inventario al entrar (menos Wipi, que va a su lugar fijo).
 >
@@ -21,7 +22,7 @@
 1. `Mirar` la camioneta. — 📗 *«La camioneta de mi papá. Roja, oxidada y más vieja que yo.»*
 2. *(Opcional)* `Usar` la camioneta. — 📗 *«Si la necesito, se la voy a pedir a mi papá.»*
 3. `Mirar` el bidón tirado contra el paredón, al lado de la camioneta. — 📗 *«Un bidón de combustible, tirado contra el paredón.»*
-4. `Agarrar` el bidón. — 📗 *«Un bidón de combustible vacío.»* 📗 Está en la vereda, no en la caja térmica. *(Se puede dejar para después: Papá lo nombra en el paso 19.)*
+4. `Agarrar` el bidón. 📗 Como Papá todavía no prestó la camioneta, primero sale la pregunta de cuarta pared (*«Sí, recogerlo igual…»* / *«No, dejalo…»*); con la primera opción: *«Un bidón de combustible vacío.»* 📗 Está en la vereda, no en la caja térmica. *(Se puede dejar para después: Papá lo nombra en el paso 19.)*
 5. *(Opcional)* `Usar` el timbre. — *«No funciona. Igual mi papá está bastante sordo.»*
 6. `Usar` las llaves de la casa con la puerta. Cristian entra.
 
@@ -34,7 +35,7 @@
    **Wipi:** 📗 *«¿Cómo recuperaste la memoria? ¡Qué milagro y qué alegría!»*
    **Cristian:** *«Es una larga historia. Pero tengo que recuperar a mi vieja banda. Y para eso necesito instrumentos.»*
 10. La charla sigue sola: la policía del arte, Palito se llevó las cosas de La Babosa (la guitarra de Cristian), La Tapera queda cerca de la iglesia de López Lecube.
-    📗 **Se abre el mapa grande** (el del inventario) con **López Lecube** resaltado. — *«López Lecube. Queda lejos, pero ya está en el mapa.»*
+    📗 **Se abre el mapa grande** (el del inventario) con **López Lecube** resaltado y una flecha naranja hacia La Tapera. Enseguida, en la misma charla: — *«¿Y no puedo ir caminando?»* — **Wipi:** *«¿Caminando? Son kilómetros y kilómetros de campo pelado, hermano. Llegarías con la barba hasta las rodillas.» «Tu papá tiene la camioneta ahí afuera, juntando polvo. Pedísela.»* (prende `NecesitaTransporte`).
     Sigue: la entrada es *«un tango de un caballo»* que Wipi no recuerda; a uno le devolvieron la memoria con la música que le gustaba. — **Cristian:** *«A papá le gustaban los tangos…»* **Objetivo: averiguar qué tango.**
 11. `Agarrar` a Wipi. Cristian pregunta por Jim y Frames: el Evento les lavó el cerebro.
     📗 **Se abre el mapa** con **lo de Jim** resaltado. — *«Lo de Jim. Donde siempre.»* 📗 Primero Cristian la levanta: Wipi desaparece de la maceta y aparece en pantalla, grande, abajo a la derecha, animada (no va al inventario). Recién ahí sigue la charla de Jim y Frames, y Wipi la cuenta desde su globo de humo. Antes de agarrarla habla con subtítulos comunes; el globo es solo desde la pantalla. Lo primero que dice desde la pantalla: *«Si vas a reunir a La Babosa, tenés que ir a ver a Jim y a Frames.»* Queda en la esquina inferior derecha. Clic en Wipi → *«¿Todo bien, Wipi?»* y opciones: ¿Qué hago ahora? (pista según el avance) · ¿Qué es la policía del arte? · Nada. Seguí fumando. Un clic sobre ella y Cristian le habla; Wipi contesta con una pista del objetivo del momento.
@@ -47,8 +48,8 @@
 
 ## Mapa grande → Papá
 
-18. `Examinar` el **Mapa** del inventario y hacer clic en **López Lecube**. — 📗 *«No puedo ir caminando, es demasiado lejos. Necesito algo que me lleve.»*
-19. `Hablar` con Papá → **«Pa, ¿me prestás la camioneta?»** (aparece recién ahora).
+18. *(Ya pasó en el paso 10: Wipi avisó que a López Lecube no se llega caminando.)* *(Opcional)* `Examinar` el Mapa del inventario y clic en **López Lecube**: *«No puedo ir caminando, es demasiado lejos. Necesito algo que me lleve.»*
+19. `Hablar` con Papá → **«Pa, ¿me prestás la camioneta?»** (está desde la charla con Wipi del paso 10; antes de que Papá recupere la memoria contesta lo de Kelin, ahora te hace caso).
     — 📗 *«Llevátela. Tiene la llave puesta, como siempre.» «Pero no tiene una gota de gasoil, eh. Y plata no tengo.» «Y anda a gasoil. Gasolina no le pongas, que me la fundís.»*
     Si Cristian no tiene el bidón: *«Afuera, contra el paredón, hay un bidón viejo. Para algo tiene que servir.»*
     — *«Gasoil, en Felipe Solá, sin un peso. Arrancamos bien.»* **Objetivo: conseguir gasoil.**
@@ -65,21 +66,22 @@
 ## Estación de servicio
 
 23. `Mirar` el cartel del surtidor: **SIN GASOIL**. Ahí está la ambulancia que trajo a Cristian.
-24. `Hablar` con el chofer → **«Necesito gasoil»**. Lo último se lo cargó a la ambulancia. La distribuidora **La Reserva** le debe **2.000 litros** y él espera que llamen de reparto. *«Ayer me dejaron colgado veinte minutos.»*
+24. `Hablar` con el chofer → **«Necesito gasoil»**. Lo último se lo cargó a la ambulancia. **YPF** le trajo la nafta y se olvidó de los **2.000 litros** de gasoil; él espera que llamen de reparto. *«Ayer me dejaron colgado veinte minutos.»*
 25. *(Opcional)* → **«¿No me vendés un poco del de la ambulancia?»**. No, y Cristian no tiene plata.
-26. `Mirar` la pizarra: *LA RESERVA — Gasoil 2.000 litros — FALTA*.
-27. `Mirar` el cartel con el teléfono de la estación. El número queda agendado.
-28. `Mirar` el tanque de la ambulancia. — *«Gasoil tiene. Lo clásico es chuparlo con una manguera… No tengo manguera. Y ya estuve muerto una vez hoy.»* **Desde acá se puede pedir la bomba en lo de Jim.**
-    *(Pista de respaldo: `Hablar` con Wipi → «¿Quién puede tener una bomba?» — «Preguntale a Jim. Si lo venden por internet, lo compró.»)*
+26. `Examinar` el **remito** pegado en el surtidor (seteo 2): *YPF, dos mil litros de gasoil, pedido 3421* y el teléfono de la estación, *492012*.
+27. Con el remito leído, el número de la estación queda agendado (`LeyoRemito` + `NumeroEstacion`).
+28. `Mirar` o `Examinar` el tanque de la ambulancia. — 📗 *«Para sacarle gasoil necesito una manguera. Y aunque la tuviera, no lo chupo ni muerto.» «Bueno… ni muerto otra vez.» «Además, con el chofer mirando, imposible. Si encontrara la manera de que se vaya un rato…»* (o `Usar` el bidón con el tanque: 📗 *«Está buena la idea, pero necesito una manera de pasar el gasoil de un lado al otro.»*). **Desde acá se puede pedir la bomba en lo de Jim.**
+    📗 Enseguida habla **Wipi** (una sola vez): *«Ey, hermano. Para pasar algo de un tanque a otro no hace falta chupar nada.» «Jim vive comprando porquerías por internet. ¿Por qué no lo visitás y ves qué podés conseguir?»* — *«Lo de Jim. Anotado.»* (prende `WipiMandoALoDeJim` y `LoDeJimEnMapa`). Pista de respaldo: clic en Wipi → «¿Qué hago ahora?» → *«Jim vive comprando porquerías por internet. Andá a verlo: algo para pasar el gasoil tiene que tener.»*
+    📗 **Cada 20 segundos suena el teléfono del kiosco** (¡RIIIINNG!): el chofer va a atender, vuelve y se queja: *«Pensé que era YPF con el gasoil. Y no: otra vez los insoportables de las estafas telefónicas.»* La primera vez, Cristian piensa: *«(Suena el teléfono y larga todo. Si lo llamaran a él, me dejaría un rato solo con la ambulancia.)»* — es la pista de la llamada.
 29. *(Solo si el control quedó en la casa)* mapa → Casa → `Agarrar` el control y `Usar` el control para sacarle las pilas.
 30. Mapa → **Lo de Jim**.
 
-## Lo de Jim — vereda y pasillo
+## Lo de Jim — vereda e interior
 
 31. `Mirar` el teléfono público de la vereda.
-32. Entrar al pasillo por la reja. Jim y Frames toman mate en una mesa hecha con un carrete.
+32. Entrar a lo de Jim. Jim y Frames toman mate en una **mesa de madera**: 📗 *«Una mesa de madera. La pata de adelante a la izquierda no llega al piso.»*
 33. `Hablar` con Jim sobre el teléfono. — *«Lo compré por internet. Le anulé el monedero.» «¿Y por qué afuera?» «Porque es público.»*
-34. `Mirar` la bomba que calza el borde del carrete. `Hablar` con Jim → la bomba. — *«La compré para una pecera.» «¿Tenés pecera?» «Tengo mesa.»*
+34. `Mirar` la bomba que calza la pata corta de la mesa (📗 *«Una bomba chiquita con dos mangueras. Está calzando la pata corta de la mesa.»*). `Hablar` con Jim → la bomba. — *«La compré para una pecera.» «¿Tenés pecera?» «Tengo mesa.»*
 35. Pedirle la bomba. — **Jim:** *«Llevátela, pero dejame algo que calce. Si la saco, se nos va el mate.»*
     *(Pista: `Examinar` la billetera en el inventario — 📗 «Mi billetera. Gruesa y gordita… pero en realidad está vacía. Puro relleno.»)*
 36. *(Opcional)* `Examinar` la bomba: carcasa plana, dos mangueras, **dos pilas AA**.
@@ -91,14 +93,8 @@
 
 ## Lo de Jim — la llamada
 
-40. 📗 *(Decisión del autor, 2026-11-26: la llamada la sostiene **Wipi hablando con el chofer**. Falta definir el gesto: Wipi ya no está en el inventario, vive en la pantalla.)* Dejar a Wipi con el teléfono público. — *«¿Lo mantenés hablando mientras voy a buscar el gasoil?» «Ah, atención al cliente. Puedo.»* Wipi queda en la repisa del teléfono.
-41. `Usar` el teléfono → **Estación de Felipe Solá** → **«Hacerse pasar por La Reserva»**. Con la nariz apretada:
-    — *«Hablo de La Reserva, por los dos mil litros de gasoil. Lo paso con Despacho.»*
-    — **Wipi:** *«Despacho, buenas. Cuénteme desde el principio.»*
-    Corte: el chofer entra al local a atender, lejos de la ambulancia.
-
-> Si se llama **antes** de dejar a Wipi: el chofer no se deja poner en espera, y si Cristian
-> intenta irse, corta. — *«Mientras hablo, estoy atado acá.»* Esa es la pista para usar a Wipi.
+40. `Usar` el teléfono público → **Estación** (solo con el número agendado). Pantalla partida: Cristian llama, el chofer atiende. Cuatro preguntas, todas sacadas del remito: quién habla (**…YPF.**), cuánto (**dos mil litros**), de qué (**gasoil**) y el **pedido 3421**. Con un error, el chofer corta.
+41. Con todo acertado: **«Le paso con Despacho.»** — Cristian deja a Wipi en la repisa con el tubo (`WipiEnTelefono`). — **Wipi:** *«Despacho, buenas. Cuénteme desde el principio.»* El chofer queda adentro, al teléfono, lejos de la ambulancia. *(Si elige «Mejor corto», el chofer sale; la pista de Wipi: «Si cortás, sale. Alguien tiene que seguir hablando con ese hombre…»)*
 
 42. Mapa → **Estación**.
 
@@ -114,7 +110,7 @@
 
 ### Lo que sigue (fuera de este tramo)
 
-Volver a lo de Jim y `Hablar` con Wipi → «Ya está, podemos cortar» (Wipi vuelve al inventario) → Casa → `Usar` el bidón lleno con la camioneta → `Usar` la camioneta → López Lecube.
+Volver a lo de Jim y `Agarrar` a Wipi de la repisa (corta la llamada y Wipi vuelve a su lugar en la pantalla) → Casa → `Usar` el bidón lleno con la camioneta → `Usar` la camioneta → López Lecube.
 
 
 ## Agregados 2026-11-26 — estante de radios de lo de Jim 🟡
@@ -137,6 +133,8 @@ Volver a lo de Jim y `Hablar` con Wipi → «Ya está, podemos cortar» (Wipi vu
 - **Pasillo de lo de Jim:** queda por ahora, sin función.
 
 ## Estación y llamada — diseño del autor 2026-11-26 📗 (maqueta implementada en Unity)
+
+> ⚠️ **Histórico (aviso del 2026-11-27):** este bloque describe la versión con La Reserva, pizarra, cartel y tres preguntas. Lo vigente es el remito de YPF (subsección «Remito en el surtidor», más abajo) y los pasos 23–28 y 40–44 de arriba.
 
 Reemplaza los pasos 23–28 y 40–44 donde choquen.
 
@@ -181,7 +179,7 @@ Reemplaza los pasos 23–28 y 40–44 donde choquen.
 
 ### Dos seteos de la estación y charla del chofer (autor, 2026-11-27) 📗 — aplicado en Unity
 
-- **Seteo 1** (llegada en la ambulancia, y mientras `PapaPrestoCamioncito` = falso): manguera puesta en la ambulancia, **el chofer no está** (está adentro del kiosco). Sin remito.
+- **Seteo 1** (llegada en la ambulancia, y mientras `PapaPrestoCamioncito` = falso): manguera puesta en la ambulancia, **el chofer no está** (no se ve; adentro se oye una radio). Sin remito.
   - Mirar/Examinar la ventana: «Aceite, galletitas, un teléfono al fondo. Y alguien de espaldas, con la radio a todo volumen.»
   - Usar la puerta: «Está cerrada. Adentro se escucha una radio y alguien que canta bastante mal.»
   - Usar los surtidores: «La manguera está puesta en la ambulancia. Mejor no toco nada.»
@@ -228,4 +226,11 @@ Después de la charla de la camioneta, Agarrar lo levanta directo, sin preguntar
 - **Mapa del pueblo:** el pin de guitarra se reemplazó por una **púa naranja con un rayo** (`pua-naranja.png`), con la punta sobre el lugar donde está Cristian. Estación y casa de los padres siempre están habilitadas (Cristian las conoce); lo de Jim y La Sede siguen en gris hasta habilitarse.
 - **Inventario sin fundido** (autor, 2026-11-27): el menú `Inventory` aparece y desaparece en el acto (antes se fundía en 0,2 s y en ese instante aceptaba un clic derecho aunque ya hubiera arrancado una charla).
 - **Mapa grande del inventario (autor, 2026-11-27):** los lugares adonde todavía no se puede ir se ven en gris (cementerio de Felipe Solá, López Lecube, La Tapera, Sierra de la Ventana, Bahía Blanca) y una **púa naranja** marca Felipe Solá, donde está Cristian. López Lecube y La Tapera se ponen en color cuando la camioneta tiene gasoil (`CamionetaConGasoil`). Elementos `GrisLopezLecube` / `GrisTapera` del menú `MapaGrande`; el resto de los grises y la púa son imágenes fijas del prefab.
-- **Wipi: cuenta la tapera:** después de señalar López Lecube en el mapa, Cristian pregunta «¿Y no puedo ir caminando?»; Wipi: «¿Caminando? Son kilómetros y kilómetros de campo pelado, hermano. Llegarías con la barba hasta las rodillas.» / «Tu viejo tiene la camioneta ahí afuera, juntando polvo. Pedísela.» y se prende `NecesitaTransporte`, que habilita «Pa, ¿me prestás la camioneta?» en la charla con Papá (y la moto de Jim). Ya no hace falta tocar López Lecube en el mapa para que aparezca.
+- **Wipi: cuenta la tapera:** después de señalar López Lecube en el mapa, Cristian pregunta «¿Y no puedo ir caminando?»; Wipi: «¿Caminando? Son kilómetros y kilómetros de campo pelado, hermano. Llegarías con la barba hasta las rodillas.» / «Tu papá tiene la camioneta ahí afuera, juntando polvo. Pedísela.» y se prende `NecesitaTransporte`, que habilita «Pa, ¿me prestás la camioneta?» en la charla con Papá (y la moto de Jim). Ya no hace falta tocar López Lecube en el mapa para que aparezca.
+
+### Estación: tanque, teléfono y Wipi (autor, 2026-11-27) 📗 — aplicado en Unity
+
+- **Chofer:** «Necesito gasoil.» ya contestaba *«No hay. Lo último se lo cargué a la ambulancia cuando llegué.»* (sin cambios).
+- **Tanque de la ambulancia** (`Mirar` y ahora también `Examinar`): manguera + *«no lo chupo ni muerto»*; la línea del chofer mirando solo sale en el seteo 2 sin Wipi al teléfono. `Usar` el bidón vacío con el tanque: *«Está buena la idea, pero necesito una manera de pasar el gasoil de un lado al otro.»* Los dos prenden `SabeDelCombustibleAmbulancia` y corren `ActionLists/Wipi_pista_Jim`.
+- **Wipi manda a lo de Jim** (`Wipi_pista_Jim`): una sola vez (`WipiMandoALoDeJim`), solo si Wipi ya está en pantalla y Cristian todavía no tiene la bomba. Prende `LoDeJimEnMapa`. La pista de «¿Qué hago ahora?» (`WipiHUD_Pista`) dice lo mismo mientras falte la bomba y Cristian ya sepa lo del tanque.
+- **Teléfono del kiosco:** `Telefono: temporizador` (en segundo plano, arranca en el OnStart del seteo 2 si Wipi no está al teléfono) espera 20 s y, si no hay subtítulos, charla, mapa, rueda de verbos ni ítem en grande, corre `Telefono: suena`: sonido `Audio/SFX/telefono_ring.wav` + «¡RIIIINNG! ¡RIIIINNG!», el chofer: *«¡Ya va, ya va! ¡Ese tiene que ser YPF!»*, camina a la puerta de la oficina, desaparece 3 s, vuelve a su lugar (`Marker puesto chofer`) y se queja de las estafas telefónicas. La primera vez Cristian saca la conclusión (`VioQueElTelefonoLoDistrae`). Se corta cuando Wipi queda al teléfono (`WipiEnTelefono`).

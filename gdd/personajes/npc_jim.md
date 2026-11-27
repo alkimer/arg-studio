@@ -70,8 +70,8 @@
   municipalidad entra a todos lados en el pueblo sin que nadie pregunte (plazas, el cementerio,
   edificios públicos), tiene la camioneta, las herramientas y la pintura. Con pintura y un overol
   municipal, cualquiera pasa desapercibido.
-- **Qué bloquea:** 📗 la bomba calza la mesa del mate. Jim necesita mantener firme la mesa mientras toman mate (autor, 2026-11-19). La mesa es un carrete de madera y la bomba calza un borde desnivelado de su base circular (autor, 2026-11-25).
-- **Qué entrega:** 📗 la bomba con sus dos mangueras (la larga chupa del tanque, la corta larga al bidón) cuando Cristian la reemplaza por el control vacío de Papá Cristian. Las pilas del control quedan con Cristian para alimentar la bomba. Ver `pz_el_control_de_la_mesa` en el [walkthrough completo](../walkthroughs/felipe_sola_gasoil_walkthrough_completo.md).
+- **Qué bloquea:** 📗 la bomba calza la mesa del mate. Jim necesita mantener firme la mesa mientras toman mate (autor, 2026-11-19). 📗 La mesa es una **mesa de madera con patas**, adentro de la casa de Jim: la pata de adelante a la izquierda no llega al piso y la bomba la calza (autor, 2026-11-27; antes era un carrete de madera, ya descartado).
+- **Qué entrega:** 📗 la bomba con sus dos mangueras (la larga chupa del tanque, la corta larga al bidón) cuando Cristian pone la **billetera vacía** bajo la pata corta (📗 2026-11-26; antes era el control vacío de Papá Cristian). Las pilas del control quedan con Cristian para alimentar la bomba. Ver `pz_el_control_de_la_mesa` en el [walkthrough completo](../walkthroughs/felipe_sola_gasoil_walkthrough_completo.md).
 
 ## 7. Estados y assets
 
@@ -97,5 +97,5 @@
 - **Del autor (2026-11-14, tercera tanda):** falleció y en el juego está vivo · trabaja en la
   municipalidad, corta el pasto y pinta · su casa es un escenario de Felipe Solá.
 - **Del autor (2026-11-19):** aprobó la alternativa 6, «El control de la mesa», para prestar la bomba.
-- **Del autor (2026-11-25):** la mesa del puzzle es el carrete de madera; no se cambia por una mesita ni se usa una silla.
+- ~~**Del autor (2026-11-25):** la mesa del puzzle es el carrete de madera.~~ **Reemplazado (autor, 2026-11-27):** la mesa ya no es un carrete; es una mesa de madera con una pata corta, adentro de la casa.
 - **Abierto:** todo lo marcado 🔴.

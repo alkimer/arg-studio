@@ -2,6 +2,14 @@
 
 > **Versión de trabajo del 18 de noviembre de 2026.** Desde el frente de la casa de los padres de Cristian hasta llenar el bidón, recuperar a Wipi y dejar el camioncito listo para López Lecube.
 >
+> ⚠️ **Vigencia (27 de noviembre de 2026):** lo implementado en Unity manda. La referencia al día es
+> [el paso a paso](felipe_sola_gasoil_paso_a_paso.md) + `gdd/DIALOGOS.md`. En el cuerpo de este archivo quedan
+> partes viejas: **el camioncito** (es la camioneta de Papá), **el control sin pilas como calza** (es la billetera;
+> del control solo sirven las pilas), **La Reserva, la pizarra y el cartel** (es YPF y el remito del surtidor,
+> pedido 3421, tel. 492012), **la prueba de Kelin** (es «¿Quién es Charly García?» — «Dios.»), **la mesa de carrete en el pasillo** (es una mesa de madera con una pata corta, adentro de la casa de Jim) y **Wipi como ítem
+> del inventario** (vive en la pantalla y pasa al teléfono con «Le paso con Despacho»). Los pasos 10b, 17 y 18 ya
+> están al día.
+>
 > 📗 indica decisiones expresadas por el autor. 🟡 indica una propuesta de escritura o diseño pendiente de aprobación. Los diálogos son borradores. El recorrido desarrolla una solución completa para discutir y producir, con las decisiones pendientes identificadas al final.
 >
 > El Ford 4000 usa **gasoil**. Ese es el combustible que se busca en este tramo. 📗 Es siempre gasoil: si alguna nota vieja dice nafta, es un error.
@@ -36,7 +44,7 @@ Cristian llegó a Felipe Solá escondido en la ambulancia y salió sin que el ch
 - La estación está sin gasoil. La ambulancia tiene combustible y se obtiene con la bomba que entrega Jim.
 - Jim y Frames toman mate afuera de la casa de Jim. Jim sabe electrónica y compra por internet cosas que no necesita.
 - 📗 **Alternativa 6, aprobada el 19 de noviembre de 2026.** La bomba calza la mesa del mate. Cristian la sustituye por el control vacío de Papá Cristian, conserva las pilas y obtiene la bomba con sus dos mangueras.
-- 📗 **La mesa es el carrete de madera** (autor, 25 de noviembre de 2026). No se cambia por una mesita con patas ni se pasa la calza a una silla. La bomba calza un borde desnivelado de la base circular del carrete.
+- 📗 **La mesa ya no es un carrete** (autor, 27 de noviembre de 2026): es una **mesa de madera con patas**, adentro de la casa de Jim. La pata de adelante a la izquierda no llega al piso y la bomba la calza; se reemplaza con la billetera. *(Antes, 25 de noviembre: carrete de madera con la bomba bajo un borde de su base circular. Descartado.)*
 - El autor eligió desarrollar una llamada de falso proveedor. Cristian necesita dejar a Wipi manteniendo la conversación para poder ir solo a la estación.
 - El autor sugirió un teléfono público afuera de lo de Jim, comprado por él.
 - El fantasma de Wipi en la puerta trasera (`pz_el_muerto_que_habla`) quedó **descartado**. La llamada es `pz_la_llamada_falsa`.
@@ -272,13 +280,19 @@ Qué cuenta como tango: cualquier tema de la carpeta *Tangos* o con «tango» en
 
 **Objetivo actualizado** — llegar a López Lecube y tocar *Por una cabeza* en el órgano para descubrir la entrada a la tapera.
 
-### Paso 10b — López Lecube en el mapa: «demasiado lejos» 📗
+### Paso 10b — López Lecube queda lejos 📗
 
-**Acción** — `Examinar` el **Mapa** del inventario (el mapa grande de la zona) y hacer clic en **López Lecube** (se puede desde el paso 5, en cualquier escena).
+📗 **Revisión 2026-11-27 (autor):** lo dice Wipi en la charla de la tapera, apenas el mapa grande señala López Lecube:
 
-> **Cristian** — No puedo ir caminando, es demasiado lejos. Necesito algo que me lleve.
+> **Cristian** — ¿Y no puedo ir caminando?
+>
+> **Wipi** — ¿Caminando? Son kilómetros y kilómetros de campo pelado, hermano. Llegarías con la barba hasta las rodillas.
+>
+> **Wipi** — Tu papá tiene la camioneta ahí afuera, juntando polvo. Pedísela.
 
-El mapa sigue abierto y Cristian no viaja. **Desde acá** (`NecesitaTransporte`) aparecen dos pedidos:
+Sigue valiendo además `Examinar` el **Mapa** del inventario y hacer clic en **López Lecube**: *«No puedo ir caminando, es demasiado lejos. Necesito algo que me lleve.»* En el mapa grande, López Lecube y La Tapera se ven en gris hasta que la camioneta tiene gasoil; una púa naranja marca Felipe Solá.
+
+**Desde acá** (`NecesitaTransporte`) aparecen dos pedidos:
 
 | Dónde | Opción | Respuesta |
 |---|---|---|
@@ -435,19 +449,31 @@ El número queda disponible como destino en los teléfonos del juego. El arte us
 
 ### Paso 17 — Mirar el tanque de la ambulancia
 
-**Acción** — `Mirar` el tanque o `Usar` el bidón vacío con él.
+**Acción** — `Mirar` o `Examinar` el tanque, o `Usar` el bidón vacío con él.
 
-> **Cristian** — Gasoil tiene. Lo clásico es chuparlo con una manguera… No tengo manguera. Y ya estuve muerto una vez hoy.
+📗 *(Revisión 2026-11-27, autor.)*
 
-Se conserva el chiste canónico de la manguera. Descarta sifonear con la boca y deja planteado el problema: hace falta algo que pase el líquido solo.
+> **Cristian** — Para sacarle gasoil necesito una manguera. Y aunque la tuviera, no lo chupo ni muerto.
+>
+> **Cristian** — Bueno… ni muerto otra vez.
+>
+> **Cristian** — Además, con el chofer mirando, imposible. Si encontrara la manera de que se vaya un rato…
 
-### Paso 18 — Averiguar quién podría tener una bomba
+Con el bidón vacío: *«Está buena la idea, pero necesito una manera de pasar el gasoil de un lado al otro.»* Descarta sifonear con la boca y deja planteados los dos problemas: algo que pase el líquido solo, y sacar al chofer de ahí.
 
-**Acción** — `Hablar` con Wipi y preguntar «¿Quién puede tener una bomba para pasar líquidos?».
+📗 **El teléfono del kiosco:** cada 20 segundos suena (¡RIIIINNG!), el chofer entra a atender y vuelve: *«Pensé que era YPF con el gasoil. Y no: otra vez los insoportables de las estafas telefónicas.»* La primera vez Cristian piensa: *«(Suena el teléfono y larga todo. Si lo llamaran a él, me dejaría un rato solo con la ambulancia.)»* Es la pista de la llamada desde lo de Jim.
 
-> **Wipi** — Preguntale a Jim. Si lo venden por internet, lo compró.
+### Paso 18 — Wipi manda a lo de Jim 📗
 
-📗 **Pista de respaldo** (revisión 6). Lo de Jim ya está en el mapa desde el paso 6; esta línea es para el jugador que no conectó la bomba bajo el carrete con el tanque. Ver el tanque (paso 17) ya alcanza para poder llevarse la bomba: no hace falta preguntarle a Wipi.
+📗 *(Revisión 2026-11-27, autor.)* Apenas Cristian falla con el tanque (paso 17), Wipi habla sola, una vez:
+
+> **Wipi** — Ey, hermano. Para pasar algo de un tanque a otro no hace falta chupar nada.
+>
+> **Wipi** — Jim vive comprando porquerías por internet. ¿Por qué no lo visitás y ves qué podés conseguir?
+>
+> **Cristian** — Lo de Jim. Anotado.
+
+Lo de Jim queda habilitado en el mapa si no lo estaba. Respaldo: clic en Wipi → «¿Qué hago ahora?» → *«Jim vive comprando porquerías por internet. Andá a verlo: algo para pasar el gasoil tiene que tener.»* Ver el tanque ya alcanza para poder llevarse la bomba.
 
 Wipi da una dirección útil. Las conexiones del control con las pilas y del teléfono con la distracción quedan para que las haga el jugador.
 
@@ -807,7 +833,7 @@ El jugador sale del tramo con su objetivo narrativo claro, encontrar la entrada 
 | Frente | Usar llaves con puerta | Entrar a casa |
 | Casa | Hablar con Wipi (pasar su prueba de Kelin) y agarrarlo | Wipi sabe que Cristian no está tomado; tapera, iglesia, tango del caballo, compañero y Lo de Jim en el mapa |
 | Casa | Hablar con Papá Cristian, usar el cajón, cargar el pendrive, tirarle un tango al parlante (Cristian apaga la tele cuando Papá se lo pide) | Papá Cristian recuerda |
-| Casa | Preguntar por el tango; elegir López Lecube en el mapa («demasiado lejos») y pedirle el camioncito a Papá | *Por una cabeza*, permiso para el camioncito (llave puesta) y objetivo del gasoil |
+| Casa | Preguntar por el tango; enterarse por Wipi de que a López Lecube no se llega caminando y pedirle la camioneta a Papá | *Por una cabeza*, permiso para el camioncito (llave puesta) y objetivo del gasoil |
 | Casa/frente | Agarrar control si se desea, abrirlo, agarrar el bidón de la vereda | Pilas anticipadas y recipiente vacío |
 | Estación | Mirar cartel, hablar con chofer, leer pizarra y teléfono | Gasoil en ambulancia, La Reserva, faltante y número de estación |
 | Estación | Mirar tanque (y, si hace falta, preguntar a Wipi por una bomba) | Se puede pedir la bomba en lo de Jim |

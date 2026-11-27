@@ -89,6 +89,28 @@
       "tambien_vale": [
         "CamillaEnPlataforma"
       ]
+    },
+    {
+      "var": "WipiMandoALoDeJim",
+      "que_sabe": "Wipi le dijo que Jim vive comprando porquerías por internet y que lo visite para conseguir algo que pase el gasoil (Wipi_pista_Jim, después de fallar con el tanque de la ambulancia)",
+      "palabras": [
+        "porquer[ií]as por internet"
+      ],
+      "tambien_vale": [
+        "BombaDeJimCambiada"
+      ]
+    },
+    {
+      "var": "VioQueElTelefonoLoDistrae",
+      "que_sabe": "Cuando suena el teléfono del kiosco, el chofer larga todo y entra a atender: llamándolo se lo puede sacar de al lado de la ambulancia (Telefono: suena, la primera vez)",
+      "palabras": [
+        "si lo llamaran",
+        "\\bdistraerlo\\b"
+      ],
+      "tambien_vale": [
+        "WipiEnTelefono",
+        "LlamadaFallida"
+      ]
     }
   ],
   "variables_externas": [
