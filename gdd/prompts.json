@@ -1961,5 +1961,114 @@
         "output/items/item_surtidor/surtidor-manguera-recogida.png"
       ]
     }
+  ],
+  "npc_wip": [
+    {
+      "id": "npc_wip__tres_propuestas_de_wipi_en_la_interfaz",
+      "fecha": "2026-11-27",
+      "etiqueta": "Tres propuestas de Wipi en la interfaz",
+      "herramienta": "imagegen",
+      "prompt": "Create a professional concept comparison board for the UI of La Babosa, based on the attached actual in-game screenshot. One image, three equal vertical comparison columns, tightly framed as IDENTICAL close crops of the lower-right part of the SAME screenshot (the corner with fireplace, floor, partial TV table; part of Cristian only if naturally inside crop). The three columns differ ONLY in the permanent companion HUD framing. Preserve original illustrated matte gouache game art and exact Wipi likeness: expressive olive plant in terra-cotta pot, dreadlocks, striped red yellow green beanie (use attached game). In ALL THREE shrink Wipi dramatically versus the screenshot, around 45–50% of the original on-screen linear size and place at the lower right with air around it, full sprite entirely visible, same size across three crops, face still legible. Wipi and HUD occupy right edge over the game; leave most scene and fireplace legible, NO big opaque sidebar. Match worn warm dark colors and industrial amplifier visual language from screenshot; no neon, no strong glows, no shiny modern gradients. LEFT COL: Wipi's full sprite sits on a tiny antique amplifier-like dark charcoal painted metal ledge, with two subtle warm brass screws and a narrow bevel under the pot, protruding just a little from the right screen edge, with scarcely any backing above it. The ledge is part of anchored HUD not furniture in the room. MIDDLE COL: same Wipi nestled inside a small compact vertical inset companion portrait card with understated dark petrol-green matte backing, fine aged brass piping, rounded soft 6px-type corners, visible entire sprite and comfortable air. It evokes an analog amp faceplate, no knobs or meter added. RIGHT COL: the free floating full Wipi sprite, with only a subtle localized dark charcoal scrim behind his face, tapering completely to transparent around sprite edges and an understated soft dark shadow below the pot. No panel shape and no ledge. All three look like a genuine shipped 2D point-and-click screen HUD. Make three treatments visually distinct, preserve original scene details, no labels, numbers, text, badges, borders outside the panel gutters, pointer cursors, buttons or other UI changes. This is a comparison of visible idle states.",
+      "estado": "generado",
+      "imagenes": [
+        "output/personajes/npc_wip/referencias/wipi-hud-tres-propuestas.png"
+      ]
+    },
+    {
+      "id": "npc_wip__wipi_ampliado_sobre_la_repisa_de_amplifi",
+      "fecha": "2026-11-27",
+      "etiqueta": "Wipi ampliado sobre la repisa de amplificador",
+      "herramienta": "imagegen",
+      "prompt": "Edit this exact single square crop of the La Babosa game screen. This is the selected Wipi companion UI, option 1. Retain everything except one size adjustment. Wipi and his little charcoal-black amplifier metal shelf with two small brass screws are anchored bottom right as in source. Make Wipi visually about 35 percent taller and wider, from plant pot to beanie, while keeping the pot resting on the exact same shelf level, base at around 90% of canvas height. His beanie top should move from roughly 64% to 54% of canvas height. Keep complete expressive plant, pot, leaves, smoke and original recognizable design, no clipping. Widen the shelf only about 15–20 percent so it still looks like a short, low-profile UI ledge. Fix the right edge of the shelf to the right screen edge and keep safe margin between Wipi himself and right edge. Same unframed sprite atop ledge, same charcoal metal finish, same two brass screws, no green background card, no UI labels. Do not alter camera, crop, position of the fireplace, furniture or Cristian, warm amber and charcoal colors, or matte gouache style. Output a single square comparison-free mockup with the platform and larger Wipi.",
+      "estado": "generado",
+      "nota": "Variante de la opción 1 elegida por el autor. Boceto de la esquina inferior derecha.",
+      "imagenes": [
+        "output/personajes/npc_wip/referencias/wipi-hud-repisa-ampliada.png"
+      ]
+    },
+    {
+      "id": "npc_wip__wipi_sobre_la_repisa_con_fondo_desenfoca",
+      "fecha": "2026-11-27",
+      "etiqueta": "Wipi sobre la repisa con fondo desenfocado",
+      "herramienta": "imagegen",
+      "prompt": "Edit the supplied exact square La Babosa screenshot with one localized UI background treatment. Wipi is the large potted plant at lower right already resting on a short charcoal metal shelf with two gold screws. Keep him and the shelf fully sharp and at exactly their present size, position, shape, pose and colors, do not repaint them, keep hat facial features leaves smoke pot and shelf. The user wants 'un fondito, tal vez un efecto más oscurito blureado': solely BEHIND Wipi add a subtle dark translucent feathered blur of the actual existing room pixels. Make it a very soft charcoal-warm subdued gradient from bottom right behind the pot, torso and hat, covering their silhouettes plus a little margin, slow feathered transition to the original room, with no visible boundary. Locally reduce existing backdrop luminance approximately 20–30% and gently defocus bright brick edges and floor tile details behind the sprite to set Wipi apart. Keep it understated, existing scene still faintly recognizable behind, seamless with the matte gouache painting. Do not add a rectangular card, frame, opaque blob, outline, glow, spotlight, label or texture. Keep upper fireplace flame, Cristian at left, furniture, original floor, camera, square crop and all unrelated pixels unchanged. One complete edited screenshot, not a comparison. The shelf is still the only solid UI ornament.",
+      "estado": "generado",
+      "nota": "Variante del boceto ampliado con oscurecimiento y desenfoque local detrás de Wipi.",
+      "imagenes": [
+        "output/personajes/npc_wip/referencias/wipi-hud-repisa-fondo-desenfocado.png"
+      ]
+    },
+    {
+      "id": "npc_wip__dialogo_de_wipi_placa_de_amplificador",
+      "fecha": "2026-11-27",
+      "etiqueta": "Diálogo de Wipi · Placa de amplificador",
+      "herramienta": "imagegen",
+      "prompt": "Edit the supplied La Babosa screenshot into one complete game UI mockup. Preserve crop, framing, character Wipi (the potted plant in lower right), all his body, smoke, shelf, soft dark local background blur and all scene art. Only add ONE dialogue treatment for Wipi. Insert this exact Spanish test line, with correct accents and punctuation: «¿Y si probamos con el teléfono?» (omit the enclosing guillemets). Typography should look production-ready, crisply rendered, high contrast, warm ivory and large enough for an adventure game, with natural wrapping. No more text except the WIPI speaker name when asked. Place the text to his LEFT with comfortable separation, in the available space on the lower half of this framing, facing the viewer and fully legible. No speech cloud, pillow, oval, scallop, comic tail, arrow, ornament or second panel. Match the scene’s warm amber and charcoal palette; avoid bright white borders. Show only one complete edited screenshot of the idea, no comparison board. Design a compact, clean rectangular charcoal metal dialogue plate with very slightly eased corners, a restrained thin aged-brass top rule, and a near-flat dark anthracite fill. Give it generous internal margins, a tiny amber WIPI speaker name top left, then the Spanish line in modern neutral sans serif, ivory, aligned left. Think authentic boutique guitar amplifier faceplate reduced to its cleanest practical form. The panel is self-contained and ends before the plant silhouette. No rivets or knobs on the dialogue plate.",
+      "estado": "generado",
+      "nota": "Boceto de presentación del diálogo sobre la repisa con fondo desenfocado. Texto de muestra.",
+      "imagenes": [
+        "output/personajes/npc_wip/referencias/wipi-dialogo-placa.png"
+      ]
+    },
+    {
+      "id": "npc_wip__dialogo_de_wipi_subtitulo_sin_marco",
+      "fecha": "2026-11-27",
+      "etiqueta": "Diálogo de Wipi · Subtítulo sin marco",
+      "herramienta": "imagegen",
+      "prompt": "Edit the supplied La Babosa screenshot into one complete game UI mockup. Preserve crop, framing, character Wipi (the potted plant in lower right), all his body, smoke, shelf, soft dark local background blur and all scene art. Only add ONE dialogue treatment for Wipi. Insert this exact Spanish test line, with correct accents and punctuation: «¿Y si probamos con el teléfono?» (omit the enclosing guillemets). Typography should look production-ready, crisply rendered, high contrast, warm ivory and large enough for an adventure game, with natural wrapping. No more text except the WIPI speaker name when asked. Place the text to his LEFT with comfortable separation, in the available space on the lower half of this framing, facing the viewer and fully legible. No speech cloud, pillow, oval, scallop, comic tail, arrow, ornament or second panel. Match the scene’s warm amber and charcoal palette; avoid bright white borders. Show only one complete edited screenshot of the idea, no comparison board. Design a floating game subtitle with absolutely no bounded plaque or background shape. Show only the centered ivory Spanish line in strong medium-weight humanist sans and an extremely soft black local falloff with feathered, invisible edges behind the letters for contrast. Omit the speaker name. Use two balanced lines near Wipi at his mid-body height and to the left of his silhouette, with safe margins. Keep text very legible against the natural scene, like a cinematic subtitle used inside the scene, with a tiny neutral shadow if necessary.",
+      "estado": "generado",
+      "nota": "Boceto de presentación del diálogo sobre la repisa con fondo desenfocado. Texto de muestra.",
+      "imagenes": [
+        "output/personajes/npc_wip/referencias/wipi-dialogo-subtitulo.png"
+      ]
+    },
+    {
+      "id": "npc_wip__dialogo_de_wipi_tira_unida_a_la_repisa",
+      "fecha": "2026-11-27",
+      "etiqueta": "Diálogo de Wipi · Tira unida a la repisa",
+      "herramienta": "imagegen",
+      "prompt": "Edit the supplied La Babosa screenshot into one complete game UI mockup. Preserve crop, framing, character Wipi (the potted plant in lower right), all his body, smoke, shelf, soft dark local background blur and all scene art. Only add ONE dialogue treatment for Wipi. Insert this exact Spanish test line, with correct accents and punctuation: «¿Y si probamos con el teléfono?» (omit the enclosing guillemets). Typography should look production-ready, crisply rendered, high contrast, warm ivory and large enough for an adventure game, with natural wrapping. No more text except the WIPI speaker name when asked. Place the text to his LEFT with comfortable separation, in the available space on the lower half of this framing, facing the viewer and fully legible. No speech cloud, pillow, oval, scallop, comic tail, arrow, ornament or second panel. Match the scene’s warm amber and charcoal palette; avoid bright white borders. Show only one complete edited screenshot of the idea, no comparison board. Design an integrated horizontal dialogue rail that extends LEFT directly from Wipi's EXISTING metal shelf. The text and the pot should read as one continuous anchored companion UI at their base. Place a low translucent charcoal strip to the left of Wipi above the current shelf-top baseline, so the bottom edge of the longer strip meets that baseline and feels physically joined through one delicate shared amber edge. Leave the existing shelf on the right as-is. Use compact modern ivory sans on one line if it fits, two lines otherwise, small amber WIPI above it for attribution. The strip should be shallow, left edge faded softly into the room, with no four-sided border. Keep the space to the left of his head entirely clear.",
+      "estado": "generado",
+      "nota": "Boceto de presentación del diálogo sobre la repisa con fondo desenfocado. Texto de muestra.",
+      "imagenes": [
+        "output/personajes/npc_wip/referencias/wipi-dialogo-tira.png"
+      ]
+    },
+    {
+      "id": "npc_wip__dialogo_de_wipi_humo_dub",
+      "fecha": "2026-11-27",
+      "etiqueta": "Diálogo de Wipi · Humo dub",
+      "herramienta": "imagegen",
+      "prompt": "Edit this exact square gameplay screenshot of La Babosa. Keep all original camera, fireplace, tile, lighting, lower-right Wipi sprite and original short metal shelf in the same size and position. Add only ONE stylized dialogue cloud to the LEFT of Wipi, in empty lower-mid screen space, separated from his body and existing cigarette smoke. Clear space around his face. Use this EXACT Spanish example text (no quotation marks), all punctuation and accent correctly: ¿Y si probamos con el teléfono? Set the line in very legible, warm ivory humanist sans with comfortable padding. Render one complete game screenshot, no layout board, no titles, numbers or other text. Refined mature 2D adventure UI matching the original matte painted gouache. Understated references to Jamaican reggae and dub, no flags, no clip art, no leaves or stereotypical iconography. Make the text sit within a deep charcoal olive wisp of dub smoke, an irregular flattened cloud formed by two or three soft translucent curls of smoke that disperse. Very dark matte interior for letter contrast, use thin subdued moss green, warm ochre and oxblood hints only on the outer wisp edges. A single low smoke curl gently bends toward Wipi but stops at a distance. Organic and atmospheric, smoky edges rather than comic scallops. No rectangle, no thick outlines, no glow balls.",
+      "estado": "generado",
+      "nota": "Boceto de nube de diálogo inspirado en el reggae y el dub. Texto de muestra.",
+      "imagenes": [
+        "output/personajes/npc_wip/referencias/wipi-dialogo-humo-dub.png"
+      ]
+    },
+    {
+      "id": "npc_wip__dialogo_de_wipi_cartel_pintado_de_sound_",
+      "fecha": "2026-11-27",
+      "etiqueta": "Diálogo de Wipi · Cartel pintado de sound system",
+      "herramienta": "imagegen",
+      "prompt": "Edit this exact square gameplay screenshot of La Babosa. Keep all original camera, fireplace, tile, lighting, lower-right Wipi sprite and original short metal shelf in the same size and position. Add only ONE stylized dialogue cloud to the LEFT of Wipi, in empty lower-mid screen space, separated from his body and existing cigarette smoke. Clear space around his face. Use this EXACT Spanish example text (no quotation marks), all punctuation and accent correctly: ¿Y si probamos con el teléfono? Set the line in very legible, warm ivory humanist sans with comfortable padding. Render one complete game screenshot, no layout board, no titles, numbers or other text. Refined mature 2D adventure UI matching the original matte painted gouache. Understated references to Jamaican reggae and dub, no flags, no clip art, no leaves or stereotypical iconography. Make a compact elongated dialogue cloud that feels like a hand-painted emblem on a vintage Jamaican sound-system cabinet. Its flat charcoal painted surface follows a broad irregular graphic cloud silhouette with only three wide, low, asymmetrical lobes. Paint a thin ozokerite-green outer pinstripe broken in one spot, and hand-paint a couple of short, subdued dirty ochre and brick-red stripes just near the lower left and upper right. Minimal and amusing, matte wood-paint grain, hand-lettered feel while keeping the example in clean legible ivory letters. Give it absolutely no conventional triangular comic tail, no rectangular plaque, no hardware, no glow. Stronger edges than a smoke cloud.",
+      "estado": "generado",
+      "nota": "Boceto de nube de diálogo inspirado en el reggae y el dub. Texto de muestra.",
+      "imagenes": [
+        "output/personajes/npc_wip/referencias/wipi-dialogo-pintura-sound-system.png"
+      ]
+    },
+    {
+      "id": "npc_wip__dialogo_de_wipi_eco_de_vinilo",
+      "fecha": "2026-11-27",
+      "etiqueta": "Diálogo de Wipi · Eco de vinilo",
+      "herramienta": "imagegen",
+      "prompt": "Edit this exact square gameplay screenshot of La Babosa. Keep all original camera, fireplace, tile, lighting, lower-right Wipi sprite and original short metal shelf in the same size and position. Add only ONE stylized dialogue cloud to the LEFT of Wipi, in empty lower-mid screen space, separated from his body and existing cigarette smoke. Clear space around his face. Use this EXACT Spanish example text (no quotation marks), all punctuation and accent correctly: ¿Y si probamos con el teléfono? Set the line in very legible, warm ivory humanist sans with comfortable padding. Render one complete game screenshot, no layout board, no titles, numbers or other text. Refined mature 2D adventure UI matching the original matte painted gouache. Understated references to Jamaican reggae and dub, no flags, no clip art, no leaves or stereotypical iconography. Make a dialogue cloud inspired by dub's echo and the grooves of a reggae vinyl record: one compact wide soft-edged organic charcoal shape and 2 partial fine groove-like contours offset to the left, echoing the outline as a rhythmic visual trail. Use near-black warm slate as interior and matte aged honey and muted deep teal for the two offset contour lines. The main silhouette is slightly asymmetrical like a sound wave and intact around the text, with a few restrained large rounded bumps, smooth low curves, no uniform scalloping. Strong record print texture at very low opacity, no realistic whole vinyl record, no center hole, no smoke or comic tail. Keep the echo gentle and the type highly readable.",
+      "estado": "generado",
+      "nota": "Boceto de nube de diálogo inspirado en el reggae y el dub. Texto de muestra.",
+      "imagenes": [
+        "output/personajes/npc_wip/referencias/wipi-dialogo-eco-de-vinilo.png"
+      ]
+    }
   ]
 }

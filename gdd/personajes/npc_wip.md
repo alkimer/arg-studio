@@ -69,9 +69,8 @@
 
 ## 6. Función en el juego
 
-- **Acompañante:** 📗 va siempre con Cristian. 🟡 Formato propuesto: un item del inventario, en su
-  maceta. "Hablar con" en cualquier escena dispara un comentario. Es barato en arte (un ícono y la
-  voz) y sirve en todo el juego.
+- **Acompañante:** 📗 después de recogerlo, Wipi acompaña a Cristian como personaje interactivo fijo
+  a un costado de la pantalla. Desde ahí se puede hablar con él e interactuar (autor, 2026-11-27).
 - **Función en la trama:** 📗 **Wipi no fue afectado por el Evento y es el único que puede ayudar a
   Cristian a encontrar la tapera.** Lo dice la servilleta del BAR 27, y es **el motivo por el que
   Cristian va a Felipe Solá** (autor, 2026-11-14). Kurt lo manda a buscar a su planta.
@@ -107,6 +106,27 @@
 - **Repintado de la ilustración individual:** 🟡 [Wipi con el acabado visual de La Babosa](../../output/personajes/npc_wip/referencias/wipi-cuerpo-entero-repintado.png).
   Mantiene la pose y el diseño con pinceladas angulares, sombras más definidas, verdes fríos y
   terracota cálida sobre fondo gris neutro.
+- **Interfaz del acompañante (2026-11-27):** 🟡 [Comparativa de tres propuestas](../../output/personajes/npc_wip/referencias/wipi-hud-tres-propuestas.png).
+  De izquierda a derecha, repisa corta de metal inspirada en el amplificador, fondo verde petróleo
+  con un marco fino de latón, y sprite libre con un oscurecimiento suave detrás y sombra de contacto.
+  En las tres, Wipi aparece en el margen inferior derecho a alrededor de la mitad de su tamaño en la
+  captura de referencia.
+- **Repisa de amplificador (2026-11-27):** 📗 el autor eligió la opción 1 y pidió agrandar a Wipi.
+  El [boceto ampliado](../../output/personajes/npc_wip/referencias/wipi-hud-repisa-ampliada.png)
+  muestra el cuerpo entero sobre la repisa corta de metal oscuro, con dos tornillos de latón,
+  anclada a la esquina inferior derecha.
+- **Fondo de la repisa (2026-11-27):** 🟡 [Boceto con fondo desenfocado](../../output/personajes/npc_wip/referencias/wipi-hud-repisa-fondo-desenfocado.png).
+  La escena se oscurece y se desenfoca suavemente detrás de Wipi. El efecto se funde con el
+  escenario y deja al personaje y la repisa nítidos.
+- **Diálogo en el HUD (2026-11-27):** el autor descartó el globo con forma de nube. 🟡 Tres bocetos
+  sobre la repisa con fondo desenfocado, con una misma frase de muestra:
+  [placa de amplificador](../../output/personajes/npc_wip/referencias/wipi-dialogo-placa.png),
+  [subtítulo sin marco](../../output/personajes/npc_wip/referencias/wipi-dialogo-subtitulo.png) y
+  [tira unida a la repisa](../../output/personajes/npc_wip/referencias/wipi-dialogo-tira.png).
+  El autor también pidió explorar una nube con estética jamaiquina. 🟡 Segunda tanda de bocetos:
+  [humo dub](../../output/personajes/npc_wip/referencias/wipi-dialogo-humo-dub.png),
+  [cartel pintado de sound system](../../output/personajes/npc_wip/referencias/wipi-dialogo-pintura-sound-system.png) y
+  [eco de vinilo](../../output/personajes/npc_wip/referencias/wipi-dialogo-eco-de-vinilo.png).
 
 ## 8. Anti-referencias
 

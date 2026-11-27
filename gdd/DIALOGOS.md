@@ -87,7 +87,7 @@
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 1 | ¿Dónde dijiste que consigo instrumentos? | `WipiSaludado` | `LopezLecubeEnMapa` = sí *(si NO `LopezLecubeEnMapa`)*; `WipiContoTapera` = sí *(si `LopezLecubeEnMapa`)* |
+| 1 | ¿Dónde dijiste que consigo instrumentos? | `WipiSaludado` | `LopezLecubeEnMapa` = sí *(si NO `LopezLecubeEnMapa`)*; `NecesitaTransporte` = sí *(si `LopezLecubeEnMapa`)*; `WipiContoTapera` = sí *(si `LopezLecubeEnMapa` y `NecesitaTransporte`)* |
 | 2 | Después hablamos. | `WipiSaludado` | — |
 
 ## EstacionFelipeSola
@@ -137,7 +137,7 @@
 | 12 | `CasaPadresReencuentroVisto` | CasaPadresCristianFrente/Puerta: Usar Llaves | CasaPadresCristianFrente/Puerta: Usar Llaves |  |
 | 13 | `MP3 Tangos` | — | assets/Examinar_reproductor |  |
 | 14 | `MP3 carpeta sonando` | — | — |  |
-| 15 | `PapaRecuerda` | CasaPadresCristianInterior/Papá escucha el parlante | CasaPadresCristianInterior/Control: Agarrar, CasaPadresCristianInterior/Opción: camioneta, CasaPadresCristianInterior/Opción: tango del caballo, CasaPadresCristianInterior/Papá: Agarrar, CasaPadresCristianInterior/Papá: Mirar, CasaPadresCristianInterior/Parlante: suena un tema, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
+| 15 | `PapaRecuerda` | CasaPadresCristianInterior/Papá escucha el parlante | CasaPadresCristianInterior/Control: Agarrar, CasaPadresCristianInterior/Opción: camioneta, CasaPadresCristianInterior/Opción: tango del caballo, CasaPadresCristianInterior/Papá: Mirar, CasaPadresCristianInterior/Parlante: suena un tema, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
 | 16 | `PendriveAgarrado` | CasaPadresCristianInterior/Cajón: Usar | CasaPadresCristianInterior/Cajón: Usar |  |
 | 17 | `MP3 tema sonando` | — | CasaPadresCristianInterior/Papá escucha el parlante, CasaPadresCristianInterior/Parlante: suena un tema |  |
 | 18 | `PapaPidioApagarTele` | CasaPadresCristianInterior/Parlante: suena un tema | CasaPadresCristianInterior/Tele: Usar |  |
@@ -152,10 +152,10 @@
 | 27 | `BombaDeJimCambiada` | CasaJimInterior/Calza: cambiar por la billetera | CasaJimInterior/Cutscene: OnStart, CasaJimInterior/Jim y Frames: Hablar, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
 | 28 | `BidonAgarrado` | CasaPadresCristianFrente/Bidón: Agarrar | CasaPadresCristianFrente/Cutscene: OnStart, CasaPadresCristianFrente/Mapa: quedarse en casa, CasaPadresCristianInterior/Opción: camioneta |  |
 | 29 | `LopezLecubeEnMapa` | CasaPadresCristianInterior/Wipi: cuenta la tapera | CasaPadresCristianInterior/Wipi: cuenta la tapera, assets/Examinar_mapa_grande | Wipi le dijo que La Tapera queda en López Lecube, cerca de la iglesia |
-| 30 | `NecesitaTransporte` | assets/MapaGrande_LopezLecube | CasaJimInterior/Jim y Frames: Hablar, CasaPadresCristianInterior/Papá: Hablar, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
+| 30 | `NecesitaTransporte` | CasaPadresCristianInterior/Wipi: cuenta la tapera, assets/MapaGrande_LopezLecube | CasaJimInterior/Jim y Frames: Hablar, CasaPadresCristianInterior/Papá: Hablar, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
 | 31 | `PapaPrestoCamioncito` | CasaPadresCristianInterior/Opción: camioneta | CasaPadresCristianFrente/Bidón: Agarrar, CasaPadresCristianFrente/Camioneta: Usar, CasaPadresCristianInterior/Opción: camioneta, EstacionFelipeSola/Cutscene: OnStart, EstacionFelipeSola/Mapa: quedarse en la estacion, EstacionFelipeSola/Puerta oficina: Usar, EstacionFelipeSola/Surtidores: Mirar, EstacionFelipeSola/Surtidores: Usar, EstacionFelipeSola/Surtidores: Usar Bidón, EstacionFelipeSola/Ventana: Examinar, assets/MapaGrande_LopezLecube, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
 | 32 | `LeyoRemito` | EstacionFelipeSola/Remito: Examinar | CasaJimExterior/Llamada: corta, CasaJimExterior/Telefono publico: Usar, assets/WipiHUD_Pista |  |
 | 33 | `NumeroEstacion` | EstacionFelipeSola/Remito: Examinar | CasaJimExterior/Telefono publico: Usar, assets/WipiHUD_Pista | Leyó el remito: pedido 3421 y teléfono de la estación 492012 |
 | 34 | `WipiEnTelefono` | CasaJimExterior/Llamada final: Le paso con Despacho., CasaJimExterior/Wipi teléfono: Agarrar | CasaJimExterior/Cutscene: OnStart, CasaJimExterior/Mapa: quedarse en lo de Jim, CasaJimExterior/Telefono publico: Usar, CasaPadresCristianFrente/Camioneta: Usar, EstacionFelipeSola/Cutscene: OnStart, EstacionFelipeSola/Mapa: quedarse en la estacion, EstacionFelipeSola/Puerta oficina: Usar, EstacionFelipeSola/Remito: Agarrar, EstacionFelipeSola/Surtidores: Mirar, EstacionFelipeSola/Surtidores: Usar, EstacionFelipeSola/Surtidores: Usar Bidón, EstacionFelipeSola/Tanque: Usar, EstacionFelipeSola/Tanque: Usar Bidón con bomba, EstacionFelipeSola/Ventana: Examinar |  |
-| 35 | `CamionetaConGasoil` | CasaPadresCristianFrente/Camioneta: Usar Bidón lleno | CasaPadresCristianFrente/Camioneta: Usar, assets/WipiHUD_Pista |  |
+| 35 | `CamionetaConGasoil` | CasaPadresCristianFrente/Camioneta: Usar Bidón lleno | CasaPadresCristianFrente/Camioneta: Usar, assets/Examinar_mapa_grande, assets/WipiHUD_Pista |  |
 | 36 | `LlamadaFallida` | CasaJimExterior/Llamada pedido: 3421 | assets/WipiHUD_Pista |  |
