@@ -52,7 +52,7 @@
 
 - **Puzzles:** `pz_el_camioncito` 🟢, `pz_entrar_a_la_casa` 🟡
 - **NPCs:** —
-- **Items en juego:** `item_bidon`, `item_llaves_casa`, `item_pendrive`
+- **Items en juego:** `item_bidon`, `item_pendrive`
 
 ### `esc_cementerio_felipe_sola` — Cementerio de Felipe Solá 🟢
 
@@ -107,7 +107,7 @@
 
 - **Puzzles:** `pz_cambio_de_etiqueta` ⚫, `pz_el_silencio` ⚫, `pz_el_traslado` 🟢, `pz_familia_avisada` 🟢, `pz_hacerse_cargo` 🟢, `pz_la_ropa` 🟢, `pz_leer_la_planilla` 🟢, `pz_los_zapatos` ⚫, `pz_ponerse_frio` ⚫
 - **NPCs:** `npc_juan_perez`, `npc_tocho`
-- **Items en juego:** `item_etiqueta_cristian`, `item_etiqueta_juan_perez`, `item_llaves_casa`, `item_servilleta`, `item_zapatos_muerto`
+- **Items en juego:** `item_etiqueta_cristian`, `item_etiqueta_juan_perez`, `item_mp3`, `item_servilleta`, `item_zapatos_muerto`
 - **Ficha:** `output/escenarios/esc_morgue_penna.md`
 
 ### `esc_pasillo_casa_jim` — Lo de Jim — pasillo (Felipe Solá) 🟢
@@ -159,9 +159,9 @@
 | `item_gibson` | 🟡 | `pz_la_tablatura` | — |
 | `item_la_babosa_banda` | 🟢 | — | — |
 | `item_llaves_camioncito` | ⚫ | — | — |
-| `item_llaves_casa` | 🟢 | `pz_la_ropa` | `pz_entrar_a_la_casa` |
+| `item_llaves_casa` | ⚫ | — | — |
 | `item_material_babosa` | 🟡 | `pz_la_pared_secreta` | `pz_el_apellido` |
-| `item_mp3` | 🟢 | *inicial* | `pz_por_una_cabeza` |
+| `item_mp3` | 🟢 | `pz_la_ropa` | `pz_por_una_cabeza` |
 | `item_mp4` | ⚫ | — | — |
 | `item_ouija` | ⚫ | — | — |
 | `item_parlante1` | 🟢 | — | — |

@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | escenarios | 13 | 6 | 0 | 3 | 22 |
 | personajes | 15 | 3 | 1 | 4 | 23 |
-| items | 15 | 7 | 0 | 12 | 34 |
+| items | 14 | 7 | 0 | 13 | 34 |
 | puzzles | 10 | 14 | 0 | 8 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
@@ -81,7 +81,6 @@
 - `item_control_remoto` — Control remoto de la tele de Papá Cristian
 - `item_etiqueta_cristian` — Etiqueta de óbito — CRISTIAN GUTIÉRREZ
 - `item_la_babosa_banda` — la_babosa_banda
-- `item_llaves_casa` — Llaves de la casa de los padres
 - `item_mp3` — Reproductor MP3 de Cristian (también "el MP4": mismo aparato)
 - `item_parlante1` — parlante1
 - `item_pendrive` — Pendrive con muchos tangos (en un cajón)
@@ -122,7 +121,7 @@
 - `pz_el_golpe_ritmico` — La puerta que solo abre a tiempo
 - `pz_el_portal` — Todavía no
 - `pz_el_tablado` — Para qué es esa madera
-- `pz_entrar_a_la_casa` — Entrar a la casa
+- `pz_entrar_a_la_casa` — Entrar a la casa · 2026-11-28 (autor): Cristian NO necesita llaves para entrar a la casa de sus papás; las llaves que tiene son de su departamento. || 
 - `pz_escapar_de_la_ambulancia` — Escapar de la ambulancia sin que el chofer lo vea · 2026-11-13 (autor): el chofer carga gasoil y la ambulancia está parada. Hay que distraerlo para salir sin que lo vea. Los puzzles están a definir.
 - `pz_la_camioneta` — La Kelin ·  || 2026-11-27 (autor): el pedido ahora lo habilita Wipi en la charla de la tapera («¿Caminando? Son kilómetros y kilómetros de campo pelado… Tu papá tiene la camioneta ahí afuera, juntando polvo. Pedísela.»); el clic en López Lecube del mapa grande sigue funcionando como alternativa.
 - `pz_la_llamada_falsa` — La llamada falsa · 2026-11-18 (autor): 📗 núcleo elegido por el autor, reemplaza a pz_el_muerto_que_habla. La estación NO tiene gasoil; el último está en la ambulancia. Cristian llama a la estación desde el teléfono público de Jim, con la voz cambiada, haciéndose pasar por la distribuidora por el gasoil que falta; el chofer entra al local a atender y deja de ver el tanque. Como Cristian queda atado al teléfono, deja a Wipi sosteniendo la llamada ("Lo paso con Despacho"), va solo a la estación y llena el bidón con la bomba de Jim. 2026-11-19 (autor, APROBADO): el préstamo de la bomba se resuelve con pz_el_control_de_la_mesa. 🟡 Pendientes: el nombre del proveedor, la pizarra y los diálogos.

@@ -12,7 +12,7 @@
 >
 > **Verbos:** `Mirar` · `Examinar` · `Usar` · `Empujar` · `Hablar` · `Agarrar`. Combinar es `Usar` *objeto* con *objeto*.
 >
-> **Arranca con:** llaves de la casa, reproductor (MP3), mapa, celular y billetera.
+> **Arranca con:** lo que sacó del cajón 37 de la morgue: reproductor (MP3), billetera vacía, servilleta del BAR 27 y mapa de los alrededores. 📗 *(autor, 2026-11-28: sin llaves ni celular.)*
 > **Termina con:** el bidón lleno de gasoil en el inventario.
 
 ---
@@ -20,17 +20,17 @@
 ## Frente de la casa
 
 1. `Mirar` la camioneta. — 📗 *«La camioneta de mi papá. Roja, oxidada y más vieja que yo.»*
-2. *(Opcional)* `Usar` la camioneta. — 📗 *«Si la necesito, se la voy a pedir a mi papá.»*
+2. *(Opcional)* `Usar` la camioneta. — 📗 *«Antes de usarla, se la tengo que pedir a papá.»*
 3. `Mirar` el bidón tirado contra el paredón, al lado de la camioneta. — 📗 *«Un bidón de combustible, tirado contra el paredón.»*
 4. `Agarrar` el bidón. 📗 Como Papá todavía no prestó la camioneta, primero sale la pregunta de cuarta pared (*«Sí, recogerlo igual…»* / *«No, dejalo…»*); con la primera opción: *«Un bidón de combustible vacío.»* 📗 Está en la vereda, no en la caja térmica. *(Se puede dejar para después: Papá lo nombra en el paso 19.)*
 5. *(Opcional)* `Usar` el timbre. — *«No funciona. Igual mi papá está bastante sordo.»*
-6. `Usar` las llaves de la casa con la puerta. Cristian entra.
+6. `Usar` la puerta. Cristian entra. 📗 *(autor, 2026-11-28: no necesita llaves; Cristian no tiene ninguna.)*
 
 ## Living
 
 7. Al entrar: Papá mira a Kelin Duma en la tele, Wipi en su maceta.
 8. `Hablar` con Wipi. 📗 — **Wipi:** *«Mirá quién volvió. El que se fue y me dejó acá… Igual sin rencores. ¡ALL GREEN!»*
-   Wipi cree que a Cristian también le borró la memoria el Evento y lo prueba: 📗 *«A ver, una prueba: ¿quién es Charly García?»*
+   Wipi cree que a Cristian también le borró la memoria el Evento y lo prueba: 📗 *«Aunque… dicen que el Evento les borró la memoria a todos. Por las dudas, una prueba: ¿quién es Charly García?»*
 9. **Cristian:** 📗 *«Dios.»*
    **Wipi:** 📗 *«¿Cómo recuperaste la memoria? ¡Qué milagro y qué alegría!»*
    **Cristian:** *«Es una larga historia. Pero tengo que recuperar a mi vieja banda. Y para eso necesito instrumentos.»*
@@ -40,11 +40,12 @@
 11. `Agarrar` a Wipi. Cristian pregunta por Jim y Frames: el Evento les lavó el cerebro.
     📗 **Se abre el mapa** con **lo de Jim** resaltado. — *«Lo de Jim. Donde siempre.»* 📗 Primero Cristian la levanta: Wipi desaparece de la maceta y aparece en pantalla, grande, abajo a la derecha, animada (no va al inventario). Recién ahí sigue la charla de Jim y Frames, y Wipi la cuenta desde su globo de humo. Antes de agarrarla habla con subtítulos comunes; el globo es solo desde la pantalla. Lo primero que dice desde la pantalla: *«Si vas a reunir a La Babosa, tenés que ir a ver a Jim y a Frames.»* Queda en la esquina inferior derecha. Clic en Wipi → *«¿Todo bien, Wipi?»* y opciones: ¿Qué hago ahora? (pista según el avance) · ¿Qué es la policía del arte? · Nada. Seguí fumando. Un clic sobre ella y Cristian le habla; Wipi contesta con una pista del objetivo del momento.
 12. `Hablar` con Papá → **«¿Te acordás de un tango de un caballo?»**. Casi lo tararea y se le va. **Wipi:** *tenía un pendrive en ese cajón*.
-13. `Usar` el cajón del mueble. — *«El pendrive de tangos de mi papá. Me lo llevo.»*
+13. `Usar` el cajón del mueble. 📗 Se ve el cajón abierto con el **pendrive** (el mapa no está acá: vino de la morgue). — *«El pendrive de tangos de mi papá. Me lo llevo.»* Suena el sonido de recoger y va al inventario. Si se vuelve a abrir: *«Vacío. Lo único que valía la pena ya lo tengo.»*
 14. `Usar` el pendrive con el reproductor. 📗 Aparece el reproductor con el pendrive enchufado (*LOADING MP3 FROM USB*): la barra se llena de a diez, con un pitido por tramo, y suena un pitido doble al 100 %. — *«Listo. Tangos cargados.»* 📗 El pendrive vuelve al inventario. Si se repite: *«Ya tiene los tangos cargados.»*
 15. `Usar` el reproductor con el **parlante** y elegir un tango. **Papá:** *«¡Qué hermoso! Apagá esa tele de porquería, hijo.»* Cristian apaga la tele con el botón rojo. Papá recupera la memoria.
 16. `Hablar` con Papá → el tango del caballo. — *«Por una cabeza. Gardel.»* **Wipi:** *«¡Esa!»*
-17. `Agarrar` el control de la mesita. — *«Llevátelo. No la prendo más.»* `Usar` el control en el inventario: salen **dos pilas AA** y queda el **control sin pilas**. *(Si no se hace ahora, se vuelve después.)*
+17. *(Antes, en cualquier momento)* `Mirar` el control: 📗 *«El control de la tele. El cetro de papá. Es tan viejo que todavía anda con dos pilas AA.»* (prende `SabeControlConPilas`). Si se lo quiere `Agarrar` mientras papá mira la tele: *«No lo toques, hijo, que estoy mirando la tele. Están por presentar el nuevo video de Kelin Duma.»* Desde ahí, `Hablar` con Papá tiene **«Pa, ¿me prestás el control remoto?»** — *«¿Justo ahora, hijo? Están presentando el nuevo video de Kelin Duma.» «Sin control me quedo a merced de la tele.»* — **Cristian:** *«Ya estás a merced de la tele, pa.»* La opción se apaga cuando papá recupera la memoria.
+    `Agarrar` el control de la mesita. — *«Llevátelo. No la prendo más.»* `Usar` el control en el inventario: salen **dos pilas AA** y queda el **control sin pilas**. *(Si no se hace ahora, se vuelve después.)*
 
 ## Mapa grande → Papá
 
@@ -244,3 +245,41 @@ Después de la charla de la camioneta, Agarrar lo levanta directo, sin preguntar
 - **Wipi se queda al teléfono** hasta tener el gasoil: `Agarrar` a Wipi solo funciona con el bidón lleno **o** con la camioneta ya cargada (`CamionetaConGasoil`). Antes, si se cargaba la camioneta primero, Wipi quedaba atrapado y la camioneta no salía: un dead end.
 - **Bidón lleno:** *«Listo, ya tenemos el gasoil. Ahora, a buscar a Wipi.»* La camioneta sigue sin salir mientras Wipi esté al teléfono (*«¿Y Wipi? Sigue atendiendo el teléfono en lo de Jim…»*).
 
+### Living, mapa grande, HUD de Wipi y camioneta (autor, 2026-11-28) 📗 — aplicado en Unity
+
+- **Prueba de Wipi:** la frase *«a todos los que volvieron el Evento les borró la memoria»* no se entendía (¿volvieron de dónde?). Ahora: *«Aunque… dicen que el Evento les borró la memoria a todos. Por las dudas, una prueba: ¿quién es Charly García?»*
+- **Clic en Wipi sin que Cristian camine:** el menú `WipiHUD` tenía como borde un `RectTransform` copiado de otro menú (ConstantID 704201, que no existe en su prefab), así que AC no sabía que el mouse estaba sobre Wipi y el clic llegaba también a la escena. El borde ahora es el botón `Wipi` del prefab.
+- **López Lecube resaltado pero gris:** `MapaGrande_mostrar_LopezLecube` ahora apaga `GrisLopezLecube` antes de resaltar, y `Examinar_mapa_grande` deja López Lecube en color desde que Wipi lo marca (`LopezLecubeEnMapa`). La Tapera sigue en gris hasta `CamionetaConGasoil`.
+- **Control de papá:** `Mirar` dice que anda con dos pilas AA y prende la global `SabeControlConPilas` (registrada en `saberes.json`). `Agarrar` antes de que papá recupere la memoria: *«No lo toques, hijo, que estoy mirando la tele. Están por presentar el nuevo video de Kelin Duma.»* Opción nueva en la charla de Papá (id 3, «Pa, ¿me prestás el control remoto?»), prendida por `Papá: Hablar` si `SabeControlConPilas` y apagada si `PapaRecuerda`.
+- **Camioneta sin permiso:** *«Antes de usarla, se la tengo que pedir a papá.»*
+
+
+### Servilleta del BAR 27 (autor, 2026-11-28) 📗 — aplicado en Unity
+
+- ~~Cristian arranca el juego con la servilleta en el inventario.~~ **Cambiado el mismo día (autor, 2026-11-28):** el inventario arranca **vacío**; la servilleta sale del cajón de pertenencias 37 de la morgue y Cristian la lee entera en voz alta. Ver la sección siguiente y `output/items/item_servilleta/item_servilleta.md`.
+- Clic derecho → se abre en grande (menú `Servilleta`, `UI/Servilleta/ServilletaUI.prefab`, lista `Inventario/Examinar_servilleta`). La primera vez: *«Estas son las instrucciones que me dejaron los del BAR 27.»*
+- Seis pasos; cada uno se **tacha con birome** cuando se cumple (globales `ServilletaPaso1`…`ServilletaPaso6`, elementos `Tachado1`…`Tachado6`). Hoy solo está cableado el **paso 1: se tacha al llegar a Felipe Solá** (primera acción del OnStart de las seis escenas del pueblo). Los pasos 2 a 6 quedan listos para cablear cuando existan esos tramos: basta con poner su variable en sí.
+
+### Inventario inicial, cajón 37 de la morgue y cajón de papá (autor, 2026-11-28) 📗 — aplicado en Unity
+
+- **Al despertar, Cristian no tiene nada en el inventario.** El MP3 y la servilleta dejaron de arrancar cargados (`carryOnStart` apagado).
+- **Cajón de pertenencias 37 (morgue)**, imagen `cajon-interior-pertenencias-cristian-v2.png` (MP3, servilleta, billetera y mapa), lista `Morgue/Cajonera_Abrir`. Se ve el cajón con todo adentro y después cada objeto en grande (menú `ItemGrande`) mientras Cristian lo comenta:
+  1. MP3: *«¿Y este MP3? Parece que lo modificaron.»*
+  2. Billetera: *«La billetera… mm, vacía.»*
+  3. Mapa: *«Y el mapa de los alrededores. Lo voy a necesitar.»*
+  4. Servilleta: se abre la servilleta (menú `Servilleta`, sin tachados) y Cristian dice *«Estas son las instrucciones que me dejaron los del BAR 27.»* y **lee los seis pasos uno por uno**, con la PD. Queda `ServilletaLeida` en sí.
+
+  Después suena el sonido de recoger, **los cuatro entran juntos** al inventario y queda el cajón vacío.
+- **Ya no hay llaves ni celular** (autor, 2026-11-28; un rato antes eran «llaves del departamento» y «celular roto»). La puerta de la casa de los padres no pide llave. La camilla de la morgue, que antes pedía las llaves para dejarse arrastrar, ahora pide la servilleta.
+- **Las instrucciones de la servilleta** (texto vigente):
+  1. Buscá a Wipi en la casa de tus papás, en Felipe Solá. Sí, la planta. Es el único al que el Evento no le borró nada, y sabe cosas que te van a servir.
+  2. Conseguí los instrumentos y los amplificadores.
+  3. Reuní a tu vieja banda, La Babosa.
+  4. Graben una canción que valga la pena.
+  5. Metete en la radio desde donde transmite Kelin Duma y pasá tu canción al aire, para que el mundo vuelva a escuchar música de verdad. (Y nosotros volvemos a cobrar.)
+  6. Después rompé la antena que provocó el Evento, así no le vuelve a borrar la música a nadie.
+
+  PD: No la pierdas, que no tenemos otra servilleta. — J. J. J.
+- **MP3, `Examinar`:** después de la frase de siempre agrega *«Atrás tiene unas instrucciones chiquitas: «Para des-kelindumizar un parlante: elegí una canción, apretá el rayo y tocá el parlante.»»*
+- **Cajón de papá (living):** solo el pendrive (imagen `cajon_abierto_con_pendrive.png`). El mapa **no** está ahí.
+- **Probar una escena del pueblo directamente:** el OnStart de las seis escenas corre `Inventario/Inventario_reponer`: si Cristian no tiene la servilleta, le da MP3, billetera, servilleta y mapa.

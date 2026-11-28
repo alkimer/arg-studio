@@ -60,6 +60,36 @@ agonía.
 🟡 **Pide una línea de Tocho al encontrarla** — el jugador va a notar que no debería estar ahí, y esa
 línea es un regalo, no un parche.
 
+### Cómo quedó en Unity (autor, 2026-11-28) 📗
+
+Esto **manda sobre la tabla de arriba** en lo que se contradiga:
+
+- **Al despertar, el inventario está vacío.**
+- El cajón de pertenencias de Cristian es el **37** (de 50, cajonera con teclado). Imagen:
+  `output/escenarios/esc_morgue_penna/cajon-interior-pertenencias-cristian-v2.png`.
+- Al abrirlo, cada objeto se muestra en grande y Cristian lo comenta:
+  1. MP3: *«¿Y este MP3? Parece que lo modificaron.»*
+  2. Billetera: *«La billetera… mm, vacía.»*
+  3. Mapa: *«Y el mapa de los alrededores. Lo voy a necesitar.»*
+  4. Servilleta: se abre en pantalla. Cristian dice *«Estas son las instrucciones que me dejaron los
+     del BAR 27.»* y **lee las seis, una por una**:
+     1. Buscá a Wipi en la casa de tus papás, en Felipe Solá. Sí, la planta. Es el único al que el Evento
+        no le borró nada, y sabe cosas que te van a servir.
+     2. Conseguí los instrumentos y los amplificadores.
+     3. Reuní a tu vieja banda, La Babosa.
+     4. Graben una canción que valga la pena.
+     5. Metete en la radio desde donde transmite Kelin Duma y pasá tu canción al aire, para que el mundo
+        vuelva a escuchar música de verdad. (Y nosotros volvemos a cobrar.)
+     6. Después rompé la antena que provocó el Evento, así no le vuelve a borrar la música a nadie.
+
+     PD: No la pierdas, que no tenemos otra servilleta. — J. J. J.
+- Los cuatro objetos entran **juntos** al inventario con el sonido de recoger.
+- **No hay llaves ni celular** (autor, 2026-11-28). La casa de sus papás no necesita llave.
+- La camilla (`Camilla derecha: Arrastrar`) ya no pide las llaves: pide la servilleta, y si falta Cristian
+  dice *«Si me voy a ir de acá, no me voy sin mis cosas. La billetera, el MP3… tienen que estar guardados
+  en algún lado.»*
+- Ficha de la servilleta: `output/items/item_servilleta/item_servilleta.md`.
+
 ---
 
 ## Nodo 2 · `pz_leer_la_planilla` 📗 **APROBADO** — cadena 1

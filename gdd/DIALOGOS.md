@@ -7,6 +7,14 @@
 > **Al elegirla** = variables, inventario y opciones que cambia (lo que pasa dentro de la opción).
 > Los saberes de Cristian se registran en `gdd/saberes.json`.
 
+## ⚠️ Avisos
+
+- Diálogos: la variable `ServilletaPaso2` se consulta (assets/Examinar_servilleta) pero ninguna lista la activa
+- Diálogos: la variable `ServilletaPaso3` se consulta (assets/Examinar_servilleta) pero ninguna lista la activa
+- Diálogos: la variable `ServilletaPaso4` se consulta (assets/Examinar_servilleta) pero ninguna lista la activa
+- Diálogos: la variable `ServilletaPaso5` se consulta (assets/Examinar_servilleta) pero ninguna lista la activa
+- Diálogos: la variable `ServilletaPaso6` se consulta (assets/Examinar_servilleta) pero ninguna lista la activa
+
 ## CasaJimExterior
 
 ### Llamada: cuánto
@@ -81,6 +89,7 @@
 |---|---|---|---|
 | 0 | ¿Te acordás de un tango de un caballo? | `WipiContoTapera` (lo prende *Papá: Hablar*) | — |
 | 2 | Pa, ¿me prestás la camioneta? | `NecesitaTransporte` (lo prende *Papá: Hablar*) | `PapaPrestoCamioncito` = sí *(si `PapaRecuerda` y NO `PapaPrestoCamioncito`)* |
+| 3 | Pa, ¿me prestás el control remoto? | NO `PapaRecuerda` y `SabeControlConPilas` (lo prende *Papá: Hablar*); se apaga en Papá: Hablar | — |
 | 1 | Nada, pa. Seguí mirando. | siempre | — |
 
 ### Wipi: charla
@@ -137,7 +146,7 @@
 | 12 | `CasaPadresReencuentroVisto` | CasaPadresCristianFrente/Puerta: Usar Llaves | CasaPadresCristianFrente/Puerta: Usar Llaves |  |
 | 13 | `MP3 Tangos` | — | assets/Examinar_reproductor |  |
 | 14 | `MP3 carpeta sonando` | — | — |  |
-| 15 | `PapaRecuerda` | CasaPadresCristianInterior/Papá escucha el parlante | CasaPadresCristianInterior/Control: Agarrar, CasaPadresCristianInterior/Opción: camioneta, CasaPadresCristianInterior/Opción: tango del caballo, CasaPadresCristianInterior/Papá: Mirar, CasaPadresCristianInterior/Parlante: suena un tema, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
+| 15 | `PapaRecuerda` | CasaPadresCristianInterior/Papá escucha el parlante | CasaPadresCristianInterior/Control: Agarrar, CasaPadresCristianInterior/Opción: camioneta, CasaPadresCristianInterior/Opción: tango del caballo, CasaPadresCristianInterior/Papá: Hablar, CasaPadresCristianInterior/Papá: Mirar, CasaPadresCristianInterior/Parlante: suena un tema, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
 | 16 | `PendriveAgarrado` | CasaPadresCristianInterior/Cajón: Usar | CasaPadresCristianInterior/Cajón: Usar |  |
 | 17 | `MP3 tema sonando` | — | CasaPadresCristianInterior/Papá escucha el parlante, CasaPadresCristianInterior/Parlante: suena un tema |  |
 | 18 | `PapaPidioApagarTele` | CasaPadresCristianInterior/Parlante: suena un tema | CasaPadresCristianInterior/Tele: Usar |  |
@@ -162,3 +171,11 @@
 | 37 | `WipiMandoALoDeJim` | assets/Wipi_pista_Jim | assets/Wipi_pista_Jim | Wipi le dijo que Jim vive comprando porquerías por internet y que lo visite para conseguir algo que pase el gasoil (Wipi_pista_Jim, después de fallar con el tanque de la ambulancia) |
 | 38 | `VioQueElTelefonoLoDistrae` | EstacionFelipeSola/Telefono: suena | EstacionFelipeSola/Telefono: suena | Cuando suena el teléfono del kiosco, el chofer larga todo y entra a atender: llamándolo se lo puede sacar de al lado de la ambulancia (Telefono: suena, la primera vez) |
 | 39 | `NumeroDiscado` | CasaJimExterior/Telefono publico: Usar, assets/Telefono_Llamar | CasaJimExterior/Telefono publico: Usar |  |
+| 40 | `SabeControlConPilas` | CasaPadresCristianInterior/Control: Mirar | CasaPadresCristianInterior/Papá: Hablar | Cristian miró el control de papá y vio que anda con dos pilas AA (living de la casa de los padres) |
+| 41 | `ServilletaLeida` | assets/Examinar_servilleta | assets/Examinar_servilleta |  |
+| 42 | `ServilletaPaso1` | CasaJimExterior/Cutscene: OnStart, CasaJimInterior/Cutscene: OnStart, CasaPadresCristianFrente/Cutscene: OnStart, CasaPadresCristianInterior/Cutscene: OnStart, EstacionFelipeSola/Cutscene: OnStart, PasilloCasaJim/Cutscene: OnStart | assets/Examinar_servilleta |  |
+| 43 | `ServilletaPaso2` | — | assets/Examinar_servilleta |  |
+| 44 | `ServilletaPaso3` | — | assets/Examinar_servilleta |  |
+| 45 | `ServilletaPaso4` | — | assets/Examinar_servilleta |  |
+| 46 | `ServilletaPaso5` | — | assets/Examinar_servilleta |  |
+| 47 | `ServilletaPaso6` | — | assets/Examinar_servilleta |  |

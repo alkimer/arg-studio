@@ -111,6 +111,16 @@
         "WipiEnTelefono",
         "LlamadaFallida"
       ]
+    },
+    {
+      "var": "SabeControlConPilas",
+      "que_sabe": "Cristian miró el control de papá y vio que anda con dos pilas AA (living de la casa de los padres)",
+      "palabras": [
+        "me prest[aá]s el control"
+      ],
+      "tambien_vale": [
+        "PapaRecuerda"
+      ]
     }
   ],
   "variables_externas": [

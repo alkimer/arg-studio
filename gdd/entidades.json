@@ -455,10 +455,12 @@
       "nombre": "Servilleta del BAR 27 — el diario de misión",
       "estado": "aprobado",
       "alias": [
-        "item_servilleta_contrato"
+        "item_servilleta_contrato",
+        "servilleta_bar_27"
       ],
       "inicial": false,
-      "nota": "2026-11-14 (autor): LA SERVILLETA DICE QUE EN LA CASA DE SUS PAPÁS EN FELIPE SOLÁ ESTÁ WIPI, QUE NO FUE AFECTADO POR EL EVENTO Y ES EL ÚNICO QUE PUEDE AYUDARLO A ENCONTRAR LA TAPERA. Ese es el motivo por el que Cristian va a Felipe Solá. Reemplaza el contenido anterior: la servilleta NOMBRA SOLO A WIPI (ni Palito ni López Lecube). Wipi es quien lo va a ayudar a conseguir instrumentos y a recuperar su vieja banda, que es el requisito para grabar LA CANCIÓN. 🟡 Redacción exacta a definir. || R21: ESTÁ EN EL PANTALÓN DE CRISTIAN. Aparece al vestirse, en pz_la_ropa — un solo puzzle le devuelve la ropa, las llaves y la misión. Y como el pantalón estuvo guardado en el cajón 14 del hospital, la servilleta no debería estar ahí: ES LA PRUEBA FÍSICA DE QUE EL BAR 27 PASÓ DE VERDAD y no fue una alucinación de agonía. 🟡 Pide una línea de Tocho al encontrarla."
+      "imagen": "output/items/item_servilleta/servilleta-bar-27-instrucciones-en.png",
+      "nota": "2026-11-28 (autor), CAMBIO: la servilleta YA NO está en el inventario al despertar. Cristian no tiene NADA hasta abrir su cajón de pertenencias (37) en la morgue; ahí recoge juntos el MP3, la billetera vacía, la servilleta y el mapa de los alrededores (cambio del autor, mismo día: ya no hay llaves ni celular). Al abrirlo cada objeto se muestra en grande y Cristian lo comenta; la servilleta se abre en pantalla y Cristian LEE EN VOZ ALTA las seis instrucciones (ServilletaLeida=41 queda en true). INSTRUCCIONES VIGENTES (texto aprobado): 1. Buscá a Wipi en la casa de tus papás, en Felipe Solá. Sí, la planta. Es el único al que el Evento no le borró nada, y sabe cosas que te van a servir. 2. Conseguí los instrumentos y los amplificadores. 3. Reuní a tu vieja banda, La Babosa. 4. Graben una canción que valga la pena. 5. Metete en la radio desde donde transmite Kelin Duma y pasá tu canción al aire, para que el mundo vuelva a escuchar música de verdad. (Y nosotros volvemos a cobrar.) 6. Después rompé la antena que provocó el Evento, así no le vuelve a borrar la música a nadie. PD: No la pierdas, que no tenemos otra servilleta. — J. J. J. Ficha completa: output/items/item_servilleta/item_servilleta.md. || 2026-11-28 (autor), implementado en Unity: Cristian EMPIEZA EL JUEGO con la servilleta en el inventario (ítem AC 20, como el MP3); reemplaza 'en el pantalón' de R21. Texto del autor, seis pasos: 1) Buscá a Wipi en la casa de tus papás, en Felipe Solá (sí, la planta; el Evento no le borró nada). 2) Conseguí los instrumentos y los amplificadores. 3) Reuní a tu vieja banda, La Babosa. 4) Graben una canción que valga la pena. 5) Metete en la radio de Kelin Duma y pasá tu canción al aire (y nosotros volvemos a cobrar). 6) Después rompé la antena que provocó el Evento. PD: No la pierdas, que no tenemos otra servilleta. — J. J. J. Orden 5→6 elegido para no transmitir por una antena rota. La imagen vigente está en inglés (output/items/item_servilleta/servilleta-bar-27-instrucciones-en.png). Cada paso se tacha cuando se cumple (globales ServilletaPaso1..6, ids 42-47; menú AC Servilleta con elementos Tachado1..6). Paso 1 se tacha al llegar a Felipe Solá (OnStart de las seis escenas del pueblo). Primera vez que se examina: «Estas son las instrucciones que me dejaron los del BAR 27.» (ServilletaLeida, id 41). || 2026-11-14 (autor): LA SERVILLETA DICE QUE EN LA CASA DE SUS PAPÁS EN FELIPE SOLÁ ESTÁ WIPI, QUE NO FUE AFECTADO POR EL EVENTO Y ES EL ÚNICO QUE PUEDE AYUDARLO A ENCONTRAR LA TAPERA. Ese es el motivo por el que Cristian va a Felipe Solá. Reemplaza el contenido anterior: la servilleta NOMBRA SOLO A WIPI (ni Palito ni López Lecube). Wipi es quien lo va a ayudar a conseguir instrumentos y a recuperar su vieja banda, que es el requisito para grabar LA CANCIÓN. 2026-11-28 (autor): la servilleta contiene seis instrucciones firmadas por J. J. J. Buscar a Wipi, conseguir instrumentos y amplificadores, reunir a La Babosa, grabar una canción, pasarla al aire en la radio de Kelin Duma y después romper la antena que provocó el Evento. La imagen del ítem contiene la redacción completa en inglés. || R21: ESTÁ EN EL PANTALÓN DE CRISTIAN. Aparece al vestirse, en pz_la_ropa — un solo puzzle le devuelve la ropa, las llaves y la misión. Y como el pantalón estuvo guardado en el cajón 14 del hospital, la servilleta no debería estar ahí: ES LA PRUEBA FÍSICA DE QUE EL BAR 27 PASÓ DE VERDAD y no fue una alucinación de agonía. 🟡 Pide una línea de Tocho al encontrarla."
     },
     "item_etiqueta_cristian": {
       "nombre": "Etiqueta de óbito — CRISTIAN GUTIÉRREZ",
@@ -479,10 +481,10 @@
       "nota": "Cayó con pz_los_zapatos: va vestido (R19)."
     },
     "item_llaves_casa": {
-      "nombre": "Llaves de la casa de los padres",
-      "estado": "aprobado",
+      "nombre": "Llaves del departamento de Cristian",
+      "estado": "descartado",
       "inicial": false,
-      "nota": "Salen del cajón de pertenencias 14, no del bolsillo: la justificación R9 murió cuando R14 estableció que despierta desnudo. Abren la casa de Felipe Solá."
+      "nota": "2026-11-28 (autor): DESCARTADO. Cristian no tiene llaves (ni de la casa de los padres ni de su departamento) y la casa de sus papás se abre sin llave. El cajón de pertenencias de la morgue trae solo MP3, billetera vacía, servilleta y mapa. El celular roto también salió. || 2026-11-28 (autor): son las llaves DE SU DEPARTAMENTO, no de la casa de los padres. Cristian NO necesita llaves para entrar a la casa de sus papás en Felipe Solá. Salen del cajón de pertenencias 37 de la morgue (ítem AC 6, 'Llaves'). Examinar: «Las llaves de mi departamento. Por ahora no me sirven de nada.» || Salen del cajón de pertenencias 14, no del bolsillo: la justificación R9 murió cuando R14 estableció que despierta desnudo. Abren la casa de Felipe Solá."
     },
     "item_material_babosa": {
       "nombre": "Material de La Babosa — pósters, fotos, créditos",
@@ -571,9 +573,9 @@
     "item_mp3": {
       "nombre": "Reproductor MP3 de Cristian (también \"el MP4\": mismo aparato)",
       "estado": "aprobado",
-      "inicial": true,
+      "inicial": false,
       "terminal": true,
-      "nota": "MP3 y MP4 son el mismo aparato, decidido por el autor el 2026-11-05. 2026-11-05, pedido y decidido por el autor. Cristian lo tiene desde el arranque. Lee StreamingAssets/Musica/<Artista>/<tema>.mp3. No tiene parlante propio (decisión del autor, 2026-11-05): es un control remoto de los parlantes hackeados de la escena, y sin ninguno el tema queda seleccionado y no suena. Con el rayo hackea parlantes: Kelin Duma se apaga y suena el tema elegido, se guarda en la partida y se puede volver a cambiar. Implementado en Unity (item 9 de AC, menú ReproductorMP3). Todas las canciones disponibles desde el inicio por ahora; las tarjetas de memoria podrían restringirlas más adelante."
+      "nota": "2026-11-28 (autor): ya no está desde el arranque; sale del cajón de pertenencias 37 de la morgue junto con el resto («¿Y este MP3? Parece que lo modificaron.»). Examinar agrega: «Atrás tiene unas instrucciones chiquitas: Para des-kelindumizar un parlante: elegí una canción, apretá el rayo y tocá el parlante.» || MP3 y MP4 son el mismo aparato, decidido por el autor el 2026-11-05. 2026-11-05, pedido y decidido por el autor. Cristian lo tiene desde el arranque. Lee StreamingAssets/Musica/<Artista>/<tema>.mp3. No tiene parlante propio (decisión del autor, 2026-11-05): es un control remoto de los parlantes hackeados de la escena, y sin ninguno el tema queda seleccionado y no suena. Con el rayo hackea parlantes: Kelin Duma se apaga y suena el tema elegido, se guarda en la partida y se puede volver a cambiar. Implementado en Unity (item 9 de AC, menú ReproductorMP3). Todas las canciones disponibles desde el inicio por ahora; las tarjetas de memoria podrían restringirlas más adelante."
     },
     "item_pin_guitarra_electrica": {
       "nombre": "pin guitarra electrica",
@@ -906,9 +908,7 @@
       "escenario": "esc_casa_padres_cristian_frente",
       "dificultad": "facil",
       "cadena": 2,
-      "items_requeridos": [
-        "item_llaves_casa"
-      ],
+      "items_requeridos": [],
       "desbloquea": [
         "pz_por_una_cabeza"
       ],
@@ -916,7 +916,8 @@
       "items_otorgados": [
         "item_pendrive",
         "item_bidon"
-      ]
+      ],
+      "nota": "2026-11-28 (autor): Cristian NO necesita llaves para entrar a la casa de sus papás; las llaves que tiene son de su departamento. || "
     },
     "pz_la_tablatura": {
       "nombre": "El código es un riff",
@@ -966,14 +967,14 @@
         "item_etiqueta_cristian"
       ],
       "items_otorgados": [
-        "item_llaves_casa",
-        "item_servilleta"
+        "item_servilleta",
+        "item_mp3"
       ],
       "desbloquea": [
         "pz_la_placa"
       ],
       "ficha": "gdd/walkthroughs/morgue_v2.md",
-      "nota": "Bloqueante duro: desnudo no hace nada. El número del cajón de pertenencias está en su propia etiqueta de óbito. Enseña Mirar, Abrir y Usar sin un cartel de tutorial. En el cajón, como color sin id: la billetera vacía y el celular sin batería. APROBADO por el autor 2026-08-27 (R18). La ropa no es item de inventario sino un cambio de estado (hay techo de 10 items en el demo)."
+      "nota": "2026-11-28 (autor), en Unity: el cajón de pertenencias de Cristian es el 37 y entrega juntos MP3, billetera vacía, servilleta y mapa (sin llaves ni celular, autor 2026-11-28). || Bloqueante duro: desnudo no hace nada. El número del cajón de pertenencias está en su propia etiqueta de óbito. Enseña Mirar, Abrir y Usar sin un cartel de tutorial. En el cajón, como color sin id: la billetera vacía y el celular sin batería. APROBADO por el autor 2026-08-27 (R18). La ropa no es item de inventario sino un cambio de estado (hay techo de 10 items en el demo)."
     },
     "pz_la_placa": {
       "nombre": "La placa de peso",
