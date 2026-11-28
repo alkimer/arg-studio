@@ -43,7 +43,7 @@ por una antena rota no se puede transmitir.
 
 ## Lo que dice Cristian al abrir el cajón 37
 
-1. MP3: «¿Y este MP3? Parece que lo modificaron.»
+1. MP3: «¿Y este MP3? Parece que lo modificaron. Tiene unas indicaciones en letra chica… Después lo leo con detenimiento.»
 2. Billetera: «La billetera… mm, vacía.»
 3. Mapa: «Y el mapa de los alrededores. Lo voy a necesitar.»
 4. Servilleta: «Estas son las instrucciones que me dejaron los del BAR 27.», y lee los seis pasos y la PD.

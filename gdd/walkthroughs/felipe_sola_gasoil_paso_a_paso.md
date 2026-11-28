@@ -264,7 +264,7 @@ Después de la charla de la camioneta, Agarrar lo levanta directo, sin preguntar
 
 - **Al despertar, Cristian no tiene nada en el inventario.** El MP3 y la servilleta dejaron de arrancar cargados (`carryOnStart` apagado).
 - **Cajón de pertenencias 37 (morgue)**, imagen `cajon-interior-pertenencias-cristian-v2.png` (MP3, servilleta, billetera y mapa), lista `Morgue/Cajonera_Abrir`. Se ve el cajón con todo adentro y después cada objeto en grande (menú `ItemGrande`) mientras Cristian lo comenta:
-  1. MP3: *«¿Y este MP3? Parece que lo modificaron.»*
+  1. MP3: *«¿Y este MP3? Parece que lo modificaron. Tiene unas indicaciones en letra chica… Después lo leo con detenimiento.»*
   2. Billetera: *«La billetera… mm, vacía.»*
   3. Mapa: *«Y el mapa de los alrededores. Lo voy a necesitar.»*
   4. Servilleta: se abre la servilleta (menú `Servilleta`, sin tachados) y Cristian dice *«Estas son las instrucciones que me dejaron los del BAR 27.»* y **lee los seis pasos uno por uno**, con la PD. Queda `ServilletaLeida` en sí.
@@ -280,6 +280,16 @@ Después de la charla de la camioneta, Agarrar lo levanta directo, sin preguntar
   6. Después rompé la antena que provocó el Evento, así no le vuelve a borrar la música a nadie.
 
   PD: No la pierdas, que no tenemos otra servilleta. — J. J. J.
-- **MP3, `Examinar`:** después de la frase de siempre agrega *«Atrás tiene unas instrucciones chiquitas: «Para des-kelindumizar un parlante: elegí una canción, apretá el rayo y tocá el parlante.»»*
+- **MP3, `Examinar`:** después de la frase de siempre agrega *«Hay letras chicas atrás… Dice que permite des-kelindumizar parlantes: «Elegí una canción, apretá el rayo y después tocá el parlante.»»*
+- **Ritmo del cajón 37:** cada objeto queda 2,5 s más y cada renglón de la servilleta 1,5 s más (token `[wait:X]` al final de la línea, el subtítulo sigue en pantalla).
 - **Cajón de papá (living):** solo el pendrive (imagen `cajon_abierto_con_pendrive.png`). El mapa **no** está ahí.
 - **Probar una escena del pueblo directamente:** el OnStart de las seis escenas corre `Inventario/Inventario_reponer`: si Cristian no tiene la servilleta, le da MP3, billetera, servilleta y mapa.
+
+### Mapa grande según dónde está Cristian (autor, 2026-11-28) 📗 — aplicado en Unity
+
+- Global nueva **`EnFelipeSola`** (id 48), falsa al arrancar. La prende `Inventario/Inventario_reponer`, que corre en el OnStart de las seis escenas del pueblo.
+- **En Bahía Blanca** (morgue): la púa naranja marca **Bahía Blanca**, que se ve en color; **Felipe Solá** queda habilitado y al tocarlo: *«Son 150 kilómetros. Necesito que alguien me lleve.»* (lista `Inventario/MapaGrande_FelipeSola`).
+- **En Felipe Solá:** como antes, púa en Felipe Solá y Bahía Blanca en gris; Felipe Solá no se puede tocar.
+- Menú `MapaGrande`: elementos nuevos `PuaFelipeSola`, `PuaBahia`, `GrisBahia` y el botón `FelipeSola` (prefab `UI/MapaGrandeUI.prefab`: `Pua Bahia` y `FelipeSola` nuevos). `Examinar_mapa_grande` elige cuáles mostrar según `EnFelipeSola`; `Inventario_reponer` los deja en el estado de Felipe Solá para cuando Wipi abre el mapa desde una charla.
+- ⚠️ Si alguna vez Cristian vuelve a Bahía, esa escena tiene que poner `EnFelipeSola` en falso.
+- **Cartel «Ir a…» en los mapas** (autor, 2026-11-28): al pasar el mouse sobre un destino habilitado, el cursor cambia al ícono **Ir** y el cartel dice adónde se va. Mapa del pueblo: *«Ir a la casa de mis papás»*, *«Ir a la estación de servicio»*, *«Ir a lo de Jim»*; el lugar donde Cristian ya está conserva su nombre. Mapa grande: *«Ir a López Lecube»*, *«Ir a Felipe Solá»*.

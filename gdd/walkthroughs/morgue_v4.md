@@ -68,7 +68,7 @@ Esto **manda sobre la tabla de arriba** en lo que se contradiga:
 - El cajón de pertenencias de Cristian es el **37** (de 50, cajonera con teclado). Imagen:
   `output/escenarios/esc_morgue_penna/cajon-interior-pertenencias-cristian-v2.png`.
 - Al abrirlo, cada objeto se muestra en grande y Cristian lo comenta:
-  1. MP3: *«¿Y este MP3? Parece que lo modificaron.»*
+  1. MP3: *«¿Y este MP3? Parece que lo modificaron. Tiene unas indicaciones en letra chica… Después lo leo con detenimiento.»* *Examinar* el MP3 después: *«Hay letras chicas atrás… Dice que permite des-kelindumizar parlantes: «Elegí una canción, apretá el rayo y después tocá el parlante.»»*
   2. Billetera: *«La billetera… mm, vacía.»*
   3. Mapa: *«Y el mapa de los alrededores. Lo voy a necesitar.»*
   4. Servilleta: se abre en pantalla. Cristian dice *«Estas son las instrucciones que me dejaron los
@@ -88,6 +88,9 @@ Esto **manda sobre la tabla de arriba** en lo que se contradiga:
 - La camilla (`Camilla derecha: Arrastrar`) ya no pide las llaves: pide la servilleta, y si falta Cristian
   dice *«Si me voy a ir de acá, no me voy sin mis cosas. La billetera, el MP3… tienen que estar guardados
   en algún lado.»*
+- **`Usar` la cajonera:** Cristian camina hasta el costado del mueble (`Marker2D: cajonera`) y recién ahí dice *«¡Uff, son 50 cajones! ¿Cuál querés abrir?»* y aparece el teclado.
+- **Ritmo:** cada objeto queda 2,5 s más en pantalla y cada renglón de la servilleta 1,5 s más (token `[wait:X]` al final de la línea; el subtítulo sigue visible).
+- **Mapa grande en Bahía Blanca** (autor, 2026-11-28): Cristian está en Bahía, así que la púa naranja marca Bahía Blanca (en color) y Felipe Solá aparece habilitado; al tocarlo: *«Son 150 kilómetros. Necesito que alguien me lleve.»* Ver el paso a paso de Felipe Solá.
 - Ficha de la servilleta: `output/items/item_servilleta/item_servilleta.md`.
 
 ---

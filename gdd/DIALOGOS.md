@@ -179,3 +179,4 @@
 | 45 | `ServilletaPaso4` | — | assets/Examinar_servilleta |  |
 | 46 | `ServilletaPaso5` | — | assets/Examinar_servilleta |  |
 | 47 | `ServilletaPaso6` | — | assets/Examinar_servilleta |  |
+| 48 | `EnFelipeSola` | assets/Inventario_reponer | assets/Examinar_mapa_grande |  |
