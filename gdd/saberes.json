@@ -3,9 +3,10 @@
   "saberes": [
     {
       "var": "WipiContoTapera",
-      "que_sabe": "Wipi le contó de La Tapera y del tango del caballo que el papá recuerda (el gusto del papá por el tango en general no cuenta: Cristian lo sabe de siempre)",
+      "que_sabe": "Wipi le contó de La Tapera y del tango de la carrera de caballos que el papá recuerda (el gusto del papá por el tango en general no cuenta: Cristian lo sabe de siempre)",
       "palabras": [
         "tango (de un|del) caballo",
+        "carrera de caballos",
         "\\btapera",
         "\\borganos?\\b"
       ],
