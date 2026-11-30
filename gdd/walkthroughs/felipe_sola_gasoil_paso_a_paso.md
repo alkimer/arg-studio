@@ -90,7 +90,7 @@
 36. *(Opcional)* `Examinar` la bomba: carcasa plana, dos mangueras, **dos pilas AA**.
 37. `Mirar` o `Examinar` la **pata chueca de la mesa**. — 📗 *«El piso es plano, pero la pata es más corta que el resto… Necesita algo que la sostenga, si no, se cae todo.»* (Siempre dice esto.)
     `Usar` la **billetera** con la pata chueca. — 📗 *«Sin un billete, pero dura de recibos y tarjetas viejas: tiene el mismo alto que la bombita.»* **Frames:** *«Sacala tranquilo, yo te sostengo la mesa.»* Se hace el cambio y Frames pega el grito cuidando el mate: *«¡EL MATE!»* → *«…Disculpá. Me puse nervioso. Ahora sí.»* La billetera queda sosteniendo la pata y **la bomba va al inventario** (titila al entrar). **Jim:** *«Firme. Ni se mueve. Llevate la bomba, es tuya.»*
-    *(Si se intenta con el control: «Del control solo me sirven las pilas.»)*
+    *(Si se intenta con el control o el control sin pilas: «El plástico es muy finito y baila debajo de la pata. Del control solo me sirven las pilas.»)*
 38. `Usar` las pilas con la bomba. *Bzzzz.* Bomba lista.
 39. `Usar` la bomba con el bidón. La manguera corta va al pico. **Equipo de extracción listo.**
 

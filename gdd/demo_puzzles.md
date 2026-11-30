@@ -1,5 +1,7 @@
 # Puzzles del MODO DEMO — diseño
 
+> 📗 **CORTE OFICIAL DE LA DEMO (autor, 2026-11-30):** La demo jugable actual va desde la Morgue del Penna, pasa por todo el tramo de Felipe Solá (`gdd/walkthroughs/felipe_sola_gasoil_paso_a_paso.md`) y **termina en la Iglesia de López Lecube (`esc_iglesia_lopez_lecube`) justo cuando Cristian toca correctamente las notas en el órgano (`pz_el_organo`) y se abre la puerta secreta**. Los tramos de La Tapera, La Sede y el Cementerio descritos más abajo pasan al juego completo después del corte de la demo.
+>
 > Calibrado contra `gdd/referencias/benchmark.md`.
 > Estado: 🟡 **propuesta completa, sin aprobar.** Para discutir e iterar.
 >

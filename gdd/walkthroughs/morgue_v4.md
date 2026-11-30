@@ -76,7 +76,7 @@ Esto **manda sobre la tabla de arriba** en lo que se contradiga:
 - **No hay llaves ni celular** (autor, 2026-11-28). La casa de sus papás no necesita llave.
 - La camilla (`Camilla derecha: Arrastrar`) ya no pide las llaves: pide la servilleta, y si falta Cristian
   dice *«Si me voy a ir de acá, no me voy sin mis cosas. La billetera, el MP3… tienen que estar guardados
-  en algún lado.»*
+  en algún lado.»* *(2026-11-30: corregido en `Morgue.unity` el `skipAction: -1` → `1` de `1297410634` para que esta pista suene siempre que se intente arrastrar la camilla antes de abrir el cajón 37, y limpiados los últimos «en principio» en `Morgue.unity` e `Intercomunicador_Ready.asset`.)*
 - **`Usar` la cajonera:** Cristian camina hasta el costado del mueble (`Marker2D: cajonera`) y recién ahí dice *«¡Uff, son 50 cajones! ¿Cuál querés abrir?»* y aparece el teclado.
 - **Ritmo:** cada objeto y línea corta del cajón 37 queda 1,2 s en pantalla (`[wait:1.2]`), sin recitar los seis renglones de la servilleta uno por uno.
 - **Mapa grande en Bahía Blanca** (autor, 2026-11-28): Cristian está en Bahía, así que la púa naranja marca Bahía Blanca (en color) y Felipe Solá aparece habilitado; al tocarlo: *«Son 150 kilómetros. Necesito que alguien me lleve.»* Ver el paso a paso de Felipe Solá.

@@ -1,5 +1,7 @@
 # MODO DEMO — versión reducida para fundraising
 
+> 📗 **CORTE OFICIAL DE LA DEMO (autor, 2026-11-30):** La demo abarca **Intro + BAR 27 → Morgue del Penna → Felipe Solá (Casa de los padres, Estación de servicio y Lo de Jim, incluyendo despertar a Papá Cristian con el tango y conseguir el gasoil) → Iglesia de López Lecube (`esc_iglesia_lopez_lecube`)**, y **corta exactamente cuando Cristian toca de forma correcta las notas de *Por una cabeza* en el órgano (`pz_el_organo`) y se abre la puerta secreta**. Este recorte ya demuestra el loop central del juego (despertar a un amnésico con música real) y cierra en un *cliffhanger* musical. La Tapera, La Sede y el Cementerio quedan para el juego completo tras el corte de la demo *(las menciones de abajo a cerrar en la tumba de Axel corresponden a las rondas históricas R8–R10)*.
+>
 > ⚫ **2026-11-14: Maira está descartada** (la batería de La Babosa es Jim) y **el bajista es Axel**.
 > Todo lo que este documento dice de Maira es histórico. La demo vigente (`morgue_v4.md`) ya no la
 > usaba desde la R21.

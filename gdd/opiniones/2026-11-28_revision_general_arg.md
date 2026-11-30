@@ -294,3 +294,36 @@ Al cruzar las secciones 2 a 7 del análisis original contra `REVISIÓN 1` y `REV
    - Confirmar el corte oficial del Demo (La Tapera como cierre recomendado).
    - Definir nombres/rasgos paródicos del BAR 27 por derechos de imagen.
    - Alinear la comunicación pública del proceso de arte/audio humano frente al prototipado (`#SAVETHEMUSIC`).
+
+---
+
+## REVISIÓN 3 — Verificación automatizada de C.1 / C.2, Unity CLI y Corte Oficial de la Demo (2026-11-30)
+
+### 1. Verificación técnica y simulación de juego completa (`C.1` y `C.2`)
+
+| Qué se verificó | Resultado y hallazgos corregidos |
+|---|---|
+| **Compilación C# real (`Assembly-CSharp.csproj`)** | `dotnet build` ejecutado contra las librerías de Unity `6000.6.0f1` y `AC.dll`: **`0` errores** en todo el proyecto (incluyendo `Assets/ARG2026/Scripts/Reproductor/ReproductorMP3.cs` y `Assets/ARG2026/Scripts/Reproductor/PantallaReproductor.cs`). |
+| **Auditoría de grafos en los 69 archivos `.unity` y `.asset`** | Se verificaron saltos `skipAction`, referencias a `Conversation` / `DialogueOption`, `ActionSpeech` y textos residuales. Se detectó y **corrigió un bug real en `Assets/ARG2026/Scenes/Morgue.unity`**: `Camilla derecha: Arrastrar` tenía `skipAction: -1` en la rama negativa de la servilleta (abortaba en silencio en vez de decir la pista *«no me voy sin mis cosas»*); quedó apuntando a `skipAction: 1`. También se limpiaron los últimos cuatro *«en principio»* que habían quedado en `Assets/ARG2026/Scenes/Morgue.unity` e `Assets/ARG2026/ActionLists/Morgue/Intercomunicador_Ready.asset`, más cuatro nodos huérfanos viejos en `Assets/ARG2026/Scenes/EstacionFelipeSola.unity`. |
+| **Detalles de `C.2` en Morgue y Taller de Jim** | • **Feedback de `READY` en Morgue:** Ya estaba implementado en `Assets/ARG2026/ActionLists/Morgue/Intercomunicador_Ready.asset` tanto para plataforma vacía como para peso con ficha equivocada (*«Peso hay, sí, pero el chip de la ficha no coincide con el traslado…»*).<br/>• **Control sin pilas en pata chueca:** En `Assets/ARG2026/Scenes/CasaJimInterior.unity` (`147781956`) ahora justifica físicamente por qué no sirve de calza: *«El plástico es muy finito y baila debajo de la pata. Del control solo me sirven las pilas.»*<br/>• **Arte de [planilla-traslados.png](../../output/escenarios/esc_morgue_penna/planilla-traslados.png):** La fila clave de Juan Pérez ya dice `28372505 · Felipe Sola · TODAY` (deducible al 100%). Solo quedan fechas `/2026` escritas a mano en cuatro filas secundarias de relleno, sin impacto en el puzzle (retocar la imagen solo si más adelante querés sacar todo número de año). |
+| **Simulación de punta a punta de 3 rutas completas** | Se corrió un intérprete de estado sobre los YAML reales de AC cubriendo: **(1) Ruta completa Morgue → Salida a López Lecube** (probando también errores: arrastrar camilla temprano, `READY` vacío y con ficha mal, rock antes de tango, cortar en la llamada e intentar irse en la camioneta sin levantar a Wipi del teléfono), **(2) Exploración temprana a lo de Jim antes de pisar la estación en seteo 2**, y **(3) Ruta rápida sin agarrar el bidón al inicio y eligiendo la excusa del trámite con Papá**. Las 3 rutas pasaron **al 100% sin bloqueos ni *dead ends***. |
+| **Unity CLI + `com.unity.pipeline`** | Se localizó el binario oficial en `/Applications/Unity Hub.app/Contents/Resources/unity` y se ejecutó `unity pipeline install` sobre `ARG2026`, dejando instalado `"com.unity.pipeline": "1.0.1"` en `Packages/manifest.json` (al reiniciar/recargar el Unity Editor abierto ya queda activo el servidor directo de `unity command`). |
+
+---
+
+### 2. Decisión canónica cerrada: Corte oficial de la Demo (📗 autor, 2026-11-30)
+
+- **Dónde corta oficialmente la Demo:** En la **Iglesia de López Lecube (`esc_iglesia_lopez_lecube`)**, exactamente **cuando Cristian toca de forma correcta las notas de *Por una cabeza* en el órgano (`pz_el_organo`) y se abre la puerta secreta**.
+- **Por qué cierra redondo a nivel diseño y producción:**
+  1. Incluye música ejecutada por el jugador como clímax jugable del Demo (pagando toda la cadena de pistas del tango del caballo).
+  2. Ya demuestra el *loop* central del juego en Felipe Solá (despertar a Papá Cristian con el MP3).
+  3. Termina arriba en un *cliffhanger* clásico de aventura gráfica cuando se abre el pasaje oculto, ahorrando producir La Tapera, Palito, La Sede y el Cementerio antes de salir a buscar financiación.
+- Documentado como canon en [modo_demo.md](../modo_demo.md) y [demo_puzzles.md](../demo_puzzles.md).
+
+---
+
+### 3. Qué queda abierto ahora para terminar la Demo
+
+1. **En Unity Editor:** Aceptar recargar `Morgue.unity` (o reiniciar una vez el Editor para que levante `com.unity.pipeline` `1.0.1`) y recordar prender el switch `POWER` del HUD al probar audio (`Assets/ARG2026/Scripts/HUD/SwitchPowerHUD.cs`).
+2. **Construir la única escena que falta para completar la Demo:** **`esc_iglesia_lopez_lecube` (`pz_el_organo`)** — libro de partituras numéricas + órgano donde al tocar las notas de *Por una cabeza* se abre la puerta secreta y salta la placa final de la Demo.
+3. **Prioridad 3 restante (campaña / tienda):** Nombres/parodia del BAR 27 y texto de transparencia sobre prototipado vs. arte/música humana final.
