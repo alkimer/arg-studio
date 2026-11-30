@@ -219,8 +219,7 @@ remeras. Toda la música escondida desde el Evento.
 un traje destruido y **sale un rockero**. Le da el **MP4 con una sola canción**, se pone los
 auriculares, y **suena el primer rock del juego**.
 
-⚠️ **Cambio de canon:** R5 fijó que la voz de Tocho cambia en la vieja habitación, con la ropa. Con
-esta ruta **el interruptor de voz se muda acá**, a la tapera. Hay que actualizar `npc_tocho.md` sección 3.
+📗 **Nota de canon (2026-11-29, del autor):** Cristian mantiene **un solo tono de voz en todo el juego** porque ya recuperó la memoria en el BAR 27; en la tapera cambia de vestuario (deja el traje roto y manchado del piano), no de voz. Ver `npc_tocho.md` sección 3.
 
 **Se va con:** instrumentos · `item_disco_la_babosa` (con las letras impresas — el objeto que
 después permite cotejar el epitafio) · material de la banda como munición · el MP4.

@@ -25,8 +25,8 @@ por una antena rota no se puede transmitir.
 - La servilleta sale de **su cajón de pertenencias, el 37 de la cajonera de la morgue**, junto con el
   MP3, la billetera vacía y el mapa de los alrededores. Los cuatro objetos entran juntos al inventario.
   No hay llaves ni celular.
-- Al abrir el cajón, cada objeto se muestra en grande y Cristian lo comenta. Al final, la servilleta se
-  abre en pantalla y Cristian lee las seis instrucciones en voz alta, una por una.
+- Al abrir el cajón, cada objeto se muestra en grande y Cristian lo comenta brevemente. Al final, la servilleta se
+  abre en pantalla (el jugador lee los seis pasos en la imagen) y Cristian reacciona en dos líneas cortas sin recitarla entera.
 
 ## En el juego (Unity)
 
@@ -38,15 +38,15 @@ por una antena rota no se puede transmitir.
 | Examinar desde el inventario | `ActionLists/Inventario/Examinar_servilleta.asset` |
 | Ya leída | global `ServilletaLeida` (id 41) |
 | Pasos cumplidos | globales `ServilletaPaso1`..`ServilletaPaso6` (ids 42–47). Cada uno tacha su renglón con el elemento `Tachado1`..`Tachado6`. |
-| Paso 1 | se tacha al llegar a Felipe Solá, en el OnStart de las seis escenas del pueblo |
+| Paso 1 | se tacha al reencontrarse con Wipi en el living de sus padres (`Wipi: se da cuenta` en `CasaPadresCristianInterior`; corregido el 2026-11-30 para que no aparezca tachado apenas llega al pueblo) |
 | Pasos 2 a 6 | todavía no los activa nada |
 
 ## Lo que dice Cristian al abrir el cajón 37
 
-1. MP3: «¿Y este MP3? Parece que lo modificaron. Tiene unas indicaciones en letra chica… Después lo leo con detenimiento.»
-2. Billetera: «La billetera… mm, vacía.»
-3. Mapa: «Y el mapa de los alrededores. Lo voy a necesitar.»
-4. Servilleta: «Estas son las instrucciones que me dejaron los del BAR 27.», y lee los seis pasos y la PD.
+1. MP3: «¿Y este MP3? Parece modificado. Atrás tiene un sticker… Después lo leo bien.»
+2. Billetera: «La billetera… vacía, salvo papeles viejos.»
+3. Mapa: «Y el mapa de la zona. Me va a venir bien.»
+4. Servilleta: «¿Una servilleta del BAR 27 adentro del cajón del hospital? Bueno… parece que no fue un sueño.» / «Paso uno: ir a Felipe Solá y hablar con Wipi, mi planta.»
 
 Si se prueba una escena de Felipe Solá directamente, `Inventario/Inventario_reponer.asset` repone los
 cuatro objetos (si Cristian no tiene la servilleta).

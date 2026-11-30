@@ -70,9 +70,14 @@ Para que Cristian no pregunte por algo que todavía no sabe (pasó con el tango 
   `Dialogue: Toggle option` detrás de un `Variable: Check` (opción apagada de arranque). Es el patrón
   de "Papá: Hablar".
 
-## Lecciones aprendidas y Manual de Adventure Creator: leelos antes de trabajar
+## Lecciones aprendidas, Manual de Adventure Creator y Unity CLI
 
 - **`docs/ADVENTURE_CREATOR.md` es lectura obligatoria** antes de diseñar puzzles, preparar assets de sprites/escenarios para Unity, tocar interfaces o proponer scripts en C#. Resume el manual oficial de Adventure Creator (v1.82.0) aplicado a ARG para que ninguna IA reinvente sistemas que ya vienen hechos en el paquete (Managers, barra de 9 verbos, `Sorting Map`, `NavMesh 2D`, `Sprites Unity`, `ActionLists`, componentes `Remember`, etc.).
+- **Al interactuar con Unity Editor usar `unity-cli` (NO el servidor MCP viejo de `com.unity.ai.assistant`)** — directiva oficial de Unity (`https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli`, adoptada por el autor el 2026-11-30):
+  - Unity deprecó el servidor MCP embebido en `com.unity.ai.assistant` y lo reemplazó por **Unity CLI** (`unity-cli`) apoyado en el paquete **`com.unity.pipeline`**.
+  - **Como agente con acceso a terminal**, preferir siempre comandos directos de consola (`unity command ...` y `unity command script eval --code "..."`) en lugar de pasar por una capa MCP: son más rápidos, deterministas y gastan menos tokens.
+  - Dejar `unity mcp` (`unity mcp configure <cliente>`) únicamente para clientes sin ejecución directa de shell.
+  - Instalación / activación en el proyecto Unity (`ARG2026`): `brew install --cask unity-cli` (o desde Unity Hub) y `unity pipeline install` en la carpeta del proyecto. Después de tocar diálogos o escenas de Unity, correr siempre `python3 scripts/validar.py` en este repo.
 - `gdd/lecciones.json` guarda lo que ya salió mal una vez y qué hacer la próxima vez. El autor las carga
   desde el visor (pestaña **Lecciones**). **Antes de empezar una tarea, filtrá las de su `area`** (sprites,
   blender, video, herramientas de IA…) y seguí su campo `leccion`. Si en una tarea algo sale mal y cuesta

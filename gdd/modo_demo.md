@@ -124,8 +124,8 @@ el patrón que Palito golpea desde adentro. Tres preguntas después —y las res
 el jugador ya vio— Palito aprieta el botón y **se abre la pared secreta**: guitarras, bajos,
 amplificadores, baterías, discos, revistas, remeras.
 
-**Acá pasa la transformación.** Lo viste con sus propias remeras 📗: entra un oficinista con un traje
-destruido y **sale un rockero** — y ahí le cambia la voz. Le da el **MP4 con una sola canción**, y
+**Acá pasa la transformación visual.** Lo viste con sus propias remeras 📗: entra con el traje
+destruido y manchado de sangre del piano y **sale vestido de rockero** *(2026-11-29, autor: cambia la ropa, no la voz; Cristian mantiene un solo tono desde que recuperó la memoria en el BAR 27)*. Le da el **MP4 con una sola canción**, y
 **suena el primer rock del juego**.
 
 Y le presta **la vieja camioneta de La Babosa**, que tiene pintado en la puerta el nombre que le puso

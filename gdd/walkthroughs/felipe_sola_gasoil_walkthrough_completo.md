@@ -644,9 +644,9 @@ También se acepta usar la bomba preparada directamente con el tanque teniendo e
 
 Con los datos aprendidos se ofrece «Hacerse pasar por La Reserva, por el gasoil pendiente».
 
-Cristian cambia la voz: se aprieta la nariz y pone tono de oficina. El chofer lo acaba de escuchar en la estación, así que el disfraz de voz tiene un motivo que el jugador ve.
+Cristian cambia la voz apretándose la nariz. El chofer lo acaba de escuchar en la estación, así que el disfraz de voz tiene un motivo que el jugador ve.
 
-> **Cristian**, con voz nasal de oficina — Hablo de La Reserva, por los dos mil litros de gasoil que quedaron pendientes.
+> **Cristian**, con voz nasal — Hablo de La Reserva, por los dos mil litros de gasoil que quedaron pendientes.
 >
 > **Chofer** — ¡Por fin! Anote, porque tengo tres reclamos.
 

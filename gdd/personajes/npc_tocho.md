@@ -36,23 +36,18 @@
 
 ## 3. Diseño de voz y diálogo
 
-- **Registro y vocabulario** 📗 *(R5)* — **Dos registros con interruptor**, no transición gradual. **Tocho oficinista**: pasivo, cortés, muletillas de oficina ("y bueno", "ver si se puede", "en principio"), frases que se apagan antes de terminar. **Tocho rockero**: crudo, rápido, insulto cariñoso, jerga de músico.
-- **El interruptor** 📗 *(R5, reubicado en R10)* — Cambia **en la tapera**, con la ropa que le da
-  Palito (`pz_la_pared_secreta`), no en la vieja habitación: R10 reordenó la ruta del demo y puso
-  la tapera antes que la casa de la infancia. Se saca el saco y la corbata y cambia de voz ahí.
-  - ⚠️ **Riesgo asumido:** la escena es temprana, así que el contraste se gasta rápido y quedan dos actos con una sola voz.
-  - 📗 **Mitigación APROBADA *(R23)*: los restos del oficinista sobreviven todo el juego.** El tic de acomodarse una corbata que ya no lleva, y una muletilla de oficina que se le escapa en el momento menos apropiado —en el estudio, en el asalto final—. El contraste sigue rindiendo dos actos más **sin tener que mantener dos voces completas**, que era el riesgo asumido de arriba.
-  - 🔴 **Y con R23 los restos dejan de ser un chiste de voz: son el defecto hablando.** *"En principio yo diría que le pateemos la puerta"* no es una muletilla suelta — **es un tipo convirtiendo un acto de coraje en un punto de orden del día.** Cada resto de oficina que se le escapa es Tocho escondiéndose en la logística. Por eso sobreviven hasta el final: **el último tiene que caer justo antes de que cante.**
-- **Ritmo de habla** 📗 *(R5)* — Oficinista: lento, frases inconclusas. Rockero: rápido, interrumpe.
+- **Registro y vocabulario** 📗 *(2026-11-29, del autor; reemplaza el «interruptor de dos tonos» de R5/R23)* — **Un solo tono en todo el juego.** Cristian ya recuperó toda la memoria de golpe en el BAR 27, así que desde que despierta en la morgue habla siempre con su propia voz: ácida, rápida, seca, irónica, con calle y cansancio de 44 años. **No existe un «tono oficinista» ni muletillas de oficina** (*"en principio"*, hablar de usted, frases apagadas).
+- **Transformación en la tapera: visual, no de voz** 📗 *(2026-11-29, del autor)* — En `pz_la_pared_secreta` se saca el traje roto y manchado de sangre del accidente del piano y se viste con su ropa de rockero. El cambio es de imagen y de etapa, no de manera de hablar.
+- **Cómo asoma el defecto en el diálogo** 📗 *(R23, ajustado 2026-11-29)* — Su defecto sigue siendo esconderse en la logística (ver la sección 2), pero se nota en **qué propone** (planes, recados, vueltas prácticas para no exponerse), no en imitar jerga de oficina.
+- **Ritmo de habla** 📗 — Directo, seco, remates cortos; cuando algo lo toca de cerca, corta con ironía o pasa al plan práctico.
 - **Subtexto y tono** 🟡 — Melancolía disfrazada de comentario práctico. Cuando algo le duele, cambia de tema hacia un detalle logístico.
-- **Actitud hacia sí mismo** 🟡 — Antes del BAR 27 no tiene relación con su versión joven, porque no la recuerda. Después de recuperar la memoria de golpe, la tiene entera y de un saque: el problema deja de ser acordarse y pasa a ser **atreverse**.
+- **Actitud hacia sí mismo** 🟡 — Antes del BAR 27 no tiene relación con su versión joven, porque no la recuerda. Después de recuperar la memoria de golpe en el bar, la tiene entera desde la primera escena jugable: el problema deja de ser acordarse y pasa a ser **atreverse**.
 - **Tres líneas de muestra** 🟡
-  1. *(oficinista, mirando su propia Gibson)* "Perdón, ¿esto estaba acá? Digo... es de la casa, pero no sé si es mío."
-  2. *(rockero, dos minutos después)* "Dale, agarrá el bolso. Nos vamos."
-  3. *(resto de oficinista en el peor momento)* "En principio yo diría que le pateemos la puerta."
-  4. *(en el cementerio, cerrando la búsqueda de Axel)* "Nirvana eran tres. Arreglate."
-- **Qué nunca diría** 🟡 — Un discurso sobre lo que significa el rock. Cuando le sale sincero, le sale corto. La épica se la dejamos a los muertos del bar.
-- **Línea de rechazo** 🟡 — Oficinista: "No, gracias." Rockero: "Y esto para qué." (Sin signo de pregunta.)
+  1. *(al ver la servilleta del BAR 27 en la morgue)* "¿Una servilleta del BAR 27 adentro del cajón del hospital? Bueno… parece que no fue un sueño."
+  2. *(en la tapera, cerrando trámites)* "Dale, agarrá el bolso. Nos vamos."
+  3. *(en el cementerio, cerrando la búsqueda de Axel)* "Nirvana eran tres. Arreglate."
+- **Qué nunca diría** 🟡 — Un discurso solemne sobre lo que significa el rock, ni muletillas burocráticas de oficinista. Cuando le sale sincero, le sale corto. La épica se la dejamos a los muertos del bar.
+- **Línea de rechazo** 🟡 — "Y esto para qué." (Sin signo de pregunta.)
 
 ## 4. Trasfondo
 
@@ -76,8 +71,8 @@
 ## 5. Expresión visual y comportamiento
 
 - **Rasgo físico distintivo** 📗 — **Look rollinga**: flequillo, corte tipo Mick Jagger, actitud de rocker. Cabello semilargo morocho, *shag haircut*. Cara y estilo tipo Juanse y Mick Jagger. Campera de cuero negra, remera blanca con "rockstar", zapatillas John Foos o botas de cuero negro, **Gibson Les Paul** a la espalda.
-- **Lenguaje corporal y postura** 🟡 — Oficinista: hombros caídos, manos en los bolsillos, peso en un solo pie. Rockero: peso adelante, pecho abierto. **La misma silueta, dos centros de gravedad.**
-- **Tics / gestos característicos** 🟡 — Se acomoda una corbata que ya no lleva: el gesto sobrevive al saco todo el juego y es la mitigación visual del interruptor de voz. Y hace acordes con la mano izquierda sin darse cuenta cuando piensa.
+- **Lenguaje corporal y postura** 🟡 — Con el traje roto: cansado, manos en los bolsillos, sacudiéndose el polvo del accidente. Con la ropa de rockero: peso adelante, pecho abierto. **La misma silueta, dos etapas.**
+- **Tics / gestos característicos** 🟡 — Se acomoda el cuello de una corbata que ya no lleva, y hace acordes con la mano izquierda sin darse cuenta cuando piensa.
 
 ## 6. Función en el juego
 
@@ -87,17 +82,17 @@
   - 🔴 **Y tocar en vivo es una gran parte del juego, no un beat final** 📗 *(R24, del autor)*. No alcanza con un clímax de dos minutos: **el tramo en el que tiene que tocar en vivo es un bloque grande de la aventura.** Eso lo convierte en la primera vez en su vida, a los 44, con el reclamo histórico de la banda encima — y con el resto de la banda mirando si esta vez aparece.
   - 🔴 **Esto ahora es el clímax del arco interno, no un dato de función** *(R23)*. El asalto final es donde **se le acaba la logística**: no hay ítem, no hay plan, no hay nadie a quien poner adelante. Ver el defecto en la sección 2.
 - **Qué le devuelve la memoria** 📗 *(R5)* — **De golpe, en el BAR 27.** Sale lúcido del primer acto: recupera toda su memoria de una vez y el resto del juego es rescatar a los demás.
-  - 🟡 *(desactualizado por R10 — ver arriba)* La **Gibson** en la vieja habitación deja de ser el disparador y pasa a ser la **confirmación física** de lo que ya recordó. **Ya no es la escena del cambio de ropa y de voz — esa se mudó a la tapera (`pz_la_pared_secreta`)**; para cuando llega a buscar la Gibson ya está vestido de rockero.
+  - 🟡 *(actualizado por R10 y 2026-11-29)* La **Gibson** en la vieja habitación deja de ser el disparador y pasa a ser la **confirmación física** de lo que ya recordó. **El cambio de ropa se mudó a la tapera (`pz_la_pared_secreta`)**; para cuando llega a buscar la Gibson ya está vestido de rockero, y su voz ya era la suya desde el BAR 27.
 
 ## 7. Estados y assets
 
 | Estado | Cuándo | Qué cambia visualmente | Qué cambia en diálogo |
 |--------|--------|------------------------|-----------------------|
-| **Oficinista** 📗 | Intro y hospital | Saco y corbata, ojeras, hombros caídos | Registro pasivo de oficina, frases que se apagan |
-| **Escape del Penna** 📗 *(morgue_v4, R18-R21)* | Desde el despertar hasta vestirse | **Desnudo, con un blureado** — no bata de hospital. Se viste con su propia ropa del cajón 14 (`pz_la_ropa`) | Igual que oficinista hasta vestirse: *"¿Qué esperaban ver? Tengan un poco de piedad."* |
-| **Rockero** 📗 *(R10: en la tapera, no en la vieja habitación)* | Desde `pz_la_pared_secreta` | Look rollinga completo: campera de cuero, remera "rockstar", Gibson (recién en la casa de la infancia) | Registro crudo, rápido, interrumpe |
+| **Traje roto del accidente** 📗 *(actualizado 2026-11-29)* | Hospital y llegada a Felipe Solá | Traje de oficina roto y con manchas de sangre por el golpe del piano. En Felipe Solá no pasa desapercibido: Wipi, Jim, Frames y el chofer de la estación lo comentan al verlo (su papá, hipnotizado con la tele, no se da cuenta) | Mismo tono ácido y lúcido de todo el juego (ya recuperó la memoria en el BAR 27) |
+| **Escape del Penna** 📗 *(morgue_v4, R18-R21)* | Desde el despertar hasta vestirse (si aplica) | **Desnudo, con un blureado** — no bata de hospital. Se viste con su propia ropa (`pz_la_ropa`) | Mismo tono: *"¿Qué esperaban ver? Tengan un poco de piedad."* |
+| **Rockero** 📗 *(R10: en la tapera, no en la vieja habitación)* | Desde `pz_la_pared_secreta` | Look rollinga completo: campera de cuero, remera "rockstar", Gibson (recién en la casa de la infancia) | Mismo tono (sin interruptor de voz) |
 
-- **Sprites necesarios** — Walk cycle completo en los tres estados. Es el personaje jugable: el asset más caro del juego.
+- **Sprites necesarios** — Walk cycle completo en los estados jugables. Es el personaje jugable: el asset más caro del juego.
 - **Hoja de expresiones** — Sí, la más completa: neutro, sorpresa, vergüenza, cansancio, decisión, y una de "se está acordando" para la escena del BAR 27.
 - **Referencia canónica** 🔴 — pendiente de la guía de arte (`la Guía de arte`).
 
@@ -112,11 +107,12 @@ El chiste es **con** él, nunca a costa de él. Lo ridículo no es que quiera vo
 ## 10. Procedencia y decisiones
 
 - **Del material original:** nombre y alias, edad, banda y rol, referentes Juanse y Mick Jagger, apariencia completa, la tristeza sin objeto, la amnesia, el cambio de ropa en la vieja habitación.
-- **Cerradas en R5 (esta ronda):** la herida es un **duelo sin objeto**, la banda se disolvió sin conflicto · **la memoria vuelve de golpe en el BAR 27** · la voz cambia por **interruptor en la vieja habitación** · vivió en **Felipe Solá hasta los 18**, hoy en Bahía Blanca · **look rollinga** y **rock barrial** como descriptores canónicos · **el bajista le tenía envidia**, sin ser causa de la separación · existe **el día del Evento**.
+- **Cerradas en R5 (esta ronda):** la herida es un **duelo sin objeto**, la banda se disolvió sin conflicto · **la memoria vuelve de golpe en el BAR 27** · ~~la voz cambia por interruptor en la vieja habitación~~ *(anulado el 2026-11-29)* · vivió en **Felipe Solá hasta los 18**, hoy en Bahía Blanca · **look rollinga** y **rock barrial** como descriptores canónicos · **el bajista le tenía envidia**, sin ser causa de la separación · existe **el día del Evento**.
 - **Cerradas antes:** muerte real por piano confiscado que cae (R1, R4) · condena = cielo de los oficinistas (R2) · tres sprites por los cambios de ropa.
-- **Cerradas en R23 (2026-09-09):** 📗 **el defecto interno es esconderse en la logística**, y se dramatiza sacándole la mecánica del género en el asalto final · 📗 **los restos de oficinista sobreviven todo el juego**, y pasan a ser el defecto hablando, no un chiste de voz.
+- **Cerradas en R23 (2026-09-09):** 📗 **el defecto interno es esconderse en la logística**, y se dramatiza sacándole la mecánica del género en el asalto final · ~~los restos de oficinista sobreviven todo el juego~~ *(anulado el 2026-11-29)*.
 - **Cerradas en R24 (2026-09-09, del autor):** 📗 **era el líder de La Babosa y NUNCA tocó en vivo**, y la banda se lo reclamó siempre · 📗 **hubo giras y no hubo shows** — siempre pasaba algo, y el algo lo conseguía él · 📗 **el bajista le tira "igual te vino bien el Evento"** en el tercer acto · 📗 **tocar en vivo es una gran parte del juego**, no un beat de clímax.
 - **Corregida en R25 (2026-09-09, del autor):** ⚠️ **el Evento NO fue un alivio secreto** — fue un golpe, y para todos. R24 lo había escrito como psicología del personaje; queda **solo como línea que alguien le dice**, y que no es justa.
 - **Cerrada el 2026-11-04 (del autor):** 📗 **la "planta de faso" es su mejor amiga** (buzón, idea #003). En qué escena aparece sigue abierto.
-- **Abierto:** el `--cref` canónico, pendiente de la Guía de arte · 🟡 **dónde cae el último resto de oficinista** — tiene que ser justo antes de que cante · 🟡 **si el defecto necesita un puzzle propio** que lo plante temprano, o alcanza con que el género lo entrene solo.
+- **Cerradas el 2026-11-29 (del autor):** 📗 **un solo tono de voz en todo el juego** — se elimina el «tono oficinista» y cualquier interruptor de voz porque Cristian ya recuperó la memoria en el BAR 27 · 📗 **el traje roto y con manchas de sangre del piano no pasa desapercibido en Felipe Solá**: Papá no se da cuenta, pero Wipi, Jim, Frames y el chofer de la estación lo comentan brevemente al verlo.
+- **Abierto:** el `--cref` canónico, pendiente de la Guía de arte · 🟡 **si el defecto necesita un puzzle propio** que lo plante temprano, o alcanza con que el género lo entrene solo.
 - ⚠️ **Dependencia externa:** la respuesta de esta ronda introdujo cambios de mundo (música generada por IA, policía del arte, el día del Evento) que **afectan al juego entero, no solo a Tocho**. Ver `gdd/ideas/idea_v04.md` sección Ronda 4 — pendiente de confirmar el alcance.

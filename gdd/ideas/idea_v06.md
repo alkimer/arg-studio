@@ -134,7 +134,7 @@ Ficha: **`gdd/personajes/npc_tocho.md`**. Cerrado en R5:
 
 - **Herida: un duelo sin objeto.** La Babosa se disolvió **sin conflicto** — llegó el Evento y la música dejó de existir. Aun así el cuerpo se acuerda: en algún rincón sabe que su destino era otro.
 - **Recupera la memoria de golpe, en el BAR 27.** Sale lúcido del primer acto.
-- **La voz cambia por interruptor**, en la vieja habitación, con la ropa.
+- ~~La voz cambia por interruptor, en la vieja habitación, con la ropa.~~ 📗 *(corregido por el autor, 2026-11-29)*: **mantiene un solo tono de voz en todo el juego**, porque ya recuperó la memoria en el BAR 27. En La Tapera cambia de ropa (deja el traje roto y manchado del accidente del piano), no de manera de hablar.
 - **Vivió en Felipe Solá hasta los 18**, hoy en Bahía Blanca. La Babosa se armó en Bahía Blanca; **La Sede es su adolescencia**.
 - **Look rollinga** y **rock barrial** como descriptores canónicos.
 - **El bajista le tenía envidia**, sin ser causa de la separación.
@@ -301,7 +301,7 @@ robada, y eso contradice la exclusividad que acabás de fijar.
 - **Modelo único encontrado en la deep web; modelo = Amnesia Soundwave.** *(R5)*
 - **El Evento · la policía del arte · AMNÉSICOS · la música real.** *(R5)*
 - **Temporalidad del Evento: NO PONER UN NÚMERO DE AÑOS transcurridos.** *(Decisión del autor, 2026-11-04)*
-- **Tocho:** herida, memoria de golpe, voz por interruptor, origen, look rollinga, envidia del bajista. *(R5)*
+- **Tocho:** herida, memoria de golpe, un solo tono de voz (sin tono oficinista, corregido 2026-11-29), origen, look rollinga, envidia del bajista. *(R5)*
 - **Axel/Kelin:** estética pop opulenta · **tiene el cuerpo de Axel, disfrazado** · se revela **en el clímax**, para Tocho y el jugador a la vez · **se borró a sí mismo y montó una lápida falsa** en el cementerio de Felipe Solá · **no sabe que Tocho volvió hasta el clímax** · su motivo es **arribismo y resentimiento de carácter** · **quién hizo el modelo: no se sabe**, misterio deliberado. *(R6)*
 - **Axel sigue siendo segunda guitarra**; el chiste del que falta pasa a un power trio (*"Nirvana eran tres"*). La canción se graba con cuatro. *(R6)*
 - **El cementerio de Felipe Solá** entra al catálogo de locaciones. *(R6)*

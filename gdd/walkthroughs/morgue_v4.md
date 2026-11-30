@@ -67,29 +67,18 @@ Esto **manda sobre la tabla de arriba** en lo que se contradiga:
 - **Al despertar, el inventario está vacío.**
 - El cajón de pertenencias de Cristian es el **37** (de 50, cajonera con teclado). Imagen:
   `output/escenarios/esc_morgue_penna/cajon-interior-pertenencias-cristian-v2.png`.
-- Al abrirlo, cada objeto se muestra en grande y Cristian lo comenta:
-  1. MP3: *«¿Y este MP3? Parece que lo modificaron. Tiene unas indicaciones en letra chica… Después lo leo con detenimiento.»* *Examinar* el MP3 después: *«Hay letras chicas atrás… Dice que permite des-kelindumizar parlantes: «Elegí una canción, apretá el rayo y después tocá el parlante.»»*
-  2. Billetera: *«La billetera… mm, vacía.»*
-  3. Mapa: *«Y el mapa de los alrededores. Lo voy a necesitar.»*
-  4. Servilleta: se abre en pantalla. Cristian dice *«Estas son las instrucciones que me dejaron los
-     del BAR 27.»* y **lee las seis, una por una**:
-     1. Buscá a Wipi en la casa de tus papás, en Felipe Solá. Sí, la planta. Es el único al que el Evento
-        no le borró nada, y sabe cosas que te van a servir.
-     2. Conseguí los instrumentos y los amplificadores.
-     3. Reuní a tu vieja banda, La Babosa.
-     4. Graben una canción que valga la pena.
-     5. Metete en la radio desde donde transmite Kelin Duma y pasá tu canción al aire, para que el mundo
-        vuelva a escuchar música de verdad. (Y nosotros volvemos a cobrar.)
-     6. Después rompé la antena que provocó el Evento, así no le vuelve a borrar la música a nadie.
-
-     PD: No la pierdas, que no tenemos otra servilleta. — J. J. J.
+- Al abrirlo, cada objeto se muestra en grande y Cristian lo comenta *(actualizado el 2026-11-29 para agilizar ritmo)*:
+  1. MP3: *«¿Y este MP3? Parece modificado. Atrás tiene un sticker… Después lo leo bien.»* *Examinar* el MP3 después: *«Tiene un sticker atrás: «Modificado en el BAR 27 — elegí un tema de verdad, apretá el rayo y apuntale al parlante infectado.»»*
+  2. Billetera: *«La billetera… vacía, salvo papeles viejos.»*
+  3. Mapa: *«Y el mapa de la zona. Me va a venir bien.»*
+  4. Servilleta: se abre en pantalla (el jugador lee los seis pasos y la PD directamente en la imagen) y Cristian reacciona en dos líneas cortas: *«¿Una servilleta del BAR 27 adentro del cajón del hospital? Bueno… parece que no fue un sueño.»* / *«Paso uno: ir a Felipe Solá y hablar con Wipi, mi planta.»* Queda `ServilletaLeida` en sí.
 - Los cuatro objetos entran **juntos** al inventario con el sonido de recoger.
 - **No hay llaves ni celular** (autor, 2026-11-28). La casa de sus papás no necesita llave.
 - La camilla (`Camilla derecha: Arrastrar`) ya no pide las llaves: pide la servilleta, y si falta Cristian
   dice *«Si me voy a ir de acá, no me voy sin mis cosas. La billetera, el MP3… tienen que estar guardados
   en algún lado.»*
 - **`Usar` la cajonera:** Cristian camina hasta el costado del mueble (`Marker2D: cajonera`) y recién ahí dice *«¡Uff, son 50 cajones! ¿Cuál querés abrir?»* y aparece el teclado.
-- **Ritmo:** cada objeto queda 2,5 s más en pantalla y cada renglón de la servilleta 1,5 s más (token `[wait:X]` al final de la línea; el subtítulo sigue visible).
+- **Ritmo:** cada objeto y línea corta del cajón 37 queda 1,2 s en pantalla (`[wait:1.2]`), sin recitar los seis renglones de la servilleta uno por uno.
 - **Mapa grande en Bahía Blanca** (autor, 2026-11-28): Cristian está en Bahía, así que la púa naranja marca Bahía Blanca (en color) y Felipe Solá aparece habilitado; al tocarlo: *«Son 150 kilómetros. Necesito que alguien me lleve.»* Ver el paso a paso de Felipe Solá.
 - Ficha de la servilleta: `output/items/item_servilleta/item_servilleta.md`.
 

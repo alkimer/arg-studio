@@ -9,7 +9,7 @@
 | **id** | `npc_frames` |
 | **Estado** | 🟢 activo (2026-11-14) |
 | **Rol** | 📗 miembro de La Babosa. **Rescate** (uno de los dos: Frames y Jim, 2026-11-14) |
-| **Aparece en** | 📗 `esc_pasillo_casa_jim`, lo de Jim en Felipe Solá: ahí lo encuentra Cristian |
+| **Aparece en** | 📗 `esc_casa_jim_interior` y `esc_pasillo_casa_jim`, lo de Jim en Felipe Solá: ahí lo encuentra Cristian |
 
 ## 1. Perfil conceptual
 
@@ -28,8 +28,11 @@
 
 ## 3. Diseño de voz y diálogo
 
-- **Registro y vocabulario:** 🔴
-- **Tres líneas de muestra:** 🔴
+- **Registro y vocabulario:** 📗 educado y medido hasta que algo mínimo (como que se vuelque el mate) lo hace estallar un segundo, e inmediatamente pide disculpas.
+- **Tres líneas de muestra:** 📗 *(implementadas en Unity, 2026-11-29 / 2026-11-30)*
+  1. *"Buenas tardes, desaparecido. Disculpame la consulta… ¿ese traje roto tiene manchas de sangre?"*
+  2. *"Sacala tranquilo, yo te sostengo la mesa."*
+  3. *"¡EL MATE! …Disculpá. Me puse nervioso. Ahora sí."*
 - **Qué nunca diría:** 🔴
 - **Línea de rechazo:** 🔴
 

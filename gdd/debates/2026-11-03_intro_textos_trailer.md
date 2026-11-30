@@ -9,8 +9,8 @@
 
 ## Ya aplicado en el .blend (pedido del autor)
 
-- **1:** "On October 14, 2026, a strange Event made the world forget real music." / "El 14 de octubre de 2026, un
-  extraño Evento hizo que el mundo olvidara la música real." La placa dura un segundo más (es más larga) y todo lo
+- **1:** "On October 14, a strange Event made the world forget real music." / "El 14 de octubre, un
+  extraño Evento hizo que el mundo olvidara la música real." *(📗 corregido por el autor, 2026-11-29: sin «2026» para no fijar año ni contradecir la regla de temporalidad del Evento de `idea_v06.md`.)* La placa dura un segundo más (es más larga) y todo lo
   que viene después se corrió 24 cuadros. El video dura 3:28,5.
 - **3:** "Since then, there's only one "artist."" / "Desde entonces existe un solo «artista»."
 - **6:** "Before the Event, Cristian had a rock band: LA BABOSA." / "Antes del Evento, Cristian tenía una banda de

@@ -22,27 +22,27 @@
 1. `Mirar` la camioneta. — 📗 *«La camioneta de mi papá. Roja, oxidada y más vieja que yo.»*
 2. *(Opcional)* `Usar` la camioneta. — 📗 *«Antes de usarla, se la tengo que pedir a papá.»*
 3. `Mirar` el bidón tirado contra el paredón, al lado de la camioneta. — 📗 *«Un bidón de combustible, tirado contra el paredón.»*
-4. `Agarrar` el bidón. 📗 Como Papá todavía no prestó la camioneta, primero sale la pregunta de cuarta pared (*«Sí, recogerlo igual…»* / *«No, dejalo…»*); con la primera opción: *«Un bidón de combustible vacío.»* 📗 Está en la vereda, no en la caja térmica. *(Se puede dejar para después: Papá lo nombra en el paso 19.)*
+4. `Agarrar` el bidón. 📗 Como Papá todavía no prestó la camioneta, primero sale la pregunta de cuarta pared (*«Está vacío. Todavía no sé para qué lo quiero… pero esto es una aventura gráfica.»* → *«Agarrarlo igual. Juego aventuras gráficas desde los noventa: todo sirve.»* / *«Dejarlo ahí. No voy a entrar a ver a papá abrazado a un bidón vacío.»*); con la primera opción: *«Un bidón de combustible vacío.»* 📗 Está en la vereda, no en la caja térmica. *(Se puede dejar para después: Papá lo nombra en el paso 19.)*
 5. *(Opcional)* `Usar` el timbre. — *«No funciona. Igual mi papá está bastante sordo.»*
 6. `Usar` la puerta. Cristian entra. 📗 *(autor, 2026-11-28: no necesita llaves; Cristian no tiene ninguna.)*
 
 ## Living
 
-7. Al entrar: Papá mira a Kelin Duma en la tele, Wipi en su maceta.
-8. `Hablar` con Wipi. 📗 — **Wipi:** *«Mirá quién volvió. El que se fue y me dejó acá… Igual sin rencores. ¡ALL GREEN!»*
+7. Al entrar: Papá mira a Kelin Duma en la tele, Wipi en su maceta (Papá está tan hipnotizado con la tele que ni registra el traje roto de Cristian).
+8. `Hablar` con Wipi. 📗 — **Wipi:** *«Mirá quién volvió. El que se fue y me dejó acá… Igual sin rencores. ¡ALL GREEN!»* y repara enseguida en su aspecto: *«Pará… ¿qué te pasó en el traje, hermano? ¿Y esas manchas de sangre? Parece que te peleaste con un acoplado.»* — **Cristian:** *«Con un piano. Larga historia.»*
    Wipi cree que a Cristian también le borró la memoria el Evento y lo prueba: 📗 *«Aunque… dicen que el Evento les borró la memoria a todos. Por las dudas, una prueba: ¿quién es Charly García?»*
 9. **Cristian:** 📗 *«Dios.»*
-   **Wipi:** 📗 *«¿Cómo recuperaste la memoria? ¡Qué milagro y qué alegría!»*
+   **Wipi:** 📗 *«¡Humo blanco, hermano! Listo, sos vos: acá ya nadie se acuerda de un solo músico.»* / *«Soy el único al que no tocó el Evento, man. Pensé que me quedaba solo para siempre con tu papá y la tele.»* *(Acá se tacha el paso 1 de la servilleta, `ServilletaPaso1`.)*
    **Cristian:** *«Es una larga historia. Pero tengo que recuperar a mi vieja banda. Y para eso necesito instrumentos.»*
 10. La charla sigue sola: la policía del arte, Palito se llevó las cosas de La Babosa (la guitarra de Cristian), La Tapera queda cerca de la iglesia de López Lecube.
     📗 **Se abre el mapa grande** (el del inventario) con **López Lecube** resaltado y una flecha naranja hacia La Tapera. Enseguida, en la misma charla: — *«¿Y no puedo ir caminando?»* — **Wipi:** *«¿Caminando? Son kilómetros y kilómetros de campo pelado, hermano. Llegarías con la barba hasta las rodillas.» «Tu papá tiene la camioneta ahí afuera, juntando polvo. Pedísela.»* (prende `NecesitaTransporte`).
     Sigue: la entrada es *«un tango de un caballo»* que Wipi no recuerda; a uno le devolvieron la memoria con la música que le gustaba. — **Cristian:** *«A papá le gustaban los tangos…»* **Objetivo: averiguar qué tango.**
 11. `Agarrar` a Wipi. Cristian pregunta por Jim y Frames: el Evento les lavó el cerebro.
     📗 **Se abre el mapa** con **lo de Jim** resaltado. — *«Lo de Jim. Donde siempre.»* 📗 Primero Cristian la levanta: Wipi desaparece de la maceta y aparece en pantalla, grande, abajo a la derecha, animada (no va al inventario). Recién ahí sigue la charla de Jim y Frames, y Wipi la cuenta desde su globo de humo. Antes de agarrarla habla con subtítulos comunes; el globo es solo desde la pantalla. Lo primero que dice desde la pantalla: *«Si vas a reunir a La Babosa, tenés que ir a ver a Jim y a Frames.»* Queda en la esquina inferior derecha. Clic en Wipi → *«¿Todo bien, Wipi?»* y opciones: ¿Qué hago ahora? (pista según el avance) · ¿Qué es la policía del arte? · Nada. Seguí fumando. Un clic sobre ella y Cristian le habla; Wipi contesta con una pista del objetivo del momento.
-12. `Hablar` con Papá → **«¿Te acordás de un tango de un caballo?»**. Casi lo tararea y se le va. **Wipi:** *tenía un pendrive en ese cajón*.
-13. `Usar` el cajón del mueble. 📗 Se ve el cajón abierto con el **pendrive** (el mapa no está acá: vino de la morgue). — *«El pendrive de tangos de mi papá. Me lo llevo.»* Suena el sonido de recoger y va al inventario. Si se vuelve a abrir: *«Vacío. Lo único que valía la pena ya lo tengo.»*
-14. `Usar` el pendrive con el reproductor. 📗 Aparece el reproductor con el pendrive enchufado (*LOADING MP3 FROM USB*): la barra se llena de a diez, con un pitido por tramo, y suena un pitido doble al 100 %. — *«Listo. Tangos cargados.»* 📗 El pendrive vuelve al inventario. Si se repite: *«Ya tiene los tangos cargados.»*
-15. `Usar` el reproductor con el **parlante** y elegir un tango. **Papá:** *«¡Qué hermoso! Apagá esa tele de porquería, hijo.»* Cristian apaga la tele con el botón rojo. Papá recupera la memoria.
+12. `Hablar` con Papá → **«¿Te acordás de un tango de un caballo?»**. Casi lo tararea y se le va. *(Wipi ya no sopla sola dónde está el pendrive; si el jugador se traba y le pregunta «¿Qué hago ahora?» en el HUD, Wipi le recuerda que su papá guardaba un pendrive en el cajón del mueble.)*
+13. `Usar` el cajón del mueble. 📗 Se ve el cajón abierto con el **pendrive** (el mapa no está acá: vino de la morgue). — *«Un pendrive viejo. Conociendo a papá, acá tiene toda su discoteca de tangos.»* Suena el sonido de recoger y va al inventario. Si se vuelve a abrir: *«Vacío. Lo único que valía la pena ya lo tengo.»*
+14. `Usar` el pendrive con el reproductor. 📗 Aparece el reproductor con el pendrive enchufado (*LOADING MP3 FROM USB*): la barra se llena de a diez, con un pitido por tramo, y suena un pitido doble al 100 %. — *«Listo. Tangos cargados.»* 📗 El pendrive vuelve al inventario. Si se repite: *«Ya tiene los tangos cargados.»* *(Al abrir el MP3 en cualquier momento sin parlante hackeado, el jugador puede **preescuchar** tanto los temas de rock como los tangos directamente en el aparato antes de disparar el rayo.)*
+15. Elegir un tango en el reproductor y apuntar el rayo al **parlante** (si elige rock, Papá se queja del «ruido a lata» y sigue pegado a la tele). **Papá:** *«¡Qué hermoso! Apagá esa tele de porquería, hijo.»* Cristian apaga la tele con el botón rojo. Papá recupera la memoria y le pregunta: *«¿Te quedás un ratito a escucharla conmigo?»* → el jugador puede elegir quedarse unos segundos en silencio compartiendo el tango con su papá (*«Dale, pa. Un ratito.»*) o seguir apurado con sus vueltas (*«Después, pa. Ando a las corridas con un trámite.»*).
 16. `Hablar` con Papá → el tango del caballo. — *«Por una cabeza. Gardel.»* **Wipi:** *«¡Esa!»*
 17. *(Antes, en cualquier momento)* `Mirar` el control: 📗 *«El control de la tele. El cetro de papá. Es tan viejo que todavía anda con dos pilas AA.»* (prende `SabeControlConPilas`). Si se lo quiere `Agarrar` mientras papá mira la tele: *«No lo toques, hijo, que estoy mirando la tele. Están por presentar el nuevo video de Kelin Duma.»* Desde ahí, `Hablar` con Papá tiene **«Pa, ¿me prestás el control remoto?»** — *«¿Justo ahora, hijo? Están presentando el nuevo video de Kelin Duma.» «Sin control me quedo a merced de la tele.»* — **Cristian:** *«Ya estás a merced de la tele, pa.»* La opción se apaga cuando papá recupera la memoria.
     `Agarrar` el control de la mesita. — *«Llevátelo. No la prendo más.»* `Usar` el control en el inventario: salen **dos pilas AA** y queda el **control sin pilas**. *(Si no se hace ahora, se vuelve después.)*
@@ -50,12 +50,12 @@
 ## Mapa grande → Papá
 
 18. *(Ya pasó en el paso 10: Wipi avisó que a López Lecube no se llega caminando.)* *(Opcional)* `Examinar` el Mapa del inventario y clic en **López Lecube**: *«No puedo ir caminando, es demasiado lejos. Necesito algo que me lleve.»*
-19. `Hablar` con Papá → **«Pa, ¿me prestás la camioneta?»** (está desde la charla con Wipi del paso 10; antes de que Papá recupere la memoria contesta lo de Kelin, ahora te hace caso).
-    — 📗 *«Llevátela. Tiene la llave puesta, como siempre.» «Pero no tiene una gota de gasoil, eh. Y plata no tengo.» «Y anda a gasoil. Gasolina no le pongas, que me la fundís.»*
+19. `Hablar` con Papá → **«Pa, ¿me prestás la camioneta?»** (está desde la charla con Wipi del paso 10; antes de que Papá recupere la memoria contesta lo de Kelin, ahora te hace caso, y una vez prestada la opción se apaga).
+    — 📗 *«Llevátela. Tiene la llave puesta, como siempre.» «Pero no tiene una gota de gasoil, eh. Y plata no tengo.» «Y anda a gasoil. Nafta no le pongas, que me la fundís.»*
     Si Cristian no tiene el bidón: *«Afuera, contra el paredón, hay un bidón viejo. Para algo tiene que servir.»*
     — *«Gasoil, en Felipe Solá, sin un peso. Arrancamos bien.»* **Objetivo: conseguir gasoil.**
 
-> *(Opcional)* En el taller de Jim → **«Jim, ¿me prestás la moto?»** — 📗 *«Está rota.» «¿No era nueva?» «Usada. Vino rota. Por eso estaba en oferta.»*
+> *(Opcional)* En el taller de Jim → **«Jim, ¿me prestás la moto?»** — 📗 *«Está rota.» «¿No era nueva?» «Usada. Vino rota. Por eso estaba en oferta.»* (se apaga después de preguntarlo).
 > *(Si Papá todavía no recuperó la memoria:)* *«Shh. Después, hijo, que está hablando Kelin.»*
 
 ## Frente de la casa
@@ -67,34 +67,36 @@
 ## Estación de servicio
 
 23. `Mirar` el cartel del surtidor: **SIN GASOIL**. Ahí está la ambulancia que trajo a Cristian.
-24. `Hablar` con el chofer → **«Necesito gasoil»**. Lo último se lo cargó a la ambulancia. **YPF** le trajo la nafta y se olvidó de los **2.000 litros** de gasoil; él espera que llamen de reparto. *«Ayer me dejaron colgado veinte minutos.»*
+24. `Hablar` con el chofer. La primera vez, el chofer lo mira de arriba abajo por el traje roto y las manchas de sangre (*«¿Y a vos qué tren te pasó por encima? Tenés el saco destrozado y manchas de sangre.»* — **Cristian:** *«Un accidente de tránsito… musical.»* — **Chofer:** *«Mientras no te me mueras acá y me hagas llenar otra planilla, todo bien.»*).
+    → **«Necesito gasoil»**: lo último se lo cargó a la ambulancia; **YPF** le trajo la nafta y se olvidó de los **2.000 litros** de gasoil; él espera que llamen de reparto (*«Ayer me dejaron colgado veinte minutos.»*).
+    *(Opcionales de comedia)* → **«¿Para quién trabajás?»** (chiste cínico sobre su propio jefe que lo explota en dos puestos por un sueldo) · **«¿Dónde está la persona que atiende acá?»** (contabilidad creativa: en el viaje a Darregueira se le perdió un muerto y piensa decir que *«era cremación y hubo viento»*).
 25. *(Opcional)* → **«¿No me vendés un poco del de la ambulancia?»**. No, y Cristian no tiene plata.
 26. `Examinar` el **remito** pegado en el surtidor (seteo 2): *YPF, dos mil litros de gasoil, pedido 3421* y el teléfono de la estación, *492012*.
 27. Con el remito leído, el número de la estación queda agendado (`LeyoRemito` + `NumeroEstacion`).
 28. `Mirar` o `Examinar` el tanque de la ambulancia. — 📗 *«Para sacarle gasoil necesito una manguera. Y aunque la tuviera, no lo chupo ni muerto.» «Bueno… ni muerto otra vez.» «Además, con el chofer mirando, imposible. Si encontrara la manera de que se vaya un rato…»* (o `Usar` el bidón con el tanque: 📗 *«Está buena la idea, pero necesito una manera de pasar el gasoil de un lado al otro.»*). **Desde acá se puede pedir la bomba en lo de Jim.**
-    📗 Enseguida habla **Wipi** (una sola vez): *«Ey, hermano. Para pasar algo de un tanque a otro no hace falta chupar nada.» «Jim vive comprando porquerías por internet. ¿Por qué no lo visitás y ves qué podés conseguir?»* — *«Lo de Jim. Anotado.»* (prende `WipiMandoALoDeJim` y `LoDeJimEnMapa`). Pista de respaldo: clic en Wipi → «¿Qué hago ahora?» → *«Jim vive comprando porquerías por internet. Andá a verlo: algo para pasar el gasoil tiene que tener.»*
-    📗 **Cada 20 segundos suena el teléfono del kiosco** (¡RIIIINNG!): el chofer va a atender, vuelve y se queja: *«Pensé que era YPF con el gasoil. Y no: otra vez los insoportables de las estafas telefónicas.»* La primera vez, Cristian piensa: *«(Suena el teléfono y larga todo. Si lo llamaran a él, me dejaría un rato solo con la ambulancia.)»* — es la pista de la llamada.
+    📗 *(Wipi ya no interrumpe sola al mirar el tanque; si el jugador le pide pista en el HUD —«¿Qué hago ahora?»—, Wipi lo manda a lo de Jim por las compras de internet y prende `WipiMandoALoDeJim` y `LoDeJimEnMapa`.)*
+    📗 **Al examinar por primera vez el tanque o el remito suena enseguida el teléfono del kiosco** (¡RIIIINNG!, más un respaldo cada 2 minutos): el chofer va a atender, vuelve y se queja: *«Pensé que era YPF con el gasoil. Y no: otra vez los insoportables de las estafas telefónicas.»* La primera vez, Cristian piensa: *«(Mirá cómo larga la ambulancia apenas suena ese teléfono… Lástima que corten enseguida.)»* — es la pista de la llamada.
 29. *(Solo si el control quedó en la casa)* mapa → Casa → `Agarrar` el control y `Usar` el control para sacarle las pilas.
 30. Mapa → **Lo de Jim**.
 
 ## Lo de Jim — vereda e interior
 
 31. `Mirar` el teléfono público de la vereda.
-32. Entrar a lo de Jim. Jim y Frames toman mate en una **mesa de madera**: 📗 *«Una mesa de madera. La pata de adelante a la izquierda no llega al piso.»*
+32. Entrar a lo de Jim. Jim y Frames toman mate en una **mesa de madera**: 📗 *«Una mesa de madera. La pata de adelante a la izquierda no llega al piso.»* Al saludarlos por primera vez, Frames y Jim comentan su traje roto y manchado de sangre (*«¿Vienes de un casamiento o de un choque en cadena?»* — *«Me cayó un piano encima.»* — *«Uh. No me ensucies el piso del taller que limpié en febrero.»*).
 33. `Hablar` con Jim sobre el teléfono. — *«Lo compré por internet. Le anulé el monedero.» «¿Y por qué afuera?» «Porque es público.»*
-34. `Mirar` la bomba que calza la pata corta de la mesa (📗 *«Una bomba chiquita con dos mangueras. Está calzando la pata corta de la mesa.»*). `Hablar` con Jim → la bomba. — *«La compré para una pecera.» «¿Tenés pecera?» «Tengo mesa.»*
-35. Pedirle la bomba. — **Jim:** *«Llevátela, pero dejame algo que calce. Si la saco, se nos va el mate.»*
+34. `Mirar` la bomba que calza la pata corta de la mesa (📗 *«Una bomba chiquita con dos mangueras. Está calzando la pata corta de la mesa.»*). Si todavía no vio el tanque de la ambulancia, en la charla aparece *«¿Eso de abajo de la pata es una bomba?»* (se apaga al preguntarlo); si ya sabe lo del tanque, pasa directo a *«Jim, necesito esa bomba.»* (nunca conviven las dos).
+35. Pedirle la bomba. — **Jim:** *«Llevátela, pero dejame algo que calce. Si la saco, se nos va el mate.»* (se apaga al pedirla).
     *(Pista: `Examinar` la billetera en el inventario — 📗 «Mi billetera. Gruesa y gordita… pero en realidad está vacía. Puro relleno.»)*
 36. *(Opcional)* `Examinar` la bomba: carcasa plana, dos mangueras, **dos pilas AA**.
 37. `Mirar` o `Examinar` la **pata chueca de la mesa**. — 📗 *«El piso es plano, pero la pata es más corta que el resto… Necesita algo que la sostenga, si no, se cae todo.»* (Siempre dice esto.)
-    `Usar` la **billetera** con la pata chueca. — 📗 *«La billetera es del mismo grosor que la bombita de peces.»* La billetera queda sosteniendo la pata y **la bomba va al inventario** (titila al entrar). **Jim:** *«Firme. Ni se mueve. Llevate la bomba, es tuya.»*
+    `Usar` la **billetera** con la pata chueca. — 📗 *«Sin un billete, pero dura de recibos y tarjetas viejas: tiene el mismo alto que la bombita.»* **Frames:** *«Sacala tranquilo, yo te sostengo la mesa.»* Se hace el cambio y Frames pega el grito cuidando el mate: *«¡EL MATE!»* → *«…Disculpá. Me puse nervioso. Ahora sí.»* La billetera queda sosteniendo la pata y **la bomba va al inventario** (titila al entrar). **Jim:** *«Firme. Ni se mueve. Llevate la bomba, es tuya.»*
     *(Si se intenta con el control: «Del control solo me sirven las pilas.»)*
 38. `Usar` las pilas con la bomba. *Bzzzz.* Bomba lista.
 39. `Usar` la bomba con el bidón. La manguera corta va al pico. **Equipo de extracción listo.**
 
 ## Lo de Jim — la llamada
 
-40. `Usar` el teléfono público (solo con el número agendado): 📗 se abre el **teclado del teléfono** y hay que **discar 492012** (el número del remito) y apretar LLAMAR. Con otro número suena **ocupado**: *«Ocupado.» «(Ese no es. El número de la estación estaba en el remito.)»*. Con el correcto suena el discado y atiende la estación. Pantalla partida: Cristian llama, el chofer atiende. Cuatro preguntas, todas sacadas del remito: quién habla (**…YPF.**), cuánto (**dos mil litros**), de qué (**gasoil**) y el **pedido 3421**. Con un error, el chofer corta.
+40. `Usar` el teléfono público (con el número agendado del remito): 📗 Cristian disca **492012** en un clic (*«El remito decía 492012…»*, sin teclado numérico) y se aprieta la nariz para cambiar la voz. Atiende la estación en pantalla partida. Dos menús ágiles: **quién habla** (**…YPF. Por su reclamo.**) y **por qué reclamo llama** (**Dos mil litros de gasoil. Pedido 3421.**). Con un error, el chofer corta.
 41. Con todo acertado: **«Le paso con Despacho.»** — Cristian deja a Wipi en la repisa con el tubo (`WipiEnTelefono`). — **Wipi:** *«Despacho, buenas. Cuénteme desde el principio.»* El chofer queda adentro, al teléfono, lejos de la ambulancia. *(Si elige «Mejor corto», el chofer sale; la pista de Wipi: «Si cortás, sale. Alguien tiene que seguir hablando con ese hombre…»)*
 
 42. Mapa → **Estación**.
@@ -258,7 +260,7 @@ Después de la charla de la camioneta, Agarrar lo levanta directo, sin preguntar
 
 - ~~Cristian arranca el juego con la servilleta en el inventario.~~ **Cambiado el mismo día (autor, 2026-11-28):** el inventario arranca **vacío**; la servilleta sale del cajón de pertenencias 37 de la morgue y Cristian la lee entera en voz alta. Ver la sección siguiente y `output/items/item_servilleta/item_servilleta.md`.
 - Clic derecho → se abre en grande (menú `Servilleta`, `UI/Servilleta/ServilletaUI.prefab`, lista `Inventario/Examinar_servilleta`). La primera vez: *«Estas son las instrucciones que me dejaron los del BAR 27.»*
-- Seis pasos; cada uno se **tacha con birome** cuando se cumple (globales `ServilletaPaso1`…`ServilletaPaso6`, elementos `Tachado1`…`Tachado6`). Hoy solo está cableado el **paso 1: se tacha al llegar a Felipe Solá** (primera acción del OnStart de las seis escenas del pueblo). Los pasos 2 a 6 quedan listos para cablear cuando existan esos tramos: basta con poner su variable en sí.
+- Seis pasos; cada uno se **tacha con birome** cuando se cumple (globales `ServilletaPaso1`…`ServilletaPaso6`, elementos `Tachado1`…`Tachado6`). Hoy solo está cableado el **paso 1: se tacha al reencontrarse con Wipi** en el living de sus padres (`Wipi: se da cuenta`, corregido el 2026-11-30; antes se tachaba en el OnStart al pisar el pueblo). Los pasos 2 a 6 quedan listos para cablear cuando existan esos tramos: basta con poner su variable en sí.
 
 ### Inventario inicial, cajón 37 de la morgue y cajón de papá (autor, 2026-11-28) 📗 — aplicado en Unity
 
@@ -293,3 +295,23 @@ Después de la charla de la camioneta, Agarrar lo levanta directo, sin preguntar
 - Menú `MapaGrande`: elementos nuevos `PuaFelipeSola`, `PuaBahia`, `GrisBahia` y el botón `FelipeSola` (prefab `UI/MapaGrandeUI.prefab`: `Pua Bahia` y `FelipeSola` nuevos). `Examinar_mapa_grande` elige cuáles mostrar según `EnFelipeSola`; `Inventario_reponer` los deja en el estado de Felipe Solá para cuando Wipi abre el mapa desde una charla.
 - ⚠️ Si alguna vez Cristian vuelve a Bahía, esa escena tiene que poner `EnFelipeSola` en falso.
 - **Cartel «Ir a…» en los mapas** (autor, 2026-11-28): al pasar el mouse sobre un destino habilitado, el cursor cambia al ícono **Ir** y el cartel dice adónde se va. Mapa del pueblo: *«Ir a la casa de mis papás»*, *«Ir a la estación de servicio»*, *«Ir a lo de Jim»*; el lugar donde Cristian ya está conserva su nombre. Mapa grande: *«Ir a López Lecube»*, *«Ir a Felipe Solá»*.
+
+### Revisión 1 de guion, pistas y ritmo (autor, 2026-11-29) 📗 — aplicado en Unity
+
+- **Pistas automáticas de Wipi silenciadas (pasan al HUD bajo demanda):** Wipi ya no interrumpe sola al preguntar por el tango del caballo ni al mirar el tanque de la ambulancia. Ambas pistas (*pendrive en el cajón del mueble* y *visitar a Jim por sus compras de internet*, prendiendo `WipiMandoALoDeJim` + `LoDeJimEnMapa`) salen únicamente cuando el jugador hace clic en Wipi → **«¿Qué hago ahora?»** (`WipiHUD_Pista`).
+- **Teléfono del kiosco por evento:** `Telefono: suena` se dispara en el acto la primera vez que Cristian examina el tanque de la ambulancia o el remito en el seteo 2 (y `Telefono: temporizador` queda en 120 s como respaldo), eliminando la espera muerta.
+- **Cajón 37, MP3 y bidón:** en `Cajonera_Abrir` Cristian reacciona a la servilleta en dos líneas cortas sin recitar los seis pasos (esperas bajadas a 1,2 s); `Examinar_reproductor` lee el sticker del BAR 27; el menú meta del bidón usa *«Agarrarlo igual. Juego aventuras gráficas desde los noventa: todo sirve.»* / *«Dejarlo ahí. No voy a entrar a ver a papá abrazado a un bidón vacío.»*.
+- **Localización y chistes del chofer:** Papá dice *«Nafta no le pongas»* (no «Gasolina»). En la estación se reemplazaron las referencias a Milei, Uber y OnlyFans por dos intercambios atemporales: **«¿Para quién trabajás?»** (*cínico con su propio jefe*) y **«¿Dónde está la persona que atiende acá?»** (*contabilidad creativa*: perdió un muerto camino a Darregueira y piensa decir que *«era cremación y hubo viento»*).
+- **Traje roto y manchas de sangre del piano:** Papá no lo nota por estar absorbido por la tele, pero Wipi (`Wipi: Hablar`), Frames y Jim (`Jim y Frames: Hablar`, global `JimSaludado`) y el chofer de la estación (`Chofer: Hablar`, global `ChoferSaludoEstacion`) le hacen un comentario breve la primera vez que hablan con él.
+- **Cierre de opciones zombis o solapadas:** se apagan al usarse *«Pa, ¿me prestás la camioneta?»*, *«¿Eso de abajo de la pata es una bomba?»* (`JimVioBomba`), *«Jim, necesito esa bomba.»* y *«Jim, ¿me prestás la moto?»* (`JimPidioMoto`), y las dos opciones sobre la bomba nunca aparecen juntas.
+- **Llamada falsa agilizada (`CasaJimExterior`):** con `NumeroEstacion` activo, `Usar` el teléfono disca **492012** en un clic (sin repetir teclado de 6 dígitos) y el interrogatorio del chofer se condensa de cuatro menús a dos (`Llamada: quién` → `Llamada: reclamo` con *«Dos mil litros de gasoil. Pedido 3421.»*) más `Llamada: final`.
+- **Un solo tono de voz de Cristian:** se eliminó todo rastro de «tono oficinista» en Unity (`Intercomunicador_Hablar` justifica por qué no le reconoce la voz con la distorsión de «voz de lata» del portero roto; `Telefono publico: Usar` deja solo la voz nasal apretándose la nariz) y en el GDD.
+
+### Revisión 2 tras auditoría externa (autor, 2026-11-30) 📗 — aplicado en Unity
+
+- **Tachado de `ServilletaPaso1` corregido:** se sacó de los `Cutscene: OnStart` de las seis escenas de Felipe Solá y se pasó a `Wipi: se da cuenta` (`CasaPadresCristianInterior`), para que *«1. Buscá a Wipi»* recién aparezca tachado después de encontrarlo.
+- **Preescucha local en el MP3 (`ReproductorMP3.cs` y `PantallaReproductor.cs`):** cuando no hay parlantes hackeados sonando en la escena, elegir un tema dentro de la pantalla del reproductor ahora lo preescucha localmente (bajando la música de fondo y a Kelin mientras el menú está abierto, y cortando la preescucha al cerrar o al disparar el rayo). Sin gesto animado nuevo de Papá (decisión del autor).
+- **Claridad global en la prueba de Wipi:** se conserva *«¿Quién es Charly García?» / «Dios.»* y Wipi agrega *«¡Humo blanco, hermano! Listo, sos vos: acá ya nadie se acuerda de un solo músico.»*, dejando explícita la regla de la prueba para cualquier idioma.
+- **Beat emocional con Papá y el defecto de Cristian (`Papá escucha el parlante`):** al recuperar la memoria con el tango, Papá pregunta *«¿Te quedás un ratito a escucharla conmigo?»* (`Papá: ¿te quedás a escuchar?`), dando opción entre quedarse unos segundos en silencio con él o escaparse enseguida con la excusa de un trámite.
+- **Frames y el mate al cambiar la calza (`Calza: cambiar por la billetera`):** Frames sostiene la mesa y mete su arranque educado-explosivo (*«Sacala tranquilo, yo te sostengo la mesa.»* → *«¡EL MATE!»* → *«…Disculpá. Me puse nervioso. Ahora sí.»*).
+- **Descartado de la auditoría externa (autor, 2026-11-30):** ⚫ **NO** hacer un puzzle en el Acto II de cotejar A/B en el MP3 una canción de Kelin Duma contra un ensayo viejo de La Babosa; subrayaría la conexión privada antes de tiempo y arruinaría la revelación del clímax de que Kelin es Axel (`npc_kelin_duma.md`). Tampoco se modifica el remito durante la llamada ni se tocan por ahora las notas históricas de `npc_kelin_duma.md`.

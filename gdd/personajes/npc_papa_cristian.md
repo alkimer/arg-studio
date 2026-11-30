@@ -125,9 +125,9 @@
 - 📗 **El camioncito:** Papá Cristian tiene un **Ford 4000** gasolero, **blanco, con caja térmica**, como
   una F-100 con caja grande. En el juego está sin combustible y es el
   transporte de Cristian a López Lecube (autor, 2026-11-14).
-- 📗 **Papá Cristian es amnésico y recupera TODA la memoria con un tango** (autor, 2026-11-14): Cristian le
+- 📗 **Papá Cristian es amnésico y recupera TODA la memoria con un tango** (autor, 2026-11-14; ampliado el 2026-11-30): Cristian le
   pone ***Por una cabeza*** (de un pendrive de la casa) con el MP3 en el parlante donde suena Kelin
-  Duma. Desde ahí es **rememorante**. 🟡 Lo que destraba: descifra la pista de Palito ("el tango del
+  Duma. Desde ahí es **rememorante** y le pregunta a Cristian *«¿Te quedás un ratito a escucharla conmigo?»* (el jugador puede quedarse unos segundos en silencio compartiendo el tango o seguir apurado con sus vueltas). 🟡 Lo que destraba: descifra la pista de Palito ("el tango del
   caballo") y recuerda dónde escondió la plata (la funda de un disco de Gardel). Ver
   `gdd/debates/2026-11-14_hilo_felipe_sola.md`.
 - 📗 **Cristian NO le cuenta a Papá Cristian que se murió** (autor, 2026-11-14). Papá Cristian no sabe nada; la

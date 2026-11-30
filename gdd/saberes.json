@@ -92,7 +92,7 @@
     },
     {
       "var": "WipiMandoALoDeJim",
-      "que_sabe": "Wipi le dijo que Jim vive comprando porquerías por internet y que lo visite para conseguir algo que pase el gasoil (Wipi_pista_Jim, después de fallar con el tanque de la ambulancia)",
+      "que_sabe": "Wipi le dijo que Jim vive comprando porquerías por internet y que lo visite para conseguir algo que pase el gasoil (WipiHUD_Pista al preguntarle «¿Qué hago ahora?» después de saber lo del tanque de la ambulancia)",
       "palabras": [
         "porquer[ií]as por internet"
       ],
