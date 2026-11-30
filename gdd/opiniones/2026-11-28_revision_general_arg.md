@@ -320,9 +320,17 @@ Al cruzar las secciones 2 a 7 del análisis original contra `REVISIÓN 1` y `REV
   3. Termina arriba en un *cliffhanger* clásico de aventura gráfica cuando se abre el pasaje oculto, ahorrando producir La Tapera, Palito, La Sede y el Cementerio antes de salir a buscar financiación.
 - Documentado como canon en [modo_demo.md](../modo_demo.md) y [demo_puzzles.md](../demo_puzzles.md).
 
+### 3. Cronología oficial de 6 meses y origen de La Babosa (📗 autor, 2026-11-30)
+
+- **Línea de tiempo unificada:** Cristian vivía en **Felipe Solá** con sus padres y **armó La Babosa ahí mismo en el pueblo** (banda con potencial y buenos discos, pero sin debutar nunca en vivo por el pánico escénico de Cristian). **Hace 6 meses** ocurrió el Evento: la banda se apagó sin conflicto y Cristian se fue a trabajar de administrativo a **Bahía Blanca**, dejando a sus padres y a Wipi. Medio año después lo aplasta el piano confiscado y vuelve del BAR 27 (que lleva 6 meses sin regalías, al borde del cierre antes del debut mundial de Kelin).
+- **Aplicado en Unity (`Assets/ARG2026/Scenes/CasaPadresCristianInterior.unity`) y GDD ([npc_tocho.md](../personajes/npc_tocho.md), [npc_papa_cristian.md](../personajes/npc_papa_cristian.md), [npc_kurt.md](../personajes/npc_kurt.md), [idea_v06.md](../ideas/idea_v06.md), [modo_demo.md](../modo_demo.md), [felipe_sola_gasoil_paso_a_paso.md](../walkthroughs/felipe_sola_gasoil_paso_a_paso.md)):**
+  - Se reemplazaron las 5 referencias a *«años»* del living por *«meses»* / *«seis meses»*.
+  - En `Papá escucha el parlante`, apenas recupera la memoria, Papá le pregunta *«Che, hijo… ¿y a vos cómo te está yendo en la oficina en Bahía?»*, y Cristian le contesta con doble sentido ácido sin contarle que murió (*«Bárbaro, pa. Me mato laburando.»* / *«Café quemado, planillas eternas y unas ganas bárbaras de que me caiga un piano encima.»* — **Papá:** *«Qué humor tenés, nene. Por lo menos no dejaste de ser vos.»*).
+  - Re-validado con [playtest_simulator.py](file:///Users/marcoustarroz/.gemini/antigravity/brain/e30eec12-a85b-405b-b98a-1e9b23283538/scratch/playtest_simulator.py) (3/3 rutas OK) y [validar.py](../../scripts/validar.py) (`0` errores).
+
 ---
 
-### 3. Qué queda abierto ahora para terminar la Demo
+### 4. Qué queda abierto ahora para terminar la Demo
 
 1. **En Unity Editor:** Aceptar recargar `Morgue.unity` (o reiniciar una vez el Editor para que levante `com.unity.pipeline` `1.0.1`) y recordar prender el switch `POWER` del HUD al probar audio (`Assets/ARG2026/Scripts/HUD/SwitchPowerHUD.cs`).
 2. **Construir la única escena que falta para completar la Demo:** **`esc_iglesia_lopez_lecube` (`pz_el_organo`)** — libro de partituras numéricas + órgano donde al tocar las notas de *Por una cabeza* se abre la puerta secreta y salta la placa final de la Demo.

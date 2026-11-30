@@ -71,7 +71,7 @@ se encendieron las antenas y el mundo olvidó la música real, toda, de cualquie
 suena lo que genera un modelo de IA —música de plástico, sin alma—, que monopolizó las radios, las
 redes y las plataformas, y la cara de eso es Kelin Duma. *(Lo que se salva es la música:
 #SAVETHEMUSIC · #SAVETHEROCKANDROLL.)* Y ellos, los cinco muertos del
-bar, llevan diez años sin cobrar una regalía: se están apagando —Brian Jones ya se transparenta— y
+bar, llevan seis meses sin cobrar una regalía desde el Evento: se están apagando —Brian Jones ya se transparenta— y
 el bar cierra.
 
 La oferta es transparente y egoísta: volvés a vivir, reunís tu banda, grabás LA CANCIÓN, y ellos

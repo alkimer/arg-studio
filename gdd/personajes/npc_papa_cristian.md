@@ -58,10 +58,9 @@
 - **Relaciones:**
   - 📗 **Nancy**, su esposa y mamá de Cristian (en la vida real, la mamá del autor). Con ella puso el
     supermercado. **En el juego no está en la casa: está "en el Negocio"**, el mercadito que tienen.
-  - 📗 **WIP (`npc_wip`)**, la planta de faso de Cristian. Papá Cristian la cuidó y la regó todos los años
-    en que Cristian estuvo en Bahía Blanca, **sin saber qué planta era** 📗.
-  - 📗 **Cristian (`npc_tocho`)**, su hijo. Nació en Felipe Solá y a los 18 se fue a vivir a Bahía
-    Blanca, donde formó La Babosa. Papá Cristian es callado con él y le gustaba que tocara.
+  - 📗 **WIP (`npc_wip`)**, la planta de faso de Cristian. Papá Cristian la cuidó y la regó durante los 6 meses
+    en que Cristian estuvo trabajando en Bahía Blanca, **sin saber qué planta era** 📗.
+  - 📗 **Cristian (`npc_tocho`)**, su hijo. Vivió en Felipe Solá con ellos, armó La Babosa en el pueblo y, tras el Evento hace 6 meses, se fue a trabajar de administrativo a Bahía Blanca. Papá Cristian es callado con él y le gustaba que tocara. Al recuperar la memoria con el tango le pregunta cómo le va en la oficina en Bahía (Cristian le contesta con humor ácido sobre «matarse laburando» y «ganas de que me caiga un piano encima», sin contarle que murió).
 
 ## 5. Expresión visual y comportamiento
 

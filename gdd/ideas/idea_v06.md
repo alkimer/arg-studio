@@ -117,25 +117,25 @@ Aventura gráfica Point & Click de comedia.
 - La amnesia es **adicción más saturación total**: nadie escucha otra cosa porque no hay otra cosa. Nada sobrenatural.
 - **La música real** —de cualquier género— desapareció. La **policía del arte** confisca, destruye y encarcela. Está **sobornada por Axel**. Y **se borró todo de internet**.
 - **El Evento:** el día en que se encendieron las antenas. Todo el mundo usa el nombre y **nadie recuerda qué pasó**.
-- 🔴 **Regla de temporalidad sobre el Evento (decisión del autor, 2026-11-04):** **NO PONER UN NÚMERO DE AÑOS.** No cuantificar el tiempo transcurrido desde el Evento ni los años de amnesia o de separación de la banda. La narrativa se divide en *"antes del Evento"* y *"después del Evento"*, sin fijar cifras temporales.
+- 📗 **Cronología oficial del Evento (decisión del autor, 2026-11-30; reemplaza la regla anterior de no cuantificar):** **Pasaron 6 meses entre el Evento y la muerte/regreso de Cristian.** El monopolio de Kelin Duma se impuso a velocidad viral durante ese semestre, la Policía del Arte sigue confiscando instrumentos (como el piano de la intro), y el BAR 27 lleva medio año sin regalías al borde del cierre.
 - Los que olvidaron son **AMNÉSICOS**; quien conserva la memoria, un **REMEMORANTE** 🟢 (R3). **Los rememorantes son un puñado**, no solo Palito: sobrevivieron al Evento con la memoria intacta y viven escondidos de la Policía del Arte *(decisión del autor, 2026-10-07)*.
 
-**Reglas del más allá** 🟢 *(R2–R3, sin cambios)*
+**Reglas del más allá** 🟢 *(R2–R3, ajustado 2026-11-30)*
 - Compartimentado **por causa de muerte**, con expediente y papeleo. Departamentos que viven de su clientela: Salón de los Decapitados *(reemplaza al Centro Celestial Automovilístico, 2026-10-01)*, Gran Galería de Arte, BAR 27…
 - Cada departamento **capta clientes en la calle**: el promotor reparte folletos, el BAR 27 reparte palazos.
 - Un departamento puede **reclamar a un muerto por tecnicismo**, pero tiene que tenerlo dentro antes de que se firme el expediente.
-- **La moneda del cielo son las regalías.** Diez años sin cobrar: el bar cierra.
+- **La moneda del cielo son las regalías.** Seis meses sin cobrar: el bar entra en quiebra y cierra antes del debut mundial de Kelin.
 - **Un fantasma se sostiene mientras se le recuerde.** Brian Jones está medio borrado; Hendrix nítido.
 - Los muertos **no pueden actuar sobre la tierra**.
 
 ## 4. Protagonista — `npc_tocho` 🟢
 
-Ficha: **`gdd/personajes/npc_tocho.md`**. Cerrado en R5:
+Ficha: **`gdd/personajes/npc_tocho.md`**. Cerrado en R5 y actualizado el 2026-11-29 / 2026-11-30:
 
 - **Herida: un duelo sin objeto.** La Babosa se disolvió **sin conflicto** — llegó el Evento y la música dejó de existir. Aun así el cuerpo se acuerda: en algún rincón sabe que su destino era otro.
 - **Recupera la memoria de golpe, en el BAR 27.** Sale lúcido del primer acto.
 - ~~La voz cambia por interruptor, en la vieja habitación, con la ropa.~~ 📗 *(corregido por el autor, 2026-11-29)*: **mantiene un solo tono de voz en todo el juego**, porque ya recuperó la memoria en el BAR 27. En La Tapera cambia de ropa (deja el traje roto y manchado del accidente del piano), no de manera de hablar.
-- **Vivió en Felipe Solá hasta los 18**, hoy en Bahía Blanca. La Babosa se armó en Bahía Blanca; **La Sede es su adolescencia**.
+- **Origen y mudanza** 📗 *(2026-11-30, del autor)*: vivió en **Felipe Solá** en la casa de sus padres y **armó La Babosa ahí en el pueblo** (con potencial y buenos discos, aunque nunca tocó en vivo por pánico escénico). Tras el Evento, hace **6 meses**, se fue a trabajar de administrativo a **Bahía Blanca**, dejando a sus padres y a Wipi.
 - **Look rollinga** y **rock barrial** como descriptores canónicos.
 - **El bajista le tenía envidia**, sin ser causa de la separación.
 - 🔴 **Falta su defecto interno.** Su obstáculo es enteramente externo: no tiene nada propio que superar.
@@ -183,7 +183,7 @@ Otros: `npc_palito` · **`npc_el_cabeza`** *(R7: dueño y barman de La Sede, mem
 
 **Detonante** 🟢 — la policía del arte está cargando instrumentos confiscados en una combi, en lo alto de una calle empinada. **Dos policías pierden el piano en la rampa, el piano baja rodando la calle y choca de atrás a Cristian**, que iba con los ojos cerrados tarareando lo que le pusieron en los auriculares. **La música real lo mata**, y ese detalle es el tecnicismo que le da jurisdicción al BAR 27. *(2026-09-30: el piano pasa a rodar; antes se soltaba de un piso alto y caía.)*
 
-**Acto I — el trato** 🟢 — Cielo de las muertes prematuras: turismo (el Salón de los Decapitados, Van Gogh, Poe). El captador lo noquea y lo embolsa antes de que el expediente lo mande al cielo de los oficinistas. Kurt le quita la capucha y **le cuenta la verdad sin adornos**: diez años sin regalías, se están apagando, el bar cierra. Plazo: **el debut mundial en vivo de Kelin Duma**.
+**Acto I — el trato** 🟢 — Cielo de las muertes prematuras: turismo (el Salón de los Decapitados, Van Gogh, Poe). El captador lo noquea y lo embolsa antes de que el expediente lo mande al cielo de los oficinistas. Kurt le quita la capucha y **le cuenta la verdad sin adornos**: seis meses sin regalías desde el Evento, se están apagando, el bar cierra. Plazo: **el debut mundial en vivo de Kelin Duma**.
 **Recupera toda su memoria acá, de golpe.** Despierta en terapia intensiva del Penna, y ahí está Maira. Escapa. Vieja habitación en Felipe Solá: se saca el saco, recupera la Gibson y las letras, **cambia de voz**. Palito en la tapera: instrumentos, material de La Babosa y **el MP4 con una sola canción**.
 
 **Acto II — los tres rescates** 🟡 — dificultad creciente, habilidades encadenadas, vuelta al BAR 27 entre rescates: el bar mejora y los fantasmas se rematerializan.
@@ -300,7 +300,7 @@ robada, y eso contradice la exclusividad que acabás de fijar.
 - **El enemigo es la música generada por IA, no el reggaetón.** *(R5)*
 - **Modelo único encontrado en la deep web; modelo = Amnesia Soundwave.** *(R5)*
 - **El Evento · la policía del arte · AMNÉSICOS · la música real.** *(R5)*
-- **Temporalidad del Evento: NO PONER UN NÚMERO DE AÑOS transcurridos.** *(Decisión del autor, 2026-11-04)*
+- **Cronología oficial del Evento: 6 meses entre el Evento y la muerte/regreso de Cristian; La Babosa se armó en Felipe Solá y tras el Evento Cristian se fue a trabajar de administrativo a Bahía Blanca dejando a sus papás y a Wipi.** *(Decisión del autor, 2026-11-30)*
 - **Tocho:** herida, memoria de golpe, un solo tono de voz (sin tono oficinista, corregido 2026-11-29), origen, look rollinga, envidia del bajista. *(R5)*
 - **Axel/Kelin:** estética pop opulenta · **tiene el cuerpo de Axel, disfrazado** · se revela **en el clímax**, para Tocho y el jugador a la vez · **se borró a sí mismo y montó una lápida falsa** en el cementerio de Felipe Solá · **no sabe que Tocho volvió hasta el clímax** · su motivo es **arribismo y resentimiento de carácter** · **quién hizo el modelo: no se sabe**, misterio deliberado. *(R6)*
 - **Axel sigue siendo segunda guitarra**; el chiste del que falta pasa a un power trio (*"Nirvana eran tres"*). La canción se graba con cuatro. *(R6)*

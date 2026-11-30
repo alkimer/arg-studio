@@ -72,7 +72,7 @@
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 0 | ¿Te acordás de un tango sobre una carrera de caballos? | `WipiContoTapera` (lo prende *Papá: Hablar*) | — |
+| 0 | ¿Te acordás de un tango de un caballo? | `WipiContoTapera` (lo prende *Papá: Hablar*) | — |
 | 2 | Pa, ¿me prestás la camioneta? | `NecesitaTransporte` y NO `PapaPrestoCamioncito` (lo prende *Papá: Hablar*); se apaga en Opción: camioneta, Papá: Hablar | `PapaPrestoCamioncito` = sí *(si `PapaRecuerda` y NO `PapaPrestoCamioncito`)*; apaga opción 2 *(si `PapaRecuerda` y `PapaPrestoCamioncito`)* |
 | 3 | Pa, ¿me prestás el control remoto? | NO `PapaRecuerda` y `SabeControlConPilas` (lo prende *Papá: Hablar*); se apaga en Papá: Hablar | — |
 | 1 | Nada, pa. Seguí mirando. | siempre | — |
@@ -135,7 +135,7 @@
 | 9 | `⚠DEBUG_SaltearChofer` | — | Morgue/Cutscene: OnStart |  |
 | 10 | `ChoferSeQuejoReady` | — | — |  |
 | 11 | `FichaEnCamilla` | Morgue/Camilla derecha: poner ficha 1, Morgue/Camilla derecha: poner ficha 2 | Morgue/Camilla derecha: Arrastrar, Morgue/Camilla derecha: poner ficha 1, Morgue/Camilla derecha: poner ficha 2 |  |
-| 12 | `CasaPadresReencuentroVisto` | CasaPadresCristianFrente/Puerta: Abrir | CasaPadresCristianFrente/Puerta: Abrir |  |
+| 12 | `CasaPadresReencuentroVisto` | CasaPadresCristianFrente/Puerta: Usar Llaves | CasaPadresCristianFrente/Puerta: Usar Llaves |  |
 | 13 | `MP3 Tangos` | — | assets/Examinar_reproductor |  |
 | 14 | `MP3 carpeta sonando` | — | — |  |
 | 15 | `PapaRecuerda` | CasaPadresCristianInterior/Papá escucha el parlante | CasaPadresCristianInterior/Control: Agarrar, CasaPadresCristianInterior/Opción: camioneta, CasaPadresCristianInterior/Opción: tango del caballo, CasaPadresCristianInterior/Papá: Hablar, CasaPadresCristianInterior/Papá: Mirar, CasaPadresCristianInterior/Parlante: suena un tema, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
@@ -144,10 +144,10 @@
 | 18 | `PapaPidioApagarTele` | CasaPadresCristianInterior/Parlante: suena un tema | CasaPadresCristianInterior/Tele: Usar |  |
 | 19 | `TeleApagada` | CasaPadresCristianInterior/Tele: Usar | CasaPadresCristianInterior/Parlante: suena un tema, CasaPadresCristianInterior/Tele: Mirar, CasaPadresCristianInterior/Tele: Usar |  |
 | 20 | `ParlantePapaHackeado` | CasaPadresCristianInterior/Parlante: suena un tema | CasaPadresCristianInterior/Parlante: Mirar, CasaPadresCristianInterior/Parlante: Usar |  |
-| 21 | `LoDeJimEnMapa` | assets/WipiHUD_Pista, assets/Wipi_pista_Jim | CasaPadresCristianFrente/Ir al pueblo: abrir mapa, EstacionFelipeSola/Ir al pueblo: abrir mapa |  |
+| 21 | `LoDeJimEnMapa` | CasaPadresCristianInterior/Wipi: Agarrar, assets/WipiHUD_Pista, assets/Wipi_pista_Jim | CasaPadresCristianFrente/Ir al pueblo: abrir mapa, EstacionFelipeSola/Ir al pueblo: abrir mapa |  |
 | 22 | `WipiSaludado` | CasaPadresCristianInterior/Wipi: se da cuenta | CasaPadresCristianInterior/Wipi: Hablar |  |
 | 23 | `WipiContoTapera` | CasaPadresCristianInterior/Wipi: cuenta la tapera | CasaPadresCristianInterior/Papá: Hablar, CasaPadresCristianInterior/Puerta de calle: Salir, CasaPadresCristianInterior/Wipi: Agarrar | Wipi le contó de La Tapera y del tango de la carrera de caballos que el papá recuerda (el gusto del papá por el tango en general no cuenta: Cristian lo sabe de siempre) |
-| 24 | `SabeDelCombustibleAmbulancia` | EstacionFelipeSola/Opción chofer: Necesito gasoil., EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar Bidón | CasaJimInterior/Bomba: Agarrar, CasaJimInterior/Bomba: Examinar, CasaJimInterior/Bomba: Mirar, CasaJimInterior/Calza: cambiar por la billetera, CasaJimInterior/Jim y Frames: Hablar, EstacionFelipeSola/Chofer: Hablar, assets/WipiHUD_Pista | En la estación no hay gasoil: YPF le debe dos mil litros al chofer, y la ambulancia tiene el tanque cargado |
+| 24 | `SabeDelCombustibleAmbulancia` | EstacionFelipeSola/Opción chofer: Necesito gasoil., EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar Bidón | CasaJimInterior/Bomba: Agarrar, CasaJimInterior/Calza: cambiar por la billetera, CasaJimInterior/Jim y Frames: Hablar, EstacionFelipeSola/Chofer: Hablar, assets/WipiHUD_Pista | En la estación no hay gasoil: YPF le debe dos mil litros al chofer, y la ambulancia tiene el tanque cargado |
 | 25 | `JimSaludado` | CasaJimInterior/Jim y Frames: Hablar | CasaJimInterior/Jim y Frames: Hablar |  |
 | 26 | `JimPidioCalza` | CasaJimInterior/Opción Jim: necesito la bomba | CasaJimInterior/Jim y Frames: Hablar | La bomba calza la mesa del mate: para llevarla hay que dejar algo que calce (lo dice Jim al pedírsela, o Cristian al intentar agarrarla) |
 | 27 | `BombaDeJimCambiada` | CasaJimInterior/Calza: cambiar por la billetera | CasaJimInterior/Cutscene: OnStart, CasaJimInterior/Jim y Frames: Hablar, assets/WipiHUD_Hablar, assets/WipiHUD_Pista, assets/Wipi_pista_Jim |  |
@@ -163,7 +163,7 @@
 | 37 | `WipiMandoALoDeJim` | assets/WipiHUD_Pista, assets/Wipi_pista_Jim | assets/Wipi_pista_Jim | Wipi le dijo que Jim vive comprando porquerías por internet y que lo visite para conseguir algo que pase el gasoil (WipiHUD_Pista al preguntarle «¿Qué hago ahora?» después de saber lo del tanque de la ambulancia) |
 | 38 | `VioQueElTelefonoLoDistrae` | EstacionFelipeSola/Telefono: suena | EstacionFelipeSola/Remito: Examinar, EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar Bidón, EstacionFelipeSola/Telefono: suena | Cuando suena el teléfono del kiosco, el chofer larga todo y entra a atender: llamándolo se lo puede sacar de al lado de la ambulancia (Telefono: suena, la primera vez) |
 | 39 | `NumeroDiscado` | assets/Telefono_Llamar | — |  |
-| 40 | `SabeControlConPilas` | CasaPadresCristianInterior/Control: Examinar, CasaPadresCristianInterior/Control: Mirar | CasaPadresCristianInterior/Papá: Hablar | Cristian miró el control de papá y vio que anda con dos pilas AA (living de la casa de los padres) |
+| 40 | `SabeControlConPilas` | CasaPadresCristianInterior/Control: Mirar | CasaPadresCristianInterior/Papá: Hablar | Cristian miró el control de papá y vio que anda con dos pilas AA (living de la casa de los padres) |
 | 41 | `ServilletaLeida` | assets/Examinar_servilleta | assets/Examinar_servilleta |  |
 | 42 | `ServilletaPaso1` | CasaPadresCristianInterior/Wipi: se da cuenta | assets/Examinar_servilleta |  |
 | 43 | `ServilletaPaso2` | — | assets/Examinar_servilleta |  |

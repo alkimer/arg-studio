@@ -15,7 +15,7 @@
 
 ## 2. Psicología y motivación
 
-- **Motivación principal** 📗 + R2 — Que el BAR 27 no cierre. Las regalías celestiales dejaron de entrar hace diez años.
+- **Motivación principal** 📗 + R2 *(actualizado 2026-11-30)* — Que el BAR 27 no cierre. Las regalías celestiales dejaron de entrar tras el Evento (hace 6 meses) y el bar está al borde de la quiebra antes del debut mundial de Kelin.
 - **Conflicto interno / defecto** 🟡 — **Está harto de ser un símbolo.** Lo recuerdan tanto que no se puede apagar: es el más nítido de los cinco y eso, para él, es una condena. Su defecto es la impaciencia: te da la misión y no te acompaña.
 - **Filosofía / visión del mundo** 🟡 — Ninguna épica. Cree que las cosas se arruinan porque alguien gana plata arruinándolas, y no le sorprende.
 - **Miedos y deseos** 🟡 — Teme que los otros cuatro se borren antes que él y quedarse solo en un bar vacío. Y desea, literalmente, **poder descansar**.
