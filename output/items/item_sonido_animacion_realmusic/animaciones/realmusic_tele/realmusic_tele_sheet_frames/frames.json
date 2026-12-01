@@ -1,0 +1,359 @@
+{
+  "hoja": "output/items/item_sonido_animacion_realmusic/animaciones/realmusic_tele/realmusic_tele_sheet.png",
+  "carpeta": "output/items/item_sonido_animacion_realmusic/animaciones/realmusic_tele/realmusic_tele_sheet_frames",
+  "modo": "grilla",
+  "n_frames": 48,
+  "tam_frame": [
+    816,
+    312
+  ],
+  "uniforme": true,
+  "margen": 0,
+  "hoja_tam": [
+    4080,
+    3120
+  ],
+  "ppu": 240,
+  "pivote": [
+    0.5,
+    0.5
+  ],
+  "frames": [
+    {
+      "archivo": "frame_000.png",
+      "x": 0,
+      "y": 0,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_001.png",
+      "x": 816,
+      "y": 0,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_002.png",
+      "x": 1632,
+      "y": 0,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_003.png",
+      "x": 2448,
+      "y": 0,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_004.png",
+      "x": 3264,
+      "y": 0,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_005.png",
+      "x": 0,
+      "y": 312,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_006.png",
+      "x": 816,
+      "y": 312,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_007.png",
+      "x": 1632,
+      "y": 312,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_008.png",
+      "x": 2448,
+      "y": 312,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_009.png",
+      "x": 3264,
+      "y": 312,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_010.png",
+      "x": 0,
+      "y": 624,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_011.png",
+      "x": 816,
+      "y": 624,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_012.png",
+      "x": 1632,
+      "y": 624,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_013.png",
+      "x": 2448,
+      "y": 624,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_014.png",
+      "x": 3264,
+      "y": 624,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_015.png",
+      "x": 0,
+      "y": 936,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_016.png",
+      "x": 816,
+      "y": 936,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_017.png",
+      "x": 1632,
+      "y": 936,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_018.png",
+      "x": 2448,
+      "y": 936,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_019.png",
+      "x": 3264,
+      "y": 936,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_020.png",
+      "x": 0,
+      "y": 1248,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_021.png",
+      "x": 816,
+      "y": 1248,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_022.png",
+      "x": 1632,
+      "y": 1248,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_023.png",
+      "x": 2448,
+      "y": 1248,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_024.png",
+      "x": 3264,
+      "y": 1248,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_025.png",
+      "x": 0,
+      "y": 1560,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_026.png",
+      "x": 816,
+      "y": 1560,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_027.png",
+      "x": 1632,
+      "y": 1560,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_028.png",
+      "x": 2448,
+      "y": 1560,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_029.png",
+      "x": 3264,
+      "y": 1560,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_030.png",
+      "x": 0,
+      "y": 1872,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_031.png",
+      "x": 816,
+      "y": 1872,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_032.png",
+      "x": 1632,
+      "y": 1872,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_033.png",
+      "x": 2448,
+      "y": 1872,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_034.png",
+      "x": 3264,
+      "y": 1872,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_035.png",
+      "x": 0,
+      "y": 2184,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_036.png",
+      "x": 816,
+      "y": 2184,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_037.png",
+      "x": 1632,
+      "y": 2184,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_038.png",
+      "x": 2448,
+      "y": 2184,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_039.png",
+      "x": 3264,
+      "y": 2184,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_040.png",
+      "x": 0,
+      "y": 2496,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_041.png",
+      "x": 816,
+      "y": 2496,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_042.png",
+      "x": 1632,
+      "y": 2496,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_043.png",
+      "x": 2448,
+      "y": 2496,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_044.png",
+      "x": 3264,
+      "y": 2496,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_045.png",
+      "x": 0,
+      "y": 2808,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_046.png",
+      "x": 816,
+      "y": 2808,
+      "ancho": 816,
+      "alto": 312
+    },
+    {
+      "archivo": "frame_047.png",
+      "x": 1632,
+      "y": 2808,
+      "ancho": 816,
+      "alto": 312
+    }
+  ]
+}

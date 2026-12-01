@@ -427,6 +427,9 @@ siguen en pie:
 - 2026-12-01 — **PampaPetrol, no PetroPampa** (autor, mismo día): la distribuidora se llama PampaPetrol en los textos y en el remito. **La estación sigue siendo Isaura**, por decisión del autor.
 - 2026-12-01 — El encabezado de las dos variantes del remito lleva el logo de **PampaPetrol**. La tercera línea manuscrita dice **ORDER ID 3421**.
 - 2026-12-01 — Al sonar Kelin Duma salen rayos del parlante. Después de hackearlo, cuando suena música real, salen notas que bailan. El diseño está en `output/bandas/parlante/parlante.md`. **Cada parlante tiene su variante según hacia dónde sale el sonido** (morgue → derecha, casa de Papá → a los dos lados): viven en `output/items/item_sonido_animacion_kelin/` y `…_realmusic/` (`VARIANTES.md`), las genera `scripts/sonido_animaciones.py`.
+- 2026-12-01 — **La tele de Papá larga rayitos de Kelin por los costados mientras está prendida**; al apagarla desaparecen (variante `kelin_tele`).
+- 2026-12-01 — **Puertas: siempre el verbo Usar**, y Usar hace caminar a Cristian hasta la puerta. Agarrar y Empujar no se habilitan en puertas (autor).
+- 2026-12-01 — **Al recoger un ítem** se muestra la barra de inventario, el ítem nuevo late y brilla (alterna con su versión «seleccionada», `scripts/inventario_seleccionado.py`) y suena un lick de guitarra (`item_lick_rock.wav`, `scripts/sfx_lick_rock.py`). Reemplaza al recuadro suelto «Recogido».
 - 2026-12-01 — **Pistas de Wipi en tres escalones:** «¿Estás seguro?» → pista sutil → pista explícita.
   Para que el juego no sople todo de entrada.
 - 2026-12-01 — **El cierre de la demo es musical:** notas borradas que se deducen probando o con el MP3,

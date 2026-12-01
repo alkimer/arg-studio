@@ -437,5 +437,53 @@
     "columnas": "",
     "filas": "",
     "notas": "Vista previa del loop sobre gris."
+  },
+  "output/items/item_sonido_animacion_kelin/animaciones/kelin_tele/kelin_tele_sheet.png": {
+    "animacion": "kelin_tele",
+    "frames": 48,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-12-01",
+    "origen": "scripts/sonido_animaciones.py · tele",
+    "columnas": 5,
+    "filas": 10,
+    "estado": "kelin",
+    "direccion": "tele",
+    "notas": "Rayos rojos de kelin duma: salen en fila, por tres carriles fijos, animados en dos. Variante «tele»: Casa de los papás — Tele (pasa a Kelin hasta que la apagan; sale por los costados). 816x312 px a 240 px/unidad, pivote (0.5, 0.5), loop de 48 cuadros a 24 fps."
+  },
+  "output/items/item_sonido_animacion_kelin/animaciones/kelin_tele/kelin_tele_preview.gif": {
+    "animacion": "kelin_tele",
+    "frames": 48,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-12-01",
+    "origen": "scripts/sonido_animaciones.py · tele",
+    "columnas": "",
+    "filas": "",
+    "notas": "Vista previa del loop sobre gris."
+  },
+  "output/items/item_sonido_animacion_realmusic/animaciones/realmusic_tele/realmusic_tele_sheet.png": {
+    "animacion": "realmusic_tele",
+    "frames": 48,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-12-01",
+    "origen": "scripts/sonido_animaciones.py · tele",
+    "columnas": 5,
+    "filas": 10,
+    "estado": "música real",
+    "direccion": "tele",
+    "notas": "Notas de música real: salen sueltas, en ondas, se mecen y laten. Variante «tele»: Casa de los papás — Tele (pasa a Kelin hasta que la apagan; sale por los costados). 816x312 px a 240 px/unidad, pivote (0.5, 0.5), loop de 48 cuadros a 24 fps."
+  },
+  "output/items/item_sonido_animacion_realmusic/animaciones/realmusic_tele/realmusic_tele_preview.gif": {
+    "animacion": "realmusic_tele",
+    "frames": 48,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-12-01",
+    "origen": "scripts/sonido_animaciones.py · tele",
+    "columnas": "",
+    "filas": "",
+    "notas": "Vista previa del loop sobre gris."
   }
 }

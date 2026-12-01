@@ -74,6 +74,9 @@ VARIANTES = [
     Variante("ambos_lados", "Casa de los papás — parlante_papa_cristian (apoyado, suena a los dos lados)",
              lienzo=(2.5, 1.0), ppu=320, pivote=(0.5, 0.5),
              emisores=[Emisor((0.36, 0.02), 0), Emisor((-0.36, 0.02), 180)], alcance=0.74, tam_pieza=0.17),
+    Variante("tele", "Casa de los papás — Tele (pasa a Kelin hasta que la apagan; sale por los costados)",
+             lienzo=(3.4, 1.3), ppu=240, pivote=(0.5, 0.5),
+             emisores=[Emisor((0.98, 0.0), 0), Emisor((-0.98, 0.0), 180)], alcance=0.6, tam_pieza=0.13),
 ]
 
 
