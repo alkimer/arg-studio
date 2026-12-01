@@ -22,6 +22,7 @@
   <a href="#quick-start">Quick start</a> ·
   <a href="#what-the-project-does">What it does</a> ·
   <a href="#a-multi-ai-crew-with-one-human-in-charge">Multi-AI crew</a> ·
+  <a href="#how-we-make-the-images-and-the-voices">Images & voices</a> ·
   <a href="#the-agents">Agents</a> ·
   <a href="#the-scripts">Scripts</a> ·
   <a href="ROADMAP.md">Roadmap</a> ·
@@ -202,6 +203,78 @@ flowchart LR
   the validator, so no AI can bring them back.
 - **Scoped briefs:** every call to an agent or outside AI starts with what's in scope, what's out,
   and what was already rejected — *with the reason*.
+
+---
+
+## How we make the images and the voices
+
+Every visual and every voice in ARG is **directed by the author and produced by AI tools**, through
+pipelines that keep the style consistent and the origin of each file traceable.
+
+### Images: from the art bible to a sprite in Unity
+
+```mermaid
+flowchart LR
+    G[Art guide<br/>historia_macro.md] --> P[Agents write the prompt<br/>versioned, never overwritten]
+    P --> MJ[Midjourney v8.2<br/>backgrounds · characters]
+    P --> HF[Higgsfield MCP · ImageGen<br/>Nano Banana Pro, GPT Image]
+    P --> FL[Google Flow · Veo 3.1<br/>video clips]
+    MJ & HF --> E[Prompt embedded<br/>in the PNG + registry]
+    FL --> SV[sprites_video.py<br/>green screen → walk cycle]
+    E --> CUT[cortar_spritesheet.py<br/>frames aligned by the feet]
+    SV --> CUT --> U[Unity + Adventure Creator]
+    E --> U
+```
+
+1. **One art bible.** The *Art guide* in `gdd/historia_macro.md` fixes technique, shape language,
+   saturated palette, one dominant light source, a 10–15° camera and character scale. Agents may not
+   step outside it.
+2. **Agents write the prompts, the critic attacks them.** `agente-escenarios` and `agente-personajes`
+   write ready-to-paste prompts; `critico-escenarios` checks that hotspots will be readable and that
+   the light matches the next room. Prompts are **versioned** (`Prompt vigente — vN`), and every
+   dropped version keeps the reason it failed.
+3. **The right tool for each job.** Midjourney v8.2 for backgrounds and characters (by hand, from the
+   web), **Higgsfield MCP** and ImageGen for variants generated straight from Claude Code, and
+   **Google Flow (Veo 3.1)** for cinematic clips and for characters filmed on green screen.
+4. **Nothing loses its origin.** `embed_prompt_metadata.py` writes the prompt *inside* each PNG/JPEG,
+   and `prompts_registro.py` logs prompt, tool, model and date in `gdd/prompts.json` — today
+   **188 prompts across 8 tools**, browsable per character or scene in the web viewer.
+5. **From video to sprites.** A character walking on green screen becomes a walk cycle:
+   `sprites_video.py` reads only the frames each cycle needs with ffmpeg, keys the background and
+   resamples the stride; `cortar_spritesheet.py` cuts sheets and **aligns every frame by the feet**,
+   so the walk doesn't jitter. Cristian has 8 walk directions plus idle; floor shadows, fire,
+   speakers and UI icons are generated procedurally in Python.
+
+### Voices: the author's performance, the character's timbre
+
+```mermaid
+flowchart LR
+    A[🎙️ Author records the line<br/>or Gemini TTS with acting notes] --> S[Seed-VC<br/>voice conversion]
+    R[Timbre reference<br/>14 s sample] --> S
+    S --> T[Gemini transcribes each take<br/>wrong text is discarded]
+    T --> AU{Author picks the take}
+    AU --> B[Blender VSE · DaVinci Resolve MCP<br/>mix with picture]
+    EL[ElevenLabs MCP<br/>NPC voice casting] --> AU
+    FL[Google Flow · Veo 3.1<br/>on-camera dialogue] --> B
+```
+
+- **Acting first, timbre second.** Cristian's lines are performed — by the author or by Gemini TTS
+  directed with acting notes (*"Ask, baffled…"*) — and then **Seed-VC** changes only the timbre,
+  keeping the intonation, timing and accent of the performance. Short phrases get padding silence so
+  the model doesn't garble them.
+- **Automatic first pass, human final call.** Gemini transcribes every converted take to catch wrong
+  words; the author listens and picks. Takes are kept in English and Spanish (`EN_01_take1`,
+  `ES_05_take1`…) in `output/cinematicas/cin_intro/audio/`.
+- **Casting NPCs.** Secondary characters are auditioned with **ElevenLabs** voices: Wipi, the rasta
+  plant, has three candidate readings of the same line in `output/personajes/npc_wip/voz_pruebas/`.
+- **Characters who speak on camera.** In the BAR 27 clips, Google Flow generates the musicians
+  speaking the exact English line written into the prompt, looking into the lens; Cristian's
+  voice-over is added afterwards in Blender.
+- **Editing.** Picture, voices and subtitles are assembled in **Blender's video editor** (the `.blend`
+  is the source of truth for every title card and subtitle, and Blender is driven through MCP);
+  **DaVinci Resolve** is also connected through MCP for the final cut.
+- **Sound effects** that aren't recorded yet are **synthesized from code** (`sfx_*.py`): locked door,
+  intercom, inventory pickup, footsteps on a platform.
 
 ---
 
