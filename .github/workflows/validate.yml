@@ -4,16 +4,18 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
 
 jobs:
   validate:
+    name: Design integrity
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           lfs: false
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -23,3 +25,28 @@ jobs:
       - name: Check referential integrity of the game design
         # The Unity project is not in this repo; dialogos.py skips the scene scan without it.
         run: python3 scripts/validar.py --check
+
+  tests:
+    name: Unit tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          lfs: false
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt pytest
+
+      - name: Run pytest
+        # Until the suite lands (issue #40), an empty tests/ folder is not a failure.
+        run: |
+          if ls tests/test_*.py >/dev/null 2>&1; then
+            python3 -m pytest tests -q
+          else
+            echo "No tests yet — see https://github.com/alkimer/arg-studio/issues/40"
+          fi
