@@ -414,6 +414,9 @@ siguen en pie:
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-12-01 — **Diálogo de Wipi en nube Brasa:** la nube se mantiene animada mientras habla,
+  desprende volutas y se disuelve por completo en humo al terminar. El texto del diálogo se retira al
+  iniciar el cierre. Ver [la ficha de Wipi](personajes/npc_wip.md#7-estados-y-assets).
 - 2026-12-01 — **Las secciones 1 a 8 de esta biblia se llenan con lo aprobado**, y esta biblia manda
   sobre `idea_v06.md` y los walkthroughs (orden de autoridad al principio del archivo).
 - 2026-12-01 — **El órgano de López Lecube abre la entrada secreta a La Tapera**; no es la puerta al
@@ -438,6 +441,8 @@ siguen en pie:
 - 2026-12-01 — **La calza de la mesa de Jim es la billetera doblada arriba del trozo de madera** (`item_trozo_madera_vieja`, se recoge en el pasillo de Jim). Se combinan en el inventario («Billetera con madera») y eso se usa con la pata, la mesa o la bomba: «¡Oh! Si doblo la billetera arriba de la madera, tiene el mismo alto que la bomba. Queda perfecto.» La madera con cualquier otra cosa: «Mmm, no son del tamaño adecuado.» Cualquier otro objeto con la pata/mesa/bomba: «Necesitaría algo del tamaño justo si quiero dejar la mesa estable.»; después del canje, «La mesa ya está firme. Mejor no la toco más.» (autor).
 - 2026-12-01 — **Jim no deja tocar la estantería del taller:** son pendientes de clientes (autor).
 - 2026-12-01 — **Pasillo de Jim:** se camina por el frente, alrededor de la mesa de carrete y un tramo del caminito del fondo; si sigue hacia atrás, Cristian dice «No hay nada interesante ahí atrás.» y vuelve (trigger `Fondo del pasillo`) (autor).
+- 2026-12-01 — **Las frases esperan un clic o una tecla** (Espacio/Enter) para pasar a la siguiente, en todo el juego (Speech Manager: *Display subtitles forever*). El texto de Wipi tiene tamaño fijo (ya no se achica mientras aparece) y su globo sale de su boca, a la izquierda (`speechMenuPlacement` de WipiVoz) (autor).
+- 2026-12-01 — **Rueda de verbos:** al pasar el puntero por un verbo, el cartel dice el verbo y el objeto («Mirar puerta» / «Look at door») (Cursor Manager: *Prefix cursor labels*) (autor).
 - 2026-12-01 — **Pistas de Wipi en tres escalones:** «¿Estás seguro?» → pista sutil → pista explícita.
   Para que el juego no sople todo de entrada.
 - 2026-12-01 — **El cierre de la demo es musical:** notas borradas que se deducen probando o con el MP3,

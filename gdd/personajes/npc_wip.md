@@ -126,7 +126,7 @@
 - **Fondo de la repisa (2026-11-27):** 🟡 [Boceto con fondo desenfocado](../../output/personajes/npc_wip/referencias/wipi-hud-repisa-fondo-desenfocado.png).
   La escena se oscurece y se desenfoca suavemente detrás de Wipi. El efecto se funde con el
   escenario y deja al personaje y la repisa nítidos.
-- **Diálogo en el HUD (2026-11-27):** el autor descartó el globo con forma de nube. 🟡 Tres bocetos
+- **Exploración de diálogo en el HUD (2026-11-27, historial ⚫):** tras descartar el globo inicial, se hicieron tres bocetos
   sobre la repisa con fondo desenfocado, con una misma frase de muestra:
   [placa de amplificador](../../output/personajes/npc_wip/referencias/wipi-dialogo-placa.png),
   [subtítulo sin marco](../../output/personajes/npc_wip/referencias/wipi-dialogo-subtitulo.png) y
@@ -135,6 +135,12 @@
   [humo dub](../../output/personajes/npc_wip/referencias/wipi-dialogo-humo-dub.png),
   [cartel pintado de sound system](../../output/personajes/npc_wip/referencias/wipi-dialogo-pintura-sound-system.png) y
   [eco de vinilo](../../output/personajes/npc_wip/referencias/wipi-dialogo-eco-de-vinilo.png).
+
+- **Diálogo en el HUD (2026-12-01):** 📗 Brasa es la nube elegida. El ciclo de tres segundos suma
+  volutas que se desprenden del borde. Adventure Creator presenta la frase en crema sobre el centro
+  oscuro. El texto se oculta al terminar la línea y la nube se deshace en humo en 0,75 s.
+  La [integración de Brasa](../../output/personajes/npc_wip/animaciones/wipi_dialogo_brasa/README.md)
+  documenta el enlace de `SubtitlesWipi`, los atlas y la prueba en Unity.
 
 ## 8. Anti-referencias
 

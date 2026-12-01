@@ -4,9 +4,11 @@ using System.Linq;
 using AC;
 using UnityEditor;
 using UnityEditor.Animations;
+using UnityEditor.SceneManagement;
 using UnityEditor.U2D.Sprites;
 using UnityEngine;
 using UnityEngine.UI;
+using SceneManager = UnityEngine.SceneManagement.SceneManager;
 using Object = UnityEngine.Object;
 
 public static class InstalarWipiBrasa
@@ -16,7 +18,9 @@ public static class InstalarWipiBrasa
     private const string Manager = "Assets/ARG2026/Managers/ARG2026_MenuManager.asset";
     private const int FrameWidth = 512;
     private const int FrameHeight = 208;
-    private const int BoundsId = 14532472;
+    private const int BoundsId = 704220;
+    private const int LineId = 704221;
+    private const int SpeakerId = 704222;
     private const string Bounds = "Nube";
     private static readonly Color Ink = new Color32(255, 243, 217, 255);
 
@@ -51,7 +55,7 @@ public static class InstalarWipiBrasa
         var prefab = SavePrefab(hud, line, speaker, cycle[0], closing[0], loopController, transitions);
 
         // Preserve the Menu and element IDs used by AC and by scene ActionLists.
-        Undo.RecordObjects(new Object[] { menu, line }, "Link Brasa to SubtitlesWipi");
+        Undo.RecordObjects(new Object[] { menu, line, speaker }, "Link Brasa to SubtitlesWipi");
         var serialized = new SerializedObject(menu);
         serialized.FindProperty("canvas").objectReferenceValue = prefab.GetComponent<Canvas>();
         var tmp = serialized.FindProperty("useTextMeshProComponents");
@@ -66,9 +70,12 @@ public static class InstalarWipiBrasa
         menu.backgroundTexture = null;
         menu.updateWhenFadeOut = false;
         menu.fadeSpeed = clips[1].length;
+        line.linkedUiID = LineId;
+        speaker.linkedUiID = SpeakerId;
         line.fontColor = Ink;
         line.autoAdjustHeight = false;
         EditorUtility.SetDirty(line);
+        EditorUtility.SetDirty(speaker);
         EditorUtility.SetDirty(menu);
         EditorUtility.SetDirty(manager);
         AssetDatabase.SaveAssets();
@@ -89,13 +96,14 @@ public static class InstalarWipiBrasa
 
         importer.textureType = TextureImporterType.Sprite;
         importer.spriteImportMode = SpriteImportMode.Multiple;
-        importer.textureCompression = TextureImporterCompression.Uncompressed;
+        importer.textureCompression = TextureImporterCompression.CompressedHQ;
         importer.maxTextureSize = 4096;
         importer.mipmapEnabled = false;
         importer.alphaIsTransparency = true;
         importer.filterMode = FilterMode.Bilinear;
         importer.wrapMode = TextureWrapMode.Clamp;
         importer.SaveAndReimport();
+        importer = (TextureImporter) AssetImporter.GetAtPath(path);
 
         var factories = new SpriteDataProviderFactories();
         factories.Init();
@@ -217,9 +225,11 @@ public static class InstalarWipiBrasa
     private static GameObject SavePrefab(Canvas hud, MenuLabel line, MenuLabel speaker, Sprite loop, Sprite ending,
         AnimatorController loopController, AnimatorController transitions)
     {
-        var root = new GameObject("SubtitlesWipiBrasa", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler), typeof(Animator));
+        var preview = EditorSceneManager.NewPreviewScene();
         try
         {
+            var root = new GameObject("SubtitlesWipiBrasa", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler), typeof(Animator));
+            SceneManager.MoveGameObjectToScene(root, preview);
             var canvas = root.GetComponent<Canvas>();
             canvas.renderMode = hud.renderMode;
             canvas.planeDistance = hud.planeDistance;
@@ -233,7 +243,7 @@ public static class InstalarWipiBrasa
 
             var bounds = Child(root.transform, Bounds);
             bounds.sizeDelta = new Vector2(680, 276.25f);
-            bounds.gameObject.AddComponent<ConstantID>().SetManualID(BoundsId);
+            SetId(bounds, BoundsId);
             var cycle = Child(bounds, "Ciclo");
             Stretch(cycle);
             cycle.gameObject.AddComponent<CanvasGroup>().alpha = 0;
@@ -242,18 +252,21 @@ public static class InstalarWipiBrasa
             var smoke = AddImage(bounds, "Disolucion", ending);
             smoke.gameObject.AddComponent<CanvasGroup>().alpha = 0;
 
-            var text = AddText(bounds, line);
-            text.rectTransform.sizeDelta = new Vector2(408, 94);
+            var text = AddText(bounds, line, LineId);
+            text.rectTransform.sizeDelta = new Vector2(432, 110);
             text.rectTransform.anchoredPosition = new Vector2(-12, -11);
             text.gameObject.AddComponent<CanvasGroup>().alpha = 0;
             // AC links both existing elements, even though Speaker is hidden in this menu.
-            AddText(bounds, speaker).gameObject.SetActive(false);
+            AddText(bounds, speaker, SpeakerId).gameObject.AddComponent<CanvasGroup>().alpha = 0;
 
-            return PrefabUtility.SaveAsPrefabAsset(root, Output + "/SubtitlesWipiBrasa.prefab");
+            var prefab = PrefabUtility.SaveAsPrefabAsset(root, Output + "/SubtitlesWipiBrasa.prefab");
+            if (prefab == null)
+                throw new InvalidOperationException("Unity no pudo guardar el prefab Brasa.");
+            return prefab;
         }
         finally
         {
-            Object.DestroyImmediate(root);
+            EditorSceneManager.ClosePreviewScene(preview);
         }
     }
 
@@ -291,10 +304,17 @@ public static class InstalarWipiBrasa
         rect.offsetMax = Vector2.zero;
     }
 
-    private static Text AddText(RectTransform parent, MenuLabel element)
+    private static void SetId(RectTransform rect, int value)
+    {
+        var id = rect.gameObject.AddComponent<ConstantID>();
+        id.retainInPrefab = true;
+        id.SetManualID(value);
+    }
+
+    private static Text AddText(RectTransform parent, MenuLabel element, int id)
     {
         var rect = Child(parent, element.title);
-        rect.gameObject.AddComponent<ConstantID>().SetManualID(element.linkedUiID);
+        SetId(rect, id);
         var text = rect.gameObject.AddComponent<Text>();
         text.font = element.font;
         text.color = Ink;
