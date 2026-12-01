@@ -77,6 +77,7 @@ Para que Cristian no pregunte por algo que todavía no sabe (pasó con el tango 
   - Unity deprecó el servidor MCP embebido en `com.unity.ai.assistant` y lo reemplazó por **Unity CLI** (`unity-cli`) apoyado en el paquete **`com.unity.pipeline`**.
   - **Como agente con acceso a terminal**, preferir siempre comandos directos de consola (`unity command ...` y `unity command script eval --code "..."`) en lugar de pasar por una capa MCP: son más rápidos, deterministas y gastan menos tokens.
   - Dejar `unity mcp` (`unity mcp configure <cliente>`) únicamente para clientes sin ejecución directa de shell.
+  - **Guía práctica para cualquier IA:** `docs/UNITY_CLI_PARA_IAS.md` (cómo se escribe el código del eval, recetas de AC, textos bilingües, pruebas en Play y trampas conocidas).
   - Instalación / estado actual en esta Mac (`ARG2026`): el binario ya está disponible en `"/Applications/Unity Hub.app/Contents/Resources/unity"` (`v1.0.0-beta.13`, actualizable con `unity self-update`) y `com.unity.pipeline` (`1.0.1`) ya quedó agregado en `ARG2026/Packages/manifest.json` mediante `unity pipeline install` (requiere reiniciar una vez el Unity Editor abierto para levantar el servidor Pipeline). Después de tocar diálogos o escenas de Unity, correr siempre `python3 scripts/validar.py` en este repo.
 - `gdd/lecciones.json` guarda lo que ya salió mal una vez y qué hacer la próxima vez. El autor las carga
   desde el visor (pestaña **Lecciones**). **Antes de empezar una tarea, filtrá las de su `area`** (sprites,
