@@ -423,7 +423,7 @@ siguen en pie:
 - 2026-12-01 — **Lo de Jim pasa en `esc_casa_jim_interior`**: mesa de madera con la pata corta, la
   bomba como calza y la billetera como reemplazo. `esc_pasillo_casa_jim`, descartado.
 - 2026-12-01 — **La distribuidora es PampaPetrol** (ficticia), no YPF.
-- 2026-12-01 — **Los ítems del inventario se nombran en inglés al pasar el mouse** (autor): en el Inventory Manager de Unity cada ítem tiene su *Label* en inglés («Map», «Jerry can full of diesel», «BAR 27 napkin»…); el nombre interno en español queda igual. La ficha de la camilla dice **Juan Pérez**.
+- 2026-12-01 — **El juego es bilingüe: inglés (por defecto) y español** (autor). Se elige en Menú → Options → Language. Con inglés, todo en inglés (verbos, carteles, ítems, hotspots, opciones y diálogos); con español, todo en español. Es el sistema de idiomas de Adventure Creator: el texto escrito en Unity es el *Original* (deshabilitado), y cada una de las 890 líneas tiene su versión *English* y *Español* en el Speech Manager; Settings Manager → idioma por defecto 1 (English). **Al agregar o cambiar texto en Unity hay que volver a correr Gather text y traducir las líneas nuevas**, o en inglés se ve el original en español. La ficha de la camilla dice **Juan Pérez**.
 - 2026-12-01 — **PampaPetrol, no PetroPampa** (autor, mismo día): la distribuidora se llama PampaPetrol en los textos y en el remito. **La estación sigue siendo Isaura**, por decisión del autor.
 - 2026-12-01 — El encabezado de las dos variantes del remito lleva el logo de **PampaPetrol**. La tercera línea manuscrita dice **ORDER ID 3421**.
 - 2026-12-01 — **Pistas de Wipi en tres escalones:** «¿Estás seguro?» → pista sutil → pista explícita.
