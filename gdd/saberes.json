@@ -42,7 +42,7 @@
     },
     {
       "var": "SabeDelCombustibleAmbulancia",
-      "que_sabe": "En la estación no hay gasoil: PetroPampa le debe dos mil litros al chofer, y la ambulancia tiene el tanque cargado",
+      "que_sabe": "En la estación no hay gasoil: PampaPetrol le debe dos mil litros al chofer, y la ambulancia tiene el tanque cargado",
       "palabras": [
         "(dos mil|2\\.?000) litros",
         "del de la ambulancia|tanque de la ambulancia"

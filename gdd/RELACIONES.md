@@ -160,6 +160,7 @@
 | `item_la_babosa_banda` | 🟢 | — | — |
 | `item_llaves_camioncito` | ⚫ | — | — |
 | `item_llaves_casa` | ⚫ | — | — |
+| `item_logo_pampapetrol` | 🟢 | — | — |
 | `item_material_babosa` | 🟡 | `pz_la_pared_secreta` | `pz_el_apellido` |
 | `item_mp3` | 🟢 | `pz_la_ropa` | `pz_por_una_cabeza` |
 | `item_mp4` | ⚫ | — | — |

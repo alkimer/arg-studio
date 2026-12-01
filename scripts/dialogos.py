@@ -217,6 +217,10 @@ class Proyecto:
         if c == "ActionVarCheck" and a.get("location", 0) == 0 and a.get("parameterID", -1) == -1 \
                 and a.get("getVarMethod", 0) == 0:
             v = self.var(a.get("variableID"))
+            if self.tipos.get(int(a.get("variableID", -1)), 0) == 1:  # entera: se describe con su valor
+                ops = {0: "=", 1: "≠", 2: "<", 3: ">"}
+                op = ops.get(int(a.get("intCondition", 0)), "?")
+                return ("var", f"{v} {op} {a.get('intValue', 0)}", rama == 0)
             bv = a.get("boolValue", 1) == 1
             igual = a.get("boolCondition", 0) == 0
             # Solo se interpreta como booleano; para ints/strings se describe tal cual.
@@ -345,7 +349,8 @@ def analizar() -> tuple[Proyecto, list[str]] | None:
     for asset in sorted((ASSETS / "ARG2026").rglob("*.asset")):
         if "Managers" in asset.parts:
             continue
-        head = asset.read_text(encoding="utf-8", errors="replace")[:20000]
+        # Todo el archivo: en un asset grande el objeto ActionListAsset queda al final.
+        head = asset.read_text(encoding="utf-8", errors="replace")
         if "AC::AC.ActionListAsset" in head or "AC.ActionListAsset" in head:
             P.leer_archivo(asset, "assets")
     P.cerrar()

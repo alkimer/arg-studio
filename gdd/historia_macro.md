@@ -42,9 +42,9 @@ párrafo es nueva: si el autor la quiere cambiar, se cambia acá.)*
 - **Idioma de los diálogos:** 📗 voseo sí, argentinismos no (autor, 2026-11-26). Los chistes centrales
   se tienen que entender en cualquier país: por eso la prueba de Wipi es la lamparita y no Charly
   García, y el tango es «uno sobre una carrera de caballos» (autor, 2026-11-30).
-- **Marcas y personas reales:** 📗 la distribuidora de combustible es **PetroPampa**, ficticia (antes: YPF; autor,
-  2026-12-01). 🟡 *Propuesta sin votar:* ninguna marca real en pantalla; ojo que
-  **Isaura**, la estación del remito, también es una empresa real. Las personas reales que murieron hace más de un
+- **Marcas y personas reales:** 📗 la distribuidora de combustible es **PampaPetrol**, ficticia (antes: YPF y, por unas horas, PetroPampa; autor,
+  2026-12-01). 📗 **La estación de servicio es Isaura** y se queda así (autor, 2026-12-01). 🟡
+  *Propuesta sin votar:* ninguna otra marca real en pantalla. Las personas reales que murieron hace más de un
   siglo van con su nombre; las que tienen herederos que controlan la imagen, con nombre guiñado
   (autor, 2026-09-30).
 - **Referencias declaradas:** 🟢 point & click **estilo LucasArts**, con *Monkey Island* como registro
@@ -195,7 +195,7 @@ tachan a medida que se cumplen:
     gasoil para la camioneta con la llamada falsa y la bomba de Jim.
   - 📗 **Iglesia de López Lecube — el cierre de la demo** (autor, 2026-12-01): a la partitura de *Por
     una cabeza* le faltan las últimas notas; Cristian las saca probando, de oído o comparando con el
-    MP3, con la maceta de Wipi trabando el pedal del fuelle. Acorde triunfal, se abre la **entrada
+    MP3. Cristian acciona el fuelle con el pie al sentarse. Acorde triunfal, se abre la **entrada
     secreta a La Tapera** con luz cálida, una guitarra eléctrica lejana, y **corte a negro: «TO BE
     CONTINUED — #SAVETHEMUSIC»**. Diseño en `gdd/walkthroughs/felipe_sola_v1.md` sección 4.
   - 🟡 **La Tapera:** Palito, los instrumentos, el material de La Babosa; Tocho deja el traje roto y se
@@ -367,10 +367,10 @@ tachan a medida que se cumplen:
   las globales enteras `WipiPistaTema` y `WipiPistaNivel`.
 - **Teclados y aparatos** (cajonera, teléfono, reproductor MP3) son menús propios que se abren con
   `Usar`.
-- 📗 **El órgano de López Lecube** (autor, 2026-12-01): teclado numerado como menú propio; las notas que
-  faltan se prueban sin penalidad y el MP3 sirve para comparar de oído. El fuelle no se toca en
-  tiempo real: se resuelve antes, con peso sobre el pedal. 🟡 Falta el detalle del menú (cuántas
-  teclas, cómo se ve la partitura).
+- 📗 **El órgano de López Lecube** (autor, 2026-12-01): teclado numerado como menú propio. Cristian
+  acciona el fuelle con el pie como parte de la animación. Las notas que faltan se prueban sin
+  penalidad. El MP3 permite comparar el remate de oído o con una guía visual. 🟡 El primer plano y
+  las interacciones del prototipo están detallados en el walkthrough de Felipe Solá.
 - 🟡 `Abrir`, `Cerrar`, `Dar` y `Tirar` no existen como verbos: se resuelven con los seis.
 
 #### Historial: la barra de 9 verbos y los verbos efímeros (R15–R17) ⚫
@@ -409,7 +409,7 @@ siguen en pie:
 | **la servilleta** | Las instrucciones del BAR 27, en seis pasos | Firmada «J. J. J.». Se tachan al cumplirse |
 | **des-kelindumizar** | Lo que hace el rayo del MP3 modificado sobre un parlante | Sticker del MP3: «Elegí una canción, apretá el rayo y después tocá el parlante» |
 | **Despacho** | El papel de Wipi en la llamada falsa | *«Le paso con Despacho.»* |
-| **PetroPampa** | La distribuidora de combustible, ficticia | Reemplaza a YPF (2026-12-01) |
+| **PampaPetrol** | La distribuidora de combustible, ficticia | Reemplaza a YPF (2026-12-01) |
 | **Wipi** | La planta de Cristian | Es varón. WIP = *work in progress* |
 
 ## 12. Decisiones
@@ -422,12 +422,15 @@ siguen en pie:
   («voz de lata»), sin playón (`esc_playon_penna` descartado) y sin `pz_familia_avisada` (descartado).
 - 2026-12-01 — **Lo de Jim pasa en `esc_casa_jim_interior`**: mesa de madera con la pata corta, la
   bomba como calza y la billetera como reemplazo. `esc_pasillo_casa_jim`, descartado.
-- 2026-12-01 — **La distribuidora es PetroPampa** (ficticia), no YPF.
+- 2026-12-01 — **La distribuidora es PampaPetrol** (ficticia), no YPF.
+- 2026-12-01 — **PampaPetrol, no PetroPampa** (autor, mismo día): la distribuidora se llama PampaPetrol en los textos y en el remito. **La estación sigue siendo Isaura**, por decisión del autor.
+- 2026-12-01 — El encabezado de las dos variantes del remito lleva el logo de **PampaPetrol**.
 - 2026-12-01 — **Pistas de Wipi en tres escalones:** «¿Estás seguro?» → pista sutil → pista explícita.
   Para que el juego no sople todo de entrada.
 - 2026-12-01 — **El cierre de la demo es musical:** notas borradas que se deducen probando o con el MP3,
-  el fuelle trabado con la maceta de Wipi, la entrada secreta con luz cálida y «TO BE CONTINUED —
-  #SAVETHEMUSIC» (en inglés en todos los idiomas). Reemplaza copiar la partitura entera con el fuelle en tiempo real.
+  la entrada secreta con luz cálida y «TO BE CONTINUED — #SAVETHEMUSIC» (en inglés en todos los idiomas).
+  **Alternativa 1 aprobada:** Cristian acciona el fuelle con el pie mientras el jugador completa el
+  remate. ⚫ La maceta sobre el pedal queda como diseño histórico.
 - 2026-11-30 — **Pasaron 6 meses entre el Evento y la muerte de Cristian.**
 - 2026-11-30 — **La prueba de Wipi es el chiste de la lamparita** (sin Charly García) y el tango es
   «uno sobre una carrera de caballos», para que se entiendan en cualquier país.

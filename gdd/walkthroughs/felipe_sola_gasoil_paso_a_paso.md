@@ -69,14 +69,14 @@
 
 23. `Mirar` el cartel del surtidor: **SIN GASOIL**. Ahí está la ambulancia que trajo a Cristian.
 24. `Hablar` con el chofer. La primera vez, el chofer lo mira de arriba abajo por el traje roto y las manchas de sangre (*«¿Y a vos qué tren te pasó por encima? Tenés el saco destrozado y manchas de sangre.»* — **Cristian:** *«Un accidente de tránsito… musical.»* — **Chofer:** *«Mientras no te me mueras acá y me hagas llenar otra planilla, todo bien.»*).
-    → **«Necesito gasoil»**: lo último se lo cargó a la ambulancia; **PetroPampa** le trajo la nafta y se olvidó de los **2.000 litros** de gasoil; él espera que llamen de reparto (*«Ayer me dejaron colgado veinte minutos.»*).
+    → **«Necesito gasoil»**: lo último se lo cargó a la ambulancia; **PampaPetrol** le trajo la nafta y se olvidó de los **2.000 litros** de gasoil; él espera que llamen de reparto (*«Ayer me dejaron colgado veinte minutos.»*).
     *(Opcionales de comedia)* → **«¿Para quién trabajás?»** (chiste cínico sobre su propio jefe que lo explota en dos puestos por un sueldo) · **«¿Dónde está la persona que atiende acá?»** (contabilidad creativa: en el viaje a Darregueira se le perdió un muerto y piensa decir que *«era cremación y hubo viento»*).
 25. *(Opcional)* → **«¿No me vendés un poco del de la ambulancia?»**. No, y Cristian no tiene plata.
-26. `Examinar` el **remito** pegado en el surtidor (seteo 2): *PetroPampa, dos mil litros de gasoil, pedido 3421* y el teléfono de la estación, *492012*.
+26. `Examinar` el **remito** pegado en el surtidor (seteo 2): *PampaPetrol, dos mil litros de gasoil, pedido 3421* y el teléfono de la estación, *492012*.
 27. Con el remito leído, el número de la estación queda agendado (`LeyoRemito` + `NumeroEstacion`).
 28. `Mirar` o `Examinar` el tanque de la ambulancia. — 📗 *«Para sacarle gasoil necesito una manguera. Y aunque la tuviera, no lo chupo ni muerto.» «Bueno… ni muerto otra vez.» «Además, con el chofer mirando, imposible. Si encontrara la manera de que se vaya un rato…»* (o `Usar` el bidón con el tanque: 📗 *«Está buena la idea, pero necesito una manera de pasar el gasoil de un lado al otro.»*). **Desde acá se puede pedir la bomba en lo de Jim.**
     📗 *(autor, 2026-11-30: al mirar el tanque, si Wipi ya está en pantalla, interrumpe con la pista de lo de Jim —`Wipi_pista_Jim`, prende `WipiMandoALoDeJim` y `LoDeJimEnMapa`— y después suena el teléfono. La misma pista sale en el HUD con «¿Qué hago ahora?». Lo de Jim arranca deshabilitado en el mapa hasta esa pista.)*
-    📗 **Al examinar por primera vez el tanque o el remito suena enseguida el teléfono del kiosco** (¡RIIIINNG!, más un respaldo cada 2 minutos): el chofer va a atender, vuelve y se queja: *«Pensé que era PetroPampa con el gasoil. Y no: otra vez los insoportables de las estafas telefónicas.»* La primera vez, Cristian piensa: *«(Mirá cómo larga la ambulancia apenas suena ese teléfono… Lástima que corten enseguida.)»* — es la pista de la llamada.
+    📗 **Al examinar por primera vez el tanque o el remito suena enseguida el teléfono del kiosco** (¡RIIIINNG!, más un respaldo cada 2 minutos): el chofer va a atender, vuelve y se queja: *«Pensé que era PampaPetrol con el gasoil. Y no: otra vez los insoportables de las estafas telefónicas.»* La primera vez, Cristian piensa: *«(Mirá cómo larga la ambulancia apenas suena ese teléfono… Lástima que corten enseguida.)»* — es la pista de la llamada.
 29. *(Solo si el control quedó en la casa)* mapa → Casa → `Agarrar` el control y `Usar` el control para sacarle las pilas.
 30. Mapa → **Lo de Jim**.
 
@@ -97,7 +97,7 @@
 
 ## Lo de Jim — la llamada
 
-40. `Usar` el teléfono público (con el número agendado del remito): 📗 Cristian disca **492012** en un clic (*«El remito decía 492012…»*, sin teclado numérico) y se aprieta la nariz para cambiar la voz. Atiende la estación en pantalla partida. Dos menús ágiles: **quién habla** (**…PetroPampa. Por su reclamo.**) y **por qué reclamo llama** (**Dos mil litros de gasoil. Pedido 3421.**). Con un error, el chofer corta.
+40. `Usar` el teléfono público (con el número agendado del remito): 📗 Cristian disca **492012** en un clic (*«El remito decía 492012…»*, sin teclado numérico) y se aprieta la nariz para cambiar la voz. Atiende la estación en pantalla partida. Dos menús ágiles: **quién habla** (**…PampaPetrol. Por su reclamo.**) y **por qué reclamo llama** (**Dos mil litros de gasoil. Pedido 3421.**). Con un error, el chofer corta.
 41. Con todo acertado: **«Le paso con Despacho.»** — Cristian deja a Wipi en la repisa con el tubo (`WipiEnTelefono`). — **Wipi:** *«Despacho, buenas. Cuénteme desde el principio.»* El chofer queda adentro, al teléfono, lejos de la ambulancia. *(Si elige «Mejor corto», el chofer sale; la pista de Wipi: «Si cortás, sale. Alguien tiene que seguir hablando con ese hombre…»)*
 
 42. Mapa → **Estación**.
@@ -138,7 +138,7 @@ Volver a lo de Jim y `Agarrar` a Wipi de la repisa (corta la llamada y Wipi vuel
 
 ## Estación y llamada — diseño del autor 2026-11-26 📗 (maqueta implementada en Unity)
 
-> ⚠️ **Histórico (aviso del 2026-11-27):** este bloque describe la versión con La Reserva, pizarra, cartel y tres preguntas. Lo vigente es el remito de PetroPampa (subsección «Remito en el surtidor», más abajo) y los pasos 23–28 y 40–44 de arriba.
+> ⚠️ **Histórico (aviso del 2026-11-27):** este bloque describe la versión con La Reserva, pizarra, cartel y tres preguntas. Lo vigente es el remito de PampaPetrol (subsección «Remito en el surtidor», más abajo) y los pasos 23–28 y 40–44 de arriba.
 
 Reemplaza los pasos 23–28 y 40–44 donde choquen.
 
@@ -171,15 +171,15 @@ Reemplaza los pasos 23–28 y 40–44 donde choquen.
 
 ### Remito en el surtidor (autor, 2026-11-26) 📗
 
-- **No hay pizarra ni cartel.** El dato está en el **remito** pegado con cinta al surtidor de la derecha: *Isaura · Felipe Sola · 492012 — REMITO — PetroPampa – 2000 L GASOIL – PEDIDO 3421*.
+- **No hay pizarra ni cartel.** El dato está en el **remito** pegado con cinta al surtidor de la derecha: *Isaura · Felipe Sola · 492012 — REMITO — PampaPetrol – 2000 L GASOIL – PEDIDO 3421*.
 - **Primera visita** (llega en la ambulancia, `CasaPadresReencuentroVisto` apagada): se ve `surtidor-manguera-extendida`, con la manguera cargando la ambulancia. No hay remito.
 - **Al volver después de la casa:** `surtidor-manguera-recogida` + `remito-isaura-cinta`. El chofer (el ambulanciero, que también atiende la estación) está afuera.
 - **Remito:**
   - `Mirar`: *«Un papel pegado con cinta en el surtidor. Un remito.»*
-  - `Examinar`: se ve en grande (*Handwritten Gasoil Delivery Slip*) y deja agendado el teléfono (`LeyoRemito` + `NumeroEstacion`). *«PetroPampa, dos mil litros de gasoil, pedido 3421. Y arriba, el teléfono de la estación: 492012.»*
+  - `Examinar`: se ve en grande (*Handwritten Gasoil Delivery Slip*) y deja agendado el teléfono (`LeyoRemito` + `NumeroEstacion`). *«PampaPetrol, dos mil litros de gasoil, pedido 3421. Y arriba, el teléfono de la estación: 492012.»*
   - `Agarrar`: el chofer no lo deja: *«¡Eh, eh! El remito no se toca. Es lo único que prueba que me deben ese gasoil.»*
-- **La llamada repite el remito, en orden:** quién (**PetroPampa**) → cuánto (**2.000 litros**) → qué (**gasoil**) → número de pedido (**3421**; las otras opciones son 3412, 1234 y «no tengo el número a mano»). Si erra en algo, corta: *«Tengo que decirle exactamente lo que dice el remito.»*
-- La distribuidora pasa a ser **PetroPampa** en todos los diálogos (antes, La Reserva).
+- **La llamada repite el remito, en orden:** quién (**PampaPetrol**) → cuánto (**2.000 litros**) → qué (**gasoil**) → número de pedido (**3421**; las otras opciones son 3412, 1234 y «no tengo el número a mano»). Si erra en algo, corta: *«Tengo que decirle exactamente lo que dice el remito.»*
+- La distribuidora pasa a ser **PampaPetrol** en todos los diálogos (antes, La Reserva).
 
 ### Dos seteos de la estación y charla del chofer (autor, 2026-11-27) 📗 — aplicado en Unity
 
@@ -238,7 +238,7 @@ Después de la charla de la camioneta, Agarrar lo levanta directo, sin preguntar
 - **Tanque de la ambulancia** (`Mirar` y ahora también `Examinar`): manguera + *«no lo chupo ni muerto»*; la línea del chofer mirando solo sale en el seteo 2 sin Wipi al teléfono. `Usar` el bidón vacío con el tanque: *«Está buena la idea, pero necesito una manera de pasar el gasoil de un lado al otro.»* Los dos prenden `SabeDelCombustibleAmbulancia` y corren `ActionLists/Wipi_pista_Jim`.
 - **Wipi manda a lo de Jim al mirar el tanque** (autor, 2026-11-30) 📗 — aplicado en Unity: después de *«…no lo chupo ni muerto.» / «Bueno… ni muerto otra vez.»*, si Wipi está en pantalla, Wipi: *«Esperá, hermano. Tu amigo Jim, el ex baterista de La Babosa, vive comprando cosas por internet.» «Si alguien tiene algo que te sirva, es él.»* — Cristian: *«Lo de Jim. Anotado.»* y se habilita lo de Jim en el mapa (`LoDeJimEnMapa`). `Tanque: Mirar` vuelve a llamar a `Wipi_pista_Jim`, que se había silenciado.
 - **Wipi manda a lo de Jim** (`Wipi_pista_Jim`): una sola vez (`WipiMandoALoDeJim`), solo si Wipi ya está en pantalla y Cristian todavía no tiene la bomba. Prende `LoDeJimEnMapa`. La pista de «¿Qué hago ahora?» (`WipiHUD_Pista`) dice lo mismo mientras falte la bomba y Cristian ya sepa lo del tanque.
-- **Teléfono del kiosco:** `Telefono: temporizador` (en segundo plano, arranca en el OnStart del seteo 2 si Wipi no está al teléfono) espera 40 s la primera vez y después 2 minutos entre llamadas (📗 autor, 2026-11-27; antes 20 s) y, si no hay subtítulos, charla, mapa, rueda de verbos ni ítem en grande, corre `Telefono: suena`: sonido `Audio/SFX/telefono_ring.wav` + «¡RIIIINNG! ¡RIIIINNG!» (📗 el texto sale desde la puerta del kiosco: lo dice el NPC invisible `Teléfono` y lo muestra el menú `SubtitlesTelefono`), el chofer: *«¡Ya va, ya va! ¡Ese tiene que ser PetroPampa!»*, camina a la puerta de la oficina, desaparece 3 s, vuelve a su lugar (`Marker puesto chofer`) y se queja de las estafas telefónicas. La primera vez Cristian saca la conclusión (`VioQueElTelefonoLoDistrae`). Se corta cuando Wipi queda al teléfono (`WipiEnTelefono`).
+- **Teléfono del kiosco:** `Telefono: temporizador` (en segundo plano, arranca en el OnStart del seteo 2 si Wipi no está al teléfono) espera 40 s la primera vez y después 2 minutos entre llamadas (📗 autor, 2026-11-27; antes 20 s) y, si no hay subtítulos, charla, mapa, rueda de verbos ni ítem en grande, corre `Telefono: suena`: sonido `Audio/SFX/telefono_ring.wav` + «¡RIIIINNG! ¡RIIIINNG!» (📗 el texto sale desde la puerta del kiosco: lo dice el NPC invisible `Teléfono` y lo muestra el menú `SubtitlesTelefono`), el chofer: *«¡Ya va, ya va! ¡Ese tiene que ser PampaPetrol!»*, camina a la puerta de la oficina, desaparece 3 s, vuelve a su lugar (`Marker puesto chofer`) y se queja de las estafas telefónicas. La primera vez Cristian saca la conclusión (`VioQueElTelefonoLoDistrae`). Se corta cuando Wipi queda al teléfono (`WipiEnTelefono`).
 
 ### Teléfono con teclado, ocupado, remito y Wipi (autor, 2026-11-27) 📗 — aplicado en Unity
 
@@ -337,7 +337,7 @@ Después de la charla de la camioneta, Agarrar lo levanta directo, sin preguntar
 ### Revisión del 2026-12-01 (autor) 📗 — aplicado en Unity
 
 - **Prueba de Wipi:** queda **solo** el chiste de la lamparita (paso 8). Charly García sale del juego como prueba; si vuelve, que sea como guiño de fondo (un póster), no como el chiste.
-- **La distribuidora es PetroPampa**, ficticia (antes YPF, marca registrada real que además no se entiende afuera). Cambiado en `EstacionFelipeSola` (remito, chofer, teléfono del kiosco), en `CasaJimExterior` (la llamada: *«…PetroPampa. Por su reclamo.»*) y en las dos imágenes del remito.
+- **La distribuidora es PampaPetrol**, ficticia (antes YPF, marca registrada real que además no se entiende afuera). Cambiado en `EstacionFelipeSola` (remito, chofer, teléfono del kiosco), en `CasaJimExterior` (la llamada: *«…PampaPetrol. Por su reclamo.»*) y en las dos imágenes del remito.
 
 
 ### Pistas de Wipi en tres escalones (autor, 2026-12-01) 📗

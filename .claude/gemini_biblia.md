@@ -126,11 +126,11 @@ autor.
   bomba la calza y se reemplaza con la **billetera vacía**. No hay carrete ni pasillo.
 - **El órgano de López Lecube abre la entrada secreta a La Tapera.** No es la puerta al BAR 27. La
   demo corta ahí. Cierre cerrado (2026-12-01): faltan las últimas notas de la partitura y se sacan probando o
-  con el MP3; la maceta de Wipi traba el pedal del fuelle; luz cálida, «TO BE CONTINUED — #SAVETHEMUSIC».
+  con el MP3. Cristian acciona el fuelle con el pie. Luz cálida y «TO BE CONTINUED — #SAVETHEMUSIC».
 - **El latiguillo de Wipi es «¡ALL GREEN!»** (su «todo bien»), una vez por charla como mucho.
 - **La prueba de Wipi** es el chiste de la lamparita: «¿cuántos guitarristas hacen falta para
   cambiar una lamparita?». Nada de referencias que solo se entienden en Argentina: por eso la lamparita reemplazó a Charly García.
-- **La distribuidora de combustible es PetroPampa** (ficticia). Nada de marcas reales.
+- **La distribuidora de combustible es PampaPetrol** (ficticia). Nada de marcas reales.
 - **Antes de proponer, chequeá esta lista y `gdd/historia_macro.md`.** Si algo de lo que te mandan
   contradice esto, avisá la contradicción en vez de elegir un lado.
 

@@ -115,17 +115,53 @@ se descubre la entrada**.
 
 ### Cierre de la demo — diseño vigente (autor, 2026-12-01) 📗
 
-Musical, accesible sin oído musical y sin «copiar números». La demo termina acá.
+📗 **Alternativa 1 aprobada.** Cristian acciona el fuelle con el pie al usar el órgano. El jugador
+reconstruye el remate de *Por una cabeza* y la frase completa abre la entrada a La Tapera.
+
+#### Qué trae el jugador y qué encuentra
+
+| Elemento | Dónde está | Para qué sirve |
+|---|---|---|
+| **MP3 de Cristian** (`item_mp3`) | En el inventario desde el cajón 37 | Preescuchar la grabación de *Por una cabeza* cargada desde el pendrive de Papá en Felipe Solá. El pendrive ya cumplió su función en el living. |
+| **Partitura numerada** | En el atril del órgano | Identifica el tango y muestra el comienzo de la frase. El libro queda en el atril y se ve también en el primer plano del teclado. |
+| **Órgano y pedal** | En la iglesia | El órgano permite probar, anotar y tocar las notas. El pedal queda al alcance del pie de Cristian. |
+| **Wipi** | Acompaña a Cristian | Puede dar pistas a pedido. |
+
+El MP3 es el único ítem de inventario que interviene. Tampoco es indispensable si el jugador
+reconoce la melodía o consulta las pistas de Wipi. En la iglesia no hay que recoger ningún objeto.
+
+#### Paso a paso del prototipo 🟡
 
 | Paso | Acción | Resultado |
 |------|--------|-----------|
-| 1 | **`Mirar`/`Examinar`** la partitura del atril | 📗 Notación numérica de ***Por una cabeza***, **8 notas**. **Las últimas 2 o 3 cifras están borradas.** 🟡 Por qué: cera de vela (recomendado: se ve el chorreado) o humedad; alternativa, a 2 teclas se les salió la etiqueta del número |
-| 2 | **`Mirar`** el teclado del órgano | 📗 Las teclas tienen números |
-| 3 | **`Mirar`** el pedal del fuelle | 📗 El fuelle es un **micro-puzzle de un paso, sin destreza**: el pedal está duro y necesita **peso constante**. Pista (autor, 2026-12-01): *«Duro como una piedra. Hay que tenerlo apretado todo el tiempo… con algo de peso encima alcanzaría.»* |
-| 4 | Resolver el fuelle | 📗 Le pide a Wipi que bombee — *«Dale, hermano, hacé un poco de pierna.»* — **Wipi:** *«¿Qué piernas, man?»* — y la solución es **dejar la maceta de Wipi arriba del pedal**. 🟡 Alternativa descartable: un misal grueso de la iglesia |
-| 5 | **`Usar`** el órgano | Se toca la frase con las teclas numeradas. Las notas borradas se sacan **probando, sin penalidad**. 📗 Doble vía: el que tiene oído la saca de oído; el que no, **abre el MP3 y preescucha *Por una cabeza*** para comparar qué tecla suena igual, y **Wipi** tira pistas al errar (*«Más arriba, hermano, esa sonó a gato pisado.»*) |
-| 6 | *(automático)* al acertar la última nota | 📗 El órgano completa el **acorde triunfal**, retumba un mecanismo antiguo y **se abre la entrada secreta** (🟡 se corre el altar o se abre una compuerta en el piso) con **luz cálida roja/ámbar** (Guía de arte: la música humana trae los acentos cálidos). Cristian y Wipi se asoman; se oye **un acorde de guitarra eléctrica lejano** |
-| 7 | *(automático)* | 📗 **Corte a negro → «TO BE CONTINUED — #SAVETHEMUSIC» → botón de Wishlist en Steam / Kickstarter.** Fin de la demo. El cartel va **en inglés en todos los idiomas** (autor, 2026-12-01) |
+| 1 | **`Examinar`** la partitura del atril | Aparece el título, *Por una cabeza*, y ocho casilleros de la frase. Se leen seis cifras. Un chorreado de cera tapa las dos últimas, con el contorno de ambas posiciones todavía visible. **Cristian:** *«El tango de papá. Acá le falta el final.»* |
+| 2 | **`Usar`** el órgano | Cristian se sienta, apoya el pie y empieza a accionar el fuelle. Abre el primer plano con la partitura, el teclado numerado y el primer hueco seleccionado. Si el jugador llegó al órgano antes de examinar el atril, ve el mismo papel al sentarse. |
+| 3 | Pulsar **Escuchar lo escrito** *(opcional)* | Cristian toca de corrido las seis notas visibles y se detiene donde empieza la cera. El jugador puede repetirlo o saltar directo a completar el remate. |
+| 4 | Pulsar **Comparar con el MP3** *(opcional)* | Se abre una preescucha breve de la grabación cargada. Repite la **última nota legible y las dos que faltan**, con una marca sobre cada posición mientras suena. La versión visual coloca esos tres puntos en una cuadrícula que sigue el orden de las teclas y deja la primera nota como ancla. |
+| 5 | Clic en una **tecla** y luego en **Anotar** | El clic solo prueba el sonido y muestra la tecla elegida en el hueco actual. `Anotar` valida esa propuesta. Si es correcta, queda escrita y se selecciona el segundo hueco. Si es incorrecta, queda el hueco abierto para probar otra tecla. La partitura ya resuelta se conserva. |
+| 6 | Repetir para la **última nota** | Al anotar la segunda nota correcta, Cristian toca las ocho notas de corrido y completa el acorde final. Los intentos son ilimitados. Se puede cerrar el primer plano o volver a la preescucha sin perder una nota ya anotada. |
+| 7 | *(Automático)* | Retumba el mecanismo de la entrada secreta a La Tapera. Como puesta en escena propuesta, cede una compuerta en el piso y aparece luz ámbar. Cristian y Wipi se asoman. Desde abajo responde un acorde corto de guitarra eléctrica. |
+| 8 | *(Automático)* | **Corte a negro → «TO BE CONTINUED — #SAVETHEMUSIC» → botón de Wishlist en Steam / Kickstarter.** El cartel va en inglés en todos los idiomas. |
+
+**Cómo sale sin audio.** Ejemplo de interfaz con números de muestra: si la sexta nota es la tecla `4`
+y la preescucha visual muestra un salto de una tecla hacia arriba y luego dos hacia abajo, el jugador
+prueba `5` y después `3`. Las teclas se ordenan por altura y la cuadrícula usa el mismo orden. El
+tamaño del salto importa tanto como su dirección. Los números definitivos salen de la frase de ocho
+notas de la toma del juego, alineada con el teclado del órgano. El ejemplo solo ilustra la regla.
+
+**Pistas de Wipi, a pedido.** Primer escalón: *«¿Estás seguro, hermano?»*. Segundo: *«En el MP3 está
+entera. Enganchá el final con la última que todavía se lee.»*. Tercero: señala la tecla correcta del
+hueco activo y deja que el jugador la toque. Los intentos fallidos por sí solos no interrumpen la escena.
+
+**Producción.** Hacen falta una partitura con seis cifras visibles y dos huecos, un teclado que emita
+una nota por tecla, un recorte de tres notas del tema con su guía visual, una animación o gesto de pie
+al comenzar y el plano de apertura con su audio. La selección exacta de las ocho notas y la forma de
+la entrada se fijan con el audio y el arte de la escena.
+
+#### ⚫ Histórico: maceta sobre el pedal
+
+La maceta de Wipi hacía peso sobre el pedal. El autor eligió la alternativa 1 porque Cristian puede
+accionarlo con el pie desde el banco. La dificultad jugable se concentra en el remate del tango.
 
 #### ⚫ Histórico: el diseño del 2026-11-14
 

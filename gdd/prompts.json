@@ -1954,10 +1954,8 @@
       "herramienta": "imagegen",
       "prompt": "Create a single game inventory / readable clue prop for the hand-painted Argentine adventure game La Babosa. One moderately worn pale warm ivory paper fuel delivery slip (Argentine hoja de remito), portrait orientation, fully inside frame, viewed directly from above square to camera, flat and large, no perspective or desk. Genuine transparent background outside the page silhouette. Match the attached reference sign's faded vintage 'isaura' bold italic wordmark with its right arrow and 'Felipe Sola' below in muted dark green, use it as the printed ink letterhead on this sheet. Print the phone number exactly '492012' below, small but clearly legible, and a restrained printed heading 'REMITO' with subtle preprinted blank form rulings. Below the header, on the paper, put this exact handwritten note in dark blue ballpoint, in legible handwritten print capitals: 'YPF - 2000L GASOIL - PEDIDO 3421'. It may wrap into three handwritten lines, keeping the exact sequence and numbers, preferably two dash separators, and should be the most prominent clue. Clean open area so the digits 492012 and 3421 are unmistakable, no other numbers or filled-in notes, no invented data. Realistic stylized 2D gouache, aged slightly gray-brown corners, a faint crease and some handling but restrained so readability remains, regional completely mundane vintage stationery, cropped closely with all four edges visible.",
       "estado": "generado",
-      "nota": "Teléfono impreso 492012. Anotación manuscrita: YPF - 2000L GASOIL - PEDIDO 3421.",
-      "imagenes": [
-        "output/items/item_remito_para_pegar/remito-isaura-pedido-3421.png"
-      ]
+      "nota": "Teléfono impreso 492012. Anotación manuscrita: YPF - 2000L GASOIL - PEDIDO 3421. ⚫ Imagen superada por el encabezado de PampaPetrol; original en Git.",
+      "imagenes": []
     },
     {
       "id": "item_remito_para_pegar__escenario_con_remito_pegado_al_surtidor",
@@ -1990,7 +1988,31 @@
       "herramienta": "imagegen",
       "prompt": "Edit reference 1: use EXACTLY this worn remito image as the artwork of the paper, preserving every word, digit, ink mark, line, logo, handwriting and position on the sheet. This is a high-resolution game sprite viewed as if taped onto the cream front panel of the right fuel dispenser in reference 2, whose shape and lighting guide the pose ONLY. Reference 2 is not a source for the text. Tilt the sheet slightly clockwise (about 4 degrees), and subtly shear its front-facing plane so the top right corner sits a little right of the bottom right, as in reference 2. Kink/curl the very bottom-right edge up slightly. Preserve original warm ivory tones with a little warm evening light. Add one small, ragged, diagonal strip of aged amber masking tape overlapping the upper left paper corner, extending visibly outside the page, just as in the reference on the pump. Include a short soft alpha shadow tight to the paper edge below and to the right and a small tight shadow under the tape so it appears naturally stuck to metal when composited later. Preserve the original exact printed text “isaura”, “Felipe Sola”, “492012” and “REMITO” and exact handwritten layout “YPF - 2000L”, “GASOIL -”, “PEDIDO 3421”. Treat the paper artwork as fixed, don't repaint, clear or substitute letters. Transparent RGBA around the sprite including shadow falloff, no photo backdrop, no fuel dispenser or other elements, full paper tape and shadow all visible within the canvas.",
       "estado": "generado",
-      "nota": "PNG de alta resolución con alfa. Probado en el fondo de 1672 × 941 px: escalar a 42 × 58 px y colocar en (557, 500), con origen arriba a la izquierda.",
+      "nota": "PNG de alta resolución con alfa. Probado en el fondo de 1672 × 941 px: escalar a 42 × 58 px y colocar en (557, 500), con origen arriba a la izquierda. ⚫ Imagen superada por el encabezado de PampaPetrol; original en Git.",
+      "imagenes": []
+    },
+    {
+      "id": "item_remito_para_pegar__encabezado_pampapetrol_frente",
+      "fecha": "2026-12-01",
+      "etiqueta": "Encabezado PampaPetrol · frente",
+      "herramienta": "imagegen",
+      "prompt": "Surgical image edit. FIRST image is the source game asset to preserve faithfully. SECOND image is the exact PampaPetrol logo to print in the header of the first image. Remove the whole original 'isaura' wordmark, arrow and its dark brush backdrop, seamlessly continuing original aged ivory paper texture in that area. In its place print the reference PampaPetrol logo (navy petroleum droplet with ochre half sun and the exact navy mixed-case wordmark PampaPetrol, both P capitals, no space), as lightly aged printed ink, filling the same width and following the paper plane. Exact text 'Felipe Sola', '492012', and 'REMITO' stays just where it is. In the blue handwritten note change 'YPF' to 'PampaPetrol' in readable handwritten blue lettering of slightly narrower width to fit, retaining the exact amounts and order number. The note must read 'PampaPetrol - 2000L' then 'GASOIL -' then 'PEDIDO 3421' on the next two lines. Keep the original alpha transparency outside the paper and any shadow, paper grain, shape, grid, colors, view angle, all other elements and original composition. Fully visible asset with all original edges inside frame, original portrait aspect ratio. This is a revision to a matching pair of sprites for a game. This variant is straight-on, with no tape.",
+      "estado": "generado",
+      "nota": "Solo se compuso el encabezado generado sobre el PNG vigente. Se conservó la anotación manuscrita y el resto del sprite de origen.",
+      "job": "/Users/marcoustarroz/PycharmProjects/arg-studio/generated_images/exec-b8b7334d-4956-4eb4-ba4e-00ce71710aea",
+      "imagenes": [
+        "output/items/item_remito_para_pegar/remito-isaura-pedido-3421.png"
+      ]
+    },
+    {
+      "id": "item_remito_para_pegar__encabezado_pampapetrol_cinta",
+      "fecha": "2026-12-01",
+      "etiqueta": "Encabezado PampaPetrol · cinta",
+      "herramienta": "imagegen",
+      "prompt": "Surgical image edit. FIRST image is the source game asset to preserve faithfully. SECOND image is the exact PampaPetrol logo to print in the header of the first image. Remove the whole original 'isaura' wordmark, arrow and its dark brush backdrop, seamlessly continuing original aged ivory paper texture in that area. In its place print the reference PampaPetrol logo (navy petroleum droplet with ochre half sun and the exact navy mixed-case wordmark PampaPetrol, both P capitals, no space), as lightly aged printed ink, filling the same width and following the paper plane. Exact text 'Felipe Sola', '492012', and 'REMITO' stays just where it is. In the blue handwritten note change 'YPF' to 'PampaPetrol' in readable handwritten blue lettering of slightly narrower width to fit, retaining the exact amounts and order number. The note must read 'PampaPetrol - 2000L' then 'GASOIL -' then 'PEDIDO 3421' on the next two lines. Keep the original alpha transparency outside the paper and any shadow, paper grain, shape, grid, colors, view angle, all other elements and original composition. Fully visible asset with all original edges inside frame, original portrait aspect ratio. This is a revision to a matching pair of sprites for a game. This variant is the original tilted and perspective-skewed sheet with amber tape at the top-left and its original soft shadow. Preserve both tape and shadow.",
+      "estado": "generado",
+      "nota": "Solo se compuso el encabezado generado sobre el PNG vigente. Se conservó la anotación manuscrita y el resto del sprite de origen.",
+      "job": "/Users/marcoustarroz/PycharmProjects/arg-studio/generated_images/exec-4f034ea3-413c-415f-82a9-6abbd6631e5d",
       "imagenes": [
         "output/items/item_remito_para_pegar/remito-isaura-cinta-sombra-perspectiva.png"
       ]
@@ -2142,6 +2164,20 @@
       "nota": "Primer plano de inventario en inglés. Seis instrucciones del autor y posdata firmada J. J. J.",
       "imagenes": [
         "output/items/item_servilleta/servilleta-bar-27-instrucciones-en.png"
+      ]
+    }
+  ],
+  "item_logo_pampapetrol": [
+    {
+      "id": "item_logo_pampapetrol__logo_pampapetrol",
+      "fecha": "2026-12-01",
+      "etiqueta": "Logo PampaPetrol",
+      "herramienta": "imagegen",
+      "prompt": "Create a single polished original brand logo for an Argentine regional wholesale fuel distributor named exactly “PampaPetrol”. Deliver the logo alone on a fully transparent background. Horizontal lockup centered with generous transparent padding and maximally legible at small size and on the side of a tanker truck. On the left, one bold compact petroleum droplet silhouette in deep navy; a clean horizontal negative-space cut within the drop suggests the flat horizon of the Argentine pampas, with a subtle low golden-ochre sun partly rising above that horizon. Keep this emblem very simple, with big shapes. To the right, custom bold contemporary industrial sans-serif wordmark, mixed case, exact single text 'PampaPetrol' (capital P at start and in Petrol), with the entire wordmark in deep navy, strong and highly readable. Render crisp smooth flat-color edges, like clean professional vector artwork. Palette only deep navy #142B3A and ochre #D7902B, plus transparent cutouts. Balance the icon and lettering so they feel designed together, with no excessive width. No other lettering, slogan, frames, mockups, truck, textures, gradients, highlights, shadows, or 3D. Landscape layout.",
+      "estado": "generado",
+      "job": "exec-6dfc13ab-3869-480f-9c7d-0a13ba798e40",
+      "imagenes": [
+        "output/items/logo_pampaPetrol/logo_pampaPetrol.png"
       ]
     }
   ]

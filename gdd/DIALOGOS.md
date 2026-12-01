@@ -28,7 +28,7 @@
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 1 | …PetroPampa. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` (lo prende *Telefono publico: Usar*); se apaga en Telefono publico: Usar | — |
+| 1 | …PampaPetrol. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` (lo prende *Telefono publico: Usar*); se apaga en Telefono publico: Usar | — |
 | 2 | …La Tosca. | NO tiene «Bidón con gasoil» y `NumeroEstacion` y NO `WipiEnTelefono` | — |
 | 3 | …el intendente. | NO tiene «Bidón con gasoil» y `NumeroEstacion` y NO `WipiEnTelefono` | — |
 | 4 | …Heather Brooks. | NO tiene «Bidón con gasoil» y `NumeroEstacion` y NO `WipiEnTelefono` | — |
@@ -124,47 +124,47 @@
 | id | Variable | La activan | La consultan | Saber |
 |---|---|---|---|---|
 | 0 | `InputRebindings` | — | — |  |
-| 1 | `CajonTexto` | — | — |  |
-| 2 | `CajonNumero` | — | — |  |
-| 3 | `Cajon37Vaciado` | — | — |  |
-| 4 | `Cajon12Vaciado` | — | — |  |
+| 1 | `CajonTexto` | assets/Cajonera_Abrir | assets/Cajonera_Abrir |  |
+| 2 | `CajonNumero` | assets/Cajonera_Abrir | assets/Cajonera_Abrir |  |
+| 3 | `Cajon37Vaciado` | assets/Cajonera_Abrir | assets/Cajonera_Abrir |  |
+| 4 | `Cajon12Vaciado` | assets/Cajonera_Abrir | assets/Cajonera_Abrir |  |
 | 5 | `ChoferConocido` | assets/Intercomunicador_Hablar | assets/Intercomunicador_Hablar |  |
 | 6 | `ChoferPidioViaje` | Morgue/Opción 4: ¿No me podría llevar? | Morgue/Opción 4: ¿No me podría llevar? |  |
 | 7 | `ChoferExplicoSistema` | Morgue/Cutscene: OnStart, Morgue/Opción 5: ¿Cómo que no ve nunca a nadie? | — | El chofer le explicó el sistema de la camilla, la plataforma, la luz y el READY |
-| 8 | `CamillaEnPlataforma` | Morgue/Camilla derecha: Arrastrar | Morgue/Camilla derecha: poner ficha 1, Morgue/Camilla derecha: poner ficha 2, Morgue/Cutscene: OnStart |  |
+| 8 | `CamillaEnPlataforma` | Morgue/Camilla derecha: Arrastrar | Morgue/Camilla derecha: poner ficha 1, Morgue/Camilla derecha: poner ficha 2, Morgue/Cutscene: OnStart, assets/Intercomunicador_Ready |  |
 | 9 | `⚠DEBUG_SaltearChofer` | — | Morgue/Cutscene: OnStart |  |
-| 10 | `ChoferSeQuejoReady` | — | — |  |
-| 11 | `FichaEnCamilla` | Morgue/Camilla derecha: poner ficha 1, Morgue/Camilla derecha: poner ficha 2 | Morgue/Camilla derecha: Arrastrar, Morgue/Camilla derecha: poner ficha 1, Morgue/Camilla derecha: poner ficha 2 |  |
+| 10 | `ChoferSeQuejoReady` | assets/Intercomunicador_Ready | assets/Intercomunicador_Ready |  |
+| 11 | `FichaEnCamilla` | Morgue/Camilla derecha: poner ficha 1, Morgue/Camilla derecha: poner ficha 2 | Morgue/Camilla derecha: Arrastrar, Morgue/Camilla derecha: poner ficha 1, Morgue/Camilla derecha: poner ficha 2, assets/Intercomunicador_Ready |  |
 | 12 | `CasaPadresReencuentroVisto` | CasaPadresCristianFrente/Puerta: Abrir | CasaPadresCristianFrente/Puerta: Abrir |  |
-| 13 | `MP3 Tangos` | — | assets/Examinar_reproductor |  |
+| 13 | `MP3 Tangos` | assets/Combinar_pendrive_reproductor | assets/Combinar_pendrive_reproductor, assets/Examinar_reproductor |  |
 | 14 | `MP3 carpeta sonando` | — | — |  |
-| 15 | `PapaRecuerda` | CasaPadresCristianInterior/Papá escucha el parlante | CasaPadresCristianInterior/Control: Agarrar, CasaPadresCristianInterior/Opción: camioneta, CasaPadresCristianInterior/Opción: tango de la carrera de caballos, CasaPadresCristianInterior/Papá: Hablar, CasaPadresCristianInterior/Papá: Mirar, CasaPadresCristianInterior/Parlante: suena un tema, assets/WipiHUD_Hablar |  |
-| 16 | `PendriveAgarrado` | CasaPadresCristianInterior/Cajón: Usar | CasaPadresCristianInterior/Cajón: Usar |  |
+| 15 | `PapaRecuerda` | CasaPadresCristianInterior/Papá escucha el parlante | CasaPadresCristianInterior/Control: Agarrar, CasaPadresCristianInterior/Opción: camioneta, CasaPadresCristianInterior/Opción: tango de la carrera de caballos, CasaPadresCristianInterior/Papá: Hablar, CasaPadresCristianInterior/Papá: Mirar, CasaPadresCristianInterior/Parlante: suena un tema, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
+| 16 | `PendriveAgarrado` | CasaPadresCristianInterior/Cajón: Usar | CasaPadresCristianInterior/Cajón: Usar, assets/WipiHUD_Pista |  |
 | 17 | `MP3 tema sonando` | — | CasaPadresCristianInterior/Papá escucha el parlante, CasaPadresCristianInterior/Parlante: suena un tema |  |
 | 18 | `PapaPidioApagarTele` | CasaPadresCristianInterior/Parlante: suena un tema | CasaPadresCristianInterior/Tele: Usar |  |
 | 19 | `TeleApagada` | CasaPadresCristianInterior/Tele: Usar | CasaPadresCristianInterior/Parlante: suena un tema, CasaPadresCristianInterior/Tele: Mirar, CasaPadresCristianInterior/Tele: Usar |  |
 | 20 | `ParlantePapaHackeado` | CasaPadresCristianInterior/Parlante: suena un tema | CasaPadresCristianInterior/Parlante: Mirar, CasaPadresCristianInterior/Parlante: Usar |  |
-| 21 | `LoDeJimEnMapa` | assets/Wipi_pista_Jim | CasaPadresCristianFrente/Ir al pueblo: abrir mapa, EstacionFelipeSola/Ir al pueblo: abrir mapa |  |
+| 21 | `LoDeJimEnMapa` | assets/WipiHUD_Pista, assets/Wipi_pista_Jim | CasaPadresCristianFrente/Ir al pueblo: abrir mapa, EstacionFelipeSola/Ir al pueblo: abrir mapa |  |
 | 22 | `WipiSaludado` | CasaPadresCristianInterior/Wipi: se da cuenta | CasaPadresCristianInterior/Wipi: Hablar |  |
 | 23 | `WipiContoTapera` | CasaPadresCristianInterior/Wipi: cuenta la tapera | CasaPadresCristianInterior/Papá: Hablar, CasaPadresCristianInterior/Puerta de calle: Salir, CasaPadresCristianInterior/Wipi: Agarrar | Wipi le contó de La Tapera y del tango de la carrera de caballos que el papá recuerda (el gusto del papá por el tango en general no cuenta: Cristian lo sabe de siempre) |
-| 24 | `SabeDelCombustibleAmbulancia` | EstacionFelipeSola/Opción chofer: Necesito gasoil., EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar Bidón | CasaJimInterior/Bomba: Agarrar, CasaJimInterior/Bomba: Examinar, CasaJimInterior/Bomba: Mirar, CasaJimInterior/Calza: cambiar por la billetera, CasaJimInterior/Jim y Frames: Hablar, EstacionFelipeSola/Chofer: Hablar | En la estación no hay gasoil: PetroPampa le debe dos mil litros al chofer, y la ambulancia tiene el tanque cargado |
+| 24 | `SabeDelCombustibleAmbulancia` | EstacionFelipeSola/Opción chofer: Necesito gasoil., EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar Bidón | CasaJimInterior/Bomba: Agarrar, CasaJimInterior/Bomba: Examinar, CasaJimInterior/Bomba: Mirar, CasaJimInterior/Calza: cambiar por la billetera, CasaJimInterior/Jim y Frames: Hablar, EstacionFelipeSola/Chofer: Hablar, assets/WipiHUD_Pista | En la estación no hay gasoil: PampaPetrol le debe dos mil litros al chofer, y la ambulancia tiene el tanque cargado |
 | 25 | `JimSaludado` | CasaJimInterior/Jim y Frames: Hablar | CasaJimInterior/Jim y Frames: Hablar |  |
 | 26 | `JimPidioCalza` | CasaJimInterior/Opción Jim: necesito la bomba | CasaJimInterior/Jim y Frames: Hablar | La bomba calza la mesa del mate: para llevarla hay que dejar algo que calce (lo dice Jim al pedírsela, o Cristian al intentar agarrarla) |
-| 27 | `BombaDeJimCambiada` | CasaJimInterior/Calza: cambiar por la billetera | CasaJimInterior/Cutscene: OnStart, CasaJimInterior/Jim y Frames: Hablar, assets/WipiHUD_Hablar, assets/Wipi_pista_Jim |  |
+| 27 | `BombaDeJimCambiada` | CasaJimInterior/Calza: cambiar por la billetera | CasaJimInterior/Cutscene: OnStart, CasaJimInterior/Jim y Frames: Hablar, assets/WipiHUD_Hablar, assets/WipiHUD_Pista, assets/Wipi_pista_Jim |  |
 | 28 | `BidonAgarrado` | CasaPadresCristianFrente/Bidón: Agarrar | CasaPadresCristianFrente/Cutscene: OnStart, CasaPadresCristianFrente/Mapa: quedarse en casa, CasaPadresCristianInterior/Opción: camioneta |  |
 | 29 | `LopezLecubeEnMapa` | CasaPadresCristianInterior/Wipi: cuenta la tapera | CasaPadresCristianInterior/Wipi: cuenta la tapera, assets/Examinar_mapa_grande | Wipi le dijo que La Tapera queda en López Lecube, cerca de la iglesia |
-| 30 | `NecesitaTransporte` | CasaPadresCristianInterior/Wipi: cuenta la tapera, assets/MapaGrande_LopezLecube | CasaJimInterior/Jim y Frames: Hablar, CasaPadresCristianInterior/Papá: Hablar, assets/WipiHUD_Hablar |  |
-| 31 | `PapaPrestoCamioncito` | CasaPadresCristianInterior/Opción: camioneta | CasaPadresCristianFrente/Bidón: Agarrar, CasaPadresCristianFrente/Camioneta: Usar, CasaPadresCristianInterior/Opción: camioneta, CasaPadresCristianInterior/Papá: Hablar, EstacionFelipeSola/Cutscene: OnStart, EstacionFelipeSola/Mapa: quedarse en la estacion, EstacionFelipeSola/Puerta oficina: Usar, EstacionFelipeSola/Remito: Examinar, EstacionFelipeSola/Surtidores: Mirar, EstacionFelipeSola/Surtidores: Usar, EstacionFelipeSola/Surtidores: Usar Bidón, EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar Bidón, EstacionFelipeSola/Ventana: Examinar, assets/MapaGrande_LopezLecube, assets/WipiHUD_Hablar |  |
-| 32 | `LeyoRemito` | EstacionFelipeSola/Remito: Examinar | CasaJimExterior/Llamada: corta, CasaJimExterior/Telefono publico: Usar |  |
-| 33 | `NumeroEstacion` | EstacionFelipeSola/Remito: Examinar | CasaJimExterior/Telefono publico: Usar | Leyó el remito: pedido 3421 y teléfono de la estación 492012 |
+| 30 | `NecesitaTransporte` | CasaPadresCristianInterior/Wipi: cuenta la tapera, assets/MapaGrande_LopezLecube | CasaJimInterior/Jim y Frames: Hablar, CasaPadresCristianInterior/Papá: Hablar, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
+| 31 | `PapaPrestoCamioncito` | CasaPadresCristianInterior/Opción: camioneta | CasaPadresCristianFrente/Bidón: Agarrar, CasaPadresCristianFrente/Camioneta: Usar, CasaPadresCristianInterior/Opción: camioneta, CasaPadresCristianInterior/Papá: Hablar, EstacionFelipeSola/Cutscene: OnStart, EstacionFelipeSola/Mapa: quedarse en la estacion, EstacionFelipeSola/Puerta oficina: Usar, EstacionFelipeSola/Remito: Examinar, EstacionFelipeSola/Surtidores: Mirar, EstacionFelipeSola/Surtidores: Usar, EstacionFelipeSola/Surtidores: Usar Bidón, EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar Bidón, EstacionFelipeSola/Ventana: Examinar, assets/MapaGrande_LopezLecube, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
+| 32 | `LeyoRemito` | EstacionFelipeSola/Remito: Examinar | CasaJimExterior/Llamada: corta, CasaJimExterior/Telefono publico: Usar, assets/WipiHUD_Pista |  |
+| 33 | `NumeroEstacion` | EstacionFelipeSola/Remito: Examinar | CasaJimExterior/Telefono publico: Usar, assets/WipiHUD_Pista | Leyó el remito: pedido 3421 y teléfono de la estación 492012 |
 | 34 | `WipiEnTelefono` | CasaJimExterior/Llamada final: Le paso con Despacho., CasaJimExterior/Wipi teléfono: Agarrar | CasaJimExterior/Cutscene: OnStart, CasaJimExterior/Mapa: quedarse en lo de Jim, CasaJimExterior/Telefono publico: Usar, CasaPadresCristianFrente/Camioneta: Usar, EstacionFelipeSola/Cutscene: OnStart, EstacionFelipeSola/Mapa: quedarse en la estacion, EstacionFelipeSola/Puerta oficina: Usar, EstacionFelipeSola/Remito: Agarrar, EstacionFelipeSola/Remito: Examinar, EstacionFelipeSola/Surtidores: Mirar, EstacionFelipeSola/Surtidores: Usar, EstacionFelipeSola/Surtidores: Usar Bidón, EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar, EstacionFelipeSola/Tanque: Usar Bidón, EstacionFelipeSola/Tanque: Usar Bidón con bomba, EstacionFelipeSola/Telefono: temporizador, EstacionFelipeSola/Ventana: Examinar |  |
-| 35 | `CamionetaConGasoil` | CasaPadresCristianFrente/Camioneta: Usar Bidón lleno | CasaJimExterior/Wipi teléfono: Agarrar, CasaPadresCristianFrente/Camioneta: Usar, assets/Examinar_mapa_grande |  |
-| 36 | `LlamadaFallida` | CasaJimExterior/Llamada final: Mejor corto. | — |  |
-| 37 | `WipiMandoALoDeJim` | assets/Wipi_pista_Jim | assets/Wipi_pista_Jim | Wipi le dijo que Jim vive comprando porquerías por internet y que lo visite para conseguir algo que pase el gasoil (WipiHUD_Pista al preguntarle «¿Qué hago ahora?» después de saber lo del tanque de la ambulancia) |
+| 35 | `CamionetaConGasoil` | CasaPadresCristianFrente/Camioneta: Usar Bidón lleno | CasaJimExterior/Wipi teléfono: Agarrar, CasaPadresCristianFrente/Camioneta: Usar, assets/Examinar_mapa_grande, assets/WipiHUD_Pista |  |
+| 36 | `LlamadaFallida` | CasaJimExterior/Llamada final: Mejor corto. | assets/WipiHUD_Pista |  |
+| 37 | `WipiMandoALoDeJim` | assets/WipiHUD_Pista, assets/Wipi_pista_Jim | assets/Wipi_pista_Jim | Wipi le dijo que Jim vive comprando porquerías por internet y que lo visite para conseguir algo que pase el gasoil (WipiHUD_Pista al preguntarle «¿Qué hago ahora?» después de saber lo del tanque de la ambulancia) |
 | 38 | `VioQueElTelefonoLoDistrae` | EstacionFelipeSola/Telefono: suena | EstacionFelipeSola/Remito: Examinar, EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar Bidón, EstacionFelipeSola/Telefono: suena | Cuando suena el teléfono del kiosco, el chofer larga todo y entra a atender: llamándolo se lo puede sacar de al lado de la ambulancia (Telefono: suena, la primera vez) |
 | 39 | `NumeroDiscado` | assets/Telefono_Llamar | — |  |
 | 40 | `SabeControlConPilas` | CasaPadresCristianInterior/Control: Examinar, CasaPadresCristianInterior/Control: Mirar | CasaPadresCristianInterior/Papá: Hablar | Cristian miró el control de papá y vio que anda con dos pilas AA (living de la casa de los padres) |
-| 41 | `ServilletaLeida` | assets/Examinar_servilleta | assets/Examinar_servilleta |  |
+| 41 | `ServilletaLeida` | assets/Cajonera_Abrir, assets/Examinar_servilleta | assets/Examinar_servilleta |  |
 | 42 | `ServilletaPaso1` | CasaPadresCristianInterior/Wipi: se da cuenta | assets/Examinar_servilleta |  |
 | 43 | `ServilletaPaso2` | — | assets/Examinar_servilleta |  |
 | 44 | `ServilletaPaso3` | — | assets/Examinar_servilleta |  |
@@ -175,5 +175,5 @@
 | 49 | `ChoferSaludoEstacion` | EstacionFelipeSola/Chofer: Hablar | EstacionFelipeSola/Chofer: Hablar |  |
 | 50 | `JimVioBomba` | CasaJimInterior/Opción Jim: la bomba | CasaJimInterior/Jim y Frames: Hablar |  |
 | 51 | `JimPidioMoto` | CasaJimInterior/Opción Jim: prestame la moto | CasaJimInterior/Jim y Frames: Hablar |  |
-| 52 | `WipiPistaTema` | — | — |  |
-| 53 | `WipiPistaNivel` | — | — |  |
+| 52 | `WipiPistaTema` | assets/WipiHUD_Pista | assets/WipiHUD_Pista |  |
+| 53 | `WipiPistaNivel` | assets/WipiHUD_Pista | assets/WipiHUD_Pista |  |

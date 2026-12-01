@@ -1,7 +1,8 @@
 {
   "_": "Palabras que una decisión del autor sacó del juego. scripts/validar.py las busca en los docs vivos de gdd/ y .claude/gemini_biblia.md y en el texto de Unity (diálogos, opciones, nombres de listas). Una línea no cuenta si está tachada (~~), marcada como histórica (⚫, histórico, descartado, antes) o si nombra también el reemplazo (es una nota de cambio). Tampoco cuentan los bloques bajo un título histórico. Al cerrar una decisión que cambia un nombre, agregala acá.",
   "terminos": [
-    {"termino": "YPF", "regex": "\\bYPF\\b", "reemplazo": "PetroPampa", "decision": "autor, 2026-12-01"},
+    {"termino": "YPF", "regex": "\\bYPF\\b", "reemplazo": "PampaPetrol", "decision": "autor, 2026-12-01"},
+    {"termino": "PetroPampa", "regex": "PetroPampa", "reemplazo": "PampaPetrol", "decision": "autor, 2026-12-01 (segundo cambio del mismo día)"},
     {"termino": "Charly García (prueba de Wipi)", "regex": "Charly Garc", "reemplazo": "lamparita", "decision": "autor, 2026-11-30"},
     {"termino": "tango de un caballo", "regex": "tango (de un|del) caballo", "reemplazo": "carrera de caballos", "decision": "autor, 2026-11-30"},
     {"termino": "barra de 9 verbos", "regex": "\\b(9|nueve) verbos", "reemplazo": "6 verbos", "decision": "autor, 2026-11-12"},

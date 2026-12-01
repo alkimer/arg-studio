@@ -7,7 +7,7 @@
 > ⚠️ **Vigencia (27 de noviembre de 2026):** lo implementado en Unity manda. La referencia al día es
 > [el paso a paso](felipe_sola_gasoil_paso_a_paso.md) + `gdd/DIALOGOS.md`. En el cuerpo de este archivo quedan
 > partes viejas: **el camioncito** (es la camioneta de Papá), **el control sin pilas como calza** (es la billetera;
-> del control solo sirven las pilas), **La Reserva, la pizarra y el cartel** (es PetroPampa y el remito del surtidor,
+> del control solo sirven las pilas), **La Reserva, la pizarra y el cartel** (es PampaPetrol y el remito del surtidor,
 > pedido 3421, tel. 492012), **la prueba de Kelin** (es el chiste de la lamparita: «¿cuántos guitarristas hacen falta para cambiar una lamparita?» — «Cinco. Uno la cambia y los otros cuatro dicen que ellos la hubieran cambiado mejor.»; Charly García salió el 2026-11-30), **la mesa de carrete en el pasillo** (es una mesa de madera con una pata corta, adentro de la casa de Jim) y **Wipi como ítem
 > del inventario** (vive en la pantalla y pasa al teléfono con «Le paso con Despacho»). Los pasos 10b, 17 y 18 ya
 > están al día.
@@ -463,7 +463,7 @@ El número queda disponible como destino en los teléfonos del juego. El arte us
 
 Con el bidón vacío: *«Está buena la idea, pero necesito una manera de pasar el gasoil de un lado al otro.»* Descarta sifonear con la boca y deja planteados los dos problemas: algo que pase el líquido solo, y sacar al chofer de ahí.
 
-📗 **El teléfono del kiosco:** cada 20 segundos suena (¡RIIIINNG!), el chofer entra a atender y vuelve: *«Pensé que era PetroPampa con el gasoil. Y no: otra vez los insoportables de las estafas telefónicas.»* La primera vez Cristian piensa: *«(Suena el teléfono y larga todo. Si lo llamaran a él, me dejaría un rato solo con la ambulancia.)»* Es la pista de la llamada desde lo de Jim.
+📗 **El teléfono del kiosco:** cada 20 segundos suena (¡RIIIINNG!), el chofer entra a atender y vuelve: *«Pensé que era PampaPetrol con el gasoil. Y no: otra vez los insoportables de las estafas telefónicas.»* La primera vez Cristian piensa: *«(Suena el teléfono y larga todo. Si lo llamaran a él, me dejaría un rato solo con la ambulancia.)»* Es la pista de la llamada desde lo de Jim.
 
 ### Paso 18 — Wipi manda a lo de Jim 📗
 
