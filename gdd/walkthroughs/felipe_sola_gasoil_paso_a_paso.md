@@ -171,7 +171,7 @@ Reemplaza los pasos 23–28 y 40–44 donde choquen.
 
 ### Remito en el surtidor (autor, 2026-11-26) 📗
 
-- **No hay pizarra ni cartel.** El dato está en el **remito** pegado con cinta al surtidor de la derecha: *Isaura · Felipe Sola · 492012 — REMITO — PampaPetrol – 2000 L GASOIL – PEDIDO 3421*.
+- **No hay pizarra ni cartel.** El dato está en el **remito** pegado con cinta al surtidor de la derecha: *Logo de PampaPetrol · Felipe Sola · 492012 — REMITO — PAMPAPETROL – 2000L GASOIL – ORDER ID 3421*.
 - **Primera visita** (llega en la ambulancia, `CasaPadresReencuentroVisto` apagada): se ve `surtidor-manguera-extendida`, con la manguera cargando la ambulancia. No hay remito.
 - **Al volver después de la casa:** `surtidor-manguera-recogida` + `remito-isaura-cinta`. El chofer (el ambulanciero, que también atiende la estación) está afuera.
 - **Remito:**

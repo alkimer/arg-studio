@@ -424,7 +424,7 @@ siguen en pie:
   bomba como calza y la billetera como reemplazo. `esc_pasillo_casa_jim`, descartado.
 - 2026-12-01 — **La distribuidora es PampaPetrol** (ficticia), no YPF.
 - 2026-12-01 — **PampaPetrol, no PetroPampa** (autor, mismo día): la distribuidora se llama PampaPetrol en los textos y en el remito. **La estación sigue siendo Isaura**, por decisión del autor.
-- 2026-12-01 — El encabezado de las dos variantes del remito lleva el logo de **PampaPetrol**.
+- 2026-12-01 — El encabezado de las dos variantes del remito lleva el logo de **PampaPetrol**. La tercera línea manuscrita dice **ORDER ID 3421**.
 - 2026-12-01 — **Pistas de Wipi en tres escalones:** «¿Estás seguro?» → pista sutil → pista explícita.
   Para que el juego no sople todo de entrada.
 - 2026-12-01 — **El cierre de la demo es musical:** notas borradas que se deducen probando o con el MP3,

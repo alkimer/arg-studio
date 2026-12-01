@@ -624,7 +624,7 @@
       "estado": "aprobado",
       "escenario": "esc_felipe_sola_estacion_servicio",
       "imagen": "output/items/item_remito_para_pegar/remito-isaura-pedido-3421.png",
-      "nota": "2026-12-01 (autor): las dos variantes del remito en output llevan el logo de PampaPetrol en el encabezado, sobre «Felipe Sola» y el teléfono 492012. Se conserva la anotación manuscrita «PAMPAPETROL - / 2000L GASOIL - / PEDIDO 3421». El remito para inventario es frontal y el del surtidor tiene cinta, perspectiva y sombra. La estación sigue siendo Isaura. Los PNG conservan sus rutas."
+      "nota": "2026-12-01 (autor): las dos variantes del remito en output llevan el logo de PampaPetrol en el encabezado, sobre «Felipe Sola» y el teléfono 492012. Se conserva la anotación manuscrita «PAMPAPETROL - / 2000L GASOIL - / ORDER ID 3421». El remito para inventario es frontal y el del surtidor tiene cinta, perspectiva y sombra. La estación sigue siendo Isaura. Los PNG conservan sus rutas."
     },
     "item_llaves_camioncito": {
       "nombre": "Llaves del camioncito de Papá Cristian",

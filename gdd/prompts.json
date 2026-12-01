@@ -1998,11 +1998,9 @@
       "herramienta": "imagegen",
       "prompt": "Surgical image edit. FIRST image is the source game asset to preserve faithfully. SECOND image is the exact PampaPetrol logo to print in the header of the first image. Remove the whole original 'isaura' wordmark, arrow and its dark brush backdrop, seamlessly continuing original aged ivory paper texture in that area. In its place print the reference PampaPetrol logo (navy petroleum droplet with ochre half sun and the exact navy mixed-case wordmark PampaPetrol, both P capitals, no space), as lightly aged printed ink, filling the same width and following the paper plane. Exact text 'Felipe Sola', '492012', and 'REMITO' stays just where it is. In the blue handwritten note change 'YPF' to 'PampaPetrol' in readable handwritten blue lettering of slightly narrower width to fit, retaining the exact amounts and order number. The note must read 'PampaPetrol - 2000L' then 'GASOIL -' then 'PEDIDO 3421' on the next two lines. Keep the original alpha transparency outside the paper and any shadow, paper grain, shape, grid, colors, view angle, all other elements and original composition. Fully visible asset with all original edges inside frame, original portrait aspect ratio. This is a revision to a matching pair of sprites for a game. This variant is straight-on, with no tape.",
       "estado": "generado",
-      "nota": "Solo se compuso el encabezado generado sobre el PNG vigente. Se conservó la anotación manuscrita y el resto del sprite de origen.",
+      "nota": "Solo se compuso el encabezado generado sobre el PNG vigente. Se conservó la anotación manuscrita y el resto del sprite de origen. ⚫ Imagen superada por la variante con ORDER ID 3421.",
       "job": "/Users/marcoustarroz/PycharmProjects/arg-studio/generated_images/exec-b8b7334d-4956-4eb4-ba4e-00ce71710aea",
-      "imagenes": [
-        "output/items/item_remito_para_pegar/remito-isaura-pedido-3421.png"
-      ]
+      "imagenes": []
     },
     {
       "id": "item_remito_para_pegar__encabezado_pampapetrol_cinta",
@@ -2011,8 +2009,32 @@
       "herramienta": "imagegen",
       "prompt": "Surgical image edit. FIRST image is the source game asset to preserve faithfully. SECOND image is the exact PampaPetrol logo to print in the header of the first image. Remove the whole original 'isaura' wordmark, arrow and its dark brush backdrop, seamlessly continuing original aged ivory paper texture in that area. In its place print the reference PampaPetrol logo (navy petroleum droplet with ochre half sun and the exact navy mixed-case wordmark PampaPetrol, both P capitals, no space), as lightly aged printed ink, filling the same width and following the paper plane. Exact text 'Felipe Sola', '492012', and 'REMITO' stays just where it is. In the blue handwritten note change 'YPF' to 'PampaPetrol' in readable handwritten blue lettering of slightly narrower width to fit, retaining the exact amounts and order number. The note must read 'PampaPetrol - 2000L' then 'GASOIL -' then 'PEDIDO 3421' on the next two lines. Keep the original alpha transparency outside the paper and any shadow, paper grain, shape, grid, colors, view angle, all other elements and original composition. Fully visible asset with all original edges inside frame, original portrait aspect ratio. This is a revision to a matching pair of sprites for a game. This variant is the original tilted and perspective-skewed sheet with amber tape at the top-left and its original soft shadow. Preserve both tape and shadow.",
       "estado": "generado",
-      "nota": "Solo se compuso el encabezado generado sobre el PNG vigente. Se conservó la anotación manuscrita y el resto del sprite de origen.",
+      "nota": "Solo se compuso el encabezado generado sobre el PNG vigente. Se conservó la anotación manuscrita y el resto del sprite de origen. ⚫ Imagen superada por la variante con ORDER ID 3421.",
       "job": "/Users/marcoustarroz/PycharmProjects/arg-studio/generated_images/exec-4f034ea3-413c-415f-82a9-6abbd6631e5d",
+      "imagenes": []
+    },
+    {
+      "id": "item_remito_para_pegar__order_id_3421_frente",
+      "fecha": "2026-12-01",
+      "etiqueta": "ORDER ID 3421 · frente",
+      "herramienta": "imagegen",
+      "prompt": "Surgical single-line edit of this exact transparent game sprite. Preserve pixel alignment and original 1065 × 1477 portrait composition. Replace only the third handwritten line 'PEDIDO 3421' with the exact text 'ORDER ID 3421' uppercase, with spaces, blue realistic handwritten ballpoint marker in the same visual style, at the same position and width as the old line, using slightly smaller letters to fit if necessary. The entire line must be accurately spelled and readable: O R D E R [space] I D [space] 3 4 2 1. Text must remain within original grid cell. Preserve exact original paper texture, lines, lighting, geometry, transparency, tape if present, PampaPetrol logo and all other text, including the second handwritten line, without repainting or shifting anything else.",
+      "estado": "generado",
+      "nota": "Se integró únicamente la tercera línea manuscrita al sprite original.",
+      "job": "/Users/marcoustarroz/PycharmProjects/arg-studio/generated_images/exec-bcf6ccf7-4484-4d80-9777-aa35b0f5bea0",
+      "imagenes": [
+        "output/items/item_remito_para_pegar/remito-isaura-pedido-3421.png"
+      ]
+    },
+    {
+      "id": "item_remito_para_pegar__order_id_3421_cinta",
+      "fecha": "2026-12-01",
+      "etiqueta": "ORDER ID 3421 · cinta",
+      "herramienta": "imagegen",
+      "prompt": "Surgical single-line edit of this exact transparent game sprite. Preserve pixel alignment and original 1065 × 1477 portrait composition. Replace only the third handwritten line 'PEDIDO 3421' with the exact text 'ORDER ID 3421' uppercase, with spaces, blue realistic handwritten ballpoint marker in the same visual style, at the same position and width as the old line, using slightly smaller letters to fit if necessary. The entire line must be accurately spelled and readable: O R D E R [space] I D [space] 3 4 2 1. Text must remain within original grid cell. Preserve exact original paper texture, lines, lighting, geometry, transparency, tape if present, PampaPetrol logo and all other text, including the second handwritten line, without repainting or shifting anything else.",
+      "estado": "generado",
+      "nota": "Se integró únicamente la tercera línea manuscrita al sprite original.",
+      "job": "/Users/marcoustarroz/PycharmProjects/arg-studio/generated_images/exec-5fb4c2eb-46de-4cdf-be3b-2a9d327bd883",
       "imagenes": [
         "output/items/item_remito_para_pegar/remito-isaura-cinta-sombra-perspectiva.png"
       ]
