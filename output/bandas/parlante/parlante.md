@@ -17,9 +17,16 @@ el MP3 (`item_mp3`) y lo cambia por música real.
 
 | Estado | Cómo se ve | Animación |
 |--------|------------|-----------|
-| Kelin | Prolijo, de plástico, lucecita pastel | Pulso parejo y mecánico, siempre igual |
-| Apagado | Sin luz | Quieto |
-| Música real | Se le nota el cambio (la luz, el cono) | Se mueve con ganas, irregular |
+| Kelin | Lucecita pastel y rayos angulosos de sonido | Pulso parejo y mecánico |
+| Apagado | Sin luz ni efecto de sonido | Quieto |
+| Música real | Cambian la luz y el cono. Salen notas musicales | Las notas suben y se balancean de forma independiente |
+
+### Efectos de sonido · diseño V1
+
+- [Rayos de Kelin Duma](../../items/item_sonido_animacion_kelin/sonido_animacion_kelin.png). Seis rayos en rojo coral, con quiebres y contorno carbón. Están orientados de izquierda a derecha para poder girarlos y formar un abanico desde el cono.
+- [Notas de música real](../../items/item_sonido_animacion_realmusic/sonido_animacion_realmusic.png). Seis siluetas en ámbar, naranja, crema y turquesa. Se leen como notas incluso a tamaño chico y se pueden mover por separado.
+
+Cada hoja PNG RGBA mide 1536 × 1024 y tiene seis celdas de 512 × 512 en una grilla de 3 × 2. Son diseños estáticos para recortar y animar después en el juego.
 
 - **Reglas de los sprites:** lados múltiplos de 4 y compresión CompressedHQ en Unity, o el juego
   anda lento. Sin iluminación muy marcada, para que se integre a cada escenario (lección L-007).

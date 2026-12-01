@@ -174,6 +174,8 @@
 | `item_ropa_rockero` | 🟡 | `pz_la_pared_secreta` | — |
 | `item_servilleta` | 🟢 | `pz_la_ropa`, `pz_prueba_de_kurt` | `pz_leer_la_planilla` |
 | `item_silla_cruje` | ⚫ | — | — |
+| `item_sonido_animacion_kelin` | 🟢 | — | — |
+| `item_sonido_animacion_realmusic` | 🟢 | — | — |
 | `item_surtidor` | 🟢 | — | — |
 | `item_tarjeta_memoria` | 🟡 | — | — |
 | `item_termo` | 🟢 | — | — |

@@ -2202,5 +2202,35 @@
         "output/items/logo_pampaPetrol/logo_pampaPetrol.png"
       ]
     }
+  ],
+  "item_sonido_animacion_kelin": [
+    {
+      "id": "item_sonido_animacion_kelin__rayos_de_kelin_duma_v1",
+      "fecha": "2026-12-01",
+      "etiqueta": "Rayos de Kelin Duma · V1",
+      "herramienta": "imagegen",
+      "prompt": "Production 2D game VFX sprite sheet for the hand-drawn Argentine point-and-click adventure La Babosa. Six independent reusable pieces total, laid out as a spacious exact 3-column by 2-row sheet on completely transparent RGBA. One centered silhouette per cell, all separate, generous fully transparent padding between and around cells, all comfortably within each cell. Crisp dark charcoal irregular ink contours with two bold opaque color tones and tiny dry-brush wear strictly inside each silhouette. Readable at 30 pixels, original hand-inked alternative-comic look. No background, glow, shadows, captions, borders, guides, sound device, speaker, letters, watermark, or stray marks. Landscape 3:2. Create only 6 different angular, narrow zigzag sound strokes like jagged comic sound rays coming off a speaker. Each is a single continuous asymmetrical shard with a tapered end, 2–3 hard kinks like a stylized audio crack. Aim all generally left to right so they can be rotated around the speaker later. 3 bolder primary rays and 3 more compact thin versions, no branching natural lightning, no superhero electrical explosion, no stars. Palette saturated industrial coral-red with dark wine shading and discrete dirty-ivory scratches. This effect represents abrasive synthetic pop emitted from a speaker.",
+      "estado": "generado",
+      "nota": "Diseño estático en hoja PNG RGBA de 3 × 2, pensado para recortar y animar sus piezas.",
+      "job": "exec-4124f057-646e-41a5-a452-7c39d6b29791",
+      "imagenes": [
+        "output/items/item_sonido_animacion_kelin/sonido_animacion_kelin.png"
+      ]
+    }
+  ],
+  "item_sonido_animacion_realmusic": [
+    {
+      "id": "item_sonido_animacion_realmusic__notas_de_musica_real_v1",
+      "fecha": "2026-12-01",
+      "etiqueta": "Notas de música real · V1",
+      "herramienta": "imagegen",
+      "prompt": "Production 2D game VFX sprite sheet for the hand-drawn Argentine point-and-click adventure La Babosa. Six independent reusable pieces total, laid out as a spacious exact 3-column by 2-row sheet on completely transparent RGBA. One centered silhouette per cell, all separate, generous fully transparent padding between and around cells, all comfortably within each cell. Crisp dark charcoal irregular ink contours with two bold opaque color tones and tiny dry-brush wear strictly inside each silhouette. Readable at 30 pixels, original hand-inked alternative-comic look. No background, glow, shadows, captions, borders, guides, sound device, speaker, letters, watermark, or stray marks. Landscape 3:2. Create only six independent music-note silhouettes ready to be moved around a speaker as dancing particles. Four single eighth notes with recognizable filled oval heads, leaning stems and curved flags, one pair of connected eighth notes with two filled oval heads, and one quarter note. Distinct subtle rotations left and right, springy curved shapes, expressive broad inkwork. Warm amber yellow, burnt orange and warm cream, dark charcoal outlines, occasional muted turquoise as the fill of one note. Draw actual recognizable music notes in a lively tactile style, without faces, sparkle, floating flecks, staff or glows. This effect represents human music coming back to life.",
+      "estado": "generado",
+      "nota": "Diseño estático en hoja PNG RGBA de 3 × 2, pensado para recortar y animar sus piezas.",
+      "job": "exec-f4399403-d69c-4205-9825-dee33c881fa4",
+      "imagenes": [
+        "output/items/item_sonido_animacion_realmusic/sonido_animacion_realmusic.png"
+      ]
+    }
   ]
 }

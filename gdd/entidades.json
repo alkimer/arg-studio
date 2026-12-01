@@ -663,6 +663,20 @@
       "estado": "aprobado",
       "nota": "2026-11-18 (autor, propuesta 1): bidón + bomba con pilas. Usado con el tanque de la ambulancia cuando el chofer no mira → bidón lleno de gasoil.",
       "ficha": "gdd/walkthroughs/gasoil_felipe_sola_v1.md"
+    },
+    "item_sonido_animacion_kelin": {
+      "nombre": "sonido_animacion_kelin",
+      "estado": "aprobado",
+      "escenario": "esc_morgue_penna",
+      "imagen": "output/items/item_sonido_animacion_kelin/sonido_animacion_kelin.png",
+      "nota": "Rayos que salen del parlante al sonar Kelin Duma. Recurso visual reutilizable en otros escenarios, sin uso en inventario. Hoja PNG RGBA de 3 × 2 para animar."
+    },
+    "item_sonido_animacion_realmusic": {
+      "nombre": "sonido_animacion_realmusic",
+      "estado": "aprobado",
+      "escenario": "esc_morgue_penna",
+      "imagen": "output/items/item_sonido_animacion_realmusic/sonido_animacion_realmusic.png",
+      "nota": "Notas que salen del parlante al sonar música real después de hackearlo. Recurso visual reutilizable en otros escenarios, sin uso en inventario. Hoja PNG RGBA de 3 × 2 para animar."
     }
   },
   "puzzles": {

@@ -341,5 +341,101 @@
     "columnas": "",
     "filas": "",
     "notas": "Vista previa del loop sobre gris."
+  },
+  "output/items/item_sonido_animacion_kelin/animaciones/kelin_derecha/kelin_derecha_sheet.png": {
+    "animacion": "kelin_derecha",
+    "frames": 48,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-12-01",
+    "origen": "scripts/sonido_animaciones.py · derecha",
+    "columnas": 11,
+    "filas": 5,
+    "estado": "kelin",
+    "direccion": "derecha",
+    "notas": "Rayos rojos de kelin duma: salen en fila, por tres carriles fijos, animados en dos. Variante «derecha»: Morgue — Parlante1_woofer (parlante en la pared que apunta a la derecha). 368x384 px a 400 px/unidad, pivote (0.0, 0.5), loop de 48 cuadros a 24 fps."
+  },
+  "output/items/item_sonido_animacion_kelin/animaciones/kelin_derecha/kelin_derecha_preview.gif": {
+    "animacion": "kelin_derecha",
+    "frames": 48,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-12-01",
+    "origen": "scripts/sonido_animaciones.py · derecha",
+    "columnas": "",
+    "filas": "",
+    "notas": "Vista previa del loop sobre gris."
+  },
+  "output/items/item_sonido_animacion_kelin/animaciones/kelin_ambos_lados/kelin_ambos_lados_sheet.png": {
+    "animacion": "kelin_ambos_lados",
+    "frames": 48,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-12-01",
+    "origen": "scripts/sonido_animaciones.py · ambos_lados",
+    "columnas": 5,
+    "filas": 10,
+    "estado": "kelin",
+    "direccion": "ambos_lados",
+    "notas": "Rayos rojos de kelin duma: salen en fila, por tres carriles fijos, animados en dos. Variante «ambos_lados»: Casa de los papás — parlante_papa_cristian (apoyado, suena a los dos lados). 800x320 px a 320 px/unidad, pivote (0.5, 0.5), loop de 48 cuadros a 24 fps."
+  },
+  "output/items/item_sonido_animacion_kelin/animaciones/kelin_ambos_lados/kelin_ambos_lados_preview.gif": {
+    "animacion": "kelin_ambos_lados",
+    "frames": 48,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-12-01",
+    "origen": "scripts/sonido_animaciones.py · ambos_lados",
+    "columnas": "",
+    "filas": "",
+    "notas": "Vista previa del loop sobre gris."
+  },
+  "output/items/item_sonido_animacion_realmusic/animaciones/realmusic_derecha/realmusic_derecha_sheet.png": {
+    "animacion": "realmusic_derecha",
+    "frames": 48,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-12-01",
+    "origen": "scripts/sonido_animaciones.py · derecha",
+    "columnas": 11,
+    "filas": 5,
+    "estado": "música real",
+    "direccion": "derecha",
+    "notas": "Notas de música real: salen sueltas, en ondas, se mecen y laten. Variante «derecha»: Morgue — Parlante1_woofer (parlante en la pared que apunta a la derecha). 368x384 px a 400 px/unidad, pivote (0.0, 0.5), loop de 48 cuadros a 24 fps."
+  },
+  "output/items/item_sonido_animacion_realmusic/animaciones/realmusic_derecha/realmusic_derecha_preview.gif": {
+    "animacion": "realmusic_derecha",
+    "frames": 48,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-12-01",
+    "origen": "scripts/sonido_animaciones.py · derecha",
+    "columnas": "",
+    "filas": "",
+    "notas": "Vista previa del loop sobre gris."
+  },
+  "output/items/item_sonido_animacion_realmusic/animaciones/realmusic_ambos_lados/realmusic_ambos_lados_sheet.png": {
+    "animacion": "realmusic_ambos_lados",
+    "frames": 48,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-12-01",
+    "origen": "scripts/sonido_animaciones.py · ambos_lados",
+    "columnas": 5,
+    "filas": 10,
+    "estado": "música real",
+    "direccion": "ambos_lados",
+    "notas": "Notas de música real: salen sueltas, en ondas, se mecen y laten. Variante «ambos_lados»: Casa de los papás — parlante_papa_cristian (apoyado, suena a los dos lados). 800x320 px a 320 px/unidad, pivote (0.5, 0.5), loop de 48 cuadros a 24 fps."
+  },
+  "output/items/item_sonido_animacion_realmusic/animaciones/realmusic_ambos_lados/realmusic_ambos_lados_preview.gif": {
+    "animacion": "realmusic_ambos_lados",
+    "frames": 48,
+    "fps": 24,
+    "loop": true,
+    "fecha": "2026-12-01",
+    "origen": "scripts/sonido_animaciones.py · ambos_lados",
+    "columnas": "",
+    "filas": "",
+    "notas": "Vista previa del loop sobre gris."
   }
 }

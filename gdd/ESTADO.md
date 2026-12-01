@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | escenarios | 12 | 5 | 0 | 5 | 22 |
 | personajes | 15 | 3 | 1 | 4 | 23 |
-| items | 15 | 7 | 0 | 13 | 35 |
+| items | 17 | 7 | 0 | 13 | 37 |
 | puzzles | 9 | 12 | 0 | 11 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
@@ -86,6 +86,8 @@
 - `item_pilas` — Pilas (del control remoto)
 - `item_remito_para_pegar` — Remito-para-pegar
 - `item_servilleta` — Servilleta del BAR 27 — el diario de misión
+- `item_sonido_animacion_kelin` — sonido_animacion_kelin
+- `item_sonido_animacion_realmusic` — sonido_animacion_realmusic
 - `item_surtidor` — Surtidor
 - `item_termo` — Termo blanco de Jim
 
