@@ -430,6 +430,11 @@ siguen en pie:
 - 2026-12-01 — **La tele de Papá larga rayitos de Kelin por los costados mientras está prendida**; al apagarla desaparecen (variante `kelin_tele`).
 - 2026-12-01 — **Puertas: siempre el verbo Usar**, y Usar hace caminar a Cristian hasta la puerta. Agarrar y Empujar no se habilitan en puertas (autor).
 - 2026-12-01 — **Al recoger un ítem** se muestra la barra de inventario, el ítem nuevo late y brilla (alterna con su versión «seleccionada», `scripts/inventario_seleccionado.py`) y suena un lick de guitarra (lo sintetiza `scripts/sfx_lick_rock.py`). Reemplaza al recuadro suelto «Recogido».
+- 2026-12-01 — **Después de revisar el tanque de la ambulancia** (Mirar/Examinar o Usar el bidón), en este orden: Wipi le dice que Jim compra de todo por internet; se abre el mapa de Felipe Solá y lo de Jim titila hasta quedar habilitado; suena el ¡RIIING! y el chofer entra a atender. En Unity: Cutscene `Tanque: Wipi y mapa` de la estación (autor).
+- 2026-12-01 — **La bomba de Jim, pista sutil:** Mirar y Examinar ya no dicen «esto es para la ambulancia»; describen que chupa por una manguera y larga por la otra, y guiñan al «no lo chupo ni muerto» del tanque (autor).
+- 2026-12-01 — **El control remoto se desarma con Examinar**, no con el clic: se ve en grande, Cristian dice «Estas pilas me van a servir.», le saca las pilas y la imagen pasa al control sin pilas. El clic lo elige para usarlo (autor).
+- 2026-12-01 — **Rayos de Kelin al doble de tamaño** que las notas de la música real (`ESCALA_KELIN` en `scripts/sonido_animaciones.py`) (autor).
+- 2026-12-01 — **MP3: al pasar el mouse por el costado derecho**, a la altura del botón rojo, el cartel dice «Acá tiene un conector para cargarle música con un pendrive» (autor).
 - 2026-12-01 — **Pistas de Wipi en tres escalones:** «¿Estás seguro?» → pista sutil → pista explícita.
   Para que el juego no sople todo de entrada.
 - 2026-12-01 — **El cierre de la demo es musical:** notas borradas que se deducen probando o con el MP3,

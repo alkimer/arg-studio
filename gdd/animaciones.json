@@ -353,7 +353,7 @@
     "filas": 5,
     "estado": "kelin",
     "direccion": "derecha",
-    "notas": "Rayos rojos de kelin duma: salen en fila, por tres carriles fijos, animados en dos. Variante «derecha»: Morgue — Parlante1_woofer (parlante en la pared que apunta a la derecha). 368x384 px a 400 px/unidad, pivote (0.0, 0.5), loop de 48 cuadros a 24 fps."
+    "notas": "Rayos rojos de kelin duma: salen en fila, por tres carriles fijos, animados en dos. Variante «derecha»: Morgue — Parlante1_woofer (parlante en la pared que apunta a la derecha). 368x384 px a 200 px/unidad, pivote (0.0, 0.5), loop de 48 cuadros a 24 fps."
   },
   "output/items/item_sonido_animacion_kelin/animaciones/kelin_derecha/kelin_derecha_preview.gif": {
     "animacion": "kelin_derecha",
@@ -377,7 +377,7 @@
     "filas": 10,
     "estado": "kelin",
     "direccion": "ambos_lados",
-    "notas": "Rayos rojos de kelin duma: salen en fila, por tres carriles fijos, animados en dos. Variante «ambos_lados»: Casa de los papás — parlante_papa_cristian (apoyado, suena a los dos lados). 800x320 px a 320 px/unidad, pivote (0.5, 0.5), loop de 48 cuadros a 24 fps."
+    "notas": "Rayos rojos de kelin duma: salen en fila, por tres carriles fijos, animados en dos. Variante «ambos_lados»: Casa de los papás — parlante_papa_cristian (apoyado, suena a los dos lados). 684x320 px a 160 px/unidad, pivote (0.5, 0.5), loop de 48 cuadros a 24 fps."
   },
   "output/items/item_sonido_animacion_kelin/animaciones/kelin_ambos_lados/kelin_ambos_lados_preview.gif": {
     "animacion": "kelin_ambos_lados",
@@ -445,11 +445,11 @@
     "loop": true,
     "fecha": "2026-12-01",
     "origen": "scripts/sonido_animaciones.py · tele",
-    "columnas": 5,
-    "filas": 10,
+    "columnas": 7,
+    "filas": 7,
     "estado": "kelin",
     "direccion": "tele",
-    "notas": "Rayos rojos de kelin duma: salen en fila, por tres carriles fijos, animados en dos. Variante «tele»: Casa de los papás — Tele (pasa a Kelin hasta que la apagan; sale por los costados). 816x312 px a 240 px/unidad, pivote (0.5, 0.5), loop de 48 cuadros a 24 fps."
+    "notas": "Rayos rojos de kelin duma: salen en fila, por tres carriles fijos, animados en dos. Variante «tele»: Casa de los papás — Tele (pasa a Kelin hasta que la apagan; sale por los costados). 580x312 px a 120 px/unidad, pivote (0.5, 0.5), loop de 48 cuadros a 24 fps."
   },
   "output/items/item_sonido_animacion_kelin/animaciones/kelin_tele/kelin_tele_preview.gif": {
     "animacion": "kelin_tele",

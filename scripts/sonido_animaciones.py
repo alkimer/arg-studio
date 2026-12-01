@@ -35,7 +35,7 @@ import json
 import math
 import random
 import sys
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date
 from pathlib import Path
 
@@ -63,6 +63,20 @@ class Variante:
     emisores: list[Emisor] = field(default_factory=list)
     alcance: float = 0.7          # cuánto viaja el sonido, en unidades
     tam_pieza: float = 0.17       # largo de un rayo / alto de una nota, en unidades
+
+
+# Los rayos de Kelin se ven el doble de grandes que las notas (autor, 2026-12-01): rayos y recorrido ×2
+# desde el mismo punto de salida. El lienzo crece lo necesario y los píxeles por unidad bajan a la mitad
+# para que la hoja siga entrando en 4096 px.
+ESCALA_KELIN = 2.0
+
+
+def para_kelin(v: "Variante") -> "Variante":
+    k = ESCALA_KELIN
+    xs = [e.origen[0] for e in v.emisores]
+    tramo = max(xs) - min(xs) if v.pivote[0] == 0.5 else 0.0
+    return replace(v, lienzo=(round(v.lienzo[0] * k - (k - 1) * tramo, 2), round(v.lienzo[1] * k, 2)),
+                   ppu=round(v.ppu / k), alcance=v.alcance * k, tam_pieza=v.tam_pieza * k)
 
 
 # ── LAS VARIANTES ─────────────────────────────────────────────────────────────────────────────────────
@@ -226,7 +240,7 @@ def escribir_variantes(tipo: str) -> None:
     titulo = "Kelin Duma (rayos de plástico)" if tipo == "kelin" else "música real (notas)"
     filas = "\n".join(f"| `{tipo}_{v.nombre}` | {v.donde} | {v.lienzo[0]}×{v.lienzo[1]} u · {v.ppu} px/u · "
                       f"pivote {v.pivote} | {', '.join(f'{e.angulo:g}°' for e in v.emisores)} |"
-                      for v in VARIANTES)
+                      for v in (para_kelin(x) if tipo == "kelin" else x for x in VARIANTES))
     (REPO / f"output/items/item_sonido_animacion_{tipo}/VARIANTES.md").write_text(f"""# Variantes del sonido de {titulo}
 
 > ⚙️ Generado por `scripts/sonido_animaciones.py`. Para un parlante nuevo, agregar una línea en la tabla
@@ -252,6 +266,8 @@ def main() -> None:
         for v in VARIANTES:
             if solo and v.nombre != solo:
                 continue
+            if tipo == "kelin":
+                v = para_kelin(v)
             print(guardar(tipo, v, armar(v, base), reg))
         escribir_variantes(tipo)
     ANIMACIONES.write_text(json.dumps(reg, indent=2, ensure_ascii=False) + "\n")
