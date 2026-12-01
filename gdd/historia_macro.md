@@ -423,6 +423,7 @@ siguen en pie:
 - 2026-12-01 — **Lo de Jim pasa en `esc_casa_jim_interior`**: mesa de madera con la pata corta, la
   bomba como calza y la billetera como reemplazo. `esc_pasillo_casa_jim`, descartado.
 - 2026-12-01 — **La distribuidora es PampaPetrol** (ficticia), no YPF.
+- 2026-12-01 — **Los ítems del inventario se nombran en inglés al pasar el mouse** (autor): en el Inventory Manager de Unity cada ítem tiene su *Label* en inglés («Map», «Jerry can full of diesel», «BAR 27 napkin»…); el nombre interno en español queda igual. La ficha de la camilla dice **Juan Pérez**.
 - 2026-12-01 — **PampaPetrol, no PetroPampa** (autor, mismo día): la distribuidora se llama PampaPetrol en los textos y en el remito. **La estación sigue siendo Isaura**, por decisión del autor.
 - 2026-12-01 — El encabezado de las dos variantes del remito lleva el logo de **PampaPetrol**. La tercera línea manuscrita dice **ORDER ID 3421**.
 - 2026-12-01 — **Pistas de Wipi en tres escalones:** «¿Estás seguro?» → pista sutil → pista explícita.
