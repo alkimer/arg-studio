@@ -181,6 +181,7 @@
 | `item_termo` | 🟢 | — | — |
 | `item_toma_falsa` | ⚫ | — | — |
 | `item_tos` | ⚫ | — | — |
+| `item_trozo_madera_vieja` | 🟢 | — | — |
 | `item_zapatos_muerto` | ⚫ | `pz_los_zapatos` | — |
 
 ## Por personaje

@@ -1392,5 +1392,49 @@
     "herramienta": "imagegen",
     "job": "exec-f4399403-d69c-4205-9825-dee33c881fa4",
     "embebido": true
+  },
+  "output/items/item_trozo_madera_vieja/trozo-madera-vieja.png": {
+    "comentarios": [],
+    "fecha": "2026-12-01",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Edit the attached original La Babosa sprite to make it a shorter, stubbier rectangular scrap of aged wood. The user explicitly wants less elongated but NOT A CUBE: proportions 7 cm long × 5 cm wide × 2 cm thick; its visible top is only slightly longer than it is wide, its thickness visibly under half its width, low and squat like a palm-sized wood offcut, not a long plank and not a cubic block. Keep original worn warm brown, charcoal outlines, gouache and subtle dry brush grain, chipped edges, oblique three-quarter angle, and neutral lighting. Single object, completely isolated on true transparent RGBA, ample margins, no ground, halo, shadow, or other objects. Do not use any earlier cube interpretation.",
+    "prompt_origen": "el historial de prompts (Trozo de madera vieja · corto)",
+    "prompt_id": "item_trozo_madera_vieja__trozo_de_madera_vieja_corto",
+    "herramienta": "imagegen",
+    "job": "exec-04fbc555-48f0-428f-97dd-edae2f40a051",
+    "embebido": true
+  },
+  "output/personajes/npc_wip/referencias/wipi-nube-brasa.png": {
+    "comentarios": [],
+    "fecha": "2026-12-01",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Create exactly ONE blank standalone dialogue cloud sprite for Wipi, the plant companion HUD in the hand-painted 2D Argentine graphic adventure La Babosa. The attached screenshot is a STYLE reference only, specifically the flattened dark dialogue cloud at left of Wipi. Isolate your original cloud design alone. A wide horizontal flattened smoke shape, around 3.1:1, with generous smooth near-opaque deep charcoal center extending through most of the shape for overlaying game dialogue in warm ivory later. A small tapered curl subtly points to the right (Wipi is on the right). Matte painted gouache, legible silhouette, soft wispy alpha edges only. Center in canvas, all wisps fully inside generous transparent margins. Truly transparent RGBA around it, no matte, no shadow or backdrop. Absolutely blank, no text or icons, no Wipi, no plant, no shelf, no UI screenshot, no external frame, no rectangle. An asymmetric gently scalloped charcoal smoke cloud with a discreet worn copper and burnt-amber rim along the LOWER edge, a little oxblood at one end. Simple quiet center, warm aged gouache, lightly rippling top with two shallow lobes. Curled tip at the right.",
+    "prompt_origen": "el historial de prompts (Nube de diálogo de Wipi · Brasa)",
+    "prompt_id": "npc_wip__nube_de_dialogo_de_wipi_brasa",
+    "herramienta": "imagegen",
+    "job": "exec-e0dc40c8-fba6-44b5-84f0-beb491429ae7",
+    "embebido": true
+  },
+  "output/personajes/npc_wip/referencias/wipi-nube-verde-oliva.png": {
+    "comentarios": [],
+    "fecha": "2026-12-01",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Create exactly ONE blank standalone dialogue cloud sprite for Wipi, the plant companion HUD in the hand-painted 2D Argentine graphic adventure La Babosa. The attached screenshot is a STYLE reference only, specifically the flattened dark dialogue cloud at left of Wipi. Isolate your original cloud design alone. A wide horizontal flattened smoke shape, around 3.1:1, with generous smooth near-opaque deep charcoal center extending through most of the shape for overlaying game dialogue in warm ivory later. A small tapered curl subtly points to the right (Wipi is on the right). Matte painted gouache, legible silhouette, soft wispy alpha edges only. Center in canvas, all wisps fully inside generous transparent margins. Truly transparent RGBA around it, no matte, no shadow or backdrop. Absolutely blank, no text or icons, no Wipi, no plant, no shelf, no UI screenshot, no external frame, no rectangle. A living wind-swept flattened charcoal smoke envelope made of two overlapping broad moss and petrol-green wisps, with sparse dry-brush grain at the extreme outer limits. Lower and flatter than the reference, organic and elongated, one short curling tail gently flicking outward at right. Dark even center.",
+    "prompt_origen": "el historial de prompts (Nube de diálogo de Wipi · Verde oliva)",
+    "prompt_id": "npc_wip__nube_de_dialogo_de_wipi_verde_oliva",
+    "herramienta": "imagegen",
+    "job": "exec-7d223b32-cb67-45b1-895f-44af151178f3",
+    "embebido": true
+  },
+  "output/personajes/npc_wip/referencias/wipi-nube-eco-violeta.png": {
+    "comentarios": [],
+    "fecha": "2026-12-01",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Create exactly ONE blank standalone dialogue cloud sprite for Wipi, the plant companion HUD in the hand-painted 2D Argentine graphic adventure La Babosa. The attached screenshot is a STYLE reference only, specifically the flattened dark dialogue cloud at left of Wipi. Isolate your original cloud design alone. A wide horizontal flattened smoke shape, around 3.1:1, with generous smooth near-opaque deep charcoal center extending through most of the shape for overlaying game dialogue in warm ivory later. A small tapered curl subtly points to the right (Wipi is on the right). Matte painted gouache, legible silhouette, soft wispy alpha edges only. Center in canvas, all wisps fully inside generous transparent margins. Truly transparent RGBA around it, no matte, no shadow or backdrop. Absolutely blank, no text or icons, no Wipi, no plant, no shelf, no UI screenshot, no external frame, no rectangle. A flattened charcoal-black organic plume with two subtle desaturated aubergine and plum echo contours along the upper left and bottom edge, like overlapping sound ripples painted in smoke. Dark seamless center and thin short rightward wispy curl. Quiet no neon graphic.",
+    "prompt_origen": "el historial de prompts (Nube de diálogo de Wipi · Eco violeta)",
+    "prompt_id": "npc_wip__nube_de_dialogo_de_wipi_eco_violeta",
+    "herramienta": "imagegen",
+    "job": "exec-7ec27575-230f-4dee-a172-b4683a19090e",
+    "embebido": true
   }
 }

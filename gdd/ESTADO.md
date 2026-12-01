@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | escenarios | 12 | 5 | 0 | 5 | 22 |
 | personajes | 15 | 3 | 1 | 4 | 23 |
-| items | 17 | 7 | 0 | 13 | 37 |
+| items | 18 | 7 | 0 | 13 | 38 |
 | puzzles | 9 | 12 | 0 | 11 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
@@ -90,6 +90,7 @@
 - `item_sonido_animacion_realmusic` — sonido_animacion_realmusic
 - `item_surtidor` — Surtidor
 - `item_termo` — Termo blanco de Jim
+- `item_trozo_madera_vieja` — Trozo de madera vieja
 
 **🟡 En discusión — estado actual según la última charla**
 

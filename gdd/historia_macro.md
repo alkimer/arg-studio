@@ -435,6 +435,8 @@ siguen en pie:
 - 2026-12-01 — **El control remoto se desarma con Examinar**, no con el clic: se ve en grande, Cristian dice «Estas pilas me van a servir.», le saca las pilas y la imagen pasa al control sin pilas. El clic lo elige para usarlo (autor).
 - 2026-12-01 — **Rayos de Kelin al doble de tamaño** que las notas de la música real (`ESCALA_KELIN` en `scripts/sonido_animaciones.py`) (autor).
 - 2026-12-01 — **MP3: al pasar el mouse por el costado derecho**, a la altura del botón rojo, el cartel dice «Acá tiene un conector para cargarle música con un pendrive» (autor).
+- 2026-12-01 — **La calza de la mesa de Jim es la billetera doblada arriba del trozo de madera** (`item_trozo_madera_vieja`, se recoge en el pasillo de Jim). Se combinan en el inventario («Billetera con madera») y eso se usa con la pata, la mesa o la bomba: «¡Oh! Si doblo la billetera arriba de la madera, tiene el mismo alto que la bomba. Queda perfecto.» La madera con cualquier otra cosa: «Mmm, no son del tamaño adecuado.» Cualquier otro objeto con la pata/mesa/bomba: «Necesitaría algo del tamaño justo si quiero dejar la mesa estable.»; después del canje, «La mesa ya está firme. Mejor no la toco más.» (autor).
+- 2026-12-01 — **Jim no deja tocar la estantería del taller:** son pendientes de clientes (autor).
 - 2026-12-01 — **Pistas de Wipi en tres escalones:** «¿Estás seguro?» → pista sutil → pista explícita.
   Para que el juego no sople todo de entrada.
 - 2026-12-01 — **El cierre de la demo es musical:** notas borradas que se deducen probando o con el MP3,
