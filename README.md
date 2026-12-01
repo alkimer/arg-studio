@@ -21,6 +21,7 @@
   <a href="#the-game">The game</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#what-the-project-does">What it does</a> ·
+  <a href="#a-multi-ai-crew-with-one-human-in-charge">Multi-AI crew</a> ·
   <a href="#the-agents">Agents</a> ·
   <a href="#the-scripts">Scripts</a> ·
   <a href="ROADMAP.md">Roadmap</a> ·
@@ -81,9 +82,9 @@ is read from here as text.
 | Game | Unity 6, [Adventure Creator](https://adventurecreator.org/) (not included), Sprites + NavMesh 2D |
 | Studio tooling | Python 3 (stdlib-first), PyYAML, NumPy, Pillow, SciPy, OpenCV, scikit-image |
 | Web viewer | Python `http.server` + vanilla JavaScript, no build step, localhost only |
-| AI writers' room | Claude Code agents, skills and hooks; Gemini / OpenAI as outside critics |
+| Multi-AI crew | Claude Code (agents, skills, hooks), OpenAI Codex, Google Antigravity / Gemini, DeepSeek — each with a fixed role |
 | Art & audio | Midjourney, Google Flow, Higgsfield, Blender, ElevenLabs, Seed-VC, ffmpeg |
-| Automation | Unity CLI, Blender and Unity MCP, git hooks, GitHub Actions |
+| Engine automation (MCP) | Unity MCP + Unity CLI, Blender MCP, DaVinci Resolve MCP, ElevenLabs and Higgsfield MCP; git hooks, GitHub Actions |
 
 ---
 
@@ -148,6 +149,59 @@ puzzles, in three months of work.
 > Most of the project's documents, agent prompts and code comments are written in Spanish
 > (Argentina). Ids and file names keep their Spanish names: `escenario` = scene, `personaje` =
 > character, `debates`, `walkthroughs`, `opiniones` = opinions, `lecciones` = lessons.
+
+---
+
+## A multi-AI crew, with one human in charge
+
+ARG is built by **several AIs working on the same repository**, each in a defined role, and none of
+them can write canon. They share one rulebook (`CLAUDE.md` / `AGENTS.md`), one source of truth
+(`gdd/entidades.json` + the Unity scenes) and one gatekeeper (`validar.py`). The author approves.
+
+```mermaid
+flowchart LR
+    A([👤 Author<br/>approves canon]) --> C
+    subgraph Creatives
+      C[Claude Code agents<br/>story · puzzles · art prompts]
+    end
+    subgraph Validators
+      G[Gemini · OpenAI · DeepSeek<br/>adversarial critics]
+      V[validar.py<br/>11 integrity checks]
+    end
+    subgraph Executors
+      U[Unity MCP + Unity CLI]
+      B[Blender MCP]
+      R[DaVinci Resolve MCP]
+      M[ElevenLabs · Higgsfield MCP]
+    end
+    subgraph Testers
+      T[Antigravity · Codex<br/>audits + playtest simulation]
+    end
+    C -->|proposal 🟡| G --> A
+    C --> V
+    A -->|approved 📗| U & B & R & M
+    U -->|scenes read back as text| V
+    U --> T -->|findings 🟡| A
+```
+
+| Role | Who | What they do | Where it lands |
+|------|-----|--------------|----------------|
+| 🎨 **Creatives** | Claude Code agents (`.claude/agents/`), Gemini *fast* mode | Write story, puzzles, dialogue, jokes and Midjourney / Flow / Higgsfield prompts | `gdd/`, `output/` as 🟡 proposals |
+| ⚖️ **Validators** | Gemini, OpenAI and DeepSeek through `scripts/askai.sh`; four read-only Claude critics; `validar.py` | Attack every idea (moon logic, dead ends, canon breaks), so **no AI grades its own work**; then check referential integrity on every edit and commit | `gdd/debates/`, `gdd/opiniones/` |
+| 🛠️ **Executors** | Claude Code and OpenAI Codex driving **Unity MCP / Unity CLI**, **Blender MCP**, **DaVinci Resolve MCP**, **ElevenLabs** and **Higgsfield MCP** | Build Unity scenes and Adventure Creator ActionLists, position hotspots and cameras, render Blender cinematics, cut the trailer, generate voices and video | The Unity project, `output/cinematicas/` |
+| 🧪 **Testers** | Google Antigravity (Gemini) and OpenAI Codex | Full audits of the playable demo against the design, playtest simulation of every route, edge cases ("what if the player goes to the station before combining the pump?") | `gdd/opiniones/` — e.g. `2026-12-01_auditoria_integral_demo_arg.md` |
+
+**The rules that keep several AIs from stepping on each other** (written after real incidents):
+
+- **One authority order** when two sources disagree: Unity → `historia_macro.md` → the current
+  walkthrough → entity files → everything else is history.
+- **One AI at a time** on the same files; every session ends with a git commit and a Unity Version
+  Control check-in.
+- **Outside AIs give opinions, never canon.** Their output is filed as 🟡 and the author decides.
+- **Vetted terms** (`gdd/terminos_vetados.json`): names and ideas the author removed are blocked by
+  the validator, so no AI can bring them back.
+- **Scoped briefs:** every call to an agent or outside AI starts with what's in scope, what's out,
+  and what was already rejected — *with the reason*.
 
 ---
 
