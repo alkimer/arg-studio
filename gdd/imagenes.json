@@ -1436,5 +1436,41 @@
     "herramienta": "imagegen",
     "job": "exec-7ec27575-230f-4dee-a172-b4683a19090e",
     "embebido": true
+  },
+  "output/personajes/npc_wip/referencias/wipi-nube-brasa-alta.png": {
+    "comentarios": [],
+    "fecha": "2026-12-01",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Edit the attached exact Wipi dialogue cloud sprite ‘Nube Brasa’. Make only one change: increase the vertical height of the main cloud body and usable dark central writing area by about 20% at the same width, distributing the added space above and below the center. Shape edit, not a redesign: match the original very wide low asymmetric smoke silhouette, same two shallow lobes, same matte textured gouache, same subtle olive/slate-charcoal on upper left, aged amber on upper right, burnt copper and oxblood along the lower edge. Match the exact original small delicate upward-curled tail pointing right, with the same tip direction and relative vertical anchor. Keep the center uniformly very dark and softly textured to take overlaid text, especially through its middle, and let the copper accents stay near the rim. Leave blank, no actual text, no added elements. One wide centered isolated asset with the ends completely visible, and truly transparent outside the cloud, soft original wisps. Return a horizontal image.",
+    "prompt_origen": "el historial de prompts (Nube de diálogo de Wipi · Brasa alta)",
+    "prompt_id": "npc_wip__nube_de_dialogo_de_wipi_brasa_alta",
+    "herramienta": "imagegen",
+    "modelo": "imagegen",
+    "job": "exec-4dcf2f55-b9a1-4eed-9ac4-c8cc0ce55466",
+    "embebido": true
+  },
+  "output/personajes/npc_wip/referencias/wipi-nube-brasa-v3.png": {
+    "comentarios": [],
+    "fecha": "2026-12-01",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Edit the supplied Wipi Nube Brasa sprite, preserving its painted shape, colors and rightward curled tip. Reframe the entire sprite slightly smaller horizontally so it occupies about 85–87% of the canvas width and 90% of its height. Within this new framing make the dark central area about 15% taller relative to the cloud width than the example, especially under the central top dip; the black center should be broad and calm for multiple lines of game dialog. The cloud should still be wide, horizontal, asymmetrical gouache charcoal smoke, with muted olive up left, amber up right, thin burnt copper and red below. VERY IMPORTANT: the whole object must be surrounded on ALL four sides by visibly empty fully transparent margins: at least 5% canvas height above the highest lobe and below the lowest parts. Fit all of the wavy colored edge inside the margins, including the entire rightward tail. No text, no extra objects. Transparent RGBA sprite.",
+    "prompt_origen": "el historial de prompts (Nube de diálogo de Wipi · Brasa v3)",
+    "prompt_id": "npc_wip__nube_de_dialogo_de_wipi_brasa_v3",
+    "herramienta": "imagegen",
+    "modelo": "imagegen",
+    "job": "exec-3b67f5c6-5337-49ce-9a42-71877d813d95",
+    "embebido": true
+  },
+  "output/personajes/npc_wip/referencias/wipi-nube-brasa-loop.webp": {
+    "comentarios": [],
+    "fecha": "2026-12-01",
+    "origen": "generada por MCP (imagegen + composición de cuadros)",
+    "prompt": "Generate an auxiliary smoke overlay for animation of this exact hand-painted dialogue bubble. ONE isolated group of three extremely faint thin loose wisps of matte warm brown / muted burnt amber smoke, with wisps distributed side to side across a very wide horizontal composition and separated by transparent air. Match the original image's gouache brushwork and subdued warm palette. Think sparse smoky accents that can drift upward off the upper rim of the source during animation. No solid cloud or bubble, no fill behind wisps, no black background, no objects, no sparks, no lettering. Entirely transparent RGBA background, soft alpha edges. Wisps fully inside canvas.",
+    "prompt_origen": "el historial de prompts (Nube de diálogo de Wipi · Brasa animada)",
+    "prompt_id": "npc_wip__nube_de_dialogo_de_wipi_brasa_animada",
+    "herramienta": "imagegen + composición de cuadros",
+    "modelo": "imagegen",
+    "job": "exec-86b99e1f-fb7f-42c7-ba40-369e57178293",
+    "embebido": true
   }
 }

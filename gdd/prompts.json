@@ -2212,6 +2212,48 @@
       "imagenes": [
         "output/personajes/npc_wip/referencias/wipi-nube-eco-violeta.png"
       ]
+    },
+    {
+      "id": "npc_wip__nube_de_dialogo_de_wipi_brasa_alta",
+      "fecha": "2026-12-01",
+      "etiqueta": "Nube de diálogo de Wipi · Brasa alta",
+      "herramienta": "imagegen",
+      "modelo": "imagegen",
+      "prompt": "Edit the attached exact Wipi dialogue cloud sprite ‘Nube Brasa’. Make only one change: increase the vertical height of the main cloud body and usable dark central writing area by about 20% at the same width, distributing the added space above and below the center. Shape edit, not a redesign: match the original very wide low asymmetric smoke silhouette, same two shallow lobes, same matte textured gouache, same subtle olive/slate-charcoal on upper left, aged amber on upper right, burnt copper and oxblood along the lower edge. Match the exact original small delicate upward-curled tail pointing right, with the same tip direction and relative vertical anchor. Keep the center uniformly very dark and softly textured to take overlaid text, especially through its middle, and let the copper accents stay near the rim. Leave blank, no actual text, no added elements. One wide centered isolated asset with the ends completely visible, and truly transparent outside the cloud, soft original wisps. Return a horizontal image.",
+      "estado": "generado",
+      "nota": "Variante con más altura útil para el texto. Sprite vacío y transparente.",
+      "job": "exec-4dcf2f55-b9a1-4eed-9ac4-c8cc0ce55466",
+      "imagenes": [
+        "output/personajes/npc_wip/referencias/wipi-nube-brasa-alta.png"
+      ]
+    },
+    {
+      "id": "npc_wip__nube_de_dialogo_de_wipi_brasa_v3",
+      "fecha": "2026-12-01",
+      "etiqueta": "Nube de diálogo de Wipi · Brasa v3",
+      "herramienta": "imagegen",
+      "modelo": "imagegen",
+      "prompt": "Edit the supplied Wipi Nube Brasa sprite, preserving its painted shape, colors and rightward curled tip. Reframe the entire sprite slightly smaller horizontally so it occupies about 85–87% of the canvas width and 90% of its height. Within this new framing make the dark central area about 15% taller relative to the cloud width than the example, especially under the central top dip; the black center should be broad and calm for multiple lines of game dialog. The cloud should still be wide, horizontal, asymmetrical gouache charcoal smoke, with muted olive up left, amber up right, thin burnt copper and red below. VERY IMPORTANT: the whole object must be surrounded on ALL four sides by visibly empty fully transparent margins: at least 5% canvas height above the highest lobe and below the lowest parts. Fit all of the wavy colored edge inside the margins, including the entire rightward tail. No text, no extra objects. Transparent RGBA sprite.",
+      "estado": "generado",
+      "nota": "Más altura proporcional para el diálogo. Sprite vacío con bordes transparentes completos.",
+      "job": "exec-3b67f5c6-5337-49ce-9a42-71877d813d95",
+      "imagenes": [
+        "output/personajes/npc_wip/referencias/wipi-nube-brasa-v3.png"
+      ]
+    },
+    {
+      "id": "npc_wip__nube_de_dialogo_de_wipi_brasa_animada",
+      "fecha": "2026-12-01",
+      "etiqueta": "Nube de diálogo de Wipi · Brasa animada",
+      "herramienta": "imagegen + composición de cuadros",
+      "modelo": "imagegen",
+      "prompt": "Generate an auxiliary smoke overlay for animation of this exact hand-painted dialogue bubble. ONE isolated group of three extremely faint thin loose wisps of matte warm brown / muted burnt amber smoke, with wisps distributed side to side across a very wide horizontal composition and separated by transparent air. Match the original image's gouache brushwork and subdued warm palette. Think sparse smoky accents that can drift upward off the upper rim of the source during animation. No solid cloud or bubble, no fill behind wisps, no black background, no objects, no sparks, no lettering. Entirely transparent RGBA background, soft alpha edges. Wisps fully inside canvas.",
+      "estado": "generado",
+      "nota": "Nube Brasa v3 animada en ciclos de 3 s. Las volutas de ImageGen se componen sobre el sprite con movimiento periódico. Disponible también en WebM con alfa.",
+      "job": "exec-86b99e1f-fb7f-42c7-ba40-369e57178293",
+      "imagenes": [
+        "output/personajes/npc_wip/referencias/wipi-nube-brasa-loop.webp"
+      ]
     }
   ],
   "item_servilleta": [
