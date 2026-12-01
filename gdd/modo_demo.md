@@ -2,6 +2,8 @@
 
 > 📗 **CORTE OFICIAL DE LA DEMO (autor, 2026-11-30):** La demo abarca **Intro + BAR 27 → Morgue del Penna → Felipe Solá (Casa de los padres, Estación de servicio y Lo de Jim, incluyendo despertar a Papá Cristian con el tango y conseguir el gasoil) → Iglesia de López Lecube (`esc_iglesia_lopez_lecube`)**, y **corta exactamente cuando Cristian toca de forma correcta las notas de *Por una cabeza* en el órgano (`pz_el_organo`) y se abre la puerta secreta**. Este recorte ya demuestra el loop central del juego (despertar a un amnésico con música real) y cierra en un *cliffhanger* musical. La Tapera, La Sede y el Cementerio quedan para el juego completo tras el corte de la demo *(las menciones de abajo a cerrar en la tumba de Axel corresponden a las rondas históricas R8–R10)*.
 >
+> 📗 **Cómo es el cierre (autor, 2026-12-01):** a la partitura numerada de *Por una cabeza* le faltan las últimas 2 o 3 notas; se sacan probando sin penalidad, de oído o comparando con la preescucha del MP3, con pistas de Wipi. El fuelle se traba con la maceta de Wipi sobre el pedal (sin destreza). Al acertar, acorde triunfal, se abre la entrada secreta a La Tapera con luz cálida, guitarra eléctrica lejana y corte a negro: «TO BE CONTINUED — #SAVETHEMUSIC» + Wishlist/Kickstarter. Detalle en `gdd/walkthroughs/felipe_sola_v1.md` sección 4.
+>
 > ⚫ **2026-11-14: Maira está descartada** (la batería de La Babosa es Jim) y **el bajista es Axel**.
 > Todo lo que este documento dice de Maira es histórico. La demo vigente (`morgue_v4.md`) ya no la
 > usaba desde la R21.
@@ -113,6 +115,8 @@ toda la exposición del mundo. Paran a cargar combustible y se baja.
 
 **Y eso arma el gag largo:** el óbito iba a enterrarse en Felipe Solá, así que los camilleros van a
 llegar al cementerio **sin cuerpo**.
+
+> ⚫ *Histórico (autor, 2026-12-01): el órgano no es la puerta al BAR 27; abre la entrada secreta a La Tapera (`pz_el_organo`). El párrafo que sigue es de R10.*
 
 En **la iglesia de López Lecube**, sola en medio del campo, hay un órgano y una **tablilla de
 himnos** — el tablero con los números de canciones que nadie puede recordar. Al tocar la secuencia

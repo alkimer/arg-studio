@@ -9,7 +9,7 @@
 | **id** | `npc_frames` |
 | **Estado** | 🟢 activo (2026-11-14) |
 | **Rol** | 📗 miembro de La Babosa. **Rescate** (uno de los dos: Frames y Jim, 2026-11-14) |
-| **Aparece en** | 📗 `esc_casa_jim_interior` y `esc_pasillo_casa_jim`, lo de Jim en Felipe Solá: ahí lo encuentra Cristian |
+| **Aparece en** | 📗 `esc_casa_jim_interior`, lo de Jim en Felipe Solá: ahí lo encuentra Cristian |
 
 ## 1. Perfil conceptual
 

@@ -1,12 +1,14 @@
 # Felipe Solá — walkthrough completo del gasoil
 
+> ⚫ **SUPERADO (2026-12-01).** Lo vigente de este tramo es [el paso a paso](felipe_sola_gasoil_paso_a_paso.md), `gdd/DIALOGOS.md` (Unity) y `gdd/historia_macro.md`. Este archivo queda como historial.
+
 > **Versión de trabajo del 18 de noviembre de 2026.** Desde el frente de la casa de los padres de Cristian hasta llenar el bidón, recuperar a Wipi y dejar el camioncito listo para López Lecube.
 >
 > ⚠️ **Vigencia (27 de noviembre de 2026):** lo implementado en Unity manda. La referencia al día es
 > [el paso a paso](felipe_sola_gasoil_paso_a_paso.md) + `gdd/DIALOGOS.md`. En el cuerpo de este archivo quedan
 > partes viejas: **el camioncito** (es la camioneta de Papá), **el control sin pilas como calza** (es la billetera;
-> del control solo sirven las pilas), **La Reserva, la pizarra y el cartel** (es YPF y el remito del surtidor,
-> pedido 3421, tel. 492012), **la prueba de Kelin** (es «¿Quién es Charly García?» — «Dios.»), **la mesa de carrete en el pasillo** (es una mesa de madera con una pata corta, adentro de la casa de Jim) y **Wipi como ítem
+> del control solo sirven las pilas), **La Reserva, la pizarra y el cartel** (es PetroPampa y el remito del surtidor,
+> pedido 3421, tel. 492012), **la prueba de Kelin** (es el chiste de la lamparita: «¿cuántos guitarristas hacen falta para cambiar una lamparita?» — «Cinco. Uno la cambia y los otros cuatro dicen que ellos la hubieran cambiado mejor.»; Charly García salió el 2026-11-30), **la mesa de carrete en el pasillo** (es una mesa de madera con una pata corta, adentro de la casa de Jim) y **Wipi como ítem
 > del inventario** (vive en la pantalla y pasa al teléfono con «Le paso con Despacho»). Los pasos 10b, 17 y 18 ya
 > están al día.
 >
@@ -26,7 +28,7 @@
 >
 > **Revisión 9, 26 de noviembre de 2026 (autor).** 📗 López Lecube se activa en el **mapa grande del inventario**, no en el mapa de Felipe Solá. 📗 Lo de Jim sí va en el mapa de Felipe Solá. 📗 Wipi dice «tu vieja guitarra», no «Telecaster».
 >
-> **Revisión 10, 26 de noviembre de 2026 (autor), implementada en Unity.** 📗 El camioncito pasa a ser **la camioneta** de Papá en todo el juego. 📗 Vocabulario neutro: sin argentinismos ni modismos locales, se mantiene el voseo. 📗 Wipi prueba a Cristian con «¿Quién es Charly García?» — «Dios.» — «¿Cómo recuperaste la memoria? ¡Qué milagro y qué alegría!» (se cae la prueba de Kelin Duma con tres respuestas). 📗 Wipi no va al inventario: queda siempre visible abajo a la derecha, animada; un clic y se habla con ella (da una pista del objetivo del momento) y habla en un globo de humo con borde rasta que se desvanece. 📗 La calza de Jim es la billetera vacía; del control solo se usan las pilas. 📗 El comedor: «Por el momento no hay nada que me interese ahí.» 📗 El cursor cambia sobre los destinos habilitados de los dos mapas. 🟡 Pendiente: el paso de dejar a Wipi en el teléfono público hay que rediseñarlo, porque ya no es un ítem que se pueda usar.
+> **Revisión 10, 26 de noviembre de 2026 (autor), implementada en Unity.** 📗 El camioncito pasa a ser **la camioneta** de Papá en todo el juego. 📗 Vocabulario neutro: sin argentinismos ni modismos locales, se mantiene el voseo. 📗 Wipi prueba a Cristian con ~~«¿Quién es Charly García?» — «Dios.»~~ *(hoy: el chiste de la lamparita)* — «¿Cómo recuperaste la memoria? ¡Qué milagro y qué alegría!» (se cae la prueba de Kelin Duma con tres respuestas). 📗 Wipi no va al inventario: queda siempre visible abajo a la derecha, animada; un clic y se habla con ella (da una pista del objetivo del momento) y habla en un globo de humo con borde rasta que se desvanece. 📗 La calza de Jim es la billetera vacía; del control solo se usan las pilas. 📗 El comedor: «Por el momento no hay nada que me interese ahí.» 📗 El cursor cambia sobre los destinos habilitados de los dos mapas. 🟡 Pendiente: el paso de dejar a Wipi en el teléfono público hay que rediseñarlo, porque ya no es un ítem que se pueda usar.
 >
 > **Revisión 8, 26 de noviembre de 2026 — implementado en Unity, indicado por el autor.** 📗 **Cada lugar nuevo que aparece en una charla abre el mapa y resalta el destino** (López Lecube en la charla de la tapera, lo de Jim al llevarse a Wipi). 📗 **No hay ítem de llaves del camioncito**: Papá dice que tiene la llave puesta. 📗 El pedido del camioncito **nace en el mapa**: al elegir López Lecube, Cristian dice que es demasiado lejos para ir caminando, y recién ahí se le puede pedir el camioncito a Papá. 📗 Si se le pide la moto a Jim, **está rota**. 📗 Mirar el camioncito: «El camioncito de reparto de mi viejo»; Usar: «Si lo necesito, se lo voy a pedir a mi viejo». La alegría de Wipi (hojas, humo verde) queda **pendiente**. Pasos 5, 6, 10, 13 y la nueva sección «López Lecube en el mapa».
 
@@ -461,7 +463,7 @@ El número queda disponible como destino en los teléfonos del juego. El arte us
 
 Con el bidón vacío: *«Está buena la idea, pero necesito una manera de pasar el gasoil de un lado al otro.»* Descarta sifonear con la boca y deja planteados los dos problemas: algo que pase el líquido solo, y sacar al chofer de ahí.
 
-📗 **El teléfono del kiosco:** cada 20 segundos suena (¡RIIIINNG!), el chofer entra a atender y vuelve: *«Pensé que era YPF con el gasoil. Y no: otra vez los insoportables de las estafas telefónicas.»* La primera vez Cristian piensa: *«(Suena el teléfono y larga todo. Si lo llamaran a él, me dejaría un rato solo con la ambulancia.)»* Es la pista de la llamada desde lo de Jim.
+📗 **El teléfono del kiosco:** cada 20 segundos suena (¡RIIIINNG!), el chofer entra a atender y vuelve: *«Pensé que era PetroPampa con el gasoil. Y no: otra vez los insoportables de las estafas telefónicas.»* La primera vez Cristian piensa: *«(Suena el teléfono y larga todo. Si lo llamaran a él, me dejaría un rato solo con la ambulancia.)»* Es la pista de la llamada desde lo de Jim.
 
 ### Paso 18 — Wipi manda a lo de Jim 📗
 

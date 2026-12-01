@@ -1,5 +1,7 @@
 # Walkthrough · El gasoil del camioncito · v2
 
+> ⚫ **SUPERADO (2026-12-01).** Lo vigente de este tramo es [el paso a paso](felipe_sola_gasoil_paso_a_paso.md), `gdd/DIALOGOS.md` (Unity) y `gdd/historia_macro.md`. Este archivo queda como historial.
+
 > **Actualización del 18 de noviembre de 2026.** El autor eligió desarrollar la distracción
 > telefónica y rechazó el fantasma. El [walkthrough completo consolidado](felipe_sola_gasoil_walkthrough_completo.md)
 > desarrolla la casa, Jim, las pilas, la llamada y el bidón lleno. La elección del fantasma indicada

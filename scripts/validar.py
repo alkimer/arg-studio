@@ -255,6 +255,80 @@ def val_prosa(idx: dict) -> None:
         err(f"`{eid}` se usa en {', '.join(sorted(files))} y **no está en el registro**")
 
 
+# Marcas que vuelven histórica una línea o un bloque: lo tachado, lo marcado con ⚫ y las notas de cambio.
+HIST_LINEA = re.compile(r"~~|⚫|[Hh]ist[oó]ric|[Dd]escartad|[Aa]rchivad|\(antes|antes:|[Ss]uperad|[Oo]bsolet")
+HIST_TITULO = re.compile(r"⚫|[Hh]ist[oó]ric|[Hh]istorial|[Vv]ersiones anteriores|[Ss]uperad|[Dd]escartad")
+
+
+def _lineas_vivas(texto: str):
+    """Devuelve las líneas que hablan en presente: saltea las tachadas, las marcadas como
+    históricas y los bloques que cuelgan de un título histórico (hasta el próximo título
+    de igual o mayor nivel)."""
+    cabeza = "\n".join(texto.splitlines()[:15])
+    if re.search(r"⚫[^\n]*(SUPERAD|HIST[OÓ]RIC)", cabeza, re.I):
+        return  # el documento entero está marcado como superado: es historial
+    nivel_hist = 0
+    for linea in texto.splitlines():
+        m = re.match(r"(#{1,6})\s", linea)
+        if m:
+            nivel = len(m.group(1))
+            if nivel_hist and nivel <= nivel_hist:
+                nivel_hist = 0
+            if not nivel_hist and HIST_TITULO.search(linea):
+                nivel_hist = nivel
+            continue
+        if nivel_hist or HIST_LINEA.search(linea):
+            continue
+        yield linea
+
+
+def val_terminos_vetados() -> None:
+    """Palabras que una decisión sacó del juego y una IA puede volver a meter.
+
+    Pasó el 2026-11-30: dos sesiones dejaron en el mismo archivo la prueba de Wipi con
+    y sin Charly García. Lista en gdd/terminos_vetados.json. En Unity es error (es el
+    texto que se ve en el juego); en los docs, aviso.
+    """
+    reg_path = REPO / "gdd" / "terminos_vetados.json"
+    if not reg_path.exists():
+        return
+    terminos = json.loads(reg_path.read_text(encoding="utf-8"))["terminos"]
+    vivos = [REPO / ".claude" / "gemini_biblia.md"] + sorted((REPO / "gdd").rglob("*.md"))
+    excl = re.compile(r"gdd/(RELACIONES|ESTADO|DIALOGOS)\.md|gdd/ideas/|gdd/debates/|gdd/opiniones/|gdd/referencias/|_plantilla\.md")
+    for t in terminos:
+        rx = re.compile(t["regex"], re.I)
+        rep = re.compile(re.escape(t["reemplazo"]), re.I)
+        hits = []
+        for f in vivos:
+            rel = str(f.relative_to(REPO))
+            if not f.exists() or excl.search(rel):
+                continue
+            for linea in _lineas_vivas(f.read_text(encoding="utf-8", errors="ignore")):
+                if rx.search(linea) and not rep.search(linea):
+                    hits.append(rel)
+                    break
+        if hits:
+            avi(f"Término vetado «{t['termino']}» ({t['decision']}; ahora: {t['reemplazo']}) en "
+                f"{', '.join(hits)}. Si es historial, tachalo o marcalo con ⚫.")
+    try:
+        import dialogos  # misma carpeta; sabe dónde está el proyecto de Unity
+        raiz = dialogos.ASSETS / "ARG2026"
+    except Exception:
+        return
+    if not raiz.exists():
+        return
+    campos = re.compile(r"^\s*-?\s*(messageText|label|m_Name): (.*)$")
+    for f in sorted(list(raiz.rglob("*.unity")) + list(raiz.rglob("*.asset"))):
+        for linea in f.read_text(encoding="utf-8", errors="ignore").splitlines():
+            m = campos.match(linea)
+            if not m:
+                continue
+            for t in terminos:
+                if re.search(t["regex"], m.group(2), re.I):
+                    (avi if m.group(1) == "m_Name" else err)(f"Unity: término vetado «{t['termino']}» en {f.name} ({m.group(1)}: "
+                        f"{m.group(2)[:70]}). Va «{t['reemplazo']}» ({t['decision']}).")
+
+
 def val_prosa_vigencia(idx: dict) -> None:
     """Ids descartados/archivados que siguen citados en documentos vivos.
 
@@ -270,8 +344,9 @@ def val_prosa_vigencia(idx: dict) -> None:
             if EXCLUIR_PROSA.search(rel):
                 continue
             vistos: set[str] = set()
-            for m in pat.findall(f.read_text(encoding="utf-8", errors="ignore")):
-                if m in vistos:
+            texto = "\n".join(_lineas_vivas(f.read_text(encoding="utf-8", errors="ignore")))
+            for m in pat.findall(texto):
+                if m in vistos or m == f.stem:  # la ficha propia de una entidad descartada es su historial
                     continue
                 ent = idx.get(m)
                 if ent and ent.get("estado") in ("descartado", "archivado") and not ent.get("_alias_de"):
@@ -575,6 +650,7 @@ def main() -> int:
     val_huerfanos(reg, idx)
     val_prosa(idx)
     val_prosa_vigencia(idx)
+    val_terminos_vetados()
     val_json_produccion(reg, idx)
     val_meta(reg)
     val_versionado_prompts()

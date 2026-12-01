@@ -2,6 +2,10 @@
 
 > 📗 **CORTE OFICIAL DE LA DEMO (autor, 2026-11-30):** La demo jugable actual va desde la Morgue del Penna, pasa por todo el tramo de Felipe Solá (`gdd/walkthroughs/felipe_sola_gasoil_paso_a_paso.md`) y **termina en la Iglesia de López Lecube (`esc_iglesia_lopez_lecube`) justo cuando Cristian toca correctamente las notas en el órgano (`pz_el_organo`) y se abre la puerta secreta**. Los tramos de La Tapera, La Sede y el Cementerio descritos más abajo pasan al juego completo después del corte de la demo.
 >
+> 📗 **Cómo es el cierre (autor, 2026-12-01):** a la partitura numerada de *Por una cabeza* le faltan las últimas 2 o 3 notas; se sacan probando sin penalidad, de oído o comparando con la preescucha del MP3, con pistas de Wipi. El fuelle se traba con la maceta de Wipi sobre el pedal (sin destreza). Al acertar, acorde triunfal, se abre la entrada secreta a La Tapera con luz cálida, guitarra eléctrica lejana y corte a negro: «TO BE CONTINUED — #SAVETHEMUSIC» + Wishlist/Kickstarter. Detalle en `gdd/walkthroughs/felipe_sola_v1.md` sección 4.
+>
+> 📗 **Interacción vigente (autor, 2026-11-12):** rueda punk de **6 verbos** (Mirar, Examinar, Usar, Empujar, Hablar, Agarrar) en modo *Choose Hotspot Then Interaction*. Todo lo que este documento dice de la barra de 9 verbos o de verbos efímeros (`Golpear`) es histórico. Ver el Sistema de interacción de `historia_macro.md`.
+>
 > Calibrado contra `gdd/referencias/benchmark.md`.
 > Estado: 🟡 **propuesta completa, sin aprobar.** Para discutir e iterar.
 >
@@ -173,6 +177,8 @@ baja, los camilleros llegan al cementerio **sin cuerpo** — y aparecen en la es
 
 ## 4 · López Lecube — el portal
 
+> ⚫ **Histórico (autor, 2026-12-01):** el órgano **no** es la puerta al BAR 27 y no hay tablilla de himnos. El órgano abre la **entrada secreta a La Tapera** (`pz_el_organo`, con el libro de partituras fáciles) y ahí corta la demo. `pz_la_tablilla` y `pz_el_portal` quedan descartados; cómo se viaja al BAR 27 vuelve a estar abierto.
+
 Una iglesia imponente sola en medio del campo. Y una iglesia tiene dos cosas que este juego necesita:
 **un órgano** y **la tablilla de himnos** — ese tablero con números que indica qué se canta. En un
 mundo que olvidó la música, sigue colgado con **los números de canciones que nadie puede recordar**.
@@ -331,7 +337,7 @@ jugador lo racionaliza sin esfuerzo.
 | Profundidad máxima | 4 | **3** | ✅ mejor que el objetivo |
 | Cadenas de 1–2 | mayoría | 13 de 20 | ✅ curva de MI1: corta-corta-corta-larga |
 | Items | 10 | 🟡 por contar | ⏳ |
-| Verbos | 9 | **9 base** (R15) + **`Golpear`** efímero (R17) | ✅ |
+| Verbos | 9 | ~~**9 base** (R15) + **`Golpear`** efímero (R17)~~ → 📗 **rueda de 6 verbos** (Mirar, Examinar, Usar, Empujar, Hablar, Agarrar), autor 2026-11-12 | ✅ |
 | Dead ends · muertes | 0 · 0 | 0 · 0 | ✅ |
 | Proporción audio/ritmo | ≤25% | **4 de 20 = 20%** | ✅ |
 | Duración | 20–30 min | 🟠 **35–45 min** | ⚠️ |

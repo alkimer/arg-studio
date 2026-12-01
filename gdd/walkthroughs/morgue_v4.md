@@ -1,5 +1,14 @@
 # Walkthrough · La morgue y el playón — v4
 
+> ⚫ **SUPERADO POR UNITY (autor, 2026-12-01).** La morgue vigente es la que está en Unity (`gdd/DIALOGOS.md`, escena `Morgue`). Diferencias principales con este documento:
+> - El cajón de pertenencias es el **37**, en una cajonera de **50** (no el 14 entre 10). Trae MP3, billetera vacía, servilleta del BAR 27 y mapa. No hay llaves ni celular.
+> - **No hay playón.** El chofer está del otro lado del portón y se le habla por el **intercomunicador**, un portero roto que deja «voz de lata». Por eso no reconoce la voz de Cristian.
+> - La placa de peso es una **plataforma con detector de carga** junto al portón: lee el chip de la ficha de la camilla y la compara con el próximo traslado de la planilla. Se toca **READY** en el intercomunicador cuando la luz está verde.
+> - **No existe `pz_familia_avisada`** (descartado). Por qué Papá no se enteró lo explica el chofer en «¿Por qué le dice fumanchero?»: el camillero es el que avisa a las familias y se olvida siempre (2026-12-01).
+> - Interacción con la rueda de 6 verbos, no la barra de 9.
+>
+> Lo que sigue queda como registro del diseño anterior.
+
 > 📗 **CANON. Los cuatro nodos están aprobados** — nodos 1 y 2 en R18, nodos 3 y 4 más
 > `esc_playon_penna` en R21. Registrado en `gdd/entidades.json`.
 >

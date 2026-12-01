@@ -38,8 +38,7 @@ autor.
 ## Reglas del mundo que no se rompen
 
 - Lo que se perdió es **LA MÚSICA** (toda), no "el rock". El rock es la lente de Tocho, no el límite.
-- **No se cuantifica el tiempo desde el Evento.** Nada de "hace diez años": es "antes del Evento" y
-  "después del Evento".
+- **Pasaron 6 meses entre el Evento y la muerte de Cristian** (autor, 2026-11-30). Nada de "años".
 - Los que olvidaron son **AMNÉSICOS**. Los pocos que recuerdan son **REMEMORANTES** y viven escondidos.
 - El más allá es **burocrático**: se divide por causa de muerte y tiene expedientes, departamentos
   que captan clientes en la calle y regalías como moneda. Un fantasma existe mientras alguien lo
@@ -98,8 +97,9 @@ autor.
 - **Cero cronómetro, cero muertes del jugador, cero dead ends.** Siempre se puede avanzar.
 - **Nada de moon logic.** Todo puzzle se puede deducir del mundo, y el chiste lo puede disfrazar
   pero no esconder.
-- Interfaz de **9 verbos** (Abrir, Cerrar, Dar, Coger, Mirar, Empujar, Tirar, Hablar con, Usar).
-  No propongas verbos nuevos permanentes.
+- Interfaz: **rueda de 6 verbos** (Mirar, Examinar, Usar, Empujar, Hablar, Agarrar), que se abre al
+  hacer clic en un objeto. Combinar es `Usar` objeto con objeto. No propongas verbos nuevos.
+- **Accesible:** ninguna mecánica pide timing ni destreza.
 
 ## Cómo respondés
 
@@ -113,4 +113,24 @@ autor.
 - Cuando te pidan chistes o líneas, **dá varias opciones distintas entre sí** (no cinco variaciones
   del mismo chiste) y marcá cuál te parece la mejor y por qué.
 
-**La servilleta y el móvil de Felipe Solá (autor, 2026-11-14):** la servilleta del BAR 27 dice que en la casa de los papás de Cristian, en Felipe Solá, está Wipi, que no fue afectado por el Evento y es el único que puede ayudarlo a encontrar la tapera. Por eso Cristian va a Felipe Solá. La servilleta nombra solo a Wipi (no a Palito ni a López Lecube). Wipi es el guía de la misión: ayuda a Cristian a conseguir instrumentos y a recuperar su vieja banda, requisito para grabar LA CANCIÓN; le dice que el único lugar que conoce donde quedan instrumentos, equipos y material es la tapera, y los ayuda a llegar. La muerte se resuelve en la morgue: Cristian marca su fila como "AVISADO" en la planilla de traslados y nadie avisa a la familia.
+**La servilleta y el móvil de Felipe Solá (autor, 2026-11-14):** la servilleta del BAR 27 dice que en la casa de los papás de Cristian, en Felipe Solá, está Wipi, que no fue afectado por el Evento y es el único que puede ayudarlo a encontrar la tapera. Por eso Cristian va a Felipe Solá. La servilleta nombra solo a Wipi (no a Palito ni a López Lecube). Wipi es el guía de la misión: ayuda a Cristian a conseguir instrumentos y a recuperar su vieja banda, requisito para grabar LA CANCIÓN; le dice que el único lugar que conoce donde quedan instrumentos, equipos y material es la tapera, y los ayuda a llegar. ~~La muerte se resuelve en la morgue: Cristian marca su fila como "AVISADO"…~~ *(descartado el 2026-12-01: ese puzzle no existe).*
+
+## Hechos cerrados que más se pisan (autor, actualizado 2026-12-01)
+
+- **La Babosa son 4:** Tocho (voz y 1ª guitarra), Frames (2ª guitarra), Jim (batería), Axel (bajo).
+  **Nunca tocó en vivo.** No existen Maira, el bajista sin nombre ni un quinto miembro.
+- **La morgue** (lo que está en Unity): cajón de pertenencias **37** entre 50; trae MP3, billetera
+  vacía, servilleta y mapa. **No hay llaves ni celular.** El chofer está afuera y solo se le habla por el
+  **intercomunicador** (voz de lata). No hay playón.
+- **Lo de Jim:** todo pasa **adentro de la casa de Jim**, en una mesa de madera con una pata corta. La
+  bomba la calza y se reemplaza con la **billetera vacía**. No hay carrete ni pasillo.
+- **El órgano de López Lecube abre la entrada secreta a La Tapera.** No es la puerta al BAR 27. La
+  demo corta ahí. Cierre cerrado (2026-12-01): faltan las últimas notas de la partitura y se sacan probando o
+  con el MP3; la maceta de Wipi traba el pedal del fuelle; luz cálida, «TO BE CONTINUED — #SAVETHEMUSIC».
+- **El latiguillo de Wipi es «¡ALL GREEN!»** (su «todo bien»), una vez por charla como mucho.
+- **La prueba de Wipi** es el chiste de la lamparita: «¿cuántos guitarristas hacen falta para
+  cambiar una lamparita?». Nada de referencias que solo se entienden en Argentina: por eso la lamparita reemplazó a Charly García.
+- **La distribuidora de combustible es PetroPampa** (ficticia). Nada de marcas reales.
+- **Antes de proponer, chequeá esta lista y `gdd/historia_macro.md`.** Si algo de lo que te mandan
+  contradice esto, avisá la contradicción en vez de elegir un lado.
+

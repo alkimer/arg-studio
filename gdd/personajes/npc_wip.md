@@ -41,7 +41,15 @@
 - 🟡 **Su música:** un jamaiquino en un mundo donde la IA borró la música es alguien a quien le
   sacaron el reggae, a Bob Marley, a Peter Tosh. Encaja con que el juego salva **la música de todos
   los géneros**, no solo el rock.
-- **Registro y vocabulario:** 🔴
+- **Latiguillo: «¡ALL GREEN!»** 📗 (autor, 2026-12-01). Es su «todo bien», en verde. Lo dice para
+  saludar, para cerrar un trato, para despedirse y hasta en el teléfono haciendo de Despacho. **Una
+  vez por charla, como mucho**, y nunca en una línea triste o seria, para que no se gaste. En Unity
+  está en siete líneas: el reencuentro (*«…Igual sin rencores. ¡ALL GREEN!»*), el final de la prueba
+  de la lamparita, *«¡All green, hermano! ¿Qué necesitás?»* del HUD, *«All green. Eso hago.»* al
+  despedirlo, *«All green, hermano. Vos manejá, yo fumo.»* al usarlo, el frente de la casa (*«Esa.
+  All green: me la acuerdo hasta la iglesia.»*) y el cierre de la llamada como Despacho.
+- **Registro y vocabulario:** 🟡 «hermano», «man», «tranqui»; referencias a Marley (*«Get up, stand
+  up!»*). Voseo, sin argentinismos fuertes.
 - **Tres líneas de muestra:** 🔴
 - **Qué nunca diría:** 🔴
 - **Línea de rechazo:** 🔴
@@ -51,8 +59,8 @@
 - **El nombre:** 📗 en el material original figura como *"WIP: planta de faso, mejor amiga de
   Tocho... o el bajista.. ver"*. 📗 **WIP viene de *work in progress***: era una nota del material de
   trabajo y se quedó como nombre (2026-11-14).
-- **Quién lo cuidó:** 📗 Papá Cristian, el papá de Cristian, todos estos años, **sin saber qué planta era**.
-  🟡 Chiste disponible: el señor más sobrio y ermitaño del pueblo cultivó faso durante años sin
+- **Quién lo cuidó:** 📗 Papá Cristian, el papá de Cristian, **los seis meses** desde que Cristian se fue a Bahía Blanca (cronología oficial, 2026-11-30), **sin saber qué planta era**.
+  🟡 Chiste disponible: el señor más sobrio y ermitaño del pueblo cultivó faso medio año sin
   enterarse.
 - **Relaciones:**
   - 📗 **Cristian (`npc_tocho`)**, su mejor amigo, que lo abandonó al irse a Bahía Blanca.

@@ -1,7 +1,7 @@
 # Idea — v06
 
 > Deriva de: **v04** + decisiones del autor en R5 · Estado: **vigente**
-> Canon promovido a `gdd/historia_macro.md`: **no**
+> Canon promovido a `gdd/historia_macro.md`: **sí, lo aprobado (2026-12-01).** Desde entonces manda la biblia; esto queda como historial de las rondas.
 
 > ⚠️ **Dos ramas de IA, y esta es la del autor.** `idea_v05.md` (escrito el 25/08 21:42 en una
 > sesión paralela, junto con `idea_v03.md`) también adopta la IA, pero en una configuración
@@ -146,7 +146,7 @@ Ficha: **`gdd/personajes/npc_tocho.md`**. Cerrado en R5 y actualizado el 2026-11
 
 Ficha completa: **`gdd/personajes/npc_kelin_duma.md`**. Cerrado en R6:
 
-- **Axel Kirchof**, ex **segunda guitarra** de La Babosa. **Siempre fue un resentido**: pasó por varias bandas no por amor a la música sino porque quería **fama y dinero**. Encontró el atajo.
+- **Axel Kirchof**, ex **bajista** de La Babosa *(autor, 2026-11-14; antes figuraba como segunda guitarra)*. **Siempre fue un resentido**: pasó por varias bandas no por amor a la música sino porque quería **fama y dinero**. Encontró el atajo.
 - Encontró el modelo en la **deep web**. **Quién lo construyó: no se sabe** — misterio deliberado, y nadie en el juego lo averigua.
 - El hombre más rico del mundo por las regalías; con eso **soborna a la policía del arte**.
 - **"Kelin Duma" tiene cuerpo, y es el cuerpo de Axel.** No es un avatar generado: es un hombre **disfrazado**. Estética: **pop vacío, comercial y opulento** — referencias del autor: Lali Espósito, Madonna, y algo medio reggaetonero vacío.
@@ -165,15 +165,16 @@ Ficha completa: **`gdd/personajes/npc_kelin_duma.md`**. Cerrado en R6:
 
 ## 6. Reparto secundario
 
-Fichas en **`gdd/personajes/`**. La Babosa: **5 miembros, 3 rescates** 🟢 (R1).
+Fichas en **`gdd/personajes/`**. 📗 **La Babosa: 4 miembros, 2 rescates** *(autor, 2026-11-14; reemplaza los «5 miembros, 3 rescates» de R1)*.
 
 | id | Nombre | Rol | Vida actual | Estado |
 |----|--------|-----|-------------|--------|
-| `npc_tocho` | Cristian Gutiérrez "Tocho" | Voz y 1ª guitarra | Oficinista | 🟢 |
-| `npc_kelin_duma` | Axel Kirchof | 2ª guitarra | Dueño del modelo | 🔴 rediseño |
-| `npc_maira` | Maira Menduca | Batería | Enfermera del Penna | 🟡 rescate 1 |
-| `npc_bajista` | 🔴 sin nombre | Bajo | ¿Programador? | 🟡 rescate 2 |
-| `npc_quinto` | 🔴 sin definir | 🔴 | 🔴 | 🔴 rescate 3 |
+| `npc_tocho` | Cristian Gutiérrez "Tocho" | Voz y 1ª guitarra | Administrativo en Bahía Blanca | 📗 |
+| `npc_frames` | Frames | 2ª guitarra | Felipe Solá | 📗 rescate 1 |
+| `npc_jim` | Jim | Batería | Felipe Solá, taller de electrónica | 📗 rescate 2 |
+| `npc_kelin_duma` | Axel Kirchof | Bajo | Dueño del modelo ("Kelin Duma") | 📗 |
+
+> ⚫ *Histórico (descartado el 2026-11-14): Maira en la batería, un bajista sin nombre y un quinto miembro.*
 
 Otros: `npc_palito` · **`npc_el_cabeza`** *(R7: dueño y barman de La Sede, memoria de Felipe Solá, el que manda a Tocho al cementerio)* · `npc_kurt` · `npc_captador` · los otros cuatro del Club 27 · la policía del arte · los cameos del cielo. Banco: `npc_wason`, la planta de faso, MELO.
 
@@ -270,13 +271,13 @@ robada, y eso contradice la exclusividad que acabás de fijar.
 - [ ] 🟡 **Quién puso y mantiene la lápida falsa** — hilo menor, pero es una pista posible.
 
 **Heredadas**
-- [ ] **Cómo se viaja al BAR 27.** Candidato fuerte: **la iglesia de López Lecube**.
+- [ ] **Cómo se viaja al BAR 27.** ~~Candidato fuerte: la iglesia de López Lecube.~~ *(2026-12-01, autor: el órgano de la iglesia abre La Tapera, no el BAR 27. Sigue abierto.)*
 - [ ] **Punto medio y clímax** (§7).
 - [ ] **El puzzle anti-perfección** y si "el error como prueba de vida" es el tema central.
 - [ ] **Oficio de Maira:** enfermera 📗 vs policía. Propuesta: se queda enfermera y el oficio-habilidad se muda al 5º miembro, que está vacío.
 - [ ] 🔥 **¿Los cinco del BAR 27 son personas reales identificables?** Ver `npc_kurt.md` §9: derechos de imagen y tono. **Bloquea la producción de arte de esos cinco.**
 - [ ] **El defecto interno de Tocho.**
-- [ ] **Nombre del bajista** y **quién es el 5º miembro**.
+- [x] ~~**Nombre del bajista** y **quién es el 5º miembro**.~~ Cerrado el 2026-11-14: el bajista es Axel y no hay quinto miembro.
 - [ ] **Orden de las dos "Escena 2"**: Palito antes o después de la vieja habitación.
 - [ ] **Kelin vive en Miami pero la máquina está en Felipe Solá:** ¿aparece en persona solo al final?
 - [ ] **¿Nombres reales de las locaciones** o deformados?
@@ -287,7 +288,7 @@ robada, y eso contradice la exclusividad que acabás de fijar.
 
 - **Muerte real por piano confiscado; el piano rueda calle abajo y lo choca de atrás.** *(R1, R4; el rodar reemplaza al "cae, no rueda" por decisión del autor, 2026-09-30, al hacer `cin_intro`.)*
 - **Presente con tecnología atrofiada.** *(R1)*
-- **5 miembros de La Babosa, 3 rescates.** *(R1)*
+- ~~**5 miembros de La Babosa, 3 rescates.** *(R1)*~~ → 📗 **4 miembros, 2 rescates** (Frames y Jim; Axel es el bajista). *(Autor, 2026-11-14.)*
 - **El trato se ofrece de frente, sin motivo oculto.** Una sola revelación, y es la personal. *(R2)*
 - **Regalías celestiales + recuerdo.** *(R2)*
 - **Plazo = debut mundial; castigo = cielo de los oficinistas.** *(R2)*
@@ -303,5 +304,5 @@ robada, y eso contradice la exclusividad que acabás de fijar.
 - **Cronología oficial del Evento: 6 meses entre el Evento y la muerte/regreso de Cristian; La Babosa se armó en Felipe Solá y tras el Evento Cristian se fue a trabajar de administrativo a Bahía Blanca dejando a sus papás y a Wipi.** *(Decisión del autor, 2026-11-30)*
 - **Tocho:** herida, memoria de golpe, un solo tono de voz (sin tono oficinista, corregido 2026-11-29), origen, look rollinga, envidia del bajista. *(R5)*
 - **Axel/Kelin:** estética pop opulenta · **tiene el cuerpo de Axel, disfrazado** · se revela **en el clímax**, para Tocho y el jugador a la vez · **se borró a sí mismo y montó una lápida falsa** en el cementerio de Felipe Solá · **no sabe que Tocho volvió hasta el clímax** · su motivo es **arribismo y resentimiento de carácter** · **quién hizo el modelo: no se sabe**, misterio deliberado. *(R6)*
-- **Axel sigue siendo segunda guitarra**; el chiste del que falta pasa a un power trio (*"Nirvana eran tres"*). La canción se graba con cuatro. *(R6)*
+- ~~**Axel sigue siendo segunda guitarra**~~ → 📗 **Axel es el bajista** *(autor, 2026-11-14)*. El chiste del que falta (*"Nirvana eran tres"*) era de R6, cuando faltaba una guitarra: 🟡 hay que revisarlo, porque ahora falta el bajo. *(R6)*
 - **El cementerio de Felipe Solá** entra al catálogo de locaciones. *(R6)*

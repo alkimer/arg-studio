@@ -1,54 +1,213 @@
-# Historia Macro — <Título provisional del juego>
+# Historia Macro — ARG: A Rock Game
 
-> Estado: **parcial.** Las secciones 9 (Guía de arte) y 10 (Sistema de interacción) están
-> completas y con decisiones aprobadas hasta R22 — son el contrato vigente para arte y para
-> Adventure Creator. Las secciones 1 a 8 (pitch, tono, universo, protagonista, antagonista,
-> reparto, arco, temas) siguen en placeholder —salvo el **tema central** de la sección 8, aprobado el
-> 2026-10-06—: ese contenido vive hoy en
-> `gdd/ideas/idea_v06.md` (vigente) y todavía no fue promovido a canon formal aquí. Este fichero
-> lo rellena el `agente-orquestador` en diálogo con el usuario (Nivel 0). Es la única fuente de
-> verdad del canon: si algo no está aquí escrito, no es canon.
+> **Estado (2026-12-01): esta es la biblia.** Si algo no está escrito acá, no es canon. Las secciones
+> 1 a 8 se llenaron el 2026-12-01 por pedido del autor, moviendo **solo lo aprobado** (📗/🟢) desde
+> `gdd/ideas/idea_v06.md`, las fichas de `gdd/personajes/`, los walkthroughs y lo implementado en
+> Unity. Lo que sigue abierto se marca 🟡 (propuesta) o 🔴 (falta decidir) y nunca se trata como canon.
+>
+> **Orden de autoridad cuando dos fuentes chocan:**
+> 1. **Unity** (lo implementado), leído en `gdd/DIALOGOS.md`, que se genera desde las escenas.
+> 2. **Este archivo.**
+> 3. El paso a paso vigente de cada tramo (`gdd/walkthroughs/felipe_sola_gasoil_paso_a_paso.md`).
+> 4. Las fichas de `gdd/personajes/` y `gdd/entidades.json`.
+> 5. Todo lo demás (`gdd/ideas/`, `gdd/debates/`, `gdd/opiniones/`, walkthroughs viejos) es
+>    **historial o propuesta**.
+>
+> Si Unity cambia algo que este archivo dice, se corrige acá en la misma sesión.
 
 ## 1. Pitch
-<Una frase: quién es el protagonista, qué quiere, qué se lo impide.>
+
+📗 Cristian "Tocho" Gutiérrez, 44 años, ex líder de una banda de rock barrial que nunca se animó a
+tocar en vivo, muere aplastado por un piano confiscado por la policía del arte. En el BAR 27, cinco
+rockstars muertos a los 27 que llevan seis meses sin cobrar regalías le ofrecen volver a la vida con
+una misión: reunir a La Babosa, grabar una canción que valga la pena y pasarla al aire en la radio
+de Kelin Duma, el único artista del planeta, para que el mundo vuelva a escuchar **la música**
+(#SAVETHEMUSIC). Lo que no sabe es que detrás de Kelin hay un modelo de IA y, detrás del modelo, el
+bajista de su propia banda.
+
+*(Cada pieza está aprobada: el detonante, el trato y la misión de la servilleta. La redacción de este
+párrafo es nueva: si el autor la quiere cambiar, se cambia acá.)*
 
 ## 2. Tono y género
-- Género:
-- Registro de humor:
-- Referencias declaradas (juegos, cine, literatura):
+
+- **Género:** 🟢 aventura gráfica point & click de comedia, estilo LucasArts.
+- **Registro de humor:** 🟢 ácido, rockero, a lo *Monkey Island*.
+  - **Humor negro sin consecuencia** (R2): el gag de los muertos de 27 no se cobra en la trama.
+  - **Violencia de comedia** (R3): el captador noquea y embolsa, en registro cartoon.
+  - **Absurdo burocrático:** el más allá con expedientes y departamentos, el Evento con su feriado y
+    su monumento, la morgue con planillas y fichas con chip.
+  - **El chiste es con Tocho, nunca a costa de él** (ver `npc_tocho.md` sección 9).
+  - 📗 **Todo chiste respeta la lógica interna de la situación**, y las reacciones de los NPC siguen
+    lo que saben y lo que quieren (autor, 2026-11-18).
+- **Idioma de los diálogos:** 📗 voseo sí, argentinismos no (autor, 2026-11-26). Los chistes centrales
+  se tienen que entender en cualquier país: por eso la prueba de Wipi es la lamparita y no Charly
+  García, y el tango es «uno sobre una carrera de caballos» (autor, 2026-11-30).
+- **Marcas y personas reales:** 📗 la distribuidora de combustible es **PetroPampa**, ficticia (antes: YPF; autor,
+  2026-12-01). 🟡 *Propuesta sin votar:* ninguna marca real en pantalla; ojo que
+  **Isaura**, la estación del remito, también es una empresa real. Las personas reales que murieron hace más de un
+  siglo van con su nombre; las que tienen herederos que controlan la imagen, con nombre guiñado
+  (autor, 2026-09-30).
+- **Referencias declaradas:** 🟢 point & click **estilo LucasArts**, con *Monkey Island* como registro
+  de diálogo (autor, 2026-11-26); *Thimbleweed Park* y *Loom* como referencias de interfaz (R15, R16).
+  El resto de los juegos de comparación está en `gdd/referencias/benchmark.md`.
+- 🔴 **Sin decidir:** cuánto humor político explícito.
 
 ## 3. Universo y época
-- Lugar y época:
-- Reglas del mundo (qué es posible aquí y qué no):
-- Qué es "normal" para sus habitantes:
+
+- **Lugar y época:** 🟢 **presente, Argentina.** Geografía real de **Bahía Blanca y su zona**
+  (`gdd/locaciones.md`): el Hospital Penna, Felipe Solá, López Lecube. No existe "Peronia" (autor,
+  2026-10-07).
+- **Reglas de la tierra** 🟢 *(R5)*:
+  - Existe **un solo modelo de IA** capaz de generar música. Axel Kirchof lo encontró en la deep web.
+    Es único, solo él lo tiene y genera canciones **adictivas y únicas**. Quién lo construyó no se
+    sabe, y nadie en el juego lo averigua.
+  - El modelo **está enchufado a la antena de IMPACTO FM** y genera y emite desde ahí. **Modelo y
+    Amnesia Soundwave son lo mismo.** La música de plástico **monopolizó las radios, las redes y las
+    plataformas** (garchify).
+  - La amnesia es **adicción más saturación total**. Nada sobrenatural.
+  - **La música real**, de cualquier género, desapareció. La **policía del arte** confisca, destruye y
+    encarcela, y está **sobornada por Axel**. **Se borró todo de internet.**
+  - **El Evento:** el día en que se encendieron las antenas. Todos usan el nombre y **nadie recuerda
+    qué pasó**.
+  - 📗 **Cronología oficial** (autor, 2026-11-30): **pasaron 6 meses** entre el Evento y la muerte y
+    regreso de Cristian. En ese semestre se impuso el monopolio de Kelin Duma y el BAR 27 se quedó
+    sin regalías.
+  - Los que olvidaron son **AMNÉSICOS**. Los que conservan la memoria, **REMEMORANTES**: son un
+    puñado y viven escondidos de la policía del arte (autor, 2026-10-07).
+  - 📗 **Hay excepciones que el Evento no tocó:** Wipi, la planta (autor, 2026-11-13).
+  - 📗 **La música real despierta a un amnésico:** el tango que le gustaba le devuelve la memoria a
+    Papá. Es el loop central de la demo.
+- **Reglas del más allá** 🟢 *(R2–R3)*:
+  - Compartimentado **por causa de muerte**, con expediente y papeleo. Departamentos que viven de su
+    clientela: el Salón de los Decapitados, la Gran Galería de Arte, el BAR 27…
+  - Cada departamento **capta clientes en la calle**. El BAR 27 reparte palazos.
+  - Un departamento puede **reclamar a un muerto por tecnicismo**, si lo tiene adentro antes de que
+    se firme el expediente.
+  - **La moneda del cielo son las regalías.** Seis meses sin cobrar y el bar quiebra.
+  - **Un fantasma se sostiene mientras se lo recuerde.** Brian Jones está medio borrado; Hendrix,
+    nítido.
+  - Los muertos **no pueden actuar sobre la tierra**.
+- **Qué es normal para los habitantes** *(resumen de las reglas de arriba)*: una sola radio, un solo artista, una tele que hipnotiza, y
+  nadie que note que falta algo. El cuerpo sí lo nota: queda una tristeza sin nombre.
 
 ## 4. Protagonista
-- Nombre / id:
-- Deseo (qué persigue):
-- Herida (qué le duele):
-- Defecto (qué le complica la vida):
-- Voz (cómo habla, latiguillos, qué nunca diría):
-- Descripción visual:
+
+Ficha completa: `gdd/personajes/npc_tocho.md`.
+
+- **Nombre / id:** 📗 **Cristian Gutiérrez, "Tocho"**, 44 años · `npc_tocho`.
+- **Origen:** 📗 de **Felipe Solá**. Vivía en la casa de sus papás y ahí armó **La Babosa**, una banda
+  con potencial y buenos discos. Tras el Evento, hace 6 meses, se fue a trabajar de administrativo a
+  **Bahía Blanca** y dejó a sus papás y a Wipi (autor, 2026-11-30).
+- **Deseo:** 📗 al principio, **sin objeto**: está triste y no sabe qué le falta. El objetivo llega de
+  afuera, con el trato del BAR 27. Debajo, sin poder nombrarlo: que algo le importe otra vez.
+- **Herida:** 📗 *(R5)* **un duelo sin objeto.** La Babosa no se rompió por una pelea: la música dejó
+  de existir. Aun así el cuerpo se acuerda de que su destino era otro.
+- **Defecto:** 📗 *(R23)* **se esconde en la logística.** Ante un beat emocional, ofrece un plan;
+  consigue, organiza y calcula la vuelta, así no le toca exponerse. Es el defecto que el point & click
+  premia, y por eso se juega: en el final lo único que sirve es pararse adelante y cantar.
+  - 📗 *(R24)* **Era el líder y nunca tocó en vivo.** Hubo giras y no hubo shows. Es la deuda vieja
+    que la banda le cobra.
+  - 📗 En el clímax, Axel sin la máscara le tira: *«Igual te vino bien el Evento.»* Se dice una vez,
+    nadie lo confirma y no es la tesis del juego.
+- **Voz:** 📗 **un solo tono en todo el juego** (autor, 2026-11-29). Recupera toda la memoria de golpe
+  en el BAR 27, así que desde la morgue habla con su propia voz: ácida, rápida, seca, irónica, con
+  calle y cansancio de 44 años. No hay «tono oficinista». En La Tapera cambia de ropa, no de manera
+  de hablar.
+- **Descripción visual:** 📗 **look rollinga, rock barrial**, cuerpo de 44 años (nada de arrugas
+  borradas). En la demo lleva el **traje roto y manchado de sangre** del accidente del piano; Papá no
+  lo nota porque está hipnotizado con la tele, pero Wipi, Jim, Frames y el chofer sí se lo comentan.
 
 ## 5. Antagonista / fuerza opositora
-- Nombre / id:
-- Objetivo propio:
-- Por qué es el espejo del protagonista:
-- Descripción visual:
+
+Ficha completa: `gdd/personajes/npc_kelin_duma.md`.
+
+- **Nombre / id:** 📗 **Axel Kirchof**, disfrazado de **"Kelin Duma"** · `npc_kelin_duma`. 🟡 Candidata a
+  pista: «Kelin Duma» era el nombre de la camioneta de La Babosa (`npc_kelin_duma.md`, pista D).
+- **Quién es:** 📗 el **bajista** de La Babosa (autor, 2026-11-14). Nació en Felipe Solá, como Tocho:
+  se conocen de chicos. Pasó por varias bandas buscando fama y plata, no por amor a la música.
+  Encontró el atajo.
+- **Objetivo propio:** 📗 *(R6)* que lo escuchen. Es el hombre más rico del mundo por las regalías y
+  con eso soborna a la policía del arte. Su motivo es **arribismo y resentimiento de carácter**.
+- **Por qué es el espejo del protagonista:** 📗 la envidia de Axel es la del que miraba a alguien que
+  *tenía la voz y no la gastaba* (`npc_tocho.md`). 🟡 *Redacción propuesta:* Tocho no se anima a
+  exponerse; Axel se expone, pero con una máscara y con una voz que no hizo nadie.
+- **Reglas de la revelación:** 📗 *(R6)*
+  - **Tiene cuerpo, y es el de Axel**, disfrazado (vestuario, maquillaje, peluca, lentes). El
+    disfraz solo tiene que engañar a Tocho, porque nadie más recuerda a La Babosa.
+  - Se **borró a sí mismo** con su propia máquina y montó una **lápida falsa** en el cementerio de
+    Felipe Solá.
+  - **No sabe que Tocho volvió hasta el clímax.** Se quita el disfraz en el clímax y se enteran
+    Tocho y el jugador a la vez.
+  - La revelación tiene que ser justa: pistas obligatorias, el **gesto de la mano izquierda** en un
+    videoclip y la **lápida sospechosa**. 🟡 La tercera, sin elegir (candidatas en la ficha).
+- **Descripción visual:** 📗 estética **pop vacía, comercial y opulenta** (referencias del autor: Lali
+  Espósito, Madonna, algo reggaetonero vacío). Kelin ocupa espacio; Axel sin el disfraz se hace chico.
+- 🔴 **Abierto:** qué se hace con el modelo al final (destruirlo, robarlo, apagarlo o liberarlo); si
+  Kelin aparece en persona antes del clímax.
 
 ## 6. Reparto secundario
 
+📗 **La Babosa: 4 miembros, 2 rescates** (autor, 2026-11-14). Maira, el bajista sin nombre y el quinto
+miembro están descartados.
+
 | id | Nombre | Función narrativa | Función de puzzle | Descripción visual |
 |----|--------|-------------------|-------------------|--------------------|
-| npc_ | | | | |
+| `npc_tocho` | Cristian "Tocho" Gutiérrez | Voz, 1ª guitarra y líder de La Babosa | Protagonista | Ver sección 4 |
+| `npc_frames` | Frames | 2ª guitarra · rescate | En la demo, sostiene la mesa cuando se cambia la calza (*«¡EL MATE!»*) | 45 años, 1,70 m, flaco, pelo negro, remera negra, afeitado |
+| `npc_jim` | Jim | Batería · rescate | Entrega la bomba a pilas que calza su mesa; tiene el teléfono público «porque es público» | 45 años, pelado; taller de electrónica en su casa |
+| `npc_kelin_duma` | Axel Kirchof / Kelin Duma | Bajo · antagonista | — | Ver sección 5 |
+| `npc_wip` | Wipi | La planta de faso de Cristian, el único al que el Evento no tocó; compañero de todo el juego y guía de la misión | Pistas bajo demanda («¿Qué hago ahora?») y «Despacho» en la llamada falsa | Planta con gorrito rasta, siempre abajo a la derecha de la pantalla; habla en un globo de humo |
+| `npc_papa_cristian` | Papá | El papá de Cristian, 75 años, hipnotizado con Kelin en la tele | Lo despierta el tango (*Por una cabeza*); presta la camioneta y el control remoto | Ver ficha |
+| `npc_kurt` | Kurt | Mentor y acreedor: le ofrece a Tocho la segunda vida con una misión | Entrega la misión y el plazo | 27 años para siempre; el único de los cinco que no se transparenta |
+| `npc_captador` | El captador del BAR 27 | Noquea y embolsa a Tocho antes de que lo manden al cielo de los oficinistas | — | Ver ficha |
+| `npc_chofer_ambulancia` | El chofer de la ambulancia | Lleva muertos «exclusivamente»; atiende además la estación de Felipe Solá | En la morgue, solo por el intercomunicador; en la estación, el que hay que sacar de al lado del tanque | Ver `secundarios.md` |
+| `npc_juan_perez` | Juan Pérez | El cuerpo de la camilla de al lado, que va a Darregueira | Cristian se hace pasar por él con su ficha | — |
+| `npc_palito` | Palito | REMEMORANTE, guardián del arsenal de La Babosa en La Tapera | Instrumentos, material de la banda, reconoce a Tocho por la púa | Viejo rockero |
+| `npc_el_cabeza` | El Cabeza | Dueño de La Sede, memoria de Felipe Solá | Le dice a Tocho que Axel murió y dónde está la lápida | 🟡 |
+
+- 🔥 **Abierto y bloqueante para publicar:** **los cinco del BAR 27** (Kurt Cobain, Jimi Hendrix, Janis Joplin,
+  Jim Morrison y Brian Jones) son personas reales con herederos. Ver `npc_kurt.md` sección 9 y la regla de nombres
+  guiñados de la sección 2.
+- 🟡 Otros: la policía del arte, Nancy (la mamá), Ray (el perro de Jim), MELO y Wason (banco).
 
 ## 7. Arco principal (3 actos)
-- **Detonante:**
-- **Acto I:**
-- **Punto medio (giro):**
-- **Acto II:**
-- **Clímax:**
-- **Resolución:**
+
+**La misión es la servilleta** 📗 (texto vigente en Unity, autor 2026-11-28). Los seis pasos se
+tachan a medida que se cumplen:
+1. Buscá a Wipi en la casa de tus papás, en Felipe Solá.
+2. Conseguí los instrumentos y los amplificadores.
+3. Reuní a tu vieja banda, La Babosa.
+4. Graben una canción que valga la pena.
+5. Metete en la radio desde donde transmite Kelin Duma y pasá tu canción al aire.
+6. Después rompé la antena que provocó el Evento.
+
+- **Detonante:** 🟢 la policía del arte carga instrumentos confiscados en una combi en lo alto de una
+  calle empinada; el piano se les escapa, baja rodando y choca de atrás a Cristian, que iba con los
+  ojos cerrados y auriculares. **La música real lo mata**, y ese tecnicismo le da jurisdicción al
+  BAR 27.
+- **Acto I — el trato y la vuelta:**
+  - 🟢 **Cielo de las muertes prematuras:** turismo; el captador lo embolsa; Kurt le cuenta la verdad
+    sin adornos (seis meses sin regalías, el bar cierra). Plazo: **el debut mundial en vivo de Kelin
+    Duma**. **Recupera toda la memoria acá.**
+  - 📗 **Morgue del Penna** (Unity): despierta en la morgue, recupera sus cosas del cajón 37, convence
+    al sistema del chofer de que él es Juan Pérez y se va en la ambulancia.
+  - 📗 **Felipe Solá** (Unity): encuentra a Wipi; despierta a Papá con *Por una cabeza*; consigue
+    gasoil para la camioneta con la llamada falsa y la bomba de Jim.
+  - 📗 **Iglesia de López Lecube — el cierre de la demo** (autor, 2026-12-01): a la partitura de *Por
+    una cabeza* le faltan las últimas notas; Cristian las saca probando, de oído o comparando con el
+    MP3, con la maceta de Wipi trabando el pedal del fuelle. Acorde triunfal, se abre la **entrada
+    secreta a La Tapera** con luz cálida, una guitarra eléctrica lejana, y **corte a negro: «TO BE
+    CONTINUED — #SAVETHEMUSIC»**. Diseño en `gdd/walkthroughs/felipe_sola_v1.md` sección 4.
+  - 🟡 **La Tapera:** Palito, los instrumentos, el material de La Babosa; Tocho deja el traje roto y se
+    viste de rockero.
+- **Punto medio (giro):** 🔴 sin votar. Candidatos en `gdd/ideas/idea_v06.md`.
+- **Acto II:** 🟡 los rescates de Frames y Jim, y la búsqueda de Axel. 🟢 *(R6)* Tocho busca a Axel y
+  encuentra su lápida en el cementerio de Felipe Solá; cree que murió y sigue sin él.
+- **Clímax:** 🟡 el asalto durante el debut mundial (ventana de máxima audiencia). 📗 Kelin se quita
+  el disfraz: es Axel. 📗 Tocho tiene que tocar en vivo, y es un bloque grande del juego, no un beat
+  final (R24).
+- **Resolución:** 🟡 la canción suena en todo el mundo, se apaga el modelo, vuelve la memoria, el
+  BAR 27 se llena.
 
 ## 8. Temas y motivos
 - **Tema central** 🟢 *(decisión del autor, 2026-10-06)*: **salvar la música.** El juego está
@@ -62,7 +221,14 @@
 - **Motivos recurrentes:**
   - **#SAVETHEMUSIC** y **#SAVETHEROCKANDROLL**, los dos parte de la narrativa: el primero es lo que
     está en juego; el segundo, la bandera de Tocho y de La Babosa.
-  - 🟡 El resto (visuales, sonoros, verbales) sigue en `gdd/ideas/idea_v06.md`.
+  - 🟢 *(R5)* **Humano contra generado:** lo que se perdió no es un género, es que alguien *haga* algo.
+  - 🟢 *(R2)* **Existís mientras alguien te recuerde:** es la regla de los fantasmas del BAR 27. 🟡 Que
+    la amnesia del mundo, la de los fantasmas y la de Papá sean el mismo mecanismo en tres escalas es
+    lectura, no decisión.
+  - 🟡 **Objetos como memoria:** la púa, la servilleta, el MP3, el pendrive de tangos de Papá.
+  - 🟡 **El Evento que nadie recuerda:** un aniversario vacío.
+  - 🟡 *Nombres que duraron más que su significado* ("El Cabeza", "el Evento", "Kelin Duma") y *el
+    error como prueba de vida*: heredados sin votar, en `gdd/ideas/idea_v06.md`.
 
 ## 9. Guía de arte (biblia visual)
 
@@ -163,158 +329,150 @@
   coherente entre escenarios.
 
 ## 10. Alcance del proyecto
-- Nº de capítulos previstos:
-- Nº aproximado de escenarios:
-- Nº aproximado de puzzles:
-- Duración objetivo de partida:
-### Sistema de interacción: BARRA DE VERBOS · 9 verbos
+- **Juego completo:** 🔴 sin cifras (capítulos, escenarios, puzzles, duración).
+- **Demo** 📗 *(corte oficial del autor, 2026-11-30; detalle en `gdd/modo_demo.md`)*: intro + BAR 27 →
+  Morgue del Penna → Felipe Solá (casa de los papás, frente e interior; estación de servicio; lo de
+  Jim, exterior e interior) → Iglesia de López Lecube. **Corta cuando Cristian toca bien *Por una
+  cabeza* en el órgano y se abre la entrada secreta a La Tapera.**
+  - Escenarios jugables: 8 (BAR 27, morgue, frente y living de la casa, estación, lo de Jim afuera y
+    adentro, iglesia).
+  - Puzzles: `pz_la_ropa`, `pz_leer_la_planilla`, `pz_la_placa`, `pz_hacerse_cargo`,
+    `pz_el_traslado`, `pz_por_una_cabeza`, `pz_el_camioncito`, `pz_el_control_de_la_mesa`,
+    `pz_la_llamada_falsa` y `pz_el_organo`.
+  - 🔴 Falta en Unity: la iglesia y el órgano, y cómo se baja Cristian de la ambulancia
+    (`pz_escapar_de_la_ambulancia`).
+- **Leyes de diseño** 🟢: cero cronómetro, cero muertes, cero dead ends. Todo puzzle tiene una
+  motivación lógica y deducible y una pista previa (autor, 2026-11-18).
 
-🟢 **2026-11-12 — Decisión del autor: en Adventure Creator la interacción es `Choose Hotspot Then
-Interaction`.** Primero se hace clic en el objeto y ahí aparece el menú con los verbos que ese objeto
-acepta (menú `Interaction` de AC). Reemplaza la barra fija de abajo como forma de elegir el verbo. Lo
-que sigue de esta sección (el set de verbos, `Usar` como combinación, los verbos efímeros) se conserva;
-**la regla 1 ("los verbos están siempre en pantalla") queda superada**: ahora el jugador ve solo los
-verbos que el hotspot acepta, y eso cambia las dos leyes del verbo efímero (un verbo que aparece en el
-menú de un objeto ya avisa que ahí se puede hacer algo).
+### Sistema de interacción: RUEDA PUNK DE 6 VERBOS
 
-🟢 **2026-11-12 — La rueda de acciones (decisión del autor).** El menú que se abre al hacer clic en un
-objeto es una **rueda punk de seis gajos** con una X central para cerrar (arte en
-`output/ui/rueda-acciones/`). Los seis verbos, en sentido horario desde arriba: **Mirar, Examinar, Usar,
-Empujar, Hablar, Agarrar**. Cada gajo tiene tres estados: crema (disponible), rojo (el mouse encima) y
-gris (ese objeto no acepta el verbo). `Arrastrar` pasó a llamarse `Empujar`. Este set de seis reemplaza en
-la práctica a los nueve de Thimbleweed de esta sección; falta decidir si `Abrir`, `Cerrar`, `Dar` y
-`Tirar` vuelven en algún momento o se resuelven con estos seis.
+🟢 **Vigente desde el 2026-11-12 (autor) e implementado en Unity.** Reemplaza la barra de verbos de R15
+(⚫ historial al final de esta sección).
 
-🟢 **Decidido por el autor (R15).** Reemplaza la decisión R13 de cursor contextual.
+- **Modo de AC:** `Choose Hotspot Then Interaction`. Primero se hace clic en el objeto y ahí se abre
+  la rueda con los verbos que ese objeto acepta.
+- **La rueda:** seis gajos y una X central para cerrar (arte en `output/ui/rueda-acciones/`). En
+  sentido horario desde arriba: **Mirar, Examinar, Usar, Empujar, Hablar, Agarrar**. Cada gajo tiene
+  tres estados: crema (disponible), rojo (el mouse encima) y gris (ese objeto no acepta el verbo).
+- **Mirar y Examinar no son lo mismo** (así está hecho en Unity): `Mirar` describe de lejos; `Examinar`
+  acerca a Cristian y da el detalle (el número, la letra chica, la pista).
+- **Combinar es `Usar` objeto con objeto.** Con un objeto del inventario agarrado, el cartel dice
+  *«Usar Mapa con Control remoto»* (Cursor Manager: *Change cursor and Hotspot label*, 2026-11-30).
+- **Clic derecho en un ítem del inventario:** se abre en grande y Cristian lo describe (2026-11-27).
+- **Caminar** es clic en el piso, sin verbo.
+- **Pistas:** Wipi, siempre en pantalla, contesta «¿Qué hago ahora?» con la pista del objetivo del
+  momento (2026-11-29), **en tres escalones** (autor, 2026-12-01): la primera vez pregunta «¿Estás
+  seguro, hermano?»; la segunda tira una pista sutil con chiste; la tercera, y las siguientes, la pista
+  explícita (verbo y objeto). Al cambiar el objetivo vuelve a empezar. En Unity: `WipiHUD_Pista` con
+  las globales enteras `WipiPistaTema` y `WipiPistaNivel`.
+- **Teclados y aparatos** (cajonera, teléfono, reproductor MP3) son menús propios que se abren con
+  `Usar`.
+- 📗 **El órgano de López Lecube** (autor, 2026-12-01): teclado numerado como menú propio; las notas que
+  faltan se prueban sin penalidad y el MP3 sirve para comparar de oído. El fuelle no se toca en
+  tiempo real: se resuelve antes, con peso sobre el pedal. 🟡 Falta el detalle del menú (cuántas
+  teclas, cómo se ve la partitura).
+- 🟡 `Abrir`, `Cerrar`, `Dar` y `Tirar` no existen como verbos: se resuelven con los seis.
 
-| Verbo | Función principal |
-|-------|-------------------|
-| **Abrir** | Puertas, cajones, cajas, paquetes |
-| **Cerrar** | Recipientes, accesos o elementos abiertos |
-| **Dar** | Entrega un objeto del inventario a otro personaje |
-| **Coger** | Recoge un objeto del escenario y lo suma al inventario |
-| **Mirar** | Examina un objeto o personaje para obtener información |
-| **Empujar** | Mueve objetos pesados o acciona mecanismos hacia adelante/abajo |
-| **Tirar** | Arrastra objetos hacia uno o acciona palancas |
-| **Hablar con** | Inicia conversaciones |
-| **Usar** | Interactúa con mecanismos, o **combina** un objeto del inventario con otro del mapa |
+#### Historial: la barra de 9 verbos y los verbos efímeros (R15–R17) ⚫
 
-Es el set de **Thimbleweed Park** (ver `gdd/referencias/benchmark.md`): un set probado, no un invento.
-MI2 y DOTT usaban nueve; MI1 usaba doce.
+Superado por la rueda del 2026-11-12. Se conserva el razonamiento porque explica decisiones que
+siguen en pie:
 
-**Reglas que se derivan:**
-
-1. **Los verbos están siempre en pantalla.** Ningún puzzle puede fallar porque el jugador no sepa que
-   un verbo existe: los nueve se leen desde el primer frame. **Esto anula el problema que R13 creía
-   estar resolviendo**, y anula el hallazgo H2 del debate de la morgue.
-2. **Muere la restricción "un hotspot = una acción"** que imponía R13. Un hotspot acepta los nueve
-   verbos con nueve respuestas distintas, y **eso abarata el arte**: la pared de gavetas y las gavetas
-   pueden ser un solo hotspot.
-3. **Caminar es clic sin verbo** sobre el piso, como en Thimbleweed. No hay verbo `Ir a`. 🟡 *asumido,
-   no dicho por el autor.*
-4. **`Usar` es el verbo de combinación:** `Usar <item del inventario> con <objeto del mapa>`. Es el
-   único de los nueve que toma dos objetos.
-5. **Todo verbo necesita respuesta.** Nueve verbos por hotspot es nueve líneas de diálogo posibles;
-   los clásicos las escriben. Presupuestar escritura, no solo arte.
-
-#### Los verbos cambian según la circunstancia
-
-🟢 **Decidido por el autor (R16 y R17).** La barra no es fija: hay **nueve verbos base siempre
-presentes** y **verbos efímeros** que aparecen solo donde hacen falta.
-
-🟢 **R17 — `Golpear` es efímero y aparece solo en las gavetas de la morgue.** Decisión del autor.
-Se descarta `Tocar` como décimo verbo permanente.
-
-**Consecuencia buena que esto trae:** **no hace falta ningún verbo permanente nuevo.** `pz_el_golpe_ritmico`
-de la tapera también es golpear, así que `Golpear` tiene dos casas posibles; y el órgano se resuelve con
-`Usar` sin quedar ambiguo, porque un órgano **es** un mecanismo y `Usar` es el verbo de mecanismos.
-El set base se queda en nueve.
-
-##### Las dos leyes del verbo efímero
-
-Un verbo que aparece solo donde hace falta **es un cartel que dice "acá hay un puzzle"**. Eso no es
-malo por sí mismo, pero hay que gastarlo donde no rompa nada. Dos reglas:
-
-1. **Un verbo efímero solo es legal cuando lo que revela NO es la solución.** En las gavetas es legal:
-   el puzzle es **cuál** gaveta está vacía, no **si** se puede golpear. El botón regala el "si" y el
-   jugador todavía tiene que hacer el "cuál".
-   - ⚠️ **Por eso mismo, `Golpear` efímero en la puerta de la tapera sería ilegal:** ahí el puzzle
-     *es* darse cuenta de que la cuerda tensada es un timbre para músicos. Un botón que aparezca
-     resuelve el puzzle antes de empezar. Si `Golpear` va a servir en los dos lugares, en la tapera
-     tiene que estar disponible **desde antes de llegar**.
-2. **Un verbo efímero nunca puede ser el único tutorial de una mecánica posterior.** Lo que se aprende
-   con un verbo que después no existe, **muere en esa habitación**. Cualquier mecánica que se use más
-   adelante tiene que enseñarse con los nueve base.
-
-##### Apagado por estado — el uso gratis
-
-Los nueve base pueden **apagarse en gris, nunca borrarse**: un verbo que desaparece hace dudar al
-jugador de si perdió algo.
-
-**Acostado en la camilla y tapado, la barra queda casi vacía.** No se puede Hablar, ni Coger, ni
-caminar. **La interfaz dice que sos carga y no persona, sin una línea de diálogo.** Cuando entra el
-camillero y el jugador está a ciegas bajo la sábana, lo único encendido es `Mirar`, y no hay nada que
-mirar. Cuesta cero assets.
-
-##### La barra se convierte en el instrumento
-
-Al tocar un instrumento, **los verbos se reemplazan por el instrumento**: `Usar` el órgano cambia la
-barra por sus teclas; `Golpear` la pared de gavetas la cambia por la interfaz de ritmo.
-
-**Esto es Loom**, el único clásico que es *sobre* música: su interfaz entera es la rueca, sin verbos.
-Y es la respuesta al bloqueante técnico del proyecto:
-
-- **La barra ya es donde el jugador mira para saber qué puede hacer.** El instrumento aparece donde los
-  ojos ya están: cero UI nueva, cero ventana modal tapando el arte.
-- Es construible en Adventure Creator sin inventar un sistema.
-- **Y es el tema del juego dicho por la interfaz:** mientras se toca música, los verbos de la vida
-  normal no existen.
-
-Hacen falta **dos modos**, no uno:
-
-| Modo | Qué se ingresa | Se abre con | Puzzles |
-|------|----------------|-------------|---------|
-| **Ritmo** | cuándo golpear | `Golpear` | la gaveta hueca (en debate), `pz_el_golpe_ritmico` |
-| **Melodía** | qué nota | `Usar` | `pz_la_tablilla`, `pz_el_portal` |
-
-*(`pz_la_tablatura` no ejecuta nada: es lectura de notación, se resuelve con `Mirar`.)*
-
-🟡 **Lo que falta:** cómo son esas dos interfaces por dentro — cuántos golpes, con qué se golpea, cómo
-se muestra el patrón a imitar.
+- **R15:** barra fija con los 9 verbos de *Thimbleweed Park* (Abrir, Cerrar, Dar, Coger, Mirar,
+  Empujar, Tirar, Hablar con, Usar). Sigue vigente lo que derogó: **un hotspot acepta varios verbos con
+  respuestas distintas** (muere la regla de R13 de «un hotspot = una acción») y **todo verbo necesita
+  respuesta**, que es presupuesto de escritura.
+- **R16–R17:** verbos efímeros (`Golpear`, solo en las gavetas de la morgue) y «la barra se convierte
+  en el instrumento», a lo *Loom*. Las gavetas y el `Golpear` salieron con el rediseño de la morgue, y
+  sin barra no hay barra que convertir. **La idea de fondo sobrevive:** al tocar un instrumento, la
+  interfaz se convierte en el instrumento (como el teclado de la cajonera o la pantalla del MP3).
 
 ## 11. Glosario y nombres propios
 | Término | Significado | Notas de uso |
 |---------|-------------|--------------|
+| **la música / la música real** | La creada y tocada por humanos, de cualquier género | Es lo que se perdió. No decir «el rock» para eso (sección 8) |
+| **música de plástico, sin alma** | La generada por el modelo de Kelin | |
+| **el Evento** | El día en que se encendieron las antenas | Todos usan el nombre; nadie recuerda qué pasó. Fue hace 6 meses |
+| **AMNÉSICOS** | Los que olvidaron la música | R5 |
+| **REMEMORANTES** | Los pocos que conservan la memoria | Viven escondidos. R3 |
+| **la policía del arte** | Confisca y destruye instrumentos, discos y material | Sobornada por Axel. Antes «del rock» |
+| **Amnesia Soundwave** | Las ondas de la antena de IMPACTO FM | Es lo mismo que el modelo |
+| **IMPACTO FM** | La radio desde donde se genera y se emite | Felipe Solá. Blanco del clímax |
+| **garchify** | La plataforma de streaming monopolizada | |
+| **Kelin Duma** | El único artista del planeta | Es Axel disfrazado |
+| **La Babosa** | La banda de Tocho | 4 miembros. Nunca tocó en vivo |
+| **BAR 27** | El bar del más allá de los muertos a los 27 | Hub con 4 estados (R2) |
+| **la tapera** | La tapera de Palito, cerca de la iglesia de López Lecube | Se entra por el órgano de la iglesia |
+| **regalías celestiales** | La moneda del cielo | |
+| **cielo de las muertes prematuras / de los oficinistas** | Departamentos del más allá | |
+| **#SAVETHEMUSIC / #SAVETHEROCKANDROLL** | Los dos lemas | Los dos son parte de la narrativa |
+| **la servilleta** | Las instrucciones del BAR 27, en seis pasos | Firmada «J. J. J.». Se tachan al cumplirse |
+| **des-kelindumizar** | Lo que hace el rayo del MP3 modificado sobre un parlante | Sticker del MP3: «Elegí una canción, apretá el rayo y después tocá el parlante» |
+| **Despacho** | El papel de Wipi en la llamada falsa | *«Le paso con Despacho.»* |
+| **PetroPampa** | La distribuidora de combustible, ficticia | Reemplaza a YPF (2026-12-01) |
+| **Wipi** | La planta de Cristian | Es varón. WIP = *work in progress* |
 
 ## 12. Decisiones
 ### Cerradas
-- 2026-08-27 (R15) — **Barra de verbos con los 9 verbos de Thimbleweed Park**: Abrir, Cerrar, Dar,
+- 2026-12-01 — **Las secciones 1 a 8 de esta biblia se llenan con lo aprobado**, y esta biblia manda
+  sobre `idea_v06.md` y los walkthroughs (orden de autoridad al principio del archivo).
+- 2026-12-01 — **El órgano de López Lecube abre la entrada secreta a La Tapera**; no es la puerta al
+  BAR 27. `pz_el_portal` y `pz_la_tablilla`, descartados. La demo corta ahí.
+- 2026-12-01 — **La morgue vigente es la de Unity:** cajón 37, chofer solo por el intercomunicador
+  («voz de lata»), sin playón (`esc_playon_penna` descartado) y sin `pz_familia_avisada` (descartado).
+- 2026-12-01 — **Lo de Jim pasa en `esc_casa_jim_interior`**: mesa de madera con la pata corta, la
+  bomba como calza y la billetera como reemplazo. `esc_pasillo_casa_jim`, descartado.
+- 2026-12-01 — **La distribuidora es PetroPampa** (ficticia), no YPF.
+- 2026-12-01 — **Pistas de Wipi en tres escalones:** «¿Estás seguro?» → pista sutil → pista explícita.
+  Para que el juego no sople todo de entrada.
+- 2026-12-01 — **El cierre de la demo es musical:** notas borradas que se deducen probando o con el MP3,
+  el fuelle trabado con la maceta de Wipi, la entrada secreta con luz cálida y «TO BE CONTINUED —
+  #SAVETHEMUSIC» (en inglés en todos los idiomas). Reemplaza copiar la partitura entera con el fuelle en tiempo real.
+- 2026-11-30 — **Pasaron 6 meses entre el Evento y la muerte de Cristian.**
+- 2026-11-30 — **La prueba de Wipi es el chiste de la lamparita** (sin Charly García) y el tango es
+  «uno sobre una carrera de caballos», para que se entiendan en cualquier país.
+- 2026-11-29 — **Cristian tiene un solo tono de voz** en todo el juego.
+- 2026-11-28 — **No hay llaves ni celular:** el cajón 37 trae MP3, billetera vacía, servilleta y mapa.
+- 2026-11-14 — **La Babosa: Tocho (voz y 1ª guitarra), Frames (2ª guitarra), Jim (batería) y Axel
+  (bajo).** Dos rescates: Frames y Jim. Maira, el bajista sin nombre y el quinto miembro, descartados.
+- 2026-11-12 — **Rueda punk de 6 verbos** con `Choose Hotspot Then Interaction`. Supera R15–R17.
+- ⚫ *Superadas por la rueda del 2026-11-12 (se conservan como historial):*
+- ~~2026-08-27 (R15)~~ — **Barra de verbos con los 9 verbos de Thimbleweed Park**: Abrir, Cerrar, Dar,
   Coger, Mirar, Empujar, Tirar, Hablar con, Usar. Reemplaza el cursor contextual de R13. Ver el Sistema de interacción.
   - **Deroga** la regla "un hotspot = una acción", que era una restricción de R13.
   - **Cierra** el hallazgo H2 del debate de la morgue: con los verbos en pantalla, ningún puzzle puede
     fallar porque el jugador no sepa que un verbo existe.
-- 2026-08-27 (R16) — **La barra de verbos no es fija: cambia según la circunstancia.** Habilita el
+- ~~2026-08-27 (R16)~~ — **La barra de verbos no es fija: cambia según la circunstancia.** Habilita el
   **modo instrumento** — la barra se convierte en el órgano o en la interfaz de ritmo —, que es la
   respuesta al bloqueante técnico del demo. Ver el Sistema de interacción.
-- 2026-08-27 (R17) — **`Golpear` es un verbo efímero que aparece solo en las gavetas de la morgue.**
+- ~~2026-08-27 (R17)~~ — **`Golpear` es un verbo efímero que aparece solo en las gavetas de la morgue.**
   Se descarta `Tocar` como décimo verbo permanente. **El set base se queda en nueve** y no hace falta
   ningún verbo permanente nuevo: la tapera también es golpear, y el órgano se resuelve con `Usar`.
   - **Deroga** la ley propuesta de "los verbos se quitan, nunca se agregan"; la reemplazan las **dos
     leyes del verbo efímero** de el Sistema de interacción.
   - **Consecuencia:** el puzzle de la gaveta hueca **deja de ser tutorial de nada**. Ver sección Abiertas.
-- <fecha> —
 
 ### Abiertas (pendientes de decidir con el usuario)
-- [ ] 🟡 **¿`Golpear` sirve también en la puerta de la tapera?** Si sí, ahí **no puede ser efímero**:
+- [x] ⚫ *Obsoleta con la rueda de 6 verbos:* **¿`Golpear` sirve también en la puerta de la tapera?** Si sí, ahí **no puede ser efímero**:
       el puzzle de la tapera *es* darse cuenta de que la cuerda es un timbre para músicos, y un botón
       que aparece lo resuelve antes de empezar. Tendría que estar disponible desde antes de llegar.
       Ver el Sistema de interacción, ley 1.
-- [ ] 🟡 **Las dos interfaces de ritmo y melodía**: cuántos golpes, con qué se golpea, cómo se muestra
+- [ ] 🟡 **El detalle del menú del órgano** (y la interfaz de ritmo de la tapera, si sigue). Antes: **Las dos interfaces de ritmo y melodía**: cuántos golpes, con qué se golpea, cómo se muestra
       el patrón a imitar. R16 decidió *dónde* van (la barra se convierte en el instrumento); falta
       *cómo* son por dentro.
-- [ ] 🟡 **¿Sigue el puzzle de la gaveta hueca?** R17 le quitó su justificación: era el tutorial
+- [x] ⚫ *Obsoleta: la morgue de Unity no tiene gavetas.* **¿Sigue el puzzle de la gaveta hueca?** R17 le quitó su justificación: era el tutorial
       obligatorio de una mecánica posterior, y con un verbo efímero lo que enseña muere en esa
       habitación. Ahora se defiende solo como puzzle. **Es el mejor candidato de recorte** si se baja
       de 7 nodos. Ver `gdd/debates/2026-08-27_morgue_puzzles_v2_propuesta.md` H5.
-- [ ] 🟡 **¿Caminar es clic sin verbo?** Asumido de Thimbleweed, no decidido.
-- [ ]
+- [x] **¿Caminar es clic sin verbo?** Sí, así está en Unity.
+- [ ] 🔥 **Los cinco del BAR 27 son personas reales** con herederos que litigan por su imagen. Bloquea
+      publicar la demo. Ver `npc_kurt.md` sección 9.
+- [ ] 🔥 **La postura pública sobre la IA:** el arte de prototipo se hace con IA y el villano es un
+      modelo de IA.
+- [ ] 🔴 **Cómo se viaja al BAR 27** entre rescates (ya no es el órgano).
+- [ ] 🔴 **Punto medio, clímax y qué se hace con el modelo al final.**
+- [ ] 🟡 **El chiste de «Nirvana eran tres»** era de cuando faltaba la 2ª guitarra; ahora el que falta
+      es el bajista.
+- [x] **Por qué el hospital no le avisó a Papá:** resuelto el 2026-12-01 con una línea del chofer en la morgue (el camillero es el que avisa a las familias y se olvida siempre).
+- [ ] 🟡 **Axel en el clímax dice «Vos tocabas y la gente te miraba»** (`npc_kelin_duma.md`), y La Babosa
+      nunca tocó en vivo: hay que ajustar la línea o aclarar que habla de los ensayos.

@@ -11,10 +11,10 @@
 
 | Dominio | 🟢 | 🟡 | 🔵 | ⚫ | total |
 |---|---|---|---|---|---|
-| escenarios | 13 | 6 | 0 | 3 | 22 |
+| escenarios | 12 | 5 | 0 | 5 | 22 |
 | personajes | 15 | 3 | 1 | 4 | 23 |
 | items | 14 | 7 | 0 | 13 | 34 |
-| puzzles | 10 | 14 | 0 | 8 | 32 |
+| puzzles | 9 | 12 | 0 | 11 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
 
@@ -24,22 +24,20 @@
 
 - `esc_bar_27` — BAR 27 — el bar de los muertos a los 27 · *R2*
 - `esc_casa_jim_exterior` — Lo de Jim — exterior (Felipe Solá)
+- `esc_casa_jim_interior` — Lo de Jim — interior (Felipe Solá)
 - `esc_casa_padres_cristian` — Casa de los papás de Cristian — interior (Felipe Solá)
 - `esc_casa_padres_cristian_frente` — Casa de los papás de Cristian — frente (Felipe Solá)
 - `esc_cementerio_felipe_sola` — Cementerio de Felipe Solá · *R6*
 - `esc_felipe_sola_estacion_servicio` — Estación de servicio de Felipe Solá
-- `esc_iglesia_lopez_lecube` — Iglesia de López Lecube — el portal
+- `esc_iglesia_lopez_lecube` — Iglesia de López Lecube — la entrada a La Tapera
 - `esc_impacto_fm` — IMPACTO FM — la antena y el modelo
 - `esc_la_sede` — La Sede — club de Felipe Solá · *R7*
 - `esc_la_tapera` — La tapera de Palito
 - `esc_morgue_penna` — Morgue del Hospital Penna · *R9*
-- `esc_pasillo_casa_jim` — Lo de Jim — pasillo (Felipe Solá)
-- `esc_playon_penna` — Playón de servicio del Hospital Penna
 
 **🟡 En discusión — estado actual según la última charla**
 
 - `esc_calle_cielo` — Calle principal del cielo de las muertes prematuras · De Inicio.pdf. En el demo es cinemática; si se hace jugable, es un escenario más.
-- `esc_casa_jim_interior` — Lo de Jim — interior (Felipe Solá) · 2026-11-24 (autor): alternativa a esc_pasillo_casa_jim. Cristian entra por las puertas vidriadas del frente, con panel inferior crema y persiana enrollable arriba. Desde dentro, la ventana grande a la derecha de la puerta da al árbol de flores rojas. Jim y Frames toman mate adentro. Plano general profundo del taller doméstico de electrónica. Se sientan a una mesa de madera cuya pata corta se calza con la bomba de agua. Hay repisas con electrodomésticos y televisores reparados, una tele desarmada en el banco de trabajo y una moto rutera estacionada al costado. En primer plano a la derecha, Ray, el border collie blanco y negro, duerme en el piso con un hueso al lado. Fondo sin personajes: output/escenarios/esc_casa_jim_interior/taller-jim-sin-personajes.png.
 - `esc_hospital_penna` — Hospital Penna — terapia intensiva · Quedó fuera del demo cuando la apertura pasó a la morgue (R9). Se conserva para el juego completo.
 - `esc_sierra_ventana` — Sierra de la Ventana — el debut mundial
 - `esc_teatro_municipal` — Teatro Municipal de Bahía Blanca
@@ -106,9 +104,8 @@
 
 - `pz_el_camioncito` — Sin una gota de gasoil
 - `pz_el_control_de_la_mesa` — El control de la mesa
-- `pz_el_organo` — El tango del caballo
+- `pz_el_organo` — El tango de la carrera de caballos
 - `pz_el_traslado` — Subirse al viaje
-- `pz_familia_avisada` — Que nadie avise — marcar AVISADO en la planilla
 - `pz_hacerse_cargo` — Hacerse cargo — hacerse pasar por Juan Pérez
 - `pz_la_placa` — La placa de peso
 - `pz_la_ropa` — La ropa — el bloqueante de apertura
@@ -119,7 +116,6 @@
 
 - `pz_el_apellido` — El pibe de los Kirchof · 2026-11-14: ya no desbloquea pz_entrar_a_la_casa — con el hilo nuevo la casa va ANTES de la tapera (gdd/walkthroughs/felipe_sola_v1.md).
 - `pz_el_golpe_ritmico` — La puerta que solo abre a tiempo
-- `pz_el_portal` — Todavía no
 - `pz_el_tablado` — Para qué es esa madera
 - `pz_entrar_a_la_casa` — Entrar a la casa · 2026-11-28 (autor): Cristian NO necesita llaves para entrar a la casa de sus papás; las llaves que tiene son de su departamento. || 
 - `pz_escapar_de_la_ambulancia` — Escapar de la ambulancia sin que el chofer lo vea · 2026-11-13 (autor): el chofer carga gasoil y la ambulancia está parada. Hay que distraerlo para salir sin que lo vea. Los puzzles están a definir.
@@ -127,7 +123,6 @@
 - `pz_la_llamada_falsa` — La llamada falsa · 2026-11-18 (autor): 📗 núcleo elegido por el autor, reemplaza a pz_el_muerto_que_habla. La estación NO tiene gasoil; el último está en la ambulancia. Cristian llama a la estación desde el teléfono público de Jim, con la voz cambiada, haciéndose pasar por la distribuidora por el gasoil que falta; el chofer entra al local a atender y deja de ver el tanque. Como Cristian queda atado al teléfono, deja a Wipi sosteniendo la llamada ("Lo paso con Despacho"), va solo a la estación y llena el bidón con la bomba de Jim. 2026-11-19 (autor, APROBADO): el préstamo de la bomba se resuelve con pz_el_control_de_la_mesa. 🟡 Pendientes: el nombre del proveedor, la pizarra y los diálogos.
 - `pz_la_pared_secreta` — La pared secreta · 🟡 2026-11-05: se sacó item_mp4 de lo que otorga, porque MP3 y MP4 son el mismo aparato y Cristian lo tiene desde el arranque. Falta decidir qué entrega Palito en su lugar.
 - `pz_la_prueba_de_palito` — ¿Y vos qué sabés de rock?
-- `pz_la_tablilla` — Números que son música
 - `pz_la_tumba_cuidada` — El único con flores
 - `pz_los_camilleros` — ¿No vio pasar un óbito?
 - `pz_prueba_de_kurt` — Completá la estrofa

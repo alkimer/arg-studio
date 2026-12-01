@@ -9,7 +9,7 @@
 | **id** | `npc_jim` |
 | **Estado** | 🟢 activo (2026-11-14) |
 | **Rol** | 📗 baterista de La Babosa. **Rescate** (uno de los dos: Frames y Jim, 2026-11-14) |
-| **Aparece en** | 📗 `esc_pasillo_casa_jim`, su casa en Felipe Solá, el lugar de reunión de los amigos |
+| **Aparece en** | 📗 `esc_casa_jim_interior`, su casa (taller de electrónica) en Felipe Solá, el lugar de reunión de los amigos |
 
 ## 1. Perfil conceptual
 
@@ -42,7 +42,7 @@
   los autos.
 - **Saber:** 📗 sabe electrónica.
 - **Su casa:** 📗 es el punto de reunión de todos los amigos, para charlar, tomar mate y escuchar
-  música. Es un escenario del juego (`esc_pasillo_casa_jim`), y ahí Cristian los encuentra a él y a Frames.
+  música. Es un escenario del juego (`esc_casa_jim_interior`; el pasillo quedó descartado el 2026-12-01), y ahí Cristian los encuentra a él y a Frames.
   🟡 En un mundo sin música, que "escuchar música" sea lo que se hacía ahí es parte del chiste o de
   la herida: ¿qué escuchan hoy en lo de Jim?
 - **Relaciones:**

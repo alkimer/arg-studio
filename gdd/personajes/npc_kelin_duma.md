@@ -16,7 +16,7 @@
 
 - **Logline** 📗 *(R6)* — Un músico mediocre que nunca quiso la música, solo la fama, encontró en la deep web el atajo definitivo: un modelo que compone por él, y un mundo que se olvidó de todos los que podían compararlo.
 - **Rol narrativo** 📗 — Antagonista. Cara visible del monopolio y dueño del modelo.
-- **Arquetipo y subversión** 📗 *(R6)* — El ídolo pop vacío. Doble subversión: **el vacío no es una metáfora, es literal** —lo que canta no lo escribió nadie— y **es el compañero de banda**, el bajista que estuvo al lado de Tocho en el mismo escenario.
+- **Arquetipo y subversión** 📗 *(R6)* — El ídolo pop vacío. Doble subversión: **el vacío no es una metáfora, es literal** —lo que canta no lo escribió nadie— y **es el compañero de banda**, el bajista que estuvo al lado de Tocho en la misma sala de ensayo (La Babosa nunca tocó en vivo; corregido el 2026-12-01, antes decía «en el mismo escenario»).
 
 ## 2. Psicología y motivación
 
@@ -48,7 +48,7 @@
 - **Origen** 📗 *(R7)* — **Nació en Felipe Solá**, igual que Tocho. Por eso su lápida está en el cementerio del pueblo: es donde le corresponde estar enterrado, y eso vuelve la tumba falsa **verosímil sin que nadie tenga que explicarla**.
   - 🟡 **Consecuencia fuerte:** Tocho vivió en Felipe Solá hasta los 18 (R5) y Axel nació ahí. **No se conocieron en una banda: se conocieron de pibes.** Probablemente empezaron a tocar juntos en **La Sede** (`esc_la_sede`), el club del pueblo. La traición deja de ser entre colegas y pasa a ser entre dos que salieron del mismo lugar.
   - 🟡 **Y explica por qué la máquina está en IMPACTO FM.** Un tipo de un pueblo se quedó con la música del planeta **desde la FM de su propio pueblo**: conoce el lugar, nadie mira ahí, y probablemente es la radio que escuchaba de chico. La antena más poderosa del mundo está en un caserío porque el dueño es de ahí.
-  - 🟡 **El pueblo lo recuerda como persona, no como músico.** La amnesia borró la música, no a la gente. 📗 *(R7)* **Los Kirchof son los padres de Axel: el pueblo los recuerda perfectamente y nunca aparecen en el juego.** Nadie recuerda que Axel tocaba la guitarra, porque eso lo olvidaron todos.
+  - 🟡 **El pueblo lo recuerda como persona, no como músico.** La amnesia borró la música, no a la gente. 📗 *(R7)* **Los Kirchof son los padres de Axel: el pueblo los recuerda perfectamente y nunca aparecen en el juego.** Nadie recuerda que Axel tocaba el bajo, porque eso lo olvidaron todos.
   - 📗 *(R7)* **`npc_el_cabeza`**, dueño de La Sede, es el que le dice a Tocho que Axel murió y dónde está la lápida. Lo cree de verdad: es un narrador fiable de un hecho falso.
 - **Pasado** 📗 — **Axel Kirchof**, ex **bajista** de **La Babosa** (2026-11-14; antes figuraba como segunda guitarra). 📗 *(R6)* Pasó por **varias bandas** antes y después, siempre buscando llegar.
 - **El atajo** 📗 *(R6)* — Encontró en la **deep web** un **modelo único de IA** que genera canciones **adictivas y únicas**. **Es el único que lo tiene.** Con eso se hizo famoso, y es el hombre más rico del mundo por las regalías. Con ese dinero **soborna a la policía del arte** 📗.

@@ -1,5 +1,7 @@
 # Walkthrough · La morgue (`esc_morgue_penna`) — v2
 
+> ⚫ **SUPERADO.** Lo reemplazó `morgue_v4.md`, y a ese, la morgue de Unity (2026-12-01). Historial.
+
 > 🟡 **Es la propuesta v2, no canon.** El registro (`entidades.json`) todavía tiene la v1: 6 puzzles con
 > `pz_cambio_de_etiqueta` y los dos bugs del debate sin arreglar. Nada de esto se aplica hasta que el
 > autor lo apruebe.

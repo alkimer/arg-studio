@@ -83,6 +83,24 @@ Para que Cristian no pregunte por algo que todavía no sabe (pasó con el tango 
   blender, video, herramientas de IA…) y seguí su campo `leccion`. Si en una tarea algo sale mal y cuesta
   rehacerlo, proponé la lección al autor; se cita por id (`L-003`).
 
+## Varias IAs en el mismo proyecto: una sola verdad (autor, 2026-12-01)
+
+Una auditoría encontró la misma decisión escrita de dos formas en el mismo archivo (la prueba de Wipi
+con y sin Charly García) y docs que describían una morgue que no es la de Unity. Para que no vuelva:
+
+- **Orden de autoridad** cuando dos fuentes chocan: **Unity** (leído en `gdd/DIALOGOS.md`) →
+  **`gdd/historia_macro.md`** → el paso a paso vigente del tramo → fichas y `gdd/entidades.json` → el
+  resto (`ideas/`, `debates/`, `opiniones/`, walkthroughs viejos), que es historial o propuesta.
+- **Al cerrar una decisión, en la misma sesión:** Unity si corresponde; una línea en la sección 12
+  de `historia_macro.md`; si cambia un nombre o una palabra, agregarla a `gdd/terminos_vetados.json`;
+  si es un hecho que las IA suelen pisar, actualizar `.claude/gemini_biblia.md`; y correr `validar.py`.
+- **Lo viejo no se borra ni se deja suelto:** se tacha (`~~…~~`) o se marca con ⚫. Un documento
+  entero superado lleva `⚫ **SUPERADO**` en las primeras líneas. El validador ignora lo marcado y avisa
+  de lo que no.
+- **Una IA por vez sobre los mismos archivos.** Al terminar cada sesión: commit en git y checkin en
+  Unity Version Control (el 2026-11-30 a las 18:42 se perdió una tarde de escenas sin checkin).
+- **Las otras IA opinan, no escriben canon:** su salida va a `gdd/opiniones/` como 🟡.
+
 ## Reglas del repo que no son obvias
 
 - **Todo puzzle necesita una motivación lógica y deducible** (autor, 2026-11-18). Antes de proponer

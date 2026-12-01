@@ -69,20 +69,20 @@ el claroscuro ámbar con azul petróleo siguen el interior original de Alkimer.
 | 1 | *(al entrar)* | Papá Cristian mirando la tele, que pasa **Kelin Duma** 📗 *(autor, 2026-11-18: por la tele, no la radio)*. La putea sin saber por qué 📗 |
 | 2 | **`Hablar con`** Papá Cristian | Callado, seco, cariñoso sin decirlo. Papá Cristian **es amnésico** 📗: siente que le falta algo y no sabe qué |
 | 3 | **`Hablar con`** Wipi | El reencuentro. Le recrimina el abandono 📗. 🟡 **`Dar`** el porro a Wipi para que se ablande |
-| 4 | **`Hablar con`** Wipi sobre la tapera | 📗 Vio desde la pieza cuando Papá Cristian le dio las cajas de La Babosa a Palito. 📗 **Wipi sabe que la clave es "un tango de un caballo", pero no sabe cuál** es el que nombró Palito para entrar a la tapera por la iglesia |
+| 4 | **`Hablar con`** Wipi sobre la tapera | 📗 Vio desde la pieza cuando Papá Cristian le dio las cajas de La Babosa a Palito. 📗 **Wipi sabe que la clave es "un tango sobre una carrera de caballos", pero no sabe cuál** es el que nombró Palito para entrar a la tapera por la iglesia |
 | 5 | **`Coger`** a Wipi | Wipi en el inventario. Desde acá va siempre con Cristian 📗 |
-| 6 | **`Hablar con`** Papá Cristian sobre "un tango de un caballo" | 📗 **No sabe qué es un tango. No lo recuerda.** Objetivo: devolverle la memoria |
+| 6 | **`Hablar con`** Papá Cristian sobre "un tango sobre una carrera de caballos" | 📗 **No sabe qué es un tango. No lo recuerda.** Objetivo: devolverle la memoria |
 | 7 | **`Abrir`** el cajón · **`Coger`** el pendrive | 📗 **Un pendrive con muchos tangos** guardado en un cajón *(autor, 2026-11-14; reemplaza "el mp3 del cajón" y "el pendrive atrás del parlante")* |
 | 8 | **`Usar`** pendrive con el reproductor | 📗 Se cargan todos los tangos en el reproductor, **entre ellos *Por una cabeza*** |
 | 9 | **`Usar`** reproductor con **el parlante kelindumizado de Papá Cristian** | `pz_por_una_cabeza` 📗: **tiene que ser un tango. Con cualquier tango del pendrive Papá Cristian recupera TODA la memoria** y queda **rememorante**. 📗 **Con otra música no se destraba.** 🟡 Reacción si no es tango (sin dead end): rock → *"Apagá eso, nene."*; otra cosa → mira el parlante, frunce, vuelve a la tele |
-| 10 | **`Hablar con`** Papá Cristian sobre "un tango de un caballo" | 📗 *"Por una cabeza, de Gardel."* Ya está en el reproductor. Objetivo: **el órgano de la iglesia de López Lecube** |
+| 10 | **`Hablar con`** Papá Cristian sobre "un tango sobre una carrera de caballos" | 📗 *"Por una cabeza, de Gardel."* Ya está en el reproductor. Objetivo: **el órgano de la iglesia de López Lecube** |
 | 11 | **`Hablar con`** Papá Cristian → *"Necesito ir a López Lecube."* | 📗 El camioncito. 🟡 Le da las llaves: *"Llevalo. Pero no tiene una gota de gasoil."* |
 | 12 | 📗 El gasoil, sin plata | **Resuelto (autor, 2026-11-18): `pz_el_muerto_que_habla`**, ver `gasoil_felipe_sola_v1.md`. Al terminar el tango Papá Cristian apaga la tele y suelta el control (las pilas). *Historial:* ⚫ *Descartado por el autor (2026-11-14): que Papá Cristian recuerde dónde escondió la plata, "muy forzado".* 🟡 Candidata: la cartera de Nancy, tirada en cualquier lado con los lentes. Otras en `gdd/opiniones/2026-11-14_papa_cristian_memoria_plata_gemini.md` |
 
 ### 🟡 Para qué sirve que Papá Cristian quede rememorante (propuesta de Claude)
 
 1. **Misión principal, en este tramo.** Es la bisagra: sin la memoria de Papá Cristian no se descifra "el
-   un tango de un caballo" (la llave del órgano). 🔴 Lo otro que destraba, a decidir (la plata quedó descartada).
+   un tango sobre una carrera de caballos" (la llave del órgano). 🔴 Lo otro que destraba, a decidir (la plata quedó descartada).
 2. **Vúmetro.** Es el primer "Hacer recordar" grande del juego, y el más personal: el que más suma.
 3. **Después, misiones secundarias en Felipe Solá.** Papá Cristian conoce a todo el pueblo (muy querido) y
    sabe de historia: ahora que recuerda la música, **sabe qué canción le hace falta a cada vecino**
@@ -108,18 +108,30 @@ El camioncito: **Ford 4000 gasolero, blanco, con caja térmica**, como una F-100
 | 4 | **`Dar`** bidón y plata al chofer | 🟡 Árbol: **"¿Nafta o gasoil?"** Si elige nafta, Wipi: *"Hermano, el viejo dijo gasoil."* Sin dead end. Remate: *"¿Vos no eras el que quería que te trajera a Felipe Solá?"* — *"Me trajo uno."* |
 | 5 | Volver · **`Usar`** bidón con el camioncito · **`Usar`** llaves | Arranca. **Video del mapa** a López Lecube |
 
-## 4 · `esc_iglesia_lopez_lecube` — el tango del caballo
+## 4 · `esc_iglesia_lopez_lecube` — el tango de la carrera de caballos
 
 📗 Wipi sabe que la tapera queda cerca de la iglesia, pero entre los campos no se ve: **en la iglesia
 se descubre la entrada**.
 
+### Cierre de la demo — diseño vigente (autor, 2026-12-01) 📗
+
+Musical, accesible sin oído musical y sin «copiar números». La demo termina acá.
+
 | Paso | Acción | Resultado |
 |------|--------|-----------|
-| 1 | 🟡 **`Usar`** reproductor con el parlante de la iglesia *(opcional)* | También pasaba Kelin. Suena *Por una cabeza*: el jugador vuelve a oír la melodía |
-| 2 | **`Mirar`** el libro de partituras del atril | 📗 **Un libro de partituras fáciles con notación numérica: 1, 2, 3, 4… una cifra por nota.** Entre todas, ***Por una cabeza***. 🟡 Al `Mirar` se ve el índice de títulos; el resto son himnos |
-| 3 | **`Mirar`** el teclado del órgano | 📗 **Las teclas tienen los números** para seguir el orden. Es para que lo toque cualquiera que no sepa música |
-| 4 | **`Usar`** órgano | `pz_el_organo` 📗: **minijuego. Una tecla le da al fuelle, las otras tocan la melodía**, siguiendo los números de *Por una cabeza*: **8 notas** 📗. 🟡 Sin fuelle no suena; equivocarse no castiga; con el libro abierto la secuencia queda a la vista |
-| 5 | *(automático)* | **Se abre la entrada a la tapera** 📗. 🔴 Qué se abre y cómo se ve |
+| 1 | **`Mirar`/`Examinar`** la partitura del atril | 📗 Notación numérica de ***Por una cabeza***, **8 notas**. **Las últimas 2 o 3 cifras están borradas.** 🟡 Por qué: cera de vela (recomendado: se ve el chorreado) o humedad; alternativa, a 2 teclas se les salió la etiqueta del número |
+| 2 | **`Mirar`** el teclado del órgano | 📗 Las teclas tienen números |
+| 3 | **`Mirar`** el pedal del fuelle | 📗 El fuelle es un **micro-puzzle de un paso, sin destreza**: el pedal está duro y necesita **peso constante**. Pista (autor, 2026-12-01): *«Duro como una piedra. Hay que tenerlo apretado todo el tiempo… con algo de peso encima alcanzaría.»* |
+| 4 | Resolver el fuelle | 📗 Le pide a Wipi que bombee — *«Dale, hermano, hacé un poco de pierna.»* — **Wipi:** *«¿Qué piernas, man?»* — y la solución es **dejar la maceta de Wipi arriba del pedal**. 🟡 Alternativa descartable: un misal grueso de la iglesia |
+| 5 | **`Usar`** el órgano | Se toca la frase con las teclas numeradas. Las notas borradas se sacan **probando, sin penalidad**. 📗 Doble vía: el que tiene oído la saca de oído; el que no, **abre el MP3 y preescucha *Por una cabeza*** para comparar qué tecla suena igual, y **Wipi** tira pistas al errar (*«Más arriba, hermano, esa sonó a gato pisado.»*) |
+| 6 | *(automático)* al acertar la última nota | 📗 El órgano completa el **acorde triunfal**, retumba un mecanismo antiguo y **se abre la entrada secreta** (🟡 se corre el altar o se abre una compuerta en el piso) con **luz cálida roja/ámbar** (Guía de arte: la música humana trae los acentos cálidos). Cristian y Wipi se asoman; se oye **un acorde de guitarra eléctrica lejano** |
+| 7 | *(automático)* | 📗 **Corte a negro → «TO BE CONTINUED — #SAVETHEMUSIC» → botón de Wishlist en Steam / Kickstarter.** Fin de la demo. El cartel va **en inglés en todos los idiomas** (autor, 2026-12-01) |
+
+#### ⚫ Histórico: el diseño del 2026-11-14
+
+Libro de partituras con la melodía entera en números, teclas numeradas y una tecla de fuelle que había
+que apretar mientras se tocaba. Se cambió porque repetía por tercera vez «leer un número y copiarlo»
+(después del cajón 37 y del remito) y porque el fuelle en tiempo real pedía destreza.
 
 ## 5 · `esc_la_tapera`
 
@@ -143,6 +155,6 @@ Sigue `pz_el_golpe_ritmico` (propuesto, sin revisar contra este hilo).
 
 1. `pz_escapar_de_la_ambulancia`: cómo sale sin que lo vea el chofer.
 2. Qué se abre en la iglesia (¿una laja, un pasadizo bajo el altar, una puerta en el campo?).
-3. `pz_la_tablilla` y `pz_el_portal` (el portal al BAR 27): si siguen, con este órgano.
+3. ~~`pz_la_tablilla` y `pz_el_portal` (el portal al BAR 27): si siguen, con este órgano.~~ ⚫ *Cerrado (autor, 2026-12-01): no siguen. El órgano abre La Tapera y no lleva al BAR 27.*
 4. Dónde está la Gibson.
 5. `pz_el_golpe_ritmico`: si sigue igual.
