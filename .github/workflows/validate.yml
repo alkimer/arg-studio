@@ -1,0 +1,25 @@
+name: Validate GDD
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install core dependencies
+        run: pip install "PyYAML>=6.0"
+
+      - name: Check referential integrity of the game design
+        # The Unity project is not in this repo; dialogos.py skips the scene scan without it.
+        run: python3 scripts/validar.py --check

@@ -55,3 +55,13 @@ output/cinematicas/*/audio/voces_cristian/PRUEBA_*
 generated_images/
 output/cinematicas/*/audio/voces_cristian/referencia/*
 !output/cinematicas/*/audio/voces_cristian/referencia/orus_ref.wav
+
+# ── Third-party reference images · not ours, never versioned ──────────────────
+# Moodboards (Pinterest), screenshots of other games (Steam) and other people's
+# artwork stay on the author's disk only. See NOTICE.md.
+pint-moodboard-arg/
+docs/referencias/imagenes/
+docs/referencias/mapas/**/ref_*
+
+# ── Local tooling ──────────────────────────────────────────────────────────────
+.pytest_cache/

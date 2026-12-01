@@ -1,0 +1,13 @@
+# Core: the validator and the web viewer (validar.py, gdd_web.py, dialogos.py)
+PyYAML>=6.0
+
+# Art and audio pipeline (sprite cutting, procedural UI, synthesized SFX)
+numpy>=1.26
+Pillow>=10.0
+scipy>=1.11
+opencv-python>=4.8
+scikit-image>=0.22
+
+# Optional, installed separately:
+#   ffmpeg          — sprites_video.py (walk cycles from green-screen video)
+#   Blender 4.x     — crear_blend_posiciones_tocho.py runs inside Blender (bpy)

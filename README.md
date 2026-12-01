@@ -1,13 +1,116 @@
-# arg-studio
+<p align="center">
+  <img src="docs/showcase/banner.jpg" alt="ARG — A Rock Game: the Isaura gas station in Felipe Solá at golden hour" width="100%">
+</p>
 
-> 🇦🇷 [Versión en español](README_ES.md)
+<h1 align="center">arg-studio</h1>
 
-Design studio for **ARG**, a LucasArts-style point & click adventure game
-(Unity + the *Adventure Creator* plugin).
+<p align="center">
+  <b>The design studio behind <i>ARG — A Rock Game</i>, a LucasArts-style point & click comedy adventure.</b><br>
+  An AI writers' room, a consistency engine and an art pipeline — with a human author holding the pen.
+</p>
 
-This is not the game: it is the **workshop where the game is designed**. A repo of documents, plus a
-team of Claude Code agents, plus scripts that check everything fits together, plus a web viewer to
-read and comment on it all.
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow.svg" alt="MIT License"></a>
+  <a href="https://github.com/alkimer/arg-studio/actions/workflows/validate.yml"><img src="https://github.com/alkimer/arg-studio/actions/workflows/validate.yml/badge.svg" alt="Validate GDD"></a>
+  <img src="https://img.shields.io/badge/python-3.10%2B-blue.svg" alt="Python 3.10+">
+  <img src="https://img.shields.io/badge/engine-Unity%20%2B%20Adventure%20Creator-black.svg" alt="Unity + Adventure Creator">
+  <img src="https://img.shields.io/badge/%23-SAVETHEMUSIC-ff7850.svg" alt="#SAVETHEMUSIC">
+</p>
+
+<p align="center">
+  <a href="#the-game">The game</a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#what-the-project-does">What it does</a> ·
+  <a href="#the-agents">Agents</a> ·
+  <a href="#the-scripts">Scripts</a> ·
+  <a href="ROADMAP.md">Roadmap</a> ·
+  <a href="README_ES.md">🇦🇷 Español</a>
+</p>
+
+---
+
+## The game
+
+> **Cristian "Tocho" Gutiérrez**, 44, the frontman of a neighborhood rock band that never dared to
+> play live, dies crushed by a piano confiscated by the art police. In the **BAR 27**, five dead
+> rock stars who died at 27 — and haven't been paid royalties in six months — offer him a way back
+> to life: reunite his band, record a song worth hearing, and put it on the air through the radio of
+> **Kelin Duma**, the only artist left on Earth, so the world can hear **music** again.
+>
+> What he doesn't know is that behind Kelin there is an AI model… and behind the model, the bass
+> player of his own band.
+
+A world where plastic, AI-generated music has monopolized every radio, network and platform, and real
+music — of every genre — has vanished. Set in the real towns of **Bahía Blanca, Argentina**, and the
+pampas around it. Acid, rock 'n' roll humor in the tradition of *Monkey Island*. **Zero timers, zero
+deaths, zero dead ends.**
+
+| | |
+|:-:|:-:|
+| ![The gates of the Heaven of Premature Deaths](docs/showcase/heaven_gate.jpg) | ![Cristian wakes up next to his music player](docs/showcase/intro_wakeup.jpg) |
+| *Intro — the gates of the Heaven of Premature Deaths* | *Intro — 7:30, Cristian's last morning* |
+| ![The Hospital Penna morgue](docs/showcase/morgue.jpg) | ![The parents' living room with Papá by the fireplace](docs/showcase/living_room.jpg) |
+| *The Hospital Penna morgue — where Cristian wakes up* | *Felipe Solá — Papá, who only wakes up to a tango* |
+| ![Jim's workshop](docs/showcase/jims_workshop.jpg) | ![The Isaura gas station](docs/showcase/gas_station.jpg) |
+| *Jim's workshop — the band's drummer* | *The Isaura gas station — without a drop of gas oil* |
+
+<sub>Concept art and backgrounds directed by the author with AI image tools; each image keeps its prompt, tool and model (see [NOTICE.md](NOTICE.md)).</sub>
+
+---
+
+## About this repository
+
+This is not the game build: it is the **workshop where the game is designed**. A repo of documents,
+plus a team of Claude Code agents, plus scripts that check everything fits together, plus a web
+viewer to read and comment on it all. The playable Unity project lives in Unity Version Control and
+is read from here as text.
+
+**Who it's for**
+
+- **The author** (and future collaborators) designing *ARG*: one place where the story, puzzles,
+  characters, art and prompts stay consistent with each other.
+- **Indie developers making narrative or adventure games** who want a working example of an
+  AI-assisted design pipeline where the human stays in charge of canon.
+- **Adventure Creator users** looking for tooling around Unity: dialogue maps read from scenes,
+  sprite-sheet cutting, placeholder SFX, puzzle dependency graphs.
+
+**Built with**
+
+| Area | Stack |
+|------|-------|
+| Game | Unity 6, [Adventure Creator](https://adventurecreator.org/) (not included), Sprites + NavMesh 2D |
+| Studio tooling | Python 3 (stdlib-first), PyYAML, NumPy, Pillow, SciPy, OpenCV, scikit-image |
+| Web viewer | Python `http.server` + vanilla JavaScript, no build step, localhost only |
+| AI writers' room | Claude Code agents, skills and hooks; Gemini / OpenAI as outside critics |
+| Art & audio | Midjourney, Google Flow, Higgsfield, Blender, ElevenLabs, Seed-VC, ffmpeg |
+| Automation | Unity CLI, Blender and Unity MCP, git hooks, GitHub Actions |
+
+---
+
+## Quick start
+
+**Requirements:** Python 3.10+ and git. macOS or Linux (Windows works through WSL).
+
+```bash
+git clone https://github.com/alkimer/arg-studio.git
+cd arg-studio
+
+pip install -r requirements.txt         # PyYAML is enough for the validator and the viewer
+git config core.hooksPath .githooks     # pre-commit hook: blocks commits that break the design
+
+python3 scripts/validar.py              # 11 integrity checks + regenerates ESTADO / RELACIONES / DIALOGOS
+./web.sh                                # opens the design viewer at http://localhost:8777
+```
+
+Optional pieces:
+
+- **Outside AIs for `/debatir` and `/opinion`:** copy `.claude/ai_providers.example.json` to
+  `.claude/ai_providers.json` (git-ignored) and add your own keys. `scripts/askai.sh --list` shows
+  which providers are configured.
+- **Unity dialogue map:** point `ARG_UNITY` at a local copy of the Unity project
+  (default `~/UnityProjects/ARG2026`). Without it, the validator simply skips that step.
+- **Claude Code:** open the folder with Claude Code to use the agents in `.claude/agents/` and the
+  `/paso0`, `/debatir`, `/opinion` and `/idea` commands.
 
 ---
 
@@ -38,8 +141,9 @@ code, procedural UI icons and art, reference intake (Pinterest, URLs, YouTube), 
 a condensed Adventure Creator manual, Blender cinematics with voices (ElevenLabs, Seed-VC) and a
 YouTube devlog module.
 
-**By the numbers, as of 2026-10-29:** 9 agents, 22 scripts, ~890 art, sprite and video files, 15
-recorded debates and outside-AI opinions, in two months of work.
+**By the numbers, as of 2026-12-01:** 9 agents, 28 scripts, ~700 art, sprite, video and audio
+files, 61 recorded debates and outside-AI opinions, 7 playable Unity scenes and 9 approved demo
+puzzles, in three months of work.
 
 > Most of the project's documents, agent prompts and code comments are written in Spanish
 > (Argentina). Ids and file names keep their Spanish names: `escenario` = scene, `personaje` =
@@ -300,3 +404,25 @@ mission or making an NPC remember), its **mp3** and a **QR** to its website or p
 - **Idea versions:** `idea_vNN.md`; the highest number is the current one. Earlier ones are
   immutable: they are the history of why the game is the way it is.
 - **Rounds:** decisions are cited by round (`R9`) so they aren't re-argued three months later.
+
+---
+
+## Roadmap
+
+The next milestone is a **playable fundraising demo** that ends on a musical cliffhanger: Cristian
+plays the last notes of *Por una cabeza* on a church organ and a secret door opens. The full plan —
+the demo, the studio tooling backlog and the full game — is in **[ROADMAP.md](ROADMAP.md)**.
+
+## Contributing
+
+Bug reports, tooling improvements and puzzle feedback are welcome. Read
+**[CONTRIBUTING.md](CONTRIBUTING.md)** first: the story is author-driven, and nothing enters canon
+without the author's approval.
+
+## License
+
+The code, tools and the project's own content are released under the **[MIT License](LICENSE)**.
+Adventure Creator, third-party games and reference material are not part of this repository; see
+**[NOTICE.md](NOTICE.md)**.
+
+<p align="center"><b>#SAVETHEMUSIC · #SAVETHEROCKANDROLL</b></p>
