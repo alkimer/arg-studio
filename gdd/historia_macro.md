@@ -414,6 +414,11 @@ siguen en pie:
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-12-02 — **Los destinos de los mapas dicen «Ir a <destino>» al pasar el mouse:** en el mapa del pueblo
+  (y en las salidas con el verbo Ir) el hotspot se llama solo con el lugar («a lo de Jim», EN «Jim's place»),
+  porque AC le antepone el verbo Ir / Go to; antes salía «Ir Ir a lo de Jim». En el mapa grande la frase de
+  Cristian al abrirlo va en segundo plano, para que las etiquetas «Ir a López Lecube / Bahía Blanca / Felipe
+  Solá» se vean de entrada (autor).
 - 2026-12-02 — **Anotación roja en la servilleta del BAR 27:** le avisa a Cristian que el MP3
   modificado puede des-kelindumizar parlantes con música de verdad. Indica elegir la canción,
   presionar el botón del rayo y tocar el parlante objetivo. También indica que se pueden cargar
