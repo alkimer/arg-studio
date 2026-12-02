@@ -16,6 +16,21 @@
 
 PD: No la pierdas, que no tenemos otra servilleta. — J. J. J.
 
+**Anotación manuscrita en rojo, debajo del PD (autor, 2026-12-02).**
+
+> IMPORTANT!! Your MP3 player is more powerful than you think.
+>
+> It can Deskelindumize speakers with real music.
+>
+> Just pick a song, press the lightning button, then tap the target speaker.
+>
+> Spread rock everywhere you can!
+
+La anotación le avisa a Cristian que puede usar su MP3 modificado para des-kelindumizar
+parlantes con música de verdad. La secuencia es elegir una canción, presionar el botón del
+rayo y tocar el parlante objetivo. Cierra invitándolo a regar rock por donde pueda, con
+una mano haciendo los cuernitos dibujada en rojo. Se lee aparte de los seis pasos numerados.
+
 **El orden de los pasos 5 y 6 es deliberado.** Primero se transmite y después se rompe la antena, porque
 por una antena rota no se puede transmitir.
 

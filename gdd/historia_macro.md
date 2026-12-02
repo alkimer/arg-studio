@@ -414,6 +414,10 @@ siguen en pie:
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-12-02 — **Anotación roja en la servilleta del BAR 27:** le avisa a Cristian que el MP3
+  modificado puede des-kelindumizar parlantes con música de verdad. Indica elegir la canción,
+  presionar el botón del rayo y tocar el parlante objetivo. Le pide que riegue rock por donde
+  pueda y cierra con una mano haciendo los cuernitos. Va debajo del PD, aparte de los seis pasos.
 - 2026-12-01 — **Diálogo de Wipi en nube Brasa:** la nube se mantiene animada mientras habla,
   desprende volutas y se disuelve por completo en humo al terminar. El texto del diálogo se retira al
   iniciar el cierre. Ver [la ficha de Wipi](personajes/npc_wip.md#7-estados-y-assets).
