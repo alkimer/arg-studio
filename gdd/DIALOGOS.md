@@ -21,27 +21,27 @@
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 1 | Le paso con Despacho. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | `WipiEnTelefono` = sí |
-| 2 | Mejor corto. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | `LlamadaFallida` = sí |
+| 1 | Le paso con Despacho. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | `WipiEnTelefono` = sí |
+| 2 | Mejor corto. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | `LlamadaFallida` = sí |
 
 ### Llamada: quién
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 1 | …PampaPetrol. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` (lo prende *Telefono publico: Usar*); se apaga en Telefono publico: Usar | — |
-| 2 | …La Tosca. | NO tiene «Bidón con gasoil» y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 3 | …el intendente. | NO tiene «Bidón con gasoil» y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 4 | …Heather Brooks. | NO tiene «Bidón con gasoil» y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 5 | …su tía. | NO tiene «Bidón con gasoil» y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 1 | …PampaPetrol. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` (lo prende *Telefono publico: Usar*); se apaga en Telefono publico: Usar | — |
+| 2 | …La Tosca. | NO tiene «Bidón con gasoil» y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | — |
+| 3 | …el intendente. | NO tiene «Bidón con gasoil» y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | — |
+| 4 | …Heather Brooks. | NO tiene «Bidón con gasoil» y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | — |
+| 5 | …su tía. | NO tiene «Bidón con gasoil» y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | — |
 
 ### Llamada: reclamo
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 1 | Cinco mil litros de nafta súper. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 2 | Dos mil litros de gasoil. Pedido 3421. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 3 | Un camión lleno de hielo para el fernet. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
-| 4 | Eh… se me traspapeló el remito. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroEstacion` y NO `WipiEnTelefono` | — |
+| 1 | Cinco mil litros de nafta súper. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | — |
+| 2 | Dos mil litros de gasoil. Pedido 3421. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | — |
+| 3 | Un camión lleno de hielo para el fernet. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | — |
+| 4 | Eh… se me traspapeló el remito. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | — |
 
 ## CasaJimInterior
 
@@ -147,7 +147,7 @@
 | 21 | `LoDeJimEnMapa` | assets/WipiHUD_Pista, assets/Wipi_pista_Jim | CasaPadresCristianFrente/Ir al pueblo: abrir mapa, EstacionFelipeSola/Ir al pueblo: abrir mapa, EstacionFelipeSola/Tanque: Wipi y mapa |  |
 | 22 | `WipiSaludado` | CasaPadresCristianInterior/Wipi: se da cuenta | CasaPadresCristianInterior/Wipi: Hablar |  |
 | 23 | `WipiContoTapera` | CasaPadresCristianInterior/Wipi: cuenta la tapera | CasaPadresCristianInterior/Papá: Hablar, CasaPadresCristianInterior/Puerta de calle: Salir, CasaPadresCristianInterior/Wipi: Agarrar | Wipi le contó de La Tapera y del tango de la carrera de caballos que el papá recuerda (el gusto del papá por el tango en general no cuenta: Cristian lo sabe de siempre) |
-| 24 | `SabeDelCombustibleAmbulancia` | EstacionFelipeSola/Opción chofer: Necesito gasoil., EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar Bidón | CasaJimInterior/Bomba: Agarrar, CasaJimInterior/Bomba: Examinar, CasaJimInterior/Bomba: Mirar, CasaJimInterior/Calza: poner la madera, CasaJimInterior/Jim y Frames: Hablar, EstacionFelipeSola/Chofer: Hablar, assets/WipiHUD_Pista | En la estación no hay gasoil: PampaPetrol le debe dos mil litros al chofer, y la ambulancia tiene el tanque cargado |
+| 24 | `SabeDelCombustibleAmbulancia` | EstacionFelipeSola/Opción chofer: Necesito gasoil., EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar Bidón | CasaJimInterior/Bomba: Agarrar, CasaJimInterior/Bomba: Examinar, CasaJimInterior/Bomba: Mirar, CasaJimInterior/Calza: poner la madera, CasaJimInterior/Jim y Frames: Hablar, EstacionFelipeSola/Chofer: Hablar, EstacionFelipeSola/Tanque: Usar, assets/WipiHUD_Pista | En la estación no hay gasoil: PampaPetrol le debe dos mil litros al chofer, y la ambulancia tiene el tanque cargado |
 | 25 | `JimSaludado` | CasaJimInterior/Jim y Frames: Hablar | CasaJimInterior/Jim y Frames: Hablar |  |
 | 26 | `JimPidioCalza` | CasaJimInterior/Opción Jim: necesito la bomba | CasaJimInterior/Jim y Frames: Hablar | La bomba calza la mesa del mate: para llevarla hay que dejar algo que calce (lo dice Jim al pedírsela, o Cristian al intentar agarrarla) |
 | 27 | `BombaDeJimCambiada` | CasaJimInterior/Calza: poner la madera | CasaJimInterior/Calza: tamaño justo, CasaJimInterior/Cutscene: OnStart, CasaJimInterior/Jim y Frames: Hablar, assets/WipiHUD_Hablar, assets/WipiHUD_Pista, assets/Wipi_pista_Jim |  |
@@ -156,12 +156,12 @@
 | 30 | `NecesitaTransporte` | CasaPadresCristianInterior/Wipi: cuenta la tapera, assets/MapaGrande_LopezLecube | CasaJimInterior/Jim y Frames: Hablar, CasaPadresCristianInterior/Papá: Hablar, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
 | 31 | `PapaPrestoCamioncito` | CasaPadresCristianInterior/Opción: camioneta | CasaPadresCristianFrente/Bidón: Agarrar, CasaPadresCristianFrente/Camioneta: Usar, CasaPadresCristianInterior/Opción: camioneta, CasaPadresCristianInterior/Papá: Hablar, EstacionFelipeSola/Cutscene: OnStart, EstacionFelipeSola/Mapa: quedarse en la estacion, EstacionFelipeSola/Puerta oficina: Usar, EstacionFelipeSola/Remito: Examinar, EstacionFelipeSola/Surtidores: Mirar, EstacionFelipeSola/Surtidores: Usar, EstacionFelipeSola/Surtidores: Usar Bidón, EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar Bidón, EstacionFelipeSola/Ventana: Examinar, assets/MapaGrande_LopezLecube, assets/WipiHUD_Hablar, assets/WipiHUD_Pista |  |
 | 32 | `LeyoRemito` | EstacionFelipeSola/Remito: Examinar | CasaJimExterior/Llamada: corta, CasaJimExterior/Telefono publico: Usar, assets/WipiHUD_Pista |  |
-| 33 | `NumeroEstacion` | EstacionFelipeSola/Remito: Examinar | CasaJimExterior/Telefono publico: Usar, assets/WipiHUD_Pista | Leyó el remito: pedido 3421 y teléfono de la estación 492012 |
+| 33 | `NumeroEstacion` | EstacionFelipeSola/Remito: Examinar | assets/WipiHUD_Pista | Leyó el remito: pedido 3421 y teléfono de la estación 492012 |
 | 34 | `WipiEnTelefono` | CasaJimExterior/Llamada final: Le paso con Despacho., CasaJimExterior/Wipi teléfono: Agarrar | CasaJimExterior/Cutscene: OnStart, CasaJimExterior/Mapa: quedarse en lo de Jim, CasaJimExterior/Telefono publico: Usar, CasaPadresCristianFrente/Camioneta: Usar, EstacionFelipeSola/Cutscene: OnStart, EstacionFelipeSola/Mapa: quedarse en la estacion, EstacionFelipeSola/Puerta oficina: Usar, EstacionFelipeSola/Remito: Agarrar, EstacionFelipeSola/Remito: Examinar, EstacionFelipeSola/Surtidores: Mirar, EstacionFelipeSola/Surtidores: Usar, EstacionFelipeSola/Surtidores: Usar Bidón, EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar, EstacionFelipeSola/Tanque: Usar Bidón, EstacionFelipeSola/Tanque: Usar Bidón con bomba, EstacionFelipeSola/Telefono: temporizador, EstacionFelipeSola/Ventana: Examinar |  |
 | 35 | `CamionetaConGasoil` | CasaPadresCristianFrente/Camioneta: Usar Bidón lleno | CasaJimExterior/Wipi teléfono: Agarrar, CasaPadresCristianFrente/Camioneta: Usar, assets/Examinar_mapa_grande, assets/WipiHUD_Pista |  |
 | 36 | `LlamadaFallida` | CasaJimExterior/Llamada final: Mejor corto. | assets/WipiHUD_Pista |  |
 | 37 | `WipiMandoALoDeJim` | assets/WipiHUD_Pista, assets/Wipi_pista_Jim | assets/Wipi_pista_Jim | Wipi le dijo que Jim vive comprando porquerías por internet y que lo visite para conseguir algo que pase el gasoil (WipiHUD_Pista al preguntarle «¿Qué hago ahora?» después de saber lo del tanque de la ambulancia) |
-| 38 | `VioQueElTelefonoLoDistrae` | EstacionFelipeSola/Telefono: suena | EstacionFelipeSola/Remito: Examinar, EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar Bidón, EstacionFelipeSola/Telefono: suena | Cuando suena el teléfono del kiosco, el chofer larga todo y entra a atender: llamándolo se lo puede sacar de al lado de la ambulancia (Telefono: suena, la primera vez) |
+| 38 | `VioQueElTelefonoLoDistrae` | EstacionFelipeSola/Telefono: suena | CasaJimExterior/Telefono publico: Usar, EstacionFelipeSola/Remito: Examinar, EstacionFelipeSola/Tanque: Mirar, EstacionFelipeSola/Tanque: Usar Bidón, EstacionFelipeSola/Telefono: suena | Cuando suena el teléfono del kiosco, el chofer larga todo y entra a atender: llamándolo se lo puede sacar de al lado de la ambulancia (Telefono: suena, la primera vez) |
 | 39 | `NumeroDiscado` | assets/Telefono_Llamar | — |  |
 | 40 | `SabeControlConPilas` | CasaPadresCristianInterior/Control: Examinar, CasaPadresCristianInterior/Control: Mirar | CasaPadresCristianInterior/Papá: Hablar | Cristian miró el control de papá y vio que anda con dos pilas AA (living de la casa de los padres) |
 | 41 | `ServilletaLeida` | assets/Cajonera_Abrir, assets/Examinar_servilleta | assets/Examinar_servilleta |  |

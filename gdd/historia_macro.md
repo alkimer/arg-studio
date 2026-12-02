@@ -414,6 +414,13 @@ siguen en pie:
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-12-02 — **Ajustes del tramo del gasoil (autor):** el teléfono público se puede usar apenas Cristian vio que
+  el teléfono distrae al chofer (ya no hace falta leer el remito antes) y Cristian no dice el número al discar; la
+  llamada se ve con una sola imagen (Cristian y el chofer) y, cuando Wipi toma el tubo, queda Wipi chiquito arriba a
+  la izquierda mientras Cristian anda libre; `Examinar` el remito camina hasta el surtidor; `Usar` el tanque de la
+  ambulancia la primera vez dice y dispara lo mismo que mirarlo; el bidón con bomba tiene su propia imagen y texto de
+  `Examinar`; y en la casa de los padres, ir al comedor lo frena Papá: «Esperá un poco, que acaban de limpiar el piso
+  y está mojado».
 - 2026-12-02 — **Los destinos de los mapas dicen «Ir a <destino>» al pasar el mouse:** en el mapa del pueblo
   (y en las salidas con el verbo Ir) el hotspot se llama solo con el lugar («a lo de Jim», EN «Jim's place»),
   porque AC le antepone el verbo Ir / Go to; antes salía «Ir Ir a lo de Jim». En el mapa grande la frase de

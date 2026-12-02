@@ -1872,6 +1872,18 @@
       "imagenes": [
         "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-sin-surtidor-derecho.png"
       ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__llamada_primer_plano_de_wipi",
+      "fecha": "2026-12-02",
+      "etiqueta": "Llamada · primer plano de Wipi",
+      "herramienta": "imagegen",
+      "prompt": "Edit the latest attached split-screen artwork from La Babosa. Keep original 16:9 canvas and precisely the same center divider, composition and all visible pixels on the RIGHT half, the ambulance driver close-up, as faithful to the source as technically possible. Make only a camera push-in/crop and enlargement on the LEFT half, using the actual source image as the artwork and preserving its painterly texture, colors, Wipi's face with tongue showing, expression, drooping pink eyes, exactly that green-yellow-red knit beanie and the dark locks, pose, old hand-held receiver and phone cord. Wipi should be approximately the same shot size as the driver: top of beanie close to upper frame, his face from eyes to chin the same apparent size as the driver's, the phone receiver big beside the face, visible hand and a bit of upper stem and leaves near bottom, with the pot and most of the booth cropped naturally outside the frame. The enlarged partial blue Entel booth and keypad form the immediate surroundings, maintaining all original palette and perspective, allow partial logo or glass as the crop naturally permits. Frame this effectively as a 2.1–2.3x enlargement of the existing left half targeted on Wipi's head and phone handset. Don't recenter the divider or alter anything on the right panel. No lettering added, no restyling, no new objects. Return only the finished landscape image.",
+      "estado": "generado",
+      "job": "exec-d5f8368f-2db2-4177-a217-d8e5002d8d89",
+      "imagenes": [
+        "output/escenarios/esc_felipe_sola_estacion_servicio/llamada-wipi-chofer-primer-plano-wipi.png"
+      ]
     }
   ],
   "esc_morgue_penna": [
@@ -2372,6 +2384,47 @@
       "job": "exec-94d76e3d-3ded-4acb-a32a-622f5ba5ea6e",
       "imagenes": [
         "output/items/item_trozo_madera_vieja/trozo-madera-vieja.png"
+      ]
+    }
+  ],
+  "item_bidon_con_bomba": [
+    {
+      "id": "item_bidon_con_bomba__bomba_al_costado_manguera_enrollada",
+      "fecha": "2026-12-02",
+      "etiqueta": "Bomba al costado · manguera enrollada",
+      "herramienta": "imagegen",
+      "prompt": "Create one square transparent PNG inventory sprite for La Babosa, matching these two reference sprites. Image 1 is the exact existing pump (small dark-gray weathered rectangular plastic housing, four corner screws, front I/O rocker and front battery cover, TWO hose connectors on its right side). Image 2 is the exact existing weathered ochre-yellow gasoil jerrycan, molded top handle, shallow embossed rectangular front panel, greasy stain on left shoulder. Draw them combined as one compact equipment item at an elevated three-quarter matching perspective. The pump body should be roughly half the jerrycan's width, with the front rocker readable. Remove the black screw cap completely, so the ochre threaded OPEN neck and dark interior are visible. Both hoses are clear slightly warm translucent vinyl, exactly same thickness. Starting at one of the pump's two visible fittings, the visibly SHORT hose makes one clean direct bend and physically enters the open neck, where the tip disappears behind the front rim, and there is no other hose through the neck. The LONG hose visibly originates at the other pump fitting, follows the route below and terminates outside the jerrycan with a distinctly visible free open circular tip. Trace both hoses continuously with your eyes; no branches, phantom tubing, detached segments, third hose, extra fittings or object duplication. Painterly hand-painted matte gouache texture with thin dark contours, same chunky proportions and worn finish as the assets. No setting, no captions, no labels on bidon, no ground shadow, no other props. True transparent background including negative spaces. Center the sprite and leave 7% air around every edge. Preserve the lateral layout of image 1 as the artwork reference, including the pump low at the left, no straps or tape, and the short hose entering the can. Critical correction: visibly DOUBLE the length of the free exterior hose compared with image 1. It must form two broad nested loops on the lower left, with a free tip distinctly visible at center left, no hidden or cut off segments, without changing the short hose. Shift the ensemble slightly toward the right and shrink slightly to make room for the loops with comfortable transparent margin. Subtle soft neutral lighting.",
+      "estado": "generado",
+      "nota": "Variante visual para elegir en inventario.",
+      "job": "exec-80220d9b-3323-4bb2-babc-5054235e74e6",
+      "imagenes": [
+        "output/items/item_bidon_con_bomba/bidon-con-bomba-lateral.png"
+      ]
+    },
+    {
+      "id": "item_bidon_con_bomba__bomba_arriba_correa",
+      "fecha": "2026-12-02",
+      "etiqueta": "Bomba arriba · correa",
+      "herramienta": "imagegen",
+      "prompt": "Create one square transparent PNG inventory sprite for La Babosa, matching these two reference sprites. Image 1 is the exact existing pump (small dark-gray weathered rectangular plastic housing, four corner screws, front I/O rocker and front battery cover, TWO hose connectors on its right side). Image 2 is the exact existing weathered ochre-yellow gasoil jerrycan, molded top handle, shallow embossed rectangular front panel, greasy stain on left shoulder. Draw them combined as one compact equipment item at an elevated three-quarter matching perspective. The pump body should be roughly half the jerrycan's width, with the front rocker readable. Remove the black screw cap completely, so the ochre threaded OPEN neck and dark interior are visible. Both hoses are clear slightly warm translucent vinyl, exactly same thickness. Starting at one of the pump's two visible fittings, the visibly SHORT hose makes one clean direct bend and physically enters the open neck, where the tip disappears behind the front rim, and there is no other hose through the neck. The LONG hose visibly originates at the other pump fitting, follows the route below and terminates outside the jerrycan with a distinctly visible free open circular tip. Trace both hoses continuously with your eyes; no branches, phantom tubing, detached segments, third hose, extra fittings or object duplication. Painterly hand-painted matte gouache texture with thin dark contours, same chunky proportions and worn finish as the assets. No setting, no captions, no labels on bidon, no ground shadow, no other props. True transparent background including negative spaces. Center the sprite and leave 7% air around every edge. Compact portable rig, put pump high on the RIGHT shoulder of the jerrycan near its molded handle, held with one charcoal-gray cloth strap around the can and pump without hiding the control panel. Show the short hose curving above the handle and visibly plunging into the open neck at left. Long hose goes off to the right, down along the exterior of the can in a loose tall U, and ends lifted to the right with a clear free tip. Distinct high-mounted silhouette.",
+      "estado": "generado",
+      "nota": "Variante visual para elegir en inventario.",
+      "job": "exec-9f7ab54e-a354-454b-b93f-262fddd2847a",
+      "imagenes": [
+        "output/items/item_bidon_con_bomba/bidon-con-bomba-correa.png"
+      ]
+    },
+    {
+      "id": "item_bidon_con_bomba__bomba_al_frente_cinta",
+      "fecha": "2026-12-02",
+      "etiqueta": "Bomba al frente · cinta",
+      "herramienta": "imagegen",
+      "prompt": "Create one square transparent PNG inventory sprite for La Babosa, matching these two reference sprites. Image 1 is the exact existing pump (small dark-gray weathered rectangular plastic housing, four corner screws, front I/O rocker and front battery cover, TWO hose connectors on its right side). Image 2 is the exact existing weathered ochre-yellow gasoil jerrycan, molded top handle, shallow embossed rectangular front panel, greasy stain on left shoulder. Draw them combined as one compact equipment item at an elevated three-quarter matching perspective. The pump body should be roughly half the jerrycan's width, with the front rocker readable. Remove the black screw cap completely, so the ochre threaded OPEN neck and dark interior are visible. Both hoses are clear slightly warm translucent vinyl, exactly same thickness. Starting at one of the pump's two visible fittings, the visibly SHORT hose makes one clean direct bend and physically enters the open neck, where the tip disappears behind the front rim, and there is no other hose through the neck. The LONG hose visibly originates at the other pump fitting, follows the route below and terminates outside the jerrycan with a distinctly visible free open circular tip. Trace both hoses continuously with your eyes; no branches, phantom tubing, detached segments, third hose, extra fittings or object duplication. Painterly hand-painted matte gouache texture with thin dark contours, same chunky proportions and worn finish as the assets. No setting, no captions, no labels on bidon, no ground shadow, no other props. True transparent background including negative spaces. Center the sprite and leave 7% air around every edge. Place the pump perched against the front upper left of the jerrycan with its control face fully visible. Add just two small worn gray duct tape tabs joining pump and can. Route the short hose directly up into the open neck. The long hose descends diagonally over the ochre face, sweeps around in a wide U below the front and ends pointing up at the right with a free open end. Bold diagonal sweep, with the short hose well separated from the long one.",
+      "estado": "generado",
+      "nota": "Variante visual para elegir en inventario.",
+      "job": "exec-71a11245-917d-42f2-be79-ca6cbb2b3a26",
+      "imagenes": [
+        "output/items/item_bidon_con_bomba/bidon-con-bomba-cinta.png"
       ]
     }
   ]
