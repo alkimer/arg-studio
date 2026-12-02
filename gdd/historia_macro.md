@@ -414,6 +414,7 @@ siguen en pie:
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-12-02 — **Escala, luz y sombras de todas las escenas (autor pidió realismo):** la escala de Cristian es lineal con la perspectiva del fondo, medida contra puertas, sillas y bancos (living de los padres: 1,09 en la puerta del comedor → 2,0 adelante; pasillo de Jim: 0,99 → 1,80 junto a las sillas, frenada a 2,3 adelante para que entre en pantalla). Personajes, NPCs, muebles sueltos y objetos que se recogen llevan `SombrasPersonaje` (contacto + proyectada desde las luces con `ArrojaSombra`); la sombra se oculta sola cuando AC oculta el objeto. Las escenas de día de lo de Jim tienen «Sol» en vez de la contraluz de atardecer copiada. El fuego del living parpadea (Animator: luz, resplandor en el piso y fuerza de la sombra); los tubos de la morgue y la estación tartamudean. Post-proceso suave en todas: bloom en luces y viñeta (`Visuals/Iluminacion/PostProceso_ARG`).
 - 2026-12-02 — **Inventario como flight case negro (autor):** vista desde arriba, con espuma
   negra, dos extremos fijos y un hueco repetible por ítem. Arte en
   [flight-case-negro](../output/inventario/flight-case-negro/).
