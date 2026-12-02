@@ -6,6 +6,7 @@
     {"termino": "Charly García (prueba de Wipi)", "regex": "Charly Garc", "reemplazo": "lamparita", "decision": "autor, 2026-11-30"},
     {"termino": "tango de un caballo", "regex": "tango (de un|del) caballo", "reemplazo": "carrera de caballos", "decision": "autor, 2026-11-30"},
     {"termino": "barra de 9 verbos", "regex": "\\b(9|nueve) verbos", "reemplazo": "6 verbos", "decision": "autor, 2026-11-12"},
-    {"termino": "cajón 14 de la morgue", "regex": "caj[oó]n (de pertenencias )?(n[º°] ?)?14\\b", "reemplazo": "37", "decision": "autor, 2026-11-28"}
+    {"termino": "cajón 14 de la morgue", "regex": "caj[oó]n (de pertenencias )?(n[º°] ?)?14\\b", "reemplazo": "37", "decision": "autor, 2026-11-28"},
+    {"termino": "Billetera con madera", "regex": "[Bb]illetera con madera", "reemplazo": "trozo de madera (solo)", "decision": "autor, 2026-12-01"}
   ]
 }

@@ -123,7 +123,8 @@ autor.
   vacía, servilleta y mapa. **No hay llaves ni celular.** El chofer está afuera y solo se le habla por el
   **intercomunicador** (voz de lata). No hay playón.
 - **Lo de Jim:** todo pasa **adentro de la casa de Jim**, en una mesa de madera con una pata corta. La
-  bomba la calza y se reemplaza con la **billetera vacía**. No hay carrete ni pasillo.
+  bomba la calza y se reemplaza con un **trozo de madera vieja** que Cristian recoge en el pasillo de Jim
+  (la billetera no participa, y la madera no se combina con nada). No hay carrete.
 - **El órgano de López Lecube abre la entrada secreta a La Tapera.** No es la puerta al BAR 27. La
   demo corta ahí. Cierre cerrado (2026-12-01): faltan las últimas notas de la partitura y se sacan probando o
   con el MP3. Cristian acciona el fuelle con el pie. Luz cálida y «TO BE CONTINUED — #SAVETHEMUSIC».
