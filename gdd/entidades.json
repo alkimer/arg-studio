@@ -702,6 +702,14 @@
       "imagen": "output/items/item_telefono_publico/telefono-publico-entel-teclado-dial-lcd.png",
       "nota": "2026-12-02 (autor): el teléfono público de lo de Jim es interactivo: `Usar` abre el teclado Entel (menú AC `Telefono`, `UI/Telefono/TelefonoPublicoUI.prefab`). Cada tecla suena (DTMF) y suma el dígito a la pantalla LCD (global `NumeroDiscado`, hasta 8); DIAL llama; clic fuera del teléfono cuelga. 492012 (la estación) → suena dos veces y atiende el chofer; cualquier otro número → tono de ocupado y una pista hacia el remito. La pantalla LCD de la imagen se limpió para mostrar lo discado (fuente DSEG7, OFL)."
     },
+    "item_organo_iglesia": {
+      "nombre": "Órgano de la iglesia",
+      "estado": "aprobado",
+      "escenario": "esc_iglesia_lopez_lecube",
+      "imagen": "output/items/item_organo_iglesia/organo-iglesia-partitura-borroneada.png",
+      "ficha": "gdd/walkthroughs/felipe_sola_v1.md",
+      "nota": "Recurso visual del minijuego del órgano de López Lecube. Primer plano del libro abierto con notas muy borroneadas y dos octavas cromáticas numeradas del 1 al 24. Se usa en la interacción con el órgano de la escena."
+    },
     "item_inventario_flight_case": {
       "nombre": "Inventario flight case",
       "estado": "aprobado",
@@ -1128,7 +1136,7 @@
       "desbloquea": [
         "pz_el_golpe_ritmico"
       ],
-      "nota": "2026-12-01 (autor): CIERRE DE LA DEMO, diseño vigente en gdd/walkthroughs/felipe_sola_v1.md sección 4. Partitura numerada de Por una cabeza (8 notas) con las últimas 2 o 3 cifras borradas; se sacan probando sin penalidad, de oído o comparando con la preescucha del MP3, con pistas de Wipi a pedido. Alternativa 1 aprobada: Cristian acciona el fuelle con el pie al sentarse. El jugador completa el remate con preescucha del MP3 y apoyo visual. Al acertar: acorde triunfal, se abre la entrada secreta con luz cálida ámbar, guitarra eléctrica lejana, negro, «TO BE CONTINUED — #SAVETHEMUSIC» y Wishlist/Kickstarter. Reemplaza el minijuego de copiar los números y la tecla de fuelle en tiempo real (sin destreza). || 2026-12-01 (autor): confirmado: el órgano abre la entrada secreta a La Tapera y la demo corta ahí. No lleva al BAR 27. || 2026-11-14 (autor): en la iglesia hay un LIBRO DE PARTITURAS FÁCILES con notación numérica (1, 2, 3, 4… una cifra por nota); entre ellas está 'Por una cabeza'. LAS TECLAS DEL ÓRGANO TIENEN LOS NÚMEROS para seguir el orden: lo puede tocar cualquiera que no sepa música. || 2026-11-14 (autor): minijuego en el órgano: una tecla le da al fuelle y la otra toca la melodía de 'Por una cabeza' (unas 8 notas, la primera frase). Abre la entrada a la tapera.",
+      "nota": "2026-12-02 (autor): minijuego implementado en Unity (menú OrganoMinijuego, abierto por «Órgano: Usar»). Teclado de 24 teclas numeradas con notas reales de órgano de tubos (tecla 1 = Do4); la secuencia es 9 9 11 13 13 8 y si se equivoca empieza de nuevo. Arriba se hojea el libro de partituras en grande (StreamingAssets/Partituras, orden alfabético). Al acertar se abre el arco ciego y, por ahora, termina la demo. PENDIENTE: cómo deduce el jugador la última nota (8), que la mancha tapa; lo decide el autor. Sin pedal de fuelle. || 2026-12-01 (autor): CIERRE DE LA DEMO, diseño vigente en gdd/walkthroughs/felipe_sola_v1.md sección 4. Partitura numerada de Por una cabeza (8 notas) con las últimas 2 o 3 cifras borradas; se sacan probando sin penalidad, de oído o comparando con la preescucha del MP3, con pistas de Wipi a pedido. Alternativa 1 aprobada: Cristian acciona el fuelle con el pie al sentarse. El jugador completa el remate con preescucha del MP3 y apoyo visual. Al acertar: acorde triunfal, se abre la entrada secreta con luz cálida ámbar, guitarra eléctrica lejana, negro, «TO BE CONTINUED — #SAVETHEMUSIC» y Wishlist/Kickstarter. Reemplaza el minijuego de copiar los números y la tecla de fuelle en tiempo real (sin destreza). || 2026-12-01 (autor): confirmado: el órgano abre la entrada secreta a La Tapera y la demo corta ahí. No lleva al BAR 27. || 2026-11-14 (autor): en la iglesia hay un LIBRO DE PARTITURAS FÁCILES con notación numérica (1, 2, 3, 4… una cifra por nota); entre ellas está 'Por una cabeza'. LAS TECLAS DEL ÓRGANO TIENEN LOS NÚMEROS para seguir el orden: lo puede tocar cualquiera que no sepa música. || 2026-11-14 (autor): minijuego en el órgano: una tecla le da al fuelle y la otra toca la melodía de 'Por una cabeza' (unas 8 notas, la primera frase). Abre la entrada a la tapera.",
       "ficha": "gdd/walkthroughs/felipe_sola_v1.md"
     },
     "pz_el_muerto_que_habla": {

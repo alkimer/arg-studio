@@ -165,6 +165,7 @@
 | `item_material_babosa` | 🟡 | `pz_la_pared_secreta` | `pz_el_apellido` |
 | `item_mp3` | 🟢 | `pz_la_ropa` | `pz_por_una_cabeza` |
 | `item_mp4` | ⚫ | — | — |
+| `item_organo_iglesia` | 🟢 | — | — |
 | `item_ouija` | ⚫ | — | — |
 | `item_parlante1` | 🟢 | — | — |
 | `item_pendrive` | 🟢 | `pz_entrar_a_la_casa` | `pz_por_una_cabeza` |

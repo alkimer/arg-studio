@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | escenarios | 12 | 5 | 0 | 5 | 22 |
 | personajes | 15 | 3 | 1 | 4 | 23 |
-| items | 20 | 7 | 0 | 13 | 40 |
+| items | 21 | 7 | 0 | 13 | 41 |
 | puzzles | 9 | 12 | 0 | 11 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
@@ -82,6 +82,7 @@
 - `item_la_babosa_banda` — la_babosa_banda
 - `item_logo_pampapetrol` — Logo PampaPetrol
 - `item_mp3` — Reproductor MP3 de Cristian (también "el MP4": mismo aparato)
+- `item_organo_iglesia` — Órgano de la iglesia
 - `item_parlante1` — parlante1
 - `item_pendrive` — Pendrive con muchos tangos (en un cajón)
 - `item_pilas` — Pilas (del control remoto)
