@@ -434,6 +434,9 @@ siguen en pie:
   presionar el botón del rayo y tocar el parlante objetivo. También indica que se pueden cargar
   archivos MP3 desde un pendrive USB. Le pide que riegue rock por donde
   pueda y cierra con una mano haciendo los cuernitos. Va debajo del PD, aparte de los seis pasos.
+- 2026-12-02 — **El teléfono del kiosco suena con letras, no con subtítulo:** el «¡RIIIINNG!» se encimaba con los
+  textos del chofer y de Cristian. Ahora son letras de historieta **RIIING!** que tiemblan saliendo de la puerta y
+  de la ventana del kiosco, prendidas solo durante cada timbrazo (igual en inglés y en español).
 - 2026-12-01 — **Diálogo de Wipi en nube Brasa:** la nube se mantiene animada mientras habla,
   desprende volutas y se disuelve por completo en humo al terminar. El texto del diálogo se retira al
   iniciar el cierre. Ver [la ficha de Wipi](personajes/npc_wip.md#7-estados-y-assets).
