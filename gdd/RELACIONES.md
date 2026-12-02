@@ -178,6 +178,7 @@
 | `item_sonido_animacion_realmusic` | 🟢 | — | — |
 | `item_surtidor` | 🟢 | — | — |
 | `item_tarjeta_memoria` | 🟡 | — | — |
+| `item_telefono_publico` | 🟢 | — | — |
 | `item_termo` | 🟢 | — | — |
 | `item_toma_falsa` | ⚫ | — | — |
 | `item_tos` | ⚫ | — | — |

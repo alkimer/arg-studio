@@ -414,6 +414,9 @@ siguen en pie:
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-12-02 — **El teléfono público se disca de verdad (autor):** `Usar` abre el teclado Entel
+  (`item_telefono_publico`); los dígitos aparecen en la pantalla y DIAL llama. La estación (492012) suena dos veces y
+  atiende el chofer; otro número da ocupado. Reemplaza el discado en un clic.
 - 2026-12-02 — **Ajustes del tramo del gasoil (autor):** el teléfono público se puede usar apenas Cristian vio que
   el teléfono distrae al chofer (ya no hace falta leer el remito antes) y Cristian no dice el número al discar; la
   llamada se ve con una sola imagen (Cristian y el chofer) y, cuando Wipi toma el tubo, queda Wipi chiquito arriba a

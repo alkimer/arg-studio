@@ -221,6 +221,9 @@ class Proyecto:
                 ops = {0: "=", 1: "≠", 2: "<", 3: ">"}
                 op = ops.get(int(a.get("intCondition", 0)), "?")
                 return ("var", f"{v} {op} {a.get('intValue', 0)}", rama == 0)
+            if self.tipos.get(int(a.get("variableID", -1)), 0) == 2:  # texto: se describe con su valor
+                op = {0: "=", 1: "≠", 2: "contiene", 3: "no contiene"}.get(int(a.get("stringCondition", 0) or 0), "?")
+                return ("var", f"{v} {op} «{a.get('stringValue', '') or ''}»", rama == 0)
             bv = a.get("boolValue", 1) == 1
             igual = a.get("boolCondition", 0) == 0
             # Solo se interpreta como booleano; para ints/strings se describe tal cual.

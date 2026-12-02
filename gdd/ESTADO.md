@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | escenarios | 12 | 5 | 0 | 5 | 22 |
 | personajes | 15 | 3 | 1 | 4 | 23 |
-| items | 18 | 7 | 0 | 13 | 38 |
+| items | 19 | 7 | 0 | 13 | 39 |
 | puzzles | 9 | 12 | 0 | 11 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
@@ -89,6 +89,7 @@
 - `item_sonido_animacion_kelin` — sonido_animacion_kelin
 - `item_sonido_animacion_realmusic` — sonido_animacion_realmusic
 - `item_surtidor` — Surtidor
+- `item_telefono_publico` — Teléfono público (teclado Entel)
 - `item_termo` — Termo blanco de Jim
 - `item_trozo_madera_vieja` — Trozo de madera vieja
 

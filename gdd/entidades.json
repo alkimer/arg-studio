@@ -668,7 +668,8 @@
       "nombre": "Bidón con la bomba de pecera",
       "estado": "aprobado",
       "nota": "2026-11-18 (autor, propuesta 1): bidón + bomba con pilas. Usado con el tanque de la ambulancia cuando el chofer no mira → bidón lleno de gasoil.",
-      "ficha": "gdd/walkthroughs/gasoil_felipe_sola_v1.md"
+      "ficha": "gdd/walkthroughs/gasoil_felipe_sola_v1.md",
+      "imagen": "output/items/item_bidon_con_bomba/bidon-con-bomba-lateral.png"
     },
     "item_sonido_animacion_kelin": {
       "nombre": "sonido_animacion_kelin",
@@ -683,6 +684,13 @@
       "escenario": "esc_morgue_penna",
       "imagen": "output/items/item_sonido_animacion_realmusic/sonido_animacion_realmusic.png",
       "nota": "Notas que salen del parlante al sonar música real después de hackearlo. Recurso visual reutilizable en otros escenarios, sin uso en inventario. Hoja PNG RGBA de 3 × 2 para animar."
+    },
+    "item_telefono_publico": {
+      "nombre": "Teléfono público (teclado Entel)",
+      "estado": "aprobado",
+      "escenario": "esc_casa_jim_exterior",
+      "imagen": "output/items/item_telefono_publico/telefono-publico-entel-teclado-dial-lcd.png",
+      "nota": "2026-12-02 (autor): el teléfono público de lo de Jim es interactivo: `Usar` abre el teclado Entel (menú AC `Telefono`, `UI/Telefono/TelefonoPublicoUI.prefab`). Cada tecla suena (DTMF) y suma el dígito a la pantalla LCD (global `NumeroDiscado`, hasta 8); DIAL llama; clic fuera del teléfono cuelga. 492012 (la estación) → suena dos veces y atiende el chofer; cualquier otro número → tono de ocupado y una pista hacia el remito. La pantalla LCD de la imagen se limpió para mostrar lo discado (fuente DSEG7, OFL)."
     }
   },
   "puzzles": {
