@@ -114,7 +114,7 @@
 
 ### Lo que sigue (fuera de este tramo)
 
-Volver a lo de Jim y `Agarrar` a Wipi de la repisa (corta la llamada y Wipi vuelve a su lugar en la pantalla). 📗 Mientras Cristian no tenga el gasoil (bidón lleno o ya cargado en la camioneta), Wipi sigue al teléfono y no se lo puede agarrar; y sin Wipi la camioneta no sale para López Lecube → Casa → `Usar` el bidón lleno con la camioneta → `Usar` la camioneta → López Lecube.
+Volver a lo de Jim y `Agarrar` a Wipi de la repisa (corta la llamada y Wipi vuelve a su lugar en la pantalla). 📗 Mientras Cristian no tenga el gasoil (bidón lleno o ya cargado en la camioneta), Wipi sigue al teléfono y no se lo puede agarrar; y sin Wipi la camioneta no sale para López Lecube → Casa → `Usar` el bidón lleno con el tanque de combustible de la camioneta (Cristian camina hasta el costado del tanque y echa el gasoil) → `Usar` la camioneta → López Lecube.
 
 
 ## Agregados 2026-11-26 — estante de radios de lo de Jim 🟡
@@ -166,6 +166,7 @@ Reemplaza los pasos 23–28 y 40–44 donde choquen.
 - **Llamada:** pantalla partida con `chofer-telefono-estacion-primer-plano` a la izquierda. Tres preguntas; con error, corta. Al acertar todo: «Le paso con Despacho» (Wipi a la repisa) o «Mejor corto».
 - **Gasoil:** con Wipi en la repisa, el bidón con bomba sobre el tanque da el **Bidón con gasoil** (ítem 19). Sin Wipi: *«¡Eh! La ambulancia no se toca.»*
 - **Volver por Wipi:** con el bidón lleno, Wipi cierra la llamada y vuelve a la pantalla. Sin el bidón, sigue atendiendo.
+- **Tanque de combustible** (hotspot sobre la caja de la camioneta, 2026-12-02): `Mirar` / `Examinar` → *«Es el tanque de combustible. No tiene tapa, así que mi papá le puso un trapo.»* *«Una especie de molotov gigante.»* (la pista de dónde va el gasoil). El bidón con gasoil sobre el tanque **o** sobre la camioneta: Cristian camina hasta el tanque, lo mira y carga.
 - **Camioneta:** bidón con gasoil → cargada; `Usar` → arranca, charla del tango con Wipi y *«López Lecube, allá vamos.»* (falta la escena de López Lecube). Si Wipi sigue en el teléfono, Cristian no se va sin ella.
 - **Pistas de Wipi** para bomba, número, pizarra, llamada, relevo, bidón y camioneta.
 

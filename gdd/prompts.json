@@ -1185,6 +1185,32 @@
       "imagenes": [
         "output/escenarios/esc_casa_padres_cristian_frente/paredoncito-izquierdo-transparente.png"
       ]
+    },
+    {
+      "id": "esc_casa_padres_cristian_frente__camioneta_roja_con_trapo_en_el_tanque",
+      "fecha": "2026-12-02",
+      "etiqueta": "Camioneta roja con trapo en el tanque",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Edit the supplied LA BABOSA game background into an isolated game sprite by extracting ONLY the exact red vintage rusty pickup truck visible in the lower right. Use the reference pixels and preserve the precise angle, proportions, pose, color, twilight highlights, chipped red paint pattern, cream cab roof, cream grille and bumper, cabin glass, bed, tires and handmade gouache paint texture. No redesign and no horizontal flip. Place complete truck tightly centered across canvas with small margins, full wheels and bumpers in frame. Remove absolutely all surroundings, pavement and ground shadow, with true alpha transparency. One small strictly visual change: add a small dark open fuel filler recess on the visible red side panel just behind the cab, with the cap absent and a short dusty beige rag visibly protruding and drooping slightly over the rim. The cloth is readable at gameplay scale while still small relative to the truck. This is a game prop, with no fire, smoke, sparks, spilled liquid or equipment. No text or other objects.",
+      "estado": "generado",
+      "job": "exec-c3b56268-3110-4508-b67a-48ace5bb8385",
+      "imagenes": [
+        "output/escenarios/esc_casa_padres_cristian_frente/camioneta-roja-tanque-abierto-con-trapo.png"
+      ]
+    },
+    {
+      "id": "esc_casa_padres_cristian_frente__frente_sin_camioneta_con_sombra",
+      "fecha": "2026-12-02",
+      "etiqueta": "Frente sin camioneta con sombra",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Edit the attached original La Babosa gouache game background. Remove ONLY the red pickup truck occupying the lower right, including every wheel, bumper, roof, body, and glass. Preserve its existing dark cast/contact shadow on the wet asphalt in the same exact position and approximate silhouette, for compositing a separate truck sprite later. Where the pickup covered the scene, seamlessly reconstruct the continuous wet road, curb, narrow sidewalk, low front wall where applicable, and the distant field, fence and tree background, matching neighboring pixels, perspective and lighting. Keep the truck shadow visibly present, as a natural soft irregular shadow on the road, with no red truck-shaped reflection. This is a very localized inpainting edit. Keep the entire canvas, exact original aspect ratio and framing. Preserve all pixels outside the old vehicle footprint and its immediate boundary: same house, warm doorway, windows, fence, plants, trees, sky, cobbles, paint texture and color grading. Do not add objects, text, new vehicles, or graphical marks. Return the edited full opaque background.",
+      "estado": "generado",
+      "job": "exec-6f27b408-5c3e-453b-b028-576346f83817",
+      "imagenes": [
+        "output/escenarios/esc_casa_padres_cristian_frente/frente-casa-sin-camioneta-con-sombra.png"
+      ]
     }
   ],
   "npc_papa_cristian": [
@@ -2526,6 +2552,47 @@
         "output/items/item_inventario_flight_case/flight-case-modulo.png",
         "output/items/item_inventario_flight_case/flight-case-derecha.png",
         "output/items/item_inventario_flight_case/flight-case-4-huecos.png"
+      ]
+    }
+  ],
+  "esc_iglesia_lopez_lecube": [
+    {
+      "id": "esc_iglesia_lopez_lecube__01_atardecer_frontal",
+      "fecha": "2026-12-02",
+      "etiqueta": "01-atardecer-frontal",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Create one separate wide 16:9 finished 2D playable point-and-click game environment for La Babosa. The two user-attached images are references: image 1 is the actual church at López Lecube, rural Buenos Aires province; image 2 is the exact vintage rusty red pickup just arrived, with cream cab roof, cream front grille and chipped paint. Faithfully translate the church's distinctive narrow weathered masonry facade, triangular decorated pediment, three recessed arches with a small pale statue in the middle, arched heavy wooden double door, lower lateral wings, and single central domed bell tower and cross. Show the full tower and cross with sky above. The pickup is parked to one side in the near foreground, at a natural scale and well out of the pedestrian route. Full recognizable truck and fully visible church entry, in a continuous unobstructed walkable scene. Flat open Pampas, unmanicured grass, leafless trees, old cobbles and dirt, isolated rural chapel. Painterly gouache adventure game art, tangible layered brush strokes and worn edges, muted teal shadows and strong but controlled warm light, the same handmade illustrated look as the pickup. No characters, HUD, text, collage, camera icons or reference-photo overlays. Readable dark wooden door as obvious hotspot. Frontal, near-symmetrical composition like the reference, slightly elevated camera from the opposite road shoulder. Last orange sunlight edges the stone; cool teal shadows and lavender upper sky. Remove foreground iron gates and white posts completely. Straight stone path leads to the door from an ample foreground. Place the pickup in the right third near the roadside, front facing left, clear of the path. Bare trees frame the edges.",
+      "estado": "generado",
+      "job": "exec-fe76ef27-a757-45fa-a96e-38a2728ee08e",
+      "imagenes": [
+        "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-01-atardecer-frontal.png"
+      ]
+    },
+    {
+      "id": "esc_iglesia_lopez_lecube__02_luz_entre_nubes",
+      "fecha": "2026-12-02",
+      "etiqueta": "02-luz-entre-nubes",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Create one separate wide 16:9 finished 2D playable point-and-click game environment for La Babosa. The two user-attached images are references: image 1 is the actual church at López Lecube, rural Buenos Aires province; image 2 is the exact vintage rusty red pickup just arrived, with cream cab roof, cream front grille and chipped paint. Faithfully translate the church's distinctive narrow weathered masonry facade, triangular decorated pediment, three recessed arches with a small pale statue in the middle, arched heavy wooden double door, lower lateral wings, and single central domed bell tower and cross. Show the full tower and cross with sky above. The pickup is parked to one side in the near foreground, at a natural scale and well out of the pedestrian route. Full recognizable truck and fully visible church entry, in a continuous unobstructed walkable scene. Flat open Pampas, unmanicured grass, leafless trees, old cobbles and dirt, isolated rural chapel. Painterly gouache adventure game art, tangible layered brush strokes and worn edges, muted teal shadows and strong but controlled warm light, the same handmade illustrated look as the pickup. No characters, HUD, text, collage, camera icons or reference-photo overlays. Readable dark wooden door as obvious hotspot. Offset three-quarter view from slightly to the left, church right of center, with its left wing receding and the recognizable facade still prominent. Rugged slate and teal clouds after rain, one shaft of warm sunset illuminating the stone, small subdued puddles and reflections, pampa horizon to the left. Pickup at lower left, with its red/cream silhouette clearly readable. No front gate; a diagonal walkable cobbled path leads unobstructed to the entry.",
+      "estado": "generado",
+      "job": "exec-2e68db25-8a87-452f-92d2-f78f21139f30",
+      "imagenes": [
+        "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-02-luz-entre-nubes.png"
+      ]
+    },
+    {
+      "id": "esc_iglesia_lopez_lecube__03_hora_azul",
+      "fecha": "2026-12-02",
+      "etiqueta": "03-hora-azul",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Create one separate wide 16:9 finished 2D playable point-and-click game environment for La Babosa. The two user-attached images are references: image 1 is the actual church at López Lecube, rural Buenos Aires province; image 2 is the exact vintage rusty red pickup just arrived, with cream cab roof, cream front grille and chipped paint. Faithfully translate the church's distinctive narrow weathered masonry facade, triangular decorated pediment, three recessed arches with a small pale statue in the middle, arched heavy wooden double door, lower lateral wings, and single central domed bell tower and cross. Show the full tower and cross with sky above. The pickup is parked to one side in the near foreground, at a natural scale and well out of the pedestrian route. Full recognizable truck and fully visible church entry, in a continuous unobstructed walkable scene. Flat open Pampas, unmanicured grass, leafless trees, old cobbles and dirt, isolated rural chapel. Painterly gouache adventure game art, tangible layered brush strokes and worn edges, muted teal shadows and strong but controlled warm light, the same handmade illustrated look as the pickup. No characters, HUD, text, collage, camera icons or reference-photo overlays. Readable dark wooden door as obvious hotspot. Wide three-quarter perspective from the opposite side, church left of center, quiet indigo blue hour with a last narrow orange band on the prairie horizon. A small warm practical light by the entrance picks out the wooden door, stone steps and path. Keep authentic iron gate only if both leaves are opened fully out of the route, with posts framing the pathway but visually secondary. Pickup at far right foreground, headlights off, makes a warm red counterpoint against trees and open field. Clear footpath sweeps gently from lower center to the door, with space for sprites.",
+      "estado": "generado",
+      "job": "exec-556d9068-6a69-4834-aceb-9afad1929271",
+      "imagenes": [
+        "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-03-hora-azul.png"
       ]
     }
   ]
