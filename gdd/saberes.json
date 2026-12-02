@@ -37,6 +37,10 @@
         {
           "lista": "Examinar_bidon_lleno",
           "motivo": "el Bidón con gasoil solo se consigue con WipiEnTelefono, que exige el remito (seteo 2, PapaPrestoCamioncito), que exige NecesitaTransporte, que exige López Lecube en el mapa"
+        },
+        {
+          "lista": "Iglesia: Mirar",
+          "motivo": "Hotspot de la escena IglesiaLopezLecubeExterior: Cristian ya está en López Lecube (solo se llega en la camioneta, después de LopezLecubeEnMapa)."
         }
       ]
     },
