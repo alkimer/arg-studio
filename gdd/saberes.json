@@ -13,6 +13,16 @@
       "tambien_vale": [
         "PapaRecuerda",
         "LopezLecubeEnMapa"
+      ],
+      "exentas": [
+        {
+          "lista": "Órgano: Examinar",
+          "motivo": "Hotspot de IglesiaLopezLecubeInterior: Cristian ya está dentro de la iglesia (solo se llega en la camioneta, después de que Wipi le contó de La Tapera y le marcó López Lecube)."
+        },
+        {
+          "lista": "Órgano: Mirar",
+          "motivo": "Hotspot de IglesiaLopezLecubeInterior: Cristian ya está dentro de la iglesia (solo se llega en la camioneta, después de que Wipi le contó de La Tapera y le marcó López Lecube)."
+        }
       ]
     },
     {
@@ -41,6 +51,14 @@
         {
           "lista": "Iglesia: Mirar",
           "motivo": "Hotspot de la escena IglesiaLopezLecubeExterior: Cristian ya está en López Lecube (solo se llega en la camioneta, después de LopezLecubeEnMapa)."
+        },
+        {
+          "lista": "Lámpara: Examinar",
+          "motivo": "Hotspot de IglesiaLopezLecubeInterior: Cristian ya está dentro de la iglesia (solo se llega en la camioneta, después de que Wipi le contó de La Tapera y le marcó López Lecube)."
+        },
+        {
+          "lista": "Altar: Examinar",
+          "motivo": "Hotspot de IglesiaLopezLecubeInterior: Cristian ya está dentro de la iglesia (solo se llega en la camioneta, después de que Wipi le contó de La Tapera y le marcó López Lecube)."
         }
       ]
     },

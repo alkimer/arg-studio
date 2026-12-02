@@ -83,7 +83,7 @@
       "estado": "aprobado",
       "en_demo": true,
       "locacion_real": true,
-      "nota": "2026-12-01 (autor): el órgano abre la entrada secreta a La Tapera; NO es el portal al BAR 27 (pz_el_portal y pz_la_tablilla, descartados). La demo corta cuando se abre esa entrada. || 2026-11-14 (autor): hotspots: libro de partituras fáciles con notación numérica (en el atril) y el órgano con las teclas numeradas. || 2026-11-14 (autor): tecleando en el órgano la melodía de 'Por una cabeza' (Gardel) se abre la entrada a la tapera. ⚫ Diseño histórico: una tecla accionaba el fuelle y otra tocaba la melodía. La escena está en el recorrido pedido por el autor (casa → iglesia → tapera).",
+      "nota": "2026-12-02 (autor): implementada en Unity como IglesiaLopezLecubeExterior + IglesiaLopezLecubeInterior; el fondo del interior es la variante «arco ciego cerrado», así que la entrada secreta va en el arco ciego a la derecha del retablo. || 2026-12-01 (autor): el órgano abre la entrada secreta a La Tapera; NO es el portal al BAR 27 (pz_el_portal y pz_la_tablilla, descartados). La demo corta cuando se abre esa entrada. || 2026-11-14 (autor): hotspots: libro de partituras fáciles con notación numérica (en el atril) y el órgano con las teclas numeradas. || 2026-11-14 (autor): tecleando en el órgano la melodía de 'Por una cabeza' (Gardel) se abre la entrada a la tapera. ⚫ Diseño histórico: una tecla accionaba el fuelle y otra tocaba la melodía. La escena está en el recorrido pedido por el autor (casa → iglesia → tapera).",
       "puzzles": [
         "pz_el_organo"
       ],
@@ -91,7 +91,17 @@
         "partitura numerada de Por una cabeza en el atril, con las últimas cifras borradas (Mirar / Examinar)",
         "órgano con teclas numeradas (Mirar / Usar → teclado)",
         "pedal del fuelle al alcance del banco (Cristian lo acciona al usar el órgano)",
-        "altar o compuerta en el piso: la entrada secreta a La Tapera (se abre al final)"
+        "altar o compuerta en el piso: la entrada secreta a La Tapera (se abre al final)",
+        "banco del órgano (Mirar)",
+        "lámpara de aceite prendida (Mirar / Examinar)",
+        "araña de velas (Mirar / Examinar)",
+        "vitrales (Mirar / Examinar)",
+        "altar (Mirar / Examinar / Usar)",
+        "arco ciego a la derecha del retablo (Mirar / Examinar; ahí se abre la entrada)",
+        "banderas (Mirar)",
+        "crucifijo (Mirar / Examinar)",
+        "bancos (Mirar / Usar)",
+        "puerta del exterior ↔ salida «afuera»"
       ],
       "personajes": [
         "npc_tocho",
