@@ -1517,5 +1517,27 @@
     "herramienta": "imagegen",
     "job": "exec-71a11245-917d-42f2-be79-ca6cbb2b3a26",
     "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_exterior/frente-casa-jim-sin-telefono-con-sombra.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Edit the attached exact 1672 by 941 background painting for La Babosa in place. Deliver one final background on the same 16:9 canvas, with the public telephone booth absent but its cast shadow still on the pavement, ready for the original booth to be overlaid as a separate sprite. This is a highly localized edit. The booth is the blue Entel unit with teal roof in the right quarter, x roughly 1245 to 1407 and y 278 to 700, between the right-hand rolling shutter and the tree. First establish its plausible shadow on the sidewalk from the existing original foot location. The high warm sunlight comes from upper left: match the leaf-shadow color and softness already painted on the sidewalk and follow the actual ground-plane direction of existing shadows. Use the existing little diagonal cast shadow immediately to the right of the stand as the direction cue: extend from booth footing toward the right and slightly down in screen coordinates. Render a grounded elongated narrow quadrilateral silhouette with a subtly wider canopy tip, foreshortened by perspective and softly edged with the pavement texture and existing foliage shadows still visible through it. Then entirely remove the phone booth, its roof, unit, shelf, post, plinth and physical cable on the sidewalk (the cable belongs to the separable prop). Keep only its cast and contact shadow in the final composition. At the exact former booth area reconstruct the narrow cream façade with red skirting at the base, the gate parts and view behind it, and paving continuation, aligned to the existing adjacent geometry. The shadow must remain on the pavement and start at the location where the plinth was. The rest of the attached image should be virtually identical: preserve the complete original frame, same camera and perspective, same tree silhouette and shadows, shrub and red flowers, roller shutter, doorway, existing brick posts and gate, sidewalk paving, curb, wall texture, sky, color palette and gouache strokes. No cropping, no overall relighting, no new objects or edits elsewhere. Opaque background.\n\nRetoque: Retouch only the small area under the cast shadow in the right quarter of this completed 16:9 La Babosa background. The telephone booth has already been removed. One tiny physical leftover remains: the pale raised rectangular plinth at the near/left end of the broad diagonal shadow, at approximately x=1255–1410, y=678–701. Carefully remove that raised rectangular curb/plinth and restore the continuous ordinary flat stone sidewalk paving across its entire footprint. Pavement grout and scattered leaves should continue naturally. The broad dark booth-shaped cast shadow MUST stay in exactly the same position, with exactly its existing contour and direction toward the right background. Its near end must be painted directly on the continuous flat paving, no outlines of any foundation, platform, metal plate, or small curb. Preserve the existing tree shadows, lighting and all other artwork throughout the canvas as closely as possible. Return the complete wide 16:9 frame.",
+    "prompt_origen": "el historial de prompts (Frente de Jim · sin teléfono con sombra)",
+    "prompt_id": "esc_casa_jim_exterior__frente_de_jim_sin_telefono_con_sombra",
+    "herramienta": "imagegen",
+    "job": "exec-1eb14ada-a6a9-423a-bdcf-42a8a7405bcf",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_exterior/frente-casa-jim-sin-telefono-con-sombra-y-cable.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Make a precise localized edit on IMAGE 1, the wide illustrated background without any telephone booth. IMAGE 2 is a reference for only a single detail: the dark cable lying on the stone sidewalk between the metal rolling shutter and the former telephone's ground footprint. Copy exactly that segment of cable to image 1. In this 1672×941 frame it slips out under the shutter around (1064,654), curves gently right and downward past (1155,669) to (1218,675) and finishes on the ground around (1270,670), where the original blue booth used to begin. It is a single thin dark charcoal rubber line, about 4–6 pixels wide, subtle painted edge and contact shadow, identical to the reference. The cable is an important visible detail: it must be continuous and clearly distinguishable at full resolution from the paving, trace it exactly from image 2. It lies flat and ends low at its original location. Restore the ground cable only. Keep the blue phone completely absent, and preserve the exact existing booth cast shadow in image 1. Preserve all original scene framing, color, objects, tree, leaf shadows, textures and background. Only modify the narrow ground strip that contains the cable, no new shadows elsewhere, no text. Deliver full image.",
+    "prompt_origen": "el historial de prompts (Frente de Jim · sin teléfono con sombra y cable)",
+    "prompt_id": "esc_casa_jim_exterior__frente_de_jim_sin_telefono_con_sombra_y_",
+    "herramienta": "imagegen",
+    "job": "exec-4888977c-34c0-4d4d-b112-80ed0246797d",
+    "embebido": true
   }
 }
