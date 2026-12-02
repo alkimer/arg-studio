@@ -36,7 +36,7 @@
 ## 4. Trasfondo
 
 - **Origen y pasado** 📗 — Viejo rockero, el **único REMEMORANTE** de la tierra. Conserva guitarras eléctricas, bajos, amplificadores, baterías, discos, CDs, revistas y remeras de rock, todo escondido en **la tapera**, cerca de Pelicurá. Lo oculta por miedo a la **policía del arte**, que incauta, destruye y encarcela.
-- **Secretos / información clave** 📗 — La pared secreta y el botón. Todo el material de La Babosa: pósters e información con los que se identifica a los ex integrantes. Y **el MP4 con una sola canción cargada**. 🟡 Además: por qué él nunca olvidó. Es la única excepción del planeta y el juego debería explicarla o convertirla en un misterio deliberado.
+- **Secretos / información clave** 📗 — La pared secreta y el botón. Todo el material de La Babosa: pósters e información con los que se identifica a los ex integrantes. Y **el MP4 con una sola canción cargada**. 📗 Además: por qué él nunca olvidó. **Es un ángel** (autor, 2026-12-02): el Evento no lo alcanzó.
 - **Relaciones** — Tocho: no se conocían 📗 · Policía del arte: enemigo declarado 📗 · Wason 🔵: enemistados desde 2003, si entra ese personaje.
 
 ## 5. Expresión visual y comportamiento
@@ -79,4 +79,5 @@ Sin riesgo. El chiste es su desproporción entre lo social y lo musical, y va co
 - **Del material original:** único REMEMORANTE, qué guarda, la tapera, el miedo a la policía del arte, la púa en el techo como credencial, el botón y la pared secreta, el material de La Babosa, el MP4 de una sola canción.
 - **Cerradas:** "la tapera" es el término fijo, no "el sucucho" (R3) · la tapera es un lugar real cerca de Pelicurá (locaciones).
 - **Cerradas (2026-12-02, autor):** Palito es un ángel con alas negras; referencia en `output/personajes/npc_palito/referencias/`.
-- **Abierto:** por qué él no olvidó 🔴 (🟡 que sea un ángel podría ser la explicación; falta que el autor lo decida) · si sale de la tapera en el tercer acto (decide el presupuesto de sprites) · si entra Wason y con él la enemistad · orden de escenas: Palito antes o después de la vieja habitación.
+- **Cerradas (2026-12-02, autor):** **por qué él no olvidó: porque es un ángel.** El Evento borró la música de la memoria de los humanos, y a él no lo alcanzó.
+- **Abierto:** ~~por qué él no olvidó 🔴~~ *(cerrado el 2026-12-02: es un ángel)* · si sale de la tapera en el tercer acto (decide el presupuesto de sprites) · si entra Wason y con él la enemistad · orden de escenas: Palito antes o después de la vieja habitación.
