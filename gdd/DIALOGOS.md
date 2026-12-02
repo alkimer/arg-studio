@@ -75,7 +75,7 @@
 | 0 | ¿Te acordás de un tango sobre una carrera de caballos? | `WipiContoTapera` (lo prende *Papá: Hablar*) | — |
 | 2 | Pa, ¿me prestás la camioneta? | `NecesitaTransporte` y NO `PapaPrestoCamioncito` (lo prende *Papá: Hablar*); se apaga en Opción: camioneta, Papá: Hablar | `PapaPrestoCamioncito` = sí *(si `PapaRecuerda` y NO `PapaPrestoCamioncito`)*; apaga opción 2 *(si `PapaRecuerda` y `PapaPrestoCamioncito`)* |
 | 3 | Pa, ¿me prestás el control remoto? | NO `PapaRecuerda` y `SabeControlConPilas` (lo prende *Papá: Hablar*); se apaga en Papá: Hablar | — |
-| 1 | Nada, pa. Seguí mirando. | NO `NecesitaTransporte` y `WipiContoTapera` · o · NO `PapaRecuerda` y NO `WipiContoTapera` · o · `NecesitaTransporte` y `PapaRecuerda` · o · NO `NecesitaTransporte` y `PapaRecuerda` y NO `WipiContoTapera` · o · `NecesitaTransporte` y NO `PapaRecuerda` y `WipiContoTapera` | — |
+| 1 | Nada, pa. Seguí mirando. | siempre | — |
 
 ### Papá: ¿te quedás a escuchar?
 
