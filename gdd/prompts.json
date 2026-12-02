@@ -2646,6 +2646,137 @@
       "imagenes": [
         "output/escenarios/esc_iglesia_lopez_lecube/iglesia-interior-organo.png"
       ]
+    },
+    {
+      "id": "esc_iglesia_lopez_lecube__exterior_nocturno_con_cartel_lopez_lecub",
+      "fecha": "2026-12-02",
+      "etiqueta": "Exterior nocturno con cartel López Lecube",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Edit the supplied full-frame nocturnal hand-painted game background for La Babosa, preserving the entire original image except a small local area in the lower left. Add one exact rural Argentine station-style locality sign from the user's reference design: a long thin rectangular near-black faded charcoal board, no visible border, mounted on two worn slender off-white concrete posts, with widely tracked distressed pale cream uppercase block letters exactly 'LOPEZ LECUBE' on one line, no accent, no other letters or symbols. Place the sign beside the red pickup, immediately to its right on the grass verge, roughly within x=405 to 675 and y=730 to 858 on a 1672x941 output. Both posts meet the same ground plane. Board width close to three quarters of the truck length, height about one seventh of board width, readable at game scale. Subdued moonlit colors, gouache and weathered brushwork, believable contact shadows. The sign can stand in front of the lower facade edge without obscuring the church entry or pickup. Preserve camera, entire wide 1672x941 crop, skies and stars, church tower and walls, illuminated church entrance, paths, ground, exact red pickup and tree. Do not relocate or rescale anything. Keep original lighting and hues. Only change pixels needed for this single sign and its shadows.",
+      "estado": "generado",
+      "job": "exec-b16df4b3-8e92-4dba-9469-6f29190047f1",
+      "imagenes": [
+        "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-04-noche-con-cartel.png"
+      ]
+    },
+    {
+      "id": "esc_iglesia_lopez_lecube__cartel_lopez_lecube_doble_altura",
+      "fecha": "2026-12-02",
+      "etiqueta": "Cartel López Lecube doble altura",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Make a single very localized edit to this exact 1672x941 nighttime La Babosa game background. At lower left beside the red pickup is a charcoal horizontal sign reading exactly LOPEZ LECUBE, no accent. Double the vertical height of the charcoal rectangular signboard itself visibly from about 32 pixels to about 64 pixels and make the letters visibly taller in proportion. Keep signboard width exactly about 180 px, its same horizontal location around x=410 to 590 and its bottom edge near y=786. Extend the top edge upward to about y=722. Keep the same two off-white posts, same base locations. Repaint as subtly weathered dark wood and legible condensed tan block letters: LOPEZ LECUBE. Preserve the original image everywhere else, pixel-aligned, same vehicle, walls, tree, stars, palette, framing and all details. Only change the sign board and the pixels it newly covers. No new props or typography. Full wide image.",
+      "estado": "generado",
+      "job": "exec-b5424d29-6d86-48e4-8c13-8dc6195d3853",
+      "imagenes": [
+        "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-04-noche-cartel-doble-altura.png"
+      ]
+    },
+    {
+      "id": "esc_iglesia_lopez_lecube__01_arco_ciego_cerrado",
+      "fecha": "2026-12-02",
+      "etiqueta": "01-arco-ciego cerrado",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "A precise localized edit of the supplied full-frame hand-painted church interior for La Babosa. Preserve original full 1672x941 widescreen composition and all unedited regions precisely: camera, palette and exposure, organ on left, keyboard, bench and partitura, chandeliers, altar, saints, stained glass, steps, pews and tiled floor. The sole edit is in that small rear wall panel to the RIGHT of the stone retablo, in the bay under the rightmost of the three apse stained glass windows, behind the existing stone balustrade. This is the wall panel with the yellow flag. If needed shift only the yellow flag slightly toward the far right pilaster to clear the little feature. Keep the balustrade in front occluding the lower part as it should. Use a small person-height but narrow architectural feature confined to that panel, painted with the same subdued warm gouache palette and perspective. No other edits, no figures, captions, splits, symbols or modern effects. Add a modest low rounded blind arch outlined by slim worn ochre masonry trim, filled entirely with flat cracked old plaster matching the surrounding wall; the contour is subtle and ornamental, with no handle, hole, or glow.",
+      "estado": "generado",
+      "job": "exec-54c8ed25-f966-40d1-9d70-0f5d82d1e843",
+      "imagenes": [
+        "output/escenarios/esc_iglesia_lopez_lecube/iglesia-interior-01-arco-ciego-cerrado.png"
+      ]
+    },
+    {
+      "id": "esc_iglesia_lopez_lecube__01_arco_ciego_abierto",
+      "fecha": "2026-12-02",
+      "etiqueta": "01-arco-ciego abierto",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "A precise localized edit of the supplied full-frame hand-painted church interior for La Babosa. Preserve original full 1672x941 widescreen composition and all unedited regions precisely: camera, palette and exposure, organ on left, keyboard, bench and partitura, chandeliers, altar, saints, stained glass, steps, pews and tiled floor. The sole edit is in that small rear wall panel to the RIGHT of the stone retablo, in the bay under the rightmost of the three apse stained glass windows, behind the existing stone balustrade. This is the wall panel with the yellow flag. If needed shift only the yellow flag slightly toward the far right pilaster to clear the little feature. Keep the balustrade in front occluding the lower part as it should. Use a small person-height but narrow architectural feature confined to that panel, painted with the same subdued warm gouache palette and perspective. No other edits, no figures, captions, splits, symbols or modern effects. This is the same architecture and viewpoint a moment later. Preserve this exact low stone arch outline and location. Its plaster panel has recessed and slid just aside inside the arch, leaving an opening. Show only the first three worn stone stair treads descending away from the viewer and a faint honey-amber glow from deeper underground. A warm thin seam and discreet light cast just at the edge.",
+      "estado": "generado",
+      "job": "exec-77d18c9f-4266-4d73-820e-50657df9abf9",
+      "imagenes": [
+        "output/escenarios/esc_iglesia_lopez_lecube/iglesia-interior-01-arco-ciego-abierto.png"
+      ]
+    },
+    {
+      "id": "esc_iglesia_lopez_lecube__02_hornacina_cerrado",
+      "fecha": "2026-12-02",
+      "etiqueta": "02-hornacina cerrado",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "A precise localized edit of the supplied full-frame hand-painted church interior for La Babosa. Preserve original full 1672x941 widescreen composition and all unedited regions precisely: camera, palette and exposure, organ on left, keyboard, bench and partitura, chandeliers, altar, saints, stained glass, steps, pews and tiled floor. The sole edit is in that small rear wall panel to the RIGHT of the stone retablo, in the bay under the rightmost of the three apse stained glass windows, behind the existing stone balustrade. This is the wall panel with the yellow flag. If needed shift only the yellow flag slightly toward the far right pilaster to clear the little feature. Keep the balustrade in front occluding the lower part as it should. Use a small person-height but narrow architectural feature confined to that panel, painted with the same subdued warm gouache palette and perspective. No other edits, no figures, captions, splits, symbols or modern effects. Add a low-set round-arched shallow empty saint niche with a thin dusty shelf near the bottom, old ochre trim like the altar, a faded pale silhouette stain on the shallow rear plaster where a small statue once stood. No statue or gap.",
+      "estado": "generado",
+      "job": "exec-e3e8695e-f2d7-4fa3-bb11-ffe30d974ee0",
+      "imagenes": [
+        "output/escenarios/esc_iglesia_lopez_lecube/iglesia-interior-02-hornacina-cerrado.png"
+      ]
+    },
+    {
+      "id": "esc_iglesia_lopez_lecube__02_hornacina_abierto",
+      "fecha": "2026-12-02",
+      "etiqueta": "02-hornacina abierto",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "A precise localized edit of the supplied full-frame hand-painted church interior for La Babosa. Preserve original full 1672x941 widescreen composition and all unedited regions precisely: camera, palette and exposure, organ on left, keyboard, bench and partitura, chandeliers, altar, saints, stained glass, steps, pews and tiled floor. The sole edit is in that small rear wall panel to the RIGHT of the stone retablo, in the bay under the rightmost of the three apse stained glass windows, behind the existing stone balustrade. This is the wall panel with the yellow flag. If needed shift only the yellow flag slightly toward the far right pilaster to clear the little feature. Keep the balustrade in front occluding the lower part as it should. Use a small person-height but narrow architectural feature confined to that panel, painted with the same subdued warm gouache palette and perspective. No other edits, no figures, captions, splits, symbols or modern effects. Keep the exact same niche surround, site and shelf, with the inner rear panel now slid sideways to reveal an entrance. The thin dusty shelf can be just inside at threshold height and clear of the opening. Behind it only the first stone stairs going down, warm amber illumination catching a trace of drifting powder. Grounded, understated atmosphere.",
+      "estado": "generado",
+      "job": "exec-3a45f839-a261-4c97-aee6-e1b2310515fd",
+      "imagenes": [
+        "output/escenarios/esc_iglesia_lopez_lecube/iglesia-interior-02-hornacina-abierto.png"
+      ]
+    },
+    {
+      "id": "esc_iglesia_lopez_lecube__03_arco_pintado_cerrado",
+      "fecha": "2026-12-02",
+      "etiqueta": "03-arco-pintado cerrado",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "A precise localized edit of the supplied full-frame hand-painted church interior for La Babosa. Preserve original full 1672x941 widescreen composition and all unedited regions precisely: camera, palette and exposure, organ on left, keyboard, bench and partitura, chandeliers, altar, saints, stained glass, steps, pews and tiled floor. The sole edit is in that small rear wall panel to the RIGHT of the stone retablo, in the bay under the rightmost of the three apse stained glass windows, behind the existing stone balustrade. This is the wall panel with the yellow flag. If needed shift only the yellow flag slightly toward the far right pilaster to clear the little feature. Keep the balustrade in front occluding the lower part as it should. Use a small person-height but narrow architectural feature confined to that panel, painted with the same subdued warm gouache palette and perspective. No other edits, no figures, captions, splits, symbols or modern effects. Add a barely visible, narrow rounded arch painted flat onto the existing plaster, as a worn ochre line with muted terracotta leaf traces. Completely flat, same plaster running continuously inside and outside; no actual molding, aperture or glow.",
+      "estado": "generado",
+      "job": "exec-46e2a459-4b3f-46aa-98aa-b7edd776690d",
+      "imagenes": [
+        "output/escenarios/esc_iglesia_lopez_lecube/iglesia-interior-03-arco-pintado-cerrado.png"
+      ]
+    },
+    {
+      "id": "esc_iglesia_lopez_lecube__03_arco_pintado_abierto",
+      "fecha": "2026-12-02",
+      "etiqueta": "03-arco-pintado abierto",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "A precise localized edit of the supplied full-frame hand-painted church interior for La Babosa. Preserve original full 1672x941 widescreen composition and all unedited regions precisely: camera, palette and exposure, organ on left, keyboard, bench and partitura, chandeliers, altar, saints, stained glass, steps, pews and tiled floor. The sole edit is in that small rear wall panel to the RIGHT of the stone retablo, in the bay under the rightmost of the three apse stained glass windows, behind the existing stone balustrade. This is the wall panel with the yellow flag. If needed shift only the yellow flag slightly toward the far right pilaster to clear the little feature. Keep the balustrade in front occluding the lower part as it should. Use a small person-height but narrow architectural feature confined to that panel, painted with the same subdued warm gouache palette and perspective. No other edits, no figures, captions, splits, symbols or modern effects. At exact site and size of the painted arch, restore its warm terracotta and ochre pigment and show the originally flat center giving way to a small deep stone corridor with quiet honey-amber light at the far end. The painted ornament is still recognizable at the edges. A tactile painterly depth illusion, restrained soft warm rim, no sci-fi ring, sparks or bright wash.",
+      "estado": "generado",
+      "job": "exec-4a91fbbd-48d5-425b-afba-c58e2b02e7c8",
+      "imagenes": [
+        "output/escenarios/esc_iglesia_lopez_lecube/iglesia-interior-03-arco-pintado-abierto.png"
+      ]
+    },
+    {
+      "id": "esc_iglesia_lopez_lecube__cartel_lopez_lecube_en_perspectiva",
+      "fecha": "2026-12-02",
+      "etiqueta": "Cartel López Lecube en perspectiva",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Locally edit ONLY the existing large raised LOPEZ LECUBE sign beside the pickup, preserving the supplied full-frame nighttime La Babosa gouache background. Keep the sign exactly this approved size, center position, height and relationship to the red pickup. Change its orientation in depth only: the sign is currently head-on like a flat label; rotate it around its vertical axis about 20 degrees to match the oblique three-quarter perspective of the nearby truck. The board's left end is farther back in the scene and its right end slightly nearer the viewer, like the longitudinal line of the truck from its rear left toward its nose at right. Visibly slope the top and bottom edges gently DOWN toward the right in image space, with a slightly deeper right edge and the right post slightly longer and its foot a few pixels lower on the grass than the left post's foot. Keep the posts upright in world space, no crooked diagonal posts. Maintain approximately the original visible width (~290 px), its long rectangular proportions, and the same center around (495,727) by compensating locally for foreshortening. The ivory, hand-painted bold letters follow the same perspective plane as the board and read exactly 'LOPEZ LECUBE', no accent. Keep the original weathered wood and the two chipped pale posts and their shadows. Preserve every other feature, truck, church, framing, tree, sky, grass and color. Return same 1672x941 image.",
+      "estado": "generado",
+      "job": "exec-293e29f5-d8a6-44ff-abb0-03b67059232e",
+      "imagenes": [
+        "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-04-noche-cartel-en-perspectiva.png"
+      ]
+    },
+    {
+      "id": "esc_iglesia_lopez_lecube__cartel_con_giro_sutil",
+      "fecha": "2026-12-02",
+      "etiqueta": "Cartel con giro sutil",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Edit image 1, the approved raised sign size and position, with an extremely subtle localized correction. Image 2 only shows the original painted landscape that should be preserved. Image 1's LOPEZ LECUBE board is currently head-on. Give it just a tiny natural three-quarter turn in depth, corresponding to the long side of the pickup, consistent with a real long rectangular sign upright on two posts. Keep approved board extent approximately x=350–645 and y=700–752. Keep top and bottom long edges almost PARALLEL, both sloping down only 6 to 8 pixels left to right for the entire 290 px width. The left and right ends must be almost the same height (around 50px), absolutely no visible wedge. Pale weather-worn upright posts with plausible footing in grass. No bulky bevel, no 3D letters, no facade-style decorative frame, no dark outline around letters. It is the actual Argentine rural sign: plain thin matte dark charcoal board and flat worn warm off-white uppercase letters on a single line, exactly LOPEZ LECUBE. Match the same painterly scale, lighting, and slight texture that the reference image has. Do not redraw the sky, church, stars, road, grass, trees or truck; confine edits to the board and immediate post areas. Keep entire original wide composition.",
+      "estado": "generado",
+      "nota": "Revisión del giro exagerado y del canto grueso de la versión anterior.",
+      "job": "exec-8180133f-2879-4e6e-ae8d-b97d887f91d9",
+      "imagenes": [
+        "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-04-noche-cartel-giro-sutil.png"
+      ]
     }
   ]
 }
