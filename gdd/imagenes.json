@@ -1747,5 +1747,41 @@
     "modelo": "ImageGen",
     "job": "exec-556d9068-6a69-4834-aceb-9afad1929271",
     "embebido": true
+  },
+  "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-04-lateral-noche-estrellada.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Create one full-width 16:9 2D point-and-click game background for La Babosa. Strictly use the attached fifth/final photo, the wide starry night photo, as the camera and composition reference. It is ground-level, angled upward, strongly side-on three-quarter, NOT a frontal view. The long side of the original López Lecube church dominates the frame, visibly receding from lower center-right toward lower left, with a continuous two-storey rhythm of high windows above dark green arched doors. The tall SINGLE domed bell tower rises from the near front end on the right, about 61% across the frame; its narrow adjacent front face is seen edge-on and faces right, with a readable arched wooden entrance and stone steps; do not turn its facade toward camera. Cross fully visible. Preserve the large tree framing the right edge and meaningful open grassy foreground, slightly widen horizontally for gameplay. Use the other attached photos only as architecture reference, particularly roof, stone and proportions. Park Cristian's same rusty red vintage American pickup (1960s, chipped faded red paint, cream roof, pale rectangular grille with round headlights, open short red bed, from our preceding game options) in the lower LEFT on the roadside, fully visible and naturally sized relative to the church, with a contact shadow. No other vehicle. A clear walkable ground route from bottom center to the church door to its right, no blocking gates. LA BABOSA art direction: hand-painted 2D gouache, layered visible brush strokes, worn stone, richly observed rural Pampas; cool teal and indigo against amber accents, readable materials and silhouettes. No UI, captions, logo, characters, photography or 3D. All three options keep this same camera. Starry indigo night, directly inspired by the reference. A sparse beautiful field of hand-painted stars, subtle cool teal moonlight on the side wall, very small warm light near the entrance, headlights off. Quiet nocturnal arrival.",
+    "prompt_origen": "el historial de prompts (04-lateral-noche-estrellada)",
+    "prompt_id": "esc_iglesia_lopez_lecube__04_lateral_noche_estrellada",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-88a2bdc2-5d35-425c-930a-80b8da8cb34e",
+    "embebido": true
+  },
+  "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-05-lateral-ultimo-sol.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Create one full-width 16:9 2D point-and-click game background for La Babosa. Strictly use the attached fifth/final photo, the wide starry night photo, as the camera and composition reference. It is ground-level, angled upward, strongly side-on three-quarter, NOT a frontal view. The long side of the original López Lecube church dominates the frame, visibly receding from lower center-right toward lower left, with a continuous two-storey rhythm of high windows above dark green arched doors. The tall SINGLE domed bell tower rises from the near front end on the right, about 61% across the frame; its narrow adjacent front face is seen edge-on and faces right, with a readable arched wooden entrance and stone steps; do not turn its facade toward camera. Cross fully visible. Preserve the large tree framing the right edge and meaningful open grassy foreground, slightly widen horizontally for gameplay. Use the other attached photos only as architecture reference, particularly roof, stone and proportions. Park Cristian's same rusty red vintage American pickup (1960s, chipped faded red paint, cream roof, pale rectangular grille with round headlights, open short red bed, from our preceding game options) in the lower LEFT on the roadside, fully visible and naturally sized relative to the church, with a contact shadow. No other vehicle. A clear walkable ground route from bottom center to the church door to its right, no blocking gates. LA BABOSA art direction: hand-painted 2D gouache, layered visible brush strokes, worn stone, richly observed rural Pampas; cool teal and indigo against amber accents, readable materials and silhouettes. No UI, captions, logo, characters, photography or 3D. All three options keep this same camera. Final moments of sunset: ochre light grazing the length of the nave, muted violet and slate-blue sky, copper outlines on tower and bare tree, long cool shadows toward the playable foreground. Same camera and placements.",
+    "prompt_origen": "el historial de prompts (05-lateral-ultimo-sol)",
+    "prompt_id": "esc_iglesia_lopez_lecube__05_lateral_ultimo_sol",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-30c4cb92-6688-4074-905a-f3c544578de2",
+    "embebido": true
+  },
+  "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-06-lateral-despues-de-la-lluvia.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Create one full-width 16:9 2D point-and-click game background for La Babosa. Strictly use the attached fifth/final photo, the wide starry night photo, as the camera and composition reference. It is ground-level, angled upward, strongly side-on three-quarter, NOT a frontal view. The long side of the original López Lecube church dominates the frame, visibly receding from lower center-right toward lower left, with a continuous two-storey rhythm of high windows above dark green arched doors. The tall SINGLE domed bell tower rises from the near front end on the right, about 61% across the frame; its narrow adjacent front face is seen edge-on and faces right, with a readable arched wooden entrance and stone steps; do not turn its facade toward camera. Cross fully visible. Preserve the large tree framing the right edge and meaningful open grassy foreground, slightly widen horizontally for gameplay. Use the other attached photos only as architecture reference, particularly roof, stone and proportions. Park Cristian's same rusty red vintage American pickup (1960s, chipped faded red paint, cream roof, pale rectangular grille with round headlights, open short red bed, from our preceding game options) in the lower LEFT on the roadside, fully visible and naturally sized relative to the church, with a contact shadow. No other vehicle. A clear walkable ground route from bottom center to the church door to its right, no blocking gates. LA BABOSA art direction: hand-painted 2D gouache, layered visible brush strokes, worn stone, richly observed rural Pampas; cool teal and indigo against amber accents, readable materials and silhouettes. No UI, captions, logo, characters, photography or 3D. All three options keep this same camera. Blue hour just after rain. Layered storm clouds clearing above the flat horizon, wet dirt and cobbles with subdued teal reflections and sparse shallow puddles, a small amber practical at the door reflecting faintly along the path. Same camera and placements.",
+    "prompt_origen": "el historial de prompts (06-lateral-despues-de-la-lluvia)",
+    "prompt_id": "esc_iglesia_lopez_lecube__06_lateral_despues_de_la_lluvia",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-0b300a42-d44f-4998-b4f8-9b5b4b1db3bd",
+    "embebido": true
   }
 }
