@@ -41,7 +41,8 @@
 
 ## 5. Expresión visual y comportamiento
 
-- **Rasgo físico distintivo** 📗 — Viejo rockero. 🟡 Silueta: flaco, encorvado, ropa de campo sobre una remera de banda gastadísima que **es la única prenda que cuida**. Y la **púa colgada del techo** como credencial: es un objeto de la escena, no de su cuerpo, y es el mejor detalle del material.
+- **Rasgo físico distintivo** 📗 — **Un ángel con alas negras** (autor, 2026-12-02). Rockero de pelo largo y oscuro, bigote, gorro negro, anteojos de sol, remera negra de banda sin mangas, jean oscuro con la botamanga doblada y borcegos negros. Las alas son enormes, de plumas negras, y le duplican el ancho de la silueta. La **púa colgada del techo** sigue siendo su credencial: es un objeto de la escena, no de su cuerpo.
+  - ~~🟡 Silueta: flaco, encorvado, ropa de campo sobre una remera de banda gastadísima que es la única prenda que cuida.~~ *(reemplazado el 2026-12-02 por el ángel de alas negras)*
 - **Lenguaje corporal y postura** 🟡 — En reposo: mirando hacia la puerta, nunca hacia el interlocutor. Escucha de perfil.
 - **Tics / gestos característicos** 🟡 — Limpia con la manga cualquier superficie antes de apoyar algo. Y se toca el bolsillo donde guarda el MP4 cada vez que se pone nervioso.
 
@@ -62,7 +63,8 @@
 
 - **Sprites necesarios** — Walk cycle si sale de la tapera (ver estado 3, sin decidir). Si no sale, basta NPC fijo: ahorro real.
 - **Hoja de expresiones** — Sí: desconfianza, euforia de coleccionista, pánico, ternura.
-- **Referencia canónica** 🔴 — pendiente de la guía de arte.
+- **Referencia canónica** 📗 — [Palito, ángel con alas negras · referencia del autor](../../output/personajes/npc_palito/referencias/palito-angel-alas-negras-ref.png) (2026-12-02). Es una foto de referencia de vestuario, pose y alas, no arte final: el sprite se hace en el estilo de la Guía de arte de `historia_macro.md`.
+- **Ojo con el presupuesto de sprites:** las alas abiertas ocupan casi tres veces el ancho del cuerpo. Para un NPC fijo conviene una pose con las alas plegadas y otra abierta para el momento de la revelación.
 
 ## 8. Anti-referencias
 
@@ -76,4 +78,5 @@ Sin riesgo. El chiste es su desproporción entre lo social y lo musical, y va co
 
 - **Del material original:** único REMEMORANTE, qué guarda, la tapera, el miedo a la policía del arte, la púa en el techo como credencial, el botón y la pared secreta, el material de La Babosa, el MP4 de una sola canción.
 - **Cerradas:** "la tapera" es el término fijo, no "el sucucho" (R3) · la tapera es un lugar real cerca de Pelicurá (locaciones).
-- **Abierto:** por qué él no olvidó 🔴 · si sale de la tapera en el tercer acto (decide el presupuesto de sprites) · si entra Wason y con él la enemistad · orden de escenas: Palito antes o después de la vieja habitación.
+- **Cerradas (2026-12-02, autor):** Palito es un ángel con alas negras; referencia en `output/personajes/npc_palito/referencias/`.
+- **Abierto:** por qué él no olvidó 🔴 (🟡 que sea un ángel podría ser la explicación; falta que el autor lo decida) · si sale de la tapera en el tercer acto (decide el presupuesto de sprites) · si entra Wason y con él la enemistad · orden de escenas: Palito antes o después de la vieja habitación.

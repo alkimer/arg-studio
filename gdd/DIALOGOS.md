@@ -182,4 +182,4 @@
 | 55 | `MapaMarcoLoDeJim` | CasaPadresCristianFrente/Ir al pueblo: abrir mapa, EstacionFelipeSola/Ir al pueblo: abrir mapa, EstacionFelipeSola/Tanque: Wipi y mapa, assets/Debug_Hito_LopezLecube | CasaPadresCristianFrente/Ir al pueblo: abrir mapa, EstacionFelipeSola/Ir al pueblo: abrir mapa |  |
 | 56 | `MapaMarcoLopezLecube` | assets/Debug_Hito_LopezLecube, assets/Examinar_mapa_grande, assets/MapaGrande_mostrar_LopezLecube | assets/Examinar_mapa_grande |  |
 | 57 | `MapaMarcoTapera` | assets/Debug_Hito_LopezLecube, assets/Examinar_mapa_grande | assets/Examinar_mapa_grande |  |
-| 58 | `EnLopezLecube` | IglesiaLopezLecubeExterior/Cutscene: OnStart, IglesiaLopezLecubeInterior/Cutscene: OnStart, assets/Debug_Hito_LopezLecube, assets/Inventario_reponer | assets/Examinar_mapa_grande, assets/MapaGrande_LopezLecube |  |
+| 58 | `EnLopezLecube` | CasaPadresCristianFrente/Camioneta: Usar, IglesiaLopezLecubeExterior/Cutscene: OnStart, IglesiaLopezLecubeInterior/Cutscene: OnStart, assets/Debug_Hito_LopezLecube, assets/Inventario_reponer | assets/Examinar_mapa_grande, assets/MapaGrande_LopezLecube |  |

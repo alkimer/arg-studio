@@ -162,7 +162,7 @@ miembro están descartados.
 | `npc_captador` | El captador del BAR 27 | Noquea y embolsa a Tocho antes de que lo manden al cielo de los oficinistas | — | Ver ficha |
 | `npc_chofer_ambulancia` | El chofer de la ambulancia | Lleva muertos «exclusivamente»; atiende además la estación de Felipe Solá | En la morgue, solo por el intercomunicador; en la estación, el que hay que sacar de al lado del tanque | Ver `secundarios.md` |
 | `npc_juan_perez` | Juan Pérez | El cuerpo de la camilla de al lado, que va a Darregueira | Cristian se hace pasar por él con su ficha | — |
-| `npc_palito` | Palito | REMEMORANTE, guardián del arsenal de La Babosa en La Tapera | Instrumentos, material de la banda, reconoce a Tocho por la púa | Viejo rockero |
+| `npc_palito` | Palito | REMEMORANTE, guardián del arsenal de La Babosa en La Tapera | Instrumentos, material de la banda, reconoce a Tocho por la púa | Viejo rockero; un ángel con alas negras |
 | `npc_el_cabeza` | El Cabeza | Dueño de La Sede, memoria de Felipe Solá | Le dice a Tocho que Axel murió y dónde está la lápida | 🟡 |
 
 - 🔥 **Abierto y bloqueante para publicar:** **los cinco del BAR 27** (Kurt Cobain, Jimi Hendrix, Janis Joplin,
@@ -414,6 +414,7 @@ siguen en pie:
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-12-02 — **Palito es un ángel con alas negras (autor).** Pelo largo, bigote, gorro, anteojos de sol, remera de banda sin mangas, jean y borcegos. Referencia: `output/personajes/npc_palito/referencias/palito-angel-alas-negras-ref.png`. Queda abierto si eso explica por qué él no olvidó.
 - 2026-12-02 — **Iglesia de López Lecube, interior (autor):** escena `IglesiaLopezLecubeInterior` con el fondo `iglesia-interior-01-arco-ciego-cerrado`; se entra por la puerta del exterior y `Ir` afuera vuelve a ella. Hotspots con textos: órgano (de fuelle, teclas numeradas), partitura del atril (*Por una cabeza* con el final tapado por cera), banco, lámpara y altar prendidos («o no estoy solo»), araña, vitrales (sin Santa Cecilia), arco ciego (siembra la entrada secreta), banderas, crucifijo, bancos. El minijuego del órgano queda para después.
 - 2026-12-02 — **Iglesia de López Lecube, exterior (autor):** escena `IglesiaLopezLecubeExterior` con el fondo `iglesia-exterior-06-lateral-despues-de-la-lluvia` (noche, el farol de la puerta ilumina a Cristian). Se llega en la camioneta: tras «López Lecube, allá vamos.» el mapa grande muestra la púa viajando. Hotspots: iglesia (Mirar: «La increíble iglesia de López Lecube, en el medio de la nada.») y puerta (Usar camina a los escalones; el interior es lo próximo). Global nueva `EnLopezLecube`: el mapa grande pone la púa en López Lecube.
 - 2026-12-02 — **Tanque de combustible de la camioneta (autor):** hotspot `tanque-combustible-camioneta` en el frente de la casa. `Mirar`: no tiene tapa, el papá le puso un trapo, «una especie de molotov gigante». El bidón con gasoil se usa con el tanque (o con la camioneta): Cristian camina hasta el tanque y carga (`CamionetaConGasoil`).

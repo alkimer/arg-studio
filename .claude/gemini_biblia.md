@@ -135,3 +135,5 @@ autor.
 - **Antes de proponer, chequeá esta lista y `gdd/historia_macro.md`.** Si algo de lo que te mandan
   contradice esto, avisá la contradicción en vez de elegir un lado.
 
+
+**Palito es un ángel con alas negras (autor, 2026-12-02):** rockero de pelo largo, bigote, gorro, anteojos de sol, remera de banda sin mangas, jean y borcegos, con alas enormes de plumas negras. Ya no es el viejo flaco y encorvado con ropa de campo. Referencia: `output/personajes/npc_palito/referencias/palito-angel-alas-negras-ref.png`.
