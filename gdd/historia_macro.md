@@ -437,6 +437,11 @@ siguen en pie:
 - 2026-12-02 — **El teléfono del kiosco suena con letras, no con subtítulo:** el «¡RIIIINNG!» se encimaba con los
   textos del chofer y de Cristian. Ahora son letras de historieta **RIIING!** que tiemblan saliendo de la puerta y
   de la ventana del kiosco, prendidas solo durante cada timbrazo (igual en inglés y en español).
+- 2026-12-02 — **Ajustes de la tarde (autor):** el número equivocado solo da ocupado, sin pista; las teclas del
+  teléfono no se resaltan; Wipi se ve en pantalla cuando habla durante la llamada; en el mapa grande, si Cristian no
+  quiere o no puede ir a un destino lo dice sin cerrar el mapa; opción nueva con Jim y Frames: tienen las mismas
+  zapatillas porque estaban dos por uno; y **todo destino que se habilita en un mapa se marca una sola vez con un
+  círculo de grafiti** (lo de Jim en el mapa del pueblo, López Lecube y La Tapera en el mapa grande).
 - 2026-12-01 — **Diálogo de Wipi en nube Brasa:** la nube se mantiene animada mientras habla,
   desprende volutas y se disuelve por completo en humo al terminar. El texto del diálogo se retira al
   iniciar el cierre. Ver [la ficha de Wipi](personajes/npc_wip.md#7-estados-y-assets).

@@ -55,6 +55,7 @@
 | 4 | ¿Y el teléfono de la vereda? | `JimSaludado` | — |
 | 5 | ¿Y esa moto? | `JimSaludado` | — |
 | 7 | Jim, ¿me prestás la moto? | NO `JimPidioMoto` y `JimSaludado` y `NecesitaTransporte` (lo prende *Jim y Frames: Hablar*); se apaga en Jim y Frames: Hablar, Opción Jim: prestame la moto | `JimPidioMoto` = sí; apaga opción 7 *(si `JimPidioMoto`)* |
+| 8 | ¿Por qué tienen las mismas zapatillas? | `JimSaludado` | — |
 | 6 | Me voy yendo. | `JimSaludado` | — |
 
 ## CasaPadresCristianFrente
@@ -75,7 +76,7 @@
 | 0 | ¿Te acordás de un tango sobre una carrera de caballos? | `WipiContoTapera` (lo prende *Papá: Hablar*) | — |
 | 2 | Pa, ¿me prestás la camioneta? | `NecesitaTransporte` y NO `PapaPrestoCamioncito` (lo prende *Papá: Hablar*); se apaga en Opción: camioneta, Papá: Hablar | `PapaPrestoCamioncito` = sí *(si `PapaRecuerda` y NO `PapaPrestoCamioncito`)*; apaga opción 2 *(si `PapaRecuerda` y `PapaPrestoCamioncito`)* |
 | 3 | Pa, ¿me prestás el control remoto? | NO `PapaRecuerda` y `SabeControlConPilas` (lo prende *Papá: Hablar*); se apaga en Papá: Hablar | — |
-| 1 | Nada, pa. Seguí mirando. | siempre | — |
+| 1 | Nada, pa. Seguí mirando. | NO `NecesitaTransporte` · o · `NecesitaTransporte` y `PapaRecuerda` · o · `NecesitaTransporte` y NO `PapaPrestoCamioncito` y NO `PapaRecuerda` y NO `SabeControlConPilas` · o · `NecesitaTransporte` y `PapaPrestoCamioncito` y NO `PapaRecuerda` y NO `WipiContoTapera` · o · `NecesitaTransporte` y NO `PapaRecuerda` y `SabeControlConPilas` y `WipiContoTapera` · o · `NecesitaTransporte` y `PapaPrestoCamioncito` y NO `PapaRecuerda` y NO `SabeControlConPilas` y `WipiContoTapera` · o · `NecesitaTransporte` y NO `PapaPrestoCamioncito` y NO `PapaRecuerda` y `SabeControlConPilas` y NO `WipiContoTapera` | — |
 
 ### Papá: ¿te quedás a escuchar?
 
@@ -178,3 +179,6 @@
 | 52 | `WipiPistaTema` | assets/WipiHUD_Pista | assets/WipiHUD_Pista |  |
 | 53 | `WipiPistaNivel` | assets/WipiHUD_Pista | assets/WipiHUD_Pista |  |
 | 54 | `DigitosDiscados` | CasaJimExterior/Telefono publico: Usar, assets/Telefono_Tecla_0, assets/Telefono_Tecla_1, assets/Telefono_Tecla_2, assets/Telefono_Tecla_3, assets/Telefono_Tecla_4, assets/Telefono_Tecla_5, assets/Telefono_Tecla_6, assets/Telefono_Tecla_7, assets/Telefono_Tecla_8, assets/Telefono_Tecla_9, assets/Telefono_Tecla_asterisco, assets/Telefono_Tecla_numeral | assets/Telefono_Tecla_0, assets/Telefono_Tecla_1, assets/Telefono_Tecla_2, assets/Telefono_Tecla_3, assets/Telefono_Tecla_4, assets/Telefono_Tecla_5, assets/Telefono_Tecla_6, assets/Telefono_Tecla_7, assets/Telefono_Tecla_8, assets/Telefono_Tecla_9, assets/Telefono_Tecla_asterisco, assets/Telefono_Tecla_numeral |  |
+| 55 | `MapaMarcoLoDeJim` | CasaPadresCristianFrente/Ir al pueblo: abrir mapa, EstacionFelipeSola/Ir al pueblo: abrir mapa, EstacionFelipeSola/Tanque: Wipi y mapa | CasaPadresCristianFrente/Ir al pueblo: abrir mapa, EstacionFelipeSola/Ir al pueblo: abrir mapa |  |
+| 56 | `MapaMarcoLopezLecube` | assets/Examinar_mapa_grande, assets/MapaGrande_mostrar_LopezLecube | assets/Examinar_mapa_grande |  |
+| 57 | `MapaMarcoTapera` | assets/Examinar_mapa_grande | assets/Examinar_mapa_grande |  |
