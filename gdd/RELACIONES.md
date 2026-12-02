@@ -157,6 +157,7 @@
 | `item_etiqueta_juan_perez` | ⚫ | `pz_cambio_de_etiqueta` | — |
 | `item_gallo` | ⚫ | — | — |
 | `item_gibson` | 🟡 | `pz_la_tablatura` | — |
+| `item_inventario_flight_case` | 🟢 | — | — |
 | `item_la_babosa_banda` | 🟢 | — | — |
 | `item_llaves_camioncito` | ⚫ | — | — |
 | `item_llaves_casa` | ⚫ | — | — |

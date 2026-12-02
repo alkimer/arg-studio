@@ -1539,5 +1539,153 @@
     "herramienta": "imagegen",
     "job": "exec-4888977c-34c0-4d4d-b112-80ed0246797d",
     "embebido": true
+  },
+  "output/escenarios/esc_casa_padres_cristian_frente/paredoncito-izquierdo-transparente.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Make a background erasure mask edit to the attached exact wide image. Think of the original as a locked layer, do not draw a new object. Return the full 1672×941 landscape composition with all pixels transparent except for the existing low garden wall in the lower LEFT, at approximately x=40 to 555 and y=507 to 705. This is an overlay for the precise existing geometry from the source. The left post stays at (40–120,513–703), and the right post at (489–555,508–679). Retain the diagonal ground edge that rises from the left towards the right, the slight sloping rail already visible, the exact original decorative wrought iron, cream paint and dark blue-gray skirting lit by sunset. Never straighten the rails, center the asset, enlarge it, or change the perspective. Keep it small and positioned in the lower left of the full transparent canvas. All other pixels, including the entire house, street, truck, bushes and the openings between the wrought iron bars, are fully transparent. The width of the isolated wall must be about 30% of the entire output canvas.",
+    "prompt_origen": "el historial de prompts (Paredoncito izquierdo · capa transparente)",
+    "prompt_id": "esc_casa_padres_cristian_frente__paredoncito_izquierdo_capa_transparente",
+    "herramienta": "imagegen",
+    "job": "exec-1eefa349-d68c-4a9d-9673-4e091ba1bad5",
+    "embebido": true
+  },
+  "output/inventario/inventario-flight-case-tres-propuestas.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Create a high-resolution portrait concept comparison sheet showing THREE clearly different clickable inventory UI art directions for LA BABOSA, a hand-painted 2D Argentine rock adventure game. Stack three distinct full-width rectangular OPEN musician road flight cases vertically as three independent alternatives, equally sized. Each is around 3.3:1 aspect ratio, shallow briefcase, overhead orthographic bird's-eye from DIRECTLY ABOVE, as the player would see it, without trapezoid or isometric distortion. Open lid lies flat and faces toward the top edge, show only the narrow practical lid area so main object tray occupies most of the interface. Cases look like authentic touring gear: aluminum extrusion, riveted steel ball corners, recessed latches, low front handle and believable wear. All objects must rest INSIDE the tray on its lining, with small painted contact shadows. Arrange the same six separately spaced and easily recognizable game items inside EACH case: weathered dark pocket MP3 player with tiny display and a vivid yellow lightning button, worn brown wallet, folded yellow paper road map, ivory creased paper napkin from a bar, scuffed dark TV remote control, two AA batteries side by side treated as one item. Keep front/top shapes readable with breathing room and at the same visual scale. Flat-color hand-painted matte gouache, dry brush accents, fine charcoal contours, well-read silhouettes, warm-neutral ambient lighting and a restrained but saturated accent color. \nTOP DESIGN: classic black phenolic touring case, black charcoal foam cut in a single row of six universal rectangular recesses, one object per bay. Broad cool silver hardware, very clear ordered geometry, slots roomy with shallow depth.\nMIDDLE DESIGN: battered burgundy-painted plywood road case, tarnished silver rails, warm dark red felt bed, one large OPEN UNDIVIDED tray, all six objects resting naturally at slight angles in a single loosely arranged row, recognizable and separated, touches of folded gray gaffer tape on the metal border. The most handmade and rebellious design.\nBOTTOM DESIGN: deep petrol blue-green road case with aged silver hardware and olive interior, asymmetrical functional organizer: one large open bay left for map and napkin, a broad central open compartment for MP3 player and remote, narrow removable accessories tray right for wallet and batteries. Three distinct zones, all objects fully visible, air between them.\nA consistent neutral dark studio background visible only in narrow gaps between the three concepts. All three cases fully in frame, each nearly the full canvas width. Art direction sheet only. No text, captions, numbers, logos, title, labels, extra controls, scene background, hands or decoration surrounding the cases. Professional graphic adventure game UI artwork, not photographic, not generic RPG.",
+    "prompt_origen": "el historial de prompts (Inventario flight case · tres propuestas)",
+    "prompt_id": "interfaz_inventario__inventario_flight_case_tres_propuestas",
+    "herramienta": "imagegen",
+    "job": "exec-e0ffc80e-7e4b-44af-80b9-c5caca1737af",
+    "embebido": true
+  },
+  "output/inventario/flight-case-negro/flight-case-4-huecos.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Create a single finished game UI sprite, extracting the UPPER BLACK flight-case design from the reference sheet, remove every item, and make it a rigid front-on orthographic overhead tray. Isolated on fully transparent alpha. Wide landscape image. Use ONLY the black-and-silver touring case style: charcoal black foam with exactly FIVE identical deep rectangular EMPTY item wells evenly spaced in a SINGLE horizontal row, black case with brushed steel trim and reinforced corners. The central third is plain unbroken horizontal rails and uniform dark foam dividers, consistently lit. The top and bottom long steel rails are geometrically straight and truly horizontal, with constant vertical thickness all the way through, for automated cropping and seamless tiling. The five recesses must line up at exactly the same heights. The enclosure has silver ball corners only at its four extreme external corners. Put hardware, if any, on the OUTSIDE narrow left and right end faces only. Absolutely no handles or latches or hinges interrupting the top and bottom rail anywhere. No items, text, floor, shadow, no decorations beyond the weathered texture and corner rivets. Near-black hand painted foam texture, edge highlights in worn silver, match the angle and color of the top case. Centered object, its width fills 90% of canvas, silhouette is about 4:1. Keep the actual rail perfectly straight and horizontal even if textures have character.",
+    "prompt_origen": "el historial de prompts (Flight case negro modular)",
+    "prompt_id": "interfaz_inventario__flight_case_negro_modular",
+    "herramienta": "imagegen",
+    "job": "exec-f980cd76-ace7-4ffc-8d27-0c305bb7f07e",
+    "embebido": true
+  },
+  "output/inventario/flight-case-negro/flight-case-izquierda.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "prompt": "Create a single finished game UI sprite, extracting the UPPER BLACK flight-case design from the reference sheet, remove every item, and make it a rigid front-on orthographic overhead tray. Isolated on fully transparent alpha. Wide landscape image. Use ONLY the black-and-silver touring case style: charcoal black foam with exactly FIVE identical deep rectangular EMPTY item wells evenly spaced in a SINGLE horizontal row, black case with brushed steel trim and reinforced corners. The central third is plain unbroken horizontal rails and uniform dark foam dividers, consistently lit. The top and bottom long steel rails are geometrically straight and truly horizontal, with constant vertical thickness all the way through, for automated cropping and seamless tiling. The five recesses must line up at exactly the same heights. The enclosure has silver ball corners only at its four extreme external corners. Put hardware, if any, on the OUTSIDE narrow left and right end faces only. Absolutely no handles or latches or hinges interrupting the top and bottom rail anywhere. No items, text, floor, shadow, no decorations beyond the weathered texture and corner rivets. Near-black hand painted foam texture, edge highlights in worn silver, match the angle and color of the top case. Centered object, its width fills 90% of canvas, silhouette is about 4:1. Keep the actual rail perfectly straight and horizontal even if textures have character.",
+    "prompt_origen": "el historial de prompts (Flight case negro modular)",
+    "prompt_id": "interfaz_inventario__flight_case_negro_modular",
+    "herramienta": "imagegen",
+    "job": "exec-f980cd76-ace7-4ffc-8d27-0c305bb7f07e",
+    "embebido": true
+  },
+  "output/inventario/flight-case-negro/flight-case-modulo.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "prompt": "Create a single finished game UI sprite, extracting the UPPER BLACK flight-case design from the reference sheet, remove every item, and make it a rigid front-on orthographic overhead tray. Isolated on fully transparent alpha. Wide landscape image. Use ONLY the black-and-silver touring case style: charcoal black foam with exactly FIVE identical deep rectangular EMPTY item wells evenly spaced in a SINGLE horizontal row, black case with brushed steel trim and reinforced corners. The central third is plain unbroken horizontal rails and uniform dark foam dividers, consistently lit. The top and bottom long steel rails are geometrically straight and truly horizontal, with constant vertical thickness all the way through, for automated cropping and seamless tiling. The five recesses must line up at exactly the same heights. The enclosure has silver ball corners only at its four extreme external corners. Put hardware, if any, on the OUTSIDE narrow left and right end faces only. Absolutely no handles or latches or hinges interrupting the top and bottom rail anywhere. No items, text, floor, shadow, no decorations beyond the weathered texture and corner rivets. Near-black hand painted foam texture, edge highlights in worn silver, match the angle and color of the top case. Centered object, its width fills 90% of canvas, silhouette is about 4:1. Keep the actual rail perfectly straight and horizontal even if textures have character.",
+    "prompt_origen": "el historial de prompts (Flight case negro modular)",
+    "prompt_id": "interfaz_inventario__flight_case_negro_modular",
+    "herramienta": "imagegen",
+    "job": "exec-f980cd76-ace7-4ffc-8d27-0c305bb7f07e",
+    "embebido": true
+  },
+  "output/inventario/flight-case-negro/flight-case-derecha.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "prompt": "Create a single finished game UI sprite, extracting the UPPER BLACK flight-case design from the reference sheet, remove every item, and make it a rigid front-on orthographic overhead tray. Isolated on fully transparent alpha. Wide landscape image. Use ONLY the black-and-silver touring case style: charcoal black foam with exactly FIVE identical deep rectangular EMPTY item wells evenly spaced in a SINGLE horizontal row, black case with brushed steel trim and reinforced corners. The central third is plain unbroken horizontal rails and uniform dark foam dividers, consistently lit. The top and bottom long steel rails are geometrically straight and truly horizontal, with constant vertical thickness all the way through, for automated cropping and seamless tiling. The five recesses must line up at exactly the same heights. The enclosure has silver ball corners only at its four extreme external corners. Put hardware, if any, on the OUTSIDE narrow left and right end faces only. Absolutely no handles or latches or hinges interrupting the top and bottom rail anywhere. No items, text, floor, shadow, no decorations beyond the weathered texture and corner rivets. Near-black hand painted foam texture, edge highlights in worn silver, match the angle and color of the top case. Centered object, its width fills 90% of canvas, silhouette is about 4:1. Keep the actual rail perfectly straight and horizontal even if textures have character.",
+    "prompt_origen": "el historial de prompts (Flight case negro modular)",
+    "prompt_id": "interfaz_inventario__flight_case_negro_modular",
+    "herramienta": "imagegen",
+    "job": "exec-f980cd76-ace7-4ffc-8d27-0c305bb7f07e",
+    "embebido": true
+  },
+  "output/inventario/flight-case-negro/perspectiva/flight-case-4-huecos.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Revise the attached black modular touring flight case sprite for La Babosa. Keep exactly four equal pitch empty foam wells in a single row, the black charcoal foam, worn black phenolic outer shell, brushed silver edging and corner balls. Essential change: show an oblique overhead front view, camera aimed down at about 65 degrees below horizontal (25 degrees off the vertical top-down view), looking squarely straight at the central front edge, with no yaw and no roll. Use orthographic projection so the front and back long edges stay exactly parallel and exactly horizontal with no vanishing point, and all four foam recesses have the same visible width and heights. Show the actual vertical front panel across the bottom, approximately 15–18% of the object's height, with two very readable real recessed silver butterfly/rotary case latches, one at each far outer end of the front panel, aligned directly BELOW the left and right steel corner caps, not underneath the central part or any well. These end-specific latches must stay within the outer 7% of the total width on each side for slicing. Real fasteners and wear, not decorative brass, black front panel, visible depth and nearest rim occluding a little of the front foam. Top rear lip, open shallow case, with a small strip of the hinge line if wanted, keep the four wells plainly empty. Keep the center front panel uninterrupted with uniform continuous horizontal metal rails, no handles, no latch anywhere in the central 86%, for seamless repeated modules. Exact edge-to-edge horizontally tileable structure, largely symmetrical silhouette. Isolated on transparent PNG background, no floor or outside shadow. Wide composition, full silhouette. Illustration in the same painted textured style as reference.",
+    "prompt_origen": "el historial de prompts (Flight case negro modular en perspectiva)",
+    "prompt_id": "interfaz_inventario__flight_case_negro_modular_en_perspectiva",
+    "herramienta": "imagegen",
+    "job": "exec-de848e73-6b69-4837-9e1a-2df28dbcb4ed",
+    "embebido": true
+  },
+  "output/inventario/flight-case-negro/perspectiva/flight-case-izquierda.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "prompt": "Revise the attached black modular touring flight case sprite for La Babosa. Keep exactly four equal pitch empty foam wells in a single row, the black charcoal foam, worn black phenolic outer shell, brushed silver edging and corner balls. Essential change: show an oblique overhead front view, camera aimed down at about 65 degrees below horizontal (25 degrees off the vertical top-down view), looking squarely straight at the central front edge, with no yaw and no roll. Use orthographic projection so the front and back long edges stay exactly parallel and exactly horizontal with no vanishing point, and all four foam recesses have the same visible width and heights. Show the actual vertical front panel across the bottom, approximately 15–18% of the object's height, with two very readable real recessed silver butterfly/rotary case latches, one at each far outer end of the front panel, aligned directly BELOW the left and right steel corner caps, not underneath the central part or any well. These end-specific latches must stay within the outer 7% of the total width on each side for slicing. Real fasteners and wear, not decorative brass, black front panel, visible depth and nearest rim occluding a little of the front foam. Top rear lip, open shallow case, with a small strip of the hinge line if wanted, keep the four wells plainly empty. Keep the center front panel uninterrupted with uniform continuous horizontal metal rails, no handles, no latch anywhere in the central 86%, for seamless repeated modules. Exact edge-to-edge horizontally tileable structure, largely symmetrical silhouette. Isolated on transparent PNG background, no floor or outside shadow. Wide composition, full silhouette. Illustration in the same painted textured style as reference.",
+    "prompt_origen": "el historial de prompts (Flight case negro modular en perspectiva)",
+    "prompt_id": "interfaz_inventario__flight_case_negro_modular_en_perspectiva",
+    "herramienta": "imagegen",
+    "job": "exec-de848e73-6b69-4837-9e1a-2df28dbcb4ed",
+    "embebido": true
+  },
+  "output/inventario/flight-case-negro/perspectiva/flight-case-modulo.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "prompt": "Revise the attached black modular touring flight case sprite for La Babosa. Keep exactly four equal pitch empty foam wells in a single row, the black charcoal foam, worn black phenolic outer shell, brushed silver edging and corner balls. Essential change: show an oblique overhead front view, camera aimed down at about 65 degrees below horizontal (25 degrees off the vertical top-down view), looking squarely straight at the central front edge, with no yaw and no roll. Use orthographic projection so the front and back long edges stay exactly parallel and exactly horizontal with no vanishing point, and all four foam recesses have the same visible width and heights. Show the actual vertical front panel across the bottom, approximately 15–18% of the object's height, with two very readable real recessed silver butterfly/rotary case latches, one at each far outer end of the front panel, aligned directly BELOW the left and right steel corner caps, not underneath the central part or any well. These end-specific latches must stay within the outer 7% of the total width on each side for slicing. Real fasteners and wear, not decorative brass, black front panel, visible depth and nearest rim occluding a little of the front foam. Top rear lip, open shallow case, with a small strip of the hinge line if wanted, keep the four wells plainly empty. Keep the center front panel uninterrupted with uniform continuous horizontal metal rails, no handles, no latch anywhere in the central 86%, for seamless repeated modules. Exact edge-to-edge horizontally tileable structure, largely symmetrical silhouette. Isolated on transparent PNG background, no floor or outside shadow. Wide composition, full silhouette. Illustration in the same painted textured style as reference.",
+    "prompt_origen": "el historial de prompts (Flight case negro modular en perspectiva)",
+    "prompt_id": "interfaz_inventario__flight_case_negro_modular_en_perspectiva",
+    "herramienta": "imagegen",
+    "job": "exec-de848e73-6b69-4837-9e1a-2df28dbcb4ed",
+    "embebido": true
+  },
+  "output/inventario/flight-case-negro/perspectiva/flight-case-derecha.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "prompt": "Revise the attached black modular touring flight case sprite for La Babosa. Keep exactly four equal pitch empty foam wells in a single row, the black charcoal foam, worn black phenolic outer shell, brushed silver edging and corner balls. Essential change: show an oblique overhead front view, camera aimed down at about 65 degrees below horizontal (25 degrees off the vertical top-down view), looking squarely straight at the central front edge, with no yaw and no roll. Use orthographic projection so the front and back long edges stay exactly parallel and exactly horizontal with no vanishing point, and all four foam recesses have the same visible width and heights. Show the actual vertical front panel across the bottom, approximately 15–18% of the object's height, with two very readable real recessed silver butterfly/rotary case latches, one at each far outer end of the front panel, aligned directly BELOW the left and right steel corner caps, not underneath the central part or any well. These end-specific latches must stay within the outer 7% of the total width on each side for slicing. Real fasteners and wear, not decorative brass, black front panel, visible depth and nearest rim occluding a little of the front foam. Top rear lip, open shallow case, with a small strip of the hinge line if wanted, keep the four wells plainly empty. Keep the center front panel uninterrupted with uniform continuous horizontal metal rails, no handles, no latch anywhere in the central 86%, for seamless repeated modules. Exact edge-to-edge horizontally tileable structure, largely symmetrical silhouette. Isolated on transparent PNG background, no floor or outside shadow. Wide composition, full silhouette. Illustration in the same painted textured style as reference.",
+    "prompt_origen": "el historial de prompts (Flight case negro modular en perspectiva)",
+    "prompt_id": "interfaz_inventario__flight_case_negro_modular_en_perspectiva",
+    "herramienta": "imagegen",
+    "job": "exec-de848e73-6b69-4837-9e1a-2df28dbcb4ed",
+    "embebido": true
+  },
+  "output/items/item_inventario_flight_case/flight-case-izquierda.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "Sprites modulares en perspectiva",
+    "prompt": "Revise the attached black modular touring flight case sprite for La Babosa. Keep exactly four equal pitch empty foam wells in a single row, the black charcoal foam, worn black phenolic outer shell, brushed silver edging and corner balls. Essential change: show an oblique overhead front view, camera aimed down at about 65 degrees below horizontal (25 degrees off the vertical top-down view), looking squarely straight at the central front edge, with no yaw and no roll. Use orthographic projection so the front and back long edges stay exactly parallel and exactly horizontal with no vanishing point, and all four foam recesses have the same visible width and heights. Show the actual vertical front panel across the bottom, approximately 15–18% of the object's height, with two very readable real recessed silver butterfly/rotary case latches, one at each far outer end of the front panel, aligned directly BELOW the left and right steel corner caps, not underneath the central part or any well. These end-specific latches must stay within the outer 7% of the total width on each side for slicing. Real fasteners and wear, not decorative brass, black front panel, visible depth and nearest rim occluding a little of the front foam. Top rear lip, open shallow case, with a small strip of the hinge line if wanted, keep the four wells plainly empty. Keep the center front panel uninterrupted with uniform continuous horizontal metal rails, no handles, no latch anywhere in the central 86%, for seamless repeated modules. Exact edge-to-edge horizontally tileable structure, largely symmetrical silhouette. Isolated on transparent PNG background, no floor or outside shadow. Wide composition, full silhouette. Illustration in the same painted textured style as reference.",
+    "prompt_origen": "el historial de prompts (Flight case negro modular en perspectiva)",
+    "prompt_id": "item_inventario_flight_case__flight_case_negro_modular_en_perspectiva",
+    "herramienta": "imagegen",
+    "job": "exec-de848e73-6b69-4837-9e1a-2df28dbcb4ed",
+    "embebido": true
+  },
+  "output/items/item_inventario_flight_case/flight-case-modulo.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "Sprites modulares en perspectiva",
+    "prompt": "Revise the attached black modular touring flight case sprite for La Babosa. Keep exactly four equal pitch empty foam wells in a single row, the black charcoal foam, worn black phenolic outer shell, brushed silver edging and corner balls. Essential change: show an oblique overhead front view, camera aimed down at about 65 degrees below horizontal (25 degrees off the vertical top-down view), looking squarely straight at the central front edge, with no yaw and no roll. Use orthographic projection so the front and back long edges stay exactly parallel and exactly horizontal with no vanishing point, and all four foam recesses have the same visible width and heights. Show the actual vertical front panel across the bottom, approximately 15–18% of the object's height, with two very readable real recessed silver butterfly/rotary case latches, one at each far outer end of the front panel, aligned directly BELOW the left and right steel corner caps, not underneath the central part or any well. These end-specific latches must stay within the outer 7% of the total width on each side for slicing. Real fasteners and wear, not decorative brass, black front panel, visible depth and nearest rim occluding a little of the front foam. Top rear lip, open shallow case, with a small strip of the hinge line if wanted, keep the four wells plainly empty. Keep the center front panel uninterrupted with uniform continuous horizontal metal rails, no handles, no latch anywhere in the central 86%, for seamless repeated modules. Exact edge-to-edge horizontally tileable structure, largely symmetrical silhouette. Isolated on transparent PNG background, no floor or outside shadow. Wide composition, full silhouette. Illustration in the same painted textured style as reference.",
+    "prompt_origen": "el historial de prompts (Flight case negro modular en perspectiva)",
+    "prompt_id": "item_inventario_flight_case__flight_case_negro_modular_en_perspectiva",
+    "herramienta": "imagegen",
+    "job": "exec-de848e73-6b69-4837-9e1a-2df28dbcb4ed",
+    "embebido": true
+  },
+  "output/items/item_inventario_flight_case/flight-case-derecha.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "Sprites modulares en perspectiva",
+    "prompt": "Revise the attached black modular touring flight case sprite for La Babosa. Keep exactly four equal pitch empty foam wells in a single row, the black charcoal foam, worn black phenolic outer shell, brushed silver edging and corner balls. Essential change: show an oblique overhead front view, camera aimed down at about 65 degrees below horizontal (25 degrees off the vertical top-down view), looking squarely straight at the central front edge, with no yaw and no roll. Use orthographic projection so the front and back long edges stay exactly parallel and exactly horizontal with no vanishing point, and all four foam recesses have the same visible width and heights. Show the actual vertical front panel across the bottom, approximately 15–18% of the object's height, with two very readable real recessed silver butterfly/rotary case latches, one at each far outer end of the front panel, aligned directly BELOW the left and right steel corner caps, not underneath the central part or any well. These end-specific latches must stay within the outer 7% of the total width on each side for slicing. Real fasteners and wear, not decorative brass, black front panel, visible depth and nearest rim occluding a little of the front foam. Top rear lip, open shallow case, with a small strip of the hinge line if wanted, keep the four wells plainly empty. Keep the center front panel uninterrupted with uniform continuous horizontal metal rails, no handles, no latch anywhere in the central 86%, for seamless repeated modules. Exact edge-to-edge horizontally tileable structure, largely symmetrical silhouette. Isolated on transparent PNG background, no floor or outside shadow. Wide composition, full silhouette. Illustration in the same painted textured style as reference.",
+    "prompt_origen": "el historial de prompts (Flight case negro modular en perspectiva)",
+    "prompt_id": "item_inventario_flight_case__flight_case_negro_modular_en_perspectiva",
+    "herramienta": "imagegen",
+    "job": "exec-de848e73-6b69-4837-9e1a-2df28dbcb4ed",
+    "embebido": true
+  },
+  "output/items/item_inventario_flight_case/flight-case-4-huecos.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "Sprites modulares en perspectiva",
+    "prompt": "Revise the attached black modular touring flight case sprite for La Babosa. Keep exactly four equal pitch empty foam wells in a single row, the black charcoal foam, worn black phenolic outer shell, brushed silver edging and corner balls. Essential change: show an oblique overhead front view, camera aimed down at about 65 degrees below horizontal (25 degrees off the vertical top-down view), looking squarely straight at the central front edge, with no yaw and no roll. Use orthographic projection so the front and back long edges stay exactly parallel and exactly horizontal with no vanishing point, and all four foam recesses have the same visible width and heights. Show the actual vertical front panel across the bottom, approximately 15–18% of the object's height, with two very readable real recessed silver butterfly/rotary case latches, one at each far outer end of the front panel, aligned directly BELOW the left and right steel corner caps, not underneath the central part or any well. These end-specific latches must stay within the outer 7% of the total width on each side for slicing. Real fasteners and wear, not decorative brass, black front panel, visible depth and nearest rim occluding a little of the front foam. Top rear lip, open shallow case, with a small strip of the hinge line if wanted, keep the four wells plainly empty. Keep the center front panel uninterrupted with uniform continuous horizontal metal rails, no handles, no latch anywhere in the central 86%, for seamless repeated modules. Exact edge-to-edge horizontally tileable structure, largely symmetrical silhouette. Isolated on transparent PNG background, no floor or outside shadow. Wide composition, full silhouette. Illustration in the same painted textured style as reference.",
+    "prompt_origen": "el historial de prompts (Flight case negro modular en perspectiva)",
+    "prompt_id": "item_inventario_flight_case__flight_case_negro_modular_en_perspectiva",
+    "herramienta": "imagegen",
+    "job": "exec-de848e73-6b69-4837-9e1a-2df28dbcb4ed",
+    "embebido": true
   }
 }

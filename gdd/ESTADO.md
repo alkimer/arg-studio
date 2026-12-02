@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | escenarios | 12 | 5 | 0 | 5 | 22 |
 | personajes | 15 | 3 | 1 | 4 | 23 |
-| items | 19 | 7 | 0 | 13 | 39 |
+| items | 20 | 7 | 0 | 13 | 40 |
 | puzzles | 9 | 12 | 0 | 11 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
@@ -78,6 +78,7 @@
 - `item_bomba_pecera` — Bomba de pecera a pilas (de Jim)
 - `item_control_remoto` — Control remoto de la tele de Papá Cristian
 - `item_etiqueta_cristian` — Etiqueta de óbito — CRISTIAN GUTIÉRREZ
+- `item_inventario_flight_case` — Inventario flight case
 - `item_la_babosa_banda` — la_babosa_banda
 - `item_logo_pampapetrol` — Logo PampaPetrol
 - `item_mp3` — Reproductor MP3 de Cristian (también "el MP4": mismo aparato)

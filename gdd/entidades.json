@@ -691,6 +691,14 @@
       "escenario": "esc_casa_jim_exterior",
       "imagen": "output/items/item_telefono_publico/telefono-publico-entel-teclado-dial-lcd.png",
       "nota": "2026-12-02 (autor): el teléfono público de lo de Jim es interactivo: `Usar` abre el teclado Entel (menú AC `Telefono`, `UI/Telefono/TelefonoPublicoUI.prefab`). Cada tecla suena (DTMF) y suma el dígito a la pantalla LCD (global `NumeroDiscado`, hasta 8); DIAL llama; clic fuera del teléfono cuelga. 492012 (la estación) → suena dos veces y atiende el chofer; cualquier otro número → tono de ocupado y una pista hacia el remito. La pantalla LCD de la imagen se limpió para mostrar lo discado (fuente DSEG7, OFL)."
+    },
+    "item_inventario_flight_case": {
+      "nombre": "Inventario flight case",
+      "estado": "aprobado",
+      "escenario": "esc_morgue_penna",
+      "imagen": "output/items/item_inventario_flight_case/flight-case-4-huecos.png",
+      "ficha": "output/items/item_inventario_flight_case/item_inventario_flight_case.md",
+      "nota": "Recurso de interfaz global, visible por primera vez al recoger las pertenencias en la morgue. Flight case negro en perspectiva con dos extremos fijos y un hueco repetible por ítem."
     }
   },
   "puzzles": {
