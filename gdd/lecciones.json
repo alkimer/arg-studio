@@ -1,5 +1,5 @@
 {
-  "ultimo_id": 7,
+  "ultimo_id": 9,
   "lecciones": [
     {
       "id": "L-001",
@@ -32,6 +32,14 @@
       "area": "blender",
       "que_paso": "Para alargar 1 s la placa #SAVETHEMUSIC de la intro se corrieron +24 cuadros todas las tiras posteriores y, además, sus keyframes a mano. Blender ya los había movido con la tira: quedaron +48, todos los fundidos 1 s tarde, y el video exportado tenía casi un segundo de negro en varios cortes. Costó un render entero.",
       "leccion": "No sumes el desplazamiento a los keyframes después de mover una tira (frame_start). Anotá los cuadros originales antes de mover y, después, dejalos en original + desplazamiento en absoluto (así da igual si Blender los arrastró o no, como pasa con los efectos que siguen a su entrada). Antes de renderizar, compará los keyframes del .blend nuevo contra el original. Ver output/cinematicas/savethemusic_largo_blender.py."
+    },
+    {
+      "id": "L-009",
+      "fecha": "2026-12-01",
+      "titulo": "Un ConstantID creado por código queda en 0 y AC restaura otra lista al volver a la escena",
+      "area": "unity y adventure creator",
+      "que_paso": "Al armar por script la cutscene «Tanque: Wipi y mapa» de la estación se le agregó un ConstantID que quedó con id 0. El OnStart de la escena no tenía ConstantID, así que AC lo guardaba como 0 al salir; al volver, buscó el 0 y puso «Tanque: Wipi y mapa» como OnStart. La estación quedó con las dos mangueras, el chofer afuera, los objetos del mapa encendidos tapando los hotspots y nada respondía. Solo fallaba al volver a la escena, no en la primera visita.",
+      "leccion": "Después de AddComponent<AC.ConstantID>() llamar siempre a AssignInitialValue() (el id automático lo pone el Inspector, no el código). Todo Cutscene: OnStart/OnLoad lleva su propio ConstantID (ya lo tienen las siete escenas). Al probar una escena, probar también salir y volver a entrar. Ver docs/UNITY_CLI_PARA_IAS.md, sección 7."
     }
   ]
 }
