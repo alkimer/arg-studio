@@ -1334,12 +1334,12 @@
     "comentarios": [],
     "fecha": "2026-11-28",
     "origen": "generada por MCP (imagegen)",
-    "prompt": "Edit this exact transparent BAR 27 napkin game asset. Keep the original dimensions, square framing, transparency, edges, stains and folds. Lock all the BLUE content, its positions and the paper around it, including the six instructions, header, P.S. and J.J.J. signature. Edit only the red handwritten bottom margin. Preserve its red ballpoint look, existing three sentences and IMPORTANT!! underline, but reflow the red note into four compact readable handwritten lines with this EXACT text, in this order:\nIMPORTANT!! Your MP3 player is more powerful than you think.\nIt can Deskelindumize speakers with real music.\nJust pick a song, press the lightning button, then tap the target speaker.\nSpread rock everywhere you can!\nKeep the spelling of Deskelindumize as written. In the open lower-right area next to the last line, add one small, plainly recognizable hand-drawn RED ROCK HORNS doodle: palm facing forward, raised index and pinky, middle and ring curled down, thumb tucked over the folded fingers, as if drawn with the same red pen. Keep the doodle away from all letters. Reserve four baselines after the blue signature, tighten red leading if necessary, and fit the longest red line inside the paper width. Match the existing human handwriting. No extra words, icons or decorations. Keep the full note and hand mark inside the napkin.",
-    "prompt_origen": "el historial de prompts (Anotación roja del MP3 con instrucciones y cuernitos)",
-    "prompt_id": "item_servilleta__anotacion_roja_del_mp3_con_instrucciones",
+    "prompt": "Make a surgical single-line edit to the supplied transparent 1254 × 1254 BAR 27 napkin game asset. Replace only the very last handwritten red line \"Spread rock everywhere you can!\" with this complete line, verbatim: \"Load MP3s via USB. Spread rock everywhere you can!\" Match the red ink, thin ballpoint stroke, original handwriting size, baseline, and left alignment. The line fits in the lower-left and center, ending before the red rock-horns hand drawing at bottom right. Keep the hand drawing and all other text, red and blue, exactly as supplied, in their original positions. Preserve all numbered lines, the napkin edges, textures, folds and alpha. The new line is completely on the napkin with clearly formed MP3s and USB. No new objects, lines, or layout changes.",
+    "prompt_origen": "el historial de prompts (Carga de MP3 por USB en la nota roja)",
+    "prompt_id": "item_servilleta__carga_de_mp3_por_usb_en_la_nota_roja",
     "herramienta": "imagegen",
     "embebido": true,
-    "job": "exec-8d4175ba-9642-4989-b484-969f8dea85c7"
+    "job": "exec-2d32bcc8-ae1d-4f4c-91e7-2ac41ada7d7d"
   },
   "output/escenarios/esc_morgue_penna/cajon-interior-pertenencias-cristian-v2.png": {
     "comentarios": [],

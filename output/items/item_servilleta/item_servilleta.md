@@ -24,11 +24,12 @@ PD: No la pierdas, que no tenemos otra servilleta. — J. J. J.
 >
 > Just pick a song, press the lightning button, then tap the target speaker.
 >
-> Spread rock everywhere you can!
+> Load MP3s via USB. Spread rock everywhere you can!
 
 La anotación le avisa a Cristian que puede usar su MP3 modificado para des-kelindumizar
 parlantes con música de verdad. La secuencia es elegir una canción, presionar el botón del
-rayo y tocar el parlante objetivo. Cierra invitándolo a regar rock por donde pueda, con
+rayo y tocar el parlante objetivo. También le dice que puede cargar archivos MP3 desde
+un pendrive USB. Cierra invitándolo a regar rock por donde pueda, con
 una mano haciendo los cuernitos dibujada en rojo. Se lee aparte de los seis pasos numerados.
 
 **El orden de los pasos 5 y 6 es deliberado.** Primero se transmite y después se rompe la antena, porque

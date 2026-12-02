@@ -2292,6 +2292,18 @@
       "imagenes": [
         "output/items/item_servilleta/servilleta-bar-27-instrucciones-en.png"
       ]
+    },
+    {
+      "id": "item_servilleta__carga_de_mp3_por_usb_en_la_nota_roja",
+      "fecha": "2026-12-02",
+      "etiqueta": "Carga de MP3 por USB en la nota roja",
+      "herramienta": "imagegen",
+      "prompt": "Make a surgical single-line edit to the supplied transparent 1254 × 1254 BAR 27 napkin game asset. Replace only the very last handwritten red line \"Spread rock everywhere you can!\" with this complete line, verbatim: \"Load MP3s via USB. Spread rock everywhere you can!\" Match the red ink, thin ballpoint stroke, original handwriting size, baseline, and left alignment. The line fits in the lower-left and center, ending before the red rock-horns hand drawing at bottom right. Keep the hand drawing and all other text, red and blue, exactly as supplied, in their original positions. Preserve all numbered lines, the napkin edges, textures, folds and alpha. The new line is completely on the napkin with clearly formed MP3s and USB. No new objects, lines, or layout changes.",
+      "estado": "generado",
+      "job": "exec-2d32bcc8-ae1d-4f4c-91e7-2ac41ada7d7d",
+      "imagenes": [
+        "output/items/item_servilleta/servilleta-bar-27-instrucciones-en.png"
+      ]
     }
   ],
   "item_logo_pampapetrol": [

@@ -157,6 +157,7 @@ Para **ver** algo sin Play: cámara temporal (`new Camera`, ortográfica, `targe
 | "Gameobject is not a root in a scene" | `MoveGameObjectToScene` sobre un objeto ya parenteado: quedó un objeto huérfano, borralo. |
 | El menú no aparece con `TurnOn` | Los menús *MouseOver* se apagan solos: hace falta una copia con `appearType = Manual`. |
 | El validador avisa `Saberes:` | Una frase de Cristian usa una palabra que delata algo que todavía no sabe (`gdd/saberes.json`). |
+| Al volver a una escena arranca con otra lista (estado mezclado, nada responde) | Un `ConstantID` agregado por código quedó con id **0**. AC guarda el OnStart de la escena por ConstantID; si el OnStart no tiene uno, guarda 0, y al volver busca el 0 y se queda con el objeto equivocado. **Después de `AddComponent<AC.ConstantID>()` llamá siempre a `AssignInitialValue()`**, y que el OnStart/OnLoad tengan su propio ConstantID. (Pasó en la estación, 2026-12-01.) |
 
 ## 8. Lo que sigue siendo del autor
 
