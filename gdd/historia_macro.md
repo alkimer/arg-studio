@@ -419,6 +419,8 @@ siguen en pie:
   [flight-case-negro](../output/inventario/flight-case-negro/).
   En Unity se usa la variante en perspectiva (`item_inventario_flight_case`): el estuche crece un hueco por
   ítem (los huecos vacíos se apagan) hasta 13; con más aparecen las flechas, que solo se ven cuando sirven.
+  Al recoger un ítem ya no brilla ni titila en la barra: el estuche aparece grande en el centro con un hueco
+  vacío al final, el ítem nuevo parpadea tres veces en ese hueco y queda, y el estuche se va (autor, 2026-12-02).
 - 2026-12-02 — **El teléfono público se disca de verdad (autor):** `Usar` abre el teclado Entel
   (`item_telefono_publico`); los dígitos aparecen en la pantalla y DIAL llama. La estación (492012) suena dos veces y
   atiende el chofer; otro número da ocupado. Reemplaza el discado en un clic.
