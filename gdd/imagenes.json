@@ -1967,5 +1967,65 @@
     "modelo": "ImageGen",
     "job": "exec-5e7cf7db-fcda-46ca-840c-722df50cc780",
     "embebido": true
+  },
+  "output/escenarios/esc_iglesia_lopez_lecube/organo-teclado-superior-libro.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Create the main full-frame 16:9 game screen for this exact antique pipe organ console in La Babosa. Use the original image's UPPER keyboard manual, the manual directly beneath the music stand. Show ONLY that upper keyboard manual, all ends visible, and the same large open blank aged cream book directly above on its wooden rest. Crop and reframe slightly from above and aimed down enough to show each individual key face for mouse clicking, keep keyboard straight and horizontal. Replace the lower second keyboard with a small simple wooden apron at the bottom edge if needed, never another row of white or black keys. Standard grouped black keys if possible. Preserve warm walnut, old ivory and the warm painted gouache look, color and lighting of this exact original image. No pedal, hoses, shoe, cut-in, frame, labels, numbers, music notes, overlays or UI. Book blank for adding score later. Composition wide 1672x941 with book near upper center and one keyboard filling the lower third and with clear margins.",
+    "prompt_origen": "el historial de prompts (Órgano teclado-superior-libro)",
+    "prompt_id": "esc_iglesia_lopez_lecube__organo_teclado_superior_libro",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-780ebe0e-a4ed-4bf7-85a3-f425336854cd",
+    "embebido": true
+  },
+  "output/escenarios/esc_iglesia_lopez_lecube/organo-pedal-fuelle-manguera-rajada.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Create a SEPARATE under-organ close-up inset image for the La Babosa organ minigame, a landscape 16:9 shot whose content stays clear when shown as a small picture-in-picture panel. First image is the organ's art, hose and pedal reference. Second image is the exact shoe-design reference ONLY: black high-top canvas sneaker with scuffed white rubber toe cap, thin white rubber sole and white crisscross laces, no logos. Under the keyboard down on the floor, show the visible single low antique pedal of the organ's bellows, ribbed dark iron treadle with tarnished brass hinge and leather concertina folds. One shoe and a dark trouser cuff enter from lower left, with the sole visibly resting on the raised pedal ready to push, contact shadow, toes on the plate and the accordion-fold edge still clearly visible. Frame the foot, complete pedal and hose so the action is unmistakable. One worn dark rubber hose leaves a brass connector on the pedal's right, arcs along the stone floor toward a brass inlet under the organ on the upper right. On the exposed middle bend of that SINGLE continuous hose, fully visible near the center-right, show a SMALL but immediately legible short crack in the rubber: a slim irregular split across only a small part of the wall of the tube, its two lips slightly parted with a light edge, a little frayed thread, no full cut and no missing piece. A narrow existing beam of warm amber light catches the worn damage. Same hand painted gouache, old walnut organ plinth, teal-brown shadows and scuffed terracotta floor of the church. No arrows, labels, highlighted circles, air stream, keyboard, book, hands, faces, panel border, or extra objects. No digital UI. Wide landscape close-up as self-contained inset graphic.",
+    "prompt_origen": "el historial de prompts (Órgano pedal-fuelle-manguera-rajada)",
+    "prompt_id": "esc_iglesia_lopez_lecube__organo_pedal_fuelle_manguera_rajada",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-3021071f-2a4c-4951-a1e9-da23ee9c1f74",
+    "embebido": true
+  },
+  "output/escenarios/esc_iglesia_lopez_lecube/organo-minijuego-fuelle-y-teclado-pantalla-dividida.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Make ONE coherent widescreen 16:9 split-camera minigame image, painted 2D warm textured gouache in exact La Babosa style. Two adjacent visuals separated by a thin dark walnut divider, no text, captions or UI. LEFT PANEL takes about 36% of width: a bird's-eye straight overhead downward camera looking from seated Cristian's POV down at the terracotta floor beneath the organ. Show one classic black leather LACE-UP DRESS SHOE with a rounded slightly elongated toe, black laces, smooth slightly creased polished black leather, thin all-black sole and small heel, exactly matching the glossy black oxford-style dress shoes in the third reference character sheet and user's close-up shoe description. Pant leg is dark suit trousers entering from the bottom edge. This is explicitly a formal classic black leather shoe; no canvas, no trainers, no white toe cap or white rubber sole. The shoe is actively pressing the ribbed old iron foot pedal of the bellows; show flattened, partly compressed leather folds and obvious sole-to-plate contact. Show its single rubber hose plugged into brass at the pedal side, curving alongside it on the tiled floor, with a small visible slit on the upper exposed mid-curve, separated from the shoe silhouette. Tiny matte dark tear with slightly frayed edge, no glowing orange crack, no flame or arrow. Both the pressing foot and the damaged midsection must be readable in the left panel at gameplay scale, and the camera must unmistakably be directly overhead, not profile. RIGHT PANEL takes 64%: same antique pipe organ walnut console and ivory as the first reference, near frontal slightly from above, show ONLY ONE complete single upper keyboard and the large centered open book above it. Both blank cream pages fully visible, positioned to overlay a score, aligned option for perspective. Room for hit targets, clean black and white key separation. No second keyboard, pedals or hose in this right panel. Keep shared artwork lighting and color, worn dark walnut ochre and amber highlights, same original organ and story background style, no extra controls, no UI, no black padding, polished functional game artwork.",
+    "prompt_origen": "el historial de prompts (Minijuego del órgano en pantalla dividida)",
+    "prompt_id": "esc_iglesia_lopez_lecube__minijuego_del_organo_en_pantalla_dividid",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-57c2c69a-9e36-4c02-b799-5c7bd4653018",
+    "embebido": true
+  },
+  "output/escenarios/esc_iglesia_lopez_lecube/organo-minijuego-dos-octavas-numeradas.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Precisely edit the referenced La Babosa painted split-screen organ minigame artwork. Keep same 1672x941 composition, palette and painting. Narrow the LEFT overhead shoe/pedal/damaged hose pane from 33% to 26% of total width, recompose in this narrower pane so black classic leather shoe, bellows pedal and little slit on hose remain recognizable. Right pane is wider and contains the same large blank open book and a visibly bigger and taller clickable keyboard. The ONE single-manual keyboard has exactly TWO complete chromatic octaves C to B, 24 total notes; NO extra high C. Exactly FOURTEEN ivory white keys, equal frontal widths. Exactly TEN raised dark black keys in four clusters, from left to right TWO, THREE, TWO, THREE. Technical geometry: counted on white keys from left, place each black key at the seam after white keys 1,2,4,5,6,8,9,11,12,13. Black keys narrower and shorter, above white keys, all same proportions, height and depth. Put precisely one legible painted Arabic number on each key, running 1 to 24 chromatically. The WHITE key labels in left-to-right order EXACTLY '1 3 5 6 8 10 12 13 15 17 18 20 22 24'. The BLACK key labels in order EXACTLY '2 4 7 9 11 14 16 19 21 23'. Black letters on ivory near front top; off-white labels on black keys on their top surfaces. No number anywhere else. No note-name letters. Preserve style, pedal and split-screen idea, the keyboard should be frontal and easy to click. Keep book pages blank.",
+    "prompt_origen": "el historial de prompts (Minijuego del órgano, dos octavas numeradas)",
+    "prompt_id": "esc_iglesia_lopez_lecube__minijuego_del_organo_dos_octavas_numerad",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-6de8a4e5-4e64-4fba-9b0e-75e623f50ac7",
+    "embebido": true
+  },
+  "output/items/item_organo_iglesia/organo-iglesia-partitura-borroneada.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Surgical local edit of the supplied 1237 × 941 painted La Babosa organ close-up. Change ONLY the two blank cream paper surfaces of the open book, inside their existing margins. Use the additional user-provided old damaged score as visual direction: across both pages add rows of old five-line music staves, faint treble clefs and recognizable ghost shapes of ink music notes, beamed eighth notes and rests, and a few crossed-out handwritten blotches. All score content is EXTREMELY smudged, faded, partly rubbed away and mottled by age and water, like a worn print in soft sepia-gray, impossible to transcribe, with just enough contrast to recognize old written sheet music. Include some dark diffused ink smears and scratched-out markings, no legible title, no legible letters or handwritten numbers on paper. Keep the book shape, torn edges, seam, perspective and warm page colors EXACTLY. Keep the whole organ, frame, exact crop, lighting, metal pipes and wooden console unchanged. The bottom keyboard and its existing original typography and precise 24 distinct numbered keys must be absolutely untouched, preserve every original number, location, spacing and clear contrast; don't redraw any key or number. No other additions. Output the same complete 1237x941 composition.",
+    "prompt_origen": "el historial de prompts (Órgano con partitura borroneada)",
+    "prompt_id": "item_organo_iglesia__organo_con_partitura_borroneada",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-2bfe6032-f069-4936-865a-dd8b2d15280b",
+    "embebido": true
   }
 }
