@@ -1783,5 +1783,17 @@
     "modelo": "ImageGen",
     "job": "exec-0b300a42-d44f-4998-b4f8-9b5b4b1db3bd",
     "embebido": true
+  },
+  "output/escenarios/esc_iglesia_lopez_lecube/iglesia-interior-organo.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Create a single finished 16:9 hand-painted 2D point-and-click adventure game background for LA BABOSA: interior of the old rural church of López Lecube, Argentine Pampas. Use the user's attached interior photo as architectural reference: narrow tall nave, ochre pilasters, curved pale plaster apse, three tall round-arched stained glass windows, modest pale stone retablo with devotional statues and a suspended old chandelier. Recompose from slightly right of the central aisle, wide and offset to see the left rear bay clearly, camera at roughly human height, very slight downward inclination for clickable floor. At the BACK LEFT of the room, before the altar steps, place a prominent antique floor-level pipe organ set against the left wall at a slight angle, dark worn walnut case, an unmistakable bank of tall dull silver pipes of staggered heights, visible keyboard console facing toward the foreground, low wooden bench and a small open aged sheet music book on its music rest. Full organ visible, accessible from the aisle, no pews or columns blocking it; a warm spot of light picks out the keys and front of the bench. Keep the altar toward center-right in the background with a few modest candles. Make it an old neglected but intact village church: water stains, peeling plaster, scuffed terracotta and stone tiles, tarnished brass, a few worn wooden pews confined to the sides and edges, thin dust in the light. Widen usable foreground and make the continuous walkable lower third clear, with a broad unobstructed approach from the lower center bending left to the organ. Distinct foreground, midground and background for sprite layering. Same visual style as La Babosa exterior art: painted gouache with visible controlled brush texture, soft drawn edges, clean readable blocks, earthy ochre and terracotta against muted teal and indigo evening shadows, warm amber light from a few candles and a wall sconce, subtle muted hues filtering through colored glass. Sufficient exposure to read interactive objects, no crushed blacks, no ornate fantasy cathedral, no modern objects, no people, no readable text, no UI. Do not show any open secret passage.",
+    "prompt_origen": "el historial de prompts (Interior de la iglesia con órgano)",
+    "prompt_id": "esc_iglesia_lopez_lecube__interior_de_la_iglesia_con_organo",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-1d093858-a39c-4104-bdfe-732c3ff5174c",
+    "embebido": true
   }
 }

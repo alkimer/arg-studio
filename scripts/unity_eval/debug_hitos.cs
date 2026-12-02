@@ -16,12 +16,14 @@ int[] H1={3,5,6,7,8,41,48};
 int[] H2={12,13,15,16,18,19,20,22,23,28,29,30,31,40,42};
 int[] H3={24,32,33,38,49,21,37,25,26,27};
 int[] H4={34};
+int[] H5={35,55,56,57,58};   // camioneta cargada, marcas del mapa vistas, en López Lecube (WipiEnTelefono 34 ya volvió a false)
 int[] I1={9,5,20,3}; int[] I2={10,14,17,12,13}; int[] I3={10,14,12,18};
 var hitos=new (string nombre,int escena,int[][] vars,int[] items,bool hud,bool llamada)[]{
  ("Debug_Hito_InicioFelipeSola",3,new[]{H1},I1,false,false),
  ("Debug_Hito_BuscarGasoil",3,new[]{H1,H2},Concat(I1,I2),true,false),
  ("Debug_Hito_DistraerChoferEstacion",5,new[]{H1,H2,H3},Concat(I1,I3),true,false),
- ("Debug_Hito_SacarGasoil",2,new[]{H1,H2,H3,H4},Concat(I1,I3),false,true)};
+ ("Debug_Hito_SacarGasoil",2,new[]{H1,H2,H3,H4},Concat(I1,I3),false,true),
+ ("Debug_Hito_LopezLecube",8,new[]{H1,H2,H3,H5},Concat(I1,new[]{10,14,12}),true,false)};
 var sb=new System.Text.StringBuilder();
 foreach(var h in hitos){
  var L=new System.Collections.Generic.List<AC.Action>();
@@ -34,6 +36,18 @@ foreach(var h in hitos){
  var sw=UnityEngine.ScriptableObject.CreateInstance<AC.ActionScene>(); sw.chooseSceneBy=AC.ChooseSceneBy.Number; sw.sceneNumber=h.escena; sw.forceReload=true; L.Add(sw);
  mk(h.nombre,L); sb.AppendLine(h.nombre+" acciones="+L.Count);
 }
+// botones del menú DebugHitos: los assets se recrean (GUID nuevo), así que se vuelven a enganchar acá
+var mm=AC.KickStarter.menuManager; var dh=mm.menus.Find(x=>x.title=="DebugHitos");
+var rp=typeof(AC.MenuElement).GetField("relativePosition",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance);
+string[] etiquetas={"> 1. Inicio en Felipe Solá (frente de la casa)","> 2. Buscar gasoil (Papá prestó la camioneta)","> 3. DISTRAER CHOFER ESTACIÓN (teléfono de lo de Jim)","> 4. Sacar gasoil (Wipi al teléfono, en la estación)","> 5. López Lecube (frente de la iglesia, camioneta cargada)"};
+for(int i=0;i<hitos.Length;i++){
+ var b=(AC.MenuButton)dh.elements.Find(x=>x.title=="Hito"+(i+1));
+ if(b==null){ var b1=(AC.MenuButton)dh.elements.Find(x=>x.title=="Hito1"); b=(AC.MenuButton)b1.DuplicateSelf(true,false); b.title="Hito"+(i+1); int id=0; foreach(var e in dh.elements) id=UnityEngine.Mathf.Max(id,e.ID+1); b.ID=id; rp.SetValue(b,new UnityEngine.Vector2(2f,10f+7.5f*i)); b.hideFlags=UnityEngine.HideFlags.HideInHierarchy; UnityEditor.AssetDatabase.AddObjectToAsset(b,mm); dh.elements.Add(b); }
+ b.label=etiquetas[i]; b.lineID=-1; b.buttonClickType=AC.AC_ButtonClickType.RunActionList;
+ b.actionList=UnityEditor.AssetDatabase.LoadAssetAtPath<AC.ActionListAsset>(dir+"/"+hitos[i].nombre+".asset");
+ sb.AppendLine(b.title+" -> "+(b.actionList?b.actionList.name:"NULL"));
+}
+UnityEditor.EditorUtility.SetDirty(mm);
 UnityEditor.AssetDatabase.SaveAssets();
 return sb.ToString();
 int[] Concat(int[] a,int[] b){ var r=new int[a.Length+b.Length]; a.CopyTo(r,0); b.CopyTo(r,a.Length); return r; }
