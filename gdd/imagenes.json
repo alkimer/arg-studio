@@ -2027,5 +2027,17 @@
     "modelo": "ImageGen",
     "job": "exec-2bfe6032-f069-4936-865a-dd8b2d15280b",
     "embebido": true
+  },
+  "output/escenarios/esc_iglesia_lopez_lecube/iglesia-interior-01-arco-ciego-cerrado-noche.png": {
+    "comentarios": [],
+    "fecha": "2026-12-02",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Image 1 is the base image to edit: La Babosa church interior with closed blind arch. Image 2 is only a lighting/time reference: the same church's starry deep indigo exterior with teal moonlight and a localized amber exterior door lamp. RELIGHT ONLY image 1, matching that deep night outside. Keep the exact full 16:9 1672x941 framing and identical layout, details and digital gouache grain: same pipe organ, open score, bench, pews, floor, columns, three apse stained-glass windows and side windows, saints, altar, flags, balustrade, candles, lamps and same CLOSED plaster-filled blind arch right of altar. Repaint only lighting/color values. The stained glass must now read as dark glass at night. Eliminate every yellow-white sunlit window and all large bright daylight patches or rainbow beams. Keep the stained-glass characters and colored design visible, but dimmer, mostly muted burgundy, dark amber, deep turquoise, cool desaturated navy and soft moon-blue from outside. A very faint cool blue night illumination comes through the glass and falls on stone in unobtrusive patches; not bright enough to cast sharp beams. The upper central window is not white-hot; it is muted blue glass. Only existing oil wall lamp by the organ, the lit chandelier, and existing candles provide warm amber pools. Let that local light pick out the organ keys and sheet music, the steps, and the altar edges. Global illumination is subdued azure/indigo, with painterly blue-gray shadow edges versus warm copper highlights. Keep details readable for a point-and-click background, maintain midtone separation, no crushed blacks or uniform heavy blue tint, no added light fixtures, no people, no geometry changes, no exterior elements pasted inside, no words or split screens. The arc stays closed, unlit from within, subtle but readable. Output only the edited full interior.",
+    "prompt_origen": "el historial de prompts (Interior nocturno con arco ciego cerrado)",
+    "prompt_id": "esc_iglesia_lopez_lecube__interior_nocturno_con_arco_ciego_cerrado",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-ec9b16fc-e9e6-4f5f-a00e-f6cb93c69f8d",
+    "embebido": true
   }
 }
