@@ -94,3 +94,29 @@
 | G8 | Varias | Avisos de consola: Input Actions faltantes (`ToggleCursor`, `CycleHotspots*`, `EndConversation`); «Cannot properly set Vertical constraint for GameCamera2D 'NavCam'» en el living; «The sprite child of 'Papá' is not positioned at (0,0,0)»; «Ended asset Mapa_doble_click, but ActiveList data is retained». |
 | G9 | Inventario | La «Ficha camilla Cristian Gutierrez» viaja toda la demo sin uso. |
 | G10 | Todas | El botón **Debug** sigue visible (ya anotado: sacarlo antes de publicar). |
+
+---
+
+## 5. Qué se hizo con cada punto (2026-12-03, decisiones del autor)
+
+| # | Decisión | Qué quedó en Unity |
+|---|---|---|
+| L1 | **Se mantiene** (el 8 sale probando o con Wipi). | Sin cambios. |
+| L2 | Que no hable de un pedal. | `Examinar` órgano: «Es de fuelle. Viejo, pero parece que todavía respira.» (línea 1070). `Usar` ya no nombraba el pedal. |
+| L3 | Arreglar al chofer. | «…no sé cómo voy a explicar **en la morgue** que tengo el remito del muerto pero no tengo al muerto.» (200). |
+| L4 | Arreglar la luz. | El detector **detecta la camilla y lee el chip** (no el peso): líneas 122 y 125 del chofer, 115 de Cristian («Rojo. La camilla está arriba…») y 957 del READY equivocado. El «con el cuerpo» queda como regla del chofer; Cristian se acuesta después de tocar READY (el video). |
+| L5 | «Seguí escuchando música real» con la tele apagada. | `Papá: Hablar` → si `TeleApagada`, *Dialogue: Rename option* → «Nada, pa. Seguí escuchando música real.» (línea nueva 1179). Probado en Play. |
+| L6 | «…que me trajo de la morgue». | `Mirar` ambulancia: «La ambulancia que me trajo de la morgue. Viajé atrás, acostado, haciéndome el muerto.» (251); chofer: «El que me trajo de la morgue.» (256). |
+| L7 | No hablar de sacar gasoil antes de tiempo. | `Tanque: Mirar` empieza con `PapaPrestoCamioncito`: si no, «El tanque de combustible de la ambulancia. Ese chofer la cuida más que a los pasajeros.» (línea nueva 1178) y no prende `SabeDelCombustibleAmbulancia` ni la pista de Wipi. Probado en Play las dos ramas. |
+| L8 | «Esto me va a servir.» | `Agarrar` la madera (979). |
+| L11 | Paso a paso arreglado. | `felipe_sola_gasoil_paso_a_paso.md`: revisión del 2026-12-03 arriba y pasos 11, 15, 16, 24, 28 y 35. |
+| T1 | **Se mantiene en inglés.** | Sin cambios. |
+| T2–T4 | Juan Pérez y erratas. | Fichas: «Tiene un nombre, Juan Pérez, un número de documento, 28372505, y «PB»… Ni idea de qué será eso.» (130/154) y «Nombre: Cristian Gutiérrez. DNI 32.535.662. PB: #37.» (131); «Esto puede servirme.» (164/165). Ítem interno `Ficha camilla Juan Perez`, hotspot `ficha-camilla-izquierda-juan-perez` (el nombre visible ya era «Ficha de camilla: Juan Pérez»). |
+| T5 | Sin nombres internos. | Hotspots con nombre visible: Cajonera, Intercomunicador, Ficha (la propia) y Puerta de la estación. Revisados todos los hotspots e ítems de las 10 escenas. |
+| T6 | Papá sin argentinismos. | «Hijo… ¿y a vos cómo te está yendo…?», «Muy bien, pa. Me mato trabajando.», «unas ganas enormes…», «Qué humor tenés, hijo.» (403–406). |
+| T7, T8, T11 | Erratas. | «Si aparece el que trasladaba.» (240); el «hoy» repetido se borró de la imagen `UI/ItemGrande/cartel_referencia_historica_grande.png`; «vivís a doscientos kilómetros del mar» (573). |
+| G1, G2 | Arreglar sombras. | Causa: los renderers de `SombrasPersonaje` guardados en la escena traían casilleros de material de más, vacíos (el material es `DontSave`), y Unity redibujaba la malla con cada uno en magenta. `SombrasPersonaje.Obtener` ahora asigna `sharedMaterials = { mat }`. Verificado en Play en lo de Jim y en el living. |
+| G3 | Ya lo arregló el autor. | — |
+| G5 | Después del cartel no se juega más. | Menú `FinDemo` con *Pause game when enabled*: estado `Paused`, barra de verbos y Wipi ocultos. Probado en Play. |
+
+**Quedan sin tocar** (no entraron en el pedido): T9 (respuesta del cartel QR de la estación), T10 (nombres de archivo del MP3), T12 («La segunda parte la hago en bidón»), T13, L9, L10, G4, G6–G10.
