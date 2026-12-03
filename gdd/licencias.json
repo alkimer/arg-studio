@@ -1,0 +1,4 @@
+{
+  "_descripcion": "Registro de sonidos, imágenes, fuentes, música y demás assets de terceros que entran al juego. Lo mantiene /licensed. Sale de acá la pantalla de créditos y el archivo de atribuciones al publicar. Ver .claude/commands/licensed.md.",
+  "assets": []
+}
