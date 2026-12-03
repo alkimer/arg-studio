@@ -48,6 +48,30 @@
       "estado": "ok",
       "alerta": null,
       "nota": "Lick de guitarra distorsionada, 3,6 s mono 44,1 kHz. El autor lo quiere para cuando Cristian guarda algo en el inventario."
+    },
+    {
+      "id": "LIC-003",
+      "fecha": "2026-12-03",
+      "tipo": "sonido",
+      "titulo": "Reggae Whistle With Me",
+      "autor": "jackslay",
+      "autor_url": "https://freesound.org/people/jackslay/",
+      "fuente": "Freesound",
+      "url": "https://freesound.org/s/398020/",
+      "licencia": "CC0 1.0",
+      "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atribucion_obligatoria": false,
+      "uso_comercial": true,
+      "texto_creditos": "Reggae Whistle With Me by jackslay -- https://freesound.org/s/398020/ -- License: Creative Commons 0",
+      "archivo_original": "~/Downloads/398020__jackslay__reggae-whistle-with-me.mp3",
+      "sha256": "98fc888e7192d84ec14f55bad32f829772e7db385aaaee8303cb21c1d1c3c041",
+      "usado_en": [
+        "ARG2026/Assets/ARG2026/Audio/SFX/porro_reggae_whistle.mp3 — lista Inventario/Usar_porro_encendedor (Usar de los ítems Porro (7) y Encendedor (8))"
+      ],
+      "modificado": false,
+      "estado": "ok",
+      "alerta": null,
+      "nota": "31 s, mp3 estéreo 44,1 kHz. El 2026-12-03 la página de Freesound dio error 500: autor, título y licencia salen del texto de atribución que pegó el autor (lo genera Freesound); el link al perfil se deduce del usuario. Para Usar porro / encendedor / cogollo (en Unity el cogollo no existe como ítem)."
     }
   ]
 }
