@@ -22,6 +22,10 @@
         {
           "lista": "Órgano: Mirar",
           "motivo": "Hotspot de IglesiaLopezLecubeInterior: Cristian ya está dentro de la iglesia (solo se llega en la camioneta, después de que Wipi le contó de La Tapera y le marcó López Lecube)."
+        },
+        {
+          "lista": "WipiHUD_Organo",
+          "motivo": "Pregunta a Wipi «¿Por qué la policía del arte no se llevó el órgano?»: WipiHUD_Hablar2 solo prende la opción (id 4 de WipiVoz) si la escena actual es IglesiaLopezLecubeInterior, donde Cristian tiene el órgano adelante (autor, 2026-12-03)."
         }
       ]
     },
