@@ -18,12 +18,12 @@
       "archivo_original": "~/Downloads/242810__ax_grinder__f2-pmute.wav",
       "sha256": "b9baf78a562c9a2fc0e0ac5c648073bf7753565566e6a7070d6b5e7a9d9849f9",
       "usado_en": [
-        "ARG2026/Assets/ARG2026/Audio/UI/rueda_click_f2_pmute.wav — Click sound de los 6 verbos del menú RuedaAcciones (ARG2026_MenuManager)"
+        "ARG2026/Assets/ARG2026/Audio/UI/rueda_click_f2_pmute.wav — Hover sound (al pasar por un verbo) y Click sound de los 6 verbos del menú RuedaAcciones (ARG2026_MenuManager)"
       ],
-      "modificado": false,
+      "modificado": true,
       "estado": "ok",
       "alerta": null,
-      "nota": "Power chord F#2 palm-muted, 0,36 s mono 48 kHz. El autor lo quiere para el clic al seleccionar una acción en la rueda punk."
+      "nota": "Power chord F#2 palm-muted, mono 48 kHz 16 bits. El autor lo quiere al moverse por las acciones de la rueda punk (2026-12-03; antes solo en el clic). Modificación: se recortó solo el silencio final (217 muestras, 4,5 ms por debajo de −60 dB; no había silencio al principio): 0,359 s → 0,355 s, el resto idéntico muestra por muestra."
     },
     {
       "id": "LIC-002",
@@ -42,7 +42,7 @@
       "archivo_original": "~/Downloads/546277__eagomez01__guitar-lick.wav",
       "sha256": "f59237e28d1071a056a8aef757ea8092bd0a32d4018d2a29cdbc0f404a33ef8b",
       "usado_en": [
-        "ARG2026/Assets/ARG2026/Audio/UI/inventario_guitar_lick.wav — Sound: Play one-shot de la lista Inventario_recogido (reemplaza a item_al_inventario.wav)"
+        "ARG2026/Assets/ARG2026/Audio/UI/inventario_guitar_lick.wav — Sound: Play one-shot de la lista Inventario_recogido"
       ],
       "modificado": false,
       "estado": "ok",
