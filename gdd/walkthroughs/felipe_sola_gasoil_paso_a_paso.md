@@ -368,3 +368,11 @@ pista sutil de ir a lo de Jim.
 - Fondo nuevo `iglesia-exterior-06-cartel-turistico-y-bandera-sin-viento.png` (bandera argentina en el mástil y cartel turístico). El «Frente sin cielo» se rehízo con la bandera tapando las nubes.
 - **Bandera** (hotspot `bandera`, Mirar): *«Ahí está mi gran amor: Argentina. Rock, tango, asado, amigos y mates. Eso no lo apaga ninguna IA.»*
 - **Cartel** (hotspot `cartel_referencia`): Mirar → *«Un cartel turístico. Desde acá no llego a leerlo.»* (pista de Examinar). Examinar → camina al marcador `Frente cartel` y muestra el cartel en grande (menú `ItemGrande`, `UI/ItemGrande/cartel_referencia_historica_grande.png`), sin comentario de Cristian (autor, 2026-12-03)
+
+### Estación: cartel con QR (autor, 2026-12-03) 📗 — aplicado en Unity
+
+- Hotspot `cartel-isaura-qr-sprite-con-pastos-y-sombra-oscura` (lo creó el autor; cartel «Cartel» / «Sign»). Mirar → *«Un cartelito con un código QR. Desde acá no se ve bien.»* Examinar → camina a `Marker cartel QR` y muestra en grande `UI/ItemGrande/cartel_isaura_qr_grande.png`, sin comentario. El sprite pasó a order 4 (con 0 quedaba detrás del fondo). Mientras el chofer vigila desde el kiosco, el trigger de zona prohibida no deja llegar a esa parte de la estación, igual que al remito.
+
+### Exterior de lo de Jim: cartel con QR (autor, 2026-12-03) 📗 — aplicado en Unity
+
+- Hotspot `cartel-jim-qr-sprite-con-pastos-y-sombra` (lo creó el autor; «Cartel» / «Sign»). Mirar → *«Un cartelito con un código QR. Desde acá no se ve bien.»* Examinar → camina a `Frente cartel QR` y muestra en grande `UI/ItemGrande/cartel_jim_qr_grande.png`, sin comentario. Sprite en order 1 (con 0 quedaba detrás del fondo).

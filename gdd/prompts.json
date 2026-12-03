@@ -1211,6 +1211,34 @@
       "imagenes": [
         "output/escenarios/esc_casa_padres_cristian_frente/frente-casa-sin-camioneta-con-sombra.png"
       ]
+    },
+    {
+      "id": "esc_casa_padres_cristian_frente__cartel_qr_en_la_vereda_de_la_casa_de_los",
+      "fecha": "2026-12-03",
+      "etiqueta": "Cartel QR en la vereda de la casa de los padres",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Edit image 1, the exact La Babosa painted dusk exterior of Cristian's parents' house, no truck. Image 2 reference only for style, scale and shape of an old weathered slate-blue two-post enamel QR plaque. Add ONE similar plaque far LEFT on the existing stone sidewalk, on the camera side of the garden wall and iron fence, about x=125–245, y=535–632 for the board in full 1672x941 image, with the two thin slightly aged pale post feet physically anchored into the existing sidewalk pavers about y=724, back from the curb. Board compact, nearly frontal with just a slight angle consistent with the house and street, deep worn enamel, corner screws, dim blue-grays with small warm amber edge highlights and believable diffuse contact and cast shadows matching the existing dusk scene. The posts must visibly occlude the wall behind where they overlap. Leave the sign face ABSOLUTELY BLANK with no pattern, no code, no letters, no logos, because later the genuine QR is manually composited onto this panel. Add only the plaque, its posts and grounded shadow. Preserve original framing, silhouette, details, lighting, house and door, fence, the precise wet sidewalk and amber reflections, sky, foliage and the dark empty truck shadow at right. Do not introduce a truck. Keep house entrance naturally unobstructed. Exact matching textured hand-painted 2D gouache. Keep full scene and existing composition.",
+      "estado": "generado",
+      "nota": "Se insertó y decodificó el QR original de la casa en la imagen final.",
+      "job": "exec-1a97096e-9048-4397-b244-94948b5378ab",
+      "imagenes": [
+        "output/escenarios/esc_casa_padres_cristian_frente/frente-casa-sin-camioneta-con-sombra-y-cartel-qr.png"
+      ]
+    },
+    {
+      "id": "esc_casa_padres_cristian_frente__cartel_qr_con_luz_ambiental_tenue",
+      "fecha": "2026-12-03",
+      "etiqueta": "Cartel QR con luz ambiental tenue",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "A surgical light and color correction on this exact La Babosa illustration, no geometry or composition edits. Only repaint the illumination of the small slate-blue sign and its two metal posts at the far left of the sidewalk. The current bright golden orange rim, bolts, and posts are implausibly illuminated because no lamp is near this location. Remove all orange and bright gold from this sign. The board must now be subdued dark charcoal-blue, with dark blue-gray worn metal edge, bolts that are dark matte gray and rust visible only in muted brown, no shiny rim. Posts become dim neutral gray-beige with a cool teal cast under the sky, no orange, no specular hotspots, no glow. Match the dusk exposure of the neighboring stone fence pillar and sidewalk, with darker base contacts. Preserve EXACT shape, size, angle, location, plate screws, and original blank center because the functional QR will be put back manually. Everything outside the sign and posts stays identical, especially existing warm house door lamp in the center, wet paving amber reflections elsewhere, house, windows, garden and empty truck shadow. Same camera, same full 16:9 frame, original gouache texture.",
+      "estado": "generado",
+      "nota": "Se corrige el reflejo naranja del cartel. Se recompone y verifica el QR original.",
+      "job": "exec-1fcd96b9-c257-42a4-a376-066a462ee72d",
+      "imagenes": [
+        "output/escenarios/esc_casa_padres_cristian_frente/frente-casa-sin-camioneta-con-cartel-qr-luz-tenue.png"
+      ]
     }
   ],
   "npc_papa_cristian": [
@@ -1332,6 +1360,20 @@
       "job": "exec-4888977c-34c0-4d4d-b112-80ed0246797d",
       "imagenes": [
         "output/escenarios/esc_casa_jim_exterior/frente-casa-jim-sin-telefono-con-sombra-y-cable.png"
+      ]
+    },
+    {
+      "id": "esc_casa_jim_exterior__cartel_qr_junto_a_la_ventana_de_jim",
+      "fecha": "2026-12-03",
+      "etiqueta": "Cartel QR junto a la ventana de Jim",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Edit image 1, exact existing La Babosa hand-painted daytime Jim house exterior. Image 2 is reference only for the single small weathered slate blue vintage enamel sign with pale metal posts used in the previous station scene, and no use of its old QR. Place one sign on the FAR LEFT by the garden, just to the left/front of the large leafy shrub with red blossoms which covers the left house window. Use the exposed narrow wall/plant border roughly x=135 to 280 and y=570 to 675 for the board in this 1672x941 view, and plant the two post feet around y=825 in the existing soil strip at the left edge of the sidewalk. The little sign should be approachable and outside of the walk lane, without obstructing the door, and should not hide the shrub's flowering body. Natural three-quarter perspective coherent with the scene, but only very slightly angled, almost front-facing so the square QR can be overlaid later. Sign is a blank rectangular painted patinated slate-blue enamel plaque about 120 pixels wide and 100 pixels tall, with thin off-white worn metal posts and subtle screws. IMPORTANT: leave the sign face completely blank and flat, no text, letters, QR, artwork or stickers. Apply warm afternoon dappled sunlight, restrained warm highlights, grounded contact shadows, and soft shadows on soil and paving that align with the existing scene lighting, with grass tufts overlapping the foot subtly. Gouache brush texture, same scale as scene. Keep the rest of the exact original wide composition: tree, house, original openings and shutter, shrub, no public telephone, and cable and cast shadow on the sidewalk. No other objects or scene-wide changes. Return full landscape.",
+      "estado": "generado",
+      "nota": "QR original de Jim insertado y decodificado en la imagen final. Cartel a la izquierda del arbusto.",
+      "job": "exec-be7eed05-8efa-4a89-9ad8-dfc6b8e83e57",
+      "imagenes": [
+        "output/escenarios/esc_casa_jim_exterior/frente-casa-jim-sin-telefono-con-cartel-qr.png"
       ]
     }
   ],
@@ -1945,6 +1987,34 @@
       "job": "exec-d5f8368f-2db2-4177-a217-d8e5002d8d89",
       "imagenes": [
         "output/escenarios/esc_felipe_sola_estacion_servicio/llamada-wipi-chofer-primer-plano-wipi.png"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__estacion_isaura_con_cartel_qr",
+      "fecha": "2026-12-03",
+      "etiqueta": "Estación Isaura con cartel QR",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Edit only the first image, the exact hand-painted wet evening exterior of Isaura gas station in Felipe Solá from La Babosa. Second image is shape/material reference only. Add a single modest vintage nearly-square dark slate-blue enamel information sign with rounded corners and scuffed edges on TWO slender muted off-white metal posts. Locate it just to the RIGHT of the lit shop window, in front of the green and pale wall between the building window and the left edge of the ambulance (around x=1020 y=490 in 1672x941 frame), with posts coming down to the pavement at y about 610. Board about 100 px wide and 85 px tall, mostly facing the viewer, with only barely noticeable perspective tilt, physically believable pale posts and small contact shadows, perfectly integrated as a gouache-painted prop with muted amber and teal light. Keep the board completely BLANK, dark and flat, with no letters, numerals, logo, text, drawings, no QR; authentic QR will be overlaid separately. Preserve exact entire frame, lettering that was already on the building, roof, ambulance, rails, pump, reflections and lighting, no other changes, no zoom, keep full 1672x941.",
+      "estado": "generado",
+      "nota": "El QR original de la estación se compuso después de generar el tablero vacío, sin la leyenda SC. El código final se verificó mediante decodificación.",
+      "job": "exec-b45f84ad-b4a4-4bf1-ac26-d941661de5e9",
+      "imagenes": [
+        "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-con-cartel-qr.png"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__cartel_qr_por_delante_de_los_canos_amari",
+      "fecha": "2026-12-03",
+      "etiqueta": "Cartel QR por delante de los caños amarillos",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Edit image 1, the clean exact Isaura hand-painted game background. Image 2 is only the visual shape of a small vintage slate blue blank metal plaque on slender pale posts. Place one such plaque at the far left, IN FRONT OF THE FIRST SHORT YELLOW PIPE BARRIER, ON THE CAMERA SIDE, physically on the street side of the rail. Explicit visual depth: both of the sign's pale posts are seen uninterrupted OVER the yellow horizontal rail, and each post OCCLUDES the yellow rail where they cross (never let the yellow rail cross in front of the posts). The post feet should enter the wet dirt strip at y=695–712, visibly below and in front of the yellow barrier feet at y=635–663. Board approximately x=80–175 and y=472–555, center about x=126 y=513; nearly frontal with minimal perspective, dark weathered enamel surrounded by a modest rusted edge. Keep blank face without any text, logos or QR as genuine QR will be applied afterward. Add only the sign, pale posts and ambient contact shadow. Keep style and exactly same lighting and architecture, vehicle, yellow rail profile, road, sky, scale, full wide composition, and no other signs. The fact the plaque is clearly in the foreground and not behind the yellow pipe is the main edit.",
+      "estado": "generado",
+      "nota": "Se reemplaza la posición detrás del caño por el lado de la calle. QR original añadido y decodificado en el fondo final.",
+      "job": "exec-09f4acee-f120-4dba-bc45-6073f53fe986",
+      "imagenes": [
+        "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-cartel-qr-delante-de-los-canos.png"
       ]
     }
   ],
@@ -2951,6 +3021,36 @@
       "job": "exec-2bfe6032-f069-4936-865a-dd8b2d15280b",
       "imagenes": [
         "output/items/item_organo_iglesia/organo-iglesia-partitura-borroneada.png"
+      ]
+    }
+  ],
+  "item_referencia_historica": [
+    {
+      "id": "item_referencia_historica__cartel_qr_de_la_estacion_primer_plano",
+      "fecha": "2026-12-03",
+      "etiqueta": "Cartel QR de la estación, primer plano",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Make an isolated game-prop close-up PNG with true alpha transparency. From the reference extract ONLY the nearly square dark slate-blue aged enamel metal board, preserve its aged chips and rust around the edges and original shape, eliminate the posts and gray-white checkerboard. Rectify it to nearly straight-on with horizontal edges, fill nearly the entire frame with a thin transparent margin. Remove EVERY trace of existing headings, all text and lettering, the municipal logos and all graphics, footers and old QR. Reconstruct continuous clean vintage dark bluish-gray distressed enamel where they were. It should be truly blank because the authentic QR will be composited by code later. Subtle even lighting and matching original weathered texture, no new strokes that look like text, no drop shadow. Do not add a new QR, shape, box, mockup, holes or watermark.",
+      "estado": "generado",
+      "nota": "El QR original de la estación se compuso después de generar el tablero vacío, sin la leyenda SC. El código final se verificó mediante decodificación.",
+      "job": "exec-29c994aa-a9b3-47da-84ea-37a232cc3c13",
+      "imagenes": [
+        "output/items/item_referencia_historica/cartel-qr-estacion-servicio.png"
+      ]
+    },
+    {
+      "id": "item_referencia_historica__cartel_isaura_con_pastos_y_sombra",
+      "fecha": "2026-12-03",
+      "etiqueta": "Cartel Isaura con pastos y sombra",
+      "herramienta": "image_gen",
+      "modelo": "ImageGen",
+      "prompt": "Create a transparent PNG prop ground integration reference for the provided exact tiny two-post QR station sign, using image 2 as the specific original ground and lighting reference. Keep the original silhouette and perspective of the sign: weathered blue board and two white slender metal posts, front view. Add ONLY sparse small olive-yellow grass shoots and one or two dry tufts at the feet. Keep grass very close to the feet and much lower than the post height. At each post add a soft contact shadow and two narrow connected shadows projected diagonally down and right, matching the direction, color, and length visible in the source dusk station scene. Shadows should be semi-transparent warm charcoal, with feathered edges; they must stay discrete, grounded, and not become a graphic black blob. True alpha all around, including ground area, no background slab, no pavement texture beyond wisps of grass and shadow. Keep upper sign exact, do not touch, redraw, or add anything into the QR code. Focus on small foot-level grounding details. Crop with some extra space down-right for the shadow. No asphalt patch or base plinth.",
+      "estado": "generado",
+      "nota": "Pastos compuestos con el sprite original a escala nativa y sombra semitransparente orientada como la del fondo. QR original verificado.",
+      "job": "exec-988f8cb8-bb96-42f6-a315-e009c211d084",
+      "imagenes": [
+        "output/items/item_referencia_historica/cartel-isaura-qr-sprite-con-pastos-y-sombra.png"
       ]
     }
   ]
