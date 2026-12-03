@@ -76,7 +76,7 @@
 | 0 | ¿Te acordás de un tango sobre una carrera de caballos? | `WipiContoTapera` (lo prende *Papá: Hablar*) | — |
 | 2 | Pa, ¿me prestás la camioneta? | `NecesitaTransporte` y NO `PapaPrestoCamioncito` (lo prende *Papá: Hablar*); se apaga en Opción: camioneta, Papá: Hablar | `PapaPrestoCamioncito` = sí *(si `PapaRecuerda` y NO `PapaPrestoCamioncito`)*; apaga opción 2 *(si `PapaRecuerda` y `PapaPrestoCamioncito`)* |
 | 3 | Pa, ¿me prestás el control remoto? | NO `PapaRecuerda` y `SabeControlConPilas` (lo prende *Papá: Hablar*); se apaga en Papá: Hablar | — |
-| 1 | Nada, pa. Seguí mirando. | `PapaRecuerda` · o · NO `NecesitaTransporte` y NO `PapaRecuerda` · o · `NecesitaTransporte` y NO `PapaPrestoCamioncito` y NO `PapaRecuerda` y NO `WipiContoTapera` · o · `NecesitaTransporte` y `PapaPrestoCamioncito` y NO `PapaRecuerda` y NO `SabeControlConPilas` · o · `NecesitaTransporte` y NO `PapaRecuerda` y `SabeControlConPilas` y `WipiContoTapera` · o · `NecesitaTransporte` y NO `PapaPrestoCamioncito` y NO `PapaRecuerda` y NO `SabeControlConPilas` y `WipiContoTapera` · o · `NecesitaTransporte` y `PapaPrestoCamioncito` y NO `PapaRecuerda` y `SabeControlConPilas` y NO `WipiContoTapera` | — |
+| 1 | Nada, pa. Seguí mirando. | siempre | — |
 
 ### Papá: ¿te quedás a escuchar?
 
@@ -182,5 +182,5 @@
 | 55 | `MapaMarcoLoDeJim` | CasaPadresCristianFrente/Ir al pueblo: abrir mapa, EstacionFelipeSola/Ir al pueblo: abrir mapa, EstacionFelipeSola/Tanque: Wipi y mapa, assets/Debug_Hito_LopezLecube | CasaPadresCristianFrente/Ir al pueblo: abrir mapa, EstacionFelipeSola/Ir al pueblo: abrir mapa |  |
 | 56 | `MapaMarcoLopezLecube` | assets/Debug_Hito_LopezLecube, assets/Examinar_mapa_grande, assets/MapaGrande_mostrar_LopezLecube | assets/Examinar_mapa_grande |  |
 | 57 | `MapaMarcoTapera` | assets/Debug_Hito_LopezLecube, assets/Examinar_mapa_grande | assets/Examinar_mapa_grande |  |
-| 58 | `EnLopezLecube` | CasaPadresCristianFrente/Camioneta: Usar, IglesiaLopezLecubeExterior/Cutscene: OnStart, IglesiaLopezLecubeInterior/Cutscene: OnStart, assets/Debug_Hito_LopezLecube, assets/Inventario_reponer | assets/Examinar_mapa_grande, assets/MapaGrande_LopezLecube |  |
+| 58 | `EnLopezLecube` | CasaPadresCristianFrente/Camioneta: Usar, IglesiaLopezLecubeExterior/Cutscene: OnStart, IglesiaLopezLecubeInterior/Cutscene: OnStart, assets/Debug_Hito_LopezLecube, assets/Inventario_reponer, assets/MapaGrande_FelipeSola | assets/Examinar_mapa_grande, assets/MapaGrande_FelipeSola, assets/MapaGrande_LopezLecube |  |
 | 59 | `WipiSaludoN` | — | — |  |
