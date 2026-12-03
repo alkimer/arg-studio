@@ -2159,5 +2159,17 @@
     "modelo": "ImageGen",
     "job": "exec-1fcd96b9-c257-42a4-a376-066a462ee72d",
     "embebido": true
+  },
+  "output/escenarios/esc_casa_padres_cristian_frente/frente-casa-con-cartel-qr-sin-reflejo-naranja.png": {
+    "comentarios": [],
+    "fecha": "2026-12-03",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Image 1 is edit target with blue QR sign; image 2 is clean exact reference for original pavement before adding sign. Surgical fix only street surface UNDER the LEFT sign. Delete the two unnatural thin vertical orange reflections below the sign at x≈140–230 and y≈751–835 on the road, and recover the original blue-gray wet surface and subtle original small leaf highlights from image 2 in that patch. The unlit sign cannot cause warm reflections. Preserve the two sign posts intact and their short dark contact shadows at their feet about y=738–743; remove any new orange glow from those feet without touching the metal. Absolutely preserve the real warm reflections from the house lantern and window farther right starting near x≈470; preserve the complete scene crop and original composition. Do not alter the QR, its proportions, sign or posts, house, main lighting, truck shadow, or any other pixels. Exactly same full landscape 1672x941 output.",
+    "prompt_origen": "el historial de prompts (Cartel sin reflejo naranja en el pavimento)",
+    "prompt_id": "esc_casa_padres_cristian_frente__cartel_sin_reflejo_naranja_en_el_pavimen",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-7df9f4ac-e626-4c08-a18f-a129e1dbbe2d",
+    "embebido": true
   }
 }

@@ -376,3 +376,7 @@ pista sutil de ir a lo de Jim.
 ### Exterior de lo de Jim: cartel con QR (autor, 2026-12-03) 📗 — aplicado en Unity
 
 - Hotspot `cartel-jim-qr-sprite-con-pastos-y-sombra` (lo creó el autor; «Cartel» / «Sign»). Mirar → *«Un cartelito con un código QR. Desde acá no se ve bien.»* Examinar → camina a `Frente cartel QR` y muestra en grande `UI/ItemGrande/cartel_jim_qr_grande.png`, sin comentario. Sprite en order 1 (con 0 quedaba detrás del fondo).
+
+### Frente de la casa de los padres: cartel con QR (autor, 2026-12-03) 📗 — aplicado en Unity
+
+- Hotspot `cartel-casa-padres-qr-sprite-con-sombra_0` (lo creó el autor; «Cartel» / «Sign»). Mirar → *«Un cartelito con un código QR. Desde acá no se ve bien.»* Examinar → camina a `Frente cartel QR` (a la derecha del cartel) y muestra en grande `UI/ItemGrande/cartel_casa_padres_qr_grande.png`, sin comentario.
