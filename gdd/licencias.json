@@ -1,4 +1,29 @@
 {
   "_descripcion": "Registro de sonidos, imágenes, fuentes, música y demás assets de terceros que entran al juego. Lo mantiene /licensed. Sale de acá la pantalla de créditos y el archivo de atribuciones al publicar. Ver .claude/commands/licensed.md.",
-  "assets": []
+  "assets": [
+    {
+      "id": "LIC-001",
+      "fecha": "2026-12-03",
+      "tipo": "sonido",
+      "titulo": "F#2 PMute.wav",
+      "autor": "Ax_Grinder",
+      "autor_url": "https://freesound.org/people/Ax_Grinder/",
+      "fuente": "Freesound (pack Electric Guitar Power Chords)",
+      "url": "https://freesound.org/s/242810/",
+      "licencia": "CC BY 3.0",
+      "licencia_url": "http://creativecommons.org/licenses/by/3.0/",
+      "atribucion_obligatoria": true,
+      "uso_comercial": true,
+      "texto_creditos": "F#2 PMute.wav by Ax_Grinder -- https://freesound.org/s/242810/ -- License: Attribution 3.0",
+      "archivo_original": "~/Downloads/242810__ax_grinder__f2-pmute.wav",
+      "sha256": "b9baf78a562c9a2fc0e0ac5c648073bf7753565566e6a7070d6b5e7a9d9849f9",
+      "usado_en": [
+        "ARG2026/Assets/ARG2026/Audio/UI/rueda_click_f2_pmute.wav — Click sound de los 6 verbos del menú RuedaAcciones (ARG2026_MenuManager)"
+      ],
+      "modificado": false,
+      "estado": "ok",
+      "alerta": null,
+      "nota": "Power chord F#2 palm-muted, 0,36 s mono 48 kHz. El autor lo quiere para el clic al seleccionar una acción en la rueda punk."
+    }
+  ]
 }
