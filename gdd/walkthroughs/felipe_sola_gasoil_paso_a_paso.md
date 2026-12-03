@@ -362,3 +362,9 @@ pista sutil de ir a lo de Jim.
 
 - **Volver a Felipe Solá:** en López Lecube el botón `FelipeSola` del mapa grande ahora se ve (cartel *«Ir a Felipe Solá»*). Al tocarlo: *«De vuelta a Felipe Solá.»*, la púa hace el viaje al revés (`PuaViajeVuelta`, `Visuals/Mapa/pua_viaje_felipesola.anim`), `EnLopezLecube` pasa a falso y se va al frente de la casa (`CasaPadresCristianFrente`). Desde Bahía sigue diciendo *«Son 150 kilómetros…»* (`MapaGrande_FelipeSola`).
 - **La Tapera:** botón nuevo `Tapera` (cartel *«Ir a La Tapera»*), visible cuando La Tapera ya no está gris (`CamionetaConGasoil`). Al tocarlo: *«Realmente no sé dónde queda. Sé que la entrada súper ultra top secret se activa de alguna manera en la iglesia de López Lecube.»* (`MapaGrande_Tapera`).
+
+### Iglesia exterior: bandera y cartel turístico (autor, 2026-12-03) 📗 — aplicado en Unity
+
+- Fondo nuevo `iglesia-exterior-06-cartel-turistico-y-bandera-sin-viento.png` (bandera argentina en el mástil y cartel turístico). El «Frente sin cielo» se rehízo con la bandera tapando las nubes.
+- **Bandera** (hotspot `bandera`, Mirar): *«Ahí está mi gran amor: Argentina. Rock, tango, asado, amigos y mates. Eso no lo apaga ninguna IA.»*
+- **Cartel** (hotspot `cartel_referencia`): Mirar → *«Un cartel turístico. Desde acá no llego a leerlo.»* (pista de Examinar). Examinar → camina al marcador `Frente cartel` y muestra el cartel en grande (menú `ItemGrande`, `UI/ItemGrande/cartel_referencia_historica_grande.png`), sin comentario de Cristian (autor, 2026-12-03)

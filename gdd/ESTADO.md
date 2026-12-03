@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | escenarios | 12 | 5 | 0 | 5 | 22 |
 | personajes | 15 | 3 | 1 | 4 | 23 |
-| items | 21 | 7 | 0 | 13 | 41 |
+| items | 22 | 7 | 0 | 13 | 42 |
 | puzzles | 9 | 12 | 0 | 11 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
@@ -86,6 +86,7 @@
 - `item_parlante1` — parlante1
 - `item_pendrive` — Pendrive con muchos tangos (en un cajón)
 - `item_pilas` — Pilas (del control remoto)
+- `item_referencia_historica` — Cartel de referencia histórica de López Lecube
 - `item_remito_para_pegar` — Remito-para-pegar
 - `item_servilleta` — Servilleta del BAR 27 — el diario de misión
 - `item_sonido_animacion_kelin` — sonido_animacion_kelin

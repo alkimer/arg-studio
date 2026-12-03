@@ -172,6 +172,7 @@
 | `item_pilas` | 🟢 | `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` | `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` |
 | `item_pin_guitarra_electrica` | 🟡 | — | — |
 | `item_porro_encendedor_y_cogolo` | 🟡 | — | — |
+| `item_referencia_historica` | 🟢 | — | — |
 | `item_remito_para_pegar` | 🟢 | — | — |
 | `item_ropa_rockero` | 🟡 | `pz_la_pared_secreta` | — |
 | `item_servilleta` | 🟢 | `pz_la_ropa`, `pz_prueba_de_kurt` | `pz_leer_la_planilla` |

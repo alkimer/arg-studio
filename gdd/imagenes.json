@@ -2039,5 +2039,41 @@
     "modelo": "ImageGen",
     "job": "exec-ec9b16fc-e9e6-4f5f-a00e-f6cb93c69f8d",
     "embebido": true
+  },
+  "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-06-lateral-despues-de-la-lluvia-cartel-turistico.png": {
+    "comentarios": [],
+    "fecha": "2026-12-03",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Image 1 is the exact landscape La Babosa game background to preserve. Image 2 is reference for ONE real bilingual tourist information sign to add, not for the scene environment. Place the sign on the grass immediately to the RIGHT of the cobbled approach toward the church, in the right middle foreground just BEFORE the large tree, roughly x=1200–1325 with feet on the grass around y=862 in this 1672x941 frame. It must not obstruct the walkable cobbled path, steps, door, tree trunk or existing pale block. Match the supplied sign closely: rectangular dark muted blue-gray weathered metal board almost square but slightly wider than tall, slim off-white rust-stained metal posts, small header in two side-by-side columns 'UN MILAGRO EN LA LLANURA' and 'A MIRACLE IN THE PLAINS', two columns of tiny pale paragraph markings reflecting the reference and subtle municipal footer and circular QR detail in the original positions. The tiny text is intentionally just a distant visual texture at game scale. Remove all traces of checkerboard reference background. Keep physical size modest and plausible relative to a person and the door, about 100–125 pixels wide; no billboard and no extra sign. Set the panel slightly oblique in scene perspective so it stands upright, with just slight foreshortening and coherent posts. Match the existing La Babosa hand-painted gouache, wet enamel, quiet blue night, a very slight warm reflection on the near edge from the door lantern, muted pale typography, soft contact shadows and grass softly overlapping the feet. The sign is painted into the illustration and should never look like a pasted flat photo or overly bright sticker. Preserve exact camera, existing church, parked pickup, tree, starry sky, puddles and illumination. Local change only where the sign stands; return the entire existing widescreen landscape background.",
+    "prompt_origen": "el historial de prompts (Exterior después de la lluvia con cartel turístico)",
+    "prompt_id": "esc_iglesia_lopez_lecube__exterior_despues_de_la_lluvia_con_cartel",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-4560cb8d-cd5a-4974-b436-cb17c9c4be7d",
+    "embebido": true
+  },
+  "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-06-cartel-turistico-y-bandera-argentina.png": {
+    "comentarios": [],
+    "fecha": "2026-12-03",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Precisely edit this exact widescreen La Babosa nighttime church scene. Add ONE beautiful Argentine national flag to the upper end of the EXISTING thin tall flagpole standing in front of the large tree on the right, a little right of the tourist sign. Follow the existing silver-gray vertical pole from its light concrete base in the lower right at about x=1395 to its top amid the branches in the upper right. Attach the fabric by its left hoist edge up high to that exact pole, with the flag unfurling toward the right in a gentle breeze, fully contained within the frame. Flag size moderately prominent but credible, an approximately 135 to 160 px wide real cloth flag. Correct Argentine flag: exactly three equal HORIZONTAL stripes of light sky blue, white, light sky blue, with one small golden Sun of May in the middle of the white stripe, emblem distorted naturally by the fabric folds. Painterly soft deep-night illumination, cool silver-blue rim light and warm subtle ochre on the sun, light but not glowing, a natural gracefully billowing contour and weight, subtle gouache brush texture. Make it distinguishable against the foliage and night sky. Do not add, move, replace or thicken the pole. Preserve the entire original camera, 1672x941, same stars and clouds, pickup, church and lantern, trees, path, and most importantly the bilingual tourist sign with its lettering, color, and position exactly as supplied, and all other elements. Flag and local cloth attachment details only. No text, no other flags.",
+    "prompt_origen": "el historial de prompts (Exterior con cartel turístico y bandera argentina)",
+    "prompt_id": "esc_iglesia_lopez_lecube__exterior_con_cartel_turistico_y_bandera_",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-27131c3b-66d3-4e75-975d-af8272c7223b",
+    "embebido": true
+  },
+  "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-06-cartel-turistico-y-bandera-sin-viento.png": {
+    "comentarios": [],
+    "fecha": "2026-12-03",
+    "origen": "generada por MCP (image_gen)",
+    "prompt": "Surgical edit of this exact La Babosa game background, only replace the flag fabric on the existing flagpole in front of the tree at the upper right. ABSOLUTELY NO WIND. Remove the horizontal fly-out flag shape entirely and restore the original dark tree branches and navy sky where it covered them. Repaint the same Argentine flag hanging down under its own weight VERY CLOSE to the same pole: naturally slack, narrow silhouette, deep long predominantly vertical gravity folds, draped mostly straight down. A very small loose corner can hang at an angle; absolutely no billow or horizontal extension. Hoist still attached to the upper pole using the same top position and hangs downward, maximum visible width about 45 to 65 screen pixels, realistic cloth height. Argentine horizontal design follows the folded drape, muted dusty desaturated sky blue, cool blue-gray off-white, small understated antique ochre Sun of May partially visible amid folds. Match the nighttime values of adjacent foliage and moonlit stone, take down brightness and saturation noticeably versus the old flag. No pure paper white, no saturated cyan, no bright gold, no glowing rim. Same soft painterly gouache as the scene. The flag should feel like a real subdued background object in a still night. Keep exact full frame and original tree, flagpole, church, pickup truck, bilingual tourist sign, pathway and lights as-is. This is a tiny localized correction around the flag, no creative changes anywhere else. The first image is the edit target. The second image is only the clean reference for the obscured tree behind the old flag.",
+    "prompt_origen": "el historial de prompts (Bandera argentina sin viento y luz nocturna)",
+    "prompt_id": "esc_iglesia_lopez_lecube__bandera_argentina_sin_viento_y_luz_noctu",
+    "herramienta": "image_gen",
+    "modelo": "ImageGen",
+    "job": "exec-ec09042a-2de5-45f5-8ad9-1dc5e7476247",
+    "embebido": true
   }
 }

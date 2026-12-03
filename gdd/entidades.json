@@ -702,6 +702,13 @@
       "imagen": "output/items/item_telefono_publico/telefono-publico-entel-teclado-dial-lcd.png",
       "nota": "2026-12-02 (autor): el teléfono público de lo de Jim es interactivo: `Usar` abre el teclado Entel (menú AC `Telefono`, `UI/Telefono/TelefonoPublicoUI.prefab`). Cada tecla suena (DTMF) y suma el dígito a la pantalla LCD (global `NumeroDiscado`, hasta 8); DIAL llama; clic fuera del teléfono cuelga. 492012 (la estación) → suena dos veces y atiende el chofer; cualquier otro número → tono de ocupado y una pista hacia el remito. La pantalla LCD de la imagen se limpió para mostrar lo discado (fuente DSEG7, OFL)."
     },
+    "item_referencia_historica": {
+      "nombre": "Cartel de referencia histórica de López Lecube",
+      "estado": "aprobado",
+      "escenario": "esc_iglesia_lopez_lecube",
+      "imagen": "output/items/item_referencia_historica/cartel-referencia-historica-lopez-lecube.png",
+      "nota": "Primer plano transparente del cartel turístico del exterior. Conserva el texto bilingüe e integra el QR de López Lecube de output/items/item_qrs/. Recurso visual de lectura e inspección."
+    },
     "item_organo_iglesia": {
       "nombre": "Órgano de la iglesia",
       "estado": "aprobado",
