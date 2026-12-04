@@ -39,7 +39,7 @@ por una antena rota no se puede transmitir.
 
 - **La trae en el bolsillo al despertar en la morgue.** Después de «¿Qué pasó? ¿Qué es esa música
   exasperante? ¿Dónde estoy?», la servilleta entra al inventario con el destello de recoger y Cristian dice:
-  «¿Y esto? La servilleta del BAR 27... O sea que no lo soñé.» / «Janis dijo que mis cosas iban a estar
+  «¿Y esto? La servilleta con las instrucciones... O sea que no lo soñé.» / «Janis dijo que mis cosas iban a estar
   por acá: el MP3 y un mapa.» / «Los busco y me voy a Felipe Solá. ¿Dónde guardan las cosas de los muertos?»
 - No la lee entera: los seis pasos se ven al examinarla desde el inventario.
 - Por qué quedó con él: en la morgue le sacaron lo de valor y lo que abultaba; nadie revisó un papelito
