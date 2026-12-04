@@ -23,7 +23,7 @@
       "modificado": true,
       "estado": "ok",
       "alerta": null,
-      "nota": "Power chord F#2 palm-muted, mono 48 kHz 16 bits. El autor lo quiere al moverse por las acciones de la rueda punk (2026-12-03; antes solo en el clic). Modificación: se recortó solo el silencio final (217 muestras, 4,5 ms por debajo de −60 dB; no había silencio al principio): 0,359 s → 0,355 s, el resto idéntico muestra por muestra."
+      "nota": "Power chord F#2 palm-muted, mono 48 kHz 16 bits. El autor lo quiere al moverse por las acciones de la rueda punk (2026-12-03; antes solo en el clic). Modificación: se recortó solo el silencio final (217 muestras, 4,5 ms por debajo de −60 dB; no había silencio al principio): 0,359 s → 0,355 s, el resto idéntico muestra por muestra. 2026-12-04: a pedido del autor se bajó el volumen al 10 % (×0,1, −20 dB; pico 32491 → 3249). Además se puede apagar desde Opciones → «Sonido de la rueda» (variable de opciones SonidoRueda, script SonidoRuedaOpcion)."
     },
     {
       "id": "LIC-002",
