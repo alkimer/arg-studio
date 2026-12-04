@@ -51,6 +51,7 @@ por una antena rota no se puede transmitir.
 | Qué | Dónde |
 |---|---|
 | Ítem | AC id 20, «Servilleta del BAR 27». Entra al inventario en el `Cutscene: OnStart` de la Morgue (una vez, local `IntroDicha`). |
+| Ícono en el inventario | [servilleta-bar-27-inventario.png](servilleta-bar-27-inventario.png) (doblada, «BAR 27»), recortada a 512×512 en `ARG2026/Assets/ARG2026/Inventario/servilleta.png` (autor, 2026-12-04). Antes el ícono era la servilleta abierta con las instrucciones. |
 | Imagen en pantalla | menú AC `Servilleta` (prefab `UI/Servilleta/ServilletaUI.prefab`). La imagen está **en inglés**: [servilleta-bar-27-instrucciones-en.png](servilleta-bar-27-instrucciones-en.png). |
 | Al despertar | `Cutscene: OnStart` de la escena Morgue |
 | Examinar desde el inventario | `ActionLists/Inventario/Examinar_servilleta.asset` |
