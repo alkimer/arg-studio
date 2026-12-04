@@ -35,22 +35,25 @@ una mano haciendo los cuernitos dibujada en rojo. Se lee aparte de los seis paso
 **El orden de los pasos 5 y 6 es deliberado.** Primero se transmite y después se rompe la antena, porque
 por una antena rota no se puede transmitir.
 
-## Cómo la consigue (autor, 2026-11-28)
+## Cómo la consigue (autor, 2026-12-04)
 
-- **Al despertar en la morgue, Cristian no tiene nada en el inventario.**
-- La servilleta sale de **su cajón de pertenencias, el 37 de la cajonera de la morgue**, junto con el
-  MP3, la billetera vacía y el mapa de los alrededores. Los cuatro objetos entran juntos al inventario.
-  No hay llaves ni celular.
-- Al abrir el cajón, cada objeto se muestra en grande y Cristian lo comenta brevemente. Al final, la servilleta se
-  abre en pantalla (el jugador lee los seis pasos en la imagen) y Cristian reacciona en dos líneas cortas sin recitarla entera.
+- **La trae en el bolsillo al despertar en la morgue.** Después de «¿Qué pasó? ¿Qué es esa música
+  exasperante? ¿Dónde estoy?», la servilleta entra al inventario con el destello de recoger y Cristian dice:
+  «¿Y esto? La servilleta del BAR 27... O sea que no lo soñé.» / «Janis dijo que mis cosas iban a estar
+  por acá: el MP3 y un mapa.» / «Los busco y me voy a Felipe Solá. ¿Dónde guardan las cosas de los muertos?»
+- No la lee entera: los seis pasos se ven al examinarla desde el inventario.
+- Por qué quedó con él: en la morgue le sacaron lo de valor y lo que abultaba; nadie revisó un papelito
+  arrugado. Es la prueba física de que el BAR 27 pasó de verdad.
+- El cajón 37 trae solo el MP3, la billetera vacía y el mapa (imagen `cajon-interior-pertenencias-cristian-v3`).
+- ~~2026-11-28: salía del cajón 37 junto con los otros tres objetos y se leía ahí.~~ Reemplazado el 2026-12-04.
 
 ## En el juego (Unity)
 
 | Qué | Dónde |
 |---|---|
-| Ítem | AC id 20, «Servilleta del BAR 27». No arranca en el inventario. |
+| Ítem | AC id 20, «Servilleta del BAR 27». Entra al inventario en el `Cutscene: OnStart` de la Morgue (una vez, local `IntroDicha`). |
 | Imagen en pantalla | menú AC `Servilleta` (prefab `UI/Servilleta/ServilletaUI.prefab`). La imagen está **en inglés**: [servilleta-bar-27-instrucciones-en.png](servilleta-bar-27-instrucciones-en.png). |
-| Lectura en la morgue | `ActionLists/Morgue/Cajonera_Abrir.asset`, rama del cajón 37 |
+| Al despertar | `Cutscene: OnStart` de la escena Morgue |
 | Examinar desde el inventario | `ActionLists/Inventario/Examinar_servilleta.asset` |
 | Ya leída | global `ServilletaLeida` (id 41) |
 | Pasos cumplidos | globales `ServilletaPaso1`..`ServilletaPaso6` (ids 42–47). Cada uno tacha su renglón con el elemento `Tachado1`..`Tachado6`. |
@@ -62,7 +65,7 @@ por una antena rota no se puede transmitir.
 1. MP3: «¿Y este MP3? Parece modificado. Atrás tiene un sticker… Después lo leo bien.»
 2. Billetera: «La billetera… vacía, salvo papeles viejos.»
 3. Mapa: «Y el mapa de la zona. Me va a venir bien.»
-4. Servilleta: «¿Una servilleta del BAR 27 adentro del cajón del hospital? Bueno… parece que no fue un sueño.» / «Paso uno: ir a Felipe Solá y hablar con Wipi, mi planta.»
+4. ~~Servilleta: «¿Una servilleta del BAR 27 adentro del cajón del hospital?…»~~ (salió el 2026-12-04: ya la trae en el bolsillo)
 
 Si se prueba una escena de Felipe Solá directamente, `Inventario/Inventario_reponer.asset` repone los
-cuatro objetos (si Cristian no tiene la servilleta).
+cuatro objetos (si Cristian no tiene la billetera).
