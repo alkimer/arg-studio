@@ -72,6 +72,28 @@
       "estado": "ok",
       "alerta": null,
       "nota": "31 s, mp3 estéreo 44,1 kHz. El 2026-12-03 la página de Freesound dio error 500: autor, título y licencia salen del texto de atribución que pegó el autor (lo genera Freesound); el link al perfil se deduce del usuario. Para Usar porro / encendedor / cogollo (en Unity el cogollo no existe como ítem)."
+    },
+    {
+      "id": "LIC-004",
+      "fecha": "2026-12-04",
+      "tipo": "sonido",
+      "titulo": "locking modern exterior door - 1",
+      "autor": "FOSSarts",
+      "autor_url": "https://freesound.org/people/FOSSarts/",
+      "fuente": "Freesound",
+      "url": "https://freesound.org/people/FOSSarts/sounds/761917/",
+      "licencia": "CC0 1.0",
+      "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atribucion_obligatoria": false,
+      "uso_comercial": true,
+      "texto_creditos": "locking modern exterior door - 1 by FOSSarts -- https://freesound.org/s/761917/ -- License: Creative Commons 0",
+      "archivo_original": "~/Downloads/761917__fossarts__locking-modern-exterior-door-1.wav",
+      "sha256": "0c65b7ae1150958b367e523d352b6883e7aa5c1daf5a519caa1fb26ac522c2ff",
+      "usado_en": [],
+      "modificado": false,
+      "estado": "ok",
+      "alerta": null,
+      "nota": "Puerta exterior trabada con cerrojo de mariposa (2,7 s, WAV 96 kHz 32 bit estéreo). Del pack «Doors» de FOSSarts; el autor declara todos sus sonidos CC0. Todavía no está en Unity."
     }
   ]
 }
