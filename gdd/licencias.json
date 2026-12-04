@@ -89,11 +89,13 @@
       "texto_creditos": "locking modern exterior door - 1 by FOSSarts -- https://freesound.org/s/761917/ -- License: Creative Commons 0",
       "archivo_original": "~/Downloads/761917__fossarts__locking-modern-exterior-door-1.wav",
       "sha256": "0c65b7ae1150958b367e523d352b6883e7aa5c1daf5a519caa1fb26ac522c2ff",
-      "usado_en": [],
+      "usado_en": [
+        "ARG2026/Assets/ARG2026/Audio/SFX/puerta_trabada_cerrojo.wav — Sound: Play de «Puerta izquierda morgue: Use» (escena Morgue), antes de «Está cerrada con llave.»"
+      ],
       "modificado": false,
       "estado": "ok",
       "alerta": null,
-      "nota": "Puerta exterior trabada con cerrojo de mariposa (2,7 s, WAV 96 kHz 32 bit estéreo). Del pack «Doors» de FOSSarts; el autor declara todos sus sonidos CC0. Todavía no está en Unity."
+      "nota": "Puerta exterior trabada con cerrojo de mariposa (2,7 s, WAV 96 kHz 32 bit estéreo). Del pack «Doors» de FOSSarts; el autor declara todos sus sonidos CC0. Reemplaza al sonido generado puerta_cerrada.wav (borrado de Unity el 2026-12-04)."
     }
   ]
 }
