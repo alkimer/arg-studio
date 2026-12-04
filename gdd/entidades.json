@@ -133,7 +133,8 @@
       "estado": "aprobado",
       "ronda": "R6",
       "en_demo": true,
-      "locacion_real": true
+      "locacion_real": true,
+      "nota": "2026-12-04 (autor): acá NO hay tumba de Tocho (nadie en Felipe Solá sabe que murió). La lápida que importa es la falsa de Axel (sección 6 de historia_macro.md)."
     },
     "esc_impacto_fm": {
       "nombre": "IMPACTO FM — la antena y el modelo",
@@ -393,7 +394,7 @@
       "escenarios": [
         "esc_morgue_penna"
       ],
-      "nota": "Cadáver, desnudo, tapado con sábana, con etiqueta en el dedo y un papel pegado a su camilla. CERO animación, cero diálogo, cero walk cycle: es un prop con nombre. TRES FUNCIONES: (1) es la identidad que Cristian toma; (2) su papel es lo que el chofer verifica contra la lista; (3) SALE DEL HOSPITAL SIENDO CRISTIAN GUTIÉRREZ, lo que planta la lápida con el nombre de Tocho en esc_cementerio_felipe_sola. 🟡 'Juan Pérez' es el nombre genérico argentino, el equivalente a un NN. Si eso es deliberado —un cuerpo sin identificar al que el hospital le puso el nombre por defecto— entonces NADIE va a reclamarlo nunca, y con eso se cierra solo el agujero de que alguien descubra el cambio. Vale decidirlo. APROBADO por el autor 2026-08-27 (R21).",
+      "nota": "2026-12-04 (autor): en el cementerio de Felipe Solá NO hay tumba de Tocho. Nadie en el pueblo sabe que murió: el camillero, que avisa a las familias, se olvida siempre (lo cuenta el chofer en la morgue). El cuerpo de Juan Pérez sale con el papel de Cristian Gutiérrez hacia Bahía Blanca, no a Felipe Solá. || Cadáver, desnudo, tapado con sábana, con etiqueta en el dedo y un papel pegado a su camilla. CERO animación, cero diálogo, cero walk cycle: es un prop con nombre. TRES FUNCIONES: (1) es la identidad que Cristian toma; (2) su papel es lo que el chofer verifica contra la lista; (3) SALE DEL HOSPITAL SIENDO CRISTIAN GUTIÉRREZ ~~, lo que planta la lápida con el nombre de Tocho en esc_cementerio_felipe_sola~~ (⚫ superado 2026-12-04: en Felipe Solá nadie sabe que Tocho murió y en su cementerio NO hay tumba de Tocho; la lápida de ese cementerio es la falsa de Axel). 🟡 'Juan Pérez' es el nombre genérico argentino, el equivalente a un NN. Si eso es deliberado —un cuerpo sin identificar al que el hospital le puso el nombre por defecto— entonces NADIE va a reclamarlo nunca, y con eso se cierra solo el agujero de que alguien descubra el cambio. Vale decidirlo. APROBADO por el autor 2026-08-27 (R21).",
       "ficha": "gdd/walkthroughs/morgue_v4.md"
     },
     "npc_papa_cristian": {
