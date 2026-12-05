@@ -1276,6 +1276,22 @@
       "estado": "pendiente",
       "nota": "v1 sin mate y 5 años más joven",
       "imagenes": []
+    },
+    {
+      "id": "npc_papa_cristian__idle_tamborileo_t1",
+      "fecha": "2026-12-05",
+      "etiqueta": "idle tamborileo t1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "{\"image_url\":\"papa_idle_00 sobre gris 3:4\",\"last_image_url\":\"igual\",\"resolution\":\"720p\",\"duration\":5,\"aspect_ratio\":\"3:4\"}",
+      "prompt": "Painted 2D adventure game character, seated elderly man in a brown leather armchair, in profile facing screen right, watching a TV off-screen to the right. The fingers of his right hand, resting on his right knee, slowly tap three or four times as if following a rhythm only he can hear, then the hand settles back still on the knee. His head, gaze, torso, left hand, legs and boots stay still; only gentle breathing. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Idle 2 sentado: tamborilea con los dedos mirando la tele. Se usa solo la zona de manos, pegada sobre papa_idle_00.",
+      "job": "01a24709-9860-7ba3-8607-bb49d28e32ac",
+      "costo": "USD 0.30",
+      "imagenes": [
+        "output/personajes/npc_papa_cristian/animaciones/idle_tamborileo/originales/t1_luma_ray32.mp4"
+      ]
     }
   ],
   "item_pendrive": [
