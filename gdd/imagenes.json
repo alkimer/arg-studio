@@ -2185,5 +2185,33 @@
     "job": "01a24709-9860-7ba3-8607-bb49d28e32ac",
     "costo": "USD 0.30",
     "embebido": false
+  },
+  "output/personajes/npc_papa_cristian/animaciones/idle_tamborileo/originales/t2_luma_ray32_mano_izq.mp4": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Painted 2D adventure game character, seated elderly man in a brown leather armchair, in profile facing screen right, watching a TV off-screen to the right. Only the hand closest to the camera moves: it stays resting in exactly the same place on his near thigh while its fingers lift slightly and tap softly three or four times, as if keeping time to a song only he hears, then settle still. The wrist and forearm do not slide. The far hand on the far knee stays completely still. Head, gaze, torso, legs and boots stay still. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout. Keep the hand-painted illustration style.",
+    "prompt_origen": "el historial de prompts (idle tamborileo t2)",
+    "prompt_id": "npc_papa_cristian__idle_tamborileo_t2",
+    "herramienta": "aimlapi",
+    "modelo": "luma/ray-3.2",
+    "parametros": "{\"image_url\":\"papa_idle_00 sobre gris 3:4\",\"last_image_url\":\"igual\",\"resolution\":\"720p\",\"duration\":5,\"aspect_ratio\":\"3:4\"}",
+    "job": "01a24732-34a4-71bc-90f6-2a8de9b0bff9",
+    "costo": "USD 0.30",
+    "embebido": false
+  },
+  "output/personajes/npc_papa_cristian/animaciones/hablar_sentado/originales/t1_luma_ray32.mp4": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Painted 2D adventure game character, seated elderly man in a brown leather armchair, in profile facing screen right. He is talking calmly to someone off-screen to the right: his lips and jaw move clearly as he speaks, with small natural pauses. Subtle head gestures only: a slight nod, a small tilt, eyebrows lifting a little, then back. His shoulders, torso, both hands resting on his knees, legs and boots stay still. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout. Keep the hand-painted illustration style.",
+    "prompt_origen": "el historial de prompts (hablar sentado t1)",
+    "prompt_id": "npc_papa_cristian__hablar_sentado_t1",
+    "herramienta": "aimlapi",
+    "modelo": "luma/ray-3.2",
+    "parametros": "{\"image_url\":\"papa_idle_00 sobre gris 3:4\",\"last_image_url\":\"igual\",\"resolution\":\"720p\",\"duration\":5,\"aspect_ratio\":\"3:4\"}",
+    "job": "01a24732-42b7-7586-8105-4a0cef97c045",
+    "costo": "USD 0.30",
+    "embebido": false
   }
 }
