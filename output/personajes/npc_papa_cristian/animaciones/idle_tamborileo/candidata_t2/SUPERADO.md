@@ -1,0 +1,1 @@
+⚫ **SUPERADO** (2026-12-05): esta toma movía la mano DERECHA de Papá (la de cerca de cámara: Papá mira a la derecha de la pantalla, así que su lado derecho es el que da a cámara). El autor pidió la izquierda. La vigente es candidata_t3, que toma la mano izquierda de originales/t1_luma_ray32.mp4.

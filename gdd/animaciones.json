@@ -494,10 +494,10 @@
   "fps": 12,
   "loop": false,
   "fecha": "2026-12-05",
-  "origen": "Luma Ray-3.2 (AI/ML API), job 01a24732-34a4-71bc-90f6-2a8de9b0bff9 · originales/t2_luma_ray32_mano_izq.mp4",
+  "origen": "Luma Ray-3.2 (AI/ML API), job 01a24709 (toma 1) · originales/t1_luma_ray32.mp4 · candidata_t3",
   "columnas": 4,
   "filas": 3,
-  "notas": "Idle 2 de Papá (hoja A de 2), toma 2: mirando la tele, tamborilea con los dedos de la mano IZQUIERDA (la de cerca de cámara); la derecha queda quieta (sale del sprite original). Solo la mano izquierda sale del video, pegada sobre papa_idle_00; alfa = silueta original. 24 cuadros de 61 a 12 fps, duraciones [5, 2, 3, 1, 3, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 3, 2, 2, 9, 1]. Primer y último cuadro = papa_idle_00. Celdas 796x884, 4x3, PPU 66.67, pivote (0.5, 0). En Unity va dentro de papa_sentado_tamborileo.anim. La toma 1 (candidata_t1, movía las dos manos) se descartó: el brazo derecho quedaba mal (autor, 2026-12-05)."
+  "notas": "Idle 2 de Papá (hoja A de 2), toma 3: mirando la tele, levanta la mano IZQUIERDA (la de atrás, sobre la rodilla lejana) al apoyabrazos y tamborilea; la mano derecha (la de cerca de cámara: Papá mira a la derecha de la pantalla) queda quieta, sale del sprite original. Del video de la toma 1 solo se toma el brazo izquierdo; el hueco que deja el antebrazo se rellena con tejido del suéter en sombra; color corregido contra el cuadro 0. 24 cuadros de 61 a 12 fps, duraciones [2, 1, 4, 3, 2, 3, 3, 3, 4, 2, 3, 3, 3, 3, 3, 4, 2, 2, 2, 3, 2, 1, 2, 1]. Primer y último cuadro = papa_idle_00. Celdas 796x884, 4x3, PPU 66.67, pivote (0.5, 0). En Unity va dentro de papa_sentado_tamborileo.anim. ~~Toma 2 (candidata_t2): movía la mano derecha creyendo que era la izquierda~~ (autor, 2026-12-05). La toma 1 completa (las dos manos) también quedó descartada: el brazo derecho quedaba mal."
  },
  "output/personajes/npc_papa_cristian/animaciones/idle_tamborileo/papa_tamborileo_sheet_b.png": {
   "animacion": "papa_tamborileo",
@@ -507,10 +507,10 @@
   "fps": 12,
   "loop": false,
   "fecha": "2026-12-05",
-  "origen": "Luma Ray-3.2 (AI/ML API), job 01a24732-34a4-71bc-90f6-2a8de9b0bff9 · originales/t2_luma_ray32_mano_izq.mp4",
+  "origen": "Luma Ray-3.2 (AI/ML API), job 01a24709 (toma 1) · originales/t1_luma_ray32.mp4 · candidata_t3",
   "columnas": 4,
   "filas": 3,
-  "notas": "Idle 2 de Papá (hoja B de 2), toma 2: mirando la tele, tamborilea con los dedos de la mano IZQUIERDA (la de cerca de cámara); la derecha queda quieta (sale del sprite original). Solo la mano izquierda sale del video, pegada sobre papa_idle_00; alfa = silueta original. 24 cuadros de 61 a 12 fps, duraciones [5, 2, 3, 1, 3, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 3, 2, 2, 9, 1]. Primer y último cuadro = papa_idle_00. Celdas 796x884, 4x3, PPU 66.67, pivote (0.5, 0). En Unity va dentro de papa_sentado_tamborileo.anim. La toma 1 (candidata_t1, movía las dos manos) se descartó: el brazo derecho quedaba mal (autor, 2026-12-05)."
+  "notas": "Idle 2 de Papá (hoja B de 2), toma 3: mirando la tele, levanta la mano IZQUIERDA (la de atrás, sobre la rodilla lejana) al apoyabrazos y tamborilea; la mano derecha (la de cerca de cámara: Papá mira a la derecha de la pantalla) queda quieta, sale del sprite original. Del video de la toma 1 solo se toma el brazo izquierdo; el hueco que deja el antebrazo se rellena con tejido del suéter en sombra; color corregido contra el cuadro 0. 24 cuadros de 61 a 12 fps, duraciones [2, 1, 4, 3, 2, 3, 3, 3, 4, 2, 3, 3, 3, 3, 3, 4, 2, 2, 2, 3, 2, 1, 2, 1]. Primer y último cuadro = papa_idle_00. Celdas 796x884, 4x3, PPU 66.67, pivote (0.5, 0). En Unity va dentro de papa_sentado_tamborileo.anim. ~~Toma 2 (candidata_t2): movía la mano derecha creyendo que era la izquierda~~ (autor, 2026-12-05). La toma 1 completa (las dos manos) también quedó descartada: el brazo derecho quedaba mal."
  },
  "output/personajes/npc_papa_cristian/animaciones/hablar_sentado/papa_hablar_sheet_a.png": {
   "animacion": "papa_hablando",
@@ -537,5 +537,31 @@
   "columnas": 4,
   "filas": 3,
   "notas": "Habla de Papá sentado (hoja B de 2), reutilizable en todos los diálogos: mueve labios y mandíbula, asiente, inclina un poco la cabeza y levanta las cejas. Solo cabeza y cuello salen del video, pegados sobre papa_idle_00 (cuerpo y manos idénticos). 24 cuadros de 61 a 12 fps, duraciones [2, 1, 3, 4, 3, 2, 3, 1, 2, 3, 2, 2, 3, 2, 2, 3, 4, 2, 4, 5, 4, 1, 2, 1] (5,08 s, loop). Primer y último cuadro = papa_idle_00. Mismo formato que el idle. En Unity: papa_hablando.anim, estado papa_hablando, y el NPC Papá tiene talkAnimSprite = papa_hablando."
+ },
+ "output/personajes/npc_papa_cristian/animaciones/idle_piernas/papa_piernas_sheet_a.png": {
+  "animacion": "papa_piernas",
+  "estado": "sentado en el sillón",
+  "direccion": "perfil derecho",
+  "frames": 12,
+  "fps": 12,
+  "loop": false,
+  "fecha": "2026-12-05",
+  "origen": "Luma Ray-3.2 (AI/ML API), job 01a247c6-b3f4-7616-860b-887e266a8902 · originales/t1_luma_ray32.mp4",
+  "columnas": 4,
+  "filas": 3,
+  "notas": "Idle 3 de Papá (hoja A de 2): mirando la tele, estira un poco la pierna de cerca, la cruza apenas por delante y vuelve las botas a su lugar. Solo las piernas (de las rodillas para abajo, con transición bajo las manos) salen del video; torso, manos y cabeza son papa_idle_00. 24 cuadros de 61 a 12 fps, duraciones [5, 5, 3, 1, 2, 3, 2, 2, 3, 1, 3, 1, 2, 2, 3, 2, 1, 2, 2, 3, 2, 3, 7, 1]. Primer y último cuadro = papa_idle_00. Celdas 796x884, 4x3, PPU 66.67, pivote (0.5, 0). En Unity va dentro de papa_sentado_tamborileo.anim (idle ×2 → tamborileo → idle ×2 → piernas). En la escena la mesita tapa parte de las botas."
+ },
+ "output/personajes/npc_papa_cristian/animaciones/idle_piernas/papa_piernas_sheet_b.png": {
+  "animacion": "papa_piernas",
+  "estado": "sentado en el sillón",
+  "direccion": "perfil derecho",
+  "frames": 12,
+  "fps": 12,
+  "loop": false,
+  "fecha": "2026-12-05",
+  "origen": "Luma Ray-3.2 (AI/ML API), job 01a247c6-b3f4-7616-860b-887e266a8902 · originales/t1_luma_ray32.mp4",
+  "columnas": 4,
+  "filas": 3,
+  "notas": "Idle 3 de Papá (hoja B de 2): mirando la tele, estira un poco la pierna de cerca, la cruza apenas por delante y vuelve las botas a su lugar. Solo las piernas (de las rodillas para abajo, con transición bajo las manos) salen del video; torso, manos y cabeza son papa_idle_00. 24 cuadros de 61 a 12 fps, duraciones [5, 5, 3, 1, 2, 3, 2, 2, 3, 1, 3, 1, 2, 2, 3, 2, 1, 2, 2, 3, 2, 3, 7, 1]. Primer y último cuadro = papa_idle_00. Celdas 796x884, 4x3, PPU 66.67, pivote (0.5, 0). En Unity va dentro de papa_sentado_tamborileo.anim (idle ×2 → tamborileo → idle ×2 → piernas). En la escena la mesita tapa parte de las botas."
  }
 }
