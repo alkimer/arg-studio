@@ -1083,6 +1083,70 @@
       "imagenes": [
         "output/personajes/npc_chofer_ambulancia/chofer-telefono-estacion-primer-plano.png"
       ]
+    },
+    {
+      "id": "npc_chofer_ambulancia__idle_respira_t1",
+      "fecha": "2026-12-05",
+      "etiqueta": "idle respira t1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "image-to-video, 720p, 5 s, 3:4, primer y último cuadro = cuerpo-entero-sin-cigarro sobre gris",
+      "prompt": "Painted 2D adventure game character, a chubby 50 year old ambulance driver in a navy blue uniform, standing still facing the camera, fists relaxed at his sides. Idle loop: he just stands there, breathing slowly and deeply, his big belly and chest rising and falling, with a very slight gentle sway of his weight from one foot to the other. His face keeps the same bored, unimpressed expression; a slow blink. Feet stay planted in exactly the same place. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Idle 1 del chofer: respira con leve vaivén. Aprobado como piloto (autor).",
+      "job": "01a24800-cc79-7b3d-8353-e52101e6e228",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_chofer_ambulancia/animaciones/idle_respira/candidata_t1/cuadros/chofer_respira_30.png"
+      ]
+    },
+    {
+      "id": "npc_chofer_ambulancia__idle_panza_t1",
+      "fecha": "2026-12-05",
+      "etiqueta": "idle-panza t1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "image-to-video, 720p, 5 s, 3:4, primer y último cuadro = cuerpo-entero-sin-cigarro sobre gris",
+      "prompt": "Painted 2D adventure game character, a chubby 50 year old ambulance driver in a navy blue uniform, standing still facing the camera. Idle action: bored, he lazily lifts his right hand and scratches his big round belly through the shirt three or four times with his fingers, then lets the hand drop back to his side, fist relaxed exactly as at the start. Slow breathing, same bored unimpressed face. Feet stay planted in exactly the same place. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Chofer: idle-panza. Lote aprobado tras el piloto (autor).",
+      "job": "01a2480d-c039-7af5-a210-e794624ae195",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_chofer_ambulancia/animaciones/idle_panza/candidata_t1/cuadros/chofer_panza_30.png"
+      ]
+    },
+    {
+      "id": "npc_chofer_ambulancia__habla_1_t1",
+      "fecha": "2026-12-05",
+      "etiqueta": "habla-1 t1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "image-to-video, 720p, 5 s, 3:4, primer y último cuadro = cuerpo-entero-sin-cigarro sobre gris",
+      "prompt": "Painted 2D adventure game character, a chubby 50 year old ambulance driver in a navy blue uniform with a thick walrus mustache, standing still facing the camera. He is talking in a flat, bored, sarcastic tone: his lips and jaw move clearly under the mustache as he speaks, with short pauses. Subtle head gestures only: a small nod, droopy eyelids, one slow blink. Shoulders, body, arms, fists and legs stay completely still. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Chofer: habla-1. Lote aprobado tras el piloto (autor).",
+      "job": "01a2480d-cf6e-7ef1-b46c-ceb3c8ed4a10",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_chofer_ambulancia/animaciones/habla_1/candidata_t1/cuadros/chofer_habla1_30.png"
+      ]
+    },
+    {
+      "id": "npc_chofer_ambulancia__habla_2_t1",
+      "fecha": "2026-12-05",
+      "etiqueta": "habla-2 t1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "image-to-video, 720p, 5 s, 3:4, primer y último cuadro = cuerpo-entero-sin-cigarro sobre gris",
+      "prompt": "Painted 2D adventure game character, a chubby 50 year old ambulance driver in a navy blue uniform with a thick walrus mustache, standing still facing the camera. He is talking with a dry, skeptical attitude, as if delivering a sour punchline: his lips and jaw move under the mustache, he tilts his head slightly to one side, raises one eyebrow, gives a short sideways glance, then looks back at the camera. Shoulders, body, arms, fists and legs stay completely still. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Chofer: habla-2. Lote aprobado tras el piloto (autor).",
+      "job": "01a2480d-dc08-7150-bd44-9223e294ab66",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_chofer_ambulancia/animaciones/habla_2/candidata_t1/cuadros/chofer_habla2_30.png"
+      ]
     }
   ],
   "item_mp3": [
@@ -2093,6 +2157,17 @@
       "job": "exec-09f4acee-f120-4dba-bc45-6073f53fe986",
       "imagenes": [
         "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-cartel-qr-delante-de-los-canos.png"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__puerta_verde_abierta",
+      "fecha": "2026-12-05",
+      "etiqueta": "Puerta verde abierta",
+      "herramienta": "imagegen",
+      "prompt": "Edit the supplied exact background plate in place. Only alter the slim green door just left of the amber shop window, in its exact existing narrow opening. Swing the green half-glazed door inward about 80 degrees, showing a sliver of the foreshortened green leaf and a dark open doorway. Through the opening glimpse the far end of a simple worn shop counter and a few small oil cans on shelves far behind it, dim, low contrast amber and occluded, natural depth. Preserve exact canvas framing and aspect ratio, all exterior artwork, brushwork, text, objects, colors, window, lights and shadows. Same game background for toggling between door states.",
+      "estado": "generado",
+      "imagenes": [
+        "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-sin-surtidor-derecho-puerta-abierta.png"
       ]
     }
   ],

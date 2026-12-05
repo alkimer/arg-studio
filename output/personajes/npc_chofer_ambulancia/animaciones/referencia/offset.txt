@@ -1,0 +1,1 @@
+canvas 1272x1696, sprite 928x1628 pegado en (172,34)
