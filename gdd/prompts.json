@@ -1824,6 +1824,62 @@
       "imagenes": [
         "output/personajes/npc_jim/animaciones/habla_4/jim_habla4_preview.gif"
       ]
+    },
+    {
+      "id": "npc_jim__jim_idle_5",
+      "fecha": "2026-12-06",
+      "etiqueta": "jim idle_5",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted 2D adventure game character: a 45 year old man with a backwards beige cap and a short beard, beige t-shirt and khaki trousers, sitting with his arms crossed, looking to the right at a friend sitting there. Very subtle idle: he is quietly chatting with his friend on the right: he listens, nods slightly, says a few words with small mouth movements, a faint smile, breathing calmly. His head stays turned to the right the whole time, only tiny movements. Arms stay crossed. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "job": "01a249b8-d1a5-722d-b361-82c2a5b695cd",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/idle_5/jim_idle5_sheet_a.png"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_idle_6",
+      "fecha": "2026-12-06",
+      "etiqueta": "jim idle_6",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted 2D adventure game character: a 45 year old man with a backwards beige cap and a short beard, beige t-shirt and khaki trousers, sitting with his arms crossed, looking to the right at a friend sitting there. Very subtle idle variation: relaxed small talk with his friend on the right: he listens, gives a soft short chuckle, answers with a couple of words, raises his eyebrows slightly, small shrug of one shoulder. His head stays turned to the right the whole time, only tiny movements. Arms stay crossed. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "job": "01a249b8-dea8-7ec5-81aa-8b50a8f6c850",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/idle_6/jim_idle6_sheet_a.png"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_gira_frames",
+      "fecha": "2026-12-06",
+      "etiqueta": "jim gira_frames",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted 2D adventure game character: a 45 year old man with a backwards beige cap and a short beard, beige t-shirt and khaki trousers, sitting with his arms crossed, his head turned to the left. He keeps looking to the left for a moment, breathing calmly, then slowly and naturally turns his head to the right to look at a friend sitting there, and stays looking to the right, relaxed. Arms stay crossed. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "job": "01a249b8-eb75-7917-bead-4611edc8c956",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/gira_frames/jim_giraframes_sheet_a.png"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_gira_cristian",
+      "fecha": "2026-12-06",
+      "etiqueta": "jim gira_cristian",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted 2D adventure game character: a 45 year old man with a backwards beige cap and a short beard, beige t-shirt and khaki trousers, sitting with his arms crossed, looking to the right. Right at the start he turns his head to the left, quickly but naturally, to look at someone standing to the left of the frame, and then keeps looking to the left, attentive, breathing calmly. Arms stay crossed. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "job": "01a249b8-f850-73f4-a40e-9324ad365481",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/gira_cristian/jim_giracristian_sheet_a.png"
+      ]
     }
   ],
   "npc_frames": [
@@ -1901,6 +1957,92 @@
       "estado": "generado",
       "imagenes": [
         "output/personajes/npc_frames/frames-sentado-con-mate-transparente.png"
+      ]
+    },
+    {
+      "id": "npc_frames__frames_idle_1",
+      "fecha": "2026-12-06",
+      "etiqueta": "frames idle_1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted 2D adventure game character: a young man with dark hair, black t-shirt with a white print and dark olive trousers, sitting relaxed, holding a mate gourd with a metal straw in his right hand, his other arm resting to the side, looking to the left at a friend sitting there. Very subtle idle: he is quietly chatting with his friend on the left: he listens, nods slightly, says a few words with small mouth movements, a faint smile, breathing calmly. His head stays turned to the left the whole time, only tiny movements. He keeps holding the mate. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "job": "01a249c1-ddd2-7c1d-adc2-62febf37587d",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_frames/animaciones/idle_1/frames_idle1_sheet_a.png"
+      ]
+    },
+    {
+      "id": "npc_frames__frames_idle_2",
+      "fecha": "2026-12-06",
+      "etiqueta": "frames idle_2",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted 2D adventure game character: a young man with dark hair, black t-shirt with a white print and dark olive trousers, sitting relaxed, holding a mate gourd with a metal straw in his right hand, his other arm resting to the side, looking to the left at a friend sitting there. Very subtle idle variation: relaxed small talk with his friend on the left: he listens, gives a soft short laugh, answers with a couple of words, raises his eyebrows slightly, a small gesture with the hand holding the mate. His head stays turned to the left, only small movements. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "job": "01a249c1-f13c-7261-9e25-c282a6925a2a",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_frames/animaciones/idle_2/frames_idle2_sheet_a.png"
+      ]
+    },
+    {
+      "id": "npc_frames__frames_habla_1",
+      "fecha": "2026-12-06",
+      "etiqueta": "frames habla_1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted 2D adventure game character: a young man with dark hair, black t-shirt with a white print and dark olive trousers, sitting relaxed, holding a mate gourd with a metal straw in his right hand, his other arm resting to the side, looking to the left. He talks to someone standing further away to the left of the frame, looking slightly up at that person: his mouth moves clearly as he speaks, friendly, small nods, eyebrows move. He keeps holding the mate. His legs and feet do not move at all. At the end he is back in exactly the starting pose. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "job": "01a249c2-06d1-7447-b1ff-f0ddb72cfdf6",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_frames/animaciones/habla_1/frames_habla1_sheet_a.png"
+      ]
+    },
+    {
+      "id": "npc_frames__frames_habla_2",
+      "fecha": "2026-12-06",
+      "etiqueta": "frames habla_2",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted 2D adventure game character: a young man with dark hair, black t-shirt with a white print and dark olive trousers, sitting relaxed, holding a mate gourd with a metal straw in his right hand, his other arm resting to the side, looking to the left. He talks to someone standing further away to the left of the frame, explaining something with enthusiasm: his mouth moves as he speaks, he lifts his free hand from the side and makes a small open-hand gesture, then rests it back exactly where it was and ends in exactly the starting pose. He keeps holding the mate. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "job": "01a249c2-13b1-7a12-add4-0be99a350494",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_frames/animaciones/habla_2/frames_habla2_sheet_a.png"
+      ]
+    },
+    {
+      "id": "npc_frames__frames_mate_t1",
+      "fecha": "2026-12-06",
+      "etiqueta": "frames mate t1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted 2D adventure game scene: a young man with dark hair and a black t-shirt sits on a wooden chair at the right end of a wooden table, holding a mate gourd with a metal straw in his right hand. A white thermos stands on the table to his left. He reaches out with his left hand, picks up the white thermos from the table, pours hot water into the mate gourd he holds, puts the thermos back down on the table in exactly the same spot, then brings the mate to his mouth, sips through the metal straw, and lowers the mate back to exactly the starting pose. Natural and relaxed. The table, the chair and the thermos keep the same size and position. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Descartada: el mate queda flotando mientras ceba (autor).",
+      "job": "01a249c4-8801-7401-a5e6-a78f1ab9fd13",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_frames/animaciones/mate/v1_mate_flota/frames_mate_sheet_a.png"
+      ]
+    },
+    {
+      "id": "npc_frames__frames_mate_t3",
+      "fecha": "2026-12-06",
+      "etiqueta": "frames mate t3",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted 2D adventure game scene: a young man with dark hair and a black t-shirt sits on a wooden chair at the right end of a wooden table, holding a mate gourd with a metal straw in his right hand, his left arm resting on the chair. A white thermos stands on the table to his left. He leans forward a little and sets the mate gourd down on the table near the corner, standing upright. With the same hand he picks up the white thermos, pours hot water into the gourd that is standing on the table, and puts the thermos back on the table in exactly the same spot. Then he picks the gourd up again from the table, sips through the metal straw, and returns to exactly the starting pose holding the gourd in his right hand. The gourd is always either on the table or in his hand. Natural and relaxed. The table, the chair and the thermos keep the same size and position. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Vigente: apoya el mate en la mesa, ceba y lo vuelve a agarrar.",
+      "job": "01a24b88-90ce-7ea0-9a58-3012c9759ffb",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_frames/animaciones/mate/frames_mate_sheet_a.png"
       ]
     }
   ],

@@ -1008,7 +1008,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a24983-b857-7976-b353-d7d64ebd7bff · idle_4/originales/t1_luma_ray32.mp4; inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
     "columnas": 4,
     "filas": 4,
-    "notas": "Inclina la cabeza, se rasca la barba, mira a cámara y vuelve a mirar a Cristian. Hoja A de 2 (32 cuadros). Cuadro clave común idle/habla: referencia/jim_mira_cristian_00.png (gpt-image-2, cabeza girada hacia el marker de charla), así no hay salto al pasar de uno a otro. Torso y cabeza del video, piernas del sprite. Celda 360x756, PPU 50, pivote [0.6569, 0.499]. En Unity: jim_idle.anim (idle3 ×2 → idle4), Jim.controller."
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle en loop movía mucho la cabeza; ahora charla con Frames). Inclina la cabeza, se rasca la barba, mira a cámara y vuelve a mirar a Cristian. Hoja A de 2 (32 cuadros). Cuadro clave común idle/habla: referencia/jim_mira_cristian_00.png (gpt-image-2, cabeza girada hacia el marker de charla), así no hay salto al pasar de uno a otro. Torso y cabeza del video, piernas del sprite. Celda 360x756, PPU 50, pivote [0.6569, 0.499]. En Unity: jim_idle.anim (idle3 ×2 → idle4), Jim.controller."
   },
   "output/personajes/npc_jim/animaciones/idle_4/jim_idle4_sheet_b.png": {
     "animacion": "jim_idle4",
@@ -1021,13 +1021,13 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a24983-b857-7976-b353-d7d64ebd7bff · idle_4/originales/t1_luma_ray32.mp4; inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
     "columnas": 4,
     "filas": 4,
-    "notas": "Inclina la cabeza, se rasca la barba, mira a cámara y vuelve a mirar a Cristian. Hoja B de 2 (32 cuadros). Cuadro clave común idle/habla: referencia/jim_mira_cristian_00.png (gpt-image-2, cabeza girada hacia el marker de charla), así no hay salto al pasar de uno a otro. Torso y cabeza del video, piernas del sprite. Celda 360x756, PPU 50, pivote [0.6569, 0.499]. En Unity: jim_idle.anim (idle3 ×2 → idle4), Jim.controller."
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle en loop movía mucho la cabeza; ahora charla con Frames). Inclina la cabeza, se rasca la barba, mira a cámara y vuelve a mirar a Cristian. Hoja B de 2 (32 cuadros). Cuadro clave común idle/habla: referencia/jim_mira_cristian_00.png (gpt-image-2, cabeza girada hacia el marker de charla), así no hay salto al pasar de uno a otro. Torso y cabeza del video, piernas del sprite. Celda 360x756, PPU 50, pivote [0.6569, 0.499]. En Unity: jim_idle.anim (idle3 ×2 → idle4), Jim.controller."
   },
   "output/personajes/npc_jim/animaciones/idle_4/jim_idle4_preview.gif": {
     "animacion": "jim_idle4",
     "estado": "idle",
     "fecha": "2026-12-06",
-    "notas": "Vista previa de idle_4"
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle en loop movía mucho la cabeza; ahora charla con Frames). Vista previa de idle_4"
   },
   "output/personajes/npc_jim/animaciones/habla_3/jim_habla3_sheet_a.png": {
     "animacion": "jim_habla3",
@@ -1092,5 +1092,308 @@
     "estado": "habla",
     "fecha": "2026-12-06",
     "notas": "Vista previa de habla_4"
+  },
+  "output/personajes/npc_jim/animaciones/idle_5/jim_idle5_sheet_a.png": {
+    "animacion": "jim_idle5",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249b8-d1a5-722d-b361-82c2a5b695cd · idle_5/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Charla sutil con Frames (mira a la derecha): escucha, asiente, dice algo corto. Celda 356x752, PPU 50, pivote [0.6629, 0.503]. En Unity: jim_idle.anim."
+  },
+  "output/personajes/npc_jim/animaciones/idle_5/jim_idle5_sheet_b.png": {
+    "animacion": "jim_idle5",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249b8-d1a5-722d-b361-82c2a5b695cd · idle_5/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Charla sutil con Frames (mira a la derecha): escucha, asiente, dice algo corto. Celda 356x752, PPU 50, pivote [0.6629, 0.503]. En Unity: jim_idle.anim."
+  },
+  "output/personajes/npc_jim/animaciones/idle_5/jim_idle5_preview.gif": {
+    "animacion": "jim_idle5",
+    "fecha": "2026-12-06",
+    "notas": "Vista previa de jim idle_5"
+  },
+  "output/personajes/npc_jim/animaciones/idle_6/jim_idle6_sheet_a.png": {
+    "animacion": "jim_idle6",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249b8-dea8-7ec5-81aa-8b50a8f6c850 · idle_6/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Charla sutil con Frames: se ríe bajito, contesta, levanta las cejas. Celda 356x752, PPU 50, pivote [0.6629, 0.503]. En Unity: jim_idle.anim."
+  },
+  "output/personajes/npc_jim/animaciones/idle_6/jim_idle6_sheet_b.png": {
+    "animacion": "jim_idle6",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249b8-dea8-7ec5-81aa-8b50a8f6c850 · idle_6/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Charla sutil con Frames: se ríe bajito, contesta, levanta las cejas. Celda 356x752, PPU 50, pivote [0.6629, 0.503]. En Unity: jim_idle.anim."
+  },
+  "output/personajes/npc_jim/animaciones/idle_6/jim_idle6_preview.gif": {
+    "animacion": "jim_idle6",
+    "fecha": "2026-12-06",
+    "notas": "Vista previa de jim idle_6"
+  },
+  "output/personajes/npc_jim/animaciones/gira_frames/jim_giraframes_sheet_a.png": {
+    "animacion": "jim_giraframes",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249b8-eb75-7917-bead-4611edc8c956 · gira_frames/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Mira a Cristian unos segundos y gira la cabeza hacia Frames. Celda 356x752, PPU 50, pivote [0.6629, 0.4983]. En Unity: jim_idle.anim."
+  },
+  "output/personajes/npc_jim/animaciones/gira_frames/jim_giraframes_sheet_b.png": {
+    "animacion": "jim_giraframes",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249b8-eb75-7917-bead-4611edc8c956 · gira_frames/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Mira a Cristian unos segundos y gira la cabeza hacia Frames. Celda 356x752, PPU 50, pivote [0.6629, 0.4983]. En Unity: jim_idle.anim."
+  },
+  "output/personajes/npc_jim/animaciones/gira_frames/jim_giraframes_preview.gif": {
+    "animacion": "jim_giraframes",
+    "fecha": "2026-12-06",
+    "notas": "Vista previa de jim gira_frames"
+  },
+  "output/personajes/npc_jim/animaciones/gira_cristian/jim_giracristian_sheet_a.png": {
+    "animacion": "jim_giracristian",
+    "estado": "idle",
+    "fps": 12,
+    "loop": false,
+    "fecha": "2026-12-06",
+    "frames": 16,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249b8-f850-73f4-a40e-9324ad365481 · gira_cristian/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Gira la cabeza de Frames hacia Cristian (se usa el tramo del giro, 28 cuadros). Celda 356x752, PPU 50, pivote [0.6629, 0.499]. En Unity: jim_idle.anim (cierre) y jim_gira_cristian.anim (estado jim_gira_cristian, al inicio de «Jim y Frames: Hablar»)."
+  },
+  "output/personajes/npc_jim/animaciones/gira_cristian/jim_giracristian_preview.gif": {
+    "animacion": "jim_giracristian",
+    "fecha": "2026-12-06",
+    "notas": "Vista previa de jim gira_cristian"
+  },
+  "output/personajes/npc_frames/animaciones/idle_1/frames_idle1_sheet_a.png": {
+    "animacion": "frames_idle1",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249c1-ddd2-7c1d-adc2-62febf37587d · idle_1/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Charla sutil con Jim (mira a la izquierda) con el mate en la mano. Celda 436x732, PPU 50, pivote [0.469, 0.5055]. En Unity: frames_idle.anim (idle1/idle2 ×4 → mate, 45,7 s)."
+  },
+  "output/personajes/npc_frames/animaciones/idle_1/frames_idle1_sheet_b.png": {
+    "animacion": "frames_idle1",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249c1-ddd2-7c1d-adc2-62febf37587d · idle_1/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Charla sutil con Jim (mira a la izquierda) con el mate en la mano. Celda 436x732, PPU 50, pivote [0.469, 0.5055]. En Unity: frames_idle.anim (idle1/idle2 ×4 → mate, 45,7 s)."
+  },
+  "output/personajes/npc_frames/animaciones/idle_1/frames_idle1_preview.gif": {
+    "animacion": "frames_idle1",
+    "fecha": "2026-12-06",
+    "notas": "Vista previa de frames idle_1"
+  },
+  "output/personajes/npc_frames/animaciones/idle_2/frames_idle2_sheet_a.png": {
+    "animacion": "frames_idle2",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249c1-f13c-7261-9e25-c282a6925a2a · idle_2/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Charla con Jim: se ríe, contesta, pequeño gesto con el mate. Celda 436x732, PPU 50, pivote [0.469, 0.5055]. En Unity: frames_idle.anim."
+  },
+  "output/personajes/npc_frames/animaciones/idle_2/frames_idle2_sheet_b.png": {
+    "animacion": "frames_idle2",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249c1-f13c-7261-9e25-c282a6925a2a · idle_2/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Charla con Jim: se ríe, contesta, pequeño gesto con el mate. Celda 436x732, PPU 50, pivote [0.469, 0.5055]. En Unity: frames_idle.anim."
+  },
+  "output/personajes/npc_frames/animaciones/idle_2/frames_idle2_preview.gif": {
+    "animacion": "frames_idle2",
+    "fecha": "2026-12-06",
+    "notas": "Vista previa de frames idle_2"
+  },
+  "output/personajes/npc_frames/animaciones/habla_1/frames_habla1_sheet_a.png": {
+    "animacion": "frames_habla1",
+    "estado": "habla",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249c2-06d1-7447-b1ff-f0ddb72cfdf6 · habla_1/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Le habla a Cristian (parado en Marker charla Jim), mirándolo. Celda 436x732, PPU 50, pivote [0.469, 0.5055]. En Unity: frames_habla.anim (habla1 → habla2)."
+  },
+  "output/personajes/npc_frames/animaciones/habla_1/frames_habla1_sheet_b.png": {
+    "animacion": "frames_habla1",
+    "estado": "habla",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249c2-06d1-7447-b1ff-f0ddb72cfdf6 · habla_1/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Le habla a Cristian (parado en Marker charla Jim), mirándolo. Celda 436x732, PPU 50, pivote [0.469, 0.5055]. En Unity: frames_habla.anim (habla1 → habla2)."
+  },
+  "output/personajes/npc_frames/animaciones/habla_1/frames_habla1_preview.gif": {
+    "animacion": "frames_habla1",
+    "fecha": "2026-12-06",
+    "notas": "Vista previa de frames habla_1"
+  },
+  "output/personajes/npc_frames/animaciones/habla_2/frames_habla2_sheet_a.png": {
+    "animacion": "frames_habla2",
+    "estado": "habla",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249c2-13b1-7a12-add4-0be99a350494 · habla_2/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Le explica algo a Cristian con un gesto de la mano libre. Celda 440x736, PPU 50, pivote [0.4648, 0.502]. En Unity: frames_habla.anim."
+  },
+  "output/personajes/npc_frames/animaciones/habla_2/frames_habla2_sheet_b.png": {
+    "animacion": "frames_habla2",
+    "estado": "habla",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 32,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249c2-13b1-7a12-add4-0be99a350494 · habla_2/originales/t1_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Le explica algo a Cristian con un gesto de la mano libre. Celda 440x736, PPU 50, pivote [0.4648, 0.502]. En Unity: frames_habla.anim."
+  },
+  "output/personajes/npc_frames/animaciones/habla_2/frames_habla2_preview.gif": {
+    "animacion": "frames_habla2",
+    "fecha": "2026-12-06",
+    "notas": "Vista previa de frames habla_2"
+  },
+  "output/personajes/npc_frames/animaciones/mate/v1_mate_flota/frames_mate_sheet_a.png": {
+    "animacion": "frames_mate",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 48,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249c4-8801-7401-a5e6-a78f1ab9fd13 · mate/originales/t1_luma_ray32_mate_flota.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el mate quedaba flotando). Agarra el termo de la mesa, ceba, lo devuelve a su lugar y toma. Celda 668x736, PPU 50, pivote [0.6317, 0.5]. En Unity: frames_idle.anim, a partir de 40,7 s: el clip sube a Frames a orden −72 (delante de la mesa) y apaga el SpriteRenderer del termo, que ahora cuelga del sprite de Frames, mientras el termo no está en su lugar."
+  },
+  "output/personajes/npc_frames/animaciones/mate/v1_mate_flota/frames_mate_sheet_b.png": {
+    "animacion": "frames_mate",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 48,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249c4-8801-7401-a5e6-a78f1ab9fd13 · mate/originales/t1_luma_ray32_mate_flota.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el mate quedaba flotando). Agarra el termo de la mesa, ceba, lo devuelve a su lugar y toma. Celda 668x736, PPU 50, pivote [0.6317, 0.5]. En Unity: frames_idle.anim, a partir de 40,7 s: el clip sube a Frames a orden −72 (delante de la mesa) y apaga el SpriteRenderer del termo, que ahora cuelga del sprite de Frames, mientras el termo no está en su lugar."
+  },
+  "output/personajes/npc_frames/animaciones/mate/v1_mate_flota/frames_mate_sheet_c.png": {
+    "animacion": "frames_mate",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 48,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a249c4-8801-7401-a5e6-a78f1ab9fd13 · mate/originales/t1_luma_ray32_mate_flota.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el mate quedaba flotando). Agarra el termo de la mesa, ceba, lo devuelve a su lugar y toma. Celda 668x736, PPU 50, pivote [0.6317, 0.5]. En Unity: frames_idle.anim, a partir de 40,7 s: el clip sube a Frames a orden −72 (delante de la mesa) y apaga el SpriteRenderer del termo, que ahora cuelga del sprite de Frames, mientras el termo no está en su lugar."
+  },
+  "output/personajes/npc_frames/animaciones/mate/v1_mate_flota/frames_mate_preview.gif": {
+    "animacion": "frames_mate",
+    "fecha": "2026-12-06",
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el mate quedaba flotando). Vista previa de frames mate",
+    "origen": ""
+  },
+  "output/personajes/npc_frames/animaciones/mate/frames_mate_sheet_a.png": {
+    "animacion": "frames_mate",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 48,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a24b88-90ce-7ea0-9a58-3012c9759ffb · mate/originales/t3_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Apoya el mate en la mesa y lo sostiene con una mano, ceba con el termo de la mesa, lo devuelve y toma. Celda 672x732, PPU 50, pivote [0.6354, 0.5055]. En Unity: final de frames_idle.anim (40,7–45,8 s); el clip pone a Frames en orden −72 y apaga el termo de la escena (hijo del sprite de Frames) mientras lo tiene en la mano."
+  },
+  "output/personajes/npc_frames/animaciones/mate/frames_mate_sheet_b.png": {
+    "animacion": "frames_mate",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 48,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a24b88-90ce-7ea0-9a58-3012c9759ffb · mate/originales/t3_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Apoya el mate en la mesa y lo sostiene con una mano, ceba con el termo de la mesa, lo devuelve y toma. Celda 672x732, PPU 50, pivote [0.6354, 0.5055]. En Unity: final de frames_idle.anim (40,7–45,8 s); el clip pone a Frames en orden −72 y apaga el termo de la escena (hijo del sprite de Frames) mientras lo tiene en la mano."
+  },
+  "output/personajes/npc_frames/animaciones/mate/frames_mate_sheet_c.png": {
+    "animacion": "frames_mate",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "frames": 48,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a24b88-90ce-7ea0-9a58-3012c9759ffb · mate/originales/t3_luma_ray32.mp4",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Apoya el mate en la mesa y lo sostiene con una mano, ceba con el termo de la mesa, lo devuelve y toma. Celda 672x732, PPU 50, pivote [0.6354, 0.5055]. En Unity: final de frames_idle.anim (40,7–45,8 s); el clip pone a Frames en orden −72 y apaga el termo de la escena (hijo del sprite de Frames) mientras lo tiene en la mano."
+  },
+  "output/personajes/npc_frames/animaciones/mate/frames_mate_preview.gif": {
+    "animacion": "frames_mate",
+    "fecha": "2026-12-06",
+    "notas": "Vista previa de frames mate (t3)"
   }
 }

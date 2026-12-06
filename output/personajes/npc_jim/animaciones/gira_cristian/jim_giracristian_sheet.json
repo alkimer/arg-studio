@@ -1,0 +1,59 @@
+{
+ "keep": [
+  0,
+  3,
+  6,
+  9,
+  11,
+  14,
+  16,
+  17,
+  19,
+  20,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27
+ ],
+ "dur": [
+  3,
+  3,
+  3,
+  2,
+  3,
+  2,
+  1,
+  2,
+  1,
+  2,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1
+ ],
+ "celda": [
+  356,
+  752
+ ],
+ "cuadros_por_hoja": 16,
+ "cols": 4,
+ "filas": 4,
+ "escala": 0.5,
+ "pivote": [
+  0.6629,
+  0.499
+ ],
+ "hojas": [
+  "output/personajes/npc_jim/animaciones/gira_cristian/jim_giracristian_sheet_a.png"
+ ],
+ "recorte_canvas": [
+  163,
+  93,
+  868,
+  1596
+ ]
+}
