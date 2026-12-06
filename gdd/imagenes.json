@@ -2293,5 +2293,120 @@
     "job": "01a2480d-dc08-7150-bd44-9223e294ab66",
     "costo": "0.30",
     "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-sin-surtidor-derecho-puerta-hacia-afuera.png": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Local edit only at the tiny shop entrance left of the amber window. Change the inward opening green half-glazed door into an OUTSWING door, hinged at the RIGHT jamb and swung beyond 90 degrees out toward the foreground and right, so the broad green leaf visibly overlaps the exterior plaster between doorway and window. Its free bottom corner projects visibly lower than the sill onto the exterior forecourt. One single leaf, full aperture clear. The adjacent amber-lit display window looks into the SAME shop: match that exact honey amber light intensity and hue on the upper shop wall and shelf tops visible through doorway, soft falloff down onto a distant counter and a few oil bottles, modest light on threshold. Preserve original window, facade, pump, ambulance, framing, lettering, sky and entire rest of this exact background plate. Preserve canvas resolution, painted texture and alignment.",
+    "prompt_origen": "el historial de prompts (Puerta hacia afuera)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__puerta_hacia_afuera",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-sin-surtidor-derecho-puerta-hacia-afuera-luz-interior.png": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Fix ONLY the shop interior visible THROUGH the open doorway of this exact picture. Both openings look into ONE brightly amber-lit room. Currently upper wall inside door is brown and dark, whereas wall immediately behind window is luminous golden apricot. Substantial localized exposure correction: continue the luminous golden apricot upper back wall of the display window leftward at SAME brightness, SAME height and SAME hue across the visible entrance, and continue the same shelf line, so you can trace a single uninterrupted illuminated wall across the mullion. Light comes from high right, highlights on right side of small cans, subtle shade under counter, warm reflected light on its front. Keep window as exact untouched lighting reference. Preserve outswing door leaf shape, exterior reflections, pavement, framing, coordinates, all else. No extra fixtures.",
+    "prompt_origen": "el historial de prompts (Puerta hacia afuera con luz interior continua)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__puerta_hacia_afuera_con_luz_interior_con",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-puerta-abierta-hacia-afuera.png": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (ImageGen)",
+    "prompt": "Edición localizada de la imagen original, mismo encuadre completo y proporciones. Abrir hacia AFUERA la pequeña puerta verde entre la columna de ladrillo y la ventana iluminada, conservando su tamaño y carpintería verde con vidrio. La hoja gira sobre bisagras, sobresale físicamente hacia la vereda, con canto en perspectiva y sombra de contacto. Por el vano se alcanza a ver un extremo de un mostrador viejo y muy al fondo algunas latas de aceite en un estante. La ventana y la puerta dan al MISMO ambiente: extender por el vano exactamente los tonos miel/ocre, la exposición y el contraste de la mitad izquierda de la ventana; ámbar suave sobre la pared del fondo y objetos en sombra marrón, igual altura de repisas y perspectiva. Mantener la ventana original intacta. No agregar lámparas, halo, ni reflejos fuertes en el piso. Conservar idéntico todo fuera de la puerta, incluida ambulancia, columnas, surtidor, cartel, charcos, trazo y luz de atardecer.",
+    "prompt_origen": "el historial de prompts (esc_felipe_sola_estacion_servicio__imagegen)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__imagegen",
+    "herramienta": "ImageGen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-puerta-abierta-luz-ambar.png": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (ImageGen)",
+    "prompt": "Edit the supplied original game background with a strictly localized change. Preserve original 16:9 full view, all exterior details, camera and painted texture. At the exact tiny green entrance between the brick post and the brightly lit window, keep the existing jamb's exact width and height. Swing the original dark green half-glazed door physically OUT toward the viewer and to image left, with its hinge still attached to the left jamb and the free edge projected down and left in perspective. Show through the doorway just the corner of a modest wooden checkout counter set back deep into the room on the right and a few indistinct motor-oil containers on distant shelving. The doorway and existing window give two views of one continuous room. Match the warm golden honey/amber light and the ochre-brown shadows in the leftmost window panes, with slightly brighter gold on the right side of the doorway and the rear details softly shaded, with lighting coming from inside the room to the right, where the window is. Preserve existing window precisely. Keep the same weathered gouache look and preserve existing reflections; only subtle contact shadows right below the door. No new or enlarged door frame, no separate light source, no new bright pool of orange on pavement. Make sure all exterior details remain as on the reference.",
+    "prompt_origen": "el historial de prompts (esc_felipe_sola_estacion_servicio__imagegen_2)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__imagegen_2",
+    "herramienta": "ImageGen",
+    "job": "exec-2229f0ca-ac54-456d-bf41-b97315424160",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-puerta-abierta-luz-compartida.png": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (ImageGen)",
+    "prompt": "Edit this exact 2D game background in place, keeping the full original frame. Find the narrow dark green half-glazed door just to the left of the lit window, to the right of the big brick pillar. Open it outward toward the pavement, at roughly 65 to 75 degrees. Put the hinge edge visibly on the EXISTING RIGHT jamb, nearest the window, continuous with the original lintel and threshold; the free edge of the open green leaf comes toward camera, with its bottom corner slightly lower on the image than the threshold. Show the worn dark green panels and glass in perspective. Keep enough of the original opening visible, keep the door leaf clear of the window glass and keep the original opening's narrow width and height. Inside, at least two metres back, only a sliver of a scuffed low counter intrudes into the view, with a few small oil cans and shop supplies barely discernible on deep background shelving. Lighting continuity is essential: the door and window show ONE room with one existing warm light coming from the window side inside the room. The same honey-amber hue from the window's left panes grazes the right-facing part of the counter and the same muted ochre shadow tones extend behind the opening. Preserve a warm midtone at the entry with gentle falloff into brown shadow at the back. The outdoor face of the door stays dark green under the cool existing canopy light. Window panes stay as in the reference. Keep the pavement colors and existing puddle reflections, adding at most a small shadow beneath the open leaf. No orange spotlight on the ground, no brightly lit wall directly behind the doorway, no new visible light bulb. Make a surgical edit to the doorway and keep every other exterior detail, including the original sign lettering, the pump, columns, ambulance, skyline and the original weathered painterly texture.",
+    "prompt_origen": "el historial de prompts (esc_felipe_sola_estacion_servicio__imagegen_3)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__imagegen_3",
+    "herramienta": "ImageGen",
+    "modelo": "ImageGen",
+    "job": "exec-58fcd2be-de76-417e-be88-d243c3238a7a",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-puerta-abierta-picaporte-corregido.png": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (ImageGen)",
+    "prompt": "Make one tiny correction to the supplied painting and output the entire same original frame at identical dimensions. The green wooden door is already swung out beside the glowing window. The only requested change is moving its small brass doorknob horizontally across the very narrow open green door leaf. In this 1672 x 941 image, locate the existing brass handle at about x=762–767, y=490–501, at the left edge of the visible green leaf, next to the glimpse of the counter. Erase that old metal hardware and restore green paint and existing counter where it was. Put a single small, legible, subdued old brass knob at x=790–795, y=496–501, on the FRONT green painted right stile of the SAME leaf, right next to its outermost right edge, the edge closest to the window, at roughly the same height as the old knob. Place it securely in the green wood just below its glass, not on the window or wall. The new knob is clearly farther right than the vertical glass panels' center, and no knob is left at the opening-side edge. Keep exactly the existing door opening angle, silhouette, glass divisions, jamb, light and shading, far counter and shelves, and every other part of the existing scene. Use the reference literally; do not repaint the rest or change the cropping. No arrows, labels, circles or markups.\n\nRepair the misplaced door hardware in this exact full-frame painting. The narrow green open door currently has TWO brass handles, one small horizontal handle at the left edge touching the orange counter, and one round brass knob at the right edge near the window. Completely REMOVE the little protruding horizontal brass lever on the LEFT of the green door at x=756 to 769, y=487 to 497 in the 1672×941 image; paint the left stile as a plain, continuous strip of dark green wood and let the counter top pass cleanly behind it in its existing position. At the RIGHT side, shrink the existing golden ball knob to a subtle weathered brass knob about 6 pixels across and mount it on the rightmost green stile at approximate center x=793 y=493, slightly inside the green area and below the glass. ONE small knob only, on the right side nearest the window. Keep the excellent existing door geometry, open angle, interior and lighting literally identical. An exceptionally localized correction, no new highlights, redraws, markings, repositioning or extra hardware. Preserve the full image.",
+    "prompt_origen": "el historial de prompts (esc_felipe_sola_estacion_servicio__imagegen_4)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__imagegen_4",
+    "herramienta": "ImageGen",
+    "modelo": "ImageGen",
+    "job": "exec-09d02859-19f0-40da-9559-0d24bcb28719",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-sin-surtidor-derecho-luz-zona-marcada.png": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Exposure and lighting correction only on contents of original narrow open shop doorway x730-770 y390-568. Turn the dark umber back wall in this narrow strip into a luminous golden amber wall with similar brightness to the upper display window on its right. Brighten cans and counter top with same light. Preserve precise shapes and position of every object, narrow doorway and leaf. No change outside aperture. Preserve composition and size.",
+    "prompt_origen": "el historial de prompts (Luz zona marcada)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__luz_zona_marcada",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-luz-fondo-puntual.png": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Ajustar solo la iluminación del fondo en el punto marcado conservando la puerta y perspectiva.",
+    "prompt_origen": "el historial de prompts (Luz de fondo puntual)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__luz_de_fondo_puntual",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-fondo-luz-atenuada.png": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Make a subtle localized photographic exposure reduction only around the indicated point (45.5%,48%) in the rear shop shelves, about one third of a stop. Preserve warm amber color, door geometry and all artwork exactly. No other changes.",
+    "prompt_origen": "el historial de prompts (Fondo luz atenuada)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__fondo_luz_atenuada",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-fondo-luz-50.png": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Darken only the inset shop interior behind the narrow open door, centered near 46.2% x 45.5% y. Reduce brightness by HALF, visibly darker amber. Keep all original brushwork and objects including perspective, door, display window and exterior identical.",
+    "prompt_origen": "el historial de prompts (Luz de fondo al 50)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__luz_de_fondo_al_50",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-estantes-con-mercaderia.png": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Local edit only inside the doorway on shelves at 45.2% x 47.3% y. Give the rear shelves a richer varied assortment like the adjacent shop window: clusters of small rectangular tins, squat handled motor oil jugs, an old small cardboard parts carton, a few taller lubricant bottles in muted ochre and rusty red. Varied sizes silhouettes and distances, slightly occluded, identical gouache brushwork and perspective to shop window. Keep existing dim exposure of room, dark sepia amber, retain counter. Do not brighten. Preserve original canvas and every object outside the shelf area.",
+    "prompt_origen": "el historial de prompts (Estantes con mercadería)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__estantes_con_mercaderia",
+    "herramienta": "imagegen",
+    "embebido": true
   }
 }

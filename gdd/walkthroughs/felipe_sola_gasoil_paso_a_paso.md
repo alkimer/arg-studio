@@ -190,7 +190,7 @@ Reemplaza los pasos 23–28 y 40–44 donde choquen.
 
 - **Seteo 1** (llegada en la ambulancia, y mientras `PapaPrestoCamioncito` = falso): manguera puesta en la ambulancia, **el chofer no está** (no se ve; adentro se oye una radio). Sin remito.
   - Mirar/Examinar la ventana: «Aceite, galletitas, un teléfono al fondo. Y alguien de espaldas, con la radio a todo volumen.»
-  - Usar la puerta: «Está cerrada. Adentro se escucha una radio y alguien que canta bastante mal.»
+  - Usar la puerta: ~~«Está cerrada. Adentro se escucha una radio y alguien que canta bastante mal.»~~ 📗 (autor, 2026-12-05: el fondo nuevo tiene la puerta abierta) «Está abierta. Distingo la silueta inconfundible del chofer adentro… y obvio, se escucha Kelin.»
   - Usar los surtidores: «La manguera está puesta en la ambulancia. Mejor no toco nada.»
 - **Seteo 2** (desde que el papá le presta la camioneta y le avisa que no tiene gasoil: `PapaPrestoCamioncito` = verdadero, en "Opción: camioneta" del living): manguera recogida, remito pegado y **el chofer afuera**. Mientras está afuera:
   - Surtidores (Mirar, Usar, Usar Bidón) → Chofer: «Si necesitás combustible, no hay.»
