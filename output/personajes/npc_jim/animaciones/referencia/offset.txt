@@ -1,0 +1,1 @@
+sprite Unity 1020x1548 pegado en (126,74) del lienzo 1272x1696 gris 128

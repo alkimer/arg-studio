@@ -2492,5 +2492,61 @@
     "job": "01a24912-49f4-7ab6-aace-2c4d702df6c7",
     "costo": "0.30",
     "embebido": true
+  },
+  "output/personajes/npc_jim/animaciones/idle_1/jim_idle1_preview.gif": {
+    "comentarios": [],
+    "fecha": "2026-12-06",
+    "origen": "generada por MCP (AI/ML API)",
+    "prompt": "Painted 2D adventure game character: a 45 year old man with a backwards beige cap and a short beard, beige t-shirt and khaki trousers, sitting with his arms crossed, looking to the right. Idle loop: he just sits there relaxed, breathing slowly, chest and shoulders gently rising and falling, a slow blink, a tiny settle of his crossed arms. Same expression, same pose. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+    "prompt_origen": "el historial de prompts (jim idle_1 t1)",
+    "prompt_id": "npc_jim__jim_idle_1_t1",
+    "herramienta": "AI/ML API",
+    "modelo": "luma/ray-3.2",
+    "parametros": "720p, 5 s, 3:4, inicio=fin=referencia/frame_inicio_gris_3x4.jpg",
+    "job": "01a2494b-4d3b-7e33-8457-f744450aa9c3",
+    "costo": "0.30",
+    "embebido": false
+  },
+  "output/personajes/npc_jim/animaciones/idle_2/jim_idle2_preview.gif": {
+    "comentarios": [],
+    "fecha": "2026-12-06",
+    "origen": "generada por MCP (AI/ML API)",
+    "prompt": "Painted 2D adventure game character: a 45 year old man with a backwards beige cap and a short beard, beige t-shirt and khaki trousers, sitting with his arms crossed, looking to the right. Idle variation: still sitting with arms crossed, he slowly turns his head to glance toward the camera with a bored look, lifts his eyebrows slightly, sighs, then turns his head back to look to the right exactly as at the start. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+    "prompt_origen": "el historial de prompts (jim idle_2 t1)",
+    "prompt_id": "npc_jim__jim_idle_2_t1",
+    "herramienta": "AI/ML API",
+    "modelo": "luma/ray-3.2",
+    "parametros": "720p, 5 s, 3:4, inicio=fin=referencia/frame_inicio_gris_3x4.jpg",
+    "job": "01a2494b-60d0-75fd-a2d2-711fd063d640",
+    "costo": "0.30",
+    "embebido": false
+  },
+  "output/personajes/npc_jim/animaciones/habla_1/jim_habla1_preview.gif": {
+    "comentarios": [],
+    "fecha": "2026-12-06",
+    "origen": "generada por MCP (AI/ML API)",
+    "prompt": "Painted 2D adventure game character: a 45 year old man with a backwards beige cap and a short beard, beige t-shirt and khaki trousers, sitting with his arms crossed, looking to the right. He talks to someone on his right in a relaxed, friendly way: his mouth moves as he speaks, his head nods a little and tilts, his eyebrows move, he smiles slightly. Arms stay crossed. His legs and feet do not move at all. At the end he is back in exactly the starting pose. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+    "prompt_origen": "el historial de prompts (jim habla_1 t1)",
+    "prompt_id": "npc_jim__jim_habla_1_t1",
+    "herramienta": "AI/ML API",
+    "modelo": "luma/ray-3.2",
+    "parametros": "720p, 5 s, 3:4, inicio=fin=referencia/frame_inicio_gris_3x4.jpg",
+    "job": "01a2494b-7096-72f6-bd7d-57d5f486e49e",
+    "costo": "0.30",
+    "embebido": false
+  },
+  "output/personajes/npc_jim/animaciones/habla_2/jim_habla2_preview.gif": {
+    "comentarios": [],
+    "fecha": "2026-12-06",
+    "origen": "generada por MCP (AI/ML API)",
+    "prompt": "Painted 2D adventure game character: a 45 year old man with a backwards beige cap and a short beard, beige t-shirt and khaki trousers, sitting with his arms crossed, looking to the right. He talks to someone on his right, explaining something: his mouth moves as he speaks, he uncrosses his arms and makes a small open-hand gesture with his right hand, shrugs his shoulders, then crosses his arms again and ends in exactly the starting pose. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+    "prompt_origen": "el historial de prompts (jim habla_2 t1)",
+    "prompt_id": "npc_jim__jim_habla_2_t1",
+    "herramienta": "AI/ML API",
+    "modelo": "luma/ray-3.2",
+    "parametros": "720p, 5 s, 3:4, inicio=fin=referencia/frame_inicio_gris_3x4.jpg",
+    "job": "01a2494b-7c7e-750c-8a3a-e82e1585dae2",
+    "costo": "0.30",
+    "embebido": false
   }
 }
