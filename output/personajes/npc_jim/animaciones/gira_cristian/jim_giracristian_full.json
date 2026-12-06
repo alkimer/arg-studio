@@ -1,0 +1,41 @@
+{
+ "cuadros": 28,
+ "celda": [
+  256,
+  544
+ ],
+ "cols": 16,
+ "por_hoja": 112,
+ "hojas": [
+  [
+   "jim_giracristian_full_a.png",
+   4096,
+   1088,
+   28
+  ]
+ ],
+ "pivote": [
+  0.66373,
+  0.50136
+ ],
+ "factor_ppu": 0.72,
+ "keep_viejo": [
+  0,
+  3,
+  6,
+  9,
+  11,
+  14,
+  16,
+  17,
+  19,
+  20,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27
+ ],
+ "cuadros_por_hoja_viejo": 16
+}
