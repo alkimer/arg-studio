@@ -1,0 +1,55 @@
+{
+ "cuadros": 61,
+ "celda": [
+  528,
+  584
+ ],
+ "cols": 7,
+ "hojas": [
+  [
+   "papa_hablar_full_a.png",
+   3696,
+   4088,
+   49
+  ],
+  [
+   "papa_hablar_full_b.png",
+   3696,
+   1168,
+   12
+  ]
+ ],
+ "pivote": [
+  0.49716,
+  0.0
+ ],
+ "factor_ppu": 0.6595477386934674,
+ "keep_viejo": [
+  0,
+  2,
+  3,
+  6,
+  10,
+  13,
+  15,
+  18,
+  19,
+  21,
+  24,
+  26,
+  28,
+  31,
+  33,
+  35,
+  38,
+  42,
+  44,
+  48,
+  53,
+  57,
+  58,
+  60
+ ],
+ "cuadros_por_hoja_viejo": 12,
+ "sprite_viejo": "papa_habla"
+}

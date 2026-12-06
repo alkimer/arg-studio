@@ -1,0 +1,55 @@
+{
+ "cuadros": 61,
+ "celda": [
+  528,
+  584
+ ],
+ "cols": 7,
+ "hojas": [
+  [
+   "papa_tamborileo_full_a.png",
+   3696,
+   4088,
+   49
+  ],
+  [
+   "papa_tamborileo_full_b.png",
+   3696,
+   1168,
+   12
+  ]
+ ],
+ "pivote": [
+  0.49716,
+  0.0
+ ],
+ "factor_ppu": 0.6595477386934674,
+ "keep_viejo": [
+  0,
+  2,
+  3,
+  7,
+  10,
+  12,
+  15,
+  18,
+  21,
+  25,
+  27,
+  30,
+  33,
+  36,
+  39,
+  42,
+  46,
+  48,
+  50,
+  52,
+  55,
+  57,
+  58,
+  60
+ ],
+ "cuadros_por_hoja_viejo": 12,
+ "sprite_viejo": "papa_tamb"
+}

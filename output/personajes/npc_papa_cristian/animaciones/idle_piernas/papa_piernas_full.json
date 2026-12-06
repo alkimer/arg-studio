@@ -1,0 +1,55 @@
+{
+ "cuadros": 61,
+ "celda": [
+  528,
+  584
+ ],
+ "cols": 7,
+ "hojas": [
+  [
+   "papa_piernas_full_a.png",
+   3696,
+   4088,
+   49
+  ],
+  [
+   "papa_piernas_full_b.png",
+   3696,
+   1168,
+   12
+  ]
+ ],
+ "pivote": [
+  0.49716,
+  0.0
+ ],
+ "factor_ppu": 0.6595477386934674,
+ "keep_viejo": [
+  0,
+  5,
+  10,
+  13,
+  14,
+  16,
+  19,
+  21,
+  23,
+  26,
+  27,
+  30,
+  31,
+  33,
+  35,
+  38,
+  40,
+  41,
+  43,
+  45,
+  48,
+  50,
+  53,
+  60
+ ],
+ "cuadros_por_hoja_viejo": 12,
+ "sprite_viejo": "papa_pier"
+}
