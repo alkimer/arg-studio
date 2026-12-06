@@ -848,7 +848,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2494b-4d3b-7e33-8457-f744450aa9c3 · idle_1/originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 4,
-    "notas": "Respira tranquilo, parpadea, acomoda apenas los brazos cruzados. Hoja A de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 356x752, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.6629, 0.503]. En Unity va en jim_idle.anim (idle1 ×2 → idle2), Jim.controller, estados idle/talk de AC."
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle miraba fijo a Frames y el habla le hablaba a Frames, no a Cristian). Respira tranquilo, parpadea, acomoda apenas los brazos cruzados. Hoja A de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 356x752, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.6629, 0.503]. En Unity va en jim_idle.anim (idle1 ×2 → idle2), Jim.controller, estados idle/talk de AC."
   },
   "output/personajes/npc_jim/animaciones/idle_1/jim_idle1_sheet_b.png": {
     "animacion": "jim_idle1",
@@ -861,13 +861,13 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2494b-4d3b-7e33-8457-f744450aa9c3 · idle_1/originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 4,
-    "notas": "Respira tranquilo, parpadea, acomoda apenas los brazos cruzados. Hoja B de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 356x752, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.6629, 0.503]. En Unity va en jim_idle.anim (idle1 ×2 → idle2), Jim.controller, estados idle/talk de AC."
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle miraba fijo a Frames y el habla le hablaba a Frames, no a Cristian). Respira tranquilo, parpadea, acomoda apenas los brazos cruzados. Hoja B de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 356x752, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.6629, 0.503]. En Unity va en jim_idle.anim (idle1 ×2 → idle2), Jim.controller, estados idle/talk de AC."
   },
   "output/personajes/npc_jim/animaciones/idle_1/jim_idle1_preview.gif": {
     "animacion": "jim_idle1",
     "estado": "idle",
     "fecha": "2026-12-06",
-    "notas": "Vista previa de idle_1"
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle miraba fijo a Frames y el habla le hablaba a Frames, no a Cristian). Vista previa de idle_1"
   },
   "output/personajes/npc_jim/animaciones/idle_2/jim_idle2_sheet_a.png": {
     "animacion": "jim_idle2",
@@ -880,7 +880,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2494b-60d0-75fd-a2d2-711fd063d640 · idle_2/originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 4,
-    "notas": "Gira la cabeza hacia cámara con cara de aburrido, suspira y vuelve a mirar a la derecha. Hoja A de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 356x760, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.6629, 0.4964]. En Unity va en jim_idle.anim (idle1 ×2 → idle2), Jim.controller, estados idle/talk de AC."
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle miraba fijo a Frames y el habla le hablaba a Frames, no a Cristian). Gira la cabeza hacia cámara con cara de aburrido, suspira y vuelve a mirar a la derecha. Hoja A de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 356x760, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.6629, 0.4964]. En Unity va en jim_idle.anim (idle1 ×2 → idle2), Jim.controller, estados idle/talk de AC."
   },
   "output/personajes/npc_jim/animaciones/idle_2/jim_idle2_sheet_b.png": {
     "animacion": "jim_idle2",
@@ -893,13 +893,13 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2494b-60d0-75fd-a2d2-711fd063d640 · idle_2/originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 4,
-    "notas": "Gira la cabeza hacia cámara con cara de aburrido, suspira y vuelve a mirar a la derecha. Hoja B de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 356x760, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.6629, 0.4964]. En Unity va en jim_idle.anim (idle1 ×2 → idle2), Jim.controller, estados idle/talk de AC."
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle miraba fijo a Frames y el habla le hablaba a Frames, no a Cristian). Gira la cabeza hacia cámara con cara de aburrido, suspira y vuelve a mirar a la derecha. Hoja B de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 356x760, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.6629, 0.4964]. En Unity va en jim_idle.anim (idle1 ×2 → idle2), Jim.controller, estados idle/talk de AC."
   },
   "output/personajes/npc_jim/animaciones/idle_2/jim_idle2_preview.gif": {
     "animacion": "jim_idle2",
     "estado": "idle",
     "fecha": "2026-12-06",
-    "notas": "Vista previa de idle_2"
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle miraba fijo a Frames y el habla le hablaba a Frames, no a Cristian). Vista previa de idle_2"
   },
   "output/personajes/npc_jim/animaciones/habla_1/jim_habla1_sheet_a.png": {
     "animacion": "jim_habla1",
@@ -912,7 +912,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2494b-7096-72f6-bd7d-57d5f486e49e · habla_1/originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 4,
-    "notas": "Habla relajado y amable mirando a la derecha: asiente, sonríe, brazos cruzados. Hoja A de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 352x752, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.669, 0.503]. En Unity va en jim_habla.anim (habla1 → habla2), Jim.controller, estados idle/talk de AC."
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle miraba fijo a Frames y el habla le hablaba a Frames, no a Cristian). Habla relajado y amable mirando a la derecha: asiente, sonríe, brazos cruzados. Hoja A de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 352x752, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.669, 0.503]. En Unity va en jim_habla.anim (habla1 → habla2), Jim.controller, estados idle/talk de AC."
   },
   "output/personajes/npc_jim/animaciones/habla_1/jim_habla1_sheet_b.png": {
     "animacion": "jim_habla1",
@@ -925,13 +925,13 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2494b-7096-72f6-bd7d-57d5f486e49e · habla_1/originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 4,
-    "notas": "Habla relajado y amable mirando a la derecha: asiente, sonríe, brazos cruzados. Hoja B de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 352x752, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.669, 0.503]. En Unity va en jim_habla.anim (habla1 → habla2), Jim.controller, estados idle/talk de AC."
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle miraba fijo a Frames y el habla le hablaba a Frames, no a Cristian). Habla relajado y amable mirando a la derecha: asiente, sonríe, brazos cruzados. Hoja B de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 352x752, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.669, 0.503]. En Unity va en jim_habla.anim (habla1 → habla2), Jim.controller, estados idle/talk de AC."
   },
   "output/personajes/npc_jim/animaciones/habla_1/jim_habla1_preview.gif": {
     "animacion": "jim_habla1",
     "estado": "habla",
     "fecha": "2026-12-06",
-    "notas": "Vista previa de habla_1"
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle miraba fijo a Frames y el habla le hablaba a Frames, no a Cristian). Vista previa de habla_1"
   },
   "output/personajes/npc_jim/animaciones/habla_2/jim_habla2_sheet_a.png": {
     "animacion": "jim_habla2",
@@ -944,7 +944,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2494b-7c7e-750c-8a3a-e82e1585dae2 · habla_2/originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 4,
-    "notas": "Explica algo: descruza los brazos, abre las manos, se encoge de hombros y vuelve a cruzarlos. Hoja A de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 520x756, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.4577, 0.4964]. En Unity va en jim_habla.anim (habla1 → habla2), Jim.controller, estados idle/talk de AC."
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle miraba fijo a Frames y el habla le hablaba a Frames, no a Cristian). Explica algo: descruza los brazos, abre las manos, se encoge de hombros y vuelve a cruzarlos. Hoja A de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 520x756, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.4577, 0.4964]. En Unity va en jim_habla.anim (habla1 → habla2), Jim.controller, estados idle/talk de AC."
   },
   "output/personajes/npc_jim/animaciones/habla_2/jim_habla2_sheet_b.png": {
     "animacion": "jim_habla2",
@@ -957,12 +957,140 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2494b-7c7e-750c-8a3a-e82e1585dae2 · habla_2/originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 4,
-    "notas": "Explica algo: descruza los brazos, abre las manos, se encoge de hombros y vuelve a cruzarlos. Hoja B de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 520x756, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.4577, 0.4964]. En Unity va en jim_habla.anim (habla1 → habla2), Jim.controller, estados idle/talk de AC."
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle miraba fijo a Frames y el habla le hablaba a Frames, no a Cristian). Explica algo: descruza los brazos, abre las manos, se encoge de hombros y vuelve a cruzarlos. Hoja B de 2 (32 cuadros, duración variable por movimiento). Sentado en la silla del taller; torso y cabeza del video, piernas del sprite jim-sentado-taller-transparente.png. Celda 520x756, PPU 50 (= sprite original a PPU 100 a media resolución), pivote [0.4577, 0.4964]. En Unity va en jim_habla.anim (habla1 → habla2), Jim.controller, estados idle/talk de AC."
   },
   "output/personajes/npc_jim/animaciones/habla_2/jim_habla2_preview.gif": {
     "animacion": "jim_habla2",
     "estado": "habla",
     "fecha": "2026-12-06",
-    "notas": "Vista previa de habla_2"
+    "notas": "⚫ SUPERADO 2026-12-06 (autor: el idle miraba fijo a Frames y el habla le hablaba a Frames, no a Cristian). Vista previa de habla_2"
+  },
+  "output/personajes/npc_jim/animaciones/idle_3/jim_idle3_sheet_a.png": {
+    "animacion": "jim_idle3",
+    "estado": "idle",
+    "direccion": "izquierda (mira a Cristian)",
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a24983-a42f-76c2-9162-7ee822d1f64d · idle_3/originales/t1_luma_ray32.mp4; inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Idle sutil: respira, parpadea, la mirada se va un momento hacia Frames y hacia la mesa, y vuelve a Cristian. Hoja A de 2 (32 cuadros). Cuadro clave común idle/habla: referencia/jim_mira_cristian_00.png (gpt-image-2, cabeza girada hacia el marker de charla), así no hay salto al pasar de uno a otro. Torso y cabeza del video, piernas del sprite. Celda 356x756, PPU 50, pivote [0.6629, 0.4997]. En Unity: jim_idle.anim (idle3 ×2 → idle4), Jim.controller."
+  },
+  "output/personajes/npc_jim/animaciones/idle_3/jim_idle3_sheet_b.png": {
+    "animacion": "jim_idle3",
+    "estado": "idle",
+    "direccion": "izquierda (mira a Cristian)",
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a24983-a42f-76c2-9162-7ee822d1f64d · idle_3/originales/t1_luma_ray32.mp4; inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Idle sutil: respira, parpadea, la mirada se va un momento hacia Frames y hacia la mesa, y vuelve a Cristian. Hoja B de 2 (32 cuadros). Cuadro clave común idle/habla: referencia/jim_mira_cristian_00.png (gpt-image-2, cabeza girada hacia el marker de charla), así no hay salto al pasar de uno a otro. Torso y cabeza del video, piernas del sprite. Celda 356x756, PPU 50, pivote [0.6629, 0.4997]. En Unity: jim_idle.anim (idle3 ×2 → idle4), Jim.controller."
+  },
+  "output/personajes/npc_jim/animaciones/idle_3/jim_idle3_preview.gif": {
+    "animacion": "jim_idle3",
+    "estado": "idle",
+    "fecha": "2026-12-06",
+    "notas": "Vista previa de idle_3"
+  },
+  "output/personajes/npc_jim/animaciones/idle_4/jim_idle4_sheet_a.png": {
+    "animacion": "jim_idle4",
+    "estado": "idle",
+    "direccion": "izquierda (mira a Cristian)",
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a24983-b857-7976-b353-d7d64ebd7bff · idle_4/originales/t1_luma_ray32.mp4; inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Inclina la cabeza, se rasca la barba, mira a cámara y vuelve a mirar a Cristian. Hoja A de 2 (32 cuadros). Cuadro clave común idle/habla: referencia/jim_mira_cristian_00.png (gpt-image-2, cabeza girada hacia el marker de charla), así no hay salto al pasar de uno a otro. Torso y cabeza del video, piernas del sprite. Celda 360x756, PPU 50, pivote [0.6569, 0.499]. En Unity: jim_idle.anim (idle3 ×2 → idle4), Jim.controller."
+  },
+  "output/personajes/npc_jim/animaciones/idle_4/jim_idle4_sheet_b.png": {
+    "animacion": "jim_idle4",
+    "estado": "idle",
+    "direccion": "izquierda (mira a Cristian)",
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a24983-b857-7976-b353-d7d64ebd7bff · idle_4/originales/t1_luma_ray32.mp4; inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Inclina la cabeza, se rasca la barba, mira a cámara y vuelve a mirar a Cristian. Hoja B de 2 (32 cuadros). Cuadro clave común idle/habla: referencia/jim_mira_cristian_00.png (gpt-image-2, cabeza girada hacia el marker de charla), así no hay salto al pasar de uno a otro. Torso y cabeza del video, piernas del sprite. Celda 360x756, PPU 50, pivote [0.6569, 0.499]. En Unity: jim_idle.anim (idle3 ×2 → idle4), Jim.controller."
+  },
+  "output/personajes/npc_jim/animaciones/idle_4/jim_idle4_preview.gif": {
+    "animacion": "jim_idle4",
+    "estado": "idle",
+    "fecha": "2026-12-06",
+    "notas": "Vista previa de idle_4"
+  },
+  "output/personajes/npc_jim/animaciones/habla_3/jim_habla3_sheet_a.png": {
+    "animacion": "jim_habla3",
+    "estado": "habla",
+    "direccion": "izquierda (mira a Cristian)",
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a24983-c792-7a32-a3cb-8d632e1c70e3 · habla_3/originales/t1_luma_ray32.mp4; inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Le habla a Cristian (a la izquierda): asiente, levanta las cejas, sonríe; brazos cruzados. Hoja A de 2 (32 cuadros). Cuadro clave común idle/habla: referencia/jim_mira_cristian_00.png (gpt-image-2, cabeza girada hacia el marker de charla), así no hay salto al pasar de uno a otro. Torso y cabeza del video, piernas del sprite. Celda 356x756, PPU 50, pivote [0.6629, 0.5003]. En Unity: jim_habla.anim (habla3 → habla4), Jim.controller."
+  },
+  "output/personajes/npc_jim/animaciones/habla_3/jim_habla3_sheet_b.png": {
+    "animacion": "jim_habla3",
+    "estado": "habla",
+    "direccion": "izquierda (mira a Cristian)",
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a24983-c792-7a32-a3cb-8d632e1c70e3 · habla_3/originales/t1_luma_ray32.mp4; inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Le habla a Cristian (a la izquierda): asiente, levanta las cejas, sonríe; brazos cruzados. Hoja B de 2 (32 cuadros). Cuadro clave común idle/habla: referencia/jim_mira_cristian_00.png (gpt-image-2, cabeza girada hacia el marker de charla), así no hay salto al pasar de uno a otro. Torso y cabeza del video, piernas del sprite. Celda 356x756, PPU 50, pivote [0.6629, 0.5003]. En Unity: jim_habla.anim (habla3 → habla4), Jim.controller."
+  },
+  "output/personajes/npc_jim/animaciones/habla_3/jim_habla3_preview.gif": {
+    "animacion": "jim_habla3",
+    "estado": "habla",
+    "fecha": "2026-12-06",
+    "notas": "Vista previa de habla_3"
+  },
+  "output/personajes/npc_jim/animaciones/habla_4/jim_habla4_sheet_a.png": {
+    "animacion": "jim_habla4",
+    "estado": "habla",
+    "direccion": "izquierda (mira a Cristian)",
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a24983-d612-7d23-8c86-b23ae69c5609 · habla_4/originales/t1_luma_ray32.mp4; inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Le explica algo a Cristian: descruza los brazos, abre la mano, se encoge de hombros y los vuelve a cruzar. Hoja A de 2 (32 cuadros). Cuadro clave común idle/habla: referencia/jim_mira_cristian_00.png (gpt-image-2, cabeza girada hacia el marker de charla), así no hay salto al pasar de uno a otro. Torso y cabeza del video, piernas del sprite. Celda 532x756, PPU 50, pivote [0.4633, 0.4964]. En Unity: jim_habla.anim (habla3 → habla4), Jim.controller."
+  },
+  "output/personajes/npc_jim/animaciones/habla_4/jim_habla4_sheet_b.png": {
+    "animacion": "jim_habla4",
+    "estado": "habla",
+    "direccion": "izquierda (mira a Cristian)",
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-06",
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a24983-d612-7d23-8c86-b23ae69c5609 · habla_4/originales/t1_luma_ray32.mp4; inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
+    "columnas": 4,
+    "filas": 4,
+    "notas": "Le explica algo a Cristian: descruza los brazos, abre la mano, se encoge de hombros y los vuelve a cruzar. Hoja B de 2 (32 cuadros). Cuadro clave común idle/habla: referencia/jim_mira_cristian_00.png (gpt-image-2, cabeza girada hacia el marker de charla), así no hay salto al pasar de uno a otro. Torso y cabeza del video, piernas del sprite. Celda 532x756, PPU 50, pivote [0.4633, 0.4964]. En Unity: jim_habla.anim (habla3 → habla4), Jim.controller."
+  },
+  "output/personajes/npc_jim/animaciones/habla_4/jim_habla4_preview.gif": {
+    "animacion": "jim_habla4",
+    "estado": "habla",
+    "fecha": "2026-12-06",
+    "notas": "Vista previa de habla_4"
   }
 }

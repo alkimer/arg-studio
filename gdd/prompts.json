@@ -1744,6 +1744,86 @@
       "imagenes": [
         "output/personajes/npc_jim/animaciones/habla_2/jim_habla2_preview.gif"
       ]
+    },
+    {
+      "id": "npc_jim__jim_mira_a_cristian_cuadro_clave",
+      "fecha": "2026-12-06",
+      "etiqueta": "jim mira a cristian (cuadro clave)",
+      "herramienta": "AI/ML API",
+      "modelo": "openai/gpt-image-2",
+      "parametros": "edit sobre frame_inicio_gris_3x4.jpg, 1024x1536, high",
+      "prompt": "Edit gpt-image-2 (AI/ML API, job 01a24982-7854-7336-8635-f8f86064f2c2) sobre frame_inicio_gris_3x4.jpg: Edit only the head of this painted 2D adventure game character. He now turns his head to look at someone standing to the LEFT of the image (camera left, at about his eye level, a bit above): his face turns toward the left side of the picture in a three-quarter view, eyes looking left, relaxed friendly neutral expression, mouth closed. Keep everything else exactly identical: same backwards beige cap, short beard, same body, same crossed arms, same shoulders, same legs and shoes, same position and size in the frame, same flat grey background, same hand-painted style and lighting. Do not add any chair, table or objects.",
+      "estado": "generado",
+      "nota": "Cuadro clave de idle/habla de Jim mirando a Cristian; alineado y recortado sobre el sprite",
+      "job": "01a24982-7854-7336-8635-f8f86064f2c2",
+      "costo": "0.18",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/referencia/jim_mira_cristian_00.png"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_idle_3_t1",
+      "fecha": "2026-12-06",
+      "etiqueta": "jim idle_3 t1",
+      "herramienta": "AI/ML API",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, 3:4, inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
+      "prompt": "Painted 2D adventure game character: a 45 year old man with a backwards beige cap and a short beard, beige t-shirt and khaki trousers, sitting with his arms crossed, his head turned to look toward the left of the frame. Natural, subtle idle: he breathes slowly, blinks, his gaze drifts calmly to the right of the frame for a moment, then down a little as if looking at the table, small relaxed head movements, a slight shift of the shoulders, and he turns his head back to look to the left exactly as at the start. Subtle and unhurried, nothing big. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Jim mirando a Cristian: idle_3",
+      "job": "01a24983-a42f-76c2-9162-7ee822d1f64d",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/idle_3/jim_idle3_preview.gif"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_idle_4_t1",
+      "fecha": "2026-12-06",
+      "etiqueta": "jim idle_4 t1",
+      "herramienta": "AI/ML API",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, 3:4, inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
+      "prompt": "Painted 2D adventure game character: a 45 year old man with a backwards beige cap and a short beard, beige t-shirt and khaki trousers, sitting with his arms crossed, his head turned to look toward the left of the frame. Natural idle variation: he slowly tilts his head, scratches his beard briefly with one hand and crosses his arms again, glances toward the camera, then settles back looking to the left exactly as at the start. Subtle, relaxed, unhurried. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Jim mirando a Cristian: idle_4",
+      "job": "01a24983-b857-7976-b353-d7d64ebd7bff",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/idle_4/jim_idle4_preview.gif"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_habla_3_t1",
+      "fecha": "2026-12-06",
+      "etiqueta": "jim habla_3 t1",
+      "herramienta": "AI/ML API",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, 3:4, inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
+      "prompt": "Painted 2D adventure game character: a 45 year old man with a backwards beige cap and a short beard, beige t-shirt and khaki trousers, sitting with his arms crossed, his head turned to look toward the left of the frame. He talks to someone standing to the left of the frame, keeping his eyes on that person: his mouth moves clearly as he speaks, he nods a little, raises his eyebrows, smiles slightly. Arms stay crossed. His legs and feet do not move at all. At the end he is back in exactly the starting pose. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Jim mirando a Cristian: habla_3",
+      "job": "01a24983-c792-7a32-a3cb-8d632e1c70e3",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/habla_3/jim_habla3_preview.gif"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_habla_4_t1",
+      "fecha": "2026-12-06",
+      "etiqueta": "jim habla_4 t1",
+      "herramienta": "AI/ML API",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, 3:4, inicio=fin=referencia/frame_mira_cristian_gris_3x4.jpg",
+      "prompt": "Painted 2D adventure game character: a 45 year old man with a backwards beige cap and a short beard, beige t-shirt and khaki trousers, sitting with his arms crossed, his head turned to look toward the left of the frame. He talks to someone standing to the left of the frame, explaining something while looking at that person: his mouth moves as he speaks, he uncrosses his arms and makes a small open-hand gesture, shrugs a little, then crosses his arms again and ends in exactly the starting pose. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Jim mirando a Cristian: habla_4",
+      "job": "01a24983-d612-7d23-8c86-b23ae69c5609",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/habla_4/jim_habla4_preview.gif"
+      ]
     }
   ],
   "npc_frames": [
