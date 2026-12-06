@@ -1,0 +1,14 @@
+{
+  "nombre": "AI/ML API",
+  "alias": ["aimlapi", "AIMLAPI", "AI ML API"],
+  "modo": "mcp",
+  "mcp": {
+    "nombre_servidor": "aimlapi",
+    "url": "https://mcp.aimlapi.com/mcp",
+    "transporte": "http",
+    "auth": "OAuth (/mcp > aimlapi > Authenticate)",
+    "documentacion": "https://docs.aimlapi.com/quickstart/mcp.md",
+    "fecha_alta": "2026-12-05"
+  },
+  "modelos": []
+}
