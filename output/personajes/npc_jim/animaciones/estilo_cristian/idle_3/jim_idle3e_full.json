@@ -1,0 +1,18 @@
+{
+ "cuadros": 61,
+ "celda": [
+  256,
+  544
+ ],
+ "cols": 16,
+ "pivote": [
+  0.66373,
+  0.49941
+ ],
+ "ppu": 36,
+ "hoja": "jim_idle3e_full_a.png",
+ "tamano": [
+  4096,
+  2176
+ ]
+}

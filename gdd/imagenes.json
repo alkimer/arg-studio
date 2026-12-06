@@ -2839,5 +2839,47 @@
     "job": "01a24c3c-8f2c-7d73-a5b4-e457458a797c",
     "costo": "0.30",
     "embebido": true
+  },
+  "output/personajes/npc_palito/palito-alas-desplegadas-v1.png": {
+    "comentarios": [],
+    "fecha": "2026-12-06",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Create a single standing head-to-toe full body character concept for a 2D point-and-click adventure game. Image 1 is the identity, clothing, pose and wings reference. Image 2 is ONLY the rendering style reference (the game's protagonist): do not borrow his face, hair, suit or body.\n\nDesign PALITO, the man from image 1: a rock-and-roll angel. Long straight dark hair falling past the shoulders, dark mustache, black knit beanie, dark sunglasses, small pendant necklace, black sleeveless band t-shirt with an invented faded print (no real band logo, no readable text), dark blue jeans with rolled-up cuffs, black boots. Slim adult build as in the photo. Two enormous black feathered wings fully spread open behind his shoulders, layered long black feathers, wingspan about three times his body width, wings symmetrical and entirely inside the frame with margin on both sides.\n\nSame pose as image 1: frontal stance, arms relaxed at his sides with fingers visible, feet planted on one level ground line, calm serious expression. Centered, comfortable head and foot margins, camera level and minimally foreshortened.\n\nOne character only, square canvas, plain flat matte medium-gray background exactly like image 2, very subtle contact shadow under the feet, no house, no street, no grass, no objects, no text, no watermark.\n\nStyle strictly matches image 2: fine dark outer contours with selective fine internal line accents, angular matte gouache color planes, restrained dry brush, sculpted soft shadows, moderate natural anatomy, muted colors, hand-painted adventure game illustration. No heavy outline, no photorealism, no orange rim light.",
+    "prompt_origen": "el historial de prompts (Palito cuerpo completo, alas desplegadas v1)",
+    "prompt_id": "npc_palito__palito_cuerpo_completo_alas_desplegadas_",
+    "herramienta": "aimlapi",
+    "modelo": "openai/gpt-image-2",
+    "parametros": "{\"size\":\"1024x1024\",\"quality\":\"high\",\"image_urls\":[\"palito-angel-alas-negras-ref.png\",\"cristian_ref_gris.jpg (solo estilo)\"]}",
+    "job": "01a24c61-a5f0-7083-a72d-18b20a50361e",
+    "costo": "0.23",
+    "embebido": true
+  },
+  "output/personajes/npc_jim/animaciones/estilo_cristian/referencia/jim_estilo_v3.png": {
+    "comentarios": [],
+    "fecha": "2026-12-06",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Redraw the man in the FIRST image in exactly the art style of the young man in the SECOND image (the second image is only a style reference: do not copy him, do not add him). Match that style precisely: clean dark ink outlines of consistent weight around every shape, flat cel-shaded colors with simple two-tone shading and hard-edged shadows, simplified stylized facial features drawn like the second image (same way of drawing eyes, nose, eyebrows, mouth and hair), smooth matte surfaces, no photographic detail, no painterly texture, no skin pores, beard drawn as a simple shape with a few ink strokes. Keep everything else from the first image identical: same man (45 years old, backwards beige cap, short beard, beige t-shirt, khaki trousers, grey sneakers), same seated pose with arms crossed, head turned to look to the left, same body proportions, same position and size in the frame, same flat grey background. Do not add any chair, table or objects.",
+    "prompt_origen": "el historial de prompts (jim estilo cristian v1-v3)",
+    "prompt_id": "npc_jim__jim_estilo_cristian_v1_v3",
+    "herramienta": "aimlapi",
+    "modelo": "openai/gpt-image-2",
+    "parametros": "edit, 1024x1536, high, n=3; imagen 1 = referencia/frame_mira_cristian_gris_3x4.jpg, imagen 2 = cristian idle-left sobre gris",
+    "job": "01a24c5e-065e-7788-ba81-c908fea406ea",
+    "costo": "0.57",
+    "embebido": true
+  },
+  "output/personajes/npc_jim/animaciones/estilo_cristian/idle_3/jim_idle3e_full_a.png": {
+    "comentarios": [],
+    "fecha": "2026-12-06",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "2D cel-shaded cartoon adventure game character drawn with clean dark ink outlines and flat colors with simple two-tone shading: a 45 year old man with a backwards beige cap and a short beard, light t-shirt and khaki trousers, sitting with his arms crossed, his head turned to look toward the left of the frame. Natural, subtle idle: he breathes slowly, blinks, his gaze drifts calmly to the right of the frame for a moment, then down a little as if looking at the table, small relaxed head movements, a slight shift of the shoulders, and he turns his head back to look to the left exactly as at the start. Subtle and unhurried, nothing big. His legs and feet do not move at all. Keep the exact same flat cartoon drawing style in every frame: same ink outlines, same flat colors, no realistic shading, no photographic detail. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout, nothing appears under or around him.",
+    "prompt_origen": "el historial de prompts (jim idle_3 estilo cristian t1)",
+    "prompt_id": "npc_jim__jim_idle_3_estilo_cristian_t1",
+    "herramienta": "aimlapi",
+    "modelo": "luma/ray-3.2",
+    "parametros": "720p, 5 s, 3:4, inicio=fin=estilo_cristian/referencia/frame_mira_cristian_estilo_gris_3x4.jpg",
+    "job": "01a24c5f-eeff-76fc-84bc-1ffb0b8b4152",
+    "costo": "0.30",
+    "embebido": true
   }
 }
