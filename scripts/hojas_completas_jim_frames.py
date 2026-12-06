@@ -1,7 +1,7 @@
 # 2026-12-06: hojas con TODOS los cuadros de cada movimiento de Jim y Frames (antes 32 de 61, con cuadros
 # sostenidos de 2-3 tiempos). Mismo recorte que la hoja original (<mov>_sheet.json), celda al 72 % (el personaje
 # ocupa ~430 px a 1080p y la celda original medía ~750), hasta 4096 px por hoja.
-# Uso: python3 scripts/hojas_completas_jim_frames.py [--verificar]
+# Uso: python3 scripts/hojas_completas_jim_frames.py [--verificar] [nombre ...]   (sin nombres: todos)
 #   --verificar: solo compara los cuadros de candidata_t1/cuadros con las celdas de las hojas actuales.
 # Escribe <mov>_full_<a..>.png y <mov>_full.json en la carpeta de cada movimiento.
 import glob, json, math, sys
@@ -25,7 +25,9 @@ MOVS = [  # (carpeta, nombre, carpeta de cuadros)
     ('npc_frames/animaciones/habla_2', 'frames_habla2', 'candidata_t1/cuadros'),
 ]
 verificar = '--verificar' in sys.argv
+solo = [a for a in sys.argv[1:] if not a.startswith('--')]
 for carpeta, nombre, cdir in MOVS:
+    if solo and nombre not in solo: continue
     d = B + carpeta + '/'
     info = json.load(open(d + nombre + '_sheet.json'))
     fs = sorted(glob.glob(d + cdir + '/*.png'))
