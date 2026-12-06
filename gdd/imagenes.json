@@ -2464,5 +2464,33 @@
     "job": "01a248f1-0aba-7278-a7bb-405dd9fae497",
     "costo": "0.30",
     "embebido": true
+  },
+  "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_va_sheet_a.png": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Painted 2D adventure game scene. A chubby 50 year old ambulance driver in a navy uniform stands on the right, in front of the shop. He turns to his left and walks calmly, at a relaxed normal pace, straight toward the open green door of the shop on the left, getting smaller with perspective as he goes deeper toward the door. He steps up into the doorway and walks inside, disappearing into the dark interior of the shop. Natural, unhurried walk, no comedy. Locked static camera, no zoom, no pan, no cuts. The building, door, window, ambulance and wet floor stay exactly the same; no new reflections or puddles. Keep the hand-painted illustration style.",
+    "prompt_origen": "el historial de prompts (va a la puerta t1)",
+    "prompt_id": "npc_chofer_ambulancia__va_a_la_puerta_t1",
+    "herramienta": "aimlapi",
+    "modelo": "luma/ray-3.2",
+    "parametros": "image-to-video, 720p, 5 s, 4:3, inicio = escena con el chofer en su puesto (captura del juego), final = escena vacía",
+    "job": "01a24912-3747-7318-a45b-1e286a104661",
+    "costo": "0.30",
+    "embebido": true
+  },
+  "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_vuelve_sheet_a.png": {
+    "comentarios": [],
+    "fecha": "2026-12-05",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Painted 2D adventure game scene. A chubby 50 year old ambulance driver in a navy uniform comes out of the open green door of the shop on the left, steps down from the doorway and walks calmly, at a relaxed normal pace, straight to the right toward the camera, getting bigger with perspective, and stops on the right in front of the shop, turning to stand facing the camera with fists relaxed at his sides. Natural, unhurried walk, no comedy. Locked static camera, no zoom, no pan, no cuts. The building, door, window, ambulance and wet floor stay exactly the same; no new reflections or puddles. Keep the hand-painted illustration style.",
+    "prompt_origen": "el historial de prompts (vuelve de la puerta t1)",
+    "prompt_id": "npc_chofer_ambulancia__vuelve_de_la_puerta_t1",
+    "herramienta": "aimlapi",
+    "modelo": "luma/ray-3.2",
+    "parametros": "image-to-video, 720p, 5 s, 4:3, inicio = escena vacía, final = escena con el chofer en su puesto",
+    "job": "01a24912-49f4-7ab6-aace-2c4d702df6c7",
+    "costo": "0.30",
+    "embebido": true
   }
 }

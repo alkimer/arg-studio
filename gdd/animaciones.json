@@ -679,7 +679,7 @@
   "origen": "Luma Ray-3.2 (AI/ML API), job 01a248b2-db64-7974-badf-0a9d29ab2d11 · originales/t1_luma_ray32.mp4",
   "columnas": 4,
   "filas": 3,
-  "notas": "Caminata apurada a regañadientes. Celdas 424x824, PPU 111.764, pivote (0.5, 0.0068). En Unity: chofer_camina_izq.anim; la cutscene «Telefono: suena» la pone como walk antes de ir a la puerta."
+  "notas": "⚫ SUPERADO 2026-12-05 (autor: «rehacela caminando tranquilo directo hacia la puerta»): reemplazado por va_y_vuelve; ya no está en Unity. Caminata apurada a regañadientes. Celdas 424x824, PPU 111.764, pivote (0.5, 0.0068). En Unity: chofer_camina_izq.anim; la cutscene «Telefono: suena» la pone como walk antes de ir a la puerta."
  },
  "output/personajes/npc_chofer_ambulancia/animaciones/camina_der/chofer_camina_der_sheet.png": {
   "animacion": "chofer_camina_der",
@@ -692,7 +692,7 @@
   "origen": "espejo de camina_izq",
   "columnas": 4,
   "filas": 3,
-  "notas": "Misma hoja que camina_izq, espejada celda por celda. chofer_camina_der.anim, walk para volver al puesto."
+  "notas": "⚫ SUPERADO 2026-12-05 (autor: «rehacela caminando tranquilo directo hacia la puerta»): reemplazado por va_y_vuelve; ya no está en Unity. Misma hoja que camina_izq, espejada celda por celda. chofer_camina_der.anim, walk para volver al puesto."
  },
  "output/personajes/npc_chofer_ambulancia/animaciones/entra_puerta/chofer_entra_sheet_a.png": {
   "animacion": "chofer_entra",
@@ -705,7 +705,7 @@
   "origen": "Luma Ray-3.2 (AI/ML API), job 01a248c2-5e59-79c3-a235-d8a500519b83",
   "columnas": 4,
   "filas": 4,
-  "notas": "Entra de costado a la oficina (hoja A de 2, 32 cuadros con duraciones variables, 5,17 s). Celdas 516x632, PPU 79.44, pivote (0.4031, 0.0538) = Marker puerta oficina. Clip one-shot chofer_entra."
+  "notas": "⚫ SUPERADO 2026-12-05 (autor: «rehacela caminando tranquilo directo hacia la puerta»): reemplazado por va_y_vuelve; ya no está en Unity. Entra de costado a la oficina (hoja A de 2, 32 cuadros con duraciones variables, 5,17 s). Celdas 516x632, PPU 79.44, pivote (0.4031, 0.0538) = Marker puerta oficina. Clip one-shot chofer_entra."
  },
  "output/personajes/npc_chofer_ambulancia/animaciones/sale_puerta/chofer_sale_sheet_a.png": {
   "animacion": "chofer_sale",
@@ -718,7 +718,7 @@
   "origen": "Luma Ray-3.2 (AI/ML API), job 01a248f0-fc79-79b1-87a4-aa291b8fff72",
   "columnas": 4,
   "filas": 4,
-  "notas": "Sale de la oficina y queda de frente (hoja A de 2, 5,17 s). Celdas 476x636, PPU 79.44, pivote (0.354, 0.0369). Clip one-shot chofer_sale."
+  "notas": "⚫ SUPERADO 2026-12-05 (autor: «rehacela caminando tranquilo directo hacia la puerta»): reemplazado por va_y_vuelve; ya no está en Unity. Sale de la oficina y queda de frente (hoja A de 2, 5,17 s). Celdas 476x636, PPU 79.44, pivote (0.354, 0.0369). Clip one-shot chofer_sale."
  },
  "output/personajes/npc_chofer_ambulancia/animaciones/entra_puerta/chofer_entra_sheet_b.png": {
   "animacion": "chofer_entra",
@@ -731,7 +731,7 @@
   "origen": "Luma Ray-3.2 (AI/ML API), job 01a248c2-5e59-79c3-a235-d8a500519b83",
   "columnas": 4,
   "filas": 4,
-  "notas": "Entra de costado a la oficina (hoja B de 2, 32 cuadros con duraciones variables, 5,17 s). Celdas 516x632, PPU 79.44, pivote (0.4031, 0.0538) = Marker puerta oficina. Clip one-shot chofer_entra."
+  "notas": "⚫ SUPERADO 2026-12-05 (autor: «rehacela caminando tranquilo directo hacia la puerta»): reemplazado por va_y_vuelve; ya no está en Unity. Entra de costado a la oficina (hoja B de 2, 32 cuadros con duraciones variables, 5,17 s). Celdas 516x632, PPU 79.44, pivote (0.4031, 0.0538) = Marker puerta oficina. Clip one-shot chofer_entra."
  },
  "output/personajes/npc_chofer_ambulancia/animaciones/sale_puerta/chofer_sale_sheet_b.png": {
   "animacion": "chofer_sale",
@@ -744,7 +744,7 @@
   "origen": "Luma Ray-3.2 (AI/ML API), job 01a248f0-fc79-79b1-87a4-aa291b8fff72",
   "columnas": 4,
   "filas": 4,
-  "notas": "Sale de la oficina y queda de frente (hoja B de 2, 5,17 s). Celdas 476x636, PPU 79.44, pivote (0.354, 0.0369). Clip one-shot chofer_sale."
+  "notas": "⚫ SUPERADO 2026-12-05 (autor: «rehacela caminando tranquilo directo hacia la puerta»): reemplazado por va_y_vuelve; ya no está en Unity. Sale de la oficina y queda de frente (hoja B de 2, 5,17 s). Celdas 476x636, PPU 79.44, pivote (0.354, 0.0369). Clip one-shot chofer_sale."
  },
  "output/personajes/npc_chofer_ambulancia/animaciones/telefono_silueta/chofer_silueta_sheet_a.png": {
   "animacion": "chofer_silueta_telefono",
@@ -758,5 +758,83 @@
   "columnas": 6,
   "filas": 4,
   "notas": "Silueta negra hablando por teléfono, detrás del vidrio (SpriteMask mascara_vidrio_ventana: los parantes quedan delante). Celdas 284x412, PPU 238.1, escala 1.5, color negro al 93%. Objeto «Silueta chofer telefono» con ChoferSilueta.controller."
+ },
+ "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_va_sheet_a.png": {
+  "animacion": "chofer_va",
+  "estado": "camina",
+  "direccion": "izquierda",
+  "frames": 20,
+  "fps": 12,
+  "loop": false,
+  "fecha": "2026-12-05",
+  "origen": "Luma Ray-3.2 (AI/ML API), job 01a24912-3747-7318-a45b-1e286a104661 · originales/va_t1_luma_ray32.mp4",
+  "columnas": 5,
+  "filas": 4,
+  "notas": "Camina tranquilo desde su puesto derecho a la puerta de la oficina y entra (hoja A de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip)."
+ },
+ "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_va_sheet_b.png": {
+  "animacion": "chofer_va",
+  "estado": "camina",
+  "direccion": "izquierda",
+  "frames": 20,
+  "fps": 12,
+  "loop": false,
+  "fecha": "2026-12-05",
+  "origen": "Luma Ray-3.2 (AI/ML API), job 01a24912-3747-7318-a45b-1e286a104661 · originales/va_t1_luma_ray32.mp4",
+  "columnas": 5,
+  "filas": 4,
+  "notas": "Camina tranquilo desde su puesto derecho a la puerta de la oficina y entra (hoja B de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip)."
+ },
+ "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_va_sheet_c.png": {
+  "animacion": "chofer_va",
+  "estado": "camina",
+  "direccion": "izquierda",
+  "frames": 20,
+  "fps": 12,
+  "loop": false,
+  "fecha": "2026-12-05",
+  "origen": "Luma Ray-3.2 (AI/ML API), job 01a24912-3747-7318-a45b-1e286a104661 · originales/va_t1_luma_ray32.mp4",
+  "columnas": 5,
+  "filas": 4,
+  "notas": "Camina tranquilo desde su puesto derecho a la puerta de la oficina y entra (hoja C de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip)."
+ },
+ "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_vuelve_sheet_a.png": {
+  "animacion": "chofer_vuelve",
+  "estado": "camina",
+  "direccion": "derecha",
+  "frames": 20,
+  "fps": 12,
+  "loop": false,
+  "fecha": "2026-12-05",
+  "origen": "Luma Ray-3.2 (AI/ML API), job 01a24912-49f4-7ab6-aace-2c4d702df6c7 · originales/vuelve_t1_luma_ray32.mp4",
+  "columnas": 5,
+  "filas": 4,
+  "notas": "Sale de la oficina y vuelve tranquilo derecho a su puesto, terminando de frente (= chofer_resp_a_00) (hoja A de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip)."
+ },
+ "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_vuelve_sheet_b.png": {
+  "animacion": "chofer_vuelve",
+  "estado": "camina",
+  "direccion": "derecha",
+  "frames": 20,
+  "fps": 12,
+  "loop": false,
+  "fecha": "2026-12-05",
+  "origen": "Luma Ray-3.2 (AI/ML API), job 01a24912-49f4-7ab6-aace-2c4d702df6c7 · originales/vuelve_t1_luma_ray32.mp4",
+  "columnas": 5,
+  "filas": 4,
+  "notas": "Sale de la oficina y vuelve tranquilo derecho a su puesto, terminando de frente (= chofer_resp_a_00) (hoja B de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip)."
+ },
+ "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_vuelve_sheet_c.png": {
+  "animacion": "chofer_vuelve",
+  "estado": "camina",
+  "direccion": "derecha",
+  "frames": 20,
+  "fps": 12,
+  "loop": false,
+  "fecha": "2026-12-05",
+  "origen": "Luma Ray-3.2 (AI/ML API), job 01a24912-49f4-7ab6-aace-2c4d702df6c7 · originales/vuelve_t1_luma_ray32.mp4",
+  "columnas": 5,
+  "filas": 4,
+  "notas": "Sale de la oficina y vuelve tranquilo derecho a su puesto, terminando de frente (= chofer_resp_a_00) (hoja C de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip)."
  }
 }
