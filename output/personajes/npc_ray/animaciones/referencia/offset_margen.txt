@@ -1,0 +1,1 @@
+escala=0.65 ox=200 oy=400 canvas=1920x1080 sprite=1776x888

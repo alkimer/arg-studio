@@ -2334,6 +2334,111 @@
       "imagenes": [
         "output/personajes/npc_ray/ray-dormido-transparente.png"
       ]
+    },
+    {
+      "id": "npc_ray__ray_idle1_t1",
+      "fecha": "2026-12-06",
+      "etiqueta": "ray idle1 t1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted illustration of a black and white border collie lying asleep on its side on the floor, curled up, eyes closed. The dog keeps sleeping the whole time and stays lying down in the same place. It dreams: the bushy tail swishes slowly back and forth a little along the floor, the chest and belly rise and fall with slow deep breathing, a paw twitches softly once, the ears flick slightly. Very subtle and calm movements, the body never gets up and the head stays resting. Ends in exactly the same pose as the start. Flat solid green background, no floor shadows, no insects, no other objects. Locked static camera, no zoom, no pan, no cuts. Same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Vigente: cola sobre el piso, respiración y pata, dormido.",
+      "job": "01a24c38-03b3-75ef-8369-7ab8ba34bfda",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_ray/animaciones/idle1/ray_idle1_sheet_a.png"
+      ]
+    },
+    {
+      "id": "npc_ray__ray_idle2_t1",
+      "fecha": "2026-12-06",
+      "etiqueta": "ray idle2 t1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted illustration of a black and white border collie lying asleep on its side on the floor, curled up, eyes closed. The dog keeps sleeping and stays lying down in the same place. A dreaming sleep: the tail thumps gently two or three times on the floor, the back legs give small running twitches as if chasing something in a dream, the body shifts very slightly and settles, slow breathing. Subtle movements only, the head stays resting on the floor. Ends in exactly the same pose as the start. Flat solid green background, no floor shadows, no insects, no other objects. Locked static camera, no zoom, no pan, no cuts. Same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Descartada: se levanta y se para.",
+      "job": "01a24c38-1e28-7cd6-a5b2-156b5bfac4a3",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_ray/animaciones/originales/idle2_t1_luma_ray32.mp4"
+      ]
+    },
+    {
+      "id": "npc_ray__ray_idle2_t2",
+      "fecha": "2026-12-06",
+      "etiqueta": "ray idle2 t2",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted illustration of a black and white border collie lying asleep on the floor, curled up, eyes closed, head resting on its front paws, seen in side profile facing left. The dog stays deeply asleep and lying down for the whole video: it never stands up, never lifts its body, its legs stay folded under it. Only tiny dreaming movements: the tip of the tail flicks and thumps softly on the floor two times, a hind paw twitches briefly, the ears twitch, the ribcage rises and falls with slow breathing. The head stays on the paws, eyes stay closed. Ends in exactly the same pose as the start. Flat solid green background, no floor shadows, no insects, no other objects. Locked static camera, no zoom, no pan, no cuts. Same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Descartada: la cola sale del cuadro del video y queda cortada recta.",
+      "job": "01a24c3a-837c-75fa-8687-36548719d08b",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_ray/animaciones/originales/idle2_t2_luma_ray32.mp4"
+      ]
+    },
+    {
+      "id": "npc_ray__ray_idle2_t3",
+      "fecha": "2026-12-06",
+      "etiqueta": "ray idle2 t3",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted illustration of a black and white border collie lying asleep on the floor, curled up, eyes closed, head resting on its front paws, seen in side profile facing left. The dog stays deeply asleep and lying down for the whole video: it never stands up, never lifts its body, its legs stay folded under it. Only tiny dreaming movements: the tail flicks and thumps softly on the floor two times, a hind paw twitches briefly, the ears twitch, the ribcage rises and falls with slow breathing. The head stays on the paws, eyes stay closed. Ends in exactly the same pose as the start. Flat solid green background, no floor shadows, no insects, no other objects. Locked static camera, no zoom, no pan, no cuts. Same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Vigente: cola que golpea el piso y patas que sueñan; referencia con más margen (frame_inicio_verde_16x9_margen.jpg).",
+      "job": "01a24c3e-21ba-718f-9601-176b3e4d84da",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_ray/animaciones/idle2/ray_idle2_sheet_a.png"
+      ]
+    },
+    {
+      "id": "npc_ray__ray_tarascon_t1",
+      "fecha": "2026-12-06",
+      "etiqueta": "ray tarascon t1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted illustration of a black and white border collie lying asleep on the floor, curled up, eyes closed. Something annoys it near its nose: its ear flicks, it opens its eyes half awake, then suddenly lifts its head and snaps its jaws quickly in the air just above and in front of its nose, as if biting at a fly, one quick snap. Then it lowers its head back down onto its paws, closes its eyes and goes back to sleep. Its body stays lying down the whole time, only the head and neck move. Ends in exactly the same sleeping pose as the start. Flat solid green background, no floor shadows, no insects visible, no other objects. Locked static camera, no zoom, no pan, no cuts. Same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Descartada: gira a cámara y parece aullar al techo, no muerde.",
+      "job": "01a24c38-32b5-7dd6-a02f-88baa171a267",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_ray/animaciones/originales/tarascon_t1_luma_ray32.mp4"
+      ]
+    },
+    {
+      "id": "npc_ray__ray_tarascon_t2",
+      "fecha": "2026-12-06",
+      "etiqueta": "ray tarascon t2",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted illustration of a black and white border collie lying asleep on the floor, curled up, head resting on its front paws, seen in side profile facing left. The dog stays lying down and keeps its head in side profile facing left the whole time; it never turns its face toward the camera and never looks up at the ceiling. Halfway through, without fully waking, it quickly lifts its head a little and makes one fast snap forward to the left, right in front of its nose, jaws opening and clicking shut once in a fraction of a second, like snapping at a fly. Immediately it lowers its head back down onto its paws, eyes closed, and keeps sleeping. Quick, sharp, small movement, no barking, no howling. Ends in exactly the same sleeping pose as the start. Flat solid green background, no floor shadows, no insects visible, no other objects. Locked static camera, no zoom, no pan, no cuts. Same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Descartada: parece un bostezo/lengüetazo, no un tarascón.",
+      "job": "01a24c3a-9656-733d-bddc-27e88c1a30ce",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_ray/animaciones/originales/tarascon_t2_luma_ray32.mp4"
+      ]
+    },
+    {
+      "id": "npc_ray__ray_tarascon_t3",
+      "fecha": "2026-12-06",
+      "etiqueta": "ray tarascon t3",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "prompt": "Painted illustration of a black and white border collie lying asleep on the floor, curled up, head resting on its front paws, seen in side profile facing left. The dog stays lying down, body completely still, head always in side profile facing left. At one moment it suddenly jerks its head up and forward to the left and bites the air with a fast, sharp chomp: mouth snaps wide open and shut again instantly, teeth clacking, like a dog catching a fly, all in less than half a second. No tongue, no yawning, no panting, no barking. Then it immediately drops its head back onto its paws, closes its eyes and is asleep again, the ear twitches once. Ends in exactly the same sleeping pose as the start. Flat solid green background, no floor shadows, no insects visible, no other objects. Locked static camera, no zoom, no pan, no cuts. Same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Vigente: mordisco rápido hacia arriba a la izquierda y vuelve a dormir.",
+      "job": "01a24c3c-8f2c-7d73-a5b4-e457458a797c",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_ray/animaciones/tarascon/ray_tarascon_sheet_a.png"
+      ]
     }
   ],
   "item_termo": [

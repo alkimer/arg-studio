@@ -1,0 +1,25 @@
+{
+ "cuadros": 61,
+ "fps": 12,
+ "celda": [
+  532,
+  272
+ ],
+ "columnas": 3,
+ "pivote": [
+  0.3563909774436091,
+  0.3647058823529411
+ ],
+ "ppu": 20,
+ "hojas": [
+  "ray_idle2_sheet_a.png",
+  "ray_idle2_sheet_b.png",
+  "ray_idle2_sheet_c.png"
+ ],
+ "ganancia_color": [
+  0.8999999761581421,
+  0.8809523582458496,
+  0.8684210777282715
+ ],
+ "fundido_puntas": 4
+}
