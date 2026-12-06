@@ -575,7 +575,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a24800-cc79-7b3d-8353-e52101e6e228 · originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 3,
-    "notas": "Idle 1 del chofer: parado de frente, respira con la panza y se balancea apenas de un pie al otro; pestañea y desvía la mirada. Cuerpo entero sale del video, alineado con las botas como ancla. (hoja A de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 3, 4, 4, 2, 3, 5, 3, 3, 4, 3, 3, 4, 3, 4, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_idle.anim (respira ×2 → panza, 15,3 s en loop), estado chofer_idle de Chofer.controller."
+    "notas": "Idle 1 del chofer: parado de frente, respira con la panza y se balancea apenas de un pie al otro; pestañea y desvía la mirada. Cuerpo entero sale del video, alineado con las botas como ancla. (hoja A de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 3, 4, 4, 2, 3, 5, 3, 3, 4, 3, 3, 4, 3, 4, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_idle.anim (respira ×2 → panza, 15,3 s en loop), estado chofer_idle de Chofer.controller. Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/idle_respira/chofer_respira_sheet_b.png": {
     "animacion": "chofer_respira",
@@ -588,7 +588,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a24800-cc79-7b3d-8353-e52101e6e228 · originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 3,
-    "notas": "Idle 1 del chofer: parado de frente, respira con la panza y se balancea apenas de un pie al otro; pestañea y desvía la mirada. Cuerpo entero sale del video, alineado con las botas como ancla. (hoja B de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 3, 4, 4, 2, 3, 5, 3, 3, 4, 3, 3, 4, 3, 4, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_idle.anim (respira ×2 → panza, 15,3 s en loop), estado chofer_idle de Chofer.controller."
+    "notas": "Idle 1 del chofer: parado de frente, respira con la panza y se balancea apenas de un pie al otro; pestañea y desvía la mirada. Cuerpo entero sale del video, alineado con las botas como ancla. (hoja B de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 3, 4, 4, 2, 3, 5, 3, 3, 4, 3, 3, 4, 3, 4, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_idle.anim (respira ×2 → panza, 15,3 s en loop), estado chofer_idle de Chofer.controller. Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/idle_panza/chofer_panza_sheet_a.png": {
     "animacion": "chofer_panza",
@@ -601,7 +601,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2480d-c039-7af5-a210-e794624ae195 · originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 3,
-    "notas": "Idle 2 del chofer: levanta la mano izquierda (de pantalla derecha), se rasca la panza y la vuelve a bajar. Cuerpo entero sale del video, alineado con las botas. (hoja A de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 4, 2, 2, 3, 3, 5, 6, 3, 3, 5, 4, 2, 3, 3, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_idle.anim (respira ×2 → panza, 15,3 s en loop), estado chofer_idle de Chofer.controller."
+    "notas": "Idle 2 del chofer: levanta la mano izquierda (de pantalla derecha), se rasca la panza y la vuelve a bajar. Cuerpo entero sale del video, alineado con las botas. (hoja A de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 4, 2, 2, 3, 3, 5, 6, 3, 3, 5, 4, 2, 3, 3, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_idle.anim (respira ×2 → panza, 15,3 s en loop), estado chofer_idle de Chofer.controller. Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/idle_panza/chofer_panza_sheet_b.png": {
     "animacion": "chofer_panza",
@@ -614,7 +614,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2480d-c039-7af5-a210-e794624ae195 · originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 3,
-    "notas": "Idle 2 del chofer: levanta la mano izquierda (de pantalla derecha), se rasca la panza y la vuelve a bajar. Cuerpo entero sale del video, alineado con las botas. (hoja B de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 4, 2, 2, 3, 3, 5, 6, 3, 3, 5, 4, 2, 3, 3, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_idle.anim (respira ×2 → panza, 15,3 s en loop), estado chofer_idle de Chofer.controller."
+    "notas": "Idle 2 del chofer: levanta la mano izquierda (de pantalla derecha), se rasca la panza y la vuelve a bajar. Cuerpo entero sale del video, alineado con las botas. (hoja B de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 4, 2, 2, 3, 3, 5, 6, 3, 3, 5, 4, 2, 3, 3, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_idle.anim (respira ×2 → panza, 15,3 s en loop), estado chofer_idle de Chofer.controller. Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/habla_1/chofer_habla1_sheet_a.png": {
     "animacion": "chofer_habla1",
@@ -627,7 +627,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2480d-cf6e-7ef1-b46c-ceb3c8ed4a10 · originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 3,
-    "notas": "Habla 1 del chofer: de frente, mueve la boca bajo el bigote con desgano, ojos caídos, un cabeceo. Solo cabeza y cuello salen del video; el cuerpo es chofer_idle_00. (hoja A de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 3, 3, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 3, 3, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_habla.anim (habla-1 → habla-2, 10,25 s en loop), estado chofer_habla (talk de AC)."
+    "notas": "Habla 1 del chofer: de frente, mueve la boca bajo el bigote con desgano, ojos caídos, un cabeceo. Solo cabeza y cuello salen del video; el cuerpo es chofer_idle_00. (hoja A de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 3, 3, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 3, 3, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_habla.anim (habla-1 → habla-2, 10,25 s en loop), estado chofer_habla (talk de AC). Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/habla_1/chofer_habla1_sheet_b.png": {
     "animacion": "chofer_habla1",
@@ -640,7 +640,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2480d-cf6e-7ef1-b46c-ceb3c8ed4a10 · originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 3,
-    "notas": "Habla 1 del chofer: de frente, mueve la boca bajo el bigote con desgano, ojos caídos, un cabeceo. Solo cabeza y cuello salen del video; el cuerpo es chofer_idle_00. (hoja B de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 3, 3, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 3, 3, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_habla.anim (habla-1 → habla-2, 10,25 s en loop), estado chofer_habla (talk de AC)."
+    "notas": "Habla 1 del chofer: de frente, mueve la boca bajo el bigote con desgano, ojos caídos, un cabeceo. Solo cabeza y cuello salen del video; el cuerpo es chofer_idle_00. (hoja B de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 3, 3, 3, 4, 4, 2, 3, 4, 4, 4, 4, 4, 3, 3, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_habla.anim (habla-1 → habla-2, 10,25 s en loop), estado chofer_habla (talk de AC). Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/habla_2/chofer_habla2_sheet_a.png": {
     "animacion": "chofer_habla2",
@@ -653,7 +653,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2480d-dc08-7150-bd44-9223e294ab66 · originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 3,
-    "notas": "Habla 2 del chofer: habla escéptico, gira la cabeza hacia un costado, levanta una ceja y vuelve a mirar al frente. Solo cabeza y cuello salen del video; el cuerpo es chofer_idle_00. (hoja A de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 3, 4, 3, 3, 4, 3, 3, 3, 3, 4, 3, 3, 5, 4, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_habla.anim (habla-1 → habla-2, 10,25 s en loop), estado chofer_habla (talk de AC)."
+    "notas": "Habla 2 del chofer: habla escéptico, gira la cabeza hacia un costado, levanta una ceja y vuelve a mirar al frente. Solo cabeza y cuello salen del video; el cuerpo es chofer_idle_00. (hoja A de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 3, 4, 3, 3, 4, 3, 3, 3, 3, 4, 3, 3, 5, 4, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_habla.anim (habla-1 → habla-2, 10,25 s en loop), estado chofer_habla (talk de AC). Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/habla_2/chofer_habla2_sheet_b.png": {
     "animacion": "chofer_habla2",
@@ -666,7 +666,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a2480d-dc08-7150-bd44-9223e294ab66 · originales/t1_luma_ray32.mp4",
     "columnas": 4,
     "filas": 3,
-    "notas": "Habla 2 del chofer: habla escéptico, gira la cabeza hacia un costado, levanta una ceja y vuelve a mirar al frente. Solo cabeza y cuello salen del video; el cuerpo es chofer_idle_00. (hoja B de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 3, 4, 3, 3, 4, 3, 3, 3, 3, 4, 3, 3, 5, 4, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_habla.anim (habla-1 → habla-2, 10,25 s en loop), estado chofer_habla (talk de AC)."
+    "notas": "Habla 2 del chofer: habla escéptico, gira la cabeza hacia un costado, levanta una ceja y vuelve a mirar al frente. Solo cabeza y cuello salen del video; el cuerpo es chofer_idle_00. (hoja B de 2). 24 cuadros de 61 a 12 fps, duraciones [1, 1, 1, 1, 3, 4, 3, 3, 4, 3, 3, 3, 3, 4, 3, 3, 5, 4, 4, 1, 1, 1, 1, 1]. Primer y último cuadro = chofer_idle_00 (referencia: cuerpo-entero-sin-cigarro). Celdas 464x816, 4x3, PPU 111.764, pivote (0.5011, 0.0053): mismo tamaño y pies que la maqueta. En Unity va en Characters/Chofer/chofer_habla.anim (habla-1 → habla-2, 10,25 s en loop), estado chofer_habla (talk de AC). Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/camina_izq/chofer_camina_izq_sheet.png": {
     "animacion": "chofer_camina_izq",
@@ -757,7 +757,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a248f1-0aba-7278-a7bb-405dd9fae497",
     "columnas": 6,
     "filas": 4,
-    "notas": "Silueta negra hablando por teléfono, detrás del vidrio (SpriteMask mascara_vidrio_ventana: los parantes quedan delante). Celdas 284x412, PPU 238.1, escala 1.5, color negro al 93%. Objeto «Silueta chofer telefono» con ChoferSilueta.controller."
+    "notas": "Silueta negra hablando por teléfono, detrás del vidrio (SpriteMask mascara_vidrio_ventana: los parantes quedan delante). Celdas 284x412, PPU 238.1, escala 1.5, color negro al 93%. Objeto «Silueta chofer telefono» con ChoferSilueta.controller. Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_va_sheet_a.png": {
     "animacion": "chofer_va",
@@ -770,7 +770,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a24912-3747-7318-a45b-1e286a104661 · originales/va_t1_luma_ray32.mp4",
     "columnas": 5,
     "filas": 4,
-    "notas": "Camina tranquilo desde su puesto derecho a la puerta de la oficina y entra (hoja A de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip)."
+    "notas": "Camina tranquilo desde su puesto derecho a la puerta de la oficina y entra (hoja A de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip). Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_va_sheet_b.png": {
     "animacion": "chofer_va",
@@ -783,7 +783,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a24912-3747-7318-a45b-1e286a104661 · originales/va_t1_luma_ray32.mp4",
     "columnas": 5,
     "filas": 4,
-    "notas": "Camina tranquilo desde su puesto derecho a la puerta de la oficina y entra (hoja B de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip)."
+    "notas": "Camina tranquilo desde su puesto derecho a la puerta de la oficina y entra (hoja B de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip). Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_va_sheet_c.png": {
     "animacion": "chofer_va",
@@ -796,7 +796,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a24912-3747-7318-a45b-1e286a104661 · originales/va_t1_luma_ray32.mp4",
     "columnas": 5,
     "filas": 4,
-    "notas": "Camina tranquilo desde su puesto derecho a la puerta de la oficina y entra (hoja C de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip)."
+    "notas": "Camina tranquilo desde su puesto derecho a la puerta de la oficina y entra (hoja C de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip). Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_vuelve_sheet_a.png": {
     "animacion": "chofer_vuelve",
@@ -809,7 +809,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a24912-49f4-7ab6-aace-2c4d702df6c7 · originales/vuelve_t1_luma_ray32.mp4",
     "columnas": 5,
     "filas": 4,
-    "notas": "Sale de la oficina y vuelve tranquilo derecho a su puesto, terminando de frente (= chofer_resp_a_00) (hoja A de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip)."
+    "notas": "Sale de la oficina y vuelve tranquilo derecho a su puesto, terminando de frente (= chofer_resp_a_00) (hoja A de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip). Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_vuelve_sheet_b.png": {
     "animacion": "chofer_vuelve",
@@ -822,7 +822,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a24912-49f4-7ab6-aace-2c4d702df6c7 · originales/vuelve_t1_luma_ray32.mp4",
     "columnas": 5,
     "filas": 4,
-    "notas": "Sale de la oficina y vuelve tranquilo derecho a su puesto, terminando de frente (= chofer_resp_a_00) (hoja B de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip)."
+    "notas": "Sale de la oficina y vuelve tranquilo derecho a su puesto, terminando de frente (= chofer_resp_a_00) (hoja B de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip). Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_vuelve_sheet_c.png": {
     "animacion": "chofer_vuelve",
@@ -835,7 +835,7 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a24912-49f4-7ab6-aace-2c4d702df6c7 · originales/vuelve_t1_luma_ray32.mp4",
     "columnas": 5,
     "filas": 4,
-    "notas": "Sale de la oficina y vuelve tranquilo derecho a su puesto, terminando de frente (= chofer_resp_a_00) (hoja C de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip)."
+    "notas": "Sale de la oficina y vuelve tranquilo derecho a su puesto, terminando de frente (= chofer_resp_a_00) (hoja C de 3, 60 cuadros, 5,17 s). Video en la escena real (4:3, mundo x −0,9…3,9, y −2,75…0,85), recortado contra la placa vacía; el vano de la puerta sale del video corregido de color. Celdas ~690x524, PPU 160, pivote = pies del chofer en Marker puesto chofer. En Unity: objeto «Chofer clip telefono» con ChoferClips.controller; el NPC se oculta mientras corre (así sus sombras automáticas no proyectan el clip). Velocidad (2026-12-06, autor: «se ven como ralentizadas»): los videos de Luma Ray-3.2 salen en cámara lenta; en Unity el estado del Animator va a speed 1.5 (los cuadros no cambian)."
   },
   "output/personajes/npc_jim/animaciones/idle_1/jim_idle1_sheet_a.png": {
     "animacion": "jim_idle1",
