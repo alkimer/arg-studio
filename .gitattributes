@@ -15,3 +15,4 @@
 *.tiff filter=lfs diff=lfs merge=lfs -text
 # Hojas de sprites de las animaciones: pesan decenas de MB cada una
 output/personajes/*/animaciones/*/*_sheet.png filter=lfs diff=lfs merge=lfs -text
+output/personajes/**/cuadros/** filter=lfs diff=lfs merge=lfs -text

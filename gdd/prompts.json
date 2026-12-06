@@ -1147,6 +1147,70 @@
       "imagenes": [
         "output/personajes/npc_chofer_ambulancia/animaciones/habla_2/candidata_t1/cuadros/chofer_habla2_30.png"
       ]
+    },
+    {
+      "id": "npc_chofer_ambulancia__camina_izq_t1",
+      "fecha": "2026-12-05",
+      "etiqueta": "camina izq t1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "image-to-video, 720p, 5 s, 3:4, perfil izquierdo sobre gris",
+      "prompt": "Painted 2D adventure game character in strict side profile facing left: a chubby 50 year old ambulance driver in a navy blue uniform. Walk cycle in place, treadmill style: he hurries reluctantly with a heavy short jog, several even steps in place with alternating feet contacts, his big belly bouncing with each step, short quick arm swings opposite to the legs, slightly annoyed face. He stays in exactly the same spot and keeps facing left in side profile the whole time, never turning toward the camera. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Caminata a la izquierda, apurado a regañadientes; la derecha es la misma hoja espejada.",
+      "job": "01a248b2-db64-7974-badf-0a9d29ab2d11",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_chofer_ambulancia/animaciones/camina_izq/chofer_camina_izq_sheet.png"
+      ]
+    },
+    {
+      "id": "npc_chofer_ambulancia__entra_puerta_t1",
+      "fecha": "2026-12-05",
+      "etiqueta": "entra puerta t1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "image-to-video, 720p, 5 s, 3:4, inicio = perfil sobre la placa vacía de la puerta",
+      "prompt": "Painted 2D adventure game scene, comedic. A chubby 50 year old ambulance driver in a navy uniform stands in profile in front of a narrow open green door of a small rural gas station shop. The phone is ringing inside. He turns and hurries a few steps to the doorway, tries to walk in but his huge belly does not fit through the narrow door frame. He turns completely sideways, sucks in his belly and squeezes, struggling and wiggling, pushing with his hands on the door frame, stuck for a moment, then with a final push he pops through and disappears into the dark interior of the shop. Slapstick cartoon timing. Locked static camera, no zoom, no pan, no cuts. The building, door, pump and background stay exactly the same; at the end the doorway is empty.",
+      "estado": "generado",
+      "nota": "Entra de costado a la oficina; recortado por diferencia contra la placa vacía.",
+      "job": "01a248c2-5e59-79c3-a235-d8a500519b83",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_chofer_ambulancia/animaciones/entra_puerta/chofer_entra_sheet_a.png"
+      ]
+    },
+    {
+      "id": "npc_chofer_ambulancia__sale_puerta_t1",
+      "fecha": "2026-12-05",
+      "etiqueta": "sale puerta t1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "image-to-video, 720p, 5 s, 3:4, inicio = placa vacía, final = chofer_idle_00 de frente en el marker",
+      "prompt": "Painted 2D adventure game scene, comedic. The narrow open green door of a small rural gas station shop, dark inside. A chubby 50 year old ambulance driver in a navy uniform comes out of the doorway: he is too fat for the narrow door, so he squeezes out sideways, belly first, gets stuck for a moment, wiggles, and pops out of the door frame like a cork, stumbling forward. Then he walks down toward the camera and stops, standing facing the camera with a bored, annoyed face, fists relaxed at his sides. Slapstick cartoon timing. Locked static camera, no zoom, no pan, no cuts. The building, door, pump and background stay exactly the same.",
+      "estado": "generado",
+      "nota": "Sale de la oficina y queda de frente; recortado contra la placa vacía.",
+      "job": "01a248f0-fc79-79b1-87a4-aa291b8fff72",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_chofer_ambulancia/animaciones/sale_puerta/chofer_sale_sheet_a.png"
+      ]
+    },
+    {
+      "id": "npc_chofer_ambulancia__telefono_silueta_t1",
+      "fecha": "2026-12-05",
+      "etiqueta": "telefono silueta t1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "image-to-video, 720p, 5 s, 3:4, inicio y final = frente sobre gris",
+      "prompt": "Painted 2D adventure game character, a chubby 50 year old ambulance driver in a navy blue uniform with a thick walrus mustache, standing facing the camera. He reaches down below the frame, picks up an old black telephone handset with a coiled cord, holds it to his ear and talks on the phone with an annoyed, bored expression, gesturing a little with his free hand, nodding, then he slams the handset down below the frame and lets his arms drop to his sides, fists relaxed exactly as at the start. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and same lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "Atiende el teléfono; se usa solo como silueta negra detrás del vidrio de la ventana.",
+      "job": "01a248f1-0aba-7278-a7bb-405dd9fae497",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_chofer_ambulancia/animaciones/telefono_silueta/chofer_silueta_sheet_a.png"
+      ]
     }
   ],
   "item_mp3": [

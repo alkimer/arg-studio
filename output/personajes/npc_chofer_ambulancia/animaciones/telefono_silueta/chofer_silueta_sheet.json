@@ -1,0 +1,75 @@
+{
+ "keep": [
+  0,
+  9,
+  10,
+  12,
+  15,
+  20,
+  23,
+  25,
+  27,
+  30,
+  33,
+  36,
+  39,
+  41,
+  43,
+  44,
+  45,
+  46,
+  48,
+  49,
+  51,
+  52,
+  56,
+  60
+ ],
+ "dur": [
+  9,
+  1,
+  2,
+  3,
+  5,
+  3,
+  2,
+  2,
+  3,
+  3,
+  3,
+  3,
+  2,
+  2,
+  1,
+  1,
+  1,
+  2,
+  1,
+  2,
+  1,
+  4,
+  4,
+  1
+ ],
+ "celda": [
+  284,
+  412
+ ],
+ "cuadros_por_hoja": 24,
+ "cols": 6,
+ "filas": 4,
+ "escala": 0.25,
+ "pivote": [
+  0.5546,
+  0.0158
+ ],
+ "hojas": [
+  "output/personajes/npc_chofer_ambulancia/animaciones/telefono_silueta/chofer_silueta_sheet_a.png"
+ ],
+ "recorte_canvas": [
+  6,
+  31,
+  1141,
+  1666
+ ]
+}

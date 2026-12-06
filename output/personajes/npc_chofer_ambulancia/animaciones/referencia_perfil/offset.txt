@@ -1,0 +1,1 @@
+canvas 1272x1696, sprite 484x1480 pegado en (394,136); escala 1.8830 desde perfil_recorte_lowres (turnaround x0=860)
