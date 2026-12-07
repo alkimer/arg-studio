@@ -110,7 +110,7 @@
 - **Items en juego:** `item_etiqueta_cristian`, `item_etiqueta_juan_perez`, `item_mp3`, `item_servilleta`, `item_zapatos_muerto`
 - **Ficha:** `output/escenarios/esc_morgue_penna.md`
 
-### `esc_pasillo_casa_jim` — Lo de Jim — pasillo (Felipe Solá) ⚫
+### `esc_pasillo_casa_jim` — Lo de Jim — pasillo (Felipe Solá) 🟢
 
 - **Puzzles:** —
 - **NPCs:** —

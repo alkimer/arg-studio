@@ -489,7 +489,8 @@ siguen en pie:
 - 2026-12-01 — **La morgue vigente es la de Unity:** cajón 37, chofer solo por el intercomunicador
   («voz de lata»), sin playón (`esc_playon_penna` descartado) y sin `pz_familia_avisada` (descartado).
 - 2026-12-01 — **Lo de Jim pasa en `esc_casa_jim_interior`**: mesa de madera con la pata corta, la
-  bomba como calza y la billetera como reemplazo. `esc_pasillo_casa_jim`, descartado.
+  bomba como calza ~~y la billetera como reemplazo. `esc_pasillo_casa_jim`, descartado.~~ *(superado: la calza es el trozo de madera, ver abajo; el pasillo NO está descartado, ver 2026-12-07)*
+- 2026-12-07 — **El pasillo de Jim (`esc_pasillo_casa_jim`, Unity `PasilloCasaJim`) está vigente** (autor): se entra desde `CasaJimExterior` por la reja lateral; ahí se recoge el trozo de madera vieja para la pata de la mesa de `CasaJimInterior` y hay un parlante de pie hackeable (`item_parlante2`, suena Kelin Duma hasta hackearlo). El «descartado» del 2026-12-01 fue un error de la auditoría de consistencia.
 - 2026-12-01 — **La distribuidora es PampaPetrol** (ficticia), no YPF.
 - 2026-12-01 — **El juego es bilingüe: inglés (por defecto) y español** (autor). Se elige en Menú → Options → Language. Con inglés, todo en inglés (verbos, carteles, ítems, hotspots, opciones y diálogos); con español, todo en español. Es el sistema de idiomas de Adventure Creator: el texto escrito en Unity es el *Original* (deshabilitado), y cada una de las 890 líneas tiene su versión *English* y *Español* en el Speech Manager; Settings Manager → idioma por defecto 1 (English). **Al agregar o cambiar texto en Unity hay que volver a correr Gather text y traducir las líneas nuevas**, o en inglés se ve el original en español. La ficha de la camilla dice **Juan Pérez**.
 - 2026-12-01 — **PampaPetrol, no PetroPampa** (autor, mismo día): la distribuidora se llama PampaPetrol en los textos y en el remito. **La estación sigue siendo Isaura**, por decisión del autor.

@@ -11,7 +11,7 @@
 
 | Dominio | 🟢 | 🟡 | 🔵 | ⚫ | total |
 |---|---|---|---|---|---|
-| escenarios | 12 | 5 | 0 | 5 | 22 |
+| escenarios | 13 | 5 | 0 | 4 | 22 |
 | personajes | 15 | 3 | 1 | 4 | 23 |
 | items | 22 | 8 | 0 | 13 | 43 |
 | puzzles | 9 | 12 | 0 | 11 | 32 |
@@ -34,6 +34,7 @@
 - `esc_la_sede` — La Sede — club de Felipe Solá · *R7*
 - `esc_la_tapera` — La tapera de Palito
 - `esc_morgue_penna` — Morgue del Hospital Penna · *R9*
+- `esc_pasillo_casa_jim` — Lo de Jim — pasillo (Felipe Solá)
 
 **🟡 En discusión — estado actual según la última charla**
 
