@@ -132,7 +132,7 @@ autor.
 - **La prueba de Wipi** es el chiste de la lamparita: «¿cuántos guitarristas hacen falta para
   cambiar una lamparita?». Nada de referencias que solo se entienden en Argentina: por eso la lamparita reemplazó a Charly García.
 - **La distribuidora de combustible es PampaPetrol** (ficticia). Nada de marcas reales.
-- **El traje roto de Cristian** (autor, 2026-12-07): solo la **rodilla derecha** y el **omóplato derecho** rotos. **Sin codos rotos.** En los sprites, media sonrisa leve con la boca cerrada, la misma caminando y quieto.
+- **El traje roto de Cristian** (autor, 2026-12-07): solo la **rodilla derecha** y el **omóplato derecho** rotos. **Sin codos rotos y sin sangre.** En los sprites, media sonrisa leve con la boca cerrada, la misma caminando y quieto.
 - **Antes de proponer, chequeá esta lista y `gdd/historia_macro.md`.** Si algo de lo que te mandan
   contradice esto, avisá la contradicción en vez de elegir un lado.
 

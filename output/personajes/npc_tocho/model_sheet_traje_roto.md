@@ -7,6 +7,11 @@ caminatas de las 8 direcciones. Canon cerrado el 2026-12-07 (autor): ver la secc
 - **Gesto:** media sonrisa leve, boca cerrada, igual caminando y quieto.
 - **Referencias aprobadas:** 1, 2, 3 y 4 de `~/Downloads/Person in Suit.jpg` (frente, espalda, espalda caminando, frente
   caminando), recortadas y sin los trazos naranjas del autor.
+- **Aprobado por el autor (2026-12-07):** la cara y el gesto de `model_sheet/cristian_model_sheet_v2a.png`.
+- **Cámara:** la v2a está a la altura de los ojos (0°). Los fondos se ven desde más arriba (Guía de arte: cámara elevada
+  10-15°; medido en el piso: iglesia y frentes ~5-10°, morgue y pasillo de Jim ~15-17°, living de los papás ~23°, taller
+  de Jim ~28°). Prueba `model_sheet/cristian_model_sheet_v2b_12grados.png`: la misma hoja con la cámara a 12°; los pies
+  apoyan en el piso de todos los escenarios. Pendiente de aprobación del autor.
 - **Herramienta:** AIMLAPI, `openai/gpt-image-2`, edición con las 4 referencias, 1536×1024, calidad alta.
 
 ## Prompt vigente — v2 · 2026-12-07

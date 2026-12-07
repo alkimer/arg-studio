@@ -3195,5 +3195,19 @@
     "job": "01a251f7-d1bc-78e8-9c14-79319337174a",
     "costo": "0.185",
     "embebido": true
+  },
+  "output/personajes/npc_tocho/model_sheet/cristian_model_sheet_v2b_12grados.png": {
+    "comentarios": [],
+    "fecha": "2026-12-07",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Image 1 is the APPROVED character turnaround of Cristian (8 directions, two rows of four). Image 2 is the approved front reference. Redraw image 1 keeping EVERYTHING identical — same man, same face and closed-mouth half-smile, same hair, same suit, same colors and lighting, same painted style, same eight directions in the same order and layout, same gray background, same idle stance — with ONE change: the camera is now slightly ABOVE him, about 12 degrees looking down, like the camera of a classic point-and-click adventure game.\n\nWhat that changes, subtly: we see a little of the top of his head and hair, the top of his shoulders, the head slightly larger in proportion and the legs very slightly shorter in proportion (gentle foreshortening, NOT a strong bird's-eye view), the tops of the shoes visible, and the soles sitting on a floor plane seen slightly from above (feet as small ellipses, not a flat side line). Eyes and face are still clearly visible in the front and three-quarter views. Keep all eight figures the same height, feet on the same baseline in each row.\n\nDamage, anatomical: torn hole only at his RIGHT knee; diagonal slashes only on his RIGHT shoulder blade (screen-right side of his back when we see his back, including in the three-quarter back views 4 and 6). Both sleeves and elbows intact. No blood. No text, no labels, no floor, no shadows.",
+    "prompt_origen": "el historial de prompts (model sheet traje roto v2 · tanda b, cámara 12°)",
+    "prompt_id": "npc_tocho__model_sheet_traje_roto_v2_tanda_b_camara",
+    "herramienta": "aimlapi",
+    "modelo": "openai/gpt-image-2",
+    "parametros": "{\"size\":\"1536x1024\",\"quality\":\"high\",\"refs\":\"cristian_model_sheet_v2a.png + ref1\"}",
+    "job": "01a25201-a9a6-7421-9f7e-6efab827ae6d",
+    "costo": "0.183",
+    "embebido": true
   }
 }

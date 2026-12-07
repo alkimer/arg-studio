@@ -37,7 +37,7 @@
 ## 3. Diseño de voz y diálogo
 
 - **Registro y vocabulario** 📗 *(2026-11-29, del autor; reemplaza el «interruptor de dos tonos» de R5/R23)* — **Un solo tono en todo el juego.** Cristian ya recuperó toda la memoria de golpe en el BAR 27, así que desde que despierta en la morgue habla siempre con su propia voz: ácida, rápida, seca, irónica, con calle y cansancio de 44 años. **No existe un «tono oficinista» ni muletillas de oficina** (*"en principio"*, hablar de usted, frases apagadas).
-- **Transformación en la tapera: visual, no de voz** 📗 *(2026-11-29, del autor)* — En `pz_la_pared_secreta` se saca el traje roto y manchado de sangre del accidente del piano y se viste con su ropa de rockero. El cambio es de imagen y de etapa, no de manera de hablar.
+- **Transformación en la tapera: visual, no de voz** 📗 *(2026-11-29, del autor)* — En `pz_la_pared_secreta` se saca el traje roto ~~y manchado de sangre~~ *(sin sangre, autor 2026-12-07)* del accidente del piano y se viste con su ropa de rockero. El cambio es de imagen y de etapa, no de manera de hablar.
 - **Cómo asoma el defecto en el diálogo** 📗 *(R23, ajustado 2026-11-29)* — Su defecto sigue siendo esconderse en la logística (ver la sección 2), pero se nota en **qué propone** (planes, recados, vueltas prácticas para no exponerse), no en imitar jerga de oficina.
 - **Ritmo de habla** 📗 — Directo, seco, remates cortos; cuando algo lo toca de cerca, corta con ironía o pasa al plan práctico.
 - **Subtexto y tono** 🟡 — Melancolía disfrazada de comentario práctico. Cuando algo le duele, cambia de tema hacia un detalle logístico.
@@ -87,7 +87,7 @@
 
 | Estado | Cuándo | Qué cambia visualmente | Qué cambia en diálogo |
 |--------|--------|------------------------|-----------------------|
-| **Traje roto del accidente** 📗 *(actualizado 2026-11-29)* | Hospital y llegada a Felipe Solá | Traje de oficina roto y con manchas de sangre por el golpe del piano. **Roturas** 📗 *(autor, 2026-12-07)*: **rodilla derecha y omóplato derecho, nada más — sin codos rotos.** Gesto de los sprites: media sonrisa leve, boca cerrada, igual caminando y quieto. En Felipe Solá no pasa desapercibido: Wipi, Jim, Frames y el chofer de la estación lo comentan al verlo (su papá, hipnotizado con la tele, no se da cuenta) | Mismo tono ácido y lúcido de todo el juego (ya recuperó la memoria en el BAR 27) |
+| **Traje roto del accidente** 📗 *(actualizado 2026-11-29)* | Hospital y llegada a Felipe Solá | Traje de oficina roto ~~y con manchas de sangre~~ *(sin sangre, autor 2026-12-07)* por el golpe del piano. **Roturas** 📗 *(autor, 2026-12-07)*: **rodilla derecha y omóplato derecho, nada más — sin codos rotos.** Gesto de los sprites: media sonrisa leve, boca cerrada, igual caminando y quieto. En Felipe Solá no pasa desapercibido: Wipi, Jim, Frames y el chofer de la estación lo comentan al verlo (su papá, hipnotizado con la tele, no se da cuenta) | Mismo tono ácido y lúcido de todo el juego (ya recuperó la memoria en el BAR 27) |
 | **Escape del Penna** 📗 *(morgue_v4, R18-R21)* | Desde el despertar hasta vestirse (si aplica) | **Desnudo, con un blureado** — no bata de hospital. Se viste con su propia ropa (`pz_la_ropa`) | Mismo tono: *"¿Qué esperaban ver? Tengan un poco de piedad."* |
 | **Rockero** 📗 *(R10: en la tapera, no en la vieja habitación)* | Desde `pz_la_pared_secreta` | Look rollinga completo: campera de cuero, remera "rockstar", Gibson (recién en la casa de la infancia) | Mismo tono (sin interruptor de voz) |
 
