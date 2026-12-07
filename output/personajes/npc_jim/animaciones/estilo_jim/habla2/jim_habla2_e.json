@@ -1,0 +1,25 @@
+{
+ "cuadros": 60,
+ "celda": [
+  408,
+  548
+ ],
+ "cols": 10,
+ "pivote": [
+  0.52499,
+  0.49649
+ ],
+ "ppu": 36,
+ "recorte_canvas": [
+  40,
+  80,
+  1164,
+  1600
+ ],
+ "escala": 0.36,
+ "hoja": "jim_habla2_e_a.png",
+ "tamano": [
+  4080,
+  3288
+ ]
+}

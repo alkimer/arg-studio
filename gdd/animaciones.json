@@ -1514,6 +1514,102 @@
     "origen": "Luma Ray-3.2 (AI/ML API), job 01a24c5f-eeff-76fc-84bc-1ffb0b8b4152 · estilo_cristian/idle_3/originales/t1_luma_ray32.mp4",
     "columnas": 16,
     "filas": 4,
-    "notas": "🟡 PILOTO de estilo (autor 2026-12-06: Jim y Frames parecían de otro mundo que Cristian). Cuadro base redibujado con gpt-image-2 usando a Cristian como referencia de estilo (v3), corrido −125 px para coincidir con el sprite viejo. Misma celda 256x544, PPU 36 y pivote [0.66373, 0.49941] que jim_idle3_full. En Unity: jim_idle_estilo.anim (60 cuadros, loop) puesto como idle de Jim.controller; para volver atrás, el estado idle vuelve a jim_idle.anim. Hablar y el giro siguen en el estilo viejo."
+    "notas": "⚫ SUPERADO (autor 2026-12-07: no convenció; todos los personajes con el estilo de JIM FULL BODY y el chofer). 🟡 PILOTO de estilo (autor 2026-12-06: Jim y Frames parecían de otro mundo que Cristian). Cuadro base redibujado con gpt-image-2 usando a Cristian como referencia de estilo (v3), corrido −125 px para coincidir con el sprite viejo. Misma celda 256x544, PPU 36 y pivote [0.66373, 0.49941] que jim_idle3_full. En Unity: jim_idle_estilo.anim (60 cuadros, loop) puesto como idle de Jim.controller; para volver atrás, el estado idle vuelve a jim_idle.anim. Hablar y el giro siguen en el estilo viejo."
+  },
+  "output/personajes/npc_jim/animaciones/estilo_jim/charla1/jim_charla1_e_a.png": {
+    "animacion": "jim_e_charla1",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-07",
+    "frames": 60,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a2508d-57c9-7768-8eb5-cacc46336043 · estilo_jim/charla1/originales/t1_luma_ray32.mp4",
+    "columnas": 15,
+    "filas": 4,
+    "notas": "Jim en el estilo del juego: charla neutral con Frames (F→F). Celda 272x548, PPU 36, pivote [0.64454, 0.49649] (mismo punto del mundo que el Jim viejo). En Unity: Sprites/jim_e_charla1.png; clips jim_idle_e / jim_habla_e / jim_gira_cristian_e en Jim.controller (estados a velocidad 1.5)."
+  },
+  "output/personajes/npc_jim/animaciones/estilo_jim/charla2/jim_charla2_e_a.png": {
+    "animacion": "jim_e_charla2",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-07",
+    "frames": 60,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a2508d-6c85-7081-bdbf-bb1251759104 · estilo_jim/charla2/originales/t1_luma_ray32.mp4",
+    "columnas": 15,
+    "filas": 4,
+    "notas": "Jim en el estilo del juego: charla neutral con Frames, variante (F→F). Celda 272x548, PPU 36, pivote [0.64454, 0.49649] (mismo punto del mundo que el Jim viejo). En Unity: Sprites/jim_e_charla2.png; clips jim_idle_e / jim_habla_e / jim_gira_cristian_e en Jim.controller (estados a velocidad 1.5)."
+  },
+  "output/personajes/npc_jim/animaciones/estilo_jim/sonrisa/jim_sonrisa_e_a.png": {
+    "animacion": "jim_e_sonrisa",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-07",
+    "frames": 60,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a2508d-7aa4-7e4d-bac6-ee6826202c23 · estilo_jim/sonrisa/originales/t1_luma_ray32.mp4",
+    "columnas": 15,
+    "filas": 4,
+    "notas": "Jim en el estilo del juego: sonrisa (cada 30 s) (F→F). Celda 272x548, PPU 36, pivote [0.64454, 0.49649] (mismo punto del mundo que el Jim viejo). En Unity: Sprites/jim_e_sonrisa.png; clips jim_idle_e / jim_habla_e / jim_gira_cristian_e en Jim.controller (estados a velocidad 1.5)."
+  },
+  "output/personajes/npc_jim/animaciones/estilo_jim/ventana/jim_ventana_e_a.png": {
+    "animacion": "jim_e_ventana",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-07",
+    "frames": 60,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a2508d-8854-7f80-8597-807a4cf55910 · estilo_jim/ventana/originales/t1_luma_ray32.mp4",
+    "columnas": 15,
+    "filas": 4,
+    "notas": "Jim en el estilo del juego: mira por la ventana (cada 90 s) (F→F). Celda 272x548, PPU 36, pivote [0.64454, 0.49649] (mismo punto del mundo que el Jim viejo). En Unity: Sprites/jim_e_ventana.png; clips jim_idle_e / jim_habla_e / jim_gira_cristian_e en Jim.controller (estados a velocidad 1.5)."
+  },
+  "output/personajes/npc_jim/animaciones/estilo_jim/gira_frames/jim_gira_frames_e_a.png": {
+    "animacion": "jim_e_gira_frames",
+    "estado": "idle",
+    "fps": 12,
+    "loop": false,
+    "fecha": "2026-12-07",
+    "frames": 60,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a2508e-f367-73da-bf75-3f3e1a71b272 · estilo_jim/gira_frames/originales/t1_luma_ray32.mp4",
+    "columnas": 15,
+    "filas": 4,
+    "notas": "Jim en el estilo del juego: gira de Cristian a Frames (C→F). Celda 272x548, PPU 36, pivote [0.64454, 0.49649] (mismo punto del mundo que el Jim viejo). En Unity: Sprites/jim_e_gira_frames.png; clips jim_idle_e / jim_habla_e / jim_gira_cristian_e en Jim.controller (estados a velocidad 1.5)."
+  },
+  "output/personajes/npc_jim/animaciones/estilo_jim/gira_cristian_corto/jim_gira_cristian_corto_e_a.png": {
+    "animacion": "jim_e_gira_cristian_corto",
+    "estado": "idle",
+    "fps": 12,
+    "loop": false,
+    "fecha": "2026-12-07",
+    "frames": 41,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a2508f-00d8-7534-954b-fc9fcbcb8662 · estilo_jim/gira_cristian/originales/t1_luma_ray32.mp4",
+    "columnas": 15,
+    "filas": 3,
+    "notas": "Jim en el estilo del juego: gira de Frames a Cristian (cuadros 0-36 + 4 de fundido = gira_cristian_corto) (F→C). Celda 272x548, PPU 36, pivote [0.64454, 0.49649] (mismo punto del mundo que el Jim viejo). En Unity: Sprites/jim_e_gira_cristian_corto.png; clips jim_idle_e / jim_habla_e / jim_gira_cristian_e en Jim.controller (estados a velocidad 1.5)."
+  },
+  "output/personajes/npc_jim/animaciones/estilo_jim/habla1/jim_habla1_e_a.png": {
+    "animacion": "jim_e_habla1",
+    "estado": "talk",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-07",
+    "frames": 60,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a2508f-10dc-7fbf-89e9-62e6b0b44649 · estilo_jim/habla1/originales/t1_luma_ray32.mp4",
+    "columnas": 15,
+    "filas": 4,
+    "notas": "Jim en el estilo del juego: habla a Cristian (C→C). Celda 272x548, PPU 36, pivote [0.64454, 0.49649] (mismo punto del mundo que el Jim viejo). En Unity: Sprites/jim_e_habla1.png; clips jim_idle_e / jim_habla_e / jim_gira_cristian_e en Jim.controller (estados a velocidad 1.5)."
+  },
+  "output/personajes/npc_jim/animaciones/estilo_jim/habla2/jim_habla2_e_a.png": {
+    "animacion": "jim_e_habla2",
+    "estado": "talk",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-07",
+    "frames": 60,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a2508f-2de6-793a-b7e8-6444956dc857 · estilo_jim/habla2/originales/t1_luma_ray32.mp4",
+    "columnas": 10,
+    "filas": 6,
+    "notas": "Jim en el estilo del juego: habla a Cristian explicando con las manos (celda ancha 408) (C→C). Celda 408x548, PPU 36, pivote [0.52499, 0.49649] (mismo punto del mundo que el Jim viejo). En Unity: Sprites/jim_e_habla2.png; clips jim_idle_e / jim_habla_e / jim_gira_cristian_e en Jim.controller (estados a velocidad 1.5)."
   }
 }

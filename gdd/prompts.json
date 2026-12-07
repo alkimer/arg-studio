@@ -1984,6 +1984,164 @@
       "imagenes": [
         "output/personajes/npc_jim/animaciones/estilo_jim/jim_sentado_estilo_v1_ojos_verdes.png"
       ]
+    },
+    {
+      "id": "npc_jim__jim_estilo_juego_charla1",
+      "fecha": "2026-12-07",
+      "etiqueta": "Jim estilo juego · charla1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, 3:4, image_url/last_image_url = cuadro clave F→F",
+      "prompt": "Painted 2D adventure game character, gouache concept-art style with fine dark ink contours: a 45 year old man with a white baseball cap worn backward, short graying stubble, white t-shirt and pale off-white trousers, sitting with his arms crossed, looking to the right at a friend seated there. Very subtle, calm idle: he listens to his friend with a neutral, relaxed expression, nods once slightly, says two or three quiet words with small mouth movements, blinks, breathes slowly. No smile. His head stays turned to the right, only tiny movements. Arms stay crossed. His legs and feet do not move at all. Ends in exactly the starting pose. Locked static camera, no zoom, no pan, no cuts. Same flat grey background, same painterly style throughout.",
+      "estado": "generado",
+      "nota": "Jim en el estilo del juego (2026-12-07): charla neutral con Frames. Cuadros clave: estilo_jim/referencia (C = mira a Cristian, F = mira a Frames).",
+      "job": "01a2508d-57c9-7768-8eb5-cacc46336043",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/charla1/jim_charla1_e_a.png"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_estilo_juego_charla2",
+      "fecha": "2026-12-07",
+      "etiqueta": "Jim estilo juego · charla2",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, 3:4, image_url/last_image_url = cuadro clave F→F",
+      "prompt": "Painted 2D adventure game character, gouache concept-art style with fine dark ink contours: a 45 year old man with a white baseball cap worn backward, short graying stubble, white t-shirt and pale off-white trousers, sitting with his arms crossed, looking to the right at a friend seated there. Very subtle, calm idle variation: neutral expression, he listens, slightly raises his eyebrows, tilts his head a little, answers with a couple of quiet words, blinks. No smile. His head stays turned to the right, only tiny movements. Arms stay crossed. His legs and feet do not move at all. Ends in exactly the starting pose. Locked static camera, no zoom, no pan, no cuts. Same flat grey background, same painterly style throughout.",
+      "estado": "generado",
+      "nota": "Jim en el estilo del juego (2026-12-07): charla neutral con Frames, variante. Cuadros clave: estilo_jim/referencia (C = mira a Cristian, F = mira a Frames).",
+      "job": "01a2508d-6c85-7081-bdbf-bb1251759104",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/charla2/jim_charla2_e_a.png"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_estilo_juego_sonrisa",
+      "fecha": "2026-12-07",
+      "etiqueta": "Jim estilo juego · sonrisa",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, 3:4, image_url/last_image_url = cuadro clave F→F",
+      "prompt": "Painted 2D adventure game character, gouache concept-art style with fine dark ink contours: a 45 year old man with a white baseball cap worn backward, short graying stubble, white t-shirt and pale off-white trousers, sitting with his arms crossed, looking to the right at a friend seated there. His friend says something funny: he smiles warmly, gives a short quiet chuckle with his shoulders moving slightly, then the smile slowly fades back to a calm neutral face. His head stays turned to the right. Arms stay crossed. His legs and feet do not move at all. Ends in exactly the starting pose. Locked static camera, no zoom, no pan, no cuts. Same flat grey background, same painterly style throughout.",
+      "estado": "generado",
+      "nota": "Jim en el estilo del juego (2026-12-07): sonrisa (cada 30 s). Cuadros clave: estilo_jim/referencia (C = mira a Cristian, F = mira a Frames).",
+      "job": "01a2508d-7aa4-7e4d-bac6-ee6826202c23",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/sonrisa/jim_sonrisa_e_a.png"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_estilo_juego_ventana",
+      "fecha": "2026-12-07",
+      "etiqueta": "Jim estilo juego · ventana",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, 3:4, image_url/last_image_url = cuadro clave F→F",
+      "prompt": "Painted 2D adventure game character, gouache concept-art style with fine dark ink contours: a 45 year old man with a white baseball cap worn backward, short graying stubble, white t-shirt and pale off-white trousers, sitting with his arms crossed, looking to the right. Slowly and calmly he turns his head all the way to the left and slightly upward, to gaze out of a window high on the upper left behind him, absent-minded, for a couple of seconds, then turns his head back to the right to look at his friend again. Only the head and neck turn; arms stay crossed, shoulders almost still. His legs and feet do not move at all. Ends in exactly the starting pose. Locked static camera, no zoom, no pan, no cuts. Same flat grey background, same painterly style throughout.",
+      "estado": "generado",
+      "nota": "Jim en el estilo del juego (2026-12-07): mira por la ventana (cada 90 s). Cuadros clave: estilo_jim/referencia (C = mira a Cristian, F = mira a Frames).",
+      "job": "01a2508d-8854-7f80-8597-807a4cf55910",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/ventana/jim_ventana_e_a.png"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_estilo_juego_gira_frames",
+      "fecha": "2026-12-07",
+      "etiqueta": "Jim estilo juego · gira_frames",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, 3:4, image_url/last_image_url = cuadro clave C→F",
+      "prompt": "Painted 2D adventure game character, gouache concept-art style with fine dark ink contours: a 45 year old man with a white baseball cap worn backward, short graying stubble, white t-shirt and pale off-white trousers, sitting with his arms crossed, looking to the left at someone standing there. He keeps looking to the left for a moment, breathing calmly, then slowly and naturally turns his head to the right to look at a friend seated there, and stays looking to the right, relaxed, neutral expression. Arms stay crossed. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background, same painterly style throughout.",
+      "estado": "generado",
+      "nota": "Jim en el estilo del juego (2026-12-07): gira de Cristian a Frames. Cuadros clave: estilo_jim/referencia (C = mira a Cristian, F = mira a Frames).",
+      "job": "01a2508e-f367-73da-bf75-3f3e1a71b272",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/gira_frames/jim_gira_frames_e_a.png"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_estilo_juego_gira_cristian",
+      "fecha": "2026-12-07",
+      "etiqueta": "Jim estilo juego · gira_cristian",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, 3:4, image_url/last_image_url = cuadro clave F→C",
+      "prompt": "Painted 2D adventure game character, gouache concept-art style with fine dark ink contours: a 45 year old man with a white baseball cap worn backward, short graying stubble, white t-shirt and pale off-white trousers, sitting with his arms crossed, looking to the right. Right at the start he turns his head to the left, quickly but naturally, to look at someone standing to the left of the frame, and then keeps looking to the left, attentive, breathing calmly. Arms stay crossed. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background, same painterly style throughout.",
+      "estado": "generado",
+      "nota": "Jim en el estilo del juego (2026-12-07): gira de Frames a Cristian (cuadros 0-36 + 4 de fundido = gira_cristian_corto). Cuadros clave: estilo_jim/referencia (C = mira a Cristian, F = mira a Frames).",
+      "job": "01a2508f-00d8-7534-954b-fc9fcbcb8662",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/gira_cristian_corto/jim_gira_cristian_corto_e_a.png"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_estilo_juego_habla1",
+      "fecha": "2026-12-07",
+      "etiqueta": "Jim estilo juego · habla1",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, 3:4, image_url/last_image_url = cuadro clave C→C",
+      "prompt": "Painted 2D adventure game character, gouache concept-art style with fine dark ink contours: a 45 year old man with a white baseball cap worn backward, short graying stubble, white t-shirt and pale off-white trousers, sitting with his arms crossed, his head turned to look toward the left of the frame. He talks to someone standing to the left of the frame, keeping his eyes on that person the whole time: his mouth moves clearly as he speaks, he nods a little, raises his eyebrows once. Calm, friendly, mostly neutral expression. Arms stay crossed. His legs and feet do not move at all. Ends in exactly the starting pose. Locked static camera, no zoom, no pan, no cuts. Same flat grey background, same painterly style throughout.",
+      "estado": "generado",
+      "nota": "Jim en el estilo del juego (2026-12-07): habla a Cristian. Cuadros clave: estilo_jim/referencia (C = mira a Cristian, F = mira a Frames).",
+      "job": "01a2508f-10dc-7fbf-89e9-62e6b0b44649",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/habla1/jim_habla1_e_a.png"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_estilo_juego_habla2",
+      "fecha": "2026-12-07",
+      "etiqueta": "Jim estilo juego · habla2",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, 3:4, image_url/last_image_url = cuadro clave C→C",
+      "prompt": "Painted 2D adventure game character, gouache concept-art style with fine dark ink contours: a 45 year old man with a white baseball cap worn backward, short graying stubble, white t-shirt and pale off-white trousers, sitting with his arms crossed, his head turned to look toward the left of the frame. He talks to someone standing to the left of the frame, explaining something while looking at that person: his mouth moves as he speaks, he uncrosses his arms and makes a small open-hand gesture, shrugs a little, then crosses his arms again and ends in exactly the starting pose. His legs and feet do not move at all. Locked static camera, no zoom, no pan, no cuts. Same flat grey background, same painterly style throughout.",
+      "estado": "generado",
+      "nota": "Jim en el estilo del juego (2026-12-07): habla a Cristian explicando con las manos (celda ancha 408). Cuadros clave: estilo_jim/referencia (C = mira a Cristian, F = mira a Frames).",
+      "job": "01a2508f-2de6-793a-b7e8-6444956dc857",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/habla2/jim_habla2_e_a.png"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_estilo_juego_cuadro_clave_mira_a_fra",
+      "fecha": "2026-12-07",
+      "etiqueta": "Jim estilo juego · cuadro clave mira a Frames",
+      "herramienta": "aimlapi",
+      "modelo": "openai/gpt-image-2",
+      "prompt": "Same man, same painting, same exact body pose: change ONLY the head direction. He now turns his head to his left, toward the RIGHT side of the image, looking calmly at a friend seated across a table on the right side of the frame, at the same eye level. Show his face in profile / three-quarter view facing right. Neutral, relaxed, attentive expression, mouth closed, no smile. Keep everything else exactly identical: crossed arms, legs, sneakers, body position and size, cap worn backward, graying stubble, greenish eyes, white tee, pale trousers, colors, gouache painterly style with fine dark linework, flat warm-gray background, framing. No other changes.",
+      "estado": "generado",
+      "nota": "Elegida (a). Cabeza pegada sobre el cuerpo del diseño aprobado (jim_mira_frames_compuesto.png) para que el cuerpo no salte entre cuadros clave.",
+      "job": "01a2508a-e762-716f-8878-0b70ed7857b9",
+      "costo": "0.18",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/referencia/mira_frames_gpt_a.png"
+      ]
+    },
+    {
+      "id": "npc_jim__jim_estilo_juego_cuadro_clave_mira_a_fra_2",
+      "fecha": "2026-12-07",
+      "etiqueta": "Jim estilo juego · cuadro clave mira a Frames",
+      "herramienta": "aimlapi",
+      "modelo": "openai/gpt-image-2",
+      "prompt": "(mismo prompt que la variante a)",
+      "estado": "generado",
+      "nota": "Descartada: mira un poco hacia arriba; Frames está sentado a la misma altura.",
+      "job": "01a2508a-e762-716f-8878-0b70ed7857b9",
+      "costo": "0.18",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/referencia/mira_frames_gpt_b.png"
+      ]
     }
   ],
   "npc_frames": [

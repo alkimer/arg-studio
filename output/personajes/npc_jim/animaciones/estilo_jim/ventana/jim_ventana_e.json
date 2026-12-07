@@ -1,0 +1,25 @@
+{
+ "cuadros": 60,
+ "celda": [
+  272,
+  548
+ ],
+ "cols": 15,
+ "pivote": [
+  0.64454,
+  0.49649
+ ],
+ "ppu": 36,
+ "recorte_canvas": [
+  148,
+  80,
+  900,
+  1600
+ ],
+ "escala": 0.36,
+ "hoja": "jim_ventana_e_a.png",
+ "tamano": [
+  4080,
+  2192
+ ]
+}
