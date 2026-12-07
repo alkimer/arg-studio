@@ -47,22 +47,10 @@ System.Action<string, int, float, float, string, float> Importar = (nombre, n, p
   foreach (var capa in ctrl.layers) foreach (var cs2 in capa.stateMachine.states) if (cs2.state.name == estado) { cs2.state.motion = clip; cs2.state.speed = 1f; conectados++; }
   sb.Append(nombre + ": " + n + " sprites, clip " + rclip + " (" + clip.length.ToString("F2") + " s), estados conectados " + conectados + "\n");
 };
-Importar("cris2_idle_D", 181, 0.49047f, 0.00526f, "Idle_D", 12.0f);
-Importar("cris2_walk_D", 40, 0.48901f, 0.02155f, "Walk_D", 24f);
-Importar("cris2_idle_DR", 1, 0.5f, 0.00528f, "Idle_DR", 24f);
-Importar("cris2_walk_DR", 32, 0.45238f, 0.02483f, "Walk_DR", 24f);
-Importar("cris2_idle_R", 1, 0.44444f, 0.00526f, "Idle_R", 24f);
-Importar("cris2_idle_UR", 1, 0.49709f, 0.00528f, "Idle_UR", 24f);
-Importar("cris2_walk_UR", 22, 0.4798f, 0.01573f, "Walk_UR", 24f);
-Importar("cris2_idle_U", 1, 0.49438f, 0.00526f, "Idle_U", 24f);
-Importar("cris2_walk_U", 26, 0.50275f, 0.00874f, "Walk_U", 24f);
-Importar("cris2_idle_UL", 1, 0.49709f, 0.00526f, "Idle_UL", 24f);
-Importar("cris2_walk_UL", 21, 0.52344f, 0.01307f, "Walk_UL", 24f);
-Importar("cris2_idle_L", 1, 0.54924f, 0.00526f, "Idle_L", 24f);
-Importar("cris2_idle_DL", 1, 0.49554f, 0.00439f, "Idle_DL", 24f);
-Importar("cris2_walk_DL", 40, 0.55341f, 0.03559f, "Walk_DL", 24f);
-Importar("cris2_walk_R", 34, 0.49324f, 0.00351f, "Walk_R", 24f);
-Importar("cris2_walk_L", 39, 0.54936f, 0.00526f, "Walk_L", 24f);
+Importar("cris2_walk_D28", 45, 0.49639f, 0.08091f, "WalkJim_D", 24f);
+Importar("cris2_idle_D28", 1, 0.49609f, 0.0044f, "IdleJim_D", 24f);
+Importar("cris2_walk_U28", 25, 0.49381f, 0.04377f, "WalkJim_U", 24f);
+Importar("cris2_idle_U28", 1, 0.49613f, 0.00526f, "IdleJim_U", 24f);
 UnityEditor.EditorUtility.SetDirty(ctrl);
 UnityEditor.AssetDatabase.SaveAssets();
 return sb.ToString();

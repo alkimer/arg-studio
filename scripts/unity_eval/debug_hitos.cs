@@ -2,6 +2,7 @@
 // Correr con Unity fuera de Play, desde ~/UnityProjects/ARG2026:
 //   unity command script eval --code "$(cat scripts/unity_eval/debug_hitos.cs)" --result-only
 // Si cambia el recorrido (variables o ítems que se ganan antes de cada hito), editar los arreglos H*/I* y volver a correr.
+// La escena va POR NOMBRE: el perfil de build activo tiene su propio orden y el número cambia (2026-12-07).
 // H1..H4: globales Boolean que quedan en true en cada hito (acumulativas). I*: ítems del inventario.
 if (UnityEditor.EditorApplication.isPlaying) return "PLAYING";
 string dir="Assets/ARG2026/ActionLists/Debug";
@@ -18,12 +19,12 @@ int[] H3={24,32,33,38,49,21,37,25,26,27};
 int[] H4={34};
 int[] H5={35,55,56,57,58};   // camioneta cargada, marcas del mapa vistas, en López Lecube (WipiEnTelefono 34 ya volvió a false)
 int[] I1={9,5,20,3}; int[] I2={10,14,17,12,13}; int[] I3={10,14,12,18};
-var hitos=new (string nombre,int escena,int[][] vars,int[] items,bool hud,bool llamada)[]{
- ("Debug_Hito_InicioFelipeSola",3,new[]{H1},I1,false,false),
- ("Debug_Hito_BuscarGasoil",3,new[]{H1,H2},Concat(I1,I2),true,false),
- ("Debug_Hito_DistraerChoferEstacion",5,new[]{H1,H2,H3},Concat(I1,I3),true,false),
- ("Debug_Hito_SacarGasoil",2,new[]{H1,H2,H3,H4},Concat(I1,I3),false,true),
- ("Debug_Hito_LopezLecube",8,new[]{H1,H2,H3,H5},Concat(I1,new[]{10,14,12}),true,false)};
+var hitos=new (string nombre,string escena,int[][] vars,int[] items,bool hud,bool llamada)[]{
+ ("Debug_Hito_InicioFelipeSola","CasaPadresCristianFrente",new[]{H1},I1,false,false),
+ ("Debug_Hito_BuscarGasoil","CasaPadresCristianFrente",new[]{H1,H2},Concat(I1,I2),true,false),
+ ("Debug_Hito_DistraerChoferEstacion","CasaJimExterior",new[]{H1,H2,H3},Concat(I1,I3),true,false),
+ ("Debug_Hito_SacarGasoil","EstacionFelipeSola",new[]{H1,H2,H3,H4},Concat(I1,I3),false,true),
+ ("Debug_Hito_LopezLecube","IglesiaLopezLecubeExterior",new[]{H1,H2,H3,H5},Concat(I1,new[]{10,14,12}),true,false)};
 var sb=new System.Text.StringBuilder();
 foreach(var h in hitos){
  var L=new System.Collections.Generic.List<AC.Action>();
@@ -33,7 +34,7 @@ foreach(var h in hitos){
  foreach(var it in h.items) L.Add(AC.ActionInventorySet.CreateNew_Add(it));
  var hud=h.hud? AC.ActionMenuState.CreateNew_TurnOnMenu("WipiHUD",true,false): AC.ActionMenuState.CreateNew_TurnOffMenu("WipiHUD",false,false); if(h.hud) hud.changeType=AC.ActionMenuState.MenuChangeType.TurnOnMenu; L.Add(hud);
  var ll=h.llamada? AC.ActionMenuState.CreateNew_TurnOnMenu("LlamadaWipi",true,false): AC.ActionMenuState.CreateNew_TurnOffMenu("LlamadaWipi",false,false); if(h.llamada) ll.changeType=AC.ActionMenuState.MenuChangeType.TurnOnMenu; L.Add(ll);
- var sw=UnityEngine.ScriptableObject.CreateInstance<AC.ActionScene>(); sw.chooseSceneBy=AC.ChooseSceneBy.Number; sw.sceneNumber=h.escena; sw.forceReload=true; L.Add(sw);
+ var sw=UnityEngine.ScriptableObject.CreateInstance<AC.ActionScene>(); sw.chooseSceneBy=AC.ChooseSceneBy.Name; sw.sceneName=h.escena; sw.forceReload=true; L.Add(sw);
  mk(h.nombre,L); sb.AppendLine(h.nombre+" acciones="+L.Count);
 }
 // botones del menú DebugHitos: los assets se recrean (GUID nuevo), así que se vuelven a enganchar acá

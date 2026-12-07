@@ -4624,6 +4624,66 @@
       "imagenes": [
         "output/personajes/npc_tocho/animaciones_v2/cris2_idle_D/cris2_idle_D_preview.gif"
       ]
+    },
+    {
+      "id": "npc_tocho__quieta_de_frente_camara_28_taller_de_jim",
+      "fecha": "2026-12-07",
+      "etiqueta": "quieta de frente, cámara 28° (taller de Jim)",
+      "herramienta": "aimlapi",
+      "modelo": "openai/gpt-image-2",
+      "prompt": "Same man, same pose, same clothes, same torn right knee, same face with calm closed-mouth half-smile, same colors, lighting and hand-painted style as image 1, standing idle facing the viewer. Change ONLY the camera: it is now HIGHER, looking down at him from about 28 degrees above (image 1 is about 12 degrees). So we see a bit more of the top of his head and hair, his face is slightly foreshortened looking up a little toward the camera, his shoulders and the top of his feet/shoes are more visible, and his legs look a little shorter in perspective; the soles stand on an invisible floor seen more from above. Keep him the same size in the frame: one full-body figure, centered, top of hair to soles about 88% of the image height, soles about 5% above the bottom edge. Background: perfectly flat solid chroma green, no floor, no shadow, no text.",
+      "estado": "generado",
+      "nota": "Solo para CasaJimInterior (fondo visto desde ~28°)",
+      "costo": "0.18",
+      "imagenes": [
+        "output/personajes/npc_tocho/idle_v2/camara_28/cris_idle_D28_verde.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__quieta_de_espaldas_camara_28_taller_de_j",
+      "fecha": "2026-12-07",
+      "etiqueta": "quieta de espaldas, cámara 28° (taller de Jim)",
+      "herramienta": "aimlapi",
+      "modelo": "openai/gpt-image-2",
+      "prompt": "Same man seen from behind, same pose, same clothes, same torn slashes on the right shoulder blade of the jacket, same colors, lighting and hand-painted style as image 1, standing idle with his back to the viewer. Change ONLY the camera: it is now HIGHER, looking down at him from about 28 degrees above (image 1 is about 12 degrees). So we see more of the top and crown of his hair, the top of his shoulders and the heels of his shoes are more visible, and his legs look a little shorter in perspective; the soles stand on an invisible floor seen more from above. Keep him the same size in the frame: one full-body figure, centered, top of hair to soles about 88% of the image height, soles about 5% above the bottom edge. Background: perfectly flat solid chroma green, no floor, no shadow, no text.",
+      "estado": "generado",
+      "nota": "Solo para CasaJimInterior",
+      "costo": "0.18",
+      "imagenes": [
+        "output/personajes/npc_tocho/idle_v2/camara_28/cris_idle_U28_verde.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__caminata_de_frente_camara_28_taller_de_j",
+      "fecha": "2026-12-07",
+      "etiqueta": "caminata de frente, cámara 28° (taller de Jim)",
+      "herramienta": "aimlapi",
+      "modelo": "minimax/h3-lite",
+      "parametros": "{\"image_url\": \"https://files.aimlapi.com/files/95e13eb3-7225-8cf2-b7b0-9a22092705b2_uGEh-lKqfrKmrN2yqQddhz2I2V7fWITx.png\", \"last_image_url\": \"https://files.aimlapi.com/files/95e13eb3-7225-8cf2-b7b0-9a22092705b2_uGEh-lKqfrKmrN2yqQddhz2I2V7fWITx.png\", \"resolution\": \"768P\", \"duration\": 6, \"ratio\": \"adaptive\"}",
+      "prompt": "2D hand-painted game character animation on a flat chroma green background, seen from a camera about 28 degrees above, exactly as in the first frame. The man stands still for a moment, then walks toward the viewer with a natural, relaxed, slightly tired walking cycle, walking in place as if on a treadmill: he does NOT move forward, he stays centered in the frame and keeps exactly the same size the whole time. Clear, regular, long steps: heels touch the ground, the planted foot stays fixed on the floor and slides smoothly up the frame while the other leg swings forward toward the bottom of the frame, arms swing gently opposite to the legs, small natural up-and-down bob. About eight steps, then he slows down and stops in the same standing pose as the first frame. His face keeps the same calm closed-mouth half-smile the whole time, no talking, no teeth, no big grin. Same clothes, same torn right knee, same colors and soft even lighting as the first frame. Locked static camera, no zoom, no pan, no camera movement. Background stays perfectly flat solid green, no floor, no shadow. No other people, no text.",
+      "estado": "generado",
+      "nota": "Vigente solo en CasaJimInterior (reducción vertical 0,65, estados WalkJim_*). Se generaron 2 tomas; se eligió la de mejor costura",
+      "job": "01a252a9-65dc-7da6-b64c-5b0db45bfc06",
+      "costo": "0.17",
+      "imagenes": [
+        "output/personajes/npc_tocho/animaciones_v2/cris2_walk_D28/cris2_walk_D28_preview.gif"
+      ]
+    },
+    {
+      "id": "npc_tocho__caminata_de_espaldas_camara_28_taller_de",
+      "fecha": "2026-12-07",
+      "etiqueta": "caminata de espaldas, cámara 28° (taller de Jim)",
+      "herramienta": "aimlapi",
+      "modelo": "minimax/h3-lite",
+      "parametros": "{\"image_url\": \"https://files.aimlapi.com/files/f2543793-791e-8bcb-a0ad-cf2b31faf352_fZp95jivdMzeVH-dVjCsr895G3S5Cw95.png\", \"last_image_url\": \"https://files.aimlapi.com/files/f2543793-791e-8bcb-a0ad-cf2b31faf352_fZp95jivdMzeVH-dVjCsr895G3S5Cw95.png\", \"resolution\": \"768P\", \"duration\": 6, \"ratio\": \"adaptive\"}",
+      "prompt": "2D hand-painted game character animation on a flat chroma green background, seen from a camera about 28 degrees above, exactly as in the first frame. The man stands still with his back to the viewer for a moment, then walks straight away from the viewer (back view, exactly as in the first frame), with a natural, relaxed, slightly tired walking cycle, walking in place as if on a treadmill: he does NOT move away, he stays centered in the frame and keeps exactly the same size the whole time. Clear, regular, long steps: the planted foot stays fixed on the floor and slides smoothly down the frame while the other leg swings forward toward the top of the frame, the soles of the shoes show briefly as each foot lifts, arms swing gently opposite to the legs, small natural up-and-down bob. About eight steps, then he slows down and stops in the same standing pose as the first frame. Same clothes, same torn slashes on the right shoulder blade of the jacket, same colors and soft even lighting as the first frame. Locked static camera, no zoom, no pan, no camera movement. Background stays perfectly flat solid green, no floor, no shadow. No other people, no text.",
+      "estado": "generado",
+      "nota": "Vigente solo en CasaJimInterior (reducción vertical 0,65, estados WalkJim_*). Se generaron 2 tomas; se eligió la de mejor costura",
+      "job": "01a252a9-6dd5-7d8d-bca9-a43fba60428c",
+      "costo": "0.17",
+      "imagenes": [
+        "output/personajes/npc_tocho/animaciones_v2/cris2_walk_U28/cris2_walk_U28_preview.gif"
+      ]
     }
   ]
 }

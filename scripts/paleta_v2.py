@@ -7,6 +7,7 @@ zonas) para llevarlas a la referencia: la paleta de los sprites viejos aprobados
 Una sola corrección por dirección (quieto y caminata juntas), así quieto y caminata no se separan entre sí.
 
 Uso:  python3 scripts/paleta_v2.py            → mide y corrige output/personajes/npc_tocho/animaciones_v2/
+      python3 scripts/paleta_v2.py D28 U28    → corrige solo esas direcciones (las recién generadas)
       python3 scripts/paleta_v2.py --medir    → solo mide
 Correrlo después de sprites_v2.py y antes de unity_v2_import.py. No es idempotente a ciegas: sprites_v2.py
 regenera desde los videos, y sobre esos PNG recién hechos se aplica una vez.
@@ -18,7 +19,7 @@ from PIL import Image
 
 BASE = Path(__file__).resolve().parent.parent / "output/personajes/npc_tocho/animaciones_v2"
 REF = {"traje": [39, 39, 35], "camisa": [211, 201, 190], "piel": [187, 132, 101]}   # tocho_idle_00 (aprobado)
-DIRS = ["D", "DR", "R", "UR", "U", "UL", "L", "DL"]
+DIRS = ["D", "DR", "R", "UR", "U", "UL", "L", "DL", "D28", "U28"]
 
 
 def zonas(p):
@@ -39,10 +40,13 @@ def medir(fs):
 
 def main():
     solo = "--medir" in sys.argv
+    global solo_dirs
+    solo_dirs = [a for a in sys.argv[1:] if not a.startswith("--")]   # p. ej. D28 U28: corrige solo esas
     reg = {}
     for d in DIRS:
         fs = sorted(glob.glob(str(BASE / f"cris2_walk_{d}/*.png"))) + sorted(glob.glob(str(BASE / f"cris2_idle_{d}/*.png")))
         fs = [f for f in fs if not f.endswith("_preview.gif")]
+        if not fs or (solo_dirs and d not in solo_dirs): continue
         m = medir(fs)
         # de espaldas casi no se ve la camisa: lo que pasa el umbral son puños y la piel de la rotura
         usar = ["traje", "piel"] if d.startswith("U") else ["traje", "camisa", "piel"]
@@ -60,7 +64,7 @@ def main():
             im = Image.open(f).convert("RGBA"); a = np.asarray(im).astype(float)
             a[..., :3] = np.clip(a[..., :3] * g + o, 0, 255)
             Image.fromarray(a.round().astype(np.uint8), "RGBA").save(f)
-    if not solo:
+    if not solo and not solo_dirs:
         (BASE / "paleta.json").write_text(json.dumps({"referencia": REF, "por_direccion": reg}, indent=2))
 
 
