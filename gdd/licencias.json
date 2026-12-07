@@ -96,6 +96,30 @@
       "estado": "ok",
       "alerta": null,
       "nota": "Puerta exterior trabada con cerrojo de mariposa (2,7 s, WAV 96 kHz 32 bit estéreo). Del pack «Doors» de FOSSarts; el autor declara todos sus sonidos CC0. Reemplaza al sonido generado puerta_cerrada.wav (borrado de Unity el 2026-12-04)."
+    },
+    {
+      "id": "LIC-005",
+      "fecha": "2026-12-07",
+      "tipo": "sonido",
+      "titulo": "AMBIENCE-EXTERIOR-EVENING-COUNTRYSIDE-CRICKETS",
+      "autor": "pblzr",
+      "autor_url": "https://freesound.org/people/pblzr/",
+      "fuente": "Freesound",
+      "url": "https://freesound.org/s/727816/",
+      "licencia": "CC0 1.0",
+      "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "atribucion_obligatoria": false,
+      "uso_comercial": true,
+      "texto_creditos": "AMBIENCE-EXTERIOR-EVENING-COUNTRYSIDE-CRICKETS by pblzr -- https://freesound.org/s/727816/ -- License: Creative Commons 0",
+      "archivo_original": "~/Downloads/727816__pblzr__ambience-exterior-evening-countryside-crickets.wav",
+      "sha256": "a19d5f598d1b217512354389b6c6df44a0d128cc8ecc9e776e3fa73b284b9305",
+      "usado_en": [
+        "ARG2026/Assets/ARG2026/Audio/Ambiente/iglesia_exterior_grillos_loop.wav — objeto _Sounds/Grillos (AC Sound, SFX, loop, Play on awake) de la escena IglesiaLopezLecubeExterior"
+      ],
+      "modificado": true,
+      "estado": "ok",
+      "alerta": null,
+      "nota": "Ambiente nocturno de grillos con tránsito lejano (Hendaye, Francia; 5:01, WAV 48 kHz 24 bit estéreo). Para el loop del exterior de la iglesia de López Lecube: se sacaron los primeros 4 s y se cruzaron (4 s, equal power) con el final para que el loop no tenga corte, se subió +14 dB (de −46,7 a −32,7 LUFS) y se pasó a 16 bit; dura 4:57,8. sha256 del archivo en Unity: 60e16ba9c8d39f66e95a5e9ee796f7d6266e1f3b407f04ecf7ab905be690c391."
     }
   ]
 }
