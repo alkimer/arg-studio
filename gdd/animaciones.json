@@ -1611,5 +1611,27 @@
     "columnas": 10,
     "filas": 6,
     "notas": "Jim en el estilo del juego: habla a Cristian explicando con las manos (celda ancha 408) (C→C). Celda 408x548, PPU 36, pivote [0.52499, 0.49649] (mismo punto del mundo que el Jim viejo). En Unity: Sprites/jim_e_habla2.png; clips jim_idle_e / jim_habla_e / jim_gira_cristian_e en Jim.controller (estados a velocidad 1.5). Luz (2026-12-07, autor: Jim se veía muy blanco y frío para la escena): en Unity va la versión *_luz.png, con una LUT por canal (referencia/luz.py, fuerza 0.7) que lleva los colores hacia los del Jim viejo, sacado del cuadro de la escena (más cálido, menos brillo). El original sin corregir queda al lado."
+  },
+  "output/personajes/npc_frames/animaciones/mate/frames_mate_full_a.png": {
+    "animacion": "frames_mate",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-07",
+    "frames": 56,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a24b88-90ce-7ea0-9a58-3012c9759ffb · mate/originales/t3_luma_ray32.mp4; hoja armada con scripts/hojas_completas_jim_frames.py",
+    "columnas": 8,
+    "notas": "Hoja con los 61 cuadros del mate (celda 484x528, PPU 36, pivote [0.63519, 0.5064]); en Unity es el tramo 61–68,6 s de frames_idle.anim (estado a speed 1.5). 2026-12-07: se corrigió el tirón al agarrar el termo — el cuadro 15 (termo agujereado, antes salteado y con el 14 sostenido dos tiempos) vuelve sin el termo, que lo tapa el termo de la mesa como en 0–14; se limpió la mancha de mesa bajo el termo en 16, 17 y 40–42; las claves quedaron en múltiplos exactos de 1/8 s. El termo fijo de la mesa (termo-blanco-transparente, CasaJimInterior) se corrió +0,083/+0,01 y se ensanchó ×1,12 para coincidir con el del video al agarrarlo y al dejarlo. Cuadros sin tocar en candidata_t1/cuadros_antes_limpieza/. Prueba en escena: mate/frames_mate_en_escena_corregido.mp4."
+  },
+  "output/personajes/npc_frames/animaciones/mate/frames_mate_full_b.png": {
+    "animacion": "frames_mate",
+    "estado": "idle",
+    "fps": 12,
+    "loop": true,
+    "fecha": "2026-12-07",
+    "frames": 5,
+    "origen": "Luma Ray-3.2 (AI/ML API), job 01a24b88-90ce-7ea0-9a58-3012c9759ffb · mate/originales/t3_luma_ray32.mp4; hoja armada con scripts/hojas_completas_jim_frames.py",
+    "columnas": 8,
+    "notas": "Hoja con los 61 cuadros del mate (celda 484x528, PPU 36, pivote [0.63519, 0.5064]); en Unity es el tramo 61–68,6 s de frames_idle.anim (estado a speed 1.5). 2026-12-07: se corrigió el tirón al agarrar el termo — el cuadro 15 (termo agujereado, antes salteado y con el 14 sostenido dos tiempos) vuelve sin el termo, que lo tapa el termo de la mesa como en 0–14; se limpió la mancha de mesa bajo el termo en 16, 17 y 40–42; las claves quedaron en múltiplos exactos de 1/8 s. El termo fijo de la mesa (termo-blanco-transparente, CasaJimInterior) se corrió +0,083/+0,01 y se ensanchó ×1,12 para coincidir con el del video al agarrarlo y al dejarlo. Cuadros sin tocar en candidata_t1/cuadros_antes_limpieza/. Prueba en escena: mate/frames_mate_en_escena_corregido.mp4."
   }
 }
