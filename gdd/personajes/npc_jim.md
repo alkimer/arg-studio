@@ -42,7 +42,7 @@
   los autos.
 - **Saber:** 📗 sabe electrónica.
 - **Su casa:** 📗 es el punto de reunión de todos los amigos, para charlar, tomar mate y escuchar
-  música. Es un escenario del juego (`esc_casa_jim_interior`; el pasillo quedó descartado el 2026-12-01), y ahí Cristian los encuentra a él y a Frames.
+  música. Es un escenario del juego (`esc_casa_jim_interior`, más el pasillo lateral `esc_pasillo_casa_jim`, vigente: ~~quedó descartado el 2026-12-01~~ fue un error, corregido el 2026-12-07), y ahí Cristian los encuentra a él y a Frames.
   🟡 En un mundo sin música, que "escuchar música" sea lo que se hacía ahí es parte del chiste o de
   la herida: ¿qué escuchan hoy en lo de Jim?
 - **Relaciones:**
