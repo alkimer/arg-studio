@@ -1,0 +1,63 @@
+{
+  "parlante2_pie": {
+    "png": "parlante2_pie.png",
+    "tam": [
+      184,
+      804
+    ],
+    "ppu": 222.609,
+    "escala": 0.99,
+    "pivote": [
+      0.4543,
+      0.0087
+    ],
+    "pos": [
+      -2.7174,
+      0.3165
+    ]
+  },
+  "parlante2_cable": {
+    "png": "parlante2_cable.png",
+    "tam": [
+      220,
+      480
+    ],
+    "ppu": 222.609,
+    "escala": 0.99,
+    "pivote": [
+      -0.1201,
+      -0.125
+    ],
+    "pos": [
+      -2.7174,
+      0.3165
+    ]
+  },
+  "parlante2_cono_loop": {
+    "hoja": "animaciones/parlante2_cono_loop/parlante2_cono_loop_sheet.png",
+    "cuadro": [
+      72,
+      156
+    ],
+    "columnas": 8,
+    "cuadros": 48,
+    "fps": 24,
+    "ppu": 222.609,
+    "escala": 0.99,
+    "pivote": [
+      0.5,
+      0.5
+    ],
+    "pos": [
+      -2.5332,
+      3.225
+    ]
+  },
+  "boca_del_cono": {
+    "pos": [
+      -2.3865,
+      3.225
+    ],
+    "nota": "borde derecho del cono: de acá salen los rayos"
+  }
+}

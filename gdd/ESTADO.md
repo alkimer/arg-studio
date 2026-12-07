@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | escenarios | 12 | 5 | 0 | 5 | 22 |
 | personajes | 15 | 3 | 1 | 4 | 23 |
-| items | 22 | 7 | 0 | 13 | 42 |
+| items | 22 | 8 | 0 | 13 | 43 |
 | puzzles | 9 | 12 | 0 | 11 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
@@ -101,6 +101,7 @@
 - `item_disco_la_babosa` — Disco de La Babosa con las letras impresas · El objeto con el que se coteja el epitafio.
 - `item_gibson` — Gibson Les Paul de Tocho · 2026-11-14 (autor): NO está en la casa de los papás. Dónde está, a definir. || Los instrumentos de Palito son de otros; esta es la suya.
 - `item_material_babosa` — Material de La Babosa — pósters, fotos, créditos
+- `item_parlante2` — parlante2 — parlante de pie del pasillo de Jim · 2026-12-07 (autor): pedido del autor con boceto propio: parlante hackeable como el de la morgue, sobre un pie, en el pasillo de Jim (Unity: PasilloCasaJim), con un cable que sale de la base y se pierde al fondo del pasillo. Misma familia que item_parlante1 (caja de metal verde gastada, cono negro). Por defecto suena Kelin Duma (rayos kelin_derecha, apunta a la derecha); al hackearlo, notas realmusic_derecha. El cono late con un pulso fijo. Sprites: scripts/sprites_parlante_pie.py. Queda propuesto hasta que el autor apruebe cómo se ve.
 - `item_pin_guitarra_electrica` — pin guitarra electrica · es el pin que viaja por el mapa. 2026-11-13 (autor): implementado en Unity: tras el video de la camilla, viaja por el mapa de Bahía Blanca a Felipe Solá (ViajeMapa, hijo de MainCamera en Morgue).
 - `item_porro_encendedor_y_cogolo` — porro encendedor y cogolo
 - `item_ropa_rockero` — Ropa de rockero — remeras del archivo de Palito · Acá pasa el cambio de voz de Tocho (R10).

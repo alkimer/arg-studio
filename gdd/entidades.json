@@ -589,6 +589,13 @@
       "inicial": false,
       "terminal": false
     },
+    "item_parlante2": {
+      "nombre": "parlante2 — parlante de pie del pasillo de Jim",
+      "estado": "propuesto",
+      "inicial": false,
+      "terminal": false,
+      "nota": "2026-12-07 (autor): pedido del autor con boceto propio: parlante hackeable como el de la morgue, sobre un pie, en el pasillo de Jim (Unity: PasilloCasaJim), con un cable que sale de la base y se pierde al fondo del pasillo. Misma familia que item_parlante1 (caja de metal verde gastada, cono negro). Por defecto suena Kelin Duma (rayos kelin_derecha, apunta a la derecha); al hackearlo, notas realmusic_derecha. El cono late con un pulso fijo. Sprites: scripts/sprites_parlante_pie.py. Queda propuesto hasta que el autor apruebe cómo se ve."
+    },
     "item_porro_encendedor_y_cogolo": {
       "nombre": "porro encendedor y cogolo",
       "estado": "propuesto",

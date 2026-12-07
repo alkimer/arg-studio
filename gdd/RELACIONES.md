@@ -168,6 +168,7 @@
 | `item_organo_iglesia` | 🟢 | — | — |
 | `item_ouija` | ⚫ | — | — |
 | `item_parlante1` | 🟢 | — | — |
+| `item_parlante2` | 🟡 | — | — |
 | `item_pendrive` | 🟢 | `pz_entrar_a_la_casa` | `pz_por_una_cabeza` |
 | `item_pilas` | 🟢 | `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` | `pz_el_muerto_que_habla`, `pz_la_llamada_falsa` |
 | `item_pin_guitarra_electrica` | 🟡 | — | — |
