@@ -52,7 +52,7 @@
 
 ## 5. Expresión visual y comportamiento
 
-- **Rasgo físico distintivo:** 📗 pelado. 🔴 El resto.
+- **Rasgo físico distintivo:** 📗 pelado. 📗 Ojos verdosos (autor, 2026-12-07). 🔴 El resto.
 - 🟡 **Su casa como retrato:** perros, alguna moto, y cajas de compras por internet sin abrir.
 - 🟡 **Teléfono público en la vereda** (idea del autor, 2026-11-18): otra de sus compras. Se propone
   que Jim lo haya conectado a su línea y anulado el monedero. Sirve para llamar al chofer y dejar a
@@ -75,7 +75,8 @@
 
 ## 7. Estados y assets
 
-- [Jim sentado · sprite del taller](../../output/personajes/npc_jim/jim-sentado-taller-transparente.png). PNG transparente para montar sobre la silla del taller. Las partes ocultas por la mesa se reconstruyeron.
+- 📗 [Jim sentado · diseño en el estilo del juego](../../output/personajes/npc_jim/animaciones/estilo_jim/jim_sentado_estilo_v1_ojos_verdes.png) (autor, 2026-12-07): gpt-image-2 a partir de la pose vieja + `JIM FULL BODY.png` + el chofer; ojos verdosos. Base de las animaciones nuevas.
+- ⚫ [Jim sentado · sprite del taller](../../output/personajes/npc_jim/jim-sentado-taller-transparente.png) (superado: otro estilo y otra cara). PNG transparente para montar sobre la silla del taller. Las partes ocultas por la mesa se reconstruyeron.
 - 🟡 [Full body v1](../../output/personajes/npc_jim/jim-full-body-v1.png). Gorra blanca hacia atrás, remera blanca y pantalón claro, según la foto.
 
 ## 8. Anti-referencias

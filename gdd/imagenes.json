@@ -2930,5 +2930,18 @@
     "modelo": "blackforestlabs/flux-2-pro-edit",
     "costo": "0.135",
     "embebido": true
+  },
+  "output/personajes/npc_jim/animaciones/estilo_jim/jim_sentado_estilo_v1_ojos_verdes.png": {
+    "comentarios": [],
+    "fecha": "2026-12-07",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Change ONLY the eye color: make his irises a subtle hazel-green, light greenish, painted in the same gouache style. Keep everything else in the image exactly identical: same face, expression, pose, cap, stubble, clothes, colors, linework, framing and background. No other changes.",
+    "prompt_origen": "el historial de prompts (Jim sentado estilo juego v1 - ojos verdosos)",
+    "prompt_id": "npc_jim__jim_sentado_estilo_juego_v1_ojos_verdoso",
+    "herramienta": "aimlapi",
+    "modelo": "openai/gpt-image-2",
+    "job": "01a25081-eb2e-77a7-83ab-d8d2b02fbd23",
+    "costo": "0.18",
+    "embebido": true
   }
 }

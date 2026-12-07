@@ -1969,6 +1969,21 @@
       "imagenes": [
         "output/personajes/npc_jim/animaciones/estilo_jim/candidatas/flux2pro.png"
       ]
+    },
+    {
+      "id": "npc_jim__jim_sentado_estilo_juego_v1_ojos_verdoso",
+      "fecha": "2026-12-07",
+      "etiqueta": "Jim sentado estilo juego v1 - ojos verdosos",
+      "herramienta": "aimlapi",
+      "modelo": "openai/gpt-image-2",
+      "prompt": "Change ONLY the eye color: make his irises a subtle hazel-green, light greenish, painted in the same gouache style. Keep everything else in the image exactly identical: same face, expression, pose, cap, stubble, clothes, colors, linework, framing and background. No other changes.",
+      "estado": "generado",
+      "nota": "APROBADO por el autor (2026-12-07): diseño de Jim sentado en el estilo de JIM FULL BODY y el chofer. Edición de candidatas/gptimage2.png: solo ojos verdosos.",
+      "job": "01a25081-eb2e-77a7-83ab-d8d2b02fbd23",
+      "costo": "0.18",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/jim_sentado_estilo_v1_ojos_verdes.png"
+      ]
     }
   ],
   "npc_frames": [
