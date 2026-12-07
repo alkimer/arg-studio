@@ -218,15 +218,27 @@ def prompt_embebido(rel: str) -> str:
             return str(d["prompt"]).strip()
     if not EMBED.exists() or not f.exists():
         return ""
+    # Lanzar un subproceso por imagen hacía tardar /api/todo ~10 s (y el navegador
+    # cortaba): se recuerda el resultado mientras la imagen no cambie.
+    try:
+        clave = (str(f), f.stat().st_mtime_ns)
+    except OSError:
+        return ""
+    if clave in _CACHE_PROMPT:
+        return _CACHE_PROMPT[clave]
     try:
         r = subprocess.run([sys.executable, str(EMBED), "read", str(f)],
                            capture_output=True, text=True, timeout=20)
     except Exception:  # noqa: BLE001
         return ""
-    if r.returncode != 0:
-        return ""
-    m = re.search(r"^--- prompt ---\n(.*?)(?=^--- |\Z)", r.stdout, re.S | re.M)
-    return m.group(1).strip() if m else ""
+    m = r.returncode == 0 and re.search(r"^--- prompt ---\n(.*?)(?=^--- |\Z)",
+                                         r.stdout, re.S | re.M)
+    out = m.group(1).strip() if m else ""
+    _CACHE_PROMPT[clave] = out
+    return out
+
+
+_CACHE_PROMPT: dict[tuple[str, int], str] = {}
 
 
 def embeber_prompt(rel: str, prompt: str) -> bool:
@@ -453,15 +465,35 @@ def renombrar_imagen(rel: str, nuevo: str) -> dict:
 
 
 # ─────────────────────────────────────────── animaciones y hojas de sprites
+_CACHE_JSON: dict[str, tuple[int, object]] = {}
+
+
+def leer_json_ro(path: Path, default):
+    """leer_json con caché por mtime, SOLO para lecturas: no mutar lo que devuelve."""
+    try:
+        mt = path.stat().st_mtime_ns
+    except OSError:
+        return default
+    hit = _CACHE_JSON.get(str(path))
+    if hit and hit[0] == mt:
+        return hit[1]
+    d = leer_json(path, default)
+    _CACHE_JSON[str(path)] = (mt, d)
+    return d
+
+
 def frames_atlas(rel: str) -> int:
     """Cuenta los frames declarados en un atlas de Aseprite o TexturePacker."""
-    fr = leer_json(REPO / rel, {}).get("frames")
+    d = leer_json_ro(REPO / rel, {})
+    # No todo .json de una carpeta de animación es un atlas (p. ej. los análisis
+    # del termo del mate son listas): esos no declaran frames.
+    fr = d.get("frames") if isinstance(d, dict) else None
     return len(fr) if isinstance(fr, (list, dict)) else 0
 
 
 def meta_animacion(rel: str) -> dict:
     """Ficha de un archivo de animación: cómo se reproduce, más sus comentarios."""
-    reg = leer_json(ANIMACIONES, {}).get(rel) or {}
+    reg = leer_json_ro(ANIMACIONES, {}).get(rel) or {}
     m = {c: reg.get(c, "") for c in CAMPOS_ANIM}
     m.update({
         "clase": CLASES_ANIM.get(Path(rel).suffix.lower(), "otro"),

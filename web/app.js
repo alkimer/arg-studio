@@ -2174,6 +2174,9 @@ const irA = (hash) => {
 };
 
 function ruta() {
+  // Mientras /api/todo no llegó (o falló), no hay nada que pintar: cargar()
+  // vuelve a llamar a ruta() cuando D está listo.
+  if (!D || D.error) return;
   const h = (location.hash || "#/panel").replace(/^#/, "");
   const p = h.split("/").filter(Boolean);
   const marcar = (v) => {
