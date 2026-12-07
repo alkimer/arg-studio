@@ -137,3 +137,5 @@ autor.
 
 
 **Palito es un ángel con alas negras (autor, 2026-12-02):** rockero de pelo largo, bigote, gorro, anteojos de sol, remera de banda sin mangas, jean y borcegos, con alas enormes de plumas negras. Ya no es el viejo flaco y encorvado con ropa de campo. Por ser ángel es el único que no olvidó la música. Referencia: `output/personajes/npc_palito/referencias/palito-angel-alas-negras-ref.png`.
+
+**Palito está muerto y nadie lo sabe (autor, 2026-12-07):** para el pueblo sigue vivo. Sus alas negras no las vio nunca nadie: **solo Cristian las ve**; ningún otro personaje las nombra ni reacciona a ellas. Voz **súper grave, rockera y rasposa**.

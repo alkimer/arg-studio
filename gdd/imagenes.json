@@ -3081,5 +3081,67 @@
     "job": "01a2508a-e762-716f-8878-0b70ed7857b9",
     "costo": "0.18",
     "embebido": true
+  },
+  "output/personajes/npc_palito/palito-alas-desplegadas-transparente.png": {
+    "comentarios": [],
+    "fecha": "2026-12-07",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Remove gray background and ground shadow only. Precision transparent cutout of original image, retain exact pose, features, artwork, original canvas and feather details. Transparent between legs and feathers, keep every wingtip and both boots.",
+    "prompt_origen": "el historial de prompts (Original transparente)",
+    "prompt_id": "npc_palito__original_transparente",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/personajes/npc_palito/palito-alas-desplegadas-estilo-la-babosa.png": {
+    "comentarios": [],
+    "fecha": "2026-12-07",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Draw the winged man of first reference as a single front-facing full-body game sprite in the specific shared 2D hand-drawn character style of references two and three. Preserve first image composition, angular black wings spread upward with all tips inside canvas, arms relaxed, lean body, knit cap, long hair, aviators, moustache, circular pendant, distressed graphic sleeveless metal shirt, cuffed jeans, black boots. Fine tapered dark contour lines, stylized angular face and hands, broad hand-painted shadow shapes on fabric and skin, elegant simplified overlapping feather groups with sparse ink accents. Avoid photorealism. One standing pose only. Neutral diffuse illumination. Transparent canvas, no ground shadow, generous clear margins.",
+    "prompt_origen": "el historial de prompts (Estilo La Babosa transparente)",
+    "prompt_id": "npc_palito__estilo_la_babosa_transparente",
+    "herramienta": "imagegen",
+    "embebido": true
+  },
+  "output/personajes/npc_palito/palito-diseno-a-cuervo-v1.png": {
+    "comentarios": [],
+    "fecha": "2026-12-07",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Create a single standing head-to-toe full body character concept for a 2D point-and-click adventure game. Image 1 is the identity, clothing, pose and wings reference. Images 2 and 3 are ONLY the rendering style reference (other characters of this game): do not borrow their faces, caps, uniforms or bodies.\n\nDesign PALITO, the man from image 1, an old rocker who is secretly an angel: long straight dark hair past the shoulders, dark mustache, black knit beanie, dark aviator sunglasses, small round pendant, black sleeveless band t-shirt with an invented faded print (no real band logo, no readable text), dark jeans with rolled-up cuffs, black boots. Lean adult build, around 50 years old, weathered face. Two enormous black feathered wings fully spread open horizontally behind his shoulders, like a great raven, long primary feathers, wingspan about three times his body width, symmetrical and entirely inside the frame with margin on both sides.\n\nFrontal stance, arms relaxed at his sides with fingers visible, feet planted on one level ground line, calm guarded expression. Centered, comfortable head and foot margins, camera level and minimally foreshortened.\n\nOne character only, square canvas, plain flat matte warm-gray background like image 2, very subtle contact shadow, no objects, no text, no watermark.\n\nStyle strictly matches images 2 and 3: fine dark outer contours with selective fine internal line accents, angular matte gouache color planes, restrained dry brush, sculpted soft shadows, feathers simplified into big painted shapes with a few ink accents, moderate natural anatomy, muted colors. No heavy outline, no photorealism, no orange rim light.",
+    "prompt_origen": "el historial de prompts (Diseño A · Cuervo (fiel a la referencia))",
+    "prompt_id": "npc_palito__diseno_a_cuervo_fiel_a_la_referencia",
+    "herramienta": "aimlapi",
+    "modelo": "openai/gpt-image-2",
+    "parametros": "{\"size\":\"1024x1024\",\"quality\":\"high\",\"image_urls\":[\"ref_palito.jpg\",\"JIM FULL BODY.png (solo estilo)\",\"chofer sheet (solo estilo)\"]}",
+    "job": "01a250e8-81ae-735e-a874-f18493bfa478",
+    "costo": "0.24",
+    "embebido": true
+  },
+  "output/personajes/npc_palito/palito-diseno-b-caido-v1.png": {
+    "comentarios": [],
+    "fecha": "2026-12-07",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Create a single standing head-to-toe full body character concept for a 2D point-and-click adventure game. Image 1 is the identity, clothing, pose and wings reference. Images 2 and 3 are ONLY the rendering style reference (other characters of this game): do not borrow their faces, caps, uniforms or bodies.\n\nDesign PALITO, the man from image 1, an old rocker who died years ago without anyone knowing, now a quiet fallen angel: long dark hair streaked with a little gray, dark mustache, black knit beanie, dark aviator sunglasses, small round pendant, very worn faded black sleeveless band t-shirt with an invented cracked print (no real band logo, no readable text), old faded dark jeans with rolled-up cuffs, scuffed black boots. Lean, slightly hunched, around 55 years old, skin a touch paler and grayer than a living man, tired weathered face. Two enormous black wings spread open and slightly drooping, ragged and battle-worn: uneven feathers, a few missing or broken primaries, dusty matte black, wingspan about three times his body width, entirely inside the frame with margin on both sides.\n\nFrontal stance, arms hanging relaxed at his sides with fingers visible, feet planted on one level ground line, melancholic guarded expression. Centered, comfortable head and foot margins, camera level and minimally foreshortened.\n\nOne character only, square canvas, plain flat matte warm-gray background like image 2, very subtle contact shadow, no objects, no text, no watermark.\n\nStyle strictly matches images 2 and 3: fine dark outer contours with selective fine internal line accents, angular matte gouache color planes, restrained dry brush, sculpted soft shadows, feathers simplified into big painted shapes with a few ink accents, moderate natural anatomy, muted colors. No heavy outline, no photorealism, no orange rim light.",
+    "prompt_origen": "el historial de prompts (Diseño B · Ángel caído (muerto, alas rotas))",
+    "prompt_id": "npc_palito__diseno_b_angel_caido_muerto_alas_rotas",
+    "herramienta": "aimlapi",
+    "modelo": "openai/gpt-image-2",
+    "parametros": "{\"size\":\"1024x1024\",\"quality\":\"high\",\"image_urls\":[\"ref_palito.jpg\",\"JIM FULL BODY.png (solo estilo)\",\"chofer sheet (solo estilo)\"]}",
+    "job": "01a250e9-5b52-73ce-9fe7-ce64fed060b5",
+    "costo": "0.24",
+    "embebido": true
+  },
+  "output/personajes/npc_palito/palito-diseno-c-vuelo-alto-v1.png": {
+    "comentarios": [],
+    "fecha": "2026-12-07",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Create a single standing head-to-toe full body character concept for a 2D point-and-click adventure game. Image 1 is the identity, clothing, pose and wings reference. Images 2 and 3 are ONLY the rendering style reference (other characters of this game): do not borrow their faces, caps, uniforms or bodies.\n\nDesign PALITO, the man from image 1, a rock-and-roll angel with real presence: long straight dark hair past the shoulders, thick dark mustache, black knit beanie, dark aviator sunglasses, small round pendant, a worn black denim vest with a few small invented patches and pins (no real band logos, no readable text) open over a black sleeveless band t-shirt with an invented faded print, dark jeans with rolled-up cuffs, black boots. Lean wiry build, around 50 years old, a confident half-smile under the mustache. Two enormous black wings raised high and spread wide in a tall V shape above his shoulders, sharp angular raven-like feathers with a faint cold blue-gray sheen on the dark plumage, wing tips reaching near the top corners, entirely inside the frame with margin on every side.\n\nFrontal slightly three-quarter stance, one thumb hooked in his jeans pocket, the other arm relaxed with fingers visible, feet planted on one level ground line. Centered, comfortable head and foot margins, camera level and minimally foreshortened.\n\nOne character only, square canvas, plain flat matte warm-gray background like image 2, very subtle contact shadow, no objects, no text, no watermark.\n\nStyle strictly matches images 2 and 3: fine dark outer contours with selective fine internal line accents, angular matte gouache color planes, restrained dry brush, sculpted soft shadows, feathers simplified into big painted shapes with a few ink accents, moderate natural anatomy, muted colors. No heavy outline, no photorealism, no orange rim light.",
+    "prompt_origen": "el historial de prompts (Diseño C · Alas en V y chaleco)",
+    "prompt_id": "npc_palito__diseno_c_alas_en_v_y_chaleco",
+    "herramienta": "aimlapi",
+    "modelo": "openai/gpt-image-2",
+    "parametros": "{\"size\":\"1024x1024\",\"quality\":\"high\",\"image_urls\":[\"ref_palito.jpg\",\"JIM FULL BODY.png (solo estilo)\",\"chofer sheet (solo estilo)\"]}",
+    "job": "01a250ea-336f-76be-9463-1d048a2168c6",
+    "costo": "0.24",
+    "embebido": true
   }
 }
