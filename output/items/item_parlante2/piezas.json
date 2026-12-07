@@ -33,6 +33,23 @@
       0.3165
     ]
   },
+  "parlante2_sombra": {
+    "png": "parlante2_sombra.png",
+    "tam": [
+      284,
+      84
+    ],
+    "ppu": 222.609,
+    "escala": 0.99,
+    "pivote": [
+      0.6711,
+      0.5238
+    ],
+    "pos": [
+      -2.7174,
+      0.3165
+    ]
+  },
   "parlante2_cono_loop": {
     "hoja": "animaciones/parlante2_cono_loop/parlante2_cono_loop_sheet.png",
     "cuadro": [

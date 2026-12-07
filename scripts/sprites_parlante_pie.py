@@ -13,6 +13,8 @@ la pincelada y la perspectiva son las del escenario. De ahí salen tres piezas:
     relleno: es un objeto sólido). Pivote en el centro del pie, sobre el piso.
   · **parlante2_cable.png** — el cable que se pierde al fondo del pasillo (se sigue su eje y el alfa
     sale de cuánto oscurece el piso original). Va pegado al piso: orden bajo, Cristian pasa por encima.
+  · **parlante2_sombra.png** — sombra blanda al pie, como la de las sillas, picada por manchas de sol.
+  · Luz entre hojas: manchas cálidas horneadas en el parlante y en el cono (`luz_de_hojas`).
   · **parlante2_cono_loop** — solo la elipse del cono, 48 cuadros a 24 fps (2 s, el mismo loop que los
     rayos de Kelin). Pulso prolijo, de plástico: un golpe por tiempo, siempre igual (bandas_tareas
     T-002). El cono se infla desde el centro (deformación radial) y la tapa toma un brillo leve.
@@ -84,6 +86,53 @@ def recortar(rgba: np.ndarray, caja: tuple[int, int, int, int], pivote_px: tuple
                 pivote=[round(piv[0], 4), round(piv[1], 4)], pos=mundo(px, py))
 
 
+def manchas(forma, tam, cobertura, semilla):
+    """Manchas orgánicas de luz entre hojas: ruido suavizado y cortado con borde blando."""
+    rng = np.random.default_rng(semilla)
+    ruido = ndimage.gaussian_filter(rng.standard_normal(forma), tam)
+    ruido += 0.5 * ndimage.gaussian_filter(rng.standard_normal(forma), tam / 2.5)
+    corte = np.quantile(ruido, 1 - cobertura)
+    ancho = ruido.std() * 0.12
+    return np.clip((ruido - corte) / ancho, 0, 1)
+
+
+def luz_de_hojas(forma, xx, yy):
+    """Multiplicador de luz por píxel (1 = como está pintado)."""
+    peso = np.zeros(forma, np.float32)
+    peso[(xx >= CAJA[0]) & (xx < 522) & (yy >= CAJA[1]) & (yy < CAJA[3])] = 1.0      # costado izquierdo
+    peso[(xx >= 522) & (xx < CAJA[2]) & (yy >= CAJA[1]) & (yy < CAJA[3])] = 0.35     # frente
+    peso[(xx >= CANO[0]) & (xx < CANO[2]) & (yy >= CAJA[3]) & (yy < CANO[3])] = 0.45  # caño
+    peso[(xx >= BASE[0]) & (xx < BASE[2]) & (yy >= BASE[1]) & (yy < BASE[3])] = 0.9  # base
+    peso = ndimage.gaussian_filter(peso, 6)
+    sol = manchas(forma, 15.0, 0.16, 7) * peso
+    sol = ndimage.gaussian_filter(sol, 2.5)
+    return sol
+
+
+def aplicar_luz(g, sol):
+    """La mancha de sol aclara y calienta (luz de tarde, amarillenta), no solo multiplica: si no, sobre
+    el verde de la caja sale verde y parece camuflaje."""
+    calido = np.array([255, 190, 90], np.float32)
+    luz = g * (1 + 0.45 * sol[..., None]) + calido * (0.28 * sol[..., None])
+    return np.clip(luz * (1 - 0.06 * (1 - sol[..., None])), 0, 255)
+
+
+def sombra_al_pie(forma, pie, xx, yy):
+    """Sombra blanda en el piso alrededor de la base, corrida hacia adelante y a la izquierda como la de
+    las sillas, cortada por las mismas manchas de sol. PNG aparte, va justo encima del piso."""
+    px, py = pie
+    nx, ny = (xx - (px - 50)) / 140.0, (yy - (py + 2)) / 40.0
+    r = np.sqrt(nx * nx + ny * ny)
+    alfa = np.clip(1 - r, 0, 1) ** 0.75 * 0.82
+    alfa *= 1 - 0.45 * manchas(forma, 9.0, 0.22, 11)
+    color = np.zeros(forma + (3,), np.uint8)
+    color[...] = (28, 18, 12)
+    rgba_ = np.dstack([color, (alfa * 255).astype(np.uint8)])
+    ys, xs = np.nonzero(alfa > 0.01)
+    caja = (xs.min() - 2, ys.min() - 2, xs.max() + 3, ys.max() + 3)
+    return recortar(rgba_, caja, pie, "parlante2_sombra")
+
+
 def main(original: str, editado: str, mascara: str) -> None:
     SALIDA.mkdir(parents=True, exist_ok=True)
     o = np.asarray(Image.open(original).convert("RGB")).astype(np.float32)
@@ -123,6 +172,11 @@ def main(original: str, editado: str, mascara: str) -> None:
     a_par = ndimage.gaussian_filter(duro.astype(np.float32), 0.8)
     a_par = np.clip((a_par - 0.15) / 0.7, 0, 1)
 
+    # Sol filtrado por las hojas, como en la pared y la tapa de la mesa: manchas cálidas sobre el
+    # parlante. Más en el costado izquierdo y la tapa (miran al sol, que viene de atrás a la izquierda)
+    # que en el frente. Se hornea en el color del parlante y del cono, así no se corre cuando late.
+    g_luz = aplicar_luz(g, luz_de_hojas(g.shape[:2], xx, yy))
+
     # Cable: se sigue su eje fila por fila (lo más oscuro cerca del punto anterior) y el alfa sale de
     # cuánto más oscuro es que el piso ORIGINAL en ese punto, dentro de una banda alrededor del eje.
     lum_s = ndimage.gaussian_filter(lum, 1.0)
@@ -149,17 +203,18 @@ def main(original: str, editado: str, mascara: str) -> None:
     a_cab[duro] = 0
     a_cab = ndimage.gaussian_filter(a_cab, 0.5)
 
-    def rgba(alfa):
-        return np.dstack([g8, (alfa * 255).astype(np.uint8)])
+    def rgba(alfa, color=g8):
+        return np.dstack([color.astype(np.uint8), (alfa * 255).astype(np.uint8)])
 
     ys, xs = np.nonzero(a_par > 0.02)
     caja_par = (xs.min() - 2, ys.min() - 2, xs.max() + 3, ys.max() + 3)
     pie = (float(np.mean(xs[ys > ys.max() - 6])), float(ys.max() - 4))   # centro de la base, en el piso
-    piezas = {"parlante2_pie": recortar(rgba(a_par), caja_par, pie, "parlante2_pie")}
+    piezas = {"parlante2_pie": recortar(rgba(a_par, g_luz), caja_par, pie, "parlante2_pie")}
 
     ys, xs = np.nonzero(a_cab > 0.05)
     caja_cab = (xs.min() - 2, ys.min() - 2, xs.max() + 3, ys.max() + 3)
     piezas["parlante2_cable"] = recortar(rgba(a_cab), caja_cab, pie, "parlante2_cable")
+    piezas["parlante2_sombra"] = sombra_al_pie(dif.shape, pie, xx, yy)
 
     # ── Cono: 48 cuadros ───────────────────────────────────────────────────────────────────────────
     cx, cy = CONO_C
@@ -167,6 +222,7 @@ def main(original: str, editado: str, mascara: str) -> None:
     m = 3
     cono_caja = (int(cx - rx - m), int(cy - ry - m), int(math.ceil(cx + rx + m)), int(math.ceil(cy + ry + m)))
     x0, y0, x1, y1 = cono_caja
+    g = g_luz
     base = g[y0:y1, x0:x1]
     h, w = base.shape[:2]
     py, px = np.mgrid[0:h, 0:w].astype(np.float32)
