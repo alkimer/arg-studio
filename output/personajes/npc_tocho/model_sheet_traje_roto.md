@@ -13,6 +13,11 @@ caminatas de las 8 direcciones. Canon cerrado el 2026-12-07 (autor): ver la secc
   de Jim ~28°). Prueba `model_sheet/cristian_model_sheet_v2b_12grados.png`: la misma hoja con la cámara a 12°; los pies
   apoyan en el piso de todos los escenarios. Pendiente de aprobación del autor.
 - **Herramienta:** AIMLAPI, `openai/gpt-image-2`, edición con las 4 referencias, 1536×1024, calidad alta.
+- **Diagonales (2026-12-07):** el cuerpo girado ~20° respecto de la cámara, no 45° (con 45° el pie apoyado avanza en
+  otra dirección que la que AC mueve a Cristian y patina). En las dos de abajo **la cabeza y la mirada van hacia el
+  rumbo** (autor): imágenes quietas `idle_v2/cabeza_al_rumbo/`. Las de 45° quedaron en `idle_v2/diagonales_45/`.
+- **Animaciones en Unity:** `animaciones_v2/` (generadas con `scripts/sprites_v2.py`, paleta igualada con
+  `scripts/paleta_v2.py`, importadas con `scripts/unity_v2_import.py`). Registro de cada video en el visor.
 
 ## Prompt vigente — v2 · 2026-12-07
 
