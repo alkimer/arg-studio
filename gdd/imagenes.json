@@ -3321,5 +3321,19 @@
     "job": "01a25211-01b7-75e9-9a0c-54f23e3a1719",
     "costo": "0.20",
     "embebido": true
+  },
+  "output/personajes/npc_tocho/walk_v2_prueba/walk_down_minimax_ciclo.gif": {
+    "comentarios": [],
+    "fecha": "2026-12-07",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "2D hand-painted game character animation on a flat chroma green background. The man stands still for a moment, then walks toward the viewer with a natural, relaxed, slightly tired walking cycle, walking in place as if on a treadmill: he does NOT move forward, he stays centered in the frame and keeps exactly the same size the whole time. Clear, regular steps: heels touch the ground, the planted foot stays fixed on the floor while the other leg swings, arms swing gently opposite to the legs, small natural up-and-down bob. About eight steps, then he slows down and stops in the same standing pose as the first frame. His face keeps the same calm closed-mouth half-smile the whole time, no talking, no teeth, no big grin. Same clothes, same torn right knee, same colors and soft even lighting as the first frame. Locked static camera, no zoom, no pan, no camera movement. Background stays perfectly flat solid green, no floor, no shadow. No other people, no text.",
+    "prompt_origen": "el historial de prompts (caminata v2 · prueba de frente)",
+    "prompt_id": "npc_tocho__caminata_v2_prueba_de_frente",
+    "herramienta": "aimlapi",
+    "modelo": "minimax/h3-lite",
+    "parametros": "{\"image_url\":\"cris_idle_D_verde\",\"last_image_url\":\"cris_idle_D_verde\",\"resolution\":\"768P\",\"duration\":6,\"ratio\":\"adaptive\"}",
+    "job": "01a2521c-10f7-7259-b28a-530b4f9fde76",
+    "costo": "0.168",
+    "embebido": false
   }
 }
