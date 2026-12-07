@@ -3181,5 +3181,19 @@
     "job": "01a2512e-b39a-7f69-85de-fade2bf1e2a8",
     "costo": "0.48 USD (las dos)",
     "embebido": true
+  },
+  "output/personajes/npc_tocho/model_sheet/cristian_model_sheet_v2a.png": {
+    "comentarios": [],
+    "fecha": "2026-12-07",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Character turnaround model sheet for a hand-painted 2D point-and-click adventure game. Images 1-4 are the approved references of the SAME man, Cristian: image 1 front standing, image 2 back standing, image 3 back walking, image 4 front walking. Copy his identity, proportions, face, hair, clothing and painted rendering style exactly from them.\n\nDraw EIGHT full-body standing poses of Cristian in TWO ROWS OF FOUR, evenly spaced, all exactly the same height, each figure complete from hair to shoes with margin, on a flat plain neutral mid-gray background, no floor, no shadows, no text, no labels, no arrows, no dividing lines.\nTop row, left to right:\n1. front, facing the viewer\n2. three-quarter front, body turned toward screen right\n3. full side profile facing screen right\n4. three-quarter back, body turned toward screen right (we see mostly his back)\nBottom row, left to right:\n5. back, facing away from the viewer\n6. three-quarter back, body turned toward screen left (we see mostly his back)\n7. full side profile facing screen left\n8. three-quarter front, body turned toward screen left\n\nSame relaxed idle stance in all eight: standing still, both feet planted, arms resting loosely at his sides, slight tired slouch. Identical lighting in all eight: soft neutral even light from the front, same colors and same values in every pose.\n\nCharacter: slim man in his forties, tousled dark curly hair, light warm skin, light stubble, angular friendly face. Expression in every pose where the face is visible: the same faint closed-mouth half-smile as in image 1 — calm and wry, lips closed, no teeth, no grin, no laughing.\n\nClothing: worn black suit (jacket and trousers), white shirt with open collar partly untucked, loose thin black tie with a small silver tie clip, black belt, black leather dress shoes.\n\nDamage — follow exactly, it is anatomical (the character's own right and left, not the viewer's):\n- ONE torn hole on the trousers at his RIGHT KNEE only, showing a little skin. His left knee is intact.\n- Diagonal torn slashes on the jacket over his RIGHT SHOULDER BLADE only, on the upper back.\n- BOTH jacket sleeves and BOTH elbows are completely intact: no tears, no holes, no patches, no stains on the arms. Ignore any smudge near the elbows in the reference images; it is an artifact.\n- No other damage, no blood.\nShow each damage only where it is visible from that angle: the right-knee tear is on the screen-left leg in the front view and on the screen-right leg in the back view; the shoulder-blade slashes are on the screen-right side of his back in the back view and are hidden in the front views.\n\nConsistent model sheet quality: clean dark contours, soft painterly shading, same style as the references, no photorealism, no 3D render look.",
+    "prompt_origen": "el historial de prompts (model sheet traje roto v2 · tanda a)",
+    "prompt_id": "npc_tocho__model_sheet_traje_roto_v2_tanda_a",
+    "herramienta": "aimlapi",
+    "modelo": "openai/gpt-image-2",
+    "parametros": "{\"size\":\"1536x1024\",\"quality\":\"high\",\"refs\":\"1,2,3,4 de Person in Suit.jpg sin trazos\"}",
+    "job": "01a251f7-d1bc-78e8-9c14-79319337174a",
+    "costo": "0.185",
+    "embebido": true
   }
 }
