@@ -2881,5 +2881,54 @@
     "job": "01a24c5f-eeff-76fc-84bc-1ffb0b8b4152",
     "costo": "0.30",
     "embebido": true
+  },
+  "output/personajes/npc_jim/animaciones/estilo_jim/candidatas/gptimage2.png": {
+    "comentarios": [],
+    "fecha": "2026-12-07",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Redraw the seated man from IMAGE 1 as JIM from IMAGE 2. Keep EXACTLY the pose, silhouette, framing, size and position of image 1: seated on an invisible chair seen in 3/4 view facing screen right, arms crossed over the chest, knees bent, both sneakers on the floor, head turned to look toward screen right. Identity, face and clothing come from image 2: Argentine man about 45, bald under a white baseball cap worn backward, short graying stubble beard, rounder friendly face, plain white short-sleeved tee, pale off-white loose work trousers, light gray sneakers. Rendering style must match images 2 and 3 exactly (same game): fine dark ink contour lines with sparse interior line accents, loose painterly gouache shading in matte angular planes, visible dry brush texture, muted natural colors, soft warm light, no photorealism, no cel-shaded flat cartoon, no heavy outline. Plain flat warm-gray background, no chair, no props, no text. Single character.",
+    "prompt_origen": "el historial de prompts (estilo Jim sentado - comparación de modelos)",
+    "prompt_id": "npc_jim__estilo_jim_sentado_comparacion_de_modelo",
+    "herramienta": "aimlapi",
+    "modelo": "openai/gpt-image-2",
+    "job": "01a2507d-fd1b-7ef7-8867-7a890ff5ed74",
+    "costo": "0.20",
+    "embebido": true
+  },
+  "output/personajes/npc_jim/animaciones/estilo_jim/candidatas/nanobananapro.png": {
+    "comentarios": [],
+    "fecha": "2026-12-07",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Redraw the seated man from IMAGE 1 as JIM from IMAGE 2. Keep EXACTLY the pose, silhouette, framing, size and position of image 1: seated on an invisible chair seen in 3/4 view facing screen right, arms crossed over the chest, knees bent, both sneakers on the floor, head turned to look toward screen right. Identity, face and clothing come from image 2: Argentine man about 45, bald under a white baseball cap worn backward, short graying stubble beard, rounder friendly face, plain white short-sleeved tee, pale off-white loose work trousers, light gray sneakers. Rendering style must match images 2 and 3 exactly (same game): fine dark ink contour lines with sparse interior line accents, loose painterly gouache shading in matte angular planes, visible dry brush texture, muted natural colors, soft warm light, no photorealism, no cel-shaded flat cartoon, no heavy outline. Plain flat warm-gray background, no chair, no props, no text. Single character.",
+    "prompt_origen": "el historial de prompts (estilo Jim sentado - comparación de modelos)",
+    "prompt_id": "npc_jim__estilo_jim_sentado_comparacion_de_modelo_2",
+    "herramienta": "aimlapi",
+    "modelo": "google/nano-banana-pro-edit",
+    "costo": "0.15",
+    "embebido": true
+  },
+  "output/personajes/npc_jim/animaciones/estilo_jim/candidatas/seedream4.jpg": {
+    "comentarios": [],
+    "fecha": "2026-12-07",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Redraw the seated man from IMAGE 1 as JIM from IMAGE 2. Keep EXACTLY the pose, silhouette, framing, size and position of image 1: seated on an invisible chair seen in 3/4 view facing screen right, arms crossed over the chest, knees bent, both sneakers on the floor, head turned to look toward screen right. Identity, face and clothing come from image 2: Argentine man about 45, bald under a white baseball cap worn backward, short graying stubble beard, rounder friendly face, plain white short-sleeved tee, pale off-white loose work trousers, light gray sneakers. Rendering style must match images 2 and 3 exactly (same game): fine dark ink contour lines with sparse interior line accents, loose painterly gouache shading in matte angular planes, visible dry brush texture, muted natural colors, soft warm light, no photorealism, no cel-shaded flat cartoon, no heavy outline. Plain flat warm-gray background, no chair, no props, no text. Single character.",
+    "prompt_origen": "el historial de prompts (estilo Jim sentado - comparación de modelos)",
+    "prompt_id": "npc_jim__estilo_jim_sentado_comparacion_de_modelo_3",
+    "herramienta": "aimlapi",
+    "modelo": "bytedance/seedream-v4-edit",
+    "costo": "0.03",
+    "embebido": true
+  },
+  "output/personajes/npc_jim/animaciones/estilo_jim/candidatas/flux2pro.png": {
+    "comentarios": [],
+    "fecha": "2026-12-07",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Redraw the seated man from IMAGE 1 as JIM from IMAGE 2. Keep EXACTLY the pose, silhouette, framing, size and position of image 1: seated on an invisible chair seen in 3/4 view facing screen right, arms crossed over the chest, knees bent, both sneakers on the floor, head turned to look toward screen right. Identity, face and clothing come from image 2: Argentine man about 45, bald under a white baseball cap worn backward, short graying stubble beard, rounder friendly face, plain white short-sleeved tee, pale off-white loose work trousers, light gray sneakers. Rendering style must match images 2 and 3 exactly (same game): fine dark ink contour lines with sparse interior line accents, loose painterly gouache shading in matte angular planes, visible dry brush texture, muted natural colors, soft warm light, no photorealism, no cel-shaded flat cartoon, no heavy outline. Plain flat warm-gray background, no chair, no props, no text. Single character.",
+    "prompt_origen": "el historial de prompts (estilo Jim sentado - comparación de modelos)",
+    "prompt_id": "npc_jim__estilo_jim_sentado_comparacion_de_modelo_4",
+    "herramienta": "aimlapi",
+    "modelo": "blackforestlabs/flux-2-pro-edit",
+    "costo": "0.135",
+    "embebido": true
   }
 }

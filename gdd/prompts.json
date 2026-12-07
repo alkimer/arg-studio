@@ -1912,6 +1912,63 @@
       "imagenes": [
         "output/personajes/npc_jim/animaciones/estilo_cristian/idle_3/jim_idle3e_full_a.png"
       ]
+    },
+    {
+      "id": "npc_jim__estilo_jim_sentado_comparacion_de_modelo",
+      "fecha": "2026-12-07",
+      "etiqueta": "estilo Jim sentado - comparación de modelos",
+      "herramienta": "aimlapi",
+      "modelo": "openai/gpt-image-2",
+      "prompt": "Redraw the seated man from IMAGE 1 as JIM from IMAGE 2. Keep EXACTLY the pose, silhouette, framing, size and position of image 1: seated on an invisible chair seen in 3/4 view facing screen right, arms crossed over the chest, knees bent, both sneakers on the floor, head turned to look toward screen right. Identity, face and clothing come from image 2: Argentine man about 45, bald under a white baseball cap worn backward, short graying stubble beard, rounder friendly face, plain white short-sleeved tee, pale off-white loose work trousers, light gray sneakers. Rendering style must match images 2 and 3 exactly (same game): fine dark ink contour lines with sparse interior line accents, loose painterly gouache shading in matte angular planes, visible dry brush texture, muted natural colors, soft warm light, no photorealism, no cel-shaded flat cartoon, no heavy outline. Plain flat warm-gray background, no chair, no props, no text. Single character.",
+      "estado": "generado",
+      "nota": "Comparación de modelos. Recomendada: misma cara que JIM FULL BODY, pose casi idéntica a la vieja, gouache con línea fina. refs: 1 pose jim_mira_cristian_00, 2 JIM FULL BODY.png, 3 chofer cuerpo-entero-sin-cigarro",
+      "job": "01a2507d-fd1b-7ef7-8867-7a890ff5ed74",
+      "costo": "0.20",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/candidatas/gptimage2.png"
+      ]
+    },
+    {
+      "id": "npc_jim__estilo_jim_sentado_comparacion_de_modelo_2",
+      "fecha": "2026-12-07",
+      "etiqueta": "estilo Jim sentado - comparación de modelos",
+      "herramienta": "aimlapi",
+      "modelo": "google/nano-banana-pro-edit",
+      "prompt": "Redraw the seated man from IMAGE 1 as JIM from IMAGE 2. Keep EXACTLY the pose, silhouette, framing, size and position of image 1: seated on an invisible chair seen in 3/4 view facing screen right, arms crossed over the chest, knees bent, both sneakers on the floor, head turned to look toward screen right. Identity, face and clothing come from image 2: Argentine man about 45, bald under a white baseball cap worn backward, short graying stubble beard, rounder friendly face, plain white short-sleeved tee, pale off-white loose work trousers, light gray sneakers. Rendering style must match images 2 and 3 exactly (same game): fine dark ink contour lines with sparse interior line accents, loose painterly gouache shading in matte angular planes, visible dry brush texture, muted natural colors, soft warm light, no photorealism, no cel-shaded flat cartoon, no heavy outline. Plain flat warm-gray background, no chair, no props, no text. Single character.",
+      "estado": "generado",
+      "nota": "Comparación de modelos. Estilo bien, pero cara más gorda y sonriente y cuerpo girado de frente: no calza en la silla. refs: 1 pose jim_mira_cristian_00, 2 JIM FULL BODY.png, 3 chofer cuerpo-entero-sin-cigarro",
+      "costo": "0.15",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/candidatas/nanobananapro.png"
+      ]
+    },
+    {
+      "id": "npc_jim__estilo_jim_sentado_comparacion_de_modelo_3",
+      "fecha": "2026-12-07",
+      "etiqueta": "estilo Jim sentado - comparación de modelos",
+      "herramienta": "aimlapi",
+      "modelo": "bytedance/seedream-v4-edit",
+      "prompt": "Redraw the seated man from IMAGE 1 as JIM from IMAGE 2. Keep EXACTLY the pose, silhouette, framing, size and position of image 1: seated on an invisible chair seen in 3/4 view facing screen right, arms crossed over the chest, knees bent, both sneakers on the floor, head turned to look toward screen right. Identity, face and clothing come from image 2: Argentine man about 45, bald under a white baseball cap worn backward, short graying stubble beard, rounder friendly face, plain white short-sleeved tee, pale off-white loose work trousers, light gray sneakers. Rendering style must match images 2 and 3 exactly (same game): fine dark ink contour lines with sparse interior line accents, loose painterly gouache shading in matte angular planes, visible dry brush texture, muted natural colors, soft warm light, no photorealism, no cel-shaded flat cartoon, no heavy outline. Plain flat warm-gray background, no chair, no props, no text. Single character.",
+      "estado": "generado",
+      "nota": "Comparación de modelos. Descartada: agregó un monitor, cambió a perfil y quedó acuarela boceto. refs: 1 pose jim_mira_cristian_00, 2 JIM FULL BODY.png, 3 chofer cuerpo-entero-sin-cigarro",
+      "costo": "0.03",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/candidatas/seedream4.jpg"
+      ]
+    },
+    {
+      "id": "npc_jim__estilo_jim_sentado_comparacion_de_modelo_4",
+      "fecha": "2026-12-07",
+      "etiqueta": "estilo Jim sentado - comparación de modelos",
+      "herramienta": "aimlapi",
+      "modelo": "blackforestlabs/flux-2-pro-edit",
+      "prompt": "Redraw the seated man from IMAGE 1 as JIM from IMAGE 2. Keep EXACTLY the pose, silhouette, framing, size and position of image 1: seated on an invisible chair seen in 3/4 view facing screen right, arms crossed over the chest, knees bent, both sneakers on the floor, head turned to look toward screen right. Identity, face and clothing come from image 2: Argentine man about 45, bald under a white baseball cap worn backward, short graying stubble beard, rounder friendly face, plain white short-sleeved tee, pale off-white loose work trousers, light gray sneakers. Rendering style must match images 2 and 3 exactly (same game): fine dark ink contour lines with sparse interior line accents, loose painterly gouache shading in matte angular planes, visible dry brush texture, muted natural colors, soft warm light, no photorealism, no cel-shaded flat cartoon, no heavy outline. Plain flat warm-gray background, no chair, no props, no text. Single character.",
+      "estado": "generado",
+      "nota": "Comparación de modelos. Descartada: mezcló a Jim con el chofer (bigote, panza) y agregó una silla. refs: 1 pose jim_mira_cristian_00, 2 JIM FULL BODY.png, 3 chofer cuerpo-entero-sin-cigarro",
+      "costo": "0.135",
+      "imagenes": [
+        "output/personajes/npc_jim/animaciones/estilo_jim/candidatas/flux2pro.png"
+      ]
     }
   ],
   "npc_frames": [
