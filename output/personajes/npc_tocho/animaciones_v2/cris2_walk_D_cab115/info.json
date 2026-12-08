@@ -1,0 +1,10 @@
+{
+ "origen": "cris2_walk_D",
+ "escala": 1.15,
+ "pad_arriba": 32,
+ "pivote": [
+  0.48901,
+  0.02097
+ ],
+ "cuello_desde_arriba": 136
+}

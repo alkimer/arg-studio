@@ -18,6 +18,10 @@ caminatas de las 8 direcciones. Canon cerrado el 2026-12-07 (autor): ver la secc
   rumbo** (autor): imágenes quietas `idle_v2/cabeza_al_rumbo/`. Las de 45° quedaron en `idle_v2/diagonales_45/`.
 - **Animaciones en Unity:** `animaciones_v2/` (generadas con `scripts/sprites_v2.py`, paleta igualada con
   `scripts/paleta_v2.py`, importadas con `scripts/unity_v2_import.py`). Registro de cada video en el visor.
+- **Cabeza +15% (2026-12-08, autor):** la cabeza de la hoja quedaba chica (cara 8,5% del alto). Las animaciones de Unity
+  son las carpetas `animaciones_v2/*_cab115/`, hechas con `scripts/cabeza_grande.py` sobre las originales (que quedan
+  como fuente: si se regenera una caminata, volver a pasarla por ese script). Perfiles corregidos (sin encorvarse,
+  muslos finos) en `idle_v2/perfil_v2/`, pendientes: las caminatas R y L todavía salen de los perfiles viejos.
 
 ## Prompt vigente — v2 · 2026-12-07
 

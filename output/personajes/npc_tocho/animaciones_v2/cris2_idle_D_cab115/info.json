@@ -1,0 +1,10 @@
+{
+ "origen": "cris2_idle_D",
+ "escala": 1.15,
+ "pad_arriba": 32,
+ "pivote": [
+  0.49047,
+  0.00512
+ ],
+ "cuello_desde_arriba": 136
+}
