@@ -52,9 +52,12 @@ CICLOS: dict[str, tuple[str, int, int, Fraction]] = {
     # diagonales giradas ~20° (no 45°): el pie apoyado se desliza a ~45° en pantalla, como el sector de AC
     "DR": ("cris_v2_walking_drm_a_minimax.mp4", 97, 30, Fraction(32, 30)),   # cabeza al rumbo; pie 11,12 a 29°
     "R": ("cris_v2_walking_right_minimax.mp4", 50, 57, Fraction(34, 57)),
-    "UR": ("cris_v2_walking_ur3b_minimax.mp4", 46, 43, Fraction(22, 43)),   # pie 4,83 a 33°
+    # 2026-12-08: toma nueva (zancada larga, pies por carriles separados, sin cruzarse). El video viene con cada
+    # cuadro repetido (12 fps reales): urLb12 es la versión sin repetidos. Pie 8,6 px/cuadro a 33° → 22 de 24 cuadros.
+    # UL sale de espejar esta (scripts/espejar_diagonal.py). En Unity, Walk_UR/UL corren a velocidad 0,62.
+    "UR": ("cris_v2_walking_urLb12_minimax.mp4", 48, 24, Fraction(22, 24)),
     "U": ("cris_v2_walking_up_minimax.mp4", 55, 39, Fraction(2, 3)),
-    "UL": ("cris_v2_walking_up_left20_minimax.mp4", 47, 36, Fraction(7, 12)),
+    # ~~"UL": up_left20, 47, 36, 7/12~~ — reemplazada el 2026-12-08 por el espejo de UR
     # toma 2 (la primera tenía pasos irregulares y el loop no empalmaba)
     "L": ("cris_v2_walking_left_b1_minimax.mp4", 100, 48, Fraction(13, 16)),
     "DL": ("cris_v2_walking_dlm_a_minimax.mp4", 74, 38, Fraction(40, 38)),   # cabeza al rumbo; pie 9,96 a 32°
