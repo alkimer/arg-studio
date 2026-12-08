@@ -61,11 +61,7 @@ CICLOS: dict[str, tuple[str, int, int, Fraction]] = {
     # toma 2 (la primera tenía pasos irregulares y el loop no empalmaba)
     "L": ("cris_v2_walking_left_b1_minimax.mp4", 100, 48, Fraction(13, 16)),
     "DL": ("cris_v2_walking_dlm_a_minimax.mp4", 74, 38, Fraction(40, 38)),   # cabeza al rumbo; pie 9,96 a 32°
-    # Solo para el taller de Jim (CasaJimInterior, fondo visto desde ~28°): de frente y de espaldas con la cámara a
-    # 28°, la zancada recorre más pantalla en vertical. Esa escena usa reducción vertical 0,65 (paso vertical
-    # 18,94·0,65 = 12,3 px por cambio de sprite). Pie: D28 12,64 px de video × 1,146; U28 8,01 × 1,158.
-    "D28": ("cris_v2_walking_d28a_minimax.mp4", 64, 38, Fraction(45, 38)),
-    "U28": ("cris_v2_walking_u28b_minimax.mp4", 52, 33, Fraction(25, 33)),
+    # ~~D28/U28 (taller de Jim, cámara a 28°)~~ — descartadas el 2026-12-08 por el autor («quedaron horribles»)
 }
 # idle animado de frente: (video, primer cuadro, largo); vacío = idle de un cuadro
 IDLE_ANIMADO: dict[str, tuple[str, int, int, int]] = {

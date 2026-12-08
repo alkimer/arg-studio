@@ -25,8 +25,6 @@ for a in pedidas:
         shutil.copy2(p, dst / p.name)
     px, py = reg[a]["pivote"]
     estado = ("Walk_" if tipo == "walk" else "Idle_") + d
-    if d.endswith("28"):   # cámara a 28°: estados propios del taller de Jim (WalkJim_D, IdleJim_U…)
-        estado = ("WalkJim_" if tipo == "walk" else "IdleJim_") + d[:-2]
     fps = reg[a].get("fps", 24)
     lineas.append(f'Importar("{nombre}", {len(pngs)}, {px}f, {py}f, "{estado}", {fps}f);')
     print(f"{nombre}: {len(pngs)} png → {dst}")

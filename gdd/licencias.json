@@ -120,6 +120,30 @@
       "estado": "ok",
       "alerta": null,
       "nota": "Ambiente nocturno de grillos con tránsito lejano (Hendaye, Francia; 5:01, WAV 48 kHz 24 bit estéreo). Para el loop del exterior de la iglesia de López Lecube: se sacaron los primeros 4 s y se cruzaron (4 s, equal power) con el final para que el loop no tenga corte, se subió +14 dB (de −46,7 a −32,7 LUFS) y se pasó a 16 bit; dura 4:57,8. sha256 del archivo en Unity: 60e16ba9c8d39f66e95a5e9ee796f7d6266e1f3b407f04ecf7ab905be690c391."
+    },
+    {
+      "id": "LIC-006",
+      "fecha": "2026-12-08",
+      "tipo": "sonido",
+      "titulo": "ClickingOfLightSwitch.wav",
+      "autor": "150112",
+      "autor_url": "https://freesound.org/people/150112/",
+      "fuente": "Freesound",
+      "url": "https://freesound.org/s/324727/",
+      "licencia": "CC BY-NC 3.0",
+      "licencia_url": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "atribucion_obligatoria": true,
+      "uso_comercial": false,
+      "texto_creditos": "ClickingOfLightSwitch.wav by 150112 -- https://freesound.org/s/324727/ -- License: Attribution NonCommercial 3.0",
+      "archivo_original": "~/Downloads/324727__150112__clickingoflightswitch.wav",
+      "sha256": "a94bab15f055335f12bdb8d3339008c7564c859b75450cd5d75b0eca83051f2f",
+      "usado_en": [
+        "ARG2026/Assets/ARG2026/Audio/UI/switch_power_amplificador.wav — campo sonidoClic de SwitchPowerHUD en el prefab AmplificadorUI (Panel/ZonaPower): suena al prender y al apagar el switch POWER de la música"
+      ],
+      "modificado": true,
+      "estado": "reemplazar",
+      "alerta": "🔴 NonCommercial: no se puede usar en el juego que se vende. Sirve de provisorio; antes de publicar hay que cambiarlo por un clic CC0/CC BY (o grabar uno propio).",
+      "nota": "El autor lo pidió para el switch POWER del amplificador del HUD. Original: un solo clic de llave de luz (Zoom H4n, mono, 0,454 s, 48 kHz 24 bit). Se recortaron los silencios: queda de 145 a 270 ms del original (el golpe y su cola, sin el roce previo), fundido de entrada 1 ms y de salida 15 ms, 16 bit mono; dura 0,125 s. sha256 del archivo en Unity: 7982743ddabb4a9b46f10d399cb5c2aeca726172f108a4413c95b7c1f2909ce5."
     }
   ]
 }

@@ -1,3 +1,4 @@
+// ⚫ SUPERADO 2026-12-08: el autor descartó las caminatas del taller de Jim; lo deshace quitar_anim_jim.cs. No correr.
 // Animaciones de Cristian según la escena (2026-12-07): en el taller de Jim (CasaJimInterior, cámara a ~28°)
 // camina con WalkJim_*/IdleJim_* (de frente y de espaldas vistas desde arriba, zancada más larga en pantalla);
 // en el resto, Walk_*/Idle_*. La lista Cristian_AnimPorEscena corre en el evento Scene/Change/After del

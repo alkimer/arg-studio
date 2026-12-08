@@ -19,7 +19,7 @@ from PIL import Image
 
 BASE = Path(__file__).resolve().parent.parent / "output/personajes/npc_tocho/animaciones_v2"
 REF = {"traje": [39, 39, 35], "camisa": [211, 201, 190], "piel": [187, 132, 101]}   # tocho_idle_00 (aprobado)
-DIRS = ["D", "DR", "R", "UR", "U", "UL", "L", "DL", "D28", "U28"]
+DIRS = ["D", "DR", "R", "UR", "U", "UL", "L", "DL"]
 
 
 def zonas(p):

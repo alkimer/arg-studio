@@ -1,3 +1,4 @@
+// ⚫ SUPERADO 2026-12-08: el autor descartó las caminatas del taller de Jim; lo deshace quitar_anim_jim.cs. No correr.
 // Estados del Animator de Cristian para el taller de Jim (cámara a ~28°): WalkJim_<dir> e IdleJim_<dir>.
 // AC los usa cuando la ActionList Cristian_AnimPorEscena pone «WalkJim»/«IdleJim» como animaciones estándar.
 // D y U los conecta unity_v2_import.py (walk_D28, idle_D28, walk_U28, idle_U28); el resto reusa Walk_<dir>/Idle_<dir>.
