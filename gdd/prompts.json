@@ -4716,6 +4716,22 @@
       "imagenes": [
         "output/personajes/npc_tocho/idle_v2/perfil_v2/cris_idle_L_verde.png"
       ]
+    },
+    {
+      "id": "npc_tocho__caminata_arriba_derecha_v3_zancada_larga",
+      "fecha": "2026-12-08",
+      "etiqueta": "caminata arriba-derecha v3 (zancada larga; UL es su espejo)",
+      "herramienta": "aimlapi",
+      "modelo": "minimax/h3-lite",
+      "parametros": "{\"image_url\":\"cris_idle_UR_verde.png (subida a Higgsfield)\",\"last_image_url\":\"igual\",\"resolution\":\"768P\",\"duration\":8,\"ratio\":\"adaptive\"}",
+      "prompt": "2D hand-painted game character walk cycle on a flat chroma green background. The man starts in the same standing pose as the first frame, seen from behind and slightly from his right, then immediately starts walking away diagonally toward the upper-right of the screen, keeping exactly the same body angle as the first frame the whole time. He walks in place as if on a treadmill: he stays centered in the frame, same size, he never moves across the frame. A natural, relaxed, confident walk at a normal pace: LONG, unhurried strides, about two steps per second, steady metronome rhythm, every step identical, no shuffling, no small quick steps. His two feet travel on two separate parallel tracks about hip-width apart and NEVER cross in front of each other. Heel strike, roll, toe-off; the planted foot slides smoothly backward under his body at constant speed while the other leg swings forward with the knee bending naturally; a clear gap between the legs at mid-stride. Arms swing gently opposite to the legs, small natural up-and-down bob, upright back, shoulders relaxed. At the very end he stops in the same standing pose as the first frame. Same clothes, same torn slashes on the right shoulder blade of the jacket, same colors and soft even lighting as the first frame. Locked static camera, no zoom, no pan. Background stays perfectly flat solid green, no floor, no shadow. No text.",
+      "estado": "generado",
+      "nota": "Vigente desde 2026-12-08. Reemplaza ur3b (pasos cortos, pies cruzados) y up_left20. Se generaron 2 tomas: la A (job 01a2565c-2cb2-71a7-8476-db571e59e968) arrastraba los pies y se descartó. El video trae cada cuadro repetido (12 fps reales). UL = espejo con los tajos vueltos al omóplato derecho (scripts/espejar_diagonal.py)",
+      "job": "01a2565c-355a-7b2f-bcb4-ef0dcc91cd00",
+      "costo": "0.22",
+      "imagenes": [
+        "output/personajes/npc_tocho/animaciones_v2/cris2_walk_UR_cab115/cris2_walk_UR_cab115_preview.gif"
+      ]
     }
   ]
 }
