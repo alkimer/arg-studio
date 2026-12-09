@@ -65,3 +65,30 @@ docs/referencias/mapas/**/ref_*
 
 # ── Local tooling ──────────────────────────────────────────────────────────────
 .pytest_cache/
+
+# ── Cristian v2: material local que no usa ni Unity ni el visor (2026-12-09) ──
+# Cuadros sueltos de las animaciones v2 con cabeza al 100%: Unity usa las _cab115.
+# Se dejan en disco como fuente; los preview.gif sí van (los muestra el visor).
+output/personajes/npc_tocho/animaciones_v2/cris2_walk_D/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_walk_DL/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_walk_DR/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_walk_L/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_walk_R/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_walk_U/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_walk_UL/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_walk_UR/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_idle_D/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_idle_DL/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_idle_DR/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_idle_L/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_idle_R/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_idle_U/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_idle_UL/*_[0-9]*.png
+output/personajes/npc_tocho/animaciones_v2/cris2_idle_UR/*_[0-9]*.png
+# Previews de las _cab115 que el visor no registra (se regeneran desde los cuadros)
+output/personajes/npc_tocho/animaciones_v2/cris2_*_cab115/*_preview.gif
+!output/personajes/npc_tocho/animaciones_v2/cris2_walk_UR_cab115/cris2_walk_UR_cab115_preview.gif
+# Pruebas y descartes de las imágenes quietas
+output/personajes/npc_tocho/idle_v2/descartadas/
+output/personajes/npc_tocho/idle_v2/maquetas/
+output/personajes/npc_tocho/idle_v2/diagonales_45/
