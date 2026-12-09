@@ -3925,5 +3925,50 @@
     "job": "01a25c55-0edf-7b87-8a18-17735f08b16f",
     "costo": "0.168",
     "embebido": false
+  },
+  "output/escenarios/esc_casa_jim_exterior/frente-casa-jim-telefono-cartel-luz-atardecer.png": {
+    "comentarios": [],
+    "fecha": "2026-12-09",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Faithfully retouch the attached screenshot of a 2D painted adventure game exterior as a complete clean game frame. Use the screenshot as the exact composition, same camera, same linear perspective, preserve all architecture, doorway partly open, orange flecks on door, large shutter, flowers and large shrub, tree, grass, gate, wet sidewalk, visible cable near shutter and puddles. Remove the dark editor UI border at the top/left and small blue cursor marker at bottom. Only change integration of the TWO existing foreground game props in their exact footprints, shapes, relative dimensions, orientation and perspective. ENTEL public phone booth on right: retain exact local historic design, roof, base, lettering, logo, handset and cable as photographed. Reduce the electric blue and bright turquoise, retain muted navy blue painted metal and a dark aged blue-green roof. Diffuse cool storm-blue skylight from above, a faint narrow warm-orange bounce on its right-facing rim where the low sunset glances from the far right, subdued dirty cool metal instead of luminous silver. Smooth soft cast shadow following the tree's lighting and compact wet pavement contact shadow precisely under base, no floating, just a faint broken blue-grey reflection in existing wet pavement immediately at base, not a bright mirror. QR plaque on the left: preserve the exact posts, plaque frame, exact QR module arrangement and exact position. Put it firmly into the shadow of the shrub, tone glowing cream posts down to aged muted shadowed buff wood, reduce orange rim to a very subtle glancing warm edge, mute but keep the square QR readable and ink dark on slightly cool off-white matte substrate. Add small occlusion at each post base, preserve plant overlap and use local cool reflected light, no glow or strong puddle reflection under the plaque. Keep wet post-rain dusk, blue storm clouds and restrained warm sunset from far right. Do not globally dim or alter anything else. Original painted gouache game aesthetic and wide clean image. This is a composition preview of both props together in situ.",
+    "prompt_origen": "el historial de prompts (Vista previa del teléfono y el cartel al atardecer)",
+    "prompt_id": "esc_casa_jim_exterior__vista_previa_del_telefono_y_el_cartel_al",
+    "herramienta": "imagegen",
+    "job": "9eb019b8-66a6-410b-842c-70beb28b68a6",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_exterior/telefono-publico-entel-cabina-atardecer.png": {
+    "comentarios": [],
+    "fecha": "2026-12-09",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Relight ONLY the exact isolated Entel public telephone booth of image one as a Unity replacement PNG, taking the blue and warm rim lighting of the phone in image two as reference. Keep the exact original image-one canvas, sprite orientation, silhouette and every geometric detail: roof, sides, cabinet base, feet, handset, keypad, handset cord, original Entel wordmark and phone pictogram. The ambient illumination is from a post-storm dusk sky. Substantially lower brightness of all light metal surfaces, make bright turquoise a muted dark teal, rich but subdued slate navy cabinet, soften highlights on all faces; a very slight warm amber rim only on the screen-right edge consistent with the reference. Preserve recognizable blue and legibility of Entel artwork. True transparent alpha PNG, no floor, no scene, no glow, no cast shadow. Same precise positions of all silhouette edges in full portrait canvas as image one.",
+    "prompt_origen": "el historial de prompts (Cabina Entel al atardecer)",
+    "prompt_id": "esc_casa_jim_exterior__cabina_entel_al_atardecer",
+    "herramienta": "imagegen",
+    "job": "fcd9d3a8-7b42-49a1-bef4-65dc3d109281",
+    "embebido": true
+  },
+  "output/escenarios/esc_pasillo_casa_jim/pasillo-casa-jim-atardecer-despues-de-la-lluvia.png": {
+    "comentarios": [],
+    "fecha": "2026-12-09",
+    "origen": "generada por MCP (imagegen)",
+    "prompt": "Edit IMAGE ONE only, the side passage beside Jim's house in an illustrated point-and-click game. Use IMAGES TWO and THREE of the Jim exterior and parents' exterior only as strict matching references for the time of day and lighting palette. Preserve all composition, crop, vanishing point, walkable passage, original vegetation, wall paint, wall outlines, original window positions and shutters, the spool table, exact two chairs, thermos and mate gourd exactly in place; preserve the original brushwork and imagery. This is the same few minutes of stormy dusk after a shower, in the passage off the side gate. Replace the strong golden daytime dapple on the walls and path with muted blue-petrol cloudy ambient light and cool soft shadow. Retain only a few restrained, low, amber highlights near where late light can reach at the open far end and on a couple edges, analogous to warm sunlight on the doors of references, avoiding any bright orange whole-wall wash. Add a damp dirt and gravel path with two or three very small irregular shallow rain pools in the existing low spots, soft blue sky and limited amber echoes, subtle wet sheen, no heavy flooding and no rain falling. Any existing visible sky through the foliage must match deep slate blue clouds with a low subtle apricot opening; do not create new openings or show more sky. Match the overall darkness of the Jim exterior without losing legibility of the wood and walkway. Keep pictorial style of image one. No new items, people, structures, lamps or text; do not add truck, phone or signs from references. Maintain wide aspect ratio and stable object positions for Unity.",
+    "prompt_origen": "el historial de prompts (Pasillo al atardecer después de la lluvia)",
+    "prompt_id": "esc_pasillo_casa_jim__pasillo_al_atardecer_despues_de_la_lluvi",
+    "herramienta": "imagegen",
+    "job": "dae18f39-8267-4215-9d3d-a435fd0aba5f",
+    "embebido": true
+  },
+  "output/items/item_trozo_madera_vieja/trozo-madera-vieja-luz-pasillo.png": {
+    "comentarios": [],
+    "fecha": "2026-12-09",
+    "origen": "generada por MCP (chatgpt)",
+    "prompt": "Use case: lighting-weather. Create the corrected isolated Unity sprite from input 1, the exact original wooden offcut. Input 2 is solely the lighting reference: this offcut lies on the ground next to the lower-right edge of the cable-reel table base, in its deep, cool blue-gray evening shade after rain. Return ONLY the offcut on real transparent alpha. Preserve the exact 1536 x 1024 canvas, center, size, perspective, outline (including its chips), top grooves, thickness, and painted grain of input 1. Change illumination only. Reduce upper-face brightness strongly to matte muted walnut brown (top face roughly RGB 84, 74, 60, about 40 percent of the current visual intensity) and cool it slightly with reflected dusk light, with darker side faces (muted brown around RGB 53, 46, 36), mildly brighter grain and a subtly readable outline when seen about 75 px wide. It should sit naturally beside the reference's shadowed table base. Remove all amber glow around the silhouette and the bright golden edge highlights. Transparent margins without haze, backdrop, or any ground, shadow, texture, border, or added geometry. The exact original silhouette and registration on the canvas are essential so this can be swapped into the existing scene.",
+    "prompt_origen": "el historial de prompts (Luz del pasillo al atardecer)",
+    "prompt_id": "item_trozo_madera_vieja__luz_del_pasillo_al_atardecer",
+    "herramienta": "chatgpt",
+    "modelo": "ChatGPT Images",
+    "job": "fc66448f-ca08-4775-8ebd-53acf59cfda5",
+    "embebido": true
   }
 }
