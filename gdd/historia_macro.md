@@ -125,17 +125,23 @@ Ficha completa: `gdd/personajes/npc_kelin_duma.md`.
   pista: «Kelin Duma» era el nombre de la camioneta de La Babosa (`npc_kelin_duma.md`, pista D).
 - **Quién es:** 📗 el **bajista** de La Babosa (autor, 2026-11-14). Nació en Felipe Solá, como Tocho:
   se conocen de chicos. Pasó por varias bandas buscando fama y plata, no por amor a la música.
-  Encontró el atajo.
+  📗 **Apostó a La Babosa y vio que nunca iba a llegar a nada por el pánico escénico de Cristian**
+  (autor, 2026-12-09). Ahí encontró el atajo.
 - **Objetivo propio:** 📗 *(R6)* que lo escuchen. Es el hombre más rico del mundo por las regalías y
-  con eso soborna a la policía del arte. Su motivo es **arribismo y resentimiento de carácter**.
+  con eso soborna a la policía del arte. Su motivo es **arribismo y resentimiento de carácter**:
+  📗 siempre fue un resentido, con hambre de fama y envidia (autor, 2026-12-09). El pánico de Cristian
+  no lo volvió así: es la excusa que él se cuenta. Culpar a Cristian es **la versión de Axel**, no la
+  tesis del juego.
 - **Por qué es el espejo del protagonista:** 📗 la envidia de Axel es la del que miraba a alguien que
   *tenía la voz y no la gastaba* (`npc_tocho.md`). 🟡 *Redacción propuesta:* Tocho no se anima a
   exponerse; Axel se expone, pero con una máscara y con una voz que no hizo nadie.
 - **Reglas de la revelación:** 📗 *(R6)*
-  - **Tiene cuerpo, y es el de Axel**, disfrazado (vestuario, maquillaje, peluca, lentes). El
+  - **Tiene cuerpo, y es el de Axel**, disfrazado: 📗 corte de pelo nuevo, lentes negros, maquillaje
+    y ropa de escenario (autor, 2026-12-09; ~~peluca~~). El
     disfraz solo tiene que engañar a Tocho, porque nadie más recuerda a La Babosa.
   - Se **borró a sí mismo** con su propia máquina y montó una **lápida falsa** en el cementerio de
-    Felipe Solá.
+    Felipe Solá. 📗 **Fingió su muerte unos meses antes del Evento** (autor, 2026-12-09). 🔴 Falta
+    inventar **cómo** la fingió.
   - **No sabe que Tocho volvió hasta el clímax.** Se quita el disfraz en el clímax y se enteran
     Tocho y el jugador a la vez.
   - La revelación tiene que ser justa: pistas obligatorias, el **gesto de la mano izquierda** en un
@@ -444,6 +450,11 @@ siguen en pie:
 - 2026-12-08 — **Caminatas en diagonal hacia arriba rehechas (autor: «tiene como un paso raro»).** UR sale de un video nuevo con zancada larga y los pies por carriles separados; **UL es su espejo**, con los tajos del saco devueltos al omóplato derecho (`scripts/espejar_diagonal.py`). Los estados Walk_UR/UL (y WalkJim_UR/UL) corren a **velocidad 0,62** en el Animator: con el anti-deslizamiento de AC, Cristian avanza más lento en esas diagonales sin patinar y el paso tiene el mismo ritmo que en las otras direcciones (~1,5 s por ciclo).
 - 2026-12-08 — **Cristian: cabeza 15% más grande (autor: «la cabeza la veo muy chica»).** El diseño medía ~1/8 cabezas contando el pelo, con la cara (línea del pelo al mentón) en 8,5% del alto contra ~10% en un adulto. Se agrandó por programa (`scripts/cabeza_grande.py`, escala suave desde el cuello) en las 8 caminatas, las 8 quietas, Talk_D ~~y las 2 del taller de Jim~~: ~1/6,9 cabezas. Las proporciones del cuerpo no cambian. Pendiente: Empujar_Agarrar y Empujar_Todo (Morgue), de la serie vieja. Imagen nueva que se genere de Cristian: pedir la cabeza a esta escala.
 - ~~2026-12-07 — **En el taller de Jim, Cristian da menos pasos en vertical (autor: «tiene que dar montones de pasos para llegar»):** el fondo de `CasaJimInterior` está visto desde ~28° (el resto, ~12°). Esa escena usa **reducción vertical 0,65** (override en su SceneSettings) y caminatas de frente y de espaldas **vistas desde 28°**, con zancada más larga en pantalla (estados `WalkJim_*`/`IdleJim_*`; las otras 6 direcciones reusan las normales). Las elige la ActionList `Cristian_AnimPorEscena`, que corre en el evento global «Scene/Change/After» y al empezar el juego.~~ ⚫ Descartado el 2026-12-08 (ver la línea siguiente).
+- 2026-12-09 — **Axel / Kelin Duma (autor):** siempre fue un resentido, con hambre de fama y envidia;
+  apostó a La Babosa y vio que nunca iba a llegar a nada por el pánico escénico de Cristian, y
+  encontró el atajo. El disfraz es corte de pelo nuevo, lentes negros, maquillaje y ropa de escenario
+  (sin peluca). **Fingió su muerte unos meses antes del Evento**; cómo la fingió, queda por inventar.
+  La línea del clímax «Vos tocabas y la gente te miraba» se reemplaza (ver `npc_kelin_duma.md`).
 - 2026-12-08 — **Se quitan las caminatas a 28° del taller de Jim (autor: «quedaron horribles»).** El taller usa las mismas animaciones y la misma reducción vertical que el resto de las escenas; se borraron los estados WalkJim_*/IdleJim_*, la lista `Cristian_AnimPorEscena` y su evento (`scripts/unity_eval/quitar_anim_jim.cs`). Vuelve a dar más pasos en vertical que en las otras escenas.
 - 2026-12-07 — **El Debug cambia de escena por nombre, no por número (autor: el hito «López Lecube» llevaba al pasillo de Jim):** el perfil de build activo (`macOS - all scenes`) tiene su propia lista de escenas en otro orden, y el número de cada escena depende del perfil. Hitos (`scripts/unity_eval/debug_hitos.cs`) y botones de ESCENAS (`scripts/unity_eval/debug_escenas.cs`, una ActionList `Debug_Ir_<Escena>` por botón) van por nombre; se agregaron los botones de las dos escenas de la iglesia.
 - 2026-12-07 — **Palito murió y nadie lo sabe (autor).** Sus alas negras no las vio nunca nadie: **solo Cristian las ve**. Tiene la **voz súper grave, rockera y rasposa**.
@@ -570,5 +581,7 @@ siguen en pie:
 - [ ] 🟡 **El chiste de «Nirvana eran tres»** era de cuando faltaba la 2ª guitarra; ahora el que falta
       es el bajista.
 - [x] **Por qué el hospital no le avisó a Papá:** resuelto el 2026-12-01 con una línea del chofer en la morgue (el camillero es el que avisa a las familias y se olvida siempre).
-- [ ] 🟡 **Axel en el clímax dice «Vos tocabas y la gente te miraba»** (`npc_kelin_duma.md`), y La Babosa
-      nunca tocó en vivo: hay que ajustar la línea o aclarar que habla de los ensayos.
+- [x] ~~🟡 **Axel en el clímax dice «Vos tocabas y la gente te miraba»** (`npc_kelin_duma.md`), y La Babosa
+      nunca tocó en vivo: hay que ajustar la línea o aclarar que habla de los ensayos.~~ Resuelto el
+      2026-12-09: línea nueva sobre el pánico escénico.
+- [ ] 🔴 **Cómo fingió Axel su muerte**, unos meses antes del Evento (autor, 2026-12-09: «en otro momento»).

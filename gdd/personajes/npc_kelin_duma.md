@@ -20,8 +20,8 @@
 
 ## 2. Psicología y motivación
 
-- **Motivación principal** 📗 *(R6)* — **Fama y dinero, y nunca otra cosa.** Pasó por **distintas bandas** no por amor a la música sino porque quería llegar. La Babosa fue una escala más. Y encontró el atajo.
-- **Conflicto interno / defecto** 📗 *(R6)* — **Resentimiento.** Siempre fue un resentido: no por una herida concreta, sino como carácter. No hay trauma que explicarlo ni escena que redimirlo.
+- **Motivación principal** 📗 *(R6)* — **Fama y dinero, y nunca otra cosa.** Pasó por **distintas bandas** no por amor a la música sino porque quería llegar. ~~La Babosa fue una escala más.~~ 📗 *(autor, 2026-12-09)* **Había apostado a La Babosa**, y vio que nunca iba a lograr nada por el **pánico escénico de Cristian**. Y encontró el atajo.
+- **Conflicto interno / defecto** 📗 *(R6)* — **Resentimiento.** Siempre fue un resentido, con hambre de fama y envidia (autor, 2026-12-09): no por una herida concreta, sino como carácter. No hay trauma que explicarlo ni escena que redimirlo. El pánico de Cristian no lo volvió así; es la excusa que se cuenta a sí mismo.
   - 🟡 Su versión cómica: no disfruta de nada de lo que compró. Es el hombre más rico del mundo y se aburre.
 - **Filosofía / visión del mundo** 🟡 — "El talento es un cuento que se inventaron los que no llegaron." Cree sinceramente que hizo lo que cualquiera haría con la misma suerte.
 - **Miedos y deseos** 🟡 — Teme **que se sepa que no lo hace él**. Y desea que se lo reconozcan como mérito propio, que es la única cosa que su propio invento le impide para siempre.
@@ -29,6 +29,8 @@
 > **Nota de diseño:** su motivación es la de un arribista, no la de un vengador. Eso lo vuelve
 > **menos trágico y más gracioso**, y quita presión sobre el arco de Tocho, cuya herida (R5) ya es
 > un duelo sin culpable. No hay dos víctimas: hay una víctima y un aprovechado.
+> 📌 *(2026-12-09)* Axel **culpa** al pánico de Cristian, y se lo dice en el clímax. Es su versión
+> y le duele a Tocho porque tiene algo de cierto, pero el juego no la confirma: el Evento lo eligió Axel.
 
 ## 3. Diseño de voz y diálogo
 
@@ -39,7 +41,8 @@
 - **Tres líneas de muestra** 🟡
   1. *(Kelin, en un videoclip de la TV)* "Kelin Duma no compite. Kelin Duma **es** la lista."
   2. *(Kelin, en persona)* "¿Vos querés plata? Decime un número. Ese número, por año, para siempre."
-  3. *(Axel, sin el disfraz)* "Vos tocabas y la gente te miraba. Yo tocaba lo mismo y no me miraba nadie. Ahora me escuchan todos. **Todos.**"
+  3. 📗 *(Axel, sin el disfraz; autor, 2026-12-09)* "Apostamos tiempo, dinero y ganas. Dejamos de lado a nuestras familias por una banda que no iba a despegar nunca. Por culpa de tus miedos sin asumir. De tu pánico escénico."
+     - ~~"Vos tocabas y la gente te miraba. Yo tocaba lo mismo y no me miraba nadie. Ahora me escuchan todos. **Todos.**"~~ Cae el 2026-12-09: La Babosa nunca tocó en vivo.
 - **Qué nunca diría** 🟡 — Explicar su plan. No confiesa: la revelación la ata el jugador, no él en un monólogo.
 - **Línea de rechazo** 🟡 — No rechaza items: los **compra**. "Eso en realidad ya es mío."
 
@@ -55,6 +58,7 @@
 - **Quién construyó el modelo** 📗 *(R6)* — **No se sabe.** Misterio deliberado: nadie en el juego lo averigua.
   - ⚠️ *Nota:* para que funcione como misterio y no como olvido, **ningún personaje debe preguntarlo con demasiada insistencia**. Si alguien lo señala dos veces y no se responde, la ausencia se vuelve un agujero. Una mención al pasar, y nada más.
 - **Se borró a sí mismo** 📗 *(R6)* — Usó **su propia máquina** para eliminarse del mundo: no hay registros, ni fotos, ni domicilio. Y montó una **lápida falsa en el `esc_cementerio_felipe_sola`**. Cuando Tocho lo busca para reunir la banda, encuentra la tumba y **cree que murió**.
+  - 📗 **La fingió unos meses antes del Evento** (autor, 2026-12-09). 🔴 **Cómo** la fingió queda por inventar.
   - 🟡 La tumba es el lugar donde plantar una pista: demasiado nueva, demasiado cuidada para una que nadie visita, o una fecha que no cierra.
   - **Ironía estructural gratis:** la tumba falsa está en el pueblo natal de Tocho, a unas cuadras de la antena donde Axel está vivo y trabajando.
 - **Secretos / información clave** 📗 — Su identidad. 🟡 Y que él sabe perfectamente quién es Tocho, aunque el mundo no.
@@ -63,7 +67,7 @@
 ## 5. Expresión visual y comportamiento
 
 - **Estética de Kelin** 📗 *(R6)* — **Pop vacío y comercial, opulento**. Referencias declaradas por el autor: **Lali Espósito**, **Madonna**, y algo **medio reggaetonero vacío**. Brillo, escenografía, vestuario carísimo sin una idea detrás.
-- **Rasgo físico distintivo** 📗 *(R6)* — **Tiene cuerpo, y es el cuerpo de Axel.** No es un avatar generado: es un hombre disfrazado. Los atuendos son lo que impide reconocerlo — vestuario, maquillaje, peluca, lentes, escenografía.
+- **Rasgo físico distintivo** 📗 *(R6)* — **Tiene cuerpo, y es el cuerpo de Axel.** No es un avatar generado: es un hombre disfrazado. Los atuendos son lo que impide reconocerlo — 📗 *(autor, 2026-12-09)* **corte de pelo nuevo, lentes negros, maquillaje y ropa de escenario** (~~peluca~~), más la escenografía.
   - 🟡 **Requisito de diseño:** el disfraz tiene que ser **suficiente para engañar y honesto a la vez**. Que al revelarse el jugador diga "estaba ahí", no "esto es tramposo". Regla práctica: **la silueta de Axel debe ser reconocible en al menos un plano temprano** — un gesto, una postura, la mano izquierda.
   - 🟡 **Y sale gratis por el mundo del juego:** Axel no necesita engañar a nadie más. Todos olvidaron que La Babosa existió, así que su cara no le significa nada a nadie. **El disfraz existe para engañar a una sola persona: Tocho.**
 - **Lenguaje corporal y postura** 🟡 — Kelin ocupa espacio: brazos abiertos, mentón alto, poses de escenario. Axel, sin el disfraz, se hace chico.
@@ -81,7 +85,7 @@
 | Estado | Cuándo | Qué cambia visualmente | Qué cambia en diálogo |
 |--------|--------|------------------------|-----------------------|
 | **Kelin en pantallas** 📗 | Todo el juego | Videoclips, carteles, TV. Opulencia pop | Voz de promo |
-| **Kelin en persona** 📗 *(R6)* | Clímax, primera fase | Disfraz completo: vestuario, maquillaje, peluca | Amenaza cortés, compra |
+| **Kelin en persona** 📗 *(R6)* | Clímax, primera fase | Disfraz completo: corte de pelo nuevo, lentes negros, maquillaje, ropa de escenario | Amenaza cortés, compra |
 | **Axel** 📗 *(R6)* | Al quitarse los atuendos | **Mismo cuerpo sin el disfraz.** Se le ve la edad y el barrio | Se le cae el personaje; habla como el del pueblo |
 
 - **Sprites necesarios** — El mismo esqueleto con dos vestuarios: **más barato de lo que parece**, porque el cuerpo es el mismo. Walk cycle solo en el clímax; antes basta material de pantalla.
@@ -176,7 +180,9 @@ inventario, una que empuje la trama, una barata de fondo y una de oído por un m
 > revelación tiene que ser *justa*.** Las pistas y sus reglas están en **el Sistema de interacción**.
 
 - **Cerradas en R7:** **el epitafio es un verso de la canción "No estoy muerto"** de La Babosa, cotejable en el disco del inventario · **una canción de Kelin repite un verso de otra de La Babosa**, y Tocho lo descarta con el chiste de que el rock repite frases (ver el Sistema de interacción) · **nació en Felipe Solá**, igual que Tocho, y por eso su lápida está ahí.
+- **Cerradas el 2026-12-09 (autor):** siempre fue un resentido con hambre de fama y envidia; **apostó a La Babosa y vio que no iba a llegar por el pánico escénico de Cristian** · disfraz: **corte de pelo nuevo, lentes negros, maquillaje y ropa de escenario** · **fingió su muerte unos meses antes del Evento** · línea nueva del clímax sobre el pánico escénico.
 - **Abierto:**
+  - 🔴 **Cómo fingió su muerte** (autor: «en otro momento»).
   - **Qué tres pistas más entran** de las candidatas de el Sistema de interacción, hasta un tope de cinco.
   - 🟡 Si se adopta **"Axel prompteá el modelo con sus propios recuerdos"** como causa común de las pistas de texto (el Sistema de interacción).
   - Si aparece en persona en Felipe Solá o solo por pantalla hasta el clímax.

@@ -119,6 +119,11 @@ autor.
 
 - **La Babosa son 4:** Tocho (voz y 1ª guitarra), Frames (2ª guitarra), Jim (batería), Axel (bajo).
   **Nunca tocó en vivo.** No existen Maira, el bajista sin nombre ni un quinto miembro.
+- **Axel / Kelin Duma (autor, 2026-12-09):** siempre fue un resentido con hambre de fama; apostó a La
+  Babosa y vio que no iba a llegar por el **pánico escénico de Cristian**. **Fingió su muerte unos meses
+  antes del Evento** (lápida en el cementerio de Felipe Solá). Disfraz: corte de pelo nuevo, lentes
+  negros, maquillaje y ropa de escenario, **sin peluca**. Culpar a Cristian es la versión de Axel, no la
+  tesis del juego.
 - **La morgue** (lo que está en Unity): cajón de pertenencias **37** entre 50; trae MP3, billetera
   vacía, servilleta y mapa. **No hay llaves ni celular.** El chofer está afuera y solo se le habla por el
   **intercomunicador** (voz de lata). No hay playón.
