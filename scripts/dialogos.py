@@ -284,25 +284,32 @@ def txt_conds(conds) -> str:
 
 
 def simplificar(sets: list[tuple]) -> list[tuple]:
-    """Une alternativas que difieren solo en una variable (A·x + A·¬x = A) y quita las absorbidas."""
+    """Simplifica una disyunción de conjunciones a su forma canónica: todos los implicantes primos
+    (consenso iterado: A·x + B·¬x ⇒ A·B, y se quitan las absorbidas).
+
+    Antes se fusionaba de a pares (A·x + A·¬x = A) borrando los originales, recorriendo un `set`:
+    el resultado dependía del orden de iteración, que cambia con la semilla de hash de Python, y
+    cada corrida de validar.py reescribía DIALOGOS.md con una forma distinta (2026-12-09)."""
     S = {frozenset(c) for c in sets if not contradictorias(c)}
+    S = {x for x in S if not any(y < x for y in S)}
     cambio = True
     while cambio:
         cambio = False
         for a in list(S):
             for b in list(S):
-                if a is b or a not in S or b not in S:
+                opuestas = [(k, n) for (k, n, v) in a if (k, n, not v) in b]
+                if len(opuestas) != 1:
                     continue
-                d1, d2 = a - b, b - a
-                if len(d1) == 1 and len(d2) == 1:
-                    (k1, n1, v1), = d1
-                    (k2, n2, v2), = d2
-                    if (k1, n1) == (k2, n2) and v1 != v2:
-                        S -= {a, b}
-                        S.add(a & b)
-                        cambio = True
-        S = {x for x in S if not any(y < x for y in S)}
-    return sorted((tuple(sorted(x, key=lambda c: (c[1], not c[2]))) for x in S), key=len)
+                k, n = opuestas[0]
+                c = frozenset(x for x in a | b if (x[0], x[1]) != (k, n))
+                if contradictorias(c) or any(y <= c for y in S):
+                    continue
+                S = {x for x in S if not c <= x}
+                S.add(c)
+                cambio = True
+    clave_lit = lambda c: (c[1], not c[2], c[0])
+    terminos = [tuple(sorted(x, key=clave_lit)) for x in S]
+    return sorted(terminos, key=lambda t: (len(t), [clave_lit(c) for c in t]))
 
 
 def contradictorias(conds) -> bool:
