@@ -51,6 +51,8 @@ def main() -> None:
     ap.add_argument("anim")
     ap.add_argument("--escala", type=float, default=1.15)
     ap.add_argument("--sufijo", default="cab115")
+    ap.add_argument("--cuello", type=int, help="px del pelo al cuello; por defecto se mide. En los clips de hablar va "
+                    "el del idle de esa dirección (su info.json), así la cabeza no cambia de tamaño al empezar a hablar")
     a = ap.parse_args()
     reg = json.loads((BASE / "registro.json").read_text())
     nombre = f"cris2_{a.anim}"
@@ -58,7 +60,7 @@ def main() -> None:
     imgs = [np.asarray(Image.open(f).convert("RGBA")) for f in fs]
     datos = [cuello(im[..., 3]) for im in imgs]
     # fila del cuello estable: mediana de su distancia a la punta del pelo (la detección cuadro a cuadro tiembla)
-    off = int(np.median([cy - top for top, cy, _ in datos]))
+    off = a.cuello or int(np.median([cy - top for top, cy, _ in datos]))
     alto_cab = max(off, 1)
     rampa = 0.03 * (imgs[0].shape[0])
     pad = int(np.ceil(alto_cab * (a.escala - 1))) + 8

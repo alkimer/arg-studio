@@ -1,242 +1,362 @@
 {
- "idle_D": {
-  "frames": 181,
-  "tam": [
-   472,
-   1140
-  ],
-  "pivote": [
-   0.49047,
-   0.00526
-  ],
-  "video": "cris_v2_idle_down_minimax.mp4",
-  "ciclo": [
-   1,
-   361
-  ],
-  "fps": 12.0
- },
- "walk_D": {
-  "frames": 40,
-  "tam": [
-   364,
-   1160
-  ],
-  "pivote": [
-   0.48901,
-   0.02155
-  ],
-  "video": "cris_v2_walking_down_minimax.mp4",
-  "ciclo": [
-   61,
-   90
-  ],
-  "k": "4/3",
-  "escala": 1.1122
- },
- "idle_DR": {
-  "frames": 1,
-  "tam": [
-   332,
-   1136
-  ],
-  "pivote": [
-   0.5,
-   0.00528
-  ]
- },
- "walk_DR": {
-  "frames": 32,
-  "tam": [
-   420,
-   1168
-  ],
-  "pivote": [
-   0.45238,
-   0.02483
-  ],
-  "video": "cris_v2_walking_drm_a_minimax.mp4",
-  "ciclo": [
-   97,
-   126
-  ],
-  "k": "16/15",
-  "escala": 1.1089
- },
- "idle_R": {
-  "frames": 1,
-  "tam": [
-   252,
-   1140
-  ],
-  "pivote": [
-   0.44444,
-   0.00526
-  ]
- },
- "idle_UR": {
-  "frames": 1,
-  "tam": [
-   344,
-   1136
-  ],
-  "pivote": [
-   0.49709,
-   0.00528
-  ]
- },
- "walk_UR": {
-  "frames": 22,
-  "tam": [
-   380,
-   1160
-  ],
-  "pivote": [
-   0.48816,
-   0.02069
-  ],
-  "video": "cris_v2_walking_urLb12_minimax.mp4",
-  "ciclo": [
-   48,
-   71
-  ],
-  "k": "11/12",
-  "escala": 1.1487
- },
- "idle_U": {
-  "frames": 1,
-  "tam": [
-   356,
-   1140
-  ],
-  "pivote": [
-   0.49438,
-   0.00526
-  ]
- },
- "walk_U": {
-  "frames": 26,
-  "tam": [
-   364,
-   1144
-  ],
-  "pivote": [
-   0.50275,
-   0.00874
-  ],
-  "video": "cris_v2_walking_up_minimax.mp4",
-  "ciclo": [
-   55,
-   93
-  ],
-  "k": "2/3",
-  "escala": 1.1487
- },
- "idle_UL": {
-  "frames": 1,
-  "tam": [
-   344,
-   1136
-  ],
-  "pivote": [
-   0.50291,
-   0.00528
-  ],
-  "espejo_de": "idle_UR"
- },
- "walk_UL": {
-  "frames": 22,
-  "tam": [
-   380,
-   1160
-  ],
-  "pivote": [
-   0.51184,
-   0.02069
-  ],
-  "video": "cris_v2_walking_urLb12_minimax.mp4",
-  "ciclo": [
-   48,
-   71
-  ],
-  "k": "11/12",
-  "escala": 1.1487,
-  "espejo_de": "walk_UR"
- },
- "idle_L": {
-  "frames": 1,
-  "tam": [
-   264,
-   1140
-  ],
-  "pivote": [
-   0.54924,
-   0.00526
-  ]
- },
- "idle_DL": {
-  "frames": 1,
-  "tam": [
-   336,
-   1140
-  ],
-  "pivote": [
-   0.49554,
-   0.00439
-  ]
- },
- "walk_DL": {
-  "frames": 40,
-  "tam": [
-   440,
-   1180
-  ],
-  "pivote": [
-   0.55341,
-   0.03559
-  ],
-  "video": "cris_v2_walking_dlm_a_minimax.mp4",
-  "ciclo": [
-   74,
-   111
-  ],
-  "k": "20/19",
-  "escala": 1.1394
- },
- "walk_R": {
-  "frames": 34,
-  "tam": [
-   592,
-   1140
-  ],
-  "pivote": [
-   0.49324,
-   0.00351
-  ],
-  "video": "cris_v2_walking_right_minimax.mp4",
-  "ciclo": [
-   50,
-   106
-  ],
-  "k": "34/57",
-  "escala": 1.1256
- },
- "walk_L": {
-  "frames": 39,
-  "tam": [
-   628,
-   1140
-  ],
-  "pivote": [
-   0.54936,
-   0.00526
-  ],
-  "video": "cris_v2_walking_left_b1_minimax.mp4",
-  "ciclo": [
-   100,
-   147
-  ],
-  "k": "13/16",
-  "escala": 1.1728
- }
+  "idle_D": {
+    "frames": 181,
+    "tam": [
+      472,
+      1140
+    ],
+    "pivote": [
+      0.49047,
+      0.00526
+    ],
+    "video": "cris_v2_idle_down_minimax.mp4",
+    "ciclo": [
+      1,
+      361
+    ],
+    "fps": 12.0
+  },
+  "walk_D": {
+    "frames": 40,
+    "tam": [
+      364,
+      1160
+    ],
+    "pivote": [
+      0.48901,
+      0.02155
+    ],
+    "video": "cris_v2_walking_down_minimax.mp4",
+    "ciclo": [
+      61,
+      90
+    ],
+    "k": "4/3",
+    "escala": 1.1122
+  },
+  "idle_DR": {
+    "frames": 1,
+    "tam": [
+      332,
+      1136
+    ],
+    "pivote": [
+      0.5,
+      0.00528
+    ]
+  },
+  "walk_DR": {
+    "frames": 32,
+    "tam": [
+      420,
+      1168
+    ],
+    "pivote": [
+      0.45238,
+      0.02483
+    ],
+    "video": "cris_v2_walking_drm_a_minimax.mp4",
+    "ciclo": [
+      97,
+      126
+    ],
+    "k": "16/15",
+    "escala": 1.1089
+  },
+  "idle_R": {
+    "frames": 1,
+    "tam": [
+      252,
+      1140
+    ],
+    "pivote": [
+      0.44444,
+      0.00526
+    ]
+  },
+  "idle_UR": {
+    "frames": 1,
+    "tam": [
+      344,
+      1136
+    ],
+    "pivote": [
+      0.49709,
+      0.00528
+    ]
+  },
+  "walk_UR": {
+    "frames": 22,
+    "tam": [
+      380,
+      1160
+    ],
+    "pivote": [
+      0.48816,
+      0.02069
+    ],
+    "video": "cris_v2_walking_urLb12_minimax.mp4",
+    "ciclo": [
+      48,
+      71
+    ],
+    "k": "11/12",
+    "escala": 1.1487
+  },
+  "idle_U": {
+    "frames": 1,
+    "tam": [
+      356,
+      1140
+    ],
+    "pivote": [
+      0.49438,
+      0.00526
+    ]
+  },
+  "walk_U": {
+    "frames": 26,
+    "tam": [
+      364,
+      1144
+    ],
+    "pivote": [
+      0.50275,
+      0.00874
+    ],
+    "video": "cris_v2_walking_up_minimax.mp4",
+    "ciclo": [
+      55,
+      93
+    ],
+    "k": "2/3",
+    "escala": 1.1487
+  },
+  "idle_UL": {
+    "frames": 1,
+    "tam": [
+      344,
+      1136
+    ],
+    "pivote": [
+      0.50291,
+      0.00528
+    ],
+    "espejo_de": "idle_UR"
+  },
+  "walk_UL": {
+    "frames": 22,
+    "tam": [
+      380,
+      1160
+    ],
+    "pivote": [
+      0.51184,
+      0.02069
+    ],
+    "video": "cris_v2_walking_urLb12_minimax.mp4",
+    "ciclo": [
+      48,
+      71
+    ],
+    "k": "11/12",
+    "escala": 1.1487,
+    "espejo_de": "walk_UR"
+  },
+  "idle_L": {
+    "frames": 1,
+    "tam": [
+      264,
+      1140
+    ],
+    "pivote": [
+      0.54924,
+      0.00526
+    ]
+  },
+  "idle_DL": {
+    "frames": 1,
+    "tam": [
+      336,
+      1140
+    ],
+    "pivote": [
+      0.49554,
+      0.00439
+    ]
+  },
+  "walk_DL": {
+    "frames": 40,
+    "tam": [
+      440,
+      1180
+    ],
+    "pivote": [
+      0.55341,
+      0.03559
+    ],
+    "video": "cris_v2_walking_dlm_a_minimax.mp4",
+    "ciclo": [
+      74,
+      111
+    ],
+    "k": "20/19",
+    "escala": 1.1394
+  },
+  "walk_R": {
+    "frames": 34,
+    "tam": [
+      592,
+      1140
+    ],
+    "pivote": [
+      0.49324,
+      0.00351
+    ],
+    "video": "cris_v2_walking_right_minimax.mp4",
+    "ciclo": [
+      50,
+      106
+    ],
+    "k": "34/57",
+    "escala": 1.1256
+  },
+  "walk_L": {
+    "frames": 39,
+    "tam": [
+      628,
+      1140
+    ],
+    "pivote": [
+      0.54936,
+      0.00526
+    ],
+    "video": "cris_v2_walking_left_b1_minimax.mp4",
+    "ciclo": [
+      100,
+      147
+    ],
+    "k": "13/16",
+    "escala": 1.1728
+  },
+  "talk_DL_b": {
+    "frames": 38,
+    "tam": [
+      348,
+      1140
+    ],
+    "pivote": [
+      0.51293,
+      0.00439
+    ],
+    "video": "cris_v2_talk_DL_b_minimax.mp4",
+    "ciclo": [
+      34,
+      108
+    ],
+    "fps": 12.0
+  },
+  "talk_DL_c": {
+    "frames": 51,
+    "tam": [
+      528,
+      1144
+    ],
+    "pivote": [
+      0.51042,
+      0.00524
+    ],
+    "video": "cris_v2_talk_DL_c_minimax.mp4",
+    "ciclo": [
+      6,
+      106
+    ],
+    "fps": 12.0
+  },
+  "talk_DL_a": {
+    "frames": 58,
+    "tam": [
+      364,
+      1140
+    ],
+    "pivote": [
+      0.50962,
+      0.00439
+    ],
+    "video": "cris_v2_talk_DL_a2_minimax.mp4",
+    "ciclo": [
+      6,
+      120
+    ],
+    "fps": 12.0
+  },
+  "talk_D": {
+    "frames": 36,
+    "tam": [
+      380,
+      1140
+    ],
+    "pivote": [
+      0.49605,
+      0.00526
+    ],
+    "video": "cris_v2_talk_D_minimax.mp4",
+    "ciclo": [
+      16,
+      86
+    ],
+    "fps": 12.0
+  },
+  "talk_UR": {
+    "frames": 61,
+    "tam": [
+      372,
+      1140
+    ],
+    "pivote": [
+      0.50269,
+      0.00526
+    ],
+    "video": "cris_v2_talk_UR_minimax.mp4",
+    "ciclo": [
+      6,
+      126
+    ],
+    "fps": 12.0
+  },
+  "talk_UL": {
+    "frames": 61,
+    "tam": [
+      372,
+      1140
+    ],
+    "pivote": [
+      0.49731,
+      0.00526
+    ],
+    "video": "cris_v2_talk_UR_minimax.mp4",
+    "ciclo": [
+      6,
+      126
+    ],
+    "fps": 12.0,
+    "espejo_de": "talk_UR"
+  },
+  "talk_U": {
+    "frames": 56,
+    "tam": [
+      392,
+      1140
+    ],
+    "pivote": [
+      0.50255,
+      0.00526
+    ],
+    "video": "cris_v2_talk_U2_minimax.mp4",
+    "ciclo": [
+      6,
+      116
+    ],
+    "fps": 12.0
+  }
 }

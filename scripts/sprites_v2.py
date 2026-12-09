@@ -69,6 +69,22 @@ IDLE_ANIMADO: dict[str, tuple[str, int, int, int]] = {
     "D": ("cris_v2_idle_down_minimax.mp4", 1, 361, 2),   # un cuadro de cada dos (12 fps): pesa la mitad
 }
 
+# hablar: clips cortos que empiezan y terminan en la pose quieta; en Unity, el estado Talk_<D> es un Blend Tree con
+# todos y HablaAlAzar.cs elige uno al azar cada vez que termina el anterior (2026-12-09).
+# nombre: (dirección, video, primer cuadro 1-based, último cuadro, paso)
+HABLA: dict[str, tuple[str, str, int, int, int]] = {
+    # ~~talk_DL_a (cris_v2_talk_DL_a_minimax.mp4)~~ — descartado: MiniMax puso el fondo negro en la mitad de los cuadros
+    "talk_DL_a": ("DL", "cris_v2_talk_DL_a2_minimax.mp4", 6, 120, 2),   # habla tranquilo, asiente, manos quietas
+    "talk_DL_b": ("DL", "cris_v2_talk_DL_b_minimax.mp4", 34, 108, 2),   # explica con la mano, palma arriba
+    "talk_DL_c": ("DL", "cris_v2_talk_DL_c_minimax.mp4", 6, 106, 2),    # se encoge de hombros, sonríe
+    # un solo clip que se repite (2026-12-09): de frente (charla con Wipi), de espaldas y diagonal arriba-derecha.
+    # UL sale de espejar talk_UR con scripts/espejar_diagonal.py, igual que la caminata.
+    "talk_D": ("D", "cris_v2_talk_D_minimax.mp4", 16, 86, 2),            # habla a cámara, asiente
+    # ~~talk_U (cris_v2_talk_U_minimax.mp4)~~ — descartado: fondo negro en casi todos los cuadros
+    "talk_U": ("U", "cris_v2_talk_U2_minimax.mp4", 6, 116, 2),          # de espaldas: solo cabeza y hombros
+    "talk_UR": ("UR", "cris_v2_talk_UR_minimax.mp4", 6, 126, 2),         # de espaldas: cabeza y un gesto de la mano
+}
+
 
 def leer(video: str) -> np.ndarray:
     p = MEDIA / video
@@ -90,13 +106,14 @@ def leer_interpolado(video: str, ini: int, k: Fraction, n: int) -> np.ndarray:
     return np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)[:n]
 
 
-def igualar_color(cuadros: list[np.ndarray], ref: np.ndarray) -> list[np.ndarray]:
+def igualar_color(cuadros: list[np.ndarray], ref: np.ndarray, base: list[np.ndarray] | None = None) -> list[np.ndarray]:
     """Ganancia y desplazamiento por canal para que la media y el desvío del ciclo (píxeles opacos) sean los del
-    primer cuadro. Una sola corrección para todo el ciclo: no parpadea."""
+    primer cuadro. Una sola corrección para todo el ciclo: no parpadea. `base`: cuadros de los que se mide el clip
+    (por defecto todos); en el habla, solo el primero, que es la misma pose que `ref`."""
     def stats(imgs):
         px = np.concatenate([i[..., :3][i[..., 3] > 200].astype(np.float32) for i in imgs])
         return px.mean(0), px.std(0)
-    m_c, s_c = stats(cuadros)
+    m_c, s_c = stats(base or cuadros)
     m_r, s_r = stats([ref])
     g = s_r / np.maximum(s_c, 1)
     out = []
@@ -170,6 +187,19 @@ def generar(d: str, que: set[str]) -> dict:
             res[f"idle_{d}"] = {**exportar(f"cris2_idle_{d}", cuadros, (cx0, suela0)), "video": v, "ciclo": [a, a + n - 1], "fps": 24 / paso}
         else:
             res[f"idle_{d}"] = exportar(f"cris2_idle_{d}", [idle], (cx, suela))
+    for nombre, (dh, v, a, b, paso) in HABLA.items():
+        if dh != d or nombre not in que:
+            continue
+        G = leer(v)
+        t0, b0, _ = medidas(quitar_verde(G[0]))
+        s0 = ALTO / (b0 - t0)
+        cuadros = [escalar(quitar_verde(f), s0) for f in G[a - 1:b:paso]]
+        _, suela0, cx0 = medidas(escalar(quitar_verde(G[0]), s0))
+        # color: el primer cuadro (la pose quieta) igual al Idle de Unity, que ya pasó por paleta_v2.py
+        ref = SALIDA / f"cris2_idle_{d}_cab115/cris2_idle_{d}_cab115_00.png"
+        ref_img = np.asarray(Image.open(ref).convert("RGBA")) if ref.exists() else idle
+        cuadros = igualar_color(cuadros, ref_img, base=cuadros[:1])
+        res[nombre] = {**exportar(f"cris2_{nombre}", cuadros, (cx0, suela0)), "video": v, "ciclo": [a, b], "fps": 24 / paso}
     if f"walk_{d}" in que and largo:
         if k == 1:
             crudos = F[ini - 1:ini - 1 + largo]
@@ -188,12 +218,12 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("anims", nargs="*", help="walk_D, idle_R… (por defecto todas)")
     args = ap.parse_args()
-    todas = {f"{t}_{d}" for d in CICLOS for t in ("idle", "walk")}
+    todas = {f"{t}_{d}" for d in CICLOS for t in ("idle", "walk")} | set(HABLA)
     que = set(args.anims) or todas
     registro = SALIDA / "registro.json"
     reg = json.loads(registro.read_text()) if registro.exists() else {}
     for d in CICLOS:
-        if any(q.endswith(f"_{d}") for q in que):
+        if any(q.endswith(f"_{d}") or HABLA.get(q, ("",))[0] == d for q in que):
             reg.update(generar(d, que))
     registro.write_text(json.dumps(reg, indent=2, ensure_ascii=False) + "\n")
 

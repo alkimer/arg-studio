@@ -1,0 +1,3 @@
+{
+  "prompt": "Relight solely the exact wooden chair in image 1 so that it matches the dark matte wood of the table in image 2. Match image 1 exactly in geometry and canvas registration: same orientation, seat location, every upright, slat, gap, brace and foot, same full portrait framing, identical edge coordinates. Change only the light and color. Dim vivid orange reflections substantially, reduce saturation, preserve worn warm medium brown wood grain, cool-neutral fill in shadows, modest amber kiss on upper edges. Keep natural color and visibility at dusk, no near-black crushing. Single isolated chair on a transparent alpha canvas. No cast shadow, no new objects."
+}
