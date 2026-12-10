@@ -56,7 +56,9 @@ def main() -> None:
     a = ap.parse_args()
     reg = json.loads((BASE / "registro.json").read_text())
     nombre = f"cris2_{a.anim}"
-    fs = sorted((BASE / nombre).glob(f"{nombre}_[0-9]*.png"))
+    # Orden NUMÉRICO: con orden alfabético, más de 100 cuadros quedan 10, 100…109, 11… y la animación salta
+    # (pasó con el idle de frente, 181 cuadros, 2026-12-09).
+    fs = sorted((BASE / nombre).glob(f"{nombre}_[0-9]*.png"), key=lambda f: int(f.stem.rsplit("_", 1)[1]))
     imgs = [np.asarray(Image.open(f).convert("RGBA")) for f in fs]
     datos = [cuello(im[..., 3]) for im in imgs]
     # fila del cuello estable: mediana de su distancia a la punta del pelo (la detección cuadro a cuadro tiembla)

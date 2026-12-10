@@ -51,7 +51,7 @@ proyecto"**, y los verbos viven en una subsección adentro. `§10` obligaba a bu
 
 ## Antes de tocar `gdd/` o `output/`
 
-`python3 scripts/validar.py` — 11 validaciones, y regenera `gdd/RELACIONES.md`, `gdd/ESTADO.md` y
+`python3 scripts/validar.py` — 12 validaciones, y regenera `gdd/RELACIONES.md`, `gdd/ESTADO.md` y
 `gdd/DIALOGOS.md`, que **nunca se editan a mano**. Corre solo en un hook PostToolUse y en el pre-commit.
 
 ## Diálogos: precondiciones y saberes (autor, 2026-11-27)

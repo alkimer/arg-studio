@@ -18,7 +18,9 @@ import numpy as np
 from PIL import Image
 
 BASE = Path(__file__).resolve().parent.parent / "output/personajes/npc_tocho/animaciones_v2"
-REF = {"traje": [39, 39, 35], "camisa": [211, 201, 190], "piel": [187, 132, 101]}   # tocho_idle_00 (aprobado)
+# El traje va al tono de la caminata de frente (autor, 2026-12-09: «ese más oscuro es el color que me gusta»);
+# antes era [39, 39, 35], el de tocho_idle_00. Camisa y piel siguen con tocho_idle_00 (aprobado).
+REF = {"traje": [30, 35, 33], "camisa": [211, 201, 190], "piel": [187, 132, 101]}
 DIRS = ["D", "DR", "R", "UR", "U", "UL", "L", "DL"]
 
 

@@ -633,6 +633,29 @@ def gen_estado(reg: dict) -> str:
 
 
 # ─────────────────────────────────────────────────────────── main
+def val_escenas_duplicadas() -> None:
+    """Escenas de Unity grabadas con copias de sí mismas (más de un GameEngine).
+
+    La ventana Differences de Unity Version Control (collab-proxy 2.13.6) metía en
+    la escena abierta dos copias de la escena que comparaba, cada vez que se
+    refrescaba; al guardar, las copias quedaban en disco (2026-12-07 a 12-09).
+    En Unity lo frena Assets/ARG2026/Scripts/Editor/GuardiaEscenasVersionControl.cs;
+    esto lo detecta en disco por si algo se escapa.
+    """
+    try:
+        import dialogos
+        escenas = dialogos.ASSETS / "ARG2026" / "Scenes"
+    except Exception:
+        return
+    if not escenas.exists():
+        return
+    for f in sorted(escenas.glob("*.unity")):
+        n = len(re.findall(r"^  m_Name: GameEngine$", f.read_text(encoding="utf-8", errors="ignore"), re.M))
+        if n > 1:
+            err(f"Unity: {f.name} tiene {n} GameEngine (copias fantasma de la escena). No la subas a Version "
+                f"Control: limpiala dejando la tanda original (ver la memoria escenas-fantasma-recarga-dominio).")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="Valida el GDD y regenera los índices.")
     ap.add_argument("--check", action="store_true", help="solo valida, no escribe")
@@ -654,6 +677,7 @@ def main() -> int:
     val_json_produccion(reg, idx)
     val_meta(reg)
     val_versionado_prompts()
+    val_escenas_duplicadas()
 
     # Diálogos de Unity (opcional: solo si el proyecto de Unity está en esta máquina).
     dlg = None
