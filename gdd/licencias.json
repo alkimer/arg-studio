@@ -144,6 +144,31 @@
       "estado": "reemplazar",
       "alerta": "🔴 NonCommercial: no se puede usar en el juego que se vende. Sirve de provisorio; antes de publicar hay que cambiarlo por un clic CC0/CC BY (o grabar uno propio).",
       "nota": "El autor lo pidió para el switch POWER del amplificador del HUD. Original: un solo clic de llave de luz (Zoom H4n, mono, 0,454 s, 48 kHz 24 bit). Se recortaron los silencios: queda de 145 a 270 ms del original (el golpe y su cola, sin el roce previo), fundido de entrada 1 ms y de salida 15 ms, 16 bit mono; dura 0,125 s. sha256 del archivo en Unity: 7982743ddabb4a9b46f10d399cb5c2aeca726172f108a4413c95b7c1f2909ce5."
+    },
+    {
+      "id": "LIC-007",
+      "fecha": "2026-12-11",
+      "tipo": "sonido",
+      "titulo": "error.mp3",
+      "autor": "saha213131",
+      "autor_url": "https://freesound.org/people/saha213131/",
+      "fuente": "Freesound",
+      "url": "https://freesound.org/s/672085/",
+      "licencia": "CC0 1.0",
+      "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "atribucion_obligatoria": false,
+      "uso_comercial": true,
+      "texto_creditos": "\"error.mp3\" by saha213131 (freesound.org), CC0",
+      "archivo_original": "~/Downloads/672085__saha213131__error.mp3",
+      "sha256": "f0619e99a0de4a580778f0b61a81115a119ab32855ac38d79e029357b3578312",
+      "usado_en": [
+        "ARG2026/Assets/ARG2026/Audio/SFX/plataforma_error.mp3",
+        "Morgue: cutscene «Luz roja: error» (plataforma sin las condiciones para el verde)"
+      ],
+      "modificado": false,
+      "estado": "ok",
+      "alerta": null,
+      "nota": "Sonido de error de la plataforma de la morgue cuando la luz queda en rojo; reemplaza al zumbido sintetizado. Se repite una vez por cada destello rojo."
     }
   ]
 }
