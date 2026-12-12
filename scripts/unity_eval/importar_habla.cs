@@ -72,7 +72,7 @@ System.Action<string, string[], int[], float[], float[], float> Habla = (dir, no
 };
 
 // <<LLAMADAS>>
-Habla("D", new[]{"cris2_talk_D_cab115"}, new[]{36}, new[]{0.49605f}, new[]{0.00512f}, 12f);
+Habla("D", new[]{"cris2_talk_D_cab115", "cris2_talk_D_b_cab115"}, new[]{36, 47}, new[]{0.49605f, 0.49866f}, new[]{0.00512f, 0.00342f}, 12f);   // 2026-12-12: + talk_D_b, más sutil; se alternan
 Habla("U", new[]{"cris2_talk_U_cab115"}, new[]{56}, new[]{0.50255f}, new[]{0.00512f}, 12f);
 Habla("UR", new[]{"cris2_talk_UR_cab115"}, new[]{61}, new[]{0.50269f}, new[]{0.00512f}, 12f);
 Habla("UL", new[]{"cris2_talk_UL_cab115"}, new[]{61}, new[]{0.49731f}, new[]{0.00512f}, 12f);

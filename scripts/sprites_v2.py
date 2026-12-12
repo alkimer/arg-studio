@@ -83,6 +83,9 @@ HABLA: dict[str, tuple[str, str, int, int, int]] = {
     # ~~talk_U (cris_v2_talk_U_minimax.mp4)~~ — descartado: fondo negro en casi todos los cuadros
     "talk_U": ("U", "cris_v2_talk_U2_minimax.mp4", 6, 116, 2),          # de espaldas: solo cabeza y hombros
     "talk_UR": ("UR", "cris_v2_talk_UR_minimax.mp4", 6, 126, 2),         # de espaldas: cabeza y un gesto de la mano
+    # 2026-12-12: segundo clip de frente, más sutil (labios apenas, hombros con la respiración); se alterna con talk_D.
+    # La cara del video no vuelve exacta a la pose del cuadro 1: se cierra con un fundido de 3 cuadros al primero.
+    "talk_D_b": ("D", "cris_v2_talk_D2_minimax.mp4", 11, 97, 2, 3),
 }
 
 
@@ -187,13 +190,18 @@ def generar(d: str, que: set[str]) -> dict:
             res[f"idle_{d}"] = {**exportar(f"cris2_idle_{d}", cuadros, (cx0, suela0)), "video": v, "ciclo": [a, a + n - 1], "fps": 24 / paso}
         else:
             res[f"idle_{d}"] = exportar(f"cris2_idle_{d}", [idle], (cx, suela))
-    for nombre, (dh, v, a, b, paso) in HABLA.items():
+    for nombre, (dh, v, a, b, paso, *resto) in HABLA.items():
+        fundido = resto[0] if resto else 0   # cuadros extra que funden el último con el primero, para que empalme
         if dh != d or nombre not in que:
             continue
         G = leer(v)
         t0, b0, _ = medidas(quitar_verde(G[0]))
         s0 = ALTO / (b0 - t0)
         cuadros = [escalar(quitar_verde(f), s0) for f in G[a - 1:b:paso]]
+        ultimo, primero = cuadros[-1].astype(np.float32), cuadros[0].astype(np.float32)
+        for i in range(1, fundido + 1):
+            t = i / (fundido + 1)
+            cuadros.append(((1 - t) * ultimo + t * primero).round().astype(np.uint8))
         _, suela0, cx0 = medidas(escalar(quitar_verde(G[0]), s0))
         # color: el primer cuadro (la pose quieta) igual al Idle de Unity, que ya pasó por paleta_v2.py
         ref = SALIDA / f"cris2_idle_{d}_cab115/cris2_idle_{d}_cab115_00.png"

@@ -358,5 +358,22 @@
       116
     ],
     "fps": 12.0
+  },
+  "talk_D_b": {
+    "frames": 47,
+    "tam": [
+      372,
+      1136
+    ],
+    "pivote": [
+      0.49866,
+      0.00352
+    ],
+    "video": "cris_v2_talk_D2_minimax.mp4",
+    "ciclo": [
+      11,
+      97
+    ],
+    "fps": 12.0
   }
 }

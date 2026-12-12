@@ -5167,6 +5167,22 @@
       "imagenes": [
         "output/personajes/npc_tocho/animaciones_v2/cris2_talk_UR/cris2_talk_UR_preview.gif"
       ]
+    },
+    {
+      "id": "npc_tocho__hablar_de_frente_sutil_intro_de_la_morgu",
+      "fecha": "2026-12-12",
+      "etiqueta": "hablar de frente, sutil (intro de la morgue)",
+      "herramienta": "aimlapi",
+      "modelo": "minimax/h3-lite",
+      "parametros": "{\"image_url\":\"cris_idle_D_verde\",\"last_image_url\":\"cris_idle_D_verde\",\"resolution\":\"768P\",\"duration\":6,\"ratio\":\"adaptive\"}",
+      "prompt": "2D hand-painted game character animation. The background is a perfectly flat solid chroma green (#00FF00) for the WHOLE video, every single frame, never black, never dark, never changing. The man stands facing the viewer and talks quietly and calmly, looking toward the camera. VERY SUBTLE movement: his lips move softly and only slightly as he murmurs short words, small mouth openings, no big jaw movement. His head stays almost still, at most a tiny tilt; his shoulders rise and fall gently with his breathing. No nodding, no gestures: his arms hang relaxed at his sides and his hands stay still. His body stays planted: feet do not move, he does not walk, he does not turn. At the end he closes his mouth and returns to exactly the same standing pose and the same closed-mouth expression as the first frame. Same clothes, same torn trouser knee, same colors and soft even lighting as the first frame. Locked static camera, no zoom, no pan. No floor, no shadow, no other people, no text.",
+      "estado": "generado",
+      "nota": "Clip Talk_D_b: cuadros 11–97 a 12 fps + fundido de 3 cuadros al primero (3,9 s); se alterna con Talk_D. Video: cris_walk_media/cris_v2_talk_D2_minimax.mp4",
+      "job": "01a26abf-12c4-7589-b101-d95604e99cc1",
+      "costo": "0.168",
+      "imagenes": [
+        "output/personajes/npc_tocho/animaciones_v2/cris2_talk_D_b/cris2_talk_D_b_preview.gif"
+      ]
     }
   ]
 }

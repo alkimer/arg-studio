@@ -1,0 +1,10 @@
+{
+ "origen": "cris2_talk_D_b",
+ "escala": 1.15,
+ "pad_arriba": 32,
+ "pivote": [
+  0.49866,
+  0.00342
+ ],
+ "cuello_desde_arriba": 136
+}
