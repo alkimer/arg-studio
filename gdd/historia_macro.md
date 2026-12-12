@@ -420,6 +420,7 @@ siguen en pie:
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-12-12 — **Teléfono de lo de Jim: Cristian pasa por detrás (autor):** el teléfono público estaba en la capa Default, que siempre se dibuja debajo de Cristian. Pasó a la capa Personajes (orden −225) y el SortingMap del exterior tiene un límite nuevo en la base del teléfono (y = −1,6): arriba Cristian queda detrás, abajo delante. Las escalas no cambiaron.
 - 2026-12-12 — **Efectos de sonido a la mitad y caminata vertical más rápida en lo de Jim (autor):** el volumen por defecto de los efectos (Settings Manager de AC) baja de 0,9 a 0,45. En `CasaJimInterior` la caminata hacia arriba y hacia abajo usa el factor vertical de escena 0,35, como el frente de la casa de los padres (el global sigue en 0,2).
 - 2026-12-11 — **Lo de Jim: Cristian no camina sobre la mesa, la moto ni el perro (autor):** el piso caminable termina en el frente de la mesa y de la moto (antes quedaba una franja por encima de la mesa, donde están sentados Jim y Frames, y otra detrás de la moto). El hueco del perro se agrandó un poco. Los Markers de estantería, estante de radios, banco y moto pasaron adelante (Cristian los mira desde el frente), y el hotspot de Ray se movió encima del perro (estaba sobre el piso vacío, a la derecha).
 - 2026-12-11 — **Papá ya no dice que mamá está «en el Negocio» (autor):** no se entendía. A «¿Y mamá?» responde «Recién salió a hacer las compras para la cena.» / «She just went out to buy groceries for dinner.». El resto de la charla queda igual.
