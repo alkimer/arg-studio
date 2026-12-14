@@ -13,6 +13,9 @@ para cualquier IA que trabaje sobre arg-studio.
 | **Proyecto de Blender** | `~/Documents/BlenderProjects/intros/<id>/` (con su `media/`) | **Blender es la fuente de verdad** del texto en pantalla y del montaje |
 | **Exports** | `~/Documents/BlenderProjects/exports/<id>/` | nunca se pisan: llevan variante, idioma y fecha |
 
+Una IA que entra directo por `~/Documents/BlenderProjects/` no ve este repo: por eso ahí (y en su `intros/`) hay un
+`AGENTS.md`, con un `CLAUDE.md` que lo importa, que la manda a este registro y a este manual (2026-12-14).
+
 **Excepción: la V2.** Sus .blend siguen sueltos en `BlenderProjects/` (`INTRO VERSION 2 - *.blend`)
 y sus scripts en `output/cinematicas/`. No se mueven: 72 tiras apuntan a `intro_media/` con rutas
 relativas y moverlos las rompe. El registro apunta a donde están.
