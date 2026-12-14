@@ -169,6 +169,33 @@
       "estado": "ok",
       "alerta": null,
       "nota": "Sonido de error de la plataforma de la morgue cuando la luz queda en rojo; reemplaza al zumbido sintetizado. Se repite una vez por cada destello rojo."
+    },
+    {
+      "id": "LIC-008",
+      "fecha": "2026-12-14",
+      "tipo": "sonido",
+      "titulo": "Pisadas, murciélagos, ratas y tono de nave de la iglesia (generados)",
+      "autor": "Generado con ElevenLabs (eleven_text_to_sound_v3)",
+      "autor_url": null,
+      "fuente": "ElevenLabs",
+      "url": "https://elevenlabs.io/app/flows/iizCajUIEAwTcEp2LwFu",
+      "licencia": "Términos de ElevenLabs según el plan de la cuenta",
+      "licencia_url": "https://elevenlabs.io/terms-of-use",
+      "atribucion_obligatoria": null,
+      "uso_comercial": null,
+      "texto_creditos": "Sound effects generated with ElevenLabs",
+      "archivo_original": "output/audio/iglesia_interior/elevenlabs_secos/",
+      "sha256": null,
+      "usado_en": [
+        "ARG2026/Assets/ARG2026/Audio/SFX/Iglesia/paso_iglesia_01..05.wav",
+        "ARG2026/Assets/ARG2026/Audio/Ambiente/Iglesia/iglesia_bicho_*.wav",
+        "ARG2026/Assets/ARG2026/Audio/Ambiente/iglesia_interior_tono_loop.wav",
+        "IglesiaLopezLecubeInterior: entrada, «Ambiente nave», cutscene «Bichos al azar»"
+      ],
+      "modificado": true,
+      "estado": "falta_dato",
+      "alerta": "🟠 Se generaron con la cuenta en plan gratis (ElevenLabs cortó por el límite por minuto del plan free). El plan gratis no incluye licencia comercial y pide atribución. Antes de publicar: regenerarlos o confirmarlos con un plan pago (Starter o superior), o reemplazarlos.",
+      "nota": "Eco agregado con scripts/reverb_iglesia.py (respuesta al impulso sintética, propia)."
     }
   ]
 }
