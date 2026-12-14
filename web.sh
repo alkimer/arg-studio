@@ -57,7 +57,7 @@ URL="http://127.0.0.1:$PUERTO"
 if [ "$ABRIR" = 1 ]; then
   (
     for _ in $(seq 1 40); do
-      if curl -s -o /dev/null --max-time 1 "$URL/api/todo" 2>/dev/null; then
+      if curl -s -o /dev/null --max-time 1 "$URL/api/ping" 2>/dev/null; then
         command -v open >/dev/null && open "$URL" || echo "  abrí $URL a mano"
         exit 0
       fi

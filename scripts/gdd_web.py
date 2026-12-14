@@ -1568,6 +1568,10 @@ class H(BaseHTTPRequestHandler):
         queda muda: eso es lo que hace un bug indepurable."""
         try:
             super().handle_one_request()
+        except (BrokenPipeError, ConnectionResetError):
+            # el cliente cortó antes de la respuesta (pestaña cerrada, recarga, un curl
+            # con timeout): no hay a quién contestarle y no es un error del visor
+            self.close_connection = True
         except Exception as e:  # noqa: BLE001
             import traceback
             tb = traceback.format_exc()
@@ -1684,6 +1688,8 @@ class H(BaseHTTPRequestHandler):
             return self._archivo(WEB / "index.html", "text/html; charset=utf-8")
         if u.path == "/app.js":
             return self._archivo(WEB / "app.js", "text/javascript; charset=utf-8")
+        if u.path == "/api/ping":   # liviano: lo usa web.sh para saber cuándo abrir el navegador
+            return self._json({"ok": True})
         if u.path == "/api/todo":
             return self._json(resumen())
         if u.path == "/api/entidad":
