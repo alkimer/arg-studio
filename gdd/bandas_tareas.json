@@ -15,52 +15,62 @@
     {
       "id": "T-002",
       "fecha": "2026-11-04",
-      "hecha": false,
+      "hecha": true,
       "comentarios": [],
       "titulo": "Sprite del parlante y su animación",
       "detalle": "Tres estados que se vean distintos: Kelin (pulso prolijo, de plástico), apagado y música real (se mueve con ganas). Lados múltiplos de 4 y CompressedHQ; sin iluminación marcada (L-007).",
       "area": "arte",
-      "fase": "rebanada vertical"
+      "fase": "rebanada vertical",
+      "hecha_el": "2026-12-14",
+      "editado": "2026-12-14"
     },
     {
       "id": "T-003",
       "fecha": "2026-11-04",
-      "hecha": false,
+      "hecha": true,
       "comentarios": [],
       "titulo": "Reproductor: diseño visual",
       "detalle": "Cómo se ve el reproductor de Cristian: carcasa, pantallita, botones y dónde va el QR de la banda que suena. MP3 y MP4 son el mismo aparato (item_mp3).",
       "area": "arte",
-      "fase": "rebanada vertical"
+      "fase": "rebanada vertical",
+      "hecha_el": "2026-12-14",
+      "editado": "2026-12-14"
     },
     {
       "id": "T-004",
       "fecha": "2026-11-04",
-      "hecha": false,
+      "hecha": true,
       "comentarios": [],
       "titulo": "Reproductor: funcionamiento",
       "detalle": "Botones, menú, elegir tema, play y stop. Probar primero con el Menu Manager de Adventure Creator antes de escribir código propio; elegir de una lista que crece seguramente pida un script chico.",
       "area": "juego",
-      "fase": "rebanada vertical"
+      "fase": "rebanada vertical",
+      "hecha_el": "2026-12-14",
+      "editado": "2026-12-14"
     },
     {
       "id": "T-005",
       "fecha": "2026-11-04",
-      "hecha": false,
+      "hecha": true,
       "comentarios": [],
       "titulo": "Animación de usar el reproductor con el parlante",
       "detalle": "El rayo, el efecto y el cambio de música. Ítem de inventario sobre el hotspot, resuelto con un ActionList.",
       "area": "arte",
-      "fase": "rebanada vertical"
+      "fase": "rebanada vertical",
+      "hecha_el": "2026-12-14",
+      "editado": "2026-12-14"
     },
     {
       "id": "T-006",
       "fecha": "2026-11-04",
-      "hecha": false,
+      "hecha": true,
       "comentarios": [],
       "titulo": "Hotspot del parlante",
       "detalle": "Respuestas a Mirar, Usar, Hablar, Patear en el estilo ácido de siempre, y qué dice Cristian si le aplica otro ítem.",
       "area": "juego",
-      "fase": "rebanada vertical"
+      "fase": "rebanada vertical",
+      "hecha_el": "2026-12-14",
+      "editado": "2026-12-14"
     },
     {
       "id": "T-007",
@@ -70,7 +80,9 @@
       "titulo": "Estado y guardado de cada parlante",
       "detalle": "Variable por parlante: Kelin, música real o nada, y qué tema. Remember Animator y Remember Hotspot para que Kelin no vuelva al salir y entrar.",
       "area": "juego",
-      "fase": "rebanada vertical"
+      "fase": "rebanada vertical",
+      "hecha_el": "",
+      "editado": "2026-12-14"
     },
     {
       "id": "T-008",

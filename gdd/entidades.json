@@ -106,7 +106,8 @@
       "personajes": [
         "npc_tocho",
         "npc_wip"
-      ]
+      ],
+      "imagen": "output/escenarios/esc_iglesia_lopez_lecube/iglesia-exterior-06-cartel-turistico-y-bandera-sin-viento.png"
     },
     "esc_la_tapera": {
       "nombre": "La tapera de Palito",
@@ -227,11 +228,12 @@
         "pz_entrar_a_la_casa",
         "pz_el_camioncito"
       ],
-      "nota": "2026-11-14 (autor): vista de frente. La puerta de entrada: se entra con llave. Se puede tocar el timbre, pero Papá Cristian no escucha porque tiene la tele fuertísima. Estacionado afuera, el camioncito de Papá Cristian (Ford 4000 / F-4000 gasolero, blanco, con caja térmica). Walkthrough: gdd/walkthroughs/felipe_sola_v1.md."
+      "nota": "2026-11-14 (autor): vista de frente. La puerta de entrada: se entra con llave. Se puede tocar el timbre, pero Papá Cristian no escucha porque tiene la tele fuertísima. Estacionado afuera, el camioncito de Papá Cristian (Ford 4000 / F-4000 gasolero, blanco, con caja térmica). Walkthrough: gdd/walkthroughs/felipe_sola_v1.md.",
+      "imagen": "output/escenarios/esc_casa_padres_cristian_frente/Worn red pickup at twilight.png"
     },
     "esc_casa_jim_exterior": {
       "nombre": "Lo de Jim — exterior (Felipe Solá)",
-      "imagen": "output/escenarios/esc_casa_jim_exterior/frente-casa-jim-telefono-publico-estante-azul.png",
+      "imagen": "output/escenarios/esc_casa_jim_exterior/frente-casa-jim-telefono-cartel-luz-atardecer.png",
       "estado": "aprobado",
       "locacion_real": true,
       "personajes": [
@@ -262,7 +264,7 @@
       "nombre": "Lo de Jim — pasillo (Felipe Solá)",
       "estado": "aprobado",
       "locacion_real": true,
-      "imagen": "output/escenarios/esc_pasillo_casa_jim/pasillo-casa-jim-mesa-carrete.png",
+      "imagen": "output/escenarios/esc_pasillo_casa_jim/pasillo-casa-jim-atardecer-despues-de-la-lluvia.png",
       "personajes": [
         "npc_tocho",
         "npc_jim",
