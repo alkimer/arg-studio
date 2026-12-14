@@ -407,6 +407,17 @@ ul.plain li { margin: 3px 0; font-size: 13.5px; }
              display: flex; gap: 6px; align-items: baseline; }
 .tarea-com .tarea-meta { margin-left: 0; }
 .tarea-com button.mini { margin-left: auto; padding: 0 6px; font-size: 11px; }
+/* Intros: una fila por variante o export, y la barra del export en curso. */
+.intro-tarjeta { cursor: pointer; }
+.intro-fila { display: grid; grid-template-columns: minmax(0,1fr) auto; column-gap: 10px; align-items: center; padding: 6px 0;
+              border-top: 1px solid var(--line, #8883); }
+.intro-fila .nombre { font-weight: 600; overflow-wrap: anywhere; }
+.intro-fila > .sub { font-size: 11.5px; }
+.intro-fila .sp { grid-column: 2; grid-row: 1 / span 2; display: flex; gap: 4px; }
+.intro-fila.vigente .nombre { color: var(--accent); }
+.intro-export { margin-top: 10px; display: grid; gap: 6px; }
+.progreso { height: 8px; border-radius: 99px; background: var(--line, #8884); overflow: hidden; }
+.progreso > div { height: 100%; background: var(--accent); transition: width .5s; }
 </style>
 </head>
 <body>
@@ -421,6 +432,7 @@ ul.plain li { margin: 3px 0; font-size: 13.5px; }
     <button data-v="items" data-t="Items">Items</button>
     <button data-v="puzzles" data-t="Puzzles">Puzzles</button>
     <button data-v="cinematicas" data-t="Cinemáticas">Cinemáticas</button>
+    <button data-v="intros" data-t="Intros">Intros</button>
     <button data-v="pendientes" data-t="Pendientes">Pendientes</button>
     <button data-v="lecciones" data-t="Lecciones">Lecciones</button>
     <button data-v="bandas" data-t="Bandas">Bandas</button>

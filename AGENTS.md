@@ -13,3 +13,6 @@ entero antes de tocar nada. Lo mínimo:
    o `gdd/debates/`, marcadas 🟡.
 5. **Después de tocar `gdd/`, corré `python3 scripts/validar.py`** y no dejes avisos nuevos.
 6. Si encontrás una contradicción, **avisala**; no elijas un lado por tu cuenta.
+7. **Intros:** hay varias en paralelo (V2, social media…). Antes de tocar una, leé
+   `output/intros/README.md` y buscala en `output/intros/intros.json` (`python3 scripts/intro.py info "<nombre>"`):
+   ahí están su .blend vigente, sus docs y su carpeta de exports. No mezcles archivos entre intros.

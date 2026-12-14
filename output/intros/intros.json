@@ -1,0 +1,26 @@
+{
+  "_nota": "Registro de las intros del juego. Cada IA que trabaje sobre una intro empieza acá: ver output/intros/README.md. Lo gestiona scripts/intro.py y la pestaña Intros del visor; editarlo a mano solo si se respeta el formato.",
+  "blender": "/Applications/Blender.app/Contents/MacOS/Blender",
+  "intros": [
+    {
+      "id": "v2",
+      "nombre": "Intro V2",
+      "alias": ["intro v2", "intro version 2", "intro versión 2", "la intro actual"],
+      "estado": "activa",
+      "descripcion": "Video de fundraising: placas del Evento, la mañana de Cristian, el piano, el cielo de las muertes prematuras, el BAR 27, la morgue y gameplay. Audio en inglés.",
+      "blend_dir": "~/Documents/BlenderProjects",
+      "blend_patron": "INTRO VERSION 2*.blend",
+      "prefijo_variante": "INTRO VERSION 2 - ",
+      "blend_vigente": "INTRO VERSION 2 - parpadeos.blend",
+      "escena": "Edit",
+      "audio": "EN",
+      "export_dir": "~/Documents/BlenderProjects/exports/v2",
+      "exports_anteriores": ["~/Downloads/ARG intro v2*.mp4"],
+      "carpeta": "output/intros/v2",
+      "scripts_dir": "output/cinematicas",
+      "docs": ["output/intros/v2/README.md", "output/intros/v2/guion_y_montaje.md"],
+      "nota": "Los .blend de la V2 se quedan sueltos en BlenderProjects: 72 tiras apuntan a intro_media/ con rutas relativas y moverlos las rompe. Sus scripts de montaje (*_blender.py) quedan en output/cinematicas/, de antes de este registro.",
+      "creada": "2026-11-02"
+    }
+  ]
+}

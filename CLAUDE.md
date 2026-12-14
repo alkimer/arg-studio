@@ -102,6 +102,20 @@ con y sin Charly García) y docs que describían una morgue que no es la de Unit
   Unity Version Control (el 2026-11-30 a las 18:42 se perdió una tarde de escenas sin checkin).
 - **Las otras IA opinan, no escriben canon:** su salida va a `gdd/opiniones/` como 🟡.
 
+## Intros: una carpeta y un .blend vigente por intro (autor, 2026-12-14)
+
+El autor trabaja varias intros en paralelo (la **V2**, una de redes…) para después elegir una.
+**Antes de tocar cualquier intro, leé `output/intros/README.md`.** Lo mínimo:
+
+- **El registro es `output/intros/intros.json`.** Cuando el autor nombra una intro ("exportá la intro
+  social media"), se busca ahí por id, nombre o alias (`python3 scripts/intro.py info "<nombre>"`), y
+  de ahí salen su .blend vigente, su escena, sus docs y su carpeta de exports. No se adivina por fecha.
+- Cada intro tiene lo suyo: docs y scripts en `output/intros/<id>/`, Blender en
+  `BlenderProjects/intros/<id>/`, exports en `BlenderProjects/exports/<id>/`. La V2 es la excepción:
+  sus .blend siguen sueltos en `BlenderProjects/` porque moverlos rompe sus rutas.
+- **Export:** `python3 scripts/intro.py export <id>` o la pestaña **Intros** del visor. **Intro nueva:**
+  `intro.py nueva`. **Variante nueva:** `intro.py variante`, nunca sobrescribir el .blend de otra.
+
 ## Reglas del repo que no son obvias
 
 - **Todo puzzle necesita una motivación lógica y deducible** (autor, 2026-11-18). Antes de proponer

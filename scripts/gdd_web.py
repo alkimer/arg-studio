@@ -32,6 +32,7 @@ from urllib.parse import parse_qs, urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prompts_registro as PR  # noqa: E402  historial de prompts por entidad
+import intro as INTRO  # noqa: E402  las intros: registro, variantes de Blender y exports
 
 REPO = Path(__file__).resolve().parent.parent
 WEB = REPO / "web"
@@ -1452,6 +1453,77 @@ def papelera_listar(limite: int = 50) -> list[dict]:
              "archivos": len(e.get("archivos") or [])} for e in man[-limite:]][::-1]
 
 
+# ───────────────────────────────────────────────────────────── intros
+# Las intros del juego (V2, social media…), cada una con su .blend vigente, sus variantes,
+# su carpeta en el repo y sus exports. La lógica vive en scripts/intro.py; acá solo se expone.
+INTROS_DIR = "output/intros/"
+
+
+def intros_todo() -> dict:
+    reg = INTRO.cargar()
+    out = []
+    for it in reg["intros"]:
+        x = dict(it)
+        x["blend_dir_abs"] = str(INTRO._exp(it["blend_dir"]))
+        x["export_dir_abs"] = str(INTRO._exp(it["export_dir"]))
+        x["variantes"] = INTRO.variantes(it)
+        x["exports"] = INTRO.exports(it)
+        x["export_estado"] = INTRO.estado_export(it)
+        x["archivos"] = INTRO.archivos_repo(it)
+        out.append(x)
+    return {"intros": out, "estados": list(INTRO.ESTADOS)}
+
+
+def intro_doc_path(rel: str) -> Path:
+    p = (REPO / rel).resolve()
+    if not rel.startswith(INTROS_DIR) or p.suffix != ".md":
+        raise ValueError("solo se editan los .md de output/intros/")
+    p.relative_to(REPO / INTROS_DIR)
+    return p
+
+
+def intro_editar(iid: str, datos: dict) -> dict:
+    reg = INTRO.cargar()
+    it = INTRO.buscar(iid, reg)
+    if "estado" in datos and datos["estado"] not in INTRO.ESTADOS:
+        raise ValueError(f"estado inválido: {datos['estado']}")
+    if datos.get("estado") == "descartada" and not (datos.get("nota") or it.get("nota")):
+        raise ValueError("Para descartar una intro escribí el motivo en la nota.")
+    for k in ("nombre", "descripcion", "estado", "nota", "escena", "audio"):
+        if k in datos:
+            it[k] = str(datos[k]).strip()
+    if "alias" in datos:
+        al = datos["alias"]
+        it["alias"] = [a.strip() for a in (al.split(",") if isinstance(al, str) else al) if a.strip()]
+    INTRO.guardar(reg)
+    return it
+
+
+def intro_abrir(iid: str, que: str, path: str = "") -> dict:
+    """Abre en la Mac (Finder o Blender) solo rutas que pertenecen a la intro."""
+    it = INTRO.buscar(iid)
+    if que == "blend":
+        nombres = {v["archivo"] for v in INTRO.variantes(it)}
+        if path not in nombres:
+            raise ValueError("ese .blend no es de esta intro")
+        cmd = ["open", "-a", "Blender", str(INTRO._exp(it["blend_dir"]) / path)]
+    elif que == "carpeta_blender":
+        cmd = ["open", str(INTRO._exp(it["blend_dir"]))]
+    elif que == "exports":
+        cmd = ["open", str(INTRO._exp(it["export_dir"]))]
+    elif que == "repo":
+        cmd = ["open", str(REPO / it["carpeta"])]
+    elif que == "export":
+        p = INTRO.export_permitido(it, path)
+        if not p:
+            raise ValueError("ese archivo no es un export de esta intro")
+        cmd = ["open", "-R", str(p)]
+    else:
+        raise ValueError(f"no sé abrir «{que}»")
+    subprocess.Popen(cmd)
+    return {"ok": True}
+
+
 # ───────────────────────────────────────────────────────────── servidor
 class H(BaseHTTPRequestHandler):
     server_version = "gdd-web"
@@ -1542,6 +1614,41 @@ class H(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(b)
 
+    def _video_externo(self, p: Path):
+        """Un export de intro vive fuera del repo y pesa >100 MB: se sirve por rangos leyendo
+        solo el trozo pedido, nunca el archivo entero en memoria."""
+        total = p.stat().st_size
+        tipo = mimetypes.guess_type(p.name)[0] or "video/mp4"
+        m = re.match(r"bytes=(\d*)-(\d*)$", (self.headers.get("Range") or "").strip())
+        ini, fin = 0, total - 1
+        parcial = bool(m and (m.group(1) or m.group(2)))
+        if parcial:
+            if m.group(1):
+                ini = int(m.group(1))
+                fin = min(int(m.group(2)), total - 1) if m.group(2) else total - 1
+            else:
+                ini = max(total - int(m.group(2)), 0)
+            fin = min(fin, ini + 8 * 1024 * 1024 - 1)   # trozos de 8 MB
+        self.send_response(206 if parcial else 200)
+        self.send_header("Content-Type", tipo)
+        self.send_header("Accept-Ranges", "bytes")
+        if parcial:
+            self.send_header("Content-Range", f"bytes {ini}-{fin}/{total}")
+        self.send_header("Content-Length", str(fin - ini + 1))
+        self.end_headers()
+        with open(p, "rb") as fh:
+            fh.seek(ini)
+            falta = fin - ini + 1
+            while falta > 0:
+                b = fh.read(min(1024 * 1024, falta))
+                if not b:
+                    break
+                try:
+                    self.wfile.write(b)
+                except (BrokenPipeError, ConnectionResetError):
+                    return
+                falta -= len(b)
+
     # -- rutas
     def do_GET(self):  # noqa: N802
         u = urlparse(self.path)
@@ -1566,12 +1673,30 @@ class H(BaseHTTPRequestHandler):
         if u.path == "/file":
             rel = (q.get("path") or [""])[0]
             return self._archivo(REPO / rel)
+        if u.path == "/api/intros":
+            return self._json(intros_todo())
+        if u.path == "/api/intro_doc":
+            p = intro_doc_path((q.get("path") or [""])[0])
+            return self._json({"path": str(p.relative_to(REPO)),
+                               "markdown": p.read_text(encoding="utf-8") if p.exists() else ""})
+        if u.path == "/api/intro_video":
+            it = INTRO.buscar((q.get("id") or [""])[0])
+            p = INTRO.export_permitido(it, (q.get("path") or [""])[0])
+            return self._video_externo(p) if p else self._json({"error": "no es un export de esta intro"}, 403)
         return self._json({"error": "ruta desconocida"}, 404)
 
     def do_PUT(self):  # noqa: N802
         u = urlparse(self.path)
         b = self._body()
         try:
+            if u.path == "/api/intro":
+                return self._json({"ok": True, "intro": intro_editar(b.get("id", ""), b.get("datos") or {})})
+            if u.path == "/api/intro_vigente":
+                return self._json({"ok": True, "intro": INTRO.marcar_vigente(b.get("id", ""), b.get("archivo", ""))})
+            if u.path == "/api/intro_doc":
+                p = intro_doc_path(b.get("path", ""))
+                p.write_text(b.get("markdown", ""), encoding="utf-8")
+                return self._json({"ok": True, "path": str(p.relative_to(REPO))})
             if u.path == "/api/imagen":
                 set_imagen(b["id"], b.get("path"))
                 return self._json({"ok": True})
@@ -1652,6 +1777,21 @@ class H(BaseHTTPRequestHandler):
             if u.path == "/api/banda_archivo":
                 return self._json({"ok": True, "bandas": subir_archivo_banda(
                     b.get("id", ""), b.get("campo", ""), b.get("nombre", ""), b.get("data", ""))})
+            if u.path == "/api/intro_export":
+                it = INTRO.buscar(b.get("id", ""))
+                return self._json({"ok": True, "estado": INTRO.lanzar_export(it, b.get("archivo") or None)})
+            if u.path == "/api/intro_cancelar":
+                return self._json({"ok": True, "estado": INTRO.cancelar_export(INTRO.buscar(b.get("id", "")))})
+            if u.path == "/api/intro_variante":
+                return self._json({"ok": True, **INTRO.nueva_variante(b.get("id", ""), b.get("nombre", ""), b.get("desde") or None)})
+            if u.path == "/api/intro":
+                al = b.get("alias") or ""
+                al = [a.strip() for a in (al.split(",") if isinstance(al, str) else al) if a.strip()]
+                return self._json({"ok": True, **INTRO.nueva_intro(
+                    b.get("id", ""), b.get("nombre", "").strip(), al or None,
+                    b.get("desde") or None, b.get("descripcion", ""))})
+            if u.path == "/api/intro_abrir":
+                return self._json(intro_abrir(b.get("id", ""), b.get("que", ""), b.get("path", "")))
             if u.path == "/api/restaurar":
                 return self._json({"ok": True, **restaurar(b["id"])})
             if u.path == "/api/cortar":
