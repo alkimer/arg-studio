@@ -1663,6 +1663,20 @@
       "imagenes": [
         "output/escenarios/esc_casa_jim_exterior/telefono-publico-entel-cabina-atardecer.png"
       ]
+    },
+    {
+      "id": "esc_casa_jim_exterior__telefono_publico_sin_el_tubo_wipi_lo_tie",
+      "fecha": "2026-12-14",
+      "etiqueta": "Teléfono público sin el tubo (Wipi lo tiene)",
+      "herramienta": "aimlapi",
+      "modelo": "google/nano-banana-pro-edit",
+      "prompt": "Edit this exact image of a weathered blue Entel public payphone booth. One localized change ONLY: the black handset has been taken off the hook and is no longer on the phone. Remove the handset from the left side of the phone unit, showing the empty metal hook cradle and the bare grey metal phone casing behind it, in the same painted style and lighting. The coiled metal cord now comes out of the bottom-left of the phone unit and hangs straight DOWN, stretched taut, going down to the counter shelf and continuing toward the viewer out past the front of the shelf (as if someone standing on the shelf in front of the phone is holding the handset). Keep every other pixel identical: keypad, display, coin slot, phone icon sticker, booth panels, rust, shelf, framing, colors and grey background. No text changes, no new objects.",
+      "estado": "generado",
+      "nota": "Solo se pegó el aparato y el cable hasta la repisa sobre la cabina original; el cable que asomaba al costado de la maceta se borró con inpaint.",
+      "costo": "0.15",
+      "imagenes": [
+        "output/escenarios/esc_casa_jim_exterior/telefono-publico-entel-cabina-atardecer-sin-tubo.png"
+      ]
     }
   ],
   "esc_pasillo_casa_jim": [
@@ -3459,6 +3473,19 @@
       "imagenes": [
         "output/escenarios/esc_felipe_sola_estacion_servicio/pruebas/isaura-pampa-noir-paredon-casa-v10.png"
       ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__isaura_casa_aledana",
+      "fecha": "2026-12-14",
+      "etiqueta": "Isaura · casa aledaña",
+      "herramienta": "OpenAI",
+      "modelo": "image_gen (versión no informada)",
+      "prompt": "Edit this exact square crop of a painted game background. Tiny localized inpaint ONLY. Behind the existing horizontal concrete wall, replace the open fields at the LEFT with the upper part of a neighboring one-story old Argentine small town house in deep blue dusk shadow. The house extends from beyond the left edge to just behind the tree at 55% of image width. Flat roof with a slightly stepped simple parapet and a small chimney, weathered faded muted warm grey stucco in shadow, top halves of two dark shuttered windows peeking over the existing wall, very subdued contrast, no lights. Roofline at 46% image height, wall top stays at 68% height. Completely block the rural horizon. Preserve original foreground pole and tree silhouettes in front of house. Retain the exact same loose painterly brushwork, soft distant edges and colors. Keep all other pixels identical, framing, trees, utility pole, sky, existing low wall and drums and brick column unchanged. No text additions.",
+      "estado": "generado",
+      "nota": "Costo no informado. Recorte de 448 px y composición local con máscara sobre el original sin surtidor derecho.",
+      "imagenes": [
+        "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-sin-surtidor-derecho-casa-aledana.png"
+      ]
     }
   ],
   "esc_morgue_penna": [
@@ -3840,6 +3867,37 @@
       "job": "exec-86b99e1f-fb7f-42c7-ba40-369e57178293",
       "imagenes": [
         "output/personajes/npc_wip/referencias/wipi-nube-brasa-loop.webp"
+      ]
+    },
+    {
+      "id": "npc_wip__wipi_de_espaldas_con_el_tubo_del_telefon",
+      "fecha": "2026-12-14",
+      "etiqueta": "Wipi de espaldas con el tubo del teléfono (cuadro quieto)",
+      "herramienta": "aimlapi",
+      "modelo": "google/nano-banana-pro-edit",
+      "parametros": "{\"image_urls\":[\"wipi idle cuadro 0 sobre verde\",\"recorte del teléfono Entel\"],\"aspect_ratio\":\"1:1\",\"resolution\":\"2K\"}",
+      "prompt": "Image 2 is a back-view pose of the character in image 1 (Wipi, a cannabis plant in a terracotta pot with a rasta beanie and dreadlocks) talking on a black payphone handset. Edit image 2, keeping its exact pose, camera, beanie, dreadlocks, handset position, raised gesturing left hand, pot, scale and painted style, with two changes only: 1. Foliage: give him the same full bushy foliage as image 1 — several clusters of serrated dark-green cannabis leaves growing from the stem and branches, seen from behind, matching image 1's leaf shapes, colors and density. The stem body stays the same. 2. Cord: the handset's coiled cord must NOT leave the image. It hangs down loosely from the bottom of the handset, short, and disappears behind the stem and behind the back of the pot. Remove the long cord that goes to the upper left edge. Background stays perfectly flat solid chroma green #00FF00 everywhere, no shadow. No text, no smoke.",
+      "estado": "generado",
+      "nota": "v2. La v1 (USD 0,15) salió con poco follaje y el cable salía por el borde; costo incluye las dos. Primer y último cuadro del video wipi_telefono.",
+      "costo": "0.30",
+      "imagenes": [
+        "output/personajes/npc_wip/referencias/wipi-telefono-espaldas-quieto.jpg"
+      ]
+    },
+    {
+      "id": "npc_wip__wipi_hablando_por_telefono_de_espaldas_l",
+      "fecha": "2026-12-14",
+      "etiqueta": "Wipi hablando por teléfono de espaldas (loop)",
+      "herramienta": "aimlapi",
+      "modelo": "minimax/h3-lite",
+      "parametros": "{\"image_url\":\"wipi-telefono-espaldas-quieto\",\"last_image_url\":\"wipi-telefono-espaldas-quieto\",\"resolution\":\"768P\",\"duration\":6}",
+      "prompt": "2D hand-painted game character animation, seamless idle loop. The background is a perfectly flat solid chroma green (#00FF00) for the WHOLE video, every single frame, never black, never dark, never changing. A small cartoon cannabis plant in a terracotta pot, seen from behind, wearing a rasta beanie, holds a black payphone handset to the side of his head and TALKS on the phone in a relaxed, chatty way: his head bobs gently and tilts a little while he speaks, the dreadlocks sway softly, his free raised leaf hand gestures loosely in small circles and little waves as if explaining something, his leaves rustle slightly. The hand holding the handset stays at his head the whole time; the coiled cord swings a little. The pot never moves: it stays exactly in place, no jumping, no walking, no turning around, he never shows his face. At the end he returns to exactly the same pose as the first frame. Same colors and soft even lighting as the first frame. Locked static camera, no zoom, no pan. No floor, no shadow, no smoke, no other characters, no text.",
+      "estado": "generado",
+      "nota": "Video: BlenderProjects/wipi_media/wipi_telefono_espaldas_minimax.mp4. Recorte y hoja: scripts/sprites_wipi_telefono.py (fundido de 12 cuadros, 146 cuadros a 24 fps).",
+      "job": "01a27627-1bca-786b-a6d3-c091d057f718",
+      "costo": "0.168",
+      "imagenes": [
+        "output/personajes/npc_wip/animaciones/wipi_telefono/wipi_telefono_preview.gif"
       ]
     }
   ],

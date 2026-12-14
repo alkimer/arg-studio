@@ -4094,5 +4094,55 @@
     "herramienta": "openai",
     "modelo": "image_gen",
     "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-sin-surtidor-derecho-casa-aledana.png": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (OpenAI)",
+    "prompt": "Edit this exact square crop of a painted game background. Tiny localized inpaint ONLY. Behind the existing horizontal concrete wall, replace the open fields at the LEFT with the upper part of a neighboring one-story old Argentine small town house in deep blue dusk shadow. The house extends from beyond the left edge to just behind the tree at 55% of image width. Flat roof with a slightly stepped simple parapet and a small chimney, weathered faded muted warm grey stucco in shadow, top halves of two dark shuttered windows peeking over the existing wall, very subdued contrast, no lights. Roofline at 46% image height, wall top stays at 68% height. Completely block the rural horizon. Preserve original foreground pole and tree silhouettes in front of house. Retain the exact same loose painterly brushwork, soft distant edges and colors. Keep all other pixels identical, framing, trees, utility pole, sky, existing low wall and drums and brick column unchanged. No text additions.",
+    "prompt_origen": "el historial de prompts (Isaura · casa aledaña)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__isaura_casa_aledana",
+    "herramienta": "OpenAI",
+    "modelo": "image_gen (versión no informada)",
+    "embebido": true
+  },
+  "output/personajes/npc_wip/referencias/wipi-telefono-espaldas-quieto.jpg": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Image 2 is a back-view pose of the character in image 1 (Wipi, a cannabis plant in a terracotta pot with a rasta beanie and dreadlocks) talking on a black payphone handset. Edit image 2, keeping its exact pose, camera, beanie, dreadlocks, handset position, raised gesturing left hand, pot, scale and painted style, with two changes only: 1. Foliage: give him the same full bushy foliage as image 1 — several clusters of serrated dark-green cannabis leaves growing from the stem and branches, seen from behind, matching image 1's leaf shapes, colors and density. The stem body stays the same. 2. Cord: the handset's coiled cord must NOT leave the image. It hangs down loosely from the bottom of the handset, short, and disappears behind the stem and behind the back of the pot. Remove the long cord that goes to the upper left edge. Background stays perfectly flat solid chroma green #00FF00 everywhere, no shadow. No text, no smoke.",
+    "prompt_origen": "el historial de prompts (Wipi de espaldas con el tubo del teléfono (cuadro quieto))",
+    "prompt_id": "npc_wip__wipi_de_espaldas_con_el_tubo_del_telefon",
+    "herramienta": "aimlapi",
+    "modelo": "google/nano-banana-pro-edit",
+    "parametros": "{\"image_urls\":[\"wipi idle cuadro 0 sobre verde\",\"recorte del teléfono Entel\"],\"aspect_ratio\":\"1:1\",\"resolution\":\"2K\"}",
+    "costo": "0.30",
+    "embebido": true
+  },
+  "output/personajes/npc_wip/animaciones/wipi_telefono/wipi_telefono_preview.gif": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "2D hand-painted game character animation, seamless idle loop. The background is a perfectly flat solid chroma green (#00FF00) for the WHOLE video, every single frame, never black, never dark, never changing. A small cartoon cannabis plant in a terracotta pot, seen from behind, wearing a rasta beanie, holds a black payphone handset to the side of his head and TALKS on the phone in a relaxed, chatty way: his head bobs gently and tilts a little while he speaks, the dreadlocks sway softly, his free raised leaf hand gestures loosely in small circles and little waves as if explaining something, his leaves rustle slightly. The hand holding the handset stays at his head the whole time; the coiled cord swings a little. The pot never moves: it stays exactly in place, no jumping, no walking, no turning around, he never shows his face. At the end he returns to exactly the same pose as the first frame. Same colors and soft even lighting as the first frame. Locked static camera, no zoom, no pan. No floor, no shadow, no smoke, no other characters, no text.",
+    "prompt_origen": "el historial de prompts (Wipi hablando por teléfono de espaldas (loop))",
+    "prompt_id": "npc_wip__wipi_hablando_por_telefono_de_espaldas_l",
+    "herramienta": "aimlapi",
+    "modelo": "minimax/h3-lite",
+    "parametros": "{\"image_url\":\"wipi-telefono-espaldas-quieto\",\"last_image_url\":\"wipi-telefono-espaldas-quieto\",\"resolution\":\"768P\",\"duration\":6}",
+    "job": "01a27627-1bca-786b-a6d3-c091d057f718",
+    "costo": "0.168",
+    "embebido": false
+  },
+  "output/escenarios/esc_casa_jim_exterior/telefono-publico-entel-cabina-atardecer-sin-tubo.png": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Edit this exact image of a weathered blue Entel public payphone booth. One localized change ONLY: the black handset has been taken off the hook and is no longer on the phone. Remove the handset from the left side of the phone unit, showing the empty metal hook cradle and the bare grey metal phone casing behind it, in the same painted style and lighting. The coiled metal cord now comes out of the bottom-left of the phone unit and hangs straight DOWN, stretched taut, going down to the counter shelf and continuing toward the viewer out past the front of the shelf (as if someone standing on the shelf in front of the phone is holding the handset). Keep every other pixel identical: keypad, display, coin slot, phone icon sticker, booth panels, rust, shelf, framing, colors and grey background. No text changes, no new objects.",
+    "prompt_origen": "el historial de prompts (Teléfono público sin el tubo (Wipi lo tiene))",
+    "prompt_id": "esc_casa_jim_exterior__telefono_publico_sin_el_tubo_wipi_lo_tie",
+    "herramienta": "aimlapi",
+    "modelo": "google/nano-banana-pro-edit",
+    "costo": "0.15",
+    "embebido": true
   }
 }
