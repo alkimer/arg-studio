@@ -75,34 +75,38 @@
     {
       "id": "T-007",
       "fecha": "2026-11-04",
-      "hecha": false,
+      "hecha": true,
       "comentarios": [],
       "titulo": "Estado y guardado de cada parlante",
       "detalle": "Variable por parlante: Kelin, música real o nada, y qué tema. Remember Animator y Remember Hotspot para que Kelin no vuelva al salir y entrar.",
       "area": "juego",
       "fase": "rebanada vertical",
-      "hecha_el": "",
+      "hecha_el": "2026-12-14",
       "editado": "2026-12-14"
     },
     {
       "id": "T-008",
       "fecha": "2026-11-04",
-      "hecha": false,
+      "hecha": true,
       "comentarios": [],
       "titulo": "Sonido del parlante",
       "detalle": "Más fuerte cerca, más bajo lejos; baja durante el diálogo; tres pistas separadas: Kelin, música real y música del juego.",
       "area": "sonido",
-      "fase": "rebanada vertical"
+      "fase": "rebanada vertical",
+      "hecha_el": "2026-12-14",
+      "editado": "2026-12-14"
     },
     {
       "id": "T-009",
       "fecha": "2026-11-04",
-      "hecha": false,
+      "hecha": true,
       "comentarios": [],
       "titulo": "Las canciones de Kelin Duma",
       "detalle": "Que suenen de plástico a propósito. Revisar la licencia de la herramienta con la que se generen.",
       "area": "sonido",
-      "fase": "rebanada vertical"
+      "fase": "rebanada vertical",
+      "hecha_el": "2026-12-14",
+      "editado": "2026-12-14"
     },
     {
       "id": "T-010",

@@ -3984,5 +3984,115 @@
     "job": "01a26abf-12c4-7589-b101-d95604e99cc1",
     "costo": "0.168",
     "embebido": false
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/pruebas/isaura-gouache-atardecer-v1.png": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (OpenAI)",
+    "prompt": "Restyle IMAGE 1, the actual game background, as a striking hand-painted 2D point-and-click adventure background. Keep exact 16:9 full bleed camera, crop, horizon, perspective and every object's silhouette, scale and screen coordinates from IMAGE 1. Images 2–5 are exclusively painting style references, especially image 2 for color and image 3 for brush shapes. Do NOT transfer their structures or props. Make the change of drawing style unmistakable even in thumbnail. Replace the busy realistic grain everywhere with bold graphic gouache planes, expressive broken dark ink edges of varying thickness, confident angular shadow shapes and selective short dry-brush accents. Simplify detail into designed masses. Deep petrol blue-green shadows, luminous apricot light from low left grazing the brick edges, tiles and ambulance, sculpted storm clouds in slate teal with peach edges at the left horizon. Same late dusk after rain as image 1. Preserve warm window panes, cold mint fluorescent and amber wall lamp, small broken angular reflections on wet pavement. Quiet dark foreground with readable open walking space. Strong atmospheric depth, pampas horizon. Preserve painted text 'Isaura' above 'Felipe Solá', tiled gable, brick pillars, green door as shown, yellow pipes and striped curb. EXACTLY ONE old fuel pump at left as in image 1, keep space to its right EMPTY for interactive sprite. No hose to ambulance. Keep original ambulance right rear three-quarter view, blue medical symbols, red stripe, wheels exactly placed. No people, extra signs, new objects, borders, black bars, UI, photo texture, CGI or soft airbrushed gradients.",
+    "prompt_origen": "el historial de prompts (🟡 Isaura · prueba de estilo gouache V1)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__isaura_prueba_de_estilo_gouache_v1",
+    "herramienta": "OpenAI",
+    "modelo": "image_gen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/pruebas/isaura-redibujo-v2.png": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (OpenAI)",
+    "prompt": "The user's latest attached image (image(20261214-135550).webp) is the PRIMARY ART STYLE reference. The previous generated image of Isaura in Felipe Solá with ambulance is the location to redesign. Make a fresh, fully hand-drawn background for this Argentine point and click game. Match the user's attached reference very closely for shape language, linework, brushwork, degree of simplification, palette, quality of light and atmosphere. Feel free to radically redraw the architecture and staging so it looks like a genuine painting from the same artist as the user's reference. Avoid tracing the previous result. One widescreen 16:9 full bleed artwork. Low old pampas gas station, weathered crooked terracotta tiled gable on brick piers, painted 'Isaura' with arrow and 'Felipe Solá' underneath. One vintage pump on left with space for second interactive pump, pale mint fluorescent light. Green shop door, amber window and an aging white ambulance with red stripe, rear three quarter view on right. Leave open walkable foreground in front, rain puddles, low yellow pipe barrier on left, distant flat pampas. Expressive silhouettes, economical detail, strong sense of lonely place. No people or UI or borders.",
+    "prompt_origen": "el historial de prompts (🟡 Isaura redibujo V2)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__isaura_redibujo_v2",
+    "herramienta": "OpenAI",
+    "modelo": "image_gen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/pruebas/isaura-redibujo-v3.png": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (OpenAI)",
+    "prompt": "Create a new original widescreen 16:9 point and click adventure game background in the EXACT painting technique of the two reference paintings. Take the beautiful, VERY graphic and loose simplified hand-shaped brushwork, slender crooked silhouettes, visual negative space, dramatic perspective and whimsy of image 2, with the brooding teal/peach dusk lighting of image 1. Paint from scratch. A tiny, isolated 1940s Argentine village filling station in the flat pampas, after a rain shower. Seen diagonally across a quiet forecourt. Show expansive sky on left, towering sculpted CUMULUS clouds catching last salmon sun, low distant horizon, swaying power pole, sagging wires. The station is a charming lopsided modest stucco shop on center-right with a single sweeping, exaggerated sagging red terracotta tiled gabled porch extending far out to the left, resting on two leaning slender brick posts. Old painted cream 'Isaura' arrow sign and 'Felipe Solá' on gable. Under it just ONE tall vintage pump on a raised island with room beside it for another. Green shop door and amber glowing shop window visible between porch and ambulance. Park a boxy vintage white ambulance with red stripe at far right, rear three-quarter view. Short yellow pipe barrier near left edge. Open playable foreground lower third, broad graphic shapes of petrol blue wet earth, long angular shadows and a few broken flat reflections. Strong chiaroscuro. Economical mark making, lost edges, abstract shapes in shadow, thin scratchy ink, surprising proportions. Avoid rendering each tile and brick. No realistic detailing, photorealism, airbrush, ornate texture, people, black bars, watermark or UI.",
+    "prompt_origen": "el historial de prompts (🟡 Isaura redibujo V3)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__isaura_redibujo_v3",
+    "herramienta": "OpenAI",
+    "modelo": "image_gen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/pruebas/isaura-redibujo-v4.png": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (openai)",
+    "prompt": "Create a single full bleed 16:9 painted adventure game background. Use IMAGE ONE as a strict spatial blueprint, redraw it in the beautiful graphic simplified gouache brushwork of IMAGE TWO. The original game needs the door and window in the exact places of image ONE. The green closed single narrow door with small glass pane is LEFT of the amber shop window, immediately right of the right brick pillar, centered at 44% of total image width, from 41% to 62% image height. The broad rectangular glowing gridded window is immediately to its RIGHT at 52% image width from 41 to 56% height. Both fully visible. Do not use reversed arrangement of image two. Retain image one's composition, gabled red clay tile canopy on two brick columns, painted vintage 'Isaura' arrow with 'Felipe Solá' below on gable, one vintage pump at 27% width on long raised island with empty space on right for second pump, low yellow pipe barriers, white red-striped ambulance rear three-quarter at right. CHANGE background: this is in the village of Felipe Solá, Argentina. Block ALL view to countryside and horizon on left and through pillars with a nearby continuous weathered plaster courtyard wall and a modest single-story village house with shutters and a chimney behind it, tree crowns, utility pole and sagging lines. Absolutely no fields, no distant landscape. Keep visible luminous orange breaks in sculpted clouds after rain against dark petrol blue sky, warm soft orange evening rim light, cool deep teal shadows, sparse broken reflections on wet open playable foreground. Match second image's hand-painted stylized whimsical crooked silhouettes, loose angular graphic planes, broad confident economical marks and lost edges. No photorealism, no people, no UI.",
+    "prompt_origen": "el historial de prompts (Isaura V4 · paredón y casa del pueblo)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__isaura_v4_paredon_y_casa_del_pueblo",
+    "herramienta": "openai",
+    "modelo": "image_gen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/pruebas/isaura-redibujo-v5.png": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (openai)",
+    "prompt": "PAMPA NOIR — V3. Make a fresh hand-painted 16:9 point and click game background. IMAGE 1 is the master painting for ART STYLE. Match its radical simplification, expressive lopsided architecture, dramatic sweeping sagging curves, slender tilted poles, graphic silhouettes, very large economical flat shapes of midnight petrol and apricot, dark lost edges and angular cut-paper gouache highlights. IMAGE 2 is ONLY a blocking diagram for positions. Completely discard its realistic rendering, excessive texture, detailing and straight mechanical geometry. Redraw with the hand of artist 1. Make it look like a second shot from the same game as painting 1. Deep blue-green noir shadow dominates, selective orange light. Huge luminous sculpted peach orange clouds after rain against deep teal sky, leave generous sky above roof. Low modest Argentine village filling station, dramatically bowed terracotta tile porch with gable painted Isaura arrow over Felipe Solá, two thin crooked brick pillars. Single old pump at 27% width, empty island to right. Essential: green door at 44% width immediately LEFT of the amber window at 52%, like image 2. White red stripe ambulance right in rear three-quarter. Left background fully closed by nearby low stucco wall and one village house with shutters, trees and leaning utility pole with sagging wires. ZERO visible fields or distant countryside. Yellow pipes. Wet empty foreground, broad almost solid dark petrol shadows with only a handful of sharp broken flat orange puddle reflections like image 1. Extreme economy of brushwork. No individual brick or tile rendering, no surface noise, no detailed realism, no CGI, no humans, no UI.",
+    "prompt_origen": "el historial de prompts (🟡 Isaura V5 · Pampa Noir — V3)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__isaura_v5_pampa_noir_v3",
+    "herramienta": "openai",
+    "modelo": "image_gen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/pruebas/isaura-redibujo-v6.png": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (openai)",
+    "prompt": "Use the user's latest attached image as the precise map of object positions, especially shop windows, door, pump and ambulance. Use the prior painted Isaura dusk image for painting technique. Create a new original widescreen 16:9 point and click adventure game background in Pampa Noir V3. Paint from scratch. VERY graphic and loose simplified hand-shaped brushwork, slender crooked silhouettes, visual negative space, dramatic perspective and whimsy with brooding teal/peach dusk lighting. A tiny, isolated 1940s Argentine village filling station in the flat pampas after a rain shower. Seen diagonally across a quiet forecourt. Show expansive sky on left, towering sculpted CUMULUS clouds catching last salmon sun, low distant horizon, swaying power pole, sagging wires. The station is a charming lopsided modest stucco shop on center-right with a single sweeping, exaggerated sagging red terracotta tiled gabled porch extending far out to the left, resting on two leaning slender brick posts. Old painted cream 'Isaura' arrow sign and 'Felipe Solá' on gable. Under it just ONE tall vintage pump on a raised island with room beside it for another. Green shop door immediately LEFT of amber glowing shop window visible between porch and ambulance. Door centered about x44% y51%, window x52% y48%, pump x27% y55%. Park a boxy vintage white ambulance with red stripe at far right, rear three-quarter view. Short yellow pipe barrier near left edge. Open playable foreground lower third, broad graphic shapes of petrol blue wet earth, long angular shadows and a few broken flat reflections. Strong chiaroscuro. Economical mark making, lost edges, abstract shapes in shadow, thin scratchy ink, surprising proportions. Avoid rendering each tile and brick. No realistic detailing, photorealism, airbrush, ornate texture, people, black bars, watermark or UI.",
+    "prompt_origen": "el historial de prompts (🟡 Isaura V6 · Pampa Noir · cielo amplio)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__isaura_v6_pampa_noir_cielo_amplio",
+    "herramienta": "openai",
+    "modelo": "image_gen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/pruebas/isaura-redibujo-v7.png": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (openai)",
+    "prompt": "Repaint IMAGE ONE in the exact painterly style and color palette of IMAGE TWO. LOCK THE CAMERA AND ALL OBJECT POSITIONS TO IMAGE ONE. Preserve image one's framing as if tracing the geometry precisely. Keep the gable peak in the LEFT THIRD, pump in left quarter, door slightly LEFT of canvas center and glowing window in the very CENTER of canvas. The entire bottom third is wet open petrol blue ground. Keep ambulance entirely in frame with breathing space on right. Only borrow the sky, glorious loose angular gouache brushwork, big expressive silhouettes, graphic shadows and palette from second picture. No wall on left, low pampas horizon.  VERY graphic and loose simplified hand-shaped brushwork, slender crooked silhouettes, visual negative space, dramatic perspective and whimsy with brooding teal/peach dusk lighting. A tiny, isolated 1940s Argentine village filling station in the flat pampas after a rain shower. Seen diagonally across a quiet forecourt. Show expansive sky on left, towering sculpted CUMULUS clouds catching last salmon sun, low distant horizon, swaying power pole, sagging wires. The station is a charming lopsided modest stucco shop on center-right with a single sweeping, exaggerated sagging red terracotta tiled gabled porch extending far out to the left, resting on two leaning slender brick posts. Old painted cream 'Isaura' arrow sign and 'Felipe Solá' on gable. Under it just ONE tall vintage pump on a raised island with room beside it for another. Green shop door immediately LEFT of amber glowing shop window visible between porch and ambulance. Door centered about x44% y51%, window x52% y48%, pump x27% y55%. Park a boxy vintage white ambulance with red stripe at far right, rear three-quarter view. Short yellow pipe barrier near left edge. Open playable foreground lower third, broad graphic shapes of petrol blue wet earth, long angular shadows and a few broken flat reflections. Strong chiaroscuro. Economical mark making, lost edges, abstract shapes in shadow, thin scratchy ink, surprising proportions. Avoid rendering each tile and brick. No realistic detailing, photorealism, airbrush, ornate texture, people, black bars, watermark or UI.",
+    "prompt_origen": "el historial de prompts (🟡 Isaura V7 · Pampa Noir · composición original)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__isaura_v7_pampa_noir_composicion_origina",
+    "herramienta": "openai",
+    "modelo": "image_gen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/pruebas/isaura-redibujo-v8.png": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (openai)",
+    "prompt": "Make one localized background edit to this exact painting. Preserve camera, dimensions and composition. Replace ONLY the strip of visible distant countryside and horizon on the LEFT including the gap behind the fuel pump between the two brick columns. Block the view entirely with a continuous nearby weathered stucco boundary wall running from the left edge to behind the shop, with a few uneven terracotta coping bricks. Behind the wall at far left show a small modest Argentine village house with a low tiled roof, shuttered window and a few dark tree silhouettes, subdued in deep petrol-blue shadow, minimal warm edge light. No glimpse of fields, no open horizon anywhere. Retain the slender foreground utility pole and wires and abundant dramatic orange clouds above the roof. Match existing simplified loose angular gouache brushwork exactly. Keep all other areas identical, including painted Isaura Felipe Solá lettering, canopy, columns, pump, yellow rail, green door, amber window, ambulance, reflections, lighting and foreground. No added people, signage or clutter. Full bleed 16:9.",
+    "prompt_origen": "el historial de prompts (🟡 Isaura V8 · Pampa Noir · paredón y casa)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__isaura_v8_pampa_noir_paredon_y_casa",
+    "herramienta": "openai",
+    "modelo": "image_gen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/pruebas/isaura-redibujo-v9.png": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (openai)",
+    "prompt": "Edit the attached image in place. ONE TINY LOCAL CHANGE ONLY: cover the distant horizon on the left with a simple continuous village boundary wall behind the pump and pillars. Paint a muted, shadowed, weathered plaster wall in the same loose Pampa Noir flat gouache style with a slightly irregular top and a thin warm rim. Only high enough to hide the distant fields, never obscure the sky above. Do NOT add houses, buildings, trees, decoration or anything else. Preserve every other pixel exactly. Do not alter the sky, clouds, utility pole or wires, foreground, station, lettering, roof, posts, pump, ambulance, windows, door, lighting, colors, proportions or framing. Preserve the original aspect ratio and full crop.",
+    "prompt_origen": "el historial de prompts (🟡 Isaura V9 · Solo paredón)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__isaura_v9_solo_paredon",
+    "herramienta": "openai",
+    "modelo": "image_gen",
+    "embebido": true
+  },
+  "output/escenarios/esc_felipe_sola_estacion_servicio/pruebas/isaura-pampa-noir-paredon-casa-v10.png": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (openai)",
+    "prompt": "Edit ONLY the countryside in image 1, an exact 16:9 crop. Replace fields, windmill and horizon across the entire width behind the gas pump and pillars with a continuous old muted dusty teal grey stucco boundary wall, thin warm sunlit terracotta coping at y=65%, base at y=88%, with a modest small one-story Argentine neighbor house peeking above the wall on the LEFT side below the Isaura sign. Low simple roof, chimney, shuttered window, restrained graphic gouache forms, house entirely below hanging sign with some sky gap. No additional trees or poles. Keep house subdued, in cool shadow with orange rim sunlight. Second reference for local architecture only. Third reference for brushwork. Maintain the painterly Pampa Noir blue and peach mood, quiet broken angular broad shapes. Keep the exact frame of first image, leave sky clouds, yellow rail, foreground, sign, pillars, pump and all objects intact. No people, text additions, borders or zoom.",
+    "prompt_origen": "el historial de prompts (🟡 Isaura · Pampa Noir · paredón y casa vecina V10)",
+    "prompt_id": "esc_felipe_sola_estacion_servicio__isaura_pampa_noir_paredon_y_casa_vecina_",
+    "herramienta": "openai",
+    "modelo": "image_gen",
+    "embebido": true
   }
 }

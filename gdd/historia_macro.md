@@ -317,6 +317,7 @@ tachan a medida que se cumplen:
 - **Iluminación:** una fuente direccional dominante por escenario, recortada en masas gráficas de
   luz y sombra. Interiores institucionales: fluorescente frío desde arriba con un rebote lateral
   cálido puntual. Evitar iluminación cinematográfica realista y degradados blandos.
+- **Cielo de los exteriores de la demo.** Mantener el atardecer después de la lluvia. Una luz naranja suave se asoma entre las nubes cerca del horizonte. Conservar los tonos fríos en las sombras y limitar los reflejos cálidos a las superficies mojadas que reciben esa luz. La llegada nocturna a la iglesia conserva su iluminación propia.
 - **Nivel de detalle y textura:** detalle medio concentrado alrededor de hotspots; fondos y suelo
   respiran. Desgaste dibujado, manchas y grietas selectivas, nunca ruido uniforme. Sin texto crítico
   generado dentro de la imagen: carteles y documentos se agregan como assets controlados.
@@ -423,6 +424,9 @@ siguen en pie:
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-12-14 — **El libro de partituras del órgano abre en la primera página (autor).** «Por una cabeza» va siempre última: el jugador la encuentra hojeando, no aparece de entrada.
+- 2026-12-14 — **Sonido del interior de la iglesia (autor).** Al entrar, Cristian arranca abajo y camina de espaldas hacia el altar: 4 pisadas sincronizadas con la animación, con eco largo de nave de piedra. Después camina en silencio, como en el resto del juego. De fondo, muy sutil, un tono de nave vacía en loop y, cada 20 a 40 s al azar, un aleteo de murciélago o una rata lejos, con mucho eco. Las notas del órgano también tienen el eco de la iglesia. El eco va metido en los WAV (`scripts/reverb_iglesia.py`, respuesta sintética, sin licencia de terceros); los secos quedan en `output/audio/`.
+- 2026-12-14 — **Continuidad del cielo (autor).** Mantener el atardecer después de la lluvia con luminosidad naranja suave en los exteriores de la demo. Ver la Guía de arte.
 - 2026-12-13 — **Continuidad y diálogos de La Babosa (autor; registro en `gdd/debates/2026-12-13_decisiones_continuidad_dialogos.md`):**
   - **BAR 27:** llama a Cristian porque La Babosa era una buena banda de rock, capaz de grabar la canción que el mundo necesita para recuperar la memoria (ver el Acto I). Queda abierto cómo pudo Palito intervenir en la Tierra estando muerto.
   - **Formación:** Frames, primera guitarra; Cristian, voz y segunda guitarra; Jim, batería; Axel (nombre provisional), bajo. En el taller, la pregunta de Cristian pasa a «¿Se acuerdan de La Babosa? Ensayábamos acá.» (sin «nosotros tres»).
