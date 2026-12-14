@@ -92,3 +92,6 @@ output/personajes/npc_tocho/animaciones_v2/cris2_*_cab115/*_preview.gif
 output/personajes/npc_tocho/idle_v2/descartadas/
 output/personajes/npc_tocho/idle_v2/maquetas/
 output/personajes/npc_tocho/idle_v2/diagonales_45/
+
+# Caché de prompts embebidos del visor: se rearma sola si falta.
+gdd/.cache_prompts_embebidos.json

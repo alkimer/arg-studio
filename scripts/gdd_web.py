@@ -32,6 +32,7 @@ from urllib.parse import parse_qs, urlparse
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prompts_registro as PR  # noqa: E402  historial de prompts por entidad
+import embed_prompt_metadata as EP  # noqa: E402  lectura de prompts embebidos, sin subproceso
 import intro as INTRO  # noqa: E402  las intros: registro, variantes de Blender y exports
 
 REPO = Path(__file__).resolve().parent.parent
@@ -217,29 +218,52 @@ def prompt_embebido(rel: str) -> str:
         d = leer_json(side, {})
         if d.get("prompt"):
             return str(d["prompt"]).strip()
-    if not EMBED.exists() or not f.exists():
+    if not f.exists():
         return ""
-    # Lanzar un subproceso por imagen hacía tardar /api/todo ~10 s (y el navegador
-    # cortaba): se recuerda el resultado mientras la imagen no cambie.
+    # Antes se lanzaba un subproceso de embed_prompt_metadata.py por imagen: con ~1900
+    # imágenes la primera carga de /api/todo tardaba casi 2 minutos. Ahora se leen los
+    # metadatos acá mismo con sus funciones, y el resultado queda en un caché en disco
+    # (ruta + mtime + tamaño), así que reiniciar el visor tampoco lo vuelve lento.
     try:
-        clave = (str(f), f.stat().st_mtime_ns)
+        st = f.stat()
     except OSError:
         return ""
-    if clave in _CACHE_PROMPT:
-        return _CACHE_PROMPT[clave]
+    firma = f"{st.st_mtime_ns}:{st.st_size}"
+    cache = _cache_prompts()
+    if cache.get(rel, [None])[0] == firma:
+        return cache[rel][1]
     try:
-        r = subprocess.run([sys.executable, str(EMBED), "read", str(f)],
-                           capture_output=True, text=True, timeout=20)
-    except Exception:  # noqa: BLE001
-        return ""
-    m = r.returncode == 0 and re.search(r"^--- prompt ---\n(.*?)(?=^--- |\Z)",
-                                         r.stdout, re.S | re.M)
-    out = m.group(1).strip() if m else ""
-    _CACHE_PROMPT[clave] = out
+        data = f.read_bytes()
+        tipo = EP._kind(data)
+        meta = EP._png_read(data) if tipo == "png" else EP._jpeg_read(data) if tipo == "jpeg" else {}
+        out = str(meta.get("prompt", "")).strip()
+    except Exception:  # noqa: BLE001  una imagen rota no puede tirar el visor
+        out = ""
+    cache[rel] = [firma, out]
+    _CACHE_SUCIO[0] = True
     return out
 
 
-_CACHE_PROMPT: dict[tuple[str, int], str] = {}
+CACHE_PROMPTS = REPO / "gdd" / ".cache_prompts_embebidos.json"
+_CACHE_PROMPT: dict[str, list] = {}
+_CACHE_SUCIO = [False]
+
+
+def _cache_prompts() -> dict[str, list]:
+    if not _CACHE_PROMPT and CACHE_PROMPTS.exists():
+        try:
+            _CACHE_PROMPT.update(json.loads(CACHE_PROMPTS.read_text(encoding="utf-8")))
+        except (OSError, json.JSONDecodeError):
+            pass
+    return _CACHE_PROMPT
+
+
+def guardar_cache_prompts() -> None:
+    if _CACHE_SUCIO[0]:
+        tmp = CACHE_PROMPTS.with_suffix(".tmp")
+        tmp.write_text(json.dumps(_CACHE_PROMPT, ensure_ascii=False), encoding="utf-8")
+        tmp.replace(CACHE_PROMPTS)
+        _CACHE_SUCIO[0] = False
 
 
 def embeber_prompt(rel: str, prompt: str) -> bool:
@@ -276,7 +300,9 @@ def url_midjourney(nombre: str) -> str:
 
 def meta_imagen(rel: str) -> dict:
     """Metadatos de una imagen: prompt (del registro o del propio archivo) y comentarios."""
-    reg = leer_json(IMAGENES, {}).get(rel) or {}
+    # con caché por mtime: se llama una vez por imagen (~2000) y releer el JSON
+    # entero cada vez costaba 2-3 s por carga
+    reg = leer_json_ro(IMAGENES, {}).get(rel) or {}
     prompt = (reg.get("prompt") or "").strip()
     # `prompt_origen` recuerda de dónde salió: si lo adoptamos del archivo al subirlo,
     # decirlo "del registro" sería engañoso — el autor no lo escribió.
@@ -290,7 +316,7 @@ def meta_imagen(rel: str) -> dict:
         "origen_prompt": origen_prompt,
         "fecha": reg.get("fecha", ""),
         "origen": reg.get("origen", ""),
-        "comentarios": reg.get("comentarios") or [],
+        "comentarios": list(reg.get("comentarios") or []),
         # con qué se generó: lo completa el historial de prompts (prompts_registro.py)
         **{c: reg.get(c, "") for c in (*PR.CAMPOS_GEN, "prompt_id")},
         # se deriva del nombre del archivo: funciona también con las ya subidas
@@ -777,6 +803,7 @@ def resumen() -> dict:
                 "n_comentarios": len(com.get(eid) or []),
                 "n_pendientes": len(pendientes_de(f)),
             }
+    guardar_cache_prompts()
     return {
         "entidades": ents,
         # La raíz del repo, para poder mostrar la ruta ABSOLUTA de una imagen en el
