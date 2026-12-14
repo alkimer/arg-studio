@@ -1,4 +1,4 @@
-// Pantalla partida del intercomunicador (LlamadaIntercomunicadorUI.prefab), animada (2026-12-14).
+// Pantalla partida del intercomunicador del chofer enojado (LlamadaIntercomunicadorEnojadoUI.prefab), en loop (2026-12-14).
 // Un RawImage «Video», hijo de «Imagen» (que sigue con la imagen fija debajo), con un VideoPlayer que
 // reproduce en loop intercomunicador_charla_loop.mp4. Ese video tiene encadenados «habla Cristian» y «habla
 // el chofer», los dos de pose neutra a pose neutra (scripts/intercomunicador_loop.py).
@@ -7,7 +7,7 @@ if (UnityEditor.EditorApplication.isPlaying) return "salir de Play primero";
 string dir = "Assets/ARG2026/Scenes/Visuals/Morgue/";
 // Pares video → prefab. Para agregar otro, sumarlo acá.
 string[][] pares = {
-  new[] { "intercomunicador_charla_loop", "Assets/ARG2026/UI/LlamadaIntercomunicadorUI.prefab" },
+  // El menú normal (LlamadaIntercomunicadorUI) ya no usa un loop: sigue a quién habla (intercomunicador_turnos.cs).
   new[] { "intercomunicador_enojado_loop", "Assets/ARG2026/UI/LlamadaIntercomunicadorEnojadoUI.prefab" },
 };
 string salida = "";
