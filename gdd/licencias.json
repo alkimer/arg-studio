@@ -174,17 +174,17 @@
       "id": "LIC-008",
       "fecha": "2026-12-14",
       "tipo": "sonido",
-      "titulo": "Pisadas, murciélagos, ratas y tono de nave de la iglesia (generados)",
+      "titulo": "Pisadas, murciélagos, ratas y tono de nave de la iglesia (generados, plan Starter)",
       "autor": "Generado con ElevenLabs (eleven_text_to_sound_v3)",
       "autor_url": null,
       "fuente": "ElevenLabs",
-      "url": "https://elevenlabs.io/app/flows/iizCajUIEAwTcEp2LwFu",
-      "licencia": "Términos de ElevenLabs según el plan de la cuenta",
+      "url": "https://elevenlabs.io/app/flows/Jqvif05L2EvySz6KMZh0",
+      "licencia": "ElevenLabs — plan Starter (suscripción paga): licencia comercial",
       "licencia_url": "https://elevenlabs.io/terms-of-use",
-      "atribucion_obligatoria": null,
-      "uso_comercial": null,
+      "atribucion_obligatoria": false,
+      "uso_comercial": true,
       "texto_creditos": "Sound effects generated with ElevenLabs",
-      "archivo_original": "output/audio/iglesia_interior/elevenlabs_secos/",
+      "archivo_original": "output/audio/iglesia_interior/elevenlabs_starter/",
       "sha256": null,
       "usado_en": [
         "ARG2026/Assets/ARG2026/Audio/SFX/Iglesia/paso_iglesia_01..05.wav",
@@ -193,9 +193,9 @@
         "IglesiaLopezLecubeInterior: entrada, «Ambiente nave», cutscene «Bichos al azar»"
       ],
       "modificado": true,
-      "estado": "falta_dato",
-      "alerta": "🟠 Se generaron con la cuenta en plan gratis (ElevenLabs cortó por el límite por minuto del plan free). El plan gratis no incluye licencia comercial y pide atribución. Antes de publicar: regenerarlos o confirmarlos con un plan pago (Starter o superior), o reemplazarlos.",
-      "nota": "Eco agregado con scripts/reverb_iglesia.py (respuesta al impulso sintética, propia)."
+      "estado": "ok",
+      "alerta": null,
+      "nota": "Regenerados el 2026-12-14 con la cuenta ya en plan Starter (mismos prompts, eleven_text_to_sound_v3). Las tomas del plan gratis se descartaron: según el centro de ayuda de ElevenLabs, lo generado fuera de una suscripción paga no pasa a tener uso comercial aunque después se pague. La 5.ª pisada es la 3.ª con el tono bajado 5 %. Eco agregado con scripts/reverb_iglesia.py (respuesta al impulso sintética, propia)."
     }
   ]
 }
