@@ -73,7 +73,7 @@
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 0 | ¿Te acordás de un tango sobre una carrera de caballos? | `WipiContoTapera` (lo prende *Papá: Hablar*) | — |
+| 0 | ¿Te acordás de un tango sobre una carrera de caballos? | `WipiContoTapera` (lo prende *Papá: Hablar*) | `SabeTituloTango` = sí *(si `PapaRecuerda`)* |
 | 2 | Pa, ¿me prestás la camioneta? | `NecesitaTransporte` y NO `PapaPrestoCamioncito` (lo prende *Papá: Hablar*); se apaga en Opción: camioneta, Papá: Hablar | `PapaPrestoCamioncito` = sí *(si `PapaRecuerda` y NO `PapaPrestoCamioncito`)*; apaga opción 2 *(si `PapaRecuerda` y `PapaPrestoCamioncito`)* |
 | 3 | Pa, ¿me prestás el control remoto? | NO `PapaRecuerda` y `SabeControlConPilas` (lo prende *Papá: Hablar*); se apaga en Papá: Hablar | — |
 | 4 | Vine a verte, pa. | NO `PapaRecuerda` (de arranque; la apaga *Papá: Hablar*) | — |
@@ -118,7 +118,7 @@
 | 2 | Me parece que estoy perdido. | siempre | prende opción 3; prende opción 4; prende opción 5; prende opción 6 |
 | 3 | ¿Y usted adónde va? | después de pasar por *Opción 2: Me parece que estoy perdido.* | — |
 | 4 | ¿No me podría llevar? | después de pasar por *Opción 2: Me parece que estoy perdido.* | `ChoferPidioViaje` = sí *(si NO `ChoferPidioViaje`)* |
-| 5 | ¿Cómo que no ve nunca a nadie? | después de pasar por *Opción 2: Me parece que estoy perdido.* | `ChoferExplicoSistema` = sí |
+| 5 | ¿Y cómo hacen para sacar a los muertos de acá? | después de pasar por *Opción 2: Me parece que estoy perdido.* | `ChoferExplicoSistema` = sí |
 | 6 | ¿Por qué le dice fumón? | después de pasar por *Opción 2: Me parece que estoy perdido.* | — |
 | 7 | ¿Usted escucha esta radio? | siempre | — |
 | 8 | Bueno, lo dejo trabajar. | siempre | — |
@@ -134,7 +134,7 @@
 | 4 | `Cajon12Vaciado` | assets/Cajonera_Abrir | assets/Cajonera_Abrir |  |
 | 5 | `ChoferConocido` | assets/Debug_Hito_BuscarGasoil, assets/Debug_Hito_DistraerChoferEstacion, assets/Debug_Hito_InicioFelipeSola, assets/Debug_Hito_LopezLecube, assets/Debug_Hito_SacarGasoil, assets/Intercomunicador_Hablar | assets/Intercomunicador_Hablar |  |
 | 6 | `ChoferPidioViaje` | Morgue/Opción 4: ¿No me podría llevar?, assets/Debug_Hito_BuscarGasoil, assets/Debug_Hito_DistraerChoferEstacion, assets/Debug_Hito_InicioFelipeSola, assets/Debug_Hito_LopezLecube, assets/Debug_Hito_SacarGasoil | Morgue/Opción 4: ¿No me podría llevar? |  |
-| 7 | `ChoferExplicoSistema` | Morgue/Cutscene: OnStart, Morgue/Opción 5: ¿Cómo que no ve nunca a nadie?, assets/Debug_Hito_BuscarGasoil, assets/Debug_Hito_DistraerChoferEstacion, assets/Debug_Hito_InicioFelipeSola, assets/Debug_Hito_LopezLecube, assets/Debug_Hito_SacarGasoil | Morgue/luz plataforma: Mirar | El chofer le explicó el sistema de la camilla, la plataforma, la luz y el READY |
+| 7 | `ChoferExplicoSistema` | Morgue/Cutscene: OnStart, Morgue/Opción 5: ¿Y cómo hacen para sacar a los muertos de acá?, assets/Debug_Hito_BuscarGasoil, assets/Debug_Hito_DistraerChoferEstacion, assets/Debug_Hito_InicioFelipeSola, assets/Debug_Hito_LopezLecube, assets/Debug_Hito_SacarGasoil | Morgue/luz plataforma: Mirar | El chofer le explicó el sistema de la camilla, la plataforma, la luz y el READY |
 | 8 | `CamillaEnPlataforma` | Morgue/Camilla derecha: Arrastrar, assets/Debug_Hito_BuscarGasoil, assets/Debug_Hito_DistraerChoferEstacion, assets/Debug_Hito_InicioFelipeSola, assets/Debug_Hito_LopezLecube, assets/Debug_Hito_SacarGasoil | Morgue/Camilla derecha: poner ficha 1, Morgue/Cutscene: OnStart, Morgue/luz plataforma: Mirar, assets/Intercomunicador_Ready |  |
 | 9 | `⚠DEBUG_SaltearChofer` | — | Morgue/Cutscene: OnStart |  |
 | 10 | `ChoferSeQuejoReady` | assets/Intercomunicador_Ready | assets/Intercomunicador_Ready |  |
@@ -190,3 +190,4 @@
 | 60 | `SonidoRueda` | — | — |  |
 | 61 | `VolumenRueda` | — | — |  |
 | 62 | `TamanoRueda` | — | — |  |
+| 63 | `SabeTituloTango` | CasaPadresCristianInterior/Opción: tango de la carrera de caballos, IglesiaLopezLecubeInterior/Partitura: Examinar | CasaPadresCristianFrente/Camioneta: Usar | Cristian oyó el título del tango, «Por una cabeza»: se lo dijo Papá (opción del tango, con PapaRecuerda) o lo leyó en la partitura de la iglesia de López Lecube (autor, 2026-12-13) |

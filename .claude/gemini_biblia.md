@@ -29,10 +29,10 @@ planeta: pop vacío y opulento, que en realidad es **Axel Kirchof**, el ex bajis
 Babosa, un resentido sin talento que encontró el modelo de IA en la deep web.
 **#SAVETHEMUSIC · #SAVETHEROCKANDROLL.**
 
-**La Babosa** (2026-11-14) es de cuatro: **Tocho** (voz y guitarra), **Frames** (segunda guitarra),
+**La Babosa** (2026-11-14) es de cuatro: **Tocho** (voz y segunda guitarra), **Frames** (primera guitarra),
 **Jim** (batería) y **Axel** (bajo, hoy Kelin Duma). **Hay dos rescates: Frames y Jim.** Los papás
 de Tocho, **Papá Cristian** y **Nancy**, viven en Felipe Solá. **Wipi** es su planta de faso parlante, que lo
-acompaña todo el juego. Papá Cristian, Nancy, Frames, Jim y Flato son homenajes a familiares y amigos del
+acompaña todo el juego. En la casa fue el único que se acordaba de la música (no el único del mundo: Palito y otros también; 2026-12-13). El BAR 27 elige a Cristian porque La Babosa era una buena banda, capaz de grabar la canción que devuelve la memoria (2026-12-13). El traje roto no tiene sangre: nadie la menciona. Papá Cristian, Nancy, Frames, Jim y Flato son homenajes a familiares y amigos del
 autor.
 
 ## Reglas del mundo que no se rompen
@@ -117,7 +117,7 @@ autor.
 
 ## Hechos cerrados que más se pisan (autor, actualizado 2026-12-01)
 
-- **La Babosa son 4:** Tocho (voz y 1ª guitarra), Frames (2ª guitarra), Jim (batería), Axel (bajo).
+- **La Babosa son 4:** Tocho (voz y 2ª guitarra), Frames (1ª guitarra; invertidas el 2026-12-13), Jim (batería), Axel (bajo).
   **Nunca tocó en vivo.** No existen Maira, el bajista sin nombre ni un quinto miembro.
 - **Axel / Kelin Duma (autor, 2026-12-09):** siempre fue un resentido con hambre de fama; apostó a La
   Babosa y vio que no iba a llegar por el **pánico escénico de Cristian**. **Fingió su muerte unos meses

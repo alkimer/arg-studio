@@ -14,7 +14,7 @@
 ## 1. Perfil conceptual
 
 - **Logline:** 🔴
-- **Rol narrativo:** 📗 **segunda guitarra de La Babosa** (2026-11-14). Tocho es voz y guitarra.
+- **Rol narrativo:** 📗 **primera guitarra de La Babosa** (autor, 2026-12-13; ~~segunda guitarra, 2026-11-14~~). Tocho es voz y segunda guitarra.
 - **Arquetipo y subversión:** 🔴
 
 ## 2. Psicología y motivación
@@ -86,7 +86,7 @@
 
 - **Del autor (2026-11-14):** 45 años, Guns N' Roses, La guerra de las galaxias, gaming, guitarrista
   de La Babosa, educado, correcto, inteligente, calentón.
-- **Del autor (2026-11-14, después):** Frames es la segunda guitarra de La Babosa. Axel deja de serlo.
+- **Del autor (2026-11-14, después):** Frames es la ~~segunda~~ guitarra de La Babosa *(desde el 2026-12-13, la primera)*. Axel deja de serlo.
 - **Del autor (2026-11-14, tercera tanda):** falleció y en el juego está vivo · hoy instala internet
   inalámbrico en Felipe Solá · Cristian lo encuentra en lo de Jim · 1,70 m, piel blanca, pelo negro.
 - **Abierto:** todo lo marcado 🔴.

@@ -9,7 +9,7 @@
 
 > 📌 **2026-11-14 (autor): Axel era el BAJISTA de La Babosa, no la segunda guitarra.** La segunda
 > guitarra es Frames (`npc_frames`). Axel absorbe al bajista sin nombre (`npc_bajista`, descartado).
-> Formación de La Babosa: **Tocho** (voz y guitarra) · **Frames** (segunda guitarra) · **Jim**
+> Formación de La Babosa: **Tocho** (voz y segunda guitarra) · **Frames** (primera guitarra; invertidas el 2026-12-13) · **Jim**
 > (batería, `npc_jim`) · **Axel** (bajo).
 
 ## 1. Perfil conceptual

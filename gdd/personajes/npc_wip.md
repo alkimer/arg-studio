@@ -80,7 +80,9 @@
 - **Acompañante:** 📗 después de recogerlo, Wipi acompaña a Cristian como personaje interactivo fijo
   a un costado de la pantalla. Desde ahí se puede hablar con él e interactuar (autor, 2026-11-27).
 - **Función en la trama:** 📗 **Wipi no fue afectado por el Evento y es el único que puede ayudar a
-  Cristian a encontrar la tapera.** Lo dice la servilleta del BAR 27, y es **el motivo por el que
+  Cristian a encontrar la tapera.** 📗 *Alcance (autor, 2026-12-13):* en la casa fue el único que se
+  acordaba de la música («Casi pierdo la cordura escuchando a Kelin las 24 horas del día»); no es el
+  único del mundo: Palito y otros también conservaron la memoria. Lo dice la servilleta del BAR 27, y es **el motivo por el que
   Cristian va a Felipe Solá** (autor, 2026-11-14). Kurt lo manda a buscar a su planta.
 - **El guía de la misión:** 📗 la servilleta **nombra solo a Wipi**. Wipi lo va a ayudar a **conseguir
   instrumentos** y a **recuperar su vieja banda**, que es el requisito para grabar LA CANCIÓN. Es

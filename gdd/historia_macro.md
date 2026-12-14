@@ -158,11 +158,11 @@ miembro están descartados.
 
 | id | Nombre | Función narrativa | Función de puzzle | Descripción visual |
 |----|--------|-------------------|-------------------|--------------------|
-| `npc_tocho` | Cristian "Tocho" Gutiérrez | Voz, 1ª guitarra y líder de La Babosa | Protagonista | Ver sección 4 |
-| `npc_frames` | Frames | 2ª guitarra · rescate | En la demo, sostiene la mesa cuando se cambia la calza (*«¡EL MATE!»*) | 45 años, 1,70 m, flaco, pelo negro, remera negra, afeitado |
+| `npc_tocho` | Cristian "Tocho" Gutiérrez | Voz, 2ª guitarra y líder de La Babosa *(~~1ª guitarra~~, autor 2026-12-13)* | Protagonista | Ver sección 4 |
+| `npc_frames` | Frames | 1ª guitarra · rescate *(~~2ª guitarra~~, autor 2026-12-13)* | En la demo, sostiene la mesa cuando se cambia la calza (*«¡EL MATE!»*) | 45 años, 1,70 m, flaco, pelo negro, remera negra, afeitado |
 | `npc_jim` | Jim | Batería · rescate | Entrega la bomba a pilas que calza su mesa; tiene el teléfono público «porque es público» | 45 años, pelado; taller de electrónica en su casa |
-| `npc_kelin_duma` | Axel Kirchof / Kelin Duma | Bajo · antagonista | — | Ver sección 5 |
-| `npc_wip` | Wipi | La planta de faso de Cristian, el único al que el Evento no tocó; compañero de todo el juego y guía de la misión | Pistas bajo demanda («¿Qué hago ahora?») y «Despacho» en la llamada falsa | Planta con gorrito rasta, siempre abajo a la derecha de la pantalla; habla en un globo de humo |
+| `npc_kelin_duma` | Axel Kirchof / Kelin Duma | Bajo · antagonista *(«Axel» es nombre provisional, autor 2026-12-13)* | — | Ver sección 5 |
+| `npc_wip` | Wipi | La planta de faso de Cristian; ~~el único al que el Evento no tocó~~ en la casa fue el único que se acordaba de la música (casi pierde la cordura con Kelin las 24 horas; autor, 2026-12-13). Hay otros que conservaron la memoria, como Palito; compañero de todo el juego y guía de la misión | Pistas bajo demanda («¿Qué hago ahora?») y «Despacho» en la llamada falsa | Planta con gorrito rasta, siempre abajo a la derecha de la pantalla; habla en un globo de humo |
 | `npc_papa_cristian` | Papá | El papá de Cristian, 75 años, hipnotizado con Kelin en la tele | Lo despierta el tango (*Por una cabeza*); presta la camioneta y el control remoto | Ver ficha |
 | `npc_kurt` | Kurt | Mentor y acreedor: le ofrece a Tocho la segunda vida con una misión | Entrega la misión y el plazo | 27 años para siempre; el único de los cinco que no se transparenta |
 | `npc_captador` | El captador del BAR 27 | Noquea y embolsa a Tocho antes de que lo manden al cielo de los oficinistas | — | Ver ficha |
@@ -195,6 +195,9 @@ tachan a medida que se cumplen:
   - 🟢 **Cielo de las muertes prematuras:** turismo; el captador lo embolsa; Kurt le cuenta la verdad
     sin adornos (seis meses sin regalías, el bar cierra). Plazo: **el debut mundial en vivo de Kelin
     Duma**. **Recupera toda la memoria acá.**
+  - 📗 **Por qué el BAR 27 llama a Cristian** (autor, 2026-12-13): La Babosa era una buena banda de
+    rock, capaz de grabar la canción que el mundo necesita para recuperar la memoria. Tenerlo presente
+    al escribir el diálogo del BAR 27.
   - 📗 **Morgue del Penna** (Unity): despierta en la morgue, encuentra la servilleta en el bolsillo, recupera MP3 y mapa del cajón 37, convence
     al sistema del chofer de que él es Juan Pérez y se va en la ambulancia.
   - 📗 **Felipe Solá** (Unity): encuentra a Wipi; despierta a Papá con *Por una cabeza*; consigue
@@ -420,6 +423,14 @@ siguen en pie:
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-12-13 — **Continuidad y diálogos de La Babosa (autor; registro en `gdd/debates/2026-12-13_decisiones_continuidad_dialogos.md`):**
+  - **BAR 27:** llama a Cristian porque La Babosa era una buena banda de rock, capaz de grabar la canción que el mundo necesita para recuperar la memoria (ver el Acto I). Queda abierto cómo pudo Palito intervenir en la Tierra estando muerto.
+  - **Formación:** Frames, primera guitarra; Cristian, voz y segunda guitarra; Jim, batería; Axel (nombre provisional), bajo. En el taller, la pregunta de Cristian pasa a «¿Se acuerdan de La Babosa? Ensayábamos acá.» (sin «nosotros tres»).
+  - **Wipi:** «En esta casa fui el único que se acordaba de la música. Casi pierdo la cordura escuchando a Kelin las 24 horas del día.» reemplaza a ~~«Soy el único al que no tocó el Evento»~~. Se conserva la mención de Palito y de los otros que conservaron la memoria.
+  - **Traje roto, sin sangre:** Wipi «¿Y ese traje todo roto, hermano? ¿De dónde venís?»; Frames «Buenas tardes, desaparecido. Disculpame la consulta… ¿venís de trabajar o te echaron de un auto?»; chofer «¿Con el traje así buscás ambulancia? Llegaste tarde. Ahora estoy en el surtidor.»
+  - **Título del tango:** global nueva `SabeTituloTango` (la prende Papá al decir «Por una cabeza» o la partitura de la iglesia). Al arrancar la camioneta, si la tiene, el intercambio de siempre; si no, Cristian «¿Te acordás qué dijo Palito?» y Wipi «Un tango sobre una carrera de caballos. Ojalá esté escrito en algún lado.» Probadas las dos rutas: se llega al órgano sin volver al pueblo.
+  - **Morgue:** la opción 5 del chofer pasa a «¿Y cómo hacen para sacar a los muertos de acá?», y Cristian ahora la dice en voz alta antes de la explicación del chofer (antes la opción no tenía línea propia).
+  - **Canción y antena:** sin cambios.
 - **2026-12-12 — Cristian habla de frente con dos clips alternados.** `Talk_D` ahora tiene el clip de siempre y uno nuevo más sutil (`Talk_D_b`: labios apenas, hombros con la respiración, sin asentir). `HablaAlAzar` nunca repite el anterior, así que se alternan, dentro de una línea larga y de una línea a la otra. Lo usa el monólogo del arranque de la morgue y cualquier charla de frente (Wipi).
 - 2026-12-12 — **Teléfono de lo de Jim: Cristian pasa por detrás (autor):** el teléfono público estaba en la capa Default, que siempre se dibuja debajo de Cristian. Pasó a la capa Personajes (orden −225) y el SortingMap del exterior tiene un límite nuevo en la base del teléfono (y = −1,6): arriba Cristian queda detrás, abajo delante. Las escalas no cambiaron.
 - 2026-12-12 — **Efectos de sonido a la mitad y caminata vertical más rápida en lo de Jim (autor):** el volumen por defecto de los efectos (Settings Manager de AC) baja de 0,9 a 0,45. En `CasaJimInterior` la caminata hacia arriba y hacia abajo usa el factor vertical de escena 0,35, como el frente de la casa de los padres (el global sigue en 0,2).
@@ -548,8 +559,8 @@ siguen en pie:
   «uno sobre una carrera de caballos», para que se entiendan en cualquier país.
 - 2026-11-29 — **Cristian tiene un solo tono de voz** en todo el juego.
 - 2026-11-28 — **No hay llaves ni celular:** el cajón 37 trae MP3, billetera vacía, servilleta y mapa.
-- 2026-11-14 — **La Babosa: Tocho (voz y 1ª guitarra), Frames (2ª guitarra), Jim (batería) y Axel
-  (bajo).** Dos rescates: Frames y Jim. Maira, el bajista sin nombre y el quinto miembro, descartados.
+- 2026-11-14 — **La Babosa: Tocho (voz y ~~1ª~~ guitarra), Frames (~~2ª~~ guitarra), Jim (batería) y Axel
+  (bajo).** *(guitarras invertidas el 2026-12-13: Frames es la 1ª y Cristian la 2ª)* Dos rescates: Frames y Jim. Maira, el bajista sin nombre y el quinto miembro, descartados.
 - 2026-11-12 — **Rueda punk de 6 verbos** con `Choose Hotspot Then Interaction`. Supera R15–R17.
 - ⚫ *Superadas por la rueda del 2026-11-12 (se conservan como historial):*
 - ~~2026-08-27 (R15)~~ — **Barra de verbos con los 9 verbos de Thimbleweed Park**: Abrir, Cerrar, Dar,
@@ -592,4 +603,7 @@ siguen en pie:
 - [x] ~~🟡 **Axel en el clímax dice «Vos tocabas y la gente te miraba»** (`npc_kelin_duma.md`), y La Babosa
       nunca tocó en vivo: hay que ajustar la línea o aclarar que habla de los ensayos.~~ Resuelto el
       2026-12-09: línea nueva sobre el pánico escénico.
+- [ ] 🔴 **Cómo pudo Palito intervenir en la Tierra estando muerto** (rescatar los instrumentos de La
+      Babosa). Es una cuestión aparte de por qué el BAR 27 elige a Cristian, que sí quedó resuelta
+      (autor, 2026-12-13).
 - [ ] 🔴 **Cómo fingió Axel su muerte**, unos meses antes del Evento (autor, 2026-12-09: «en otro momento»).

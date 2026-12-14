@@ -148,6 +148,20 @@
       "tambien_vale": [
         "PapaRecuerda"
       ]
+    },
+    {
+      "var": "SabeTituloTango",
+      "que_sabe": "Cristian oyó el título del tango, «Por una cabeza»: se lo dijo Papá (opción del tango, con PapaRecuerda) o lo leyó en la partitura de la iglesia de López Lecube (autor, 2026-12-13)",
+      "palabras": [
+        "por una cabeza"
+      ],
+      "tambien_vale": [],
+      "exentas": [
+        {
+          "lista": "Partitura: Examinar",
+          "motivo": "Es donde Cristian lo lee por primera vez en la ruta sin la charla con Papá: la misma lista prende SabeTituloTango."
+        }
+      ]
     }
   ],
   "variables_externas": [

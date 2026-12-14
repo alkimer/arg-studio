@@ -8,7 +8,7 @@ sin usar todavía) · ⚫ descartado (se conserva la ficha con el motivo).
 
 ## La Babosa (2026-11-14)
 
-**Tocho** (voz y guitarra) · **Frames** (segunda guitarra) · **Jim** (batería) · **Axel** (bajo, hoy
+**Tocho** (voz y segunda guitarra) · **Frames** (primera guitarra; invertidas el 2026-12-13) · **Jim** (batería) · **Axel** (bajo, hoy
 Kelin Duma). **Dos rescates: Frames y Jim.** Axel es el villano y le dice a Tocho la línea del Evento en el clímax.
 
 ## Reparto
@@ -17,7 +17,7 @@ Kelin Duma). **Dos rescates: Frames y Jim.** Axel es el villano y le dice a Toch
 |----|--------|-----|--------|-------|
 | `npc_tocho` | Cristian "Tocho" | Protagonista | 🟢 | [ficha](npc_tocho.md) |
 | `npc_kelin_duma` | Axel Kirchof / Kelin Duma | Antagonista · ex bajista de La Babosa | 🟢 | [ficha](npc_kelin_duma.md) |
-| `npc_frames` | Frames | Segunda guitarra de La Babosa · rescate · homenaje | 🟢 | [ficha](npc_frames.md) |
+| `npc_frames` | Frames | Primera guitarra de La Babosa · rescate · homenaje | 🟢 | [ficha](npc_frames.md) |
 | `npc_jim` | Jim | Batería de La Babosa · rescate · homenaje | 🟢 | [ficha](npc_jim.md) |
 | `npc_ray` | Ray | Border collie del taller de Jim | 🟢 | [ficha](npc_ray.md) |
 | `npc_papa_cristian` | Papá Cristian | Papá de Cristian · homenaje | 🟢 | [ficha](npc_papa_cristian.md) |
