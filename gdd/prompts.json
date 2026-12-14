@@ -1243,6 +1243,21 @@
       "imagenes": [
         "output/personajes/npc_chofer_ambulancia/animaciones/va_y_vuelve/chofer_vuelve_sheet_a.png"
       ]
+    },
+    {
+      "id": "npc_chofer_ambulancia__llamada_wipi_chofer_loop_b_habla_el_chof",
+      "fecha": "2026-12-14",
+      "etiqueta": "Llamada Wipi ↔ chofer · loop B: habla el chofer sin levantar las cejas",
+      "herramienta": "elevenlabs",
+      "modelo": "minimax-h3-max",
+      "parametros": "video 768p 6 s, start_frame = end_frame = llamada_wipi_mini.png; se intercala con el loop A; grado atardecer",
+      "prompt": "Hand-painted 2D cartoon split-screen phone call, six seconds, seamless loop. The start frame is also the end frame. Do not change the composition, the vertical split line, the panel borders or the blurred backgrounds at any point. RIGHT panel: the big burly man with the thick moustache in a dark blue work shirt holds the black phone handset to his ear and TALKS steadily the whole time in a calm, tired, matter-of-fact way: his mouth and moustache move clearly as he speaks, his jaw moves, his head tilts slightly and nods a little as he explains, his free hand stays still, he blinks once or twice. His eyebrows stay relaxed, low and almost still: no raised eyebrows, no surprised or skeptical look, no frowning. LEFT panel: the small cartoon cannabis plant in a terracotta pot with a rasta beanie and dreadlocks, in the blue Entel payphone booth, holds the handset to his face and just LISTENS with his mouth closed in a lazy half smile, slow sleepy blinks, a slow small nod, dreadlocks swaying slightly. Both keep holding their handsets the whole time. Locked static camera, no zoom, no pan, no cut. At the end both return to exactly the same pose and expression as the first frame. Same colors, lighting and painted style. No text, no subtitles, no new objects.",
+      "estado": "generado",
+      "job": "flow yzA8SOLjihglBe5mS6rg gen 94DriWEhGzpQCoIfuysf",
+      "costo": "1454 créditos ElevenLabs",
+      "imagenes": [
+        "output/ui/llamada_telefono/llamada_wipi_chofer_loop_chofer/llamada_wipi_chofer_loop_chofer_preview.gif"
+      ]
     }
   ],
   "item_mp3": [
@@ -3560,6 +3575,51 @@
       "nota": "El mapa ocupa el lugar del celular roto y las llaves. Conserva la servilleta doblada, el MP3 apagado y la billetera.",
       "imagenes": [
         "output/escenarios/esc_morgue_penna/cajon-interior-pertenencias-cristian-v2.png"
+      ]
+    },
+    {
+      "id": "esc_morgue_penna__intercomunicador_pose_neutra_nadie_aprie",
+      "fecha": "2026-12-14",
+      "etiqueta": "Intercomunicador · pose neutra (nadie aprieta)",
+      "herramienta": "elevenlabs",
+      "modelo": "gemini-3-pro-image",
+      "parametros": "edición de llamada-intercomunicador-pantalla-dividida.png, 2K 16:9, 2 variantes (se eligió la 1)",
+      "prompt": "Edit this split-screen illustration from a hand-painted 2D graphic adventure. Keep EXACTLY the same composition, framing, the two intercom panels with their SPEAK and READY buttons, the MORGUE sign, the walls, the colors, the lighting and the painted style. Change only this: nobody is pressing a button. LEFT: the young man with messy black hair in a black suit lowers his hand away from the intercom; his hand is no longer visible or rests low at the bottom edge of the frame, his mouth is closed, he looks at the intercom speaker grille, waiting, neutral expression. RIGHT: the burly man with the thick moustache lowers his hand away from the intercom, his hand out of frame, mouth closed under the moustache, neutral tired expression, eyebrows relaxed, looking at the speaker grille. The yellow SPEAK buttons are fully visible and unpressed on both panels. Same size and position of both faces and heads as the original.",
+      "estado": "generado",
+      "job": "flow yzA8SOLjihglBe5mS6rg gen qJrRU9ppEiXzF2yjCwDX",
+      "costo": "2 × 914 créditos ElevenLabs",
+      "imagenes": [
+        "output/ui/intercomunicador/llamada-intercomunicador-neutra.png"
+      ]
+    },
+    {
+      "id": "esc_morgue_penna__intercomunicador_charla_animada_a_habla_",
+      "fecha": "2026-12-14",
+      "etiqueta": "Intercomunicador · charla animada (A habla Cristian + B habla el chofer)",
+      "herramienta": "elevenlabs",
+      "modelo": "minimax-h3-max",
+      "parametros": "2 videos 768p 7 s, start_frame = end_frame = pose neutra; encadenados con fundido en scripts/intercomunicador_loop.py",
+      "prompt": "[A · habla Cristian] Hand-painted 2D cartoon split-screen, seven seconds. The start frame is also the end frame. Locked static camera, no zoom, no pan, no cut; the vertical split line, the two intercom panels, the MORGUE sign and the walls never move. LEFT panel: the young man with messy black hair in a black suit raises his right hand from below the frame, presses and HOLDS the yellow SPEAK button on his intercom with his index finger, and talks into the speaker grille: his mouth moves clearly, slightly worried expression. After about four seconds he stops talking, releases the button and lowers his hand out of the frame again, back to the same calm pose with closed mouth as the first frame. RIGHT panel: the burly man with the thick moustache does NOT touch his intercom: his hands stay out of frame, his mouth stays closed, he just listens to the grille with a tired, bored face, blinks slowly, maybe a tiny nod; his eyebrows stay relaxed. Same colors, lighting and painted style. No text changes, no subtitles, no new objects.\n\n[B · habla el chofer] Hand-painted 2D cartoon split-screen, seven seconds. The start frame is also the end frame. Locked static camera, no zoom, no pan, no cut; the vertical split line, the two intercom panels, the MORGUE sign and the walls never move. RIGHT panel: the burly man with the thick moustache raises his right hand from below the frame, presses and HOLDS the yellow SPEAK button on his intercom with his index finger, and answers into the speaker grille in a tired, grumpy, matter-of-fact way: his mouth and moustache move clearly as he talks, his eyebrows stay relaxed and low, no raised eyebrows. After about four seconds he stops talking, releases the button and lowers his hand out of the frame again, back to the same pose with closed mouth as the first frame. LEFT panel: the young man with messy black hair in a black suit does NOT touch his intercom: his hands stay out of frame, his mouth stays closed, he listens to the grille attentively, blinks, a small nod. Same colors, lighting and painted style. No text changes, no subtitles, no new objects.",
+      "estado": "generado",
+      "job": "flow yzA8SOLjihglBe5mS6rg gen rczE8GBMtNR47eMFnLfy + BXfeplHtJj9HxxX1PZay",
+      "costo": "2 × 1697 créditos ElevenLabs",
+      "imagenes": [
+        "output/ui/intercomunicador/intercomunicador_charla_loop_preview.gif"
+      ]
+    },
+    {
+      "id": "esc_morgue_penna__intercomunicador_chofer_enojado_animado_",
+      "fecha": "2026-12-14",
+      "etiqueta": "Intercomunicador · chofer enojado animado (A reta + B sermón)",
+      "herramienta": "elevenlabs",
+      "modelo": "minimax-h3-max",
+      "parametros": "2 videos 768p 7 s, start_frame = end_frame = llamada-intercomunicador-chofer-enojado.png; encadenados en scripts/intercomunicador_loop.py",
+      "prompt": "[A · reta] Hand-painted 2D cartoon split-screen, seven seconds. The start frame is also the end frame. Locked static camera, no zoom, no pan, no cut; the vertical split line, the two intercom panels, the MORGUE sign and the walls never move. RIGHT panel: the burly man with the thick moustache keeps his index finger pressed on the yellow SPEAK button the whole time and scolds furiously into the speaker grille: his mouth opens wide and moves fast as he yells, the moustache bristles, his face reddens a bit, his head jerks forward with each word, angry frown. At the end he calms to exactly the same angry pose as the first frame, finger still on the button. LEFT panel: the young man with messy black hair in a black suit, hands out of frame, mouth closed, flinches and leans back slightly as the shouting comes through the grille, winces and squints, then returns to the same pose as the first frame. Same colors, lighting and painted style. No text changes, no subtitles, no new objects.\n\n[B · sermón] Hand-painted 2D cartoon split-screen, seven seconds. The start frame is also the end frame. Locked static camera, no zoom, no pan, no cut; the vertical split line, the two intercom panels, the MORGUE sign and the walls never move. RIGHT panel: the burly man with the thick moustache keeps his index finger pressed on the yellow SPEAK button the whole time and lectures in an exasperated, sarcastic way into the speaker grille: his mouth and moustache move as he talks steadily, he shakes his head in disbelief, rolls his eyes once, scowls. At the end he returns to exactly the same angry pose as the first frame, finger still on the button. LEFT panel: the young man with messy black hair in a black suit, hands out of frame, mouth closed, listens with an awkward guilty look, glances aside, sighs, small reluctant nod, then returns to the same pose as the first frame. Same colors, lighting and painted style. No text changes, no subtitles, no new objects.",
+      "estado": "generado",
+      "job": "flow yzA8SOLjihglBe5mS6rg gen YK3ByrMdsit6ReIoFcB0 + hGt0RRllaLo2LXYhd4sj",
+      "costo": "2 × 1697 créditos ElevenLabs",
+      "imagenes": [
+        "output/ui/intercomunicador/intercomunicador_enojado_loop_preview.gif"
       ]
     }
   ],

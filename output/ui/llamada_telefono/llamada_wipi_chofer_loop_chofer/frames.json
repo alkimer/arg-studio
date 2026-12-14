@@ -1,0 +1,520 @@
+{
+ "fps": 12,
+ "cell": [
+  512,
+  292
+ ],
+ "frames": [
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_000",
+   "x": 0,
+   "y": 2628,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_001",
+   "x": 512,
+   "y": 2628,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_002",
+   "x": 1024,
+   "y": 2628,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_003",
+   "x": 1536,
+   "y": 2628,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_004",
+   "x": 2048,
+   "y": 2628,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_005",
+   "x": 2560,
+   "y": 2628,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_006",
+   "x": 3072,
+   "y": 2628,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_007",
+   "x": 3584,
+   "y": 2628,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_008",
+   "x": 0,
+   "y": 2336,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_009",
+   "x": 512,
+   "y": 2336,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_010",
+   "x": 1024,
+   "y": 2336,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_011",
+   "x": 1536,
+   "y": 2336,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_012",
+   "x": 2048,
+   "y": 2336,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_013",
+   "x": 2560,
+   "y": 2336,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_014",
+   "x": 3072,
+   "y": 2336,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_015",
+   "x": 3584,
+   "y": 2336,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_016",
+   "x": 0,
+   "y": 2044,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_017",
+   "x": 512,
+   "y": 2044,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_018",
+   "x": 1024,
+   "y": 2044,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_019",
+   "x": 1536,
+   "y": 2044,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_020",
+   "x": 2048,
+   "y": 2044,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_021",
+   "x": 2560,
+   "y": 2044,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_022",
+   "x": 3072,
+   "y": 2044,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_023",
+   "x": 3584,
+   "y": 2044,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_024",
+   "x": 0,
+   "y": 1752,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_025",
+   "x": 512,
+   "y": 1752,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_026",
+   "x": 1024,
+   "y": 1752,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_027",
+   "x": 1536,
+   "y": 1752,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_028",
+   "x": 2048,
+   "y": 1752,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_029",
+   "x": 2560,
+   "y": 1752,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_030",
+   "x": 3072,
+   "y": 1752,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_031",
+   "x": 3584,
+   "y": 1752,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_032",
+   "x": 0,
+   "y": 1460,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_033",
+   "x": 512,
+   "y": 1460,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_034",
+   "x": 1024,
+   "y": 1460,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_035",
+   "x": 1536,
+   "y": 1460,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_036",
+   "x": 2048,
+   "y": 1460,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_037",
+   "x": 2560,
+   "y": 1460,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_038",
+   "x": 3072,
+   "y": 1460,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_039",
+   "x": 3584,
+   "y": 1460,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_040",
+   "x": 0,
+   "y": 1168,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_041",
+   "x": 512,
+   "y": 1168,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_042",
+   "x": 1024,
+   "y": 1168,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_043",
+   "x": 1536,
+   "y": 1168,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_044",
+   "x": 2048,
+   "y": 1168,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_045",
+   "x": 2560,
+   "y": 1168,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_046",
+   "x": 3072,
+   "y": 1168,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_047",
+   "x": 3584,
+   "y": 1168,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_048",
+   "x": 0,
+   "y": 876,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_049",
+   "x": 512,
+   "y": 876,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_050",
+   "x": 1024,
+   "y": 876,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_051",
+   "x": 1536,
+   "y": 876,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_052",
+   "x": 2048,
+   "y": 876,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_053",
+   "x": 2560,
+   "y": 876,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_054",
+   "x": 3072,
+   "y": 876,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_055",
+   "x": 3584,
+   "y": 876,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_056",
+   "x": 0,
+   "y": 584,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_057",
+   "x": 512,
+   "y": 584,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_058",
+   "x": 1024,
+   "y": 584,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_059",
+   "x": 1536,
+   "y": 584,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_060",
+   "x": 2048,
+   "y": 584,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_061",
+   "x": 2560,
+   "y": 584,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_062",
+   "x": 3072,
+   "y": 584,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_063",
+   "x": 3584,
+   "y": 584,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_064",
+   "x": 0,
+   "y": 292,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_065",
+   "x": 512,
+   "y": 292,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_066",
+   "x": 1024,
+   "y": 292,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_067",
+   "x": 1536,
+   "y": 292,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_068",
+   "x": 2048,
+   "y": 292,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_069",
+   "x": 2560,
+   "y": 292,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_070",
+   "x": 3072,
+   "y": 292,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_071",
+   "x": 3584,
+   "y": 292,
+   "w": 512,
+   "h": 292
+  },
+  {
+   "name": "llamada_wipi_chofer_loop_chofer_072",
+   "x": 0,
+   "y": 0,
+   "w": 512,
+   "h": 292
+  }
+ ]
+}

@@ -4,8 +4,9 @@
 Origen: ~/Documents/BlenderProjects/wipi_media/llamada_wipi_chofer_loop_minimax.mp4
 (MiniMax H3 Max por ElevenLabs, 6,6 s, primer y último cuadro = llamada_wipi_mini.png).
 
-- Loop: los últimos FUNDIDO cuadros se funden sobre los primeros. El video termina quieto, cerca
-  del cuadro inicial pero no igual.
+- Loop: los primeros FUNDIDO cuadros de cada loop se funden desde la cola del loop que se reproduce
+  antes. Como se intercalan A → B → A, la cola de B entra en A y la de A entra en B, y el cambio no
+  salta. Cada video termina quieto, cerca del cuadro inicial pero no igual.
 - 12 fps (uno de cada dos cuadros), por peso. Cada cuadro a 512×292 (múltiplo de 4), en hoja de 8
   columnas.
 - Grado «atardecer después de la lluvia» (autor, 2026-12-14), sin regenerar nada. La paleta se acerca a la de
@@ -16,7 +17,7 @@ Origen: ~/Documents/BlenderProjects/wipi_media/llamada_wipi_chofer_loop_minimax.
 
 Salida en output/ui/llamada_telefono/llamada_wipi_chofer_loop/: hoja, frames.json y gif.
 
-    python3 scripts/llamada_wipi_chofer_loop.py [--fija]
+    python3 scripts/llamada_wipi_chofer_loop.py [--fija] [nombre del loop …]   (sin nombre: todos)
 """
 from __future__ import annotations
 
@@ -28,9 +29,15 @@ import numpy as np
 from PIL import Image, ImageFilter
 
 REPO = Path(__file__).resolve().parent.parent
-VIDEO = Path.home() / "Documents/BlenderProjects/wipi_media/llamada_wipi_chofer_loop_minimax.mp4"
-SALIDA = REPO / "output/ui/llamada_telefono/llamada_wipi_chofer_loop"
-NOMBRE = "llamada_wipi_chofer_loop"
+MEDIA = Path.home() / "Documents/BlenderProjects/wipi_media"
+# Dos loops que se intercalan (Animator LlamadaWipiChofer: A → B → A …), con el mismo cuadro inicial y final:
+#   A  llamada_wipi_chofer_loop          habla Wipi, el chofer escucha y contesta
+#   B  llamada_wipi_chofer_loop_chofer   habla el chofer (sin levantar las cejas), Wipi escucha
+LOOPS = {
+    "llamada_wipi_chofer_loop": MEDIA / "llamada_wipi_chofer_loop_minimax.mp4",
+    "llamada_wipi_chofer_loop_chofer": MEDIA / "llamada_wipi_chofer_loop_chofer_minimax.mp4",
+}
+VIDEO = SALIDA = NOMBRE = None
 REF_ATARDECER = REPO / "output/ui/llamada_telefono/cristian_telefono_atardecer_lluvia_nanobanana.png"
 MINI_ORIGINAL = REPO / "output/ui/llamada_telefono/llamada_wipi_mini_original.png"
 MINI_UNITY = Path.home() / "UnityProjects/ARG2026/Assets/ARG2026/UI/LlamadaSplit/llamada_wipi_mini.png"
@@ -111,13 +118,29 @@ def main() -> None:
     if "--fija" in sys.argv:
         Image.fromarray(grado(np.asarray(Image.open(MINI_ORIGINAL).convert("RGB")))).save(MINI_UNITY)
         print("llamada_wipi_mini.png con el grado →", MINI_UNITY)
+    global VIDEO, SALIDA, NOMBRE
+    pedidos = [a for a in sys.argv[1:] if not a.startswith("--")] or list(LOOPS)
+    for NOMBRE in pedidos:
+        VIDEO = LOOPS[NOMBRE]
+        SALIDA = REPO / "output/ui/llamada_telefono" / NOMBRE
+        nombres = list(LOOPS)
+        anterior = nombres[(nombres.index(NOMBRE) - 1) % len(nombres)]
+        un_loop(grado, LOOPS[anterior])
+
+
+def un_loop(grado, video_anterior: Path) -> None:
+    global VIDEO
+    propio = VIDEO
+    VIDEO = video_anterior
+    cola = leer()[-FUNDIDO:]
+    VIDEO = propio
     cs = leer()
     n = len(cs)
     loop = []
     for i in range(n - FUNDIDO):
         if i < FUNDIDO:
             t = (i + 1) / (FUNDIDO + 1)
-            loop.append((1 - t) * cs[n - FUNDIDO + i] + t * cs[i])
+            loop.append((1 - t) * cola[i] + t * cs[i])
         else:
             loop.append(cs[i])
     cuadros = [Image.fromarray(grado(np.asarray(Image.fromarray(np.clip(c, 0, 255).astype(np.uint8)).resize((CW, CH), Image.LANCZOS))))
