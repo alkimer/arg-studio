@@ -1,5 +1,6 @@
 # ── Credenciales · NUNCA commitear ─────────────────────────────────────────────
 .claude/ai_providers.json
+.claude/suscripciones.json
 .env
 .env.*
 !.env.example

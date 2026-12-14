@@ -141,6 +141,13 @@ El autor trabaja varias intros en paralelo (la **V2**, una de redes…) para des
     en cuanto la imagen está en disco — sube la imagen y su prompt juntos.
   - **para generar a mano** (Midjourney web): `nuevo <id> --herramienta midjourney …` queda
     ◐ pendiente; el autor sube la imagen desde el visor y elige de qué prompt salió.
+- **Antes de generar imagen, video o sonido, comparar proveedores y modelos.** Si el mismo modelo
+  está disponible por AI/ML API, Google AI u otro proveedor conectado, consultar el precio vigente
+  y las promociones en cada uno antes de elegir. Evaluar también qué modelo conviene para la tarea
+  concreta, la consistencia con el arte del juego, la posibilidad de corregir el resultado y el
+  historial de intentos. El precio más bajo no decide por sí solo: evitar un modelo que reiteradamente
+  produce material inutilizable, aunque sea barato. Registrar proveedor, modelo y costo conocido junto
+  con la generación para poder comparar resultados posteriores.
 - **Al descartar algo, escribí el motivo en su campo `nota`.** Es lo que evita que se vuelva a proponer,
   y es de donde sale la línea "ya descartado" de los encargos.
 - **Cuando el autor pide un walkthrough**, es la narración paso a paso de cada acción del protagonista

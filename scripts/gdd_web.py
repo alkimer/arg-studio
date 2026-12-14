@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import json
 import mimetypes
+import os
 import re
 import shutil
 import subprocess
@@ -987,6 +988,121 @@ def leccion_op(op: str, datos: dict | None = None, lid: str = "") -> list:
     return lst
 
 
+# ───────────────────────────────────────────────────────────── suscripciones
+# Qué servicios se pagan, si están activos y cuánto queda. El registro no va a git
+# (.gitignore) y no guarda claves: las claves se leen de .env y de
+# .claude/ai_providers.json solo para el chequeo en vivo, y nunca se mandan al navegador.
+SUSCRIPCIONES = REPO / ".claude" / "suscripciones.json"
+CAMPOS_SUSCRIPCION = ("nombre", "uso", "tipo", "plan", "costo", "moneda", "periodo", "renueva",
+                      "estado", "chequeo", "panel", "notas", "saldo", "chequeado")
+
+
+def suscripciones() -> list:
+    return leer_json(SUSCRIPCIONES, {}).get("servicios") or []
+
+
+def suscripcion_op(op: str, datos: dict | None = None, sid: str = "") -> list:
+    import re
+    reg = leer_json(SUSCRIPCIONES, {})
+    lst = reg.setdefault("servicios", [])
+    datos = {c: str((datos or {}).get(c) or "").strip() for c in CAMPOS_SUSCRIPCION}
+    if op in ("add", "edit") and not datos["nombre"]:
+        raise ValueError("falta el nombre del servicio")
+    if op == "add":
+        base = re.sub(r"[^a-z0-9]+", "_", datos["nombre"].lower()).strip("_") or "servicio"
+        sid, n = base, 2
+        while any(x.get("id") == sid for x in lst):
+            sid, n = f"{base}_{n}", n + 1
+        lst.append({"id": sid, **datos})
+    else:
+        i = next((k for k, x in enumerate(lst) if x.get("id") == sid), -1)
+        if i < 0:
+            raise ValueError(f"no existe el servicio {sid}")
+        if op == "edit":
+            lst[i].update(datos)
+        elif op == "del":
+            lst.pop(i)
+    guardar_json(SUSCRIPCIONES, reg)
+    return lst
+
+
+def _clave_env(nombre: str) -> str:
+    k = os.environ.get(nombre, "").strip()
+    env = REPO / ".env"
+    if not k and env.exists():
+        for linea in env.read_text().splitlines():
+            if linea.startswith(nombre + "="):
+                k = linea.split("=", 1)[1].strip().strip("\"'")
+    return k
+
+
+def _get_json(url: str, headers: dict) -> dict:
+    import urllib.request
+    with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=20) as r:
+        return json.loads(r.read())
+
+
+def suscripcion_vivo(sid: str) -> dict:
+    """Consulta el servicio en vivo. Devuelve {ok, estado, saldo, detalle} o {ok: False, error}."""
+    import urllib.error
+    from datetime import date, datetime
+    s = next((x for x in suscripciones() if x.get("id") == sid), None)
+    if not s:
+        return {"ok": False, "error": f"no existe el servicio {sid}"}
+    tipo = s.get("chequeo") or ""
+    try:
+        if tipo == "aimlapi":
+            k = _clave_env("AIMLAPI_KEY")
+            if not k:
+                return {"ok": False, "error": "falta AIMLAPI_KEY en .env (se crea en aimlapi.com/app/keys)"}
+            r = _get_json("https://api.aimlapi.com/v1/billing/balance", {"Authorization": f"Bearer {k}"})
+            usd = r.get("balance_usd")
+            if usd is None and isinstance(r.get("balance"), (int, float)):
+                usd = r["balance"] / 2_000_000          # 2.000.000 créditos = USD 1
+            bajo = r.get("low_balance", r.get("lowBalance"))
+            saldo = f"USD {usd:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") if usd is not None else json.dumps(r)
+            res = {"estado": "activa", "saldo": saldo + (" (saldo bajo)" if bajo else ""), "detalle": r}
+        elif tipo == "elevenlabs":
+            k = _clave_env("ELEVENLABS_API_KEY")
+            if not k:
+                return {"ok": False, "error": "falta ELEVENLABS_API_KEY en .env (elevenlabs.io/app/settings/api-keys)"}
+            r = _get_json("https://api.elevenlabs.io/v1/user/subscription", {"xi-api-key": k})
+            usados, tope = r.get("character_count", 0), r.get("character_limit", 0)
+            reset = r.get("next_character_count_reset_unix")
+            res = {"estado": "activa" if r.get("status") == "active" else str(r.get("status")),
+                   "saldo": f"{tope - usados:,} de {tope:,} créditos (usados {usados:,})".replace(",", "."),
+                   "plan": str(r.get("tier") or ""),
+                   "renueva": datetime.fromtimestamp(reset).date().isoformat() if reset else "",
+                   "detalle": {c: r.get(c) for c in ("tier", "status", "character_count", "character_limit",
+                                                    "next_character_count_reset_unix", "billing_period")}}
+        elif tipo == "gemini":
+            k = (leer_json(REPO / ".claude" / "ai_providers.json", {}).get("proveedores", {})
+                 .get("gemini", {}).get("key") or _clave_env("GEMINI_API_KEY"))
+            if not k:
+                return {"ok": False, "error": "no hay clave de Gemini en .claude/ai_providers.json"}
+            r = _get_json("https://generativelanguage.googleapis.com/v1beta/models?pageSize=1", {"x-goog-api-key": k})
+            res = {"estado": "activa", "saldo": "clave válida (Google no informa el saldo por API)",
+                   "detalle": {"modelos": len(r.get("models", []))}}
+        else:
+            return {"ok": False, "error": "este servicio no tiene chequeo automático: se actualiza a mano"}
+    except urllib.error.HTTPError as e:
+        cuerpo = e.read().decode(errors="replace")[:300]
+        return {"ok": False, "error": f"HTTP {e.code}: {cuerpo}"}
+    except Exception as e:  # noqa: BLE001 — sin red, DNS, timeout…
+        return {"ok": False, "error": str(e)}
+    # lo último que se vio queda guardado, así la pestaña lo muestra aunque falte la clave otro día
+    reg = leer_json(SUSCRIPCIONES, {})
+    for x in reg.get("servicios", []):
+        if x.get("id") == sid:
+            x["saldo"], x["estado"] = res["saldo"], res["estado"]
+            x["chequeado"] = date.today().isoformat()
+            for c in ("plan", "renueva"):
+                if res.get(c):
+                    x[c] = res[c]
+    guardar_json(SUSCRIPCIONES, reg)
+    return {"ok": True, **res, "servicios": reg.get("servicios", [])}
+
+
 # ───────────────────────────────────────────────────────────── bandas en el juego
 # Bandas reales de cualquier país que mandan su música para sonar en los parlantes
 # del juego, en lugar de Kelin Duma. Diseño: `gdd/bandas_en_el_juego.md`.
@@ -1703,6 +1819,10 @@ class H(BaseHTTPRequestHandler):
             return self._json({"bandas": bandas(), "tareas": tareas_bandas()})
         if u.path == "/api/lecciones":
             return self._json({"ok": True, "lecciones": lecciones()})
+        if u.path == "/api/suscripciones":
+            return self._json({"ok": True, "servicios": suscripciones()})
+        if u.path == "/api/suscripcion_vivo":
+            return self._json(suscripcion_vivo((q.get("id") or [""])[0]))
         if u.path == "/file":
             rel = (q.get("path") or [""])[0]
             return self._archivo(REPO / rel)
@@ -1754,6 +1874,8 @@ class H(BaseHTTPRequestHandler):
                     b.get("id", ""), b.get("estado", ""), b.get("motivo", ""))})
             if u.path == "/api/leccion":
                 return self._json({"ok": True, "lecciones": leccion_op("edit", b.get("datos"), b.get("id", ""))})
+            if u.path == "/api/suscripcion":
+                return self._json({"ok": True, "servicios": suscripcion_op("edit", b.get("datos"), b.get("id", ""))})
             if u.path == "/api/cancion":
                 return self._json({"ok": True, "canciones": cancion_op("edit", b.get("datos"), b.get("id", ""))})
             if u.path == "/api/banda":
@@ -1795,6 +1917,8 @@ class H(BaseHTTPRequestHandler):
                                    comentario_animacion("add", b["path"], texto)})
             if u.path == "/api/leccion":
                 return self._json({"ok": True, "lecciones": leccion_op("add", b.get("datos"))})
+            if u.path == "/api/suscripcion":
+                return self._json({"ok": True, "servicios": suscripcion_op("add", b.get("datos"))})
             if u.path == "/api/cancion":
                 return self._json({"ok": True, "canciones": cancion_op("add", b.get("datos"))})
             if u.path == "/api/cancion_audio":
@@ -1862,6 +1986,11 @@ class H(BaseHTTPRequestHandler):
             rel = (q.get("path") or [""])[0]
             i = int((q.get("i") or ["-1"])[0])
             return self._json({"ok": True, "comentarios": comentario_animacion("del", rel, "", i)})
+        if u.path == "/api/suscripcion":
+            try:
+                return self._json({"ok": True, "servicios": suscripcion_op("del", sid=(q.get("id") or [""])[0])})
+            except ValueError as e:
+                return self._json({"error": str(e)}, 400)
         if u.path == "/api/leccion":
             try:
                 return self._json({"ok": True, "lecciones": leccion_op("del", lid=(q.get("id") or [""])[0])})

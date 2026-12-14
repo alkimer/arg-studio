@@ -891,6 +891,132 @@ function tarjetaLeccion(l) {
   return c;
 }
 
+// ───────────────────────────────────────────── suscripciones
+// Qué servicios se pagan, si están activos y cuánto queda. El registro vive en
+// .claude/suscripciones.json (fuera de git). Los que tienen «chequeo» se consultan en
+// vivo con la clave de .env; el resto se actualiza a mano.
+const ESTADOS_SUS = ["activa", "a confirmar", "gratis", "pausada", "cancelada"];
+const TIPOS_SUS = ["suscripción", "prepago", "por uso", "gratis"];
+const CHEQUEOS_SUS = { "": "a mano", aimlapi: "AI/ML API", elevenlabs: "ElevenLabs", gemini: "Gemini API" };
+const COLOR_SUS = { "activa": "var(--good)", "a confirmar": "var(--warning)", "gratis": "var(--ink-3)",
+                    "pausada": "var(--warning)", "cancelada": "var(--critical)" };
+
+function formSuscripcion(s, alGuardar, alCancelar) {
+  const inp = (v, ph = "") => { const i = el("input", { type: "text", placeholder: ph }); i.value = v || ""; return i; };
+  const sel = (ops, v) => {
+    const x = el("select", {}, Object.entries(ops).map(([k, n]) => el("option", { value: k }, n)));
+    x.value = v || Object.keys(ops)[0]; return x;
+  };
+  const f = {
+    nombre: inp(s && s.nombre, "Servicio"), uso: inp(s && s.uso, t("para qué lo usás")),
+    tipo: sel(Object.fromEntries(TIPOS_SUS.map((x) => [x, x])), s && s.tipo),
+    plan: inp(s && s.plan), costo: inp(s && s.costo, "20"), moneda: inp((s && s.moneda) || "USD"),
+    periodo: inp((s && s.periodo) || "mensual"), renueva: el("input", { type: "date" }),
+    estado: sel(Object.fromEntries(ESTADOS_SUS.map((x) => [x, x])), s && s.estado),
+    saldo: inp(s && s.saldo, t("créditos o dinero que queda")),
+    chequeo: sel(CHEQUEOS_SUS, s && s.chequeo), panel: inp(s && s.panel, "https://…"),
+    notas: el("textarea", { class: "chico" }),
+  };
+  f.renueva.value = (s && s.renueva) || ""; f.notas.value = (s && s.notas) || "";
+  const aviso = el("span", { class: "saved" });
+  const guardar = async () => {
+    const datos = Object.fromEntries(Object.entries(f).map(([k, i]) => [k, i.value]));
+    datos.chequeado = s && datos.saldo === s.saldo ? s.chequeado : new Date().toISOString().slice(0, 10);
+    if (!datos.nombre.trim()) { aviso.style.color = "var(--critical)"; aviso.textContent = t("falta el nombre"); return; }
+    const r = s ? await api("PUT", "/api/suscripcion", { id: s.id, datos })
+                : await api("POST", "/api/suscripcion", { datos });
+    if (!r.error) alGuardar();
+  };
+  return el("div", { class: "lec-form" },
+    campo(t("Servicio"), f.nombre), campo(t("Para qué"), f.uso),
+    campo(t("Tipo"), f.tipo), campo(t("Plan"), f.plan),
+    campo(t("Costo"), f.costo), campo(t("Moneda"), f.moneda),
+    campo(t("Período"), f.periodo), campo(t("Próxima renovación"), f.renueva),
+    campo(t("Estado"), f.estado), campo(t("Saldo / créditos"), f.saldo),
+    campo(t("Chequeo en vivo"), f.chequeo), campo(t("Panel de facturación"), f.panel),
+    el("div", { class: "ancho" }, campo(t("Notas"), f.notas)),
+    el("div", { class: "row ancho" },
+      el("button", { class: "primary", onclick: guardar }, s ? t("guardar") : t("agregar servicio")),
+      alCancelar ? el("button", { onclick: alCancelar }, t("cancelar")) : null, aviso));
+}
+
+async function vistaSuscripciones() {
+  const m = $("#main");
+  m.textContent = "";
+  const r = await api("GET", "/api/suscripciones");
+  if (r.error) return;
+  const lst = r.servicios;
+  const hoy = new Date();
+  const dias = (f) => f ? Math.round((new Date(f + "T00:00") - hoy) / 864e5) : null;
+  // total mensual por moneda, solo lo activo con costo cargado
+  const tot = {};
+  for (const s of lst) {
+    const c = parseFloat(String(s.costo || "").replace(",", "."));
+    if (s.estado === "activa" && c > 0 && /mens/i.test(s.periodo || ""))
+      tot[s.moneda || "USD"] = (tot[s.moneda || "USD"] || 0) + c;
+  }
+  const totTxt = Object.entries(tot).map(([mo, v]) => `${mo} ${v.toFixed(2)}`).join(" + ") || t("sin costos cargados");
+  const nConf = lst.filter((s) => s.estado === "a confirmar").length;
+  const btnTodo = el("button", { onclick: async () => {
+    btnTodo.disabled = true; btnTodo.textContent = t("consultando…");
+    for (const s of lst.filter((x) => x.chequeo)) await api("GET", `/api/suscripcion_vivo?id=${encodeURIComponent(s.id)}`);
+    vistaSuscripciones();
+  } }, t("↻ consultar todos en vivo"));
+  m.append(el("div", { class: "card" },
+    el("h2", {}, t("Suscripciones")),
+    el("div", { class: "sub", style: "margin-bottom:10px" },
+      t("Qué servicios pagás, si están activos y cuánto queda. Se guarda en .claude/suscripciones.json (fuera de git); las claves siguen en .env.")),
+    el("div", { class: "row" },
+      el("strong", {}, t("Fijo mensual activo: {x}", { x: totTxt })),
+      nConf ? el("span", { class: "chip", style: "color:var(--warning)" }, t("{n} a confirmar", { n: nConf })) : null,
+      el("span", { class: "sp" }, btnTodo)),
+    el("details", { style: "margin-top:10px" },
+      el("summary", { style: "cursor:pointer;font-weight:600;margin-bottom:8px" }, `+ ${t("Agregar servicio")}`),
+      formSuscripcion(null, vistaSuscripciones))));
+  const orden = { "activa": 0, "a confirmar": 1, "pausada": 2, "gratis": 3, "cancelada": 4 };
+  for (const s of [...lst].sort((a, b) => (orden[a.estado] ?? 9) - (orden[b.estado] ?? 9))) m.append(tarjetaSuscripcion(s, dias));
+}
+
+function tarjetaSuscripcion(s, dias) {
+  const c = el("div", { class: "card lec" });
+  const pintar = () => {
+    c.textContent = "";
+    const d = dias(s.renueva);
+    const vivo = el("span", { class: "sub" });
+    const btnVivo = s.chequeo ? el("button", { onclick: async () => {
+      btnVivo.disabled = true; vivo.textContent = t("consultando…");
+      const r = await api("GET", `/api/suscripcion_vivo?id=${encodeURIComponent(s.id)}`);
+      btnVivo.disabled = false;
+      if (r.ok) { Object.assign(s, r.servicios.find((x) => x.id === s.id)); pintar(); }
+      else { vivo.style.color = "var(--critical)"; vivo.textContent = r.error; }
+    } }, t("↻ en vivo")) : null;
+    c.append(el("div", { class: "lec-cab" },
+      el("span", { class: "lec-titulo" }, s.nombre),
+      el("span", { class: "chip", style: `color:${COLOR_SUS[s.estado] || "inherit"};border-color:currentColor` }, s.estado || "?"),
+      s.plan ? el("span", { class: "chip" }, s.plan) : null,
+      el("span", { class: "sp" }, btnVivo,
+        s.panel ? el("a", { href: s.panel, target: "_blank", rel: "noreferrer", style: "margin:0 6px" }, t("panel ↗")) : null,
+        el("button", { onclick: () => { c.textContent = ""; c.append(formSuscripcion(s, vistaSuscripciones, pintar)); } }, t("editar")),
+        el("button", { class: "danger", onclick: async () => {
+          if (!confirm(t("¿Borrar {x} de la lista?", { x: s.nombre }))) return;
+          const r = await api("DELETE", `/api/suscripcion?id=${encodeURIComponent(s.id)}`);
+          if (!r.error) vistaSuscripciones();
+        } }, t("borrar")))));
+    if (s.uso) c.append(el("div", { class: "sub" }, s.uso));
+    const fila = (k, v) => v ? el("div", {}, el("span", { class: "k" }, k + ": "), v) : null;
+    const costo = s.costo ? `${s.moneda || ""} ${s.costo}${s.periodo ? " · " + s.periodo : ""}` : (s.tipo === "gratis" ? "" : t("— sin cargar"));
+    c.append(el("div", { style: "display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:4px 16px;margin-top:6px" },
+      fila(t("Tipo"), s.tipo), fila(t("Costo"), costo),
+      fila(t("Saldo"), s.saldo ? el("strong", { style: /bajo/i.test(s.saldo) ? "color:var(--critical)" : "" }, s.saldo) : null),
+      fila(t("Renueva"), s.renueva ? `${s.renueva}${d !== null ? ` (${d >= 0 ? t("en {n} días", { n: d }) : t("vencida")})` : ""}` : null),
+      fila(t("Consultado"), s.chequeado ? `${s.chequeado} · ${CHEQUEOS_SUS[s.chequeo || ""]}` : null)));
+    if (s.notas) c.append(el("p", { class: "sub", style: "margin-top:6px" }, s.notas));
+    c.append(vivo);
+  };
+  pintar();
+  return c;
+}
+
 // ───────────────────────────────────────────── markdown
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const mdInline = (s) => esc(s)
@@ -2476,6 +2602,7 @@ function ruta() {
   }
   if (p[0] === "pendientes") { marcar("pendientes"); return pendientes(); }
   if (p[0] === "lecciones") { marcar("lecciones"); return vistaLecciones(); }
+  if (p[0] === "suscripciones") { marcar("suscripciones"); return vistaSuscripciones(); }
   if (p[0] === "bandas") { marcar("bandas"); return vistaBandas(); }
   if (p[0] === "canciones") { marcar("canciones"); return vistaCanciones(); }
   if (p[0] === "intros") { marcar("intros"); return p[1] ? vistaIntro(p[1]) : vistaIntros(); }
@@ -2511,6 +2638,7 @@ for (const b of document.querySelectorAll("nav button[data-v]"))
   b.addEventListener("click", () => irA(b.dataset.v === "panel" ? "#/panel"
                                      : b.dataset.v === "pendientes" ? "#/pendientes"
                                      : b.dataset.v === "lecciones" ? "#/lecciones"
+                                     : b.dataset.v === "suscripciones" ? "#/suscripciones"
                                      : b.dataset.v === "bandas" ? "#/bandas"
                                      : b.dataset.v === "canciones" ? "#/canciones"
                                      : b.dataset.v === "intros" ? "#/intros"

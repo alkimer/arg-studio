@@ -5,7 +5,12 @@
     {
       "id": "v2",
       "nombre": "Intro V2",
-      "alias": ["intro v2", "intro version 2", "intro versión 2", "la intro actual"],
+      "alias": [
+        "intro v2",
+        "intro version 2",
+        "intro versión 2",
+        "la intro actual"
+      ],
       "estado": "activa",
       "descripcion": "Video de fundraising: placas del Evento, la mañana de Cristian, el piano, el cielo de las muertes prematuras, el BAR 27, la morgue y gameplay. Audio en inglés.",
       "blend_dir": "~/Documents/BlenderProjects",
@@ -15,12 +20,44 @@
       "escena": "Edit",
       "audio": "EN",
       "export_dir": "~/Documents/BlenderProjects/exports/v2",
-      "exports_anteriores": ["~/Downloads/ARG intro v2*.mp4"],
+      "exports_anteriores": [
+        "~/Downloads/ARG intro v2*.mp4"
+      ],
       "carpeta": "output/intros/v2",
       "scripts_dir": "output/cinematicas",
-      "docs": ["output/intros/v2/README.md", "output/intros/v2/guion_y_montaje.md"],
+      "docs": [
+        "output/intros/v2/README.md",
+        "output/intros/v2/guion_y_montaje.md"
+      ],
       "nota": "Los .blend de la V2 se quedan sueltos en BlenderProjects: 72 tiras apuntan a intro_media/ con rutas relativas y moverlos las rompe. Sus scripts de montaje (*_blender.py) quedan en output/cinematicas/, de antes de este registro.",
       "creada": "2026-11-02"
+    },
+    {
+      "id": "doce_oyentes",
+      "nombre": "Doce oyentes",
+      "alias": [
+        "propuesta A",
+        "intro doce oyentes"
+      ],
+      "estado": "activa",
+      "descripcion": "Tráiler narrativo de 95 s con apertura en el intercomunicador.",
+      "blend_dir": "~/Documents/BlenderProjects/intros/doce_oyentes",
+      "blend_patron": "*.blend",
+      "prefijo_variante": "doce_oyentes - ",
+      "blend_vigente": "doce_oyentes - corte 01.blend",
+      "escena": "Edit",
+      "audio": "EN",
+      "export_dir": "~/Documents/BlenderProjects/exports/doce_oyentes",
+      "exports_anteriores": [],
+      "carpeta": "output/intros/doce_oyentes",
+      "scripts_dir": "output/intros/doce_oyentes/scripts",
+      "docs": [
+        "output/intros/doce_oyentes/README.md",
+        "output/intros/doce_oyentes/guion.md"
+      ],
+      "nota": "",
+      "creada": "2026-12-14",
+      "desde": "v2"
     }
   ]
 }
