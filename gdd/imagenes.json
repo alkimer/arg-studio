@@ -4144,5 +4144,33 @@
     "modelo": "google/nano-banana-pro-edit",
     "costo": "0.15",
     "embebido": true
+  },
+  "output/ui/llamada_telefono/llamada_cristian_chofer_atardecer_lluvia.png": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (elevenlabs)",
+    "prompt": "Image 1 is the left panel of a split-screen phone call illustration from a hand-painted 2D graphic adventure: Cristian, a young man with messy black hair in a black suit and tie, talking on a blue Entel public payphone. Image 2 is the actual game scene where this happens: the street in front of Jim's house at dusk right after the rain. Use Image 1 for composition, pose, face, clothes and art style; use Image 2 only for the time of day, weather and light.\n\nRepaint Image 1 with the same time of day and weather as Image 2: late afternoon dusk just after the rain. Low warm golden-orange sunset light raking from the side, dark blue-grey storm clouds breaking in the sky, everything wet: rain droplets and wet sheen on the payphone booth, damp hair, small water drops on the suit shoulders, wet glistening leaves, the house behind in warm dusk light and cool shadow, overall darker and moodier like Image 2. No bright midday sun, no clear blue sky.\n\nKeep EXACTLY the same composition, framing, pose, hand on the handset, face, expression, clothes, payphone and cord, and the same painted art style, same portrait aspect ratio as Image 1. No text changes.",
+    "prompt_origen": "el historial de prompts (Llamada Cristian ↔ chofer · Cristian al atardecer después de la lluvia)",
+    "prompt_id": "esc_casa_jim_exterior__llamada_cristian_chofer_cristian_al_atar",
+    "herramienta": "elevenlabs",
+    "modelo": "gemini-3-pro-image",
+    "parametros": "edición con 2 referencias (mitad izquierda vieja + fondo frente-casa-jim-atardecer), 1K auto; se pegó sobre la mitad izquierda",
+    "job": "flow yzA8SOLjihglBe5mS6rg gen waHcw5lSpNsPfMrkJdCC",
+    "costo": "6 imágenes × 1218 créditos a precio de lista, con 50% de descuento MCP ≈ 3654 créditos (4 de 16:9 descartadas: recortaban mal el retrato)",
+    "embebido": true
+  },
+  "output/ui/llamada_telefono/llamada_wipi_chofer_loop/llamada_wipi_chofer_loop_preview.gif": {
+    "comentarios": [],
+    "fecha": "2026-12-14",
+    "origen": "generada por MCP (elevenlabs)",
+    "prompt": "Hand-painted 2D cartoon split-screen phone call, six seconds, seamless loop. The start frame is also the end frame. Do not change the composition, the vertical split line, the panel borders or the blurred backgrounds at any point. LEFT panel: a small cartoon cannabis plant in a terracotta pot with a rasta beanie and dreadlocks, standing in a blue Entel payphone booth, holds the black handset to his face and chats lazily: his mouth moves as he talks, he grins, his half-closed eyes blink slowly, his head bobs gently, his free leaf hand gestures loosely, his dreadlocks sway. RIGHT panel: a big burly man with a thick moustache in a dark blue work shirt holds a black phone handset to his ear and listens, then answers: his moustache and mouth move as he speaks a few words, he frowns slightly, raises an eyebrow, nods once, blinks. Both keep holding their handsets the whole time. Locked static camera, no zoom, no pan, no cut. At the end both return to exactly the same pose and expression as the first frame. Same colors, lighting and painted style. No text, no subtitles, no new objects. Audio: none needed.",
+    "prompt_origen": "el historial de prompts (Llamada Wipi ↔ chofer · loop animado (LlamadaWipiUI))",
+    "prompt_id": "npc_wip__llamada_wipi_chofer_loop_animado_llamada",
+    "herramienta": "elevenlabs",
+    "modelo": "minimax-h3-max",
+    "parametros": "video 768p 6 s, start_frame = end_frame = llamada_wipi_mini.png; loop con fundido de 12 cuadros, 12 fps",
+    "job": "flow yzA8SOLjihglBe5mS6rg gen WarTN5RtyYp73L3f7A7e",
+    "costo": "1454 créditos a precio de lista, con 50% de descuento MCP ≈ 727",
+    "embebido": false
   }
 }

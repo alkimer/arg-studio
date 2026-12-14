@@ -28,9 +28,9 @@
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 1 | …PampaPetrol. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado = «492012»` y NO `NumeroDiscado = «»` y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` (lo prende *Telefono publico: Usar*); se apaga en Telefono publico: Usar | — |
 | 2 | …La Tosca. | NO tiene «Bidón con gasoil» y `NumeroDiscado = «492012»` y NO `NumeroDiscado = «»` y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | — |
 | 3 | …el intendente. | NO tiene «Bidón con gasoil» y `NumeroDiscado = «492012»` y NO `NumeroDiscado = «»` y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | — |
+| 1 | …PampaPetrol. | NO tiene «Bidón con gasoil» y `LeyoRemito` y `NumeroDiscado = «492012»` y NO `NumeroDiscado = «»` y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` (lo prende *Telefono publico: Usar*); se apaga en Telefono publico: Usar | — |
 | 4 | …Heather Brooks. | NO tiene «Bidón con gasoil» y `NumeroDiscado = «492012»` y NO `NumeroDiscado = «»` y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | — |
 | 5 | …su tía. | NO tiene «Bidón con gasoil» y `NumeroDiscado = «492012»` y NO `NumeroDiscado = «»` y `VioQueElTelefonoLoDistrae` y NO `WipiEnTelefono` | — |
 
