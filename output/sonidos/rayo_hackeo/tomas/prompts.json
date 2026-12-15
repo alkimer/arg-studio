@@ -1,0 +1,12 @@
+{
+ "herramienta": "ElevenLabs",
+ "modelo": "eleven_text_to_sound_v3",
+ "fecha": "2026-12-15",
+ "tomas_por_prompt": 4,
+ "costo": "~100 créditos (12 tomas × 8,33)",
+ "prompts": {
+  "acorde": "Single distorted electric guitar power chord in E, hard pick attack, cranked tube amp, thick crunchy hard rock tone, ringing sustain, close-mic, solo guitar only",
+  "grito": "Screaming electric guitar lead note with heavy distortion, fast string bend up into wide vibrato and squealing feedback, loud tube amp, close-mic, solo guitar only",
+  "solo": "Very fast ascending shredding lick on a heavily distorted electric guitar, E minor pentatonic, ending on a high bent screaming note, rock solo, close-mic amp, solo guitar only"
+ }
+}

@@ -46,7 +46,26 @@ const EN = {
   "cargando…": "loading…",
   "Panel": "Dashboard", "Mapas": "Maps", "Escenarios": "Scenes", "Personajes": "Characters",
   "Items": "Items", "Puzzles": "Puzzles", "Cinemáticas": "Cutscenes", "Pendientes": "To do",
-  "Lecciones": "Lessons", "Bandas": "Bands", "Canciones": "Songs", "Intros": "Intros",
+  "Lecciones": "Lessons", "Bandas": "Bands", "Canciones": "Songs", "Intros": "Intros", "Reproductor": "Player",
+  "MP3 del reproductor del juego": "In-game player MP3s",
+  "Lo que hay en el MP3 de Cristian. Cada carpeta es un artista en la pantalla del aparato y los temas salen en orden alfabético por nombre de archivo. Los cambios se ven la próxima vez que se abre el reproductor en el juego.":
+    "What's on Cristian's MP3 player. Each folder is an artist on the device screen, and songs are listed alphabetically by file name. Changes show up the next time the player is opened in the game.",
+  "{c} carpetas · {n} temas · {p}": "{c} folders · {n} songs · {p}", "Guardar en": "Save to", "+ carpeta nueva…": "+ new folder…",
+  "Nombre de la carpeta nueva": "New folder name", "Dirección de YouTube": "YouTube URL",
+  "Nombre del tema (opcional)": "Song name (optional)", "el título del video": "the video's title",
+  "bajar la lista entera": "download the whole playlist", "bajar mp3": "download mp3",
+  "Arrastrá acá los mp3 o un .zip (también convierte wav, flac, m4a y ogg), o hacé clic para elegirlos": "Drop mp3s or a .zip here (wav, flac, m4a and ogg get converted), or click to choose",
+  "elegí archivos primero": "choose files first", "pegá una dirección de YouTube": "paste a YouTube URL",
+  "falta el nombre de la carpeta": "the folder name is missing",
+  "✓ {n} agregados": "✓ {n} added", "{n} ya estaban": "{n} already there", "{n} no entraron": "{n} failed",
+  "Descargas de YouTube": "YouTube downloads", "bajando": "downloading", "lista": "done", "falló": "failed", "cancelada": "cancelled",
+  "🔒 la usa un puzzle": "🔒 used by a puzzle",
+  "Está atada a la variable «MP3 {x}» del juego: no se puede renombrar, borrar ni dejar vacía.": "Tied to the game variable “MP3 {x}”: it can't be renamed, deleted or left empty.",
+  "Carpeta vacía: no aparece en el reproductor hasta que tenga un tema.": "Empty folder: it won't show in the player until it has a song.",
+  "renombrar": "rename", "escuchar": "play", "Mover a": "Move to", "{n} elegidos": "{n} selected", "mover": "move", "quitar selección": "clear selection",
+  "¿Mandar {n} tema(s) a la papelera?": "Move {n} song(s) to the trash?", "¿Mandar la carpeta {x} y sus {n} temas a la papelera?": "Move folder {x} and its {n} songs to the trash?",
+  "Papelera ({n})": "Trash ({n})", "restaurar": "restore", "carpeta": "folder",
+  "El juego corre también en Windows: los signos : ? * / se cambian o se sacan del nombre.": "The game also runs on Windows: the characters : ? * / are replaced or removed from names.",
   "Tema claro/oscuro": "Light/dark theme",
   "{n} entidades": "{n} entities", "{n} aviso(s)": "{n} warning(s)", "todo cierra": "all consistent",
   "{n} error(es)": "{n} error(s)",
@@ -2560,6 +2579,260 @@ async function vistaIntro(id) {
 }
 
 
+// ───────────────────────────────────────────── reproductor
+// Los MP3 que Cristian lleva en el aparato. No hay registro: la carpeta de Unity
+// StreamingAssets/Musica es la fuente, y scripts/musica_juego.py la lee y la modifica.
+let pollMusica = null, destinoMusica = "";
+const pesoMB = (b) => `${(b / 1048576).toFixed(1)} MB`;
+const minSeg = (s) => s ? `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}` : "–";
+const musica = (op, datos = {}) => api("POST", "/api/musica", { op, ...datos });
+
+// Elegir la carpeta de destino, con la opción de crear una ahí mismo.
+function selectorCarpeta(carpetas) {
+  const sel = el("select", {}, ...carpetas.map((c) => el("option", { value: c.nombre }, c.nombre)),
+    el("option", { value: "/nueva" }, t("+ carpeta nueva…")));
+  const nueva = el("input", { type: "text", placeholder: t("Nombre de la carpeta nueva"), "aria-label": t("Nombre de la carpeta nueva") });
+  const esNueva = () => sel.value === "/nueva";
+  const ver = () => nueva.classList.toggle("hidden", !esNueva());
+  if (carpetas.some((c) => c.nombre === destinoMusica)) sel.value = destinoMusica;
+  sel.addEventListener("change", () => { ver(); if (esNueva()) nueva.focus(); else destinoMusica = sel.value; });
+  ver();
+  // Devuelve la carpeta elegida; si es nueva la crea primero. null = no se pudo.
+  const resolver = async (avisar) => {
+    if (!esNueva()) return sel.value;
+    if (!nueva.value.trim()) { avisar(t("falta el nombre de la carpeta")); nueva.focus(); return null; }
+    const r = await musica("crear_carpeta", { nombre: nueva.value });
+    if (r.error) { avisar(r.error); return null; }
+    sel.prepend(el("option", { value: r.carpeta }, r.carpeta));
+    sel.value = destinoMusica = r.carpeta; nueva.value = ""; ver();
+    return r.carpeta;
+  };
+  return { nodo: el("div", { class: "row" }, sel, nueva), resolver };
+}
+
+const resumenMusica = (r) => [
+  r.agregados.length || !(r.repetidos.length || r.fallados.length) ? t("✓ {n} agregados", { n: r.agregados.length }) : null,
+  r.repetidos.length ? t("{n} ya estaban", { n: r.repetidos.length }) : null,
+  r.fallados.length ? t("{n} no entraron", { n: r.fallados.length }) : null].filter(Boolean).join(" · ");
+
+const fallasMusica = (fallados) => fallados.length
+  ? el("ul", { class: "plain" }, ...fallados.map((f) => el("li", {}, `${f.nombre} — ${f.error}`))) : null;
+
+async function subirMusica(archivos, carpeta, avisar) {
+  const total = { agregados: [], repetidos: [], fallados: [] };
+  for (let i = 0; i < archivos.length; i++) {
+    const f = archivos[i];
+    avisar(t("subiendo {i} de {n}… ({f})", { i: i + 1, n: archivos.length, f: f.name }));
+    let r;
+    try {
+      const x = await fetch(`/api/musica_subir?carpeta=${encodeURIComponent(carpeta)}&nombre=${encodeURIComponent(f.name)}`,
+        { method: "POST", headers: { "Content-Type": "application/octet-stream" }, body: f });
+      r = await x.json();
+    } catch (e) { r = { error: e.message }; }
+    if (r.error) total.fallados.push({ nombre: f.name, error: r.error });
+    else for (const k of Object.keys(total)) total[k].push(...r[k]);
+  }
+  return total;
+}
+
+async function vistaReproductor(aviso) {
+  pararPoll();
+  clearTimeout(pollMusica);
+  const r = await api("GET", "/api/musica");
+  if (location.hash !== "#/reproductor") return;
+  const m = $("#main");
+  m.textContent = "";
+  if (r.error) { m.append(el("div", { class: "msg err" }, r.error)); return; }
+  const elegidos = new Map();   // "carpeta/archivo" → {carpeta, archivo}
+  const temas = r.carpetas.flatMap((c) => c.temas);
+
+  // ── agregar
+  const destino = selectorCarpeta(r.carpetas);
+  const input = el("input", { type: "file", multiple: "", hidden: "", accept: ".mp3,.zip,.wav,.flac,.m4a,.aac,.ogg,.opus,.aif,.aiff" });
+  const zona = zonaSoltar(input, t("Arrastrá acá los mp3 o un .zip (también convierte wav, flac, m4a y ogg), o hacé clic para elegirlos"));
+  const url = el("input", { type: "text", placeholder: "https://www.youtube.com/watch?v=…" });
+  const titulo = el("input", { type: "text", placeholder: t("el título del video") });
+  const lista = el("input", { type: "checkbox" });
+  lista.addEventListener("change", () => { titulo.disabled = lista.checked; });
+  const estado = el("span", { class: "saved" });
+  const avisar = (x) => { estado.textContent = x; };
+  const subir = el("button", { class: "primary", onclick: async () => {
+    const archivos = [...input.files];
+    if (!archivos.length) return avisar(t("elegí archivos primero"));
+    subir.disabled = true;
+    const carpeta = await destino.resolver(avisar);
+    if (carpeta === null) { subir.disabled = false; return; }
+    vistaReproductor(await subirMusica(archivos, carpeta, avisar));
+  } }, t("subir"));
+  const bajar = el("button", { class: "primary", onclick: async () => {
+    if (!url.value.trim()) return avisar(t("pegá una dirección de YouTube"));
+    bajar.disabled = true;
+    const carpeta = await destino.resolver(avisar);
+    const x = carpeta === null ? { error: 1 } : await musica("youtube",
+      { url: url.value, carpeta, titulo: lista.checked ? "" : titulo.value, lista: lista.checked });
+    if (x.error) { bajar.disabled = false; return; }
+    vistaReproductor();
+  } }, t("bajar mp3"));
+
+  m.append(el("div", { class: "card" },
+    el("h2", {}, t("MP3 del reproductor del juego")),
+    el("div", { class: "sub" }, t("Lo que hay en el MP3 de Cristian. Cada carpeta es un artista en la pantalla del aparato y los temas salen en orden alfabético por nombre de archivo. Los cambios se ven la próxima vez que se abre el reproductor en el juego.")),
+    el("div", { class: "row", style: "margin:8px 0" },
+      el("strong", {}, t("{c} carpetas · {n} temas · {p}", { c: r.carpetas.length, n: temas.length,
+        p: pesoMB(temas.reduce((a, x) => a + x.bytes, 0)) })),
+      el("button", { onclick: () => musica("abrir"), title: r.raiz }, "Finder")),
+    el("div", { class: "campo" }, t("Guardar en"), destino.nodo),
+    el("div", { style: "margin-top:10px" }, zona, input, el("div", { class: "row", style: "margin-top:6px" }, subir)),
+    el("div", { class: "campos", style: "margin-top:14px" },
+      campo(t("Dirección de YouTube"), url), campo(t("Nombre del tema (opcional)"), titulo)),
+    el("div", { class: "row", style: "margin-top:6px" }, bajar, el("label", {}, lista, " ", t("bajar la lista entera")), estado),
+    el("div", { class: "sub", style: "margin-top:8px" }, t("El juego corre también en Windows: los signos : ? * / se cambian o se sacan del nombre.")),
+    aviso ? el("div", { class: "msg " + (aviso.fallados.length ? "warn" : "ok") },
+      el("div", {}, resumenMusica(aviso), fallasMusica(aviso.fallados))) : null));
+
+  // ── descargas: se refresca solo esta tarjeta, para no borrar lo que se está escribiendo
+  const jobs = el("div", { class: "card" });
+  m.append(jobs);
+  const pintarJobs = (ds) => {
+    jobs.classList.toggle("hidden", !ds.length);
+    jobs.textContent = "";
+    jobs.append(el("h2", {}, t("Descargas de YouTube")), ...ds.map((d) => el("div", { class: "mus-job" },
+      el("div", { class: "row" }, el("strong", {}, t(d.estado)), el("span", {}, `${d.detalle || d.url} → ${d.carpeta}`),
+        d.estado === "bajando" ? el("button", { onclick: () => musica("cancelar", { id: d.id }) }, t("cancelar")) : null),
+      d.estado === "bajando" ? el("div", { class: "progreso" }, el("div", { style: `width:${d.progreso}%` }))
+        : d.estado === "cancelada" ? null : el("div", { class: "sub" }, resumenMusica(d)),
+      fallasMusica(d.fallados))));
+  };
+  const seguir = (ds) => {
+    pintarJobs(ds);
+    const activas = ds.filter((d) => d.estado === "bajando").map((d) => d.id);
+    if (!activas.length) return;
+    pollMusica = setTimeout(async () => {
+      const x = await api("GET", "/api/musica");
+      if (location.hash !== "#/reproductor" || !jobs.isConnected || x.error) return;
+      if (x.descargas.some((d) => activas.includes(d.id) && d.estado === "lista")) pintarCarpetas(x);
+      seguir(x.descargas);
+    }, 1500);
+  };
+
+  // ── carpetas
+  const zonaCarpetas = el("div");
+  const barra = el("div", { class: "card mus-barra hidden" });
+  m.append(zonaCarpetas, barra);
+  const hacer = async (op, datos) => { const x = await musica(op, datos); if (!x.error) vistaReproductor(); return x; };
+
+  const filaTema = (c, x, carpetas) => {
+    const clave = `${c.nombre}/${x.archivo}`, ref = { carpeta: c.nombre, archivo: x.archivo };
+    const tilde = el("input", { type: "checkbox", "aria-label": x.titulo, onchange: () => {
+      if (tilde.checked) elegidos.set(clave, ref); else elegidos.delete(clave);
+      pintarBarra(carpetas);
+    } });
+    tilde.checked = elegidos.has(clave);
+    const fila = el("div", { class: "mus-tema", draggable: "true" });
+    fila.addEventListener("dragstart", (ev) => {
+      // arrastrar un tema tildado se lleva todos los tildados
+      const van = elegidos.has(clave) ? [...elegidos.values()] : [ref];
+      ev.dataTransfer.setData("application/x-arg-temas", JSON.stringify(van));
+      ev.dataTransfer.effectAllowed = "move";
+    });
+    const escuchar = el("button", { title: t("escuchar"), "aria-label": t("escuchar"), onclick: () => {
+      const ya = fila.querySelector("audio");
+      for (const a of document.querySelectorAll(".mus-tema audio")) { a.pause(); a.remove(); }
+      if (!ya) fila.append(el("audio", { controls: "", autoplay: "",
+        src: `/api/musica_audio?carpeta=${encodeURIComponent(c.nombre)}&archivo=${encodeURIComponent(x.archivo)}` }));
+    } }, "▶");
+    const renombrar = () => {
+      if (fila.querySelector(".editor")) return;
+      fila.draggable = false;   // si no, seleccionar texto con el mouse arrastra la fila
+      const n = el("input", { type: "text", "aria-label": t("Nombre") }); n.value = x.titulo;
+      const cerrar = () => { ed.remove(); fila.draggable = true; };
+      const guardar = () => n.value.trim() && n.value !== x.titulo ? hacer("editar", { temas: [ref], titulo: n.value }) : cerrar();
+      n.addEventListener("keydown", (e) => { if (e.key === "Enter") guardar(); if (e.key === "Escape") cerrar(); });
+      const ed = el("div", { class: "editor campo" }, n, el("div", { class: "row" },
+        el("button", { class: "primary", onclick: guardar }, t("guardar")), el("button", { onclick: cerrar }, t("cancelar"))));
+      fila.append(ed); n.focus(); n.select();
+    };
+    fila.append(tilde, el("span", { class: "nombre" }, x.titulo),
+      el("span", { class: "sub" }, `${minSeg(x.segundos)} · ${pesoMB(x.bytes)}`),
+      el("span", { class: "sp" }, escuchar, el("button", { onclick: renombrar }, t("renombrar")),
+        el("button", { class: "danger", onclick: () => {
+          if (confirm(t("¿Mandar {x} a la papelera?", { x: x.titulo }))) hacer("borrar", { temas: [ref] });
+        } }, t("borrar"))));
+    return fila;
+  };
+
+  const tarjetaCarpeta = (c, carpetas) => {
+    const card = el("div", { class: "card mus-carpeta" });
+    const nombre = el("span", { class: "lec-titulo" }, c.nombre);
+    const renombrar = () => {
+      const n = el("input", { type: "text", "aria-label": t("Nombre") }); n.value = c.nombre;
+      let listo = false;
+      const fin = (guardar) => {
+        if (listo) return; listo = true;
+        if (guardar && n.value.trim() && n.value !== c.nombre) hacer("renombrar_carpeta", { carpeta: c.nombre, nombre: n.value });
+        n.replaceWith(nombre);
+      };
+      n.addEventListener("keydown", (e) => { if (e.key === "Enter") fin(true); if (e.key === "Escape") fin(false); });
+      n.addEventListener("blur", () => fin(false));
+      nombre.replaceWith(n); n.focus(); n.select();
+    };
+    card.append(el("div", { class: "lec-cab" }, nombre, el("span", { class: "sub" }, String(c.temas.length)),
+      c.atada ? el("span", { class: "chip", title: t("Está atada a la variable «MP3 {x}» del juego: no se puede renombrar, borrar ni dejar vacía.", { x: c.nombre }) }, t("🔒 la usa un puzzle")) : null,
+      el("span", { class: "sp" }, el("button", { onclick: () => musica("abrir", { carpeta: c.nombre }) }, "Finder"),
+        c.atada ? null : el("button", { onclick: renombrar }, t("renombrar")),
+        c.atada ? null : el("button", { class: "danger", onclick: () => {
+          if (confirm(t("¿Mandar la carpeta {x} y sus {n} temas a la papelera?", { x: c.nombre, n: c.temas.length })))
+            hacer("borrar_carpeta", { carpeta: c.nombre });
+        } }, t("borrar")))),
+      ...c.temas.map((x) => filaTema(c, x, carpetas)));
+    if (!c.temas.length) card.append(el("div", { class: "sub" }, t("Carpeta vacía: no aparece en el reproductor hasta que tenga un tema.")));
+    // Soltar acá: temas de otra carpeta (los mueve) o archivos del Finder (los sube).
+    const sirve = (ev) => ["application/x-arg-temas", "Files"].some((x) => ev.dataTransfer.types.includes(x));
+    card.addEventListener("dragover", (ev) => { if (sirve(ev)) { ev.preventDefault(); card.classList.add("encima"); } });
+    card.addEventListener("dragleave", (ev) => { if (!card.contains(ev.relatedTarget)) card.classList.remove("encima"); });
+    card.addEventListener("drop", async (ev) => {
+      if (!sirve(ev)) return;
+      ev.preventDefault(); card.classList.remove("encima");
+      const van = ev.dataTransfer.getData("application/x-arg-temas");
+      if (van) return hacer("editar", { temas: JSON.parse(van), carpeta: c.nombre });
+      const archivos = [...ev.dataTransfer.files];
+      if (archivos.length) vistaReproductor(await subirMusica(archivos, c.nombre, avisar));
+    });
+    return card;
+  };
+
+  function pintarBarra(carpetas) {
+    barra.classList.toggle("hidden", !elegidos.size);
+    barra.textContent = "";
+    if (!elegidos.size) return;
+    const d = selectorCarpeta(carpetas), err = el("span", { class: "saved" });
+    barra.append(el("div", { class: "row" },
+      el("strong", {}, t("{n} elegidos", { n: elegidos.size })), t("Mover a"), d.nodo,
+      el("button", { class: "primary", onclick: async () => {
+        const carpeta = await d.resolver((x) => { err.textContent = x; });
+        if (carpeta !== null) hacer("editar", { temas: [...elegidos.values()], carpeta });
+      } }, t("mover")),
+      el("button", { class: "danger", onclick: () => {
+        if (confirm(t("¿Mandar {n} tema(s) a la papelera?", { n: elegidos.size }))) hacer("borrar", { temas: [...elegidos.values()] });
+      } }, t("borrar")),
+      el("button", { onclick: () => { elegidos.clear(); vistaReproductor(); } }, t("quitar selección")), err));
+  }
+
+  function pintarCarpetas(x) {
+    zonaCarpetas.textContent = "";
+    zonaCarpetas.append(...x.carpetas.map((c) => tarjetaCarpeta(c, x.carpetas)));
+    if (x.papelera.length) zonaCarpetas.append(el("div", { class: "card" }, el("details", {},
+      el("summary", { style: "cursor:pointer" }, t("Papelera ({n})", { n: x.papelera.length })),
+      ...x.papelera.map((p) => el("div", { class: "row", style: "margin-top:6px" },
+        el("span", {}, p.que === "carpeta" ? `${p.nombre} (${t("carpeta")})` : `${p.carpeta} / ${p.nombre}`),
+        el("span", { class: "sub" }, fechaCorta(p.fecha)),
+        el("button", { onclick: () => hacer("restaurar", { id: p.id }) }, t("restaurar")))))));
+  }
+  pintarCarpetas(r);
+  seguir(r.descargas);
+}
+
+
 // ───────────────────────────────────────────── router por hash
 // La navegación va por el hash de la URL en vez de un stack propio: así el botón
 // atrás DEL NAVEGADOR funciona, recargar te deja donde estabas, y volver desde un
@@ -2574,6 +2847,7 @@ async function vistaIntro(id) {
 //   #/bandas
 //   #/canciones
 //   #/intros  ·  #/intros/v2
+//   #/reproductor
 
 const irA = (hash) => {
   if (location.hash === hash) ruta();       // mismo destino: repintar sin duplicar historial
@@ -2605,6 +2879,7 @@ function ruta() {
   if (p[0] === "suscripciones") { marcar("suscripciones"); return vistaSuscripciones(); }
   if (p[0] === "bandas") { marcar("bandas"); return vistaBandas(); }
   if (p[0] === "canciones") { marcar("canciones"); return vistaCanciones(); }
+  if (p[0] === "reproductor") { marcar("reproductor"); return vistaReproductor(); }
   if (p[0] === "intros") { marcar("intros"); return p[1] ? vistaIntro(p[1]) : vistaIntros(); }
   pararPoll();
   marcar("panel");
@@ -2642,6 +2917,7 @@ for (const b of document.querySelectorAll("nav button[data-v]"))
                                      : b.dataset.v === "bandas" ? "#/bandas"
                                      : b.dataset.v === "canciones" ? "#/canciones"
                                      : b.dataset.v === "intros" ? "#/intros"
+                                     : b.dataset.v === "reproductor" ? "#/reproductor"
                                      : `#/tipo/${b.dataset.v}`));
 $("#tema").addEventListener("click", () => {
   const r = document.documentElement;

@@ -272,6 +272,13 @@ guarda en `gdd/bandas.json` y los archivos en `output/bandas/<id>/`.
 🔒 **Una banda no pasa a *aprobada* sin licencia firmada, música hecha por humanos y el mp3**, y una
 *rechazada* lleva el motivo. Lo controla el servidor, no el formulario.
 
+### Los MP3 del reproductor del juego
+
+La pestaña **Reproductor** administra lo que Cristian lleva en el MP3: sube mp3 y zips, baja el audio de
+YouTube, y crea, renombra, mueve y borra temas y carpetas. Trabaja directo sobre
+`Assets/StreamingAssets/Musica` del proyecto de Unity (`scripts/musica_juego.py`); lo borrado va a
+`.papelera/musica/`. Necesita `ffmpeg` y `yt-dlp`: si YouTube da error 403, `brew upgrade yt-dlp`.
+
 ---
 
 ## Red de seguridad

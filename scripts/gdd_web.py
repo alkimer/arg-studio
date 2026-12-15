@@ -16,6 +16,7 @@ Fuentes de verdad (no las duplica, las lee):
     gdd/lecciones.json     lecciones aprendidas, para no repetir errores
     los .md de las fichas  el contenido
     output/, docs/referencias/  las imágenes
+    Unity: StreamingAssets/Musica  los MP3 del reproductor del juego (musica_juego.py)
 """
 from __future__ import annotations
 
@@ -35,6 +36,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prompts_registro as PR  # noqa: E402  historial de prompts por entidad
 import embed_prompt_metadata as EP  # noqa: E402  lectura de prompts embebidos, sin subproceso
 import intro as INTRO  # noqa: E402  las intros: registro, variantes de Blender y exports
+import musica_juego as MUSICA  # noqa: E402  los MP3 del reproductor de Cristian, en el proyecto de Unity
 
 REPO = Path(__file__).resolve().parent.parent
 WEB = REPO / "web"
@@ -1826,6 +1828,17 @@ class H(BaseHTTPRequestHandler):
         if u.path == "/file":
             rel = (q.get("path") or [""])[0]
             return self._archivo(REPO / rel)
+        if u.path == "/api/musica":
+            try:
+                return self._json(MUSICA.listar())
+            except (ValueError, OSError) as e:
+                return self._json({"error": str(e)}, 400)
+        if u.path == "/api/musica_audio":
+            try:
+                return self._video_externo(MUSICA.ruta_tema((q.get("carpeta") or [""])[0],
+                                                            (q.get("archivo") or [""])[0]))
+            except ValueError as e:
+                return self._json({"error": str(e)}, 404)
         if u.path == "/api/intros":
             return self._json(intros_todo())
         if u.path == "/api/intro_doc":
@@ -1889,10 +1902,33 @@ class H(BaseHTTPRequestHandler):
             return self._json({"error": str(e)}, 400)
         return self._json({"error": "ruta desconocida"}, 404)
 
+    def _origen_propio(self) -> bool:
+        """Que otra página abierta en el navegador no pueda bajar ni borrar música por su cuenta."""
+        o = self.headers.get("Origin")
+        return not o or o == f"http://{self.headers.get('Host')}"
+
+    def _musica_subir(self, q: dict):
+        # El archivo viene crudo y no en base64 dentro de un JSON: un zip pesa cientos de MB.
+        self.close_connection = True   # si se rechaza sin leer el cuerpo, la conexión no sirve más
+        if not self._origen_propio():
+            return self._json({"error": "pedido de otro sitio"}, 403)
+        try:
+            return self._json({"ok": True, **MUSICA.subir(
+                self.rfile, int(self.headers.get("Content-Length") or 0),
+                (q.get("carpeta") or [""])[0], (q.get("nombre") or [""])[0])})
+        except Exception as e:  # noqa: BLE001
+            return self._json({"error": str(e)}, 400)
+
     def do_POST(self):  # noqa: N802
         u = urlparse(self.path)
+        if u.path == "/api/musica_subir":   # antes de _body(): no es JSON
+            return self._musica_subir(parse_qs(u.query))
         b = self._body()
         try:
+            if u.path == "/api/musica":
+                if not self._origen_propio():
+                    return self._json({"error": "pedido de otro sitio"}, 403)
+                return self._json({"ok": True, **MUSICA.operar(b)})
             if u.path == "/api/comentario":
                 texto = (b.get("texto") or "").strip()
                 if not texto:
