@@ -41,6 +41,7 @@ CONVERTIBLES = {".wav", ".m4a", ".aac", ".ogg", ".opus", ".flac", ".aif", ".aiff
 AUDIO = {".mp3"} | CONVERTIBLES
 MAX_SUBIDA = 2 * 1024 ** 3          # un zip con una discografía entra; algo más grande es un error
 MAX_DESCOMPRIMIDO = 4 * 1024 ** 3   # contra un zip bomba
+RADIO_DEFECTO, RADIO_TOPE = 10, 100   # una radio de YouTube no termina nunca: siempre lleva un máximo
 HOSTS_YT = {"youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be"}
 
 CANDADO = threading.RLock()         # el server atiende en hilos: una operación de archivos por vez
@@ -384,17 +385,33 @@ def subir(stream, largo: int, carpeta: str, nombre: str) -> dict:
 
 
 # ───────────────────────────────────────────── YouTube
-def bajar_youtube(url: str, carpeta: str, titulo: str = "", lista: bool = False) -> dict:
+def es_radio(q: dict) -> bool:
+    """Los links con start_radio o una lista «RD…» son mezclas que YouTube va armando sobre la marcha."""
+    lista = (q.get("list") or [""])[0]
+    return bool(lista) and (lista.startswith("RD") or "start_radio" in q)
+
+
+def bajar_youtube(url: str, carpeta: str, titulo: str = "", lista: bool = False, maximo=RADIO_DEFECTO) -> dict:
+    """Un video, una lista entera, o una radio de YouTube: el video y los que le siguen, hasta `maximo`."""
     url = str(url or "").strip()
     u = urlparse(url)
     if u.scheme not in ("http", "https") or (u.hostname or "").lower() not in HOSTS_YT:
         raise ValueError("eso no es una dirección de YouTube")
     q = parse_qs(u.query)
+    radio = es_radio(q)
+    if radio:
+        try:
+            maximo = int(maximo)
+        except (TypeError, ValueError):
+            maximo = 0
+        if not 1 <= maximo <= RADIO_TOPE:
+            raise ValueError(f"la cantidad de canciones de la radio va de 1 a {RADIO_TOPE}")
+        lista = maximo > 1
     if lista and "list" not in q:
         raise ValueError("esa dirección no tiene una lista de reproducción")
-    if u.path.rstrip("/") == "/playlist" and not lista:
+    if u.path.rstrip("/") == "/playlist" and not lista and not radio:
         raise ValueError("es una lista completa: tildá «bajar la lista entera»")
-    if not lista and (u.hostname or "").lower() != "youtu.be" and "v" not in q \
+    if not lista and not radio and (u.hostname or "").lower() != "youtu.be" and "v" not in q \
             and not re.match(r"/(shorts|live|embed)/", u.path):
         raise ValueError("la dirección no es de un video")
     _carpeta(carpeta)
@@ -404,18 +421,20 @@ def bajar_youtube(url: str, carpeta: str, titulo: str = "", lista: bool = False)
         if not shutil.which(prog):
             raise ValueError(f"falta {prog} en esta Mac")
     j = {"id": datetime.now().strftime("%Y%m%d_%H%M%S_%f"), "url": url, "carpeta": carpeta,
-         "estado": "bajando", "progreso": 0, "detalle": "", "agregados": [], "repetidos": [], "fallados": []}
+         "estado": "bajando", "progreso": 0, "detalle": "", "item": "", "agregados": [], "repetidos": [], "fallados": []}
     DESCARGAS.append(j)
-    threading.Thread(target=_bajar, args=(j, "" if lista else titulo, lista), daemon=True).start()
+    threading.Thread(target=_bajar, args=(j, "" if lista else titulo, lista, maximo if radio else 0),
+                     daemon=True).start()
     return dict(j)
 
 
-def _bajar(j: dict, titulo: str, lista: bool) -> None:
+def _bajar(j: dict, titulo: str, lista: bool, maximo: int = 0) -> None:
     try:
         with tempfile.TemporaryDirectory(prefix="arg_youtube_") as t:
             tmp = Path(t)
             cmd = ["yt-dlp", "--ignore-config", "--no-update", "--newline", "--no-colors",
                    "--yes-playlist" if lista else "--no-playlist", "--ignore-errors",
+                   *(["--playlist-items", f"1:{maximo}"] if maximo else []),
                    "-f", "bestaudio/best", "-x", "--audio-format", "mp3", "--audio-quality", "0",
                    "--progress-template", "download:ARG|%(progress._percent_str)s|%(info.title)s",
                    # una subcarpeta por video: dos con el mismo título no se pisan
@@ -426,6 +445,8 @@ def _bajar(j: dict, titulo: str, lista: bool) -> None:
             errores = []
             for linea in p.stdout:
                 linea = linea.strip()
+                if m := re.match(r"\[download\] Downloading item (\d+) of (\d+)", linea):
+                    j["item"] = f"{m[1]}/{m[2]}"
                 if linea.startswith("ARG|"):
                     _, pct, det = linea.split("|", 2)
                     m = re.search(r"[\d.]+", pct)
@@ -488,7 +509,7 @@ def operar(b: dict) -> dict:
         return {"n": 1}
     if op == "youtube":
         return {"descarga": bajar_youtube(b.get("url", ""), b.get("carpeta", ""), b.get("titulo", ""),
-                                          bool(b.get("lista")))}
+                                          bool(b.get("lista")), b.get("maximo", RADIO_DEFECTO))}
     if op == "cancelar":
         cancelar(b.get("id", ""))
         return {"n": 1}

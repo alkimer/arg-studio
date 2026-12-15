@@ -53,6 +53,7 @@ const EN = {
   "{c} carpetas · {n} temas · {p}": "{c} folders · {n} songs · {p}", "Guardar en": "Save to", "+ carpeta nueva…": "+ new folder…",
   "Nombre de la carpeta nueva": "New folder name", "Dirección de YouTube": "YouTube URL",
   "Nombre del tema (opcional)": "Song name (optional)", "el título del video": "the video's title",
+  "📻 Es una radio: bajar hasta": "📻 It's a radio: download up to", "canciones (esta y las próximas)": "songs (this one and the next ones)",
   "bajar la lista entera": "download the whole playlist", "bajar mp3": "download mp3",
   "Arrastrá acá los mp3 o un .zip (también convierte wav, flac, m4a y ogg), o hacé clic para elegirlos": "Drop mp3s or a .zip here (wav, flac, m4a and ogg get converted), or click to choose",
   "elegí archivos primero": "choose files first", "pegá una dirección de YouTube": "paste a YouTube URL",
@@ -2653,7 +2654,20 @@ async function vistaReproductor(aviso) {
   const url = el("input", { type: "text", placeholder: "https://www.youtube.com/watch?v=…" });
   const titulo = el("input", { type: "text", placeholder: t("el título del video") });
   const lista = el("input", { type: "checkbox" });
-  lista.addEventListener("change", () => { titulo.disabled = lista.checked; });
+  // Link de radio (start_radio o lista RD…): sigue con las próximas, hasta el máximo elegido.
+  const cuantas = el("input", { type: "number", min: "1", max: "100", style: "width:70px" });
+  try { cuantas.value = localStorage.getItem("radio_max") || 10; } catch (_) { cuantas.value = 10; }
+  const esRadio = () => /[?&]list=RD/.test(url.value) || (/[?&]list=/.test(url.value) && /[?&]start_radio/.test(url.value));
+  const opLista = el("label", {}, lista, " ", t("bajar la lista entera"));
+  const opRadio = el("label", {}, t("📻 Es una radio: bajar hasta"), " ", cuantas, " ", t("canciones (esta y las próximas)"));
+  const verOpciones = () => {
+    opRadio.classList.toggle("hidden", !esRadio());
+    opLista.classList.toggle("hidden", esRadio());
+    titulo.disabled = esRadio() ? +cuantas.value !== 1 : lista.checked;   // con varias, cada una lleva su título de YouTube
+  };
+  for (const n of [url, lista, cuantas]) n.addEventListener("input", verOpciones);
+  cuantas.addEventListener("change", () => { try { localStorage.setItem("radio_max", cuantas.value); } catch (_) { /* da igual */ } });
+  verOpciones();
   const estado = el("span", { class: "saved" });
   const avisar = (x) => { estado.textContent = x; };
   const subir = el("button", { class: "primary", onclick: async () => {
@@ -2669,7 +2683,7 @@ async function vistaReproductor(aviso) {
     bajar.disabled = true;
     const carpeta = await destino.resolver(avisar);
     const x = carpeta === null ? { error: 1 } : await musica("youtube",
-      { url: url.value, carpeta, titulo: lista.checked ? "" : titulo.value, lista: lista.checked });
+      { url: url.value, carpeta, titulo: titulo.disabled ? "" : titulo.value, lista: !esRadio() && lista.checked, maximo: cuantas.value });
     if (x.error) { bajar.disabled = false; return; }
     vistaReproductor();
   } }, t("bajar mp3"));
@@ -2685,7 +2699,7 @@ async function vistaReproductor(aviso) {
     el("div", { style: "margin-top:10px" }, zona, input, el("div", { class: "row", style: "margin-top:6px" }, subir)),
     el("div", { class: "campos", style: "margin-top:14px" },
       campo(t("Dirección de YouTube"), url), campo(t("Nombre del tema (opcional)"), titulo)),
-    el("div", { class: "row", style: "margin-top:6px" }, bajar, el("label", {}, lista, " ", t("bajar la lista entera")), estado),
+    el("div", { class: "row", style: "margin-top:6px" }, bajar, opLista, opRadio, estado),
     el("div", { class: "sub", style: "margin-top:8px" }, t("El juego corre también en Windows: los signos : ? * / se cambian o se sacan del nombre.")),
     aviso ? el("div", { class: "msg " + (aviso.fallados.length ? "warn" : "ok") },
       el("div", {}, resumenMusica(aviso), fallasMusica(aviso.fallados))) : null));
@@ -2697,7 +2711,7 @@ async function vistaReproductor(aviso) {
     jobs.classList.toggle("hidden", !ds.length);
     jobs.textContent = "";
     jobs.append(el("h2", {}, t("Descargas de YouTube")), ...ds.map((d) => el("div", { class: "mus-job" },
-      el("div", { class: "row" }, el("strong", {}, t(d.estado)), el("span", {}, `${d.detalle || d.url} → ${d.carpeta}`),
+      el("div", { class: "row" }, el("strong", {}, t(d.estado) + (d.estado === "bajando" && d.item ? ` ${d.item}` : "")), el("span", {}, `${d.detalle || d.url} → ${d.carpeta}`),
         d.estado === "bajando" ? el("button", { onclick: () => musica("cancelar", { id: d.id }) }, t("cancelar")) : null),
       d.estado === "bajando" ? el("div", { class: "progreso" }, el("div", { style: `width:${d.progreso}%` }))
         : d.estado === "cancelada" ? null : el("div", { class: "sub" }, resumenMusica(d)),
