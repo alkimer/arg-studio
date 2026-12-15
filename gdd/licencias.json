@@ -196,6 +196,31 @@
       "estado": "ok",
       "alerta": null,
       "nota": "Regenerados el 2026-12-14 con la cuenta ya en plan Starter (mismos prompts, eleven_text_to_sound_v3). Las tomas del plan gratis se descartaron: según el centro de ayuda de ElevenLabs, lo generado fuera de una suscripción paga no pasa a tener uso comercial aunque después se pague. La 5.ª pisada es la 3.ª con el tono bajado 5 %. Eco agregado con scripts/reverb_iglesia.py (respuesta al impulso sintética, propia)."
+    },
+    {
+      "id": "LIC-009",
+      "fecha": "2026-12-15",
+      "tipo": "sonido",
+      "titulo": "Crepitar del fuego del living de la casa de los padres (generado, plan Starter)",
+      "autor": "Generado con ElevenLabs (eleven_text_to_sound_v3)",
+      "autor_url": null,
+      "fuente": "ElevenLabs",
+      "url": "https://elevenlabs.io/app/flows/bRluwffRdpsjMpHkd4fR",
+      "licencia": "ElevenLabs — plan Starter (suscripción paga): licencia comercial",
+      "licencia_url": "https://elevenlabs.io/terms-of-use",
+      "atribucion_obligatoria": false,
+      "uso_comercial": true,
+      "texto_creditos": "Sound effects generated with ElevenLabs",
+      "archivo_original": "output/audio/fuego_living/elevenlabs_starter/",
+      "usado_en": [
+        "ARG2026/Assets/ARG2026/Audio/Ambiente/Living/fuego_living_crepitar_loop.wav (toma 2, loop con fundido de 2,5 s)",
+        "CasaPadresCristianInterior: Fogon/Sonido fuego"
+      ],
+      "modificado": true,
+      "estado": "ok",
+      "alerta": null,
+      "nota": "Regenerados el 2026-12-14 con la cuenta ya en plan Starter (mismos prompts, eleven_text_to_sound_v3). Las tomas del plan gratis se descartaron: según el centro de ayuda de ElevenLabs, lo generado fuera de una suscripción paga no pasa a tener uso comercial aunque después se pague. La 5.ª pisada es la 3.ª con el tono bajado 5 %. Eco agregado con scripts/reverb_iglesia.py (respuesta al impulso sintética, propia).",
+      "sha256": null
     }
   ]
 }
