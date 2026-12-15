@@ -1,0 +1,12 @@
+{
+ "frames": 88,
+ "fps": 12,
+ "ppu": 75,
+ "video": "cris_v2_kurt_D_minimax.mp4",
+ "cuadros": [
+  0,
+  122
+ ],
+ "cuadro_golpe": 42,
+ "MB_en_memoria": 56.4
+}

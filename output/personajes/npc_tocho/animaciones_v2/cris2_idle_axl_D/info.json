@@ -1,0 +1,18 @@
+{
+ "frames": 82,
+ "fps": 12,
+ "tam": [
+  760,
+  1320
+ ],
+ "pivote": [
+  0.5,
+  0.04545
+ ],
+ "video": "cris_v2_axl_D_minimax.mp4",
+ "cuadros": [
+  0,
+  110
+ ],
+ "axl_desde": 11
+}

@@ -4530,5 +4530,67 @@
     "job": "01a27a20-61d4-76f6-80fe-eb89dc191fa6",
     "costo": "USD 0,14",
     "embebido": false
+  },
+  "output/personajes/npc_tocho/axl/axl_v1.jpg": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Edit this 2D hand-painted point-and-click adventure game sprite. Keep the SAME man: same face, tan skin, dark brown eyes, stubble, thick dark eyebrows, same body proportions, same head size, same position and same height in the frame, same clean dark linework, same flat soft neutral lighting. His feet stay planted exactly where they are now, soles on the same line. Full body visible head to toe.\n\nChange ONLY his outfit, hair and pose: he is playfully dressed up as an early-90s hard rock frontman on stage.\n- Hair: long straight-ish messy hair falling past his shoulders to the chest, same near-black dark brown color as now.\n- A red bandana with a small white paisley pattern tied as a headband across the forehead, over the hair.\n- Loose white t-shirt, sleeves slightly rolled, with a big worn screen print in yellow and black: a stylized garden slug with two antennae. No letters, no words.\n- A red, navy and white plaid flannel shirt tied around his waist by the sleeves, knot at the front, the shirt hanging behind and at the sides down to mid thigh.\n- Faded light-blue denim jeans, long to the ankle, heavily ripped at both knees with frayed white threads and skin visible.\n- Worn white leather high-top boots.\n- Thin dark bracelets on the wrist.\nPose: facing the camera, legs in the same stance. His left hand (right side of the image) holds a microphone with a silver ball grille and a blue handle, raised close to the mouth, tilted, elbow out, the mouth still clearly visible above the microphone. The other arm hangs relaxed and slightly away from the body. Mouth closed in a cocky half smile, eyes open, ready to sing. Five natural fingers on each hand. Wireless microphone, no cable, no stand.\n\nBackground: perfectly flat solid chroma green #00FF00 everywhere, no shadow, no floor, no smoke, no stage lights, no text, no green tint on the character.",
+    "prompt_origen": "el historial de prompts (idle_axl · vestido como Axl Rose)",
+    "prompt_id": "npc_tocho__idle_axl_vestido_como_axl_rose",
+    "herramienta": "aimlapi",
+    "modelo": "google/nano-banana-pro-edit",
+    "costo": "USD 0,15",
+    "embebido": true
+  },
+  "output/personajes/npc_tocho/animaciones_v2/cris2_idle_axl_D/cris2_idle_axl_D_preview.gif": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Perfectly flat solid chroma green #00FF00 background in EVERY frame from the first to the last, never black, never changing, no shadows, no floor, no smoke, no lights. Locked static camera, no zoom, no pan.\n\n2D hand-painted point-and-click adventure game character animation. A rock singer faces the camera. His boots stay planted in exactly the same place the whole time. One single continuous performance:\n1. Immediately he brings the microphone right in front of his mouth, leans his head back a little and squeezes his eyes shut.\n2. He screams one long powerful \"YEEEAAAAH!\" for about two seconds, mouth wide open, the head shaking slightly with the vibrato, long hair swaying, shoulders tense, knees bending a little, the free hand clenching into a fist at his side. The flannel shirt tied at his waist swings.\n3. He closes his mouth, opens his eyes, lowers the microphone back to where it was at the start, and returns exactly to the initial pose with a cocky half smile.\n\nThe face stays the same man, dark brown eyes. The print on the t-shirt, the red bandana and the ripped jeans never change. The microphone is solid and never changes shape. Exactly two arms, five fingers each hand. No text, no effects.",
+    "prompt_origen": "el historial de prompts (idle_axl · el grito)",
+    "prompt_id": "npc_tocho__idle_axl_el_grito",
+    "herramienta": "aimlapi",
+    "modelo": "minimax/h3-lite",
+    "job": "01a27a6d-a242-796e-be11-c0cba46f51ba",
+    "costo": "USD 0,14",
+    "embebido": false
+  },
+  "output/personajes/npc_tocho/kurt/kurt_inicio_v1.jpg": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Edit this 2D hand-painted point-and-click adventure game sprite. Keep the SAME man: same face, tan skin, stubble, thick dark eyebrows, same body proportions, same head size, same position and same size in the frame (he must NOT get bigger, keep all the empty green space above his head, at the sides and below his feet), same clean dark linework, same flat soft neutral lighting. His feet stay planted exactly where they are now, soles on the same line. Full body visible head to toe.\n\nChange ONLY his outfit and hair: he is playfully dressed up as an early-90s Seattle grunge frontman.\n- Hair: messy unwashed chin-length dirty-blond hair with dark roots, parted in the middle, strands falling over the cheeks.\n- White oval plastic sunglasses with dark lenses.\n- A baggy worn fuzzy mustard-brown knitted cardigan, open, buttons missing, sleeves a bit too long, over a red and black horizontally striped t-shirt.\n- Faded light-blue denim jeans, baggy, ripped at both knees with frayed white threads.\n- Worn black canvas low sneakers with white rubber toe caps and white laces.\n- An electric guitar slung on his BACK with a plain dark strap crossing his chest diagonally: behind him we see the guitar neck and headstock sticking up above his shoulder on the right side of the image, and part of the sunburst orange-and-black offset body behind his hip on the left side of the image. No brand, no letters.\nPose: facing the camera, same stance, slouched shoulders, both arms hanging relaxed, hands empty, bored expression, mouth closed. Five natural fingers on each hand.\n\nNothing in the picture is green except the background. Background: perfectly flat solid chroma green #00FF00 everywhere, no shadow, no floor, no smoke, no text, no green tint on the character.",
+    "prompt_origen": "el historial de prompts (idle_kurt · con la guitarra a la espalda)",
+    "prompt_id": "npc_tocho__idle_kurt_con_la_guitarra_a_la_espalda",
+    "herramienta": "aimlapi",
+    "modelo": "google/nano-banana-pro-edit",
+    "costo": "USD 0,15",
+    "embebido": true
+  },
+  "output/personajes/npc_tocho/kurt/kurt_final.jpg": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Edit this 2D hand-painted point-and-click adventure game sprite: the moment right AFTER he smashed his electric guitar against the floor. Keep the SAME man: same face, hair, white oval sunglasses, cardigan, striped t-shirt, ripped jeans, sneakers, same size and same position in the frame, feet planted in exactly the same place, same linework, same flat lighting. Keep all the empty green space above and around him; he must not get bigger.\n\nChanges:\n- The guitar is no longer on his back and the strap is gone from his chest.\n- His right hand (left side of the image) hangs down holding the broken-off guitar NECK by the headstock end, the jagged splintered wood end pointing down to the floor, two or three loose curly strings dangling.\n- On the floor right next to his feet, on the left side of the image: the sunburst orange-and-black guitar body cracked into two big pieces, plus a few small wood splinters and one loose knob. The pieces lie flat on the same ground line as his shoes, close to him, small enough to stay well inside the frame, at most as high as his ankles.\n- His hair is a bit more messed up, covering part of the face. Same bored, satisfied expression, mouth closed. The other arm hangs relaxed. Exactly two arms, five natural fingers on each hand.\n\nBackground: perfectly flat solid chroma green #00FF00 everywhere, no shadow, no floor line, no dust, no text, no green tint.",
+    "prompt_origen": "el historial de prompts (idle_kurt · guitarra rota)",
+    "prompt_id": "npc_tocho__idle_kurt_guitarra_rota",
+    "herramienta": "aimlapi",
+    "modelo": "google/nano-banana-pro-edit",
+    "costo": "USD 0,15",
+    "embebido": true
+  },
+  "output/personajes/npc_tocho/animaciones_v2/cris2_idle_kurt_D/cris2_idle_kurt_D_preview.gif": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Perfectly flat solid chroma green #00FF00 background in EVERY frame from the first to the last, never black, never changing, no shadows, no floor, no smoke, no dust, no lights. Locked static camera, no zoom, no pan.\n\n2D hand-painted point-and-click adventure game character animation. A grunge guitarist faces the camera. His shoes stay planted in exactly the same place the whole time. One single continuous fast, energetic action:\n1. First second: he grabs the guitar neck with both hands and swings the guitar from his back to the front, the strap slipping off over his head.\n2. He lifts the guitar up by the neck with both hands above his shoulder like an axe, the guitar body up in the air, hair flying.\n3. At about two and a half seconds he smashes it down violently onto the floor next to his feet on the left side of the image, bending his knees and torso. On impact the sunburst body cracks in two and breaks off the neck, a few wood splinters fly and fall.\n4. He straightens up slowly, the broken neck in one hand with loose strings dangling, the pieces of the body lying still on the floor on the left, and he stands still, bored, until the end.\n\nThe whole guitar always stays inside the frame. Only one guitar. The face, sunglasses, cardigan, striped t-shirt and ripped jeans never change. Exactly two arms, five fingers each hand. No text, no effects.",
+    "prompt_origen": "el historial de prompts (idle_kurt · saca la guitarra y la rompe)",
+    "prompt_id": "npc_tocho__idle_kurt_saca_la_guitarra_y_la_rompe",
+    "herramienta": "aimlapi",
+    "modelo": "minimax/h3-lite",
+    "job": "01a27aab-5a44-7078-85a1-ec1c89576c17",
+    "costo": "USD 0,17",
+    "embebido": false
   }
 }
