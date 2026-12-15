@@ -4396,5 +4396,89 @@
     "job": "01a27716-d8d3-7ef3-abf0-1fa7eece162a",
     "costo": "0.30 USD",
     "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_exterior/jim-lluvia-v1-suave.png": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (OpenAI ChatGPT)",
+    "prompt": "Edit this exact game background in place. Single full bleed landscape 1670x942. Absolute registration lock: trace the existing boundaries exactly. Preserve camera, framing, scale, architecture, silhouettes, red flowers, door and windows and objects inside, shutter, black cable curve and both endpoints, puddles, wet sidewalk, curb, grass, clouds and orange reflections, original dark muted colors and sunset light. No additions, no deletions, no text. ONLY change material rendering: remove ALL tiny repetitive bright pinprick flecks, glitter, gold dots from leaves, tree, shutter, plaster, pavement, grass. Remove the uniform scaly embossed texture everywhere. Quiet matte surfaces and selective edges. Keep twin garden gates in exactly their open position at right but make their bars subtly uneven, slightly bent, hand-welded, dull weathered with irregular paint fading, slightly sagging, credible. Maintain hand painted Argentine Pampa Noir point and click art. Very conservative restoration. Retain the original detail and brush style almost exactly. Smooth aged lime plaster with a few faint water marks, natural matte leaves and long bark furrows.",
+    "prompt_origen": "el historial de prompts (Variante 1 texturas lluvia)",
+    "prompt_id": "esc_casa_jim_exterior__variante_1_texturas_lluvia",
+    "herramienta": "OpenAI ChatGPT",
+    "modelo": "image_gen (versión no informada)",
+    "costo": "No informado",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_exterior/jim-lluvia-v2-desgaste.png": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (OpenAI ChatGPT)",
+    "prompt": "Edit this exact game background in place. Single full bleed landscape 1670x942. Absolute registration lock: trace the existing boundaries exactly. Preserve camera, framing, scale, architecture, silhouettes, red flowers, door and windows and objects inside, shutter, black cable curve and both endpoints, puddles, wet sidewalk, curb, grass, clouds and orange reflections, original dark muted colors and sunset light. No additions, no deletions, no text. ONLY change material rendering: remove ALL tiny repetitive bright pinprick flecks, glitter, gold dots from leaves, tree, shutter, plaster, pavement, grass. Remove the uniform scaly embossed texture everywhere. Quiet matte surfaces and selective edges. Keep twin garden gates in exactly their open position at right but make their bars subtly uneven, slightly bent, hand-welded, dull weathered with irregular paint fading, slightly sagging, credible. Maintain hand painted Argentine Pampa Noir point and click art. More tangible lived-in materials. Thin vertical rain tracks below roof, localized larger patches of worn render at base, a couple hairline cracks, subdued weathered metal, distinct long fibrous bark, varied irregular leafy clumps with deeply shaded interiors. Realistic yet clearly painted gouache.",
+    "prompt_origen": "el historial de prompts (Variante 2 texturas lluvia)",
+    "prompt_id": "esc_casa_jim_exterior__variante_2_texturas_lluvia",
+    "herramienta": "OpenAI ChatGPT",
+    "modelo": "image_gen (versión no informada)",
+    "costo": "No informado",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_exterior/jim-lluvia-v3-gouache.png": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (OpenAI ChatGPT)",
+    "prompt": "Edit this exact game background in place. Single full bleed landscape 1670x942. Absolute registration lock: trace the existing boundaries exactly. Preserve camera, framing, scale, architecture, silhouettes, red flowers, door and windows and objects inside, shutter, black cable curve and both endpoints, puddles, wet sidewalk, curb, grass, clouds and orange reflections, original dark muted colors and sunset light. No additions, no deletions, no text. ONLY change material rendering: remove ALL tiny repetitive bright pinprick flecks, glitter, gold dots from leaves, tree, shutter, plaster, pavement, grass. Remove the uniform scaly embossed texture everywhere. Quiet matte surfaces and selective edges. Keep twin garden gates in exactly their open position at right but make their bars subtly uneven, slightly bent, hand-welded, dull weathered with irregular paint fading, slightly sagging, credible. Maintain hand painted Argentine Pampa Noir point and click art. Loose expressive graphic gouache. Bold broad angular flat brush shapes, foliage grouped into shadow masses with a few sharp silhouettes, irregular fine dark ink edge accents, calm planes of plaster, economical two-tone shading and confident long broken drybrush strokes. Avoid fine detail noise.",
+    "prompt_origen": "el historial de prompts (Variante 3 texturas lluvia)",
+    "prompt_id": "esc_casa_jim_exterior__variante_3_texturas_lluvia",
+    "herramienta": "OpenAI ChatGPT",
+    "modelo": "image_gen (versión no informada)",
+    "costo": "No informado",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_exterior/jim-lluvia-v1-suave-medianera.png": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (OpenAI ChatGPT)",
+    "prompt": "Local inpaint of this image only. Delete red markup. Replace the shrub BEHIND both gates with a tall plain solid blind masonry property divider wall (pared medianera argentina de patio). It runs straight away from the left brick post into the lot toward back right, perpendicular to the street, seen obliquely THROUGH both open gates. Completely unbroken blank flat solid vertical surface of muted deep blue gray weathered cement render in shade, in same subtle matte painterly style as scene, faint damp staining dark at base with a few tufts of grass. Simple rough unfinished top edge of masonry, NO cap NO coping NO roof NO eaves NO windows NO openings NO features NO house. Wall top starts just above left brick post at top of red outline, slopes gently down towards right in perspective. Keep original small strip of sky above it. Keep BOTH iron gates OPEN and brick posts in front exactly unchanged, framing, tree and everything outside red outline identical. No red marks.",
+    "prompt_origen": "el historial de prompts (Medianera ciega detrás de las rejas)",
+    "prompt_id": "esc_casa_jim_exterior__medianera_ciega_detras_de_las_rejas",
+    "herramienta": "OpenAI ChatGPT",
+    "modelo": "image_gen (versión no informada)",
+    "costo": "No informado",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_exterior/jim-lluvia-v1-suave-medianera-lateral.png": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (OpenAI ChatGPT)",
+    "prompt": "Edit image one precisely. Erase red annotation. In the gap behind the existing open iron gates there is an entry alley running sharply toward SCREEN LEFT, behind the workshop. Camera sees alley from the SIDE at a very oblique angle. The vanishing point is far OUTSIDE the LEFT edge of this crop. Only a tiny short stretch of wet paving is visible angled sharply to screen LEFT disappearing behind the LEFT brick pier. The viewer looks across the path directly at its long RIGHT SIDE BOUNDARY WALL, which is parallel to the path. Show this continuous muted slate-blue grey blank plaster wall from the RIGHT brick post disappearing BEHIND the LEFT brick post, seen through both gates. At RIGHT post wall top y=42% from top, base y=76%; at LEFT post wall top y=46%, base y=70%. The top edge rises gently towards right, the base descends gently towards right. Both extend beyond the left pillar. Keep leafy trees above wall. No visible end of alley, NO central vanishing point, NO frontal corridor, NO windows, NO roof. Reference two shows exactly the desired direction of the wall and base, use its subtle damp plaster texture and weeds. Maintain original two gate leaves EXACTLY same angles and size, pillars, foreground paving, lighting, sky and style. No orange reflection in the passage.",
+    "prompt_origen": "el historial de prompts (Pasillo con medianera lateral derecha)",
+    "prompt_id": "esc_casa_jim_exterior__pasillo_con_medianera_lateral_derecha",
+    "herramienta": "OpenAI ChatGPT",
+    "modelo": "image_gen (versión no informada)",
+    "costo": "No informado",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_exterior/jim-lluvia-v1-suave-medianera-lateral-alta.png": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (OpenAI ChatGPT)",
+    "prompt": "Precise local edit of image one, same framing. ONLY RAISE the existing plain blue gray stucco side wall visible between and BEHIND the two brick gate pillars by about 75 percent. Extend the same solid wall UPWARD over the bushes as a single uninterrupted plane, so that its thin top edge is now WELL ABOVE BOTH BRICK PILLARS. Top edge slopes UP to the RIGHT: starts behind the workshop at left at x28% y39% and reaches behind tree on right at x73% y24%. Keeps the exact existing perspective of alley turning away to the left. DELETE old top edge completely. Same continuous dark cool muted blue gray textured gouache stucco as before, see second image only for the tall scale and brush texture. NO window, no opening, no roof, no extra structures, no horizontal seam. Keep both foreground pillars at EXACT current height and shape, both gates, ground, wall base, sky, tree, workshop and lighting absolutely unchanged.",
+    "prompt_origen": "el historial de prompts (Medianera lateral derecha alta)",
+    "prompt_id": "esc_casa_jim_exterior__medianera_lateral_derecha_alta",
+    "herramienta": "OpenAI ChatGPT",
+    "modelo": "image_gen (versión no informada)",
+    "costo": "No informado",
+    "embebido": true
+  },
+  "output/escenarios/esc_casa_jim_exterior/jim-lluvia-v1-suave-pasillo-ventana-casa-vecina.png": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (OpenAI ChatGPT)",
+    "prompt": "Restore this precise annotated painting in place. Remove ALL red and green marker strokes including stray thin lines. The colors are annotations only. Maintain same exact 380:420 framing and composition. RED: continue the existing muted blue grey painted plaster side wall of the alley seamlessly over all red marks, with its high straight top edge going from x37 y134 diagonally up to x233 y63 behind tree. Keep the existing pasted tall narrow recessed window exactly at x101-156 y144-253 in that wall, same pair of closed dark weathered blue wooden louvered shutters, remove the white dot. Integrate the sill and frame in perspective, slightly higher on right at lintel, lower on right at sill. The window is BEHIND the left iron gate, restore its foreground vertical bars uninterrupted over the window sill! Leave the wet path visible below it. GREEN: at extreme right behind tree replace all green with the STREET FRONT of the same neighboring modest single story Argentine village house, shaded weathered gray plaster, dark dusty brick colored plinth, subtle narrow cornice receding down toward right, small partial closed shuttered window cut off at right image edge. Front elevation runs parallel to sidewalk, roofline begins behind trunk at y72 sloping down toward right edge y100, base at y340 sloping up to y322. The corner joining the two walls is HIDDEN behind the tree trunk. Do not change ANYTHING else: foreground tree, foliage, brick piers, two open gates, pavement, muted sunset lighting, shadows and hand painted gouache style. No labels.",
+    "prompt_origen": "el historial de prompts (Pasillo con postigos y frente vecino)",
+    "prompt_id": "esc_casa_jim_exterior__pasillo_con_postigos_y_frente_vecino",
+    "herramienta": "OpenAI ChatGPT",
+    "modelo": "image_gen (versión no informada)",
+    "costo": "No informado",
+    "embebido": true
   }
 }
