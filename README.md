@@ -169,9 +169,6 @@ flowchart LR
       G[Gemini · OpenAI · DeepSeek<br/>adversarial critics]
       V[validar.py<br/>11 integrity checks]
     end
-    subgraph Judges
-      J[AI judges<br/>Gemini API · AI/ML API<br/>discuss ideas, weigh both sides]
-    end
     subgraph Executors
       U[Unity MCP + Unity CLI]
       B[Blender MCP]
@@ -182,7 +179,7 @@ flowchart LR
     subgraph Testers
       T[Antigravity · Codex<br/>audits + playtest simulation]
     end
-    C -->|proposal 🟡| G -->|both sides| J -->|recommendation 🟡| A
+    C -->|proposal 🟡| G --> A
     C --> V
     A -->|approved 📗| U & B & R & M & X
     U -->|scenes read back as text| V
@@ -193,7 +190,6 @@ flowchart LR
 |------|-----|--------------|----------------|
 | 🎨 **Creatives** | Claude Code agents (`.claude/agents/`), Gemini *fast* mode | Write story, puzzles, dialogue, jokes and Midjourney / Flow / Higgsfield prompts | `gdd/`, `output/` as 🟡 proposals |
 | ⚖️ **Validators** | Gemini, OpenAI and DeepSeek through `scripts/askai.sh`; four read-only Claude critics; `validar.py` | Attack every idea (moon logic, dead ends, canon breaks), so **no AI grades its own work**; then check referential integrity on every edit and commit | `gdd/debates/`, `gdd/opiniones/` |
-| 👩‍⚖️ **Judges** | Models called through the **Gemini API** or **[AI/ML API](https://aimlapi.com)** | Discuss ideas and help settle disagreements: they weigh the proposal against the criticism and recommend a way out. **The author has the final say** | 🟡 recommendations to the author |
 | 🛠️ **Executors** | Claude Code and OpenAI Codex driving **Unity MCP / Unity CLI**, **Blender MCP**, **DaVinci Resolve MCP**, **ElevenLabs**, **Higgsfield MCP** and **AI/ML API** (MCP + `scripts/aimlapi_video.py`) | Build Unity scenes and Adventure Creator ActionLists, position hotspots and cameras, render Blender cinematics, cut the trailer, generate voices, images and video | The Unity project, `output/cinematicas/` |
 | 🧪 **Testers** | Google Antigravity (Gemini) and OpenAI Codex | Full audits of the playable demo against the design, playtest simulation of every route, edge cases ("what if the player goes to the station before combining the pump?") | `gdd/opiniones/` — e.g. `2026-12-01_auditoria_integral_demo_arg.md` |
 
