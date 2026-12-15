@@ -1,8 +1,9 @@
-// Importa los cuadros de scripts/sprites_sacar_mp3.py y arma en CristianPlayer2D.controller los estados SacarMP3_L y
-// GuardarMP3_L (los mismos cuadros al revés, más rápido). AC los pide por nombre con Character: Animate (Play custom).
+// Importa los cuadros de scripts/sprites_sacar_mp3.py (L) o espejar_sacar_mp3.py (R) y arma en CristianPlayer2D.controller
+// los estados SacarMP3_<D> y GuardarMP3_<D>. L: n 31, pivote 0.72054f, 0.00515f. R: n 31, pivote 0.29688f, 0.00512f. UL: n 26 (sprites_sacar_mp3_UL.py).
+// (Guardar = los mismos cuadros al revés, más rápido). AC los pide por nombre con Character: Animate (Play custom).
 if (UnityEditor.EditorApplication.isPlaying) return "salir de Play primero";
-const string N = "cris2_sacar_mp3_L_cab115"; const int n = 31; const float FPS = 12f;
-var pivote = new UnityEngine.Vector2(0.72054f, 0.00515f);   // info.json
+const string DIR = "UL"; const string N = "cris2_sacar_mp3_" + DIR + "_cab115"; const int n = 26; const float FPS = 12f;
+var pivote = new UnityEngine.Vector2(0.62696f, 0.00514f);   // info.json
 string raiz = "Assets/ARG2026/Characters/Tocho/Sprites/Animaciones_v2/" + N + "/" + N + "_";
 string clips = "Assets/ARG2026/Cristian2dPlayer/v2/";
 UnityEditor.AssetDatabase.Refresh();
@@ -39,12 +40,12 @@ System.Action<string, bool, float> Estado = (nombre, alReves, vel) => {
   foreach (var c in sm.states) if (c.state.name == nombre) e = c.state;
   if (e == null) e = sm.AddState(nombre);
   e.motion = clip; e.speed = vel;
-  bool otroWD = false; foreach (var c in sm.states) if (c.state.name == "Idle_L") otroWD = c.state.writeDefaultValues;
+  bool otroWD = false; foreach (var c in sm.states) if (c.state.name == "Idle_" + DIR) otroWD = c.state.writeDefaultValues;
   e.writeDefaultValues = otroWD;
   sb.Append(nombre + " " + clip.length.ToString("F2") + " s x" + vel + "\n");
 };
-Estado("SacarMP3_L", false, 1.1f);
-Estado("GuardarMP3_L", true, 1.5f);
+Estado("SacarMP3_" + DIR, false, 1.1f);
+Estado("GuardarMP3_" + DIR, true, 1.5f);
 UnityEditor.EditorUtility.SetDirty(ctrl);
 UnityEditor.AssetDatabase.SaveAssets();
 return sb.ToString();

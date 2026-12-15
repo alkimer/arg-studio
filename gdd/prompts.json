@@ -5775,6 +5775,35 @@
       "imagenes": [
         "output/personajes/npc_tocho/animaciones_v2/cris2_sacar_mp3_L_cab115/cris2_sacar_mp3_L_cab115_preview.gif"
       ]
+    },
+    {
+      "id": "npc_tocho__apunta_con_el_mp3_de_espaldas_en_diagona",
+      "fecha": "2026-12-15",
+      "etiqueta": "apunta con el MP3, de espaldas en diagonal arriba-izquierda",
+      "herramienta": "aimlapi",
+      "modelo": "google/nano-banana-pro-edit",
+      "prompt": "PASO 1 (imagen 1: mp3_UL/cris_UL_base_verde.png; imagen 2: output/items/item_mp3/mp3_player.png)\nEdit image 1, a 2D point-and-click adventure game sprite of a man seen FROM BEHIND, his head turned slightly to the left. Keep the SAME man, same back view, same head, hair, black suit, the small slashes on the back of the jacket in exactly the same place, same legs and shoes, same position, same size in the frame, same linework, colors and lighting. Head, torso, legs and feet must stay exactly where they are, pixel for pixel.\n\nONLY change the arms: both arms are raised and stretched out away from us toward the far upper left, aiming at something up ahead on his left. Seen from behind: his left arm (on the left side of the image) extends out from the left shoulder toward the left edge of the screen, slightly upward, elbow almost straight, with white shirt cuff and hand visible. His right arm reaches across in front of his chest, so it is mostly HIDDEN behind his torso, and only its forearm, cuff and hand reappear to the left of the body, next to the left hand. No arm hangs at the right side of the body any more; on the right side we see only the clean edge of the jacket and the raised right shoulder.\n\nWith BOTH hands, at shoulder height and well clear of the body on the left, he holds the device of image 2: a small pocket-size rugged rectangular music player, its long side only 1.4 times the length of his hand, in landscape orientation, its short end pointing to the left and slightly up. We are behind him so we clearly see its front face: dark green screen with one red highlighted row, dark gunmetal body, armored corners, small copper details. Both hands grip its rear half, five natural fingers each. It must read as a chunky music player aimed like a remote control, never as a gun. No cable, no light, no glow, no rays, no readable text.\n\nBackground: perfectly flat solid chroma green #00FF00 everywhere, no shadow, no green tint on the character.\n\nPASO 2, el elegido (imagen 1: resultado del paso 1; imagen 2: la misma)\nEdit image 1, a 2D game sprite of a man seen from behind holding a small music player. Keep EVERYTHING identical: head, hair, jacket with the slashes, torso, legs, shoes, right shoulder, position, size, linework and colors.\n\nONLY fix the left hand and the device: right now his left hand (far left of the image) is open and empty in the air. That is wrong: BOTH hands must be holding the device together. Bend the left elbow a little and bring the left hand onto the device: the left hand supports it from below, its palm and fingers under the lower edge and its thumb on the front face near the lower left corner. The other hand keeps gripping the right end of the device, as it does now. The two hands are close together on the same small device. No empty hand, no extra hand, exactly two hands with five natural fingers each.\n\nThe device stays a small pocket-size rugged rectangular music player like image 2, slightly smaller than now, landscape, its left end pointing left and slightly up, dark green screen with one red row visible to us, placed at shoulder height to the left of the body, where the two hands meet. Remove the little cable. No light, no rays, no readable text.\n\nBackground: perfectly flat solid chroma green #00FF00 everywhere, no shadow.",
+      "estado": "generado",
+      "nota": "Último cuadro del video sacar_mp3_UL. Paso 1 no servía solo: la mano izquierda quedaba vacía en el aire.",
+      "costo": "USD 0,30 (2 pasos)",
+      "imagenes": [
+        "output/personajes/npc_tocho/mp3_UL/cris_UL_apunta_mp3_verde.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__saca_el_mp3_y_apunta_de_espaldas_en_diag",
+      "fecha": "2026-12-15",
+      "etiqueta": "saca el MP3 y apunta, de espaldas en diagonal arriba-izquierda",
+      "herramienta": "aimlapi",
+      "modelo": "minimax/h3-lite",
+      "prompt": "Perfectly flat solid chroma green #00FF00 background in EVERY frame from the first to the last, never black, never changing, no shadows, no floor. Locked static camera, no zoom, no pan.\n\n2D hand-painted point-and-click adventure game character animation. The man is seen FROM BEHIND the whole time; he never turns around, his back always faces the camera and his face is never shown. His feet, legs, hips, torso and head stay completely still; only his arms move. Natural, confident, brisk motion, one single continuous action:\n1. Both arms bend and his hands disappear in front of his chest, hidden by his torso: he reaches into the inner pocket of his jacket. Only the elbows are visible at the sides, moving slightly.\n2. He takes out a small rugged dark music player with a green screen, hidden in front of him, and then brings it out to the left side of his body, held with both hands.\n3. He raises and stretches it toward the upper left at shoulder height, aiming the music player like a remote control, and holds that final pose perfectly still until the end.\n\nThe slashes on the back of the jacket never change or move. The music player is a solid rectangular object that never changes shape or size. Exactly two arms and two hands, five fingers each. No light, no glow, no rays, no effects, no text.",
+      "estado": "generado",
+      "nota": "Video 5 s 768P: cris_walk_media/cris_v2_sacar_mp3_UL_minimax.mp4. Primer cuadro: mp3_UL/cris_UL_base_verde.png; último: cris_UL_apunta_mp3_verde.png. Estados SacarMP3_UL y GuardarMP3_UL.",
+      "job": "01a27a20-61d4-76f6-80fe-eb89dc191fa6",
+      "costo": "USD 0,14",
+      "imagenes": [
+        "output/personajes/npc_tocho/animaciones_v2/cris2_sacar_mp3_UL_cab115/cris2_sacar_mp3_UL_cab115_preview.gif"
+      ]
     }
   ]
 }
