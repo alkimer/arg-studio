@@ -15,7 +15,7 @@ import cv2
 import numpy as np
 from PIL import Image
 
-from sprites_sacar_mp3 import recortar
+from limpiar_bordes import recortar_limpio as recortar
 from sprites_v2 import SALIDA, UNITY, leer
 
 VIDEO = "cris_v2_axl_D_minimax.mp4"

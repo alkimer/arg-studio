@@ -17,6 +17,7 @@ import numpy as np
 from PIL import Image
 
 import sprites_idle_axl as base
+from limpiar_bordes import limpiar_borde, recortar_limpio
 from sprites_sacar_mp3 import recortar
 from sprites_v2 import SALIDA, UNITY, leer
 
@@ -58,14 +59,14 @@ def limpiar(rgb: np.ndarray) -> np.ndarray:
 
 def kurt() -> list[Image.Image]:
     F = leer(VIDEO)
-    a0 = recortar(F[0])
+    a0 = recortar_limpio(F[0])
     ys, _ = np.where(a0[..., 3] > 128)
     top, bot = ys.min(), ys.max()
     pies = np.where((a0[bot - (bot - top) // 14:bot, :, 3] > 128).any(0))[0]
     cx, s = (pies.min() + pies.max()) / 2, ALTO / (bot - top)
     out = []
     for k in CUADROS:
-        rec = limpiar(F[k]) if k in MOVIDOS else recortar(F[k])
+        rec = limpiar_borde(limpiar(F[k]), isla=30) if k in MOVIDOS else recortar_limpio(F[k])
         rec[..., :3] = (rec[..., :3] * LUZ).astype(np.uint8)
         im = Image.fromarray(rec).convert("RGBa")
         im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS).convert("RGBA")
