@@ -4480,5 +4480,30 @@
     "modelo": "image_gen (versión no informada)",
     "costo": "No informado",
     "embebido": true
+  },
+  "output/personajes/npc_tocho/mp3_L/cris_L_apunta_mp3_verde.png": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "(Edición en 3 pasos con Nano Banana Pro Edit; este es el tercero, el elegido. Imagen 1: resultado del paso 2. Imagen 2: output/items/item_mp3/mp3_player.png)\nKeep EVERYTHING identical: same man, same head, face, torso, legs, shoes, same stretched arms reaching toward the left, same position and size in the frame. ONLY change the device and the hands: 1. Make the device much SMALLER: its long side is only 1.4 times the length of his hand (a pocket-size rugged music player). 2. LANDSCAPE orientation, long side in line with his forearms, short end pointing to the left edge, tilted toward the viewer so we see the dark green screen with one red highlighted row, dark gunmetal body, armored corners, copper details. 3. He grips its rear half with BOTH hands: near hand on the near lower edge, far hand's fingers wrapping over the top edge from behind. It must read as a chunky music player aimed like a remote control, never as a gun. No cable, no light, no rays, no readable text. Background flat chroma green #00FF00.",
+    "prompt_origen": "el historial de prompts (apunta con el MP3, perfil izquierdo)",
+    "prompt_id": "npc_tocho__apunta_con_el_mp3_perfil_izquierdo",
+    "herramienta": "aimlapi",
+    "modelo": "google/nano-banana-pro-edit",
+    "costo": "USD 0,45 (3 intentos)",
+    "embebido": true
+  },
+  "output/personajes/npc_tocho/animaciones_v2/cris2_sacar_mp3_L_cab115/cris2_sacar_mp3_L_cab115_preview.gif": {
+    "comentarios": [],
+    "fecha": "2026-12-15",
+    "origen": "generada por MCP (aimlapi)",
+    "prompt": "Perfectly flat solid chroma green #00FF00 background in EVERY frame from the first to the last, never black, never changing, no shadows, no floor. Locked static camera, no zoom, no pan.\n\n2D hand-painted point-and-click adventure game character animation. The man stands in side profile facing the left edge of the screen. His feet, legs, hips and head stay completely still the whole time; only his arms move. Natural, confident, brisk motion, one single continuous action:\n1. He raises his near hand from his side and slips it inside the open front of his jacket, at chest height, into the inner pocket.\n2. He pulls out a small rugged dark music player with a green screen and brings it in front of his chest, where his other hand comes up and grabs it too.\n3. With both hands he stretches his arms straight forward to the left at chest height, aiming the music player like a remote control, and holds that pose perfectly still until the end.\n\nHis face stays in the same profile, mouth closed with a faint half-smile, no talking. The music player is a solid rectangular object that never changes shape or size. Each hand has five fingers. No light, no glow, no rays, no effects, no text.",
+    "prompt_origen": "el historial de prompts (saca el MP3 y apunta, perfil izquierdo)",
+    "prompt_id": "npc_tocho__saca_el_mp3_y_apunta_perfil_izquierdo",
+    "herramienta": "aimlapi",
+    "modelo": "minimax/h3-lite",
+    "job": "01a27a01-64a8-79ed-9241-378e2145c8ba",
+    "costo": "USD 0,14",
+    "embebido": false
   }
 }
