@@ -191,3 +191,4 @@
 | 61 | `VolumenRueda` | — | — |  |
 | 62 | `TamanoRueda` | — | — |  |
 | 63 | `SabeTituloTango` | CasaPadresCristianInterior/Opción: tango de la carrera de caballos, IglesiaLopezLecubeInterior/Partitura: Examinar | CasaPadresCristianFrente/Camioneta: Usar | Cristian oyó el título del tango, «Por una cabeza»: se lo dijo Papá (opción del tango, con PapaRecuerda) o lo leyó en la partitura de la iglesia de López Lecube (autor, 2026-12-13) |
+| 64 | `VioLlegadaEstacion` | EstacionFelipeSola/Cutscene: OnStart, assets/Debug_Hito_DistraerChoferEstacion, assets/Debug_Hito_LopezLecube, assets/Debug_Hito_SacarGasoil | EstacionFelipeSola/Cutscene: OnStart |  |

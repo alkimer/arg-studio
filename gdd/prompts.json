@@ -3516,6 +3516,198 @@
       "imagenes": [
         "output/escenarios/esc_felipe_sola_estacion_servicio/estacion-isaura-sin-surtidor-derecho-casa-aledana.png"
       ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__cin_llegada_estacion_clip_0_v1",
+      "fecha": "2026-12-14",
+      "etiqueta": "cin llegada estación · clip 0 v1",
+      "herramienta": "aimlapi",
+      "modelo": "google/veo-3.1-first-last-image-to-video-fast",
+      "parametros": "1080p, sin audio, 6 s, inicio p1",
+      "prompt": "Hand-painted 2D point-and-click adventure game background, dusk, wet pavement, old rural gas station. Locked static camera, no zoom, no pan, no cuts. The white ambulance parked on the right slowly REVERSES (drives backward in reverse gear): it backs away from the building toward the lower right corner of the picture, turning slightly, and leaves the frame completely on the right side. After it is gone the lot is empty and still for the last second. Nobody gets in or out, no people at all. The fuel pumps, the coiled hose, the building, the lamp and the sky stay exactly as in the first frame. Keep the hand-painted illustration style, same colors and lighting. No text, no new objects.",
+      "estado": "generado",
+      "nota": "⚫ inventó una puerta verde y una ventana en la pared que tapa la ambulancia. Video: output/cinematicas/cin_llegada_estacion/crudos/c0_ambulancia_se_va_v1.mp4",
+      "job": "01a276f5-13c0-7ecf-8dff-1a881785acdb",
+      "costo": "0.60 USD",
+      "imagenes": [
+        "output/cinematicas/cin_llegada_estacion/miniaturas/c0_ambulancia_se_va_v1.jpg"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__cin_llegada_estacion_clip_0_v2",
+      "fecha": "2026-12-14",
+      "etiqueta": "cin llegada estación · clip 0 v2",
+      "herramienta": "aimlapi",
+      "modelo": "google/veo-3.1-first-last-image-to-video-fast",
+      "parametros": "1080p, sin audio, 6 s, inicio p1",
+      "prompt": "Hand-painted 2D point-and-click adventure game background, dusk, wet pavement, old rural gas station. Locked static camera, no zoom, no pan, no cuts. The white ambulance parked on the right slowly backs up in reverse gear toward the lower right of the picture and leaves the frame on the right side. Behind where it was parked there is only a plain, blank, weathered whitewashed wall with a teal painted lower band and wet ground: no doors, no windows, no lights, nothing new appears on that wall. After the ambulance is gone the lot stays empty and still. No people. The fuel pumps with the coiled hose, the building, the lamp and the sky stay exactly as in the first frame. Keep the hand-painted illustration style, same colors and lighting. No text.",
+      "estado": "generado",
+      "nota": "✅ se usa invertido (la ambulancia llega). Video: output/cinematicas/cin_llegada_estacion/crudos/c0_ambulancia_se_va_v2.mp4",
+      "job": "01a276f8-920a-7e0d-9c9f-4019be590f82",
+      "costo": "0.60 USD",
+      "imagenes": [
+        "output/cinematicas/cin_llegada_estacion/miniaturas/c0_ambulancia_se_va_v2.jpg"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__cin_llegada_estacion_clip_1_v1",
+      "fecha": "2026-12-14",
+      "etiqueta": "cin llegada estación · clip 1 v1",
+      "herramienta": "aimlapi",
+      "modelo": "google/veo-3.1-first-last-image-to-video-fast",
+      "parametros": "1080p, sin audio, 8 s, inicio p1",
+      "prompt": "Hand-painted 2D point-and-click adventure game scene, dusk, wet pavement, old rural gas station. Locked static camera, no zoom, no pan, no cuts. The driver's door at the front left of the white ambulance opens and the ambulance driver gets out: a big heavyset middle-aged man with short dark hair and a thick mustache, dark navy short-sleeve work shirt, dark cargo trousers with reflective silver stripes at the shins, black boots. He closes the door, walks calmly to the fuel pump nearest the building's brick column (the one with the black hose coiled on its side), takes the nozzle off the pump and walks back to the ambulance pulling the black hose behind him so it unrolls and lies on the wet ground. He opens the small fuel cap on the side of the ambulance just behind the front wheel arch and inserts the nozzle into the tank. He stays standing next to the tank holding the nozzle for the last second. Only this one man in the scene. The ambulance does not move. Keep the hand-painted illustration style, same colors and lighting as the first frame. No text.",
+      "estado": "generado",
+      "nota": "✅ Video: output/cinematicas/cin_llegada_estacion/crudos/c1_chofer_carga_v1.mp4",
+      "job": "01a276f5-1fb9-7913-b45a-3872d4278a99",
+      "costo": "0.80 USD",
+      "imagenes": [
+        "output/cinematicas/cin_llegada_estacion/miniaturas/c1_chofer_carga_v1.jpg"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__cin_llegada_estacion_clip_2_v1",
+      "fecha": "2026-12-14",
+      "etiqueta": "cin llegada estación · clip 2 v1",
+      "herramienta": "aimlapi",
+      "modelo": "google/veo-3.1-first-last-image-to-video-fast",
+      "parametros": "1080p, sin audio, 6 s, último cuadro c1 → p2",
+      "prompt": "Hand-painted 2D point-and-click adventure game scene, dusk, wet pavement, old rural gas station. Locked static camera, no zoom, no pan, no cuts. The heavyset mustached ambulance driver in a dark navy work shirt lets go of the fuel nozzle, which stays plugged into the ambulance's fuel tank with the black hose lying on the ground. He turns and walks calmly across the wet forecourt to the green wooden door of the small station building, opens it, steps inside and closes the door behind him. For the last two seconds the scene is empty and still: nobody visible, the hose stays plugged into the ambulance exactly as in the last frame. The ambulance does not move. Keep the hand-painted illustration style, same colors and lighting. No text.",
+      "estado": "generado",
+      "nota": "✅ converge a p2 recién al final: no recortar la cola. Video: output/cinematicas/cin_llegada_estacion/crudos/c2_chofer_entra_v1.mp4",
+      "job": "01a276f8-7d66-78cc-b96e-224442866ecb",
+      "costo": "0.60 USD",
+      "imagenes": [
+        "output/cinematicas/cin_llegada_estacion/miniaturas/c2_chofer_entra_v1.jpg"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__cin_llegada_estacion_clip_3_v1",
+      "fecha": "2026-12-14",
+      "etiqueta": "cin llegada estación · clip 3 v1",
+      "herramienta": "aimlapi",
+      "modelo": "google/veo-3.1-first-last-image-to-video-fast",
+      "parametros": "1080p, sin audio, 8 s, p2 → p3",
+      "prompt": "Hand-painted 2D point-and-click adventure game scene, dusk, wet pavement, old rural gas station, the fuel hose is already plugged into the ambulance. Locked static camera, no zoom, no pan, no cuts. The two rear doors of the white ambulance open slowly from inside. A young man with messy black hair, black suit, white shirt, thin black tie and a torn knee on his trousers peeks out cautiously, looking left and right. He climbs down quietly onto the rear step and then to the ground, sneaking on tiptoe, and gently closes both rear doors behind him without a sound. He sneaks to the left corner of the ambulance and peeks around its side toward the green door of the station building. Then he relaxes, walks to the spot in front of the rear of the ambulance and stands facing the viewer, arms relaxed at his sides, ending in exactly the same standing pose and position as the last frame. The rear doors end fully closed. No other people. The ambulance and the hose do not move. Keep the hand-painted illustration style, same colors and lighting. No text.",
+      "estado": "generado",
+      "nota": "⚫ la ambulancia se deforma: las puertas traseras se abren como laterales y Cristian baja por el costado. Video: output/cinematicas/cin_llegada_estacion/crudos/c3_cristian_baja_v1.mp4",
+      "job": "01a276f5-258b-7121-a38d-15dda4f09769",
+      "costo": "0.80 USD",
+      "imagenes": [
+        "output/cinematicas/cin_llegada_estacion/miniaturas/c3_cristian_baja_v1.jpg"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__cin_llegada_estacion_clip_3_v2",
+      "fecha": "2026-12-14",
+      "etiqueta": "cin llegada estación · clip 3 v2",
+      "herramienta": "aimlapi",
+      "modelo": "google/veo-3.1-first-last-image-to-video-fast",
+      "parametros": "1080p, sin audio, 8 s, p2 → p3",
+      "prompt": "Hand-painted 2D point-and-click adventure game scene, dusk, wet pavement, old rural gas station, the fuel hose is plugged into the white ambulance. Locked static camera, no zoom, no pan, no cuts. The ambulance is a rigid vehicle: its body, its side wall and its shape never change. Its BACK faces the viewer: on the back there are two rear doors side by side, each with one small window, hinged on the outer edges. Only these two rear doors move: they swing open outward toward the viewer, the left one to the left and the right one to the right, staying attached to the back of the ambulance. A young man with messy black hair, black suit, white shirt, thin black tie and a torn knee on his trousers crouches in the doorway and peeks out cautiously, looking left and right. He steps down quietly onto the rear bumper step and then onto the ground, and gently pushes both rear doors closed behind him with no sound. On tiptoe he sneaks to the left rear corner of the ambulance and peeks around it toward the station building. Then he relaxes, steps back to the right and stands still in front of the closed rear doors facing the viewer, arms relaxed at his sides, exactly as in the last frame. No other doors open. No other people. Keep the hand-painted illustration style, same colors and lighting. No text.",
+      "estado": "generado",
+      "nota": "✅ describir la ambulancia como rígida y las dos puertas traseras con bisagras arregló la deformación. Video: output/cinematicas/cin_llegada_estacion/crudos/c3_cristian_baja_v2.mp4",
+      "job": "01a276f8-8aeb-75c2-9f3f-7e6dce7b1409",
+      "costo": "0.80 USD",
+      "imagenes": [
+        "output/cinematicas/cin_llegada_estacion/miniaturas/c3_cristian_baja_v2.jpg"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__cin_llegada_estacion_cristian_baja_v3_ve",
+      "fecha": "2026-12-14",
+      "etiqueta": "cin llegada estación · Cristian baja v3 Veo 3.1",
+      "herramienta": "aimlapi",
+      "modelo": "google/veo-3.1-first-last-image-to-video",
+      "parametros": "1080p, 8 s, sin audio, p2 → p3",
+      "prompt": "Hand-painted 2D point-and-click adventure game scene at dusk: an old rural gas station with wet pavement, and a white ambulance parked on the right with a black fuel hose plugged into its side. Locked static camera, no zoom, no pan, no cuts. The ambulance is a rigid vehicle that never changes shape and never moves. We see its BACK: two rear doors side by side, each with one small window. The side of the ambulance facing the station has NO door and never opens. Nobody else is in the scene at any moment.\n\nAction: the two rear doors swing open outward from the middle, each one rotating on its outer hinge, the left door toward the left and the right door toward the right. A young man appears in the rear doorway: messy black hair, black suit, white shirt, thin black tie, black trousers with a torn knee. Crouching, he peeks out cautiously, glancing left and right. He steps down carefully onto the rear bumper step and then onto the ground, very quietly. He turns, takes both doors and gently closes them; they end fully closed exactly as before. He turns around toward the viewer, takes a few small steps to his place in front of the closed rear doors and stands still facing the viewer, arms relaxed at his sides, in exactly the pose and position of the last frame.\n\nKeep the hand-painted illustration style, the same colors and lighting, the same building, pumps and hose. No new objects, no text.",
+      "estado": "generado",
+      "nota": "⚫ igual abre una puerta en el costado de la ambulancia. Video: output/cinematicas/cin_llegada_estacion/crudos/cristian_baja_v3_veo31.mp4",
+      "job": "01a27702-7bc6-7870-8f85-19b53931f015",
+      "costo": "1.60 USD",
+      "imagenes": [
+        "output/cinematicas/cin_llegada_estacion/miniaturas/cristian_baja_v3_veo31.jpg"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__cin_llegada_estacion_cristian_baja_v3_se",
+      "fecha": "2026-12-14",
+      "etiqueta": "cin llegada estación · Cristian baja v3 Seedance 2.5",
+      "herramienta": "aimlapi",
+      "modelo": "aimlapi/seedance-2.5-uncensored",
+      "parametros": "720p, 8 s, p2 → p3",
+      "prompt": "Hand-painted 2D point-and-click adventure game scene at dusk: an old rural gas station with wet pavement, and a white ambulance parked on the right with a black fuel hose plugged into its side. Locked static camera, no zoom, no pan, no cuts. The ambulance is a rigid vehicle that never changes shape and never moves. We see its BACK: two rear doors side by side, each with one small window. The side of the ambulance facing the station has NO door and never opens. Nobody else is in the scene at any moment.\n\nAction: the two rear doors swing open outward from the middle, each one rotating on its outer hinge, the left door toward the left and the right door toward the right. A young man appears in the rear doorway: messy black hair, black suit, white shirt, thin black tie, black trousers with a torn knee. Crouching, he peeks out cautiously, glancing left and right. He steps down carefully onto the rear bumper step and then onto the ground, very quietly. He turns, takes both doors and gently closes them; they end fully closed exactly as before. He turns around toward the viewer, takes a few small steps to his place in front of the closed rear doors and stands still facing the viewer, arms relaxed at his sides, in exactly the pose and position of the last frame.\n\nKeep the hand-painted illustration style, the same colors and lighting, the same building, pumps and hose. No new objects, no text.",
+      "estado": "generado",
+      "nota": "✅ solo puertas traseras, ambulancia rígida. Montado en output/cinematicas/cin_llegada_estacion/cin_llegada_estacion_v2.mp4",
+      "job": "01a27702-888a-7e05-adb2-7b64f78cb2bc",
+      "costo": "1.97 USD",
+      "imagenes": [
+        "output/cinematicas/cin_llegada_estacion/miniaturas/cristian_baja_v3_seedance25.jpg"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__cin_llegada_estacion_cristian_baja_v5a_l",
+      "fecha": "2026-12-14",
+      "etiqueta": "cin llegada estación · Cristian baja v5a Luma",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, p2 → p4 (de espaldas, sprite Idle_U con el tajo)",
+      "prompt": "Painted 2D adventure game scene, hand-painted illustration style exactly like the frames, not photorealistic. Locked static camera, no zoom, no pan, no cuts. The two rear doors of the parked white ambulance, on its back facing the camera, swing open. The painted young man in the black suit from the last frame (messy black hair, torn right knee, a ragged tear across the back of his jacket) peeks out cautiously, climbs down from the back of the ambulance onto the wet ground, then turns his back to the camera and gently closes both rear doors with his hands, ending still, seen from behind, standing in front of the closed doors exactly as in the last frame. The ambulance never moves and never changes shape; it has no side door. Nobody else appears. The building, pumps, hose and wet floor stay exactly the same. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "✅ candidata; montada en output/cinematicas/cin_llegada_estacion/cin_llegada_estacion_v3.mp4. Ronda Luma: A1/A2 (sin cuadro final, salen fotorrealistas), AB1 (sin tajo), AB2/v5b (puertas se cierran solas).",
+      "job": "01a27711-49a1-717e-8170-2d55cb3e2045",
+      "costo": "0.30 USD",
+      "imagenes": [
+        "output/cinematicas/cin_llegada_estacion/miniaturas/cristian_v5a_luma.jpg"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__cin_llegada_estacion_cristian_baja_v6_1_",
+      "fecha": "2026-12-14",
+      "etiqueta": "cin llegada estación · Cristian baja v6_1 Luma",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, p2 → p3 (de frente)",
+      "prompt": "Painted 2D adventure game scene, hand-painted illustration style exactly like the frames, not photorealistic. Locked static camera, no zoom, no pan, no cuts. The two rear doors on the back of the parked white ambulance, facing the camera, swing open. The painted young man from the last frame (messy black hair, black suit, white shirt, thin black tie) peeks out cautiously, climbs down from the back of the ambulance onto the wet ground, turns to the ambulance and closes both rear doors with his hands, then turns around to face the camera and stands still in front of the closed doors, exactly as in the last frame. His trousers have ONE single hole, only at his right knee, which is the knee on the LEFT side of the picture when he faces the camera; his other trouser leg is completely intact, no hole. The ambulance never moves, never changes shape and has no side door. Nobody else appears. The building, pumps, hose and wet floor stay exactly the same. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "x. Video: output/cinematicas/cin_llegada_estacion/crudos/cristian_v6_1_luma.mp4",
+      "job": "x",
+      "costo": "0.30 USD",
+      "imagenes": [
+        "output/cinematicas/cin_llegada_estacion/miniaturas/cristian_v6_1_luma.jpg"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__cin_llegada_estacion_cristian_baja_v6_2_",
+      "fecha": "2026-12-14",
+      "etiqueta": "cin llegada estación · Cristian baja v6_2 Luma",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, p2 → p3 (de frente)",
+      "prompt": "Painted 2D adventure game scene, hand-painted illustration style exactly like the frames, not photorealistic. Locked static camera, no zoom, no pan, no cuts. The two rear doors on the back of the parked white ambulance, facing the camera, swing open. The painted young man from the last frame (messy black hair, black suit, white shirt, thin black tie) peeks out cautiously, climbs down from the back of the ambulance onto the wet ground, turns to the ambulance and closes both rear doors with his hands, then turns around to face the camera and stands still in front of the closed doors, exactly as in the last frame. His trousers have ONE single hole, only at his right knee, which is the knee on the LEFT side of the picture when he faces the camera; his other trouser leg is completely intact, no hole. The ambulance never moves, never changes shape and has no side door. Nobody else appears. The building, pumps, hose and wet floor stay exactly the same. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "alternativa: output/cinematicas/cin_llegada_estacion/alternativas/cin_llegada_estacion_v4_alt1.mp4. Video: output/cinematicas/cin_llegada_estacion/crudos/cristian_v6_2_luma.mp4",
+      "job": "01a27716-c6ec-7dfd-aee1-97f88f148fca",
+      "costo": "0.30 USD",
+      "imagenes": [
+        "output/cinematicas/cin_llegada_estacion/miniaturas/cristian_v6_2_luma.jpg"
+      ]
+    },
+    {
+      "id": "esc_felipe_sola_estacion_servicio__cin_llegada_estacion_cristian_baja_v6_3_",
+      "fecha": "2026-12-14",
+      "etiqueta": "cin llegada estación · Cristian baja v6_3 Luma",
+      "herramienta": "aimlapi",
+      "modelo": "luma/ray-3.2",
+      "parametros": "720p, 5 s, p2 → p3 (de frente)",
+      "prompt": "Painted 2D adventure game scene, hand-painted illustration style exactly like the frames, not photorealistic. Locked static camera, no zoom, no pan, no cuts. The two rear doors on the back of the parked white ambulance, facing the camera, swing open. The painted young man from the last frame (messy black hair, black suit, white shirt, thin black tie) peeks out cautiously, climbs down from the back of the ambulance onto the wet ground, turns to the ambulance and closes both rear doors with his hands, then turns around to face the camera and stands still in front of the closed doors, exactly as in the last frame. His trousers have ONE single hole, only at his right knee, which is the knee on the LEFT side of the picture when he faces the camera; his other trouser leg is completely intact, no hole. The ambulance never moves, never changes shape and has no side door. Nobody else appears. The building, pumps, hose and wet floor stay exactly the same. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "nota": "✅ elegida: output/cinematicas/cin_llegada_estacion/cin_llegada_estacion_v4.mp4. Video: output/cinematicas/cin_llegada_estacion/crudos/cristian_v6_3_luma.mp4",
+      "job": "01a27716-d8d3-7ef3-abf0-1fa7eece162a",
+      "costo": "0.30 USD",
+      "imagenes": [
+        "output/cinematicas/cin_llegada_estacion/miniaturas/cristian_v6_3_luma.jpg"
+      ]
     }
   ],
   "esc_morgue_penna": [

@@ -15,7 +15,7 @@ var rs=UnityEngine.ScriptableObject.CreateInstance<AC.ActionEndGame>(); rs.endGa
 var reset=mk("Debug_ResetDatos",new System.Collections.Generic.List<AC.Action>{rs});
 int[] H1={3,5,6,7,8,41,48};
 int[] H2={12,13,15,16,18,19,20,22,23,28,29,30,31,40,42};
-int[] H3={24,32,33,38,49,21,37,25,26,27};
+int[] H3={24,32,33,38,49,21,37,25,26,27,64};   // 64 VioLlegadaEstacion: ya llegó a la estación
 int[] H4={34};
 int[] H5={35,55,56,57,58};   // camioneta cargada, marcas del mapa vistas, en López Lecube (WipiEnTelefono 34 ya volvió a false)
 int[] I1={9,5,20,3}; int[] I2={10,14,17,12,13}; int[] I3={10,14,12,18};
