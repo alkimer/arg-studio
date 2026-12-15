@@ -1,12 +1,12 @@
-// Importa los idles especiales de Cristian (scripts/sprites_idle_axl.py y sprites_idle_kurt.py) y los suma a Idle_D de
-// CristianPlayer2D.controller: Blend Tree (0 = quieta de siempre, 1 = axl, 2 = kurt…) + IdleEspecial.cs, que decide cuándo
+// Importa los idles especiales de Cristian (scripts/sprites_idle_axl.py y sprites_idle_kurt.py, sprites_idle_charly.py) y los suma a Idle_D de
+// CristianPlayer2D.controller: Blend Tree (0 = quieta de siempre, 1 = axl, 2 = kurt, 3 = charly…) + IdleEspecial.cs, que decide cuándo
 // y cuál pasa. Copia a cada cuadro el apoyo de pies del idle 00 (el humo engañaría a ARG → Calcular apoyos: si se corre
 // ese menú, volver a correr esto). Para sumar otro: una línea más en cada lista. IMPORTAR = cuáles reimportar ("" = ninguno).
 if (UnityEditor.EditorApplication.isPlaying) return "salir de Play primero";
-const string PARAM = "IdleVariante", IMPORTAR = "kurt"; const float FPS = 12f;
-string[] ids = { "axl", "kurt" }; int[] ns = { 82, 88 }; float[] ppu = { 100f, 75f };
-float[] golpe = { 19.5f, 41.7f };   // cuadro en que suena
-string[] sonidos = { "cristian_axl_yeah", "cristian_kurt_guitarra" };
+const string PARAM = "IdleVariante", IMPORTAR = "charly"; const float FPS = 12f;
+string[] ids = { "axl", "kurt", "charly" }; int[] ns = { 82, 88, 125 }; float[] ppu = { 100f, 75f, 75f };
+float[] golpe = { 19.5f, 41.7f, 26f };   // cuadro en que suena
+string[] sonidos = { "cristian_axl_yeah", "cristian_kurt_guitarra", "cristian_charly_aerosol" };
 string raiz = "Assets/ARG2026/Characters/Tocho/Sprites/Animaciones_v2/", clips = "Assets/ARG2026/Cristian2dPlayer/v2/";
 string repo = System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile) + "/PycharmProjects/arg-studio/output/personajes/npc_tocho/animaciones_v2/";
 var sb = new System.Text.StringBuilder(); var inv = System.Globalization.CultureInfo.InvariantCulture;

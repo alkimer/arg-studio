@@ -5876,6 +5876,35 @@
       "imagenes": [
         "output/personajes/npc_tocho/animaciones_v2/cris2_idle_kurt_D/cris2_idle_kurt_D_preview.gif"
       ]
+    },
+    {
+      "id": "npc_tocho__idle_charly_con_copa_y_aerosol",
+      "fecha": "2026-12-15",
+      "etiqueta": "idle_charly · con copa y aerosol",
+      "herramienta": "aimlapi",
+      "modelo": "google/nano-banana-pro-edit",
+      "prompt": "Image 1 is a 2D hand-painted point-and-click adventure game sprite. Image 2 is ONLY a reference for the costume, the body type and the pose. Edit image 1: the SAME man of image 1 (same face structure, tan skin, big nose, thick dark eyebrows, same clean dark linework, same flat soft neutral lighting, same painted game style, not a photo) is playfully dressed up as the eccentric rock pianist of image 2.\n\nChanges:\n- Body: very tall and extremely skinny, long thin legs, long thin bare arms, narrow shoulders, a bit lanky. He is only slightly taller than in image 1. He must NOT fill the frame: keep plenty of empty green space above his head and a lot at both sides.\n- Hair: dark brown wavy messy medium-short hair combed back, as in image 2.\n- Thin black rectangular-framed glasses with clear lenses, eyes visible.\n- A thick moustache with TWO colors, very clearly visible: the part on the left side of the image and the center (about 75 percent of it) is jet black, and the remaining end on the right side of the image (about 25 percent) is pure white, with a sharp clean division between black and white. No beard, clean chin.\n- A plain black buttoned sleeveless V-neck vest worn directly on the skin, no shirt, bare arms, a thin black wristband.\n- Very tight skinny trousers with vertical black and white stripes, down to the ankles.\n- Barefoot, natural feet with five toes each, standing on the same ground line as the shoes of image 1.\nPose: facing the camera, hip slightly tilted and one knee relaxed as in image 2. The hand on the LEFT side of the image holds up a champagne flute with golden drink at chest height. The hand on the RIGHT side of the image holds a plain red spray paint can with a white nozzle at waist height, close to the body. No letters on the can. Haughty amused expression, mouth closed. Exactly two arms, five natural fingers on each hand.\n\nNothing in the picture is green except the background. Background: perfectly flat solid chroma green #00FF00 everywhere, no wall, no graffiti, no objects, no shadow, no floor, no smoke, no text, no green tint on the character.",
+      "estado": "generado",
+      "nota": "Base: kurt/cris_D_base_verde.png + foto de referencia del autor. El bigote salió 50/50: se corrigió a 75/25 por código y se achicó la figura (charly_inicio.png).",
+      "costo": "USD 0,15",
+      "imagenes": [
+        "output/personajes/npc_tocho/charly/charly_inicio_v1.jpg"
+      ]
+    },
+    {
+      "id": "npc_tocho__idle_charly_escribe_say_no_more",
+      "fecha": "2026-12-15",
+      "etiqueta": "idle_charly · escribe SAY NO MORE",
+      "herramienta": "aimlapi",
+      "modelo": "minimax/h3-lite",
+      "prompt": "Perfectly flat solid chroma green #00FF00 background in EVERY frame from the first to the last, never black, never changing, no shadows, no floor, no smoke, no paint, no mist, no lights. Locked static camera, no zoom, no pan.\n\n2D hand-painted point-and-click adventure game character animation. A very tall skinny eccentric rock pianist with glasses, black vest and striped trousers faces the camera. His bare feet stay planted in exactly the same place the whole time. He writes in the empty air at his side with a spray can, like on an invisible wall. The empty space is on the RIGHT side of the image:\n1. First second: the hand on the right side of the image lifts the red spray can, shakes it twice quickly, and raises it up to the height of his head, next to his face.\n2. He writes three lines in the air, one under the other, each one with a fast confident horizontal sweep of the arm from his body outwards to the right side of the image, with small up and down wrist movements like handwriting: first line at the height of his head, second line at the height of his shoulder, third line at the height of his waist. He looks at the spray can while he writes.\n3. At about five seconds he finishes, lowers the can to his hip, looks at the camera again, raises the champagne glass a little like a toast, with a haughty smile, and stands still exactly like in the first frame until the end.\n\nThe spray can NEVER emits anything visible: no paint, no letters, no text, no drawing, no particles. The other hand keeps holding the champagne glass all the time. The spray can and the whole arm always stay inside the frame. The moustache never changes: black on the left and center, pure white only at the end on the right side of the image. Glasses, vest, striped trousers and bare feet never change. Exactly two arms, five fingers each hand.",
+      "estado": "generado",
+      "nota": "7 s 768P, primer y último cuadro charly_inicio.png. Letras y humo por código (aerosol.py, sprites_idle_charly.py); se borraron garabatos negros que agregó el modelo. Sonido: ElevenLabs text-to-sound v3, output/sonidos/cristian_charly (tomas 1 y 2 armadas).",
+      "job": "01a27b1d-f1f8-7625-9f71-5f29938f0197",
+      "costo": "USD 0,20",
+      "imagenes": [
+        "output/personajes/npc_tocho/animaciones_v2/cris2_idle_charly_D/cris2_idle_charly_D_preview.gif"
+      ]
     }
   ]
 }

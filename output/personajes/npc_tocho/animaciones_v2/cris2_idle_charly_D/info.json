@@ -1,0 +1,12 @@
+{
+ "frames": 125,
+ "fps": 12,
+ "ppu": 75,
+ "video": "cris_v2_charly_D_minimax.mp4",
+ "cuadros": [
+  0,
+  172
+ ],
+ "cuadro_sonido": 26,
+ "MB_en_memoria": 77.5
+}
