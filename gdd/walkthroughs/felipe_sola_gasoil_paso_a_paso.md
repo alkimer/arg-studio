@@ -284,9 +284,9 @@ Después de la charla de la camioneta, Agarrar lo levanta directo, sin preguntar
   1. Buscá a Wipi en la casa de tus papás, en Felipe Solá. Sí, la planta. Es el único al que el Evento no le borró nada, y sabe cosas que te van a servir.
   2. Conseguí los instrumentos y los amplificadores.
   3. Reuní a tu vieja banda, La Babosa.
-  4. Graben una canción que valga la pena.
-  5. Metete en la radio desde donde transmite Kelin Duma y pasá tu canción al aire, para que el mundo vuelva a escuchar música de verdad. (Y nosotros volvemos a cobrar.)
-  6. Después rompé la antena que provocó el Evento, así no le vuelve a borrar la música a nadie.
+  4. Graben una canción tocando en vivo. *(autor, 2026-12-16)*
+  5. Después rompé la antena que provocó el Evento, así no le vuelve a borrar la música a nadie.
+  6. Metete en la radio desde donde transmite Kelin Duma y pasá tu canción al aire, para que el mundo vuelva a escuchar música de verdad. (Y nosotros volvemos a cobrar.)
 
   PD: No la pierdas, que no tenemos otra servilleta. — J. J. J.
 - **MP3, `Examinar`:** después de la frase de siempre agrega *«Hay letras chicas atrás… Dice que permite des-kelindumizar parlantes: «Elegí una canción, apretá el rayo y después tocá el parlante.»»*

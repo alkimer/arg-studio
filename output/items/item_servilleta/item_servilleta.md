@@ -3,16 +3,16 @@
 > **Es el objeto que le dice a Cristian qué tiene que hacer en todo el juego.** Se la dejaron los del
 > BAR 27, firmada por **J. J. J.** Es la prueba física de que el BAR 27 pasó de verdad.
 
-## Las instrucciones (texto aprobado por el autor, 2026-11-28)
+## Las instrucciones (texto aprobado por el autor, 2026-12-16)
 
 1. Buscá a Wipi en la casa de tus papás, en Felipe Solá. Sí, la planta. Es el único al que el Evento no
    le borró nada, y sabe cosas que te van a servir.
 2. Conseguí los instrumentos y los amplificadores.
 3. Reuní a tu vieja banda, La Babosa.
-4. Graben una canción que valga la pena.
-5. Metete en la radio desde donde transmite Kelin Duma y pasá tu canción al aire, para que el mundo
+4. Graben una canción tocando en vivo.
+5. Después rompé la antena que provocó el Evento, así no le vuelve a borrar la música a nadie.
+6. Metete en la radio desde donde transmite Kelin Duma y pasá tu canción al aire, para que el mundo
    vuelva a escuchar música de verdad. (Y nosotros volvemos a cobrar.)
-6. Después rompé la antena que provocó el Evento, así no le vuelve a borrar la música a nadie.
 
 PD: No la pierdas, que no tenemos otra servilleta. — J. J. J.
 
@@ -32,8 +32,9 @@ rayo y tocar el parlante objetivo. También le dice que puede cargar archivos MP
 un pendrive USB. Cierra invitándolo a regar rock por donde pueda, con
 una mano haciendo los cuernitos dibujada en rojo. Se lee aparte de los seis pasos numerados.
 
-**El orden de los pasos 5 y 6 es deliberado.** Primero se transmite y después se rompe la antena, porque
-por una antena rota no se puede transmitir.
+**Orden de los pasos 5 y 6 (autor, 2026-12-16):** primero se rompe la antena del Evento y después se pasa la
+canción. ~~Antes era al revés, porque por una antena rota no se puede transmitir.~~ En IMPACTO FM hay
+dos antenas: rompen la que montó Axel y la canción sale por la vieja, la de la FM del pueblo. Antes del cambio, el paso 4 era ~~«Graben una canción que valga la pena»~~.
 
 ## Cómo la consigue (autor, 2026-12-04)
 
@@ -52,7 +53,7 @@ por una antena rota no se puede transmitir.
 |---|---|
 | Ítem | AC id 20, «Servilleta del BAR 27». Entra al inventario en el `Cutscene: OnStart` de la Morgue (una vez, local `IntroDicha`). |
 | Ícono en el inventario | [servilleta-bar-27-inventario.png](servilleta-bar-27-inventario.png) (doblada, «BAR 27»), recortada a 512×512 en `ARG2026/Assets/ARG2026/Inventario/servilleta.png` (autor, 2026-12-04). Antes el ícono era la servilleta abierta con las instrucciones. |
-| Imagen en pantalla | menú AC `Servilleta` (prefab `UI/Servilleta/ServilletaUI.prefab`). La imagen está **en inglés**: [servilleta-bar-27-instrucciones-en.png](servilleta-bar-27-instrucciones-en.png). |
+| Imagen en pantalla | menú AC `Servilleta` (prefab `UI/Servilleta/ServilletaUI.prefab`). La imagen está **en inglés**: [servilleta-bar-27-instrucciones-en-v2.png](servilleta-bar-27-instrucciones-en-v2.png) (2026-12-16; editada sobre la anterior con su misma letra). ⚫ La v1 es `servilleta-bar-27-instrucciones-en.png`. La imagen de Unity no trae «Load MP3s via USB», ni antes ni ahora. |
 | Al despertar | `Cutscene: OnStart` de la escena Morgue |
 | Examinar desde el inventario | `ActionLists/Inventario/Examinar_servilleta.asset` |
 | Ya leída | global `ServilletaLeida` (id 41) |

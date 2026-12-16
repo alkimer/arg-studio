@@ -61,7 +61,9 @@ párrafo es nueva: si el autor la quiere cambiar, se cambia acá.)*
   - Existe **un solo modelo de IA** capaz de generar música. Axel Kirchof lo encontró en la deep web.
     Es único, solo él lo tiene y genera canciones **adictivas y únicas**. Quién lo construyó no se
     sabe, y nadie en el juego lo averigua.
-  - El modelo **está enchufado a la antena de IMPACTO FM** y genera y emite desde ahí. **Modelo y
+  - 📗 **IMPACTO FM tiene dos antenas** (autor, 2026-12-16): la vieja, de la FM del pueblo, y la que montó Axel
+    para el Evento. **Todas las radios del mundo están enganchadas a la señal de IMPACTO FM**, por obra de Axel.
+  - El modelo **está enchufado a la antena ~~de IMPACTO FM~~ que montó Axel en IMPACTO FM** y genera y emite desde ahí. **Modelo y
     Amnesia Soundwave son lo mismo.** La música de plástico **monopolizó las radios, las redes y las
     plataformas** (garchify).
   - La amnesia es **adicción más saturación total**. Nada sobrenatural.
@@ -77,6 +79,8 @@ párrafo es nueva: si el autor la quiere cambiar, se cambia acá.)*
   - 📗 **Hay excepciones que el Evento no tocó:** Wipi, la planta (autor, 2026-11-13).
   - 📗 **La música real despierta a un amnésico:** el tango que le gustaba le devuelve la memoria a
     Papá. Es el loop central de la demo.
+    - **Grabada en estudio**, con instrumentos reales: despierta a quien ya gustaba de esa canción.
+    - **En vivo:** despierta a cualquiera que ya amaba la música (autor, 2026-12-16).
 - **Reglas del más allá** 🟢 *(R2–R3)*:
   - Compartimentado **por causa de muerte**, con expediente y papeleo. Departamentos que viven de su
     clientela: el Salón de los Decapitados, la Gran Galería de Arte, el BAR 27…
@@ -180,14 +184,15 @@ miembro están descartados.
 
 ## 7. Arco principal (3 actos)
 
-**La misión es la servilleta** 📗 (texto vigente en Unity, autor 2026-11-28). Los seis pasos se
+**La misión es la servilleta** 📗 (texto vigente en Unity, autor 2026-12-16). Los seis pasos se
 tachan a medida que se cumplen:
 1. Buscá a Wipi en la casa de tus papás, en Felipe Solá.
 2. Conseguí los instrumentos y los amplificadores.
 3. Reuní a tu vieja banda, La Babosa.
-4. Graben una canción que valga la pena.
-5. Metete en la radio desde donde transmite Kelin Duma y pasá tu canción al aire.
-6. Después rompé la antena que provocó el Evento.
+4. Graben una canción tocando en vivo. *(📗 Se toca con público e instrumentos reales, y se graba ese
+   registro: en una PC no funcionaría. Autor, 2026-12-16.)*
+5. Después rompé la antena que provocó el Evento.
+6. Metete en la radio desde donde transmite Kelin Duma y pasá tu canción al aire.
 
 - **Detonante:** 🟢 la policía del arte carga instrumentos confiscados en una combi en lo alto de una
   calle empinada; el piano se les escapa, baja rodando y choca de atrás a Cristian, que iba con los
@@ -215,7 +220,12 @@ tachan a medida que se cumplen:
 - **Acto II:** 🟡 los rescates de Frames y Jim, y la búsqueda de Axel. 🟢 *(R6)* Tocho busca a Axel y
   encuentra su lápida en el cementerio de Felipe Solá; ya lo creía muerto desde antes del Evento (autor,
   2026-12-16) y sigue sin él.
-- **Clímax:** 🟡 el asalto durante el debut mundial (ventana de máxima audiencia). 📗 Kelin se quita
+- **El show de Sierra de la Ventana** 📗 (autor, 2026-12-16): un show chico de Kelin que no se transmite,
+  el ensayo general de su debut mundial. La Babosa sube a tocar en su lugar, ante ese público, y graba LA CANCIÓN.
+  A Kelin lo dejan encerrado (🔴 lugar a definir) y no se entera de qué banda tocó.
+- **Clímax:** 📗 la radio, días después, en el debut mundial de Kelin: rompen la antena de Axel y pasan la canción al
+  aire por la antena vieja, con todo el planeta escuchando (autor, 2026-12-16).
+  ~~🟡 El asalto durante el debut mundial (ventana de máxima audiencia).~~ 📗 Kelin se quita
   el disfraz: es Axel. 📗 Tocho tiene que tocar en vivo, y es un bloque grande del juego, no un beat
   final (R24).
 - **Resolución:** 🟡 la canción suena en todo el mundo, se apaga el modelo, vuelve la memoria, el
@@ -427,6 +437,13 @@ siguen en pie:
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-12-16 — **A Kelin lo dejan encerrado durante el show de la sierra (autor):** se entera de que una banda tocó en su lugar, pero no de cuál. Sigue sin saber que Cristian volvió hasta el clímax. 🔴 Dónde lo encierran y cómo se define más adelante: está fuera del alcance de la demo.
+- 2026-12-16 — **En IMPACTO FM hay dos antenas (autor):** la vieja, la de siempre de la FM del pueblo, y la que montó Axel, que provocó el Evento. Rompen la de Axel y pasan LA CANCIÓN por la vieja. Llega a todo el mundo porque todas las radios ya están enganchadas a la señal de IMPACTO FM, por obra del propio Axel.
+- 2026-12-16 — **El show de Sierra de la Ventana es el ensayo general del debut mundial de Kelin (autor):** el debut mundial sale días después, desde la radio, y sigue siendo el plazo del BAR 27. LA CANCIÓN suena cuando todo el planeta está escuchando.
+- 2026-12-16 — **La Babosa le roba a Kelin un show chico en Sierra de la Ventana (autor):** suben a tocar en su lugar, con el público que fue a ver a Kelin, y graban ahí LA CANCIÓN. Ese show **no se transmite** al mundo: por eso después hay que ir a la radio, romper la antena del Evento y poner la canción al aire.
+- 2026-12-16 — **Servilleta nueva (autor):** el paso 4 dice «Graben una canción tocando en vivo» y se invierten los dos últimos: 5, romper la antena que provocó el Evento; 6, meterse en la radio y pasar la canción. Imagen y tachados aplicados en Unity (`servilleta-bar-27-instrucciones-en-v2`).
+- 2026-12-16 — **Los dos poderes de la música real (autor):** una canción **grabada en estudio** con instrumentos reales despierta solo a quienes ya gustaban de esa canción (Papá y su tango). Una **performance en vivo** tiene un poder superior: le devuelve la memoria a cualquiera que ya amaba la música. Por eso no alcanza con los discos de La Babosa y hay que tocar en vivo y grabar ese registro.
+- 2026-12-16 — **LA CANCIÓN se toca en vivo y se graba ese registro (autor):** la música real se hace con instrumentos reales; armada en una PC no funcionaría. La misión choca así de frente con el pánico escénico de Cristian, y superarlo pasa a ser parte central de la historia. ~~El paso 4 de la servilleta no cambia.~~ **Se graba con público** (autor, 2026-12-16). Dónde y ante quién: ver el show de Sierra de la Ventana.
 - 2026-12-16 — **El BAR 27 no sabe que Kelin Duma es Axel (autor):** lo que saben de los vivos les llega por algunos **médiums**, y ese dato nunca les llegó. Kurt no le oculta nada a Cristian: se enteran después, como todos. Descartado que el bar lo supiera y callara (por la excusa de no tocar, para no alertar a Axel, por miedo a que cambie de bando, por secreto burocrático o por un malentendido): al autor no le convenció ningún motivo.
 - 2026-12-16 — **Cristian cree que Axel murió desde antes del Evento (autor):** El Cabeza ya no le da la noticia. En el clímax se entera de que está vivo y es Kelin. 🔴 Cómo se entera queda abierto: está fuera del alcance de la demo.
 - 2026-12-15 — **La música hackeada sigue entre escenarios (autor):** lo que el MP3 pone en un parlante sigue sonando al pasar a un lugar sin parlantes. Se calla con el amplificador apagado y se corta al entrar a un lugar con un parlante sin hackear. Con videos o transiciones con audio baja al 10 %.

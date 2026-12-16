@@ -125,6 +125,9 @@ autor.
   negros, maquillaje y ropa de escenario, **sin peluca**. Culpar a Cristian es la versión de Axel, no la
   tesis del juego.
 - **El BAR 27 NO sabe que Kelin Duma es Axel** (autor, 2026-12-16). Lo que sabe de los vivos le llega por algunos médiums. Cristian cree que Axel murió desde antes del Evento y descubre la verdad en el clímax.
+- **LA CANCIÓN se toca en vivo, con público e instrumentos reales, y se graba ese registro** (autor, 2026-12-16): armada en una PC no funcionaría. Obliga a Cristian a enfrentar su pánico escénico; superarlo es su arco.
+- **El show de Sierra de la Ventana** (autor, 2026-12-16): es un show chico de Kelin que no se transmite, el ensayo general de su debut mundial. La Babosa sube en su lugar y graba ahí LA CANCIÓN. Días después, en el debut mundial de Kelin desde la radio (el plazo del BAR 27), rompen la antena que montó Axel y pasan la canción por la antena vieja de la FM. En IMPACTO FM hay dos antenas, y todas las radios del mundo están enganchadas a esa señal. Durante el show de la sierra Kelin queda encerrado (lugar sin definir) y no sabe qué banda tocó.
+- **Los dos poderes de la música real** (autor, 2026-12-16): grabada en estudio con instrumentos reales, despierta solo a quien ya gustaba de esa canción (Papá y su tango); en vivo, a cualquiera que ya amaba la música.
 - **La morgue** (lo que está en Unity): cajón de pertenencias **37** entre 50; trae MP3, billetera
   vacía, servilleta y mapa. **No hay llaves ni celular.** El chofer está afuera y solo se le habla por el
   **intercomunicador** (voz de lata). No hay playón.

@@ -5,7 +5,7 @@
 | **id** | `npc_kelin_duma` (disfrazado) · `npc_axel` (revelado) — **el mismo cuerpo, dos sets de sprites** |
 | **Estado** | 🟢 activo |
 | **Rol** | Antagonista |
-| **Aparece en** | En pantallas todo el juego (TV, garchify, carteles) · `esc_sierra_ventana` (debut mundial) · `esc_impacto_fm` (el modelo y la antena) |
+| **Aparece en** | En pantallas todo el juego (TV, garchify, carteles) · `esc_sierra_ventana` (show chico, no se transmite: ensayo general) · `esc_impacto_fm` (debut mundial, el modelo y la antena que montó él; la vieja de la FM es otra) |
 
 > 📌 **2026-11-14 (autor): Axel era el BAJISTA de La Babosa, no la segunda guitarra.** La segunda
 > guitarra es Frames (`npc_frames`). Axel absorbe al bajista sin nombre (`npc_bajista`, descartado).
@@ -61,7 +61,7 @@
   - 📗 **La fingió unos meses antes del Evento** (autor, 2026-12-09). 🔴 **Cómo** la fingió queda por inventar.
   - 🟡 La tumba es el lugar donde plantar una pista: demasiado nueva, demasiado cuidada para una que nadie visita, o una fecha que no cierra.
   - **Ironía estructural gratis:** la tumba falsa está en el pueblo natal de Tocho, a unas cuadras de la antena donde Axel está vivo y trabajando.
-- **Secretos / información clave** 📗 — Su identidad. **Tampoco la sabe el BAR 27** (autor, 2026-12-16). 🟡 Y que él sabe perfectamente quién es Tocho, aunque el mundo no.
+- **Secretos / información clave** 📗 — Su identidad. **Tampoco la sabe el BAR 27** (autor, 2026-12-16). 📗 En el show de Sierra de la Ventana lo dejan encerrado (🔴 lugar a definir): sabe que una banda tocó en su lugar, pero no cuál, y sigue sin saber que Tocho volvió. 🟡 Y que él sabe perfectamente quién es Tocho, aunque el mundo no.
 - **Relaciones** — **Tocho**: 📗 *(R7)* **los dos nacieron en Felipe Solá**, así que se conocen de pibes, no de la banda. Rencor asimétrico: Tocho lo trata como un compañero más y para Axel eso es la humillación original 🟡 · **Frames y Jim**: ex compañeros de banda 📗 (2026-11-14). 🔴 Cómo se llevaban · **La policía del arte**: comprada 📗 · 📗 *(2026-11-14, del autor)* **Hereda del bajista descartado la envidia a Tocho, la del que tenía la voz y no la gastaba** (R24), y es **quien le dice la línea del Evento en el clímax**, ya sin la máscara: *"Igual te vino bien el Evento. Ya no te quedaban excusas para no subir a tocar."* Ver `npc_tocho.md` sección 2 · 🟡 **Su familia en Felipe Solá**: los Kirchof. Sin definir si viven y si aparecen.
 
 ## 5. Expresión visual y comportamiento

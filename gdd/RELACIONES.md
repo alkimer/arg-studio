@@ -123,7 +123,7 @@
 - **Items en juego:** —
 - **Ficha:** `output/escenarios/esc_playon_penna.md`
 
-### `esc_sierra_ventana` — Sierra de la Ventana — el debut mundial 🟡
+### `esc_sierra_ventana` — Sierra de la Ventana — el show de Kelin 🟡
 
 - **Puzzles:** —
 - **NPCs:** `npc_kelin_duma`

@@ -78,6 +78,7 @@
 - **Qué bloquea** — nada, es el jugador.
 - **Qué entrega** — n/a.
 - **Habilidad que aporta** 🟡 — Es el único que **conoce las canciones**: voz y segunda guitarra *(~~primera~~, 2026-12-13)*. En el asalto final tiene que estar delante, que es exactamente lo que menos quiere.
+  - 📗 **LA CANCIÓN tiene que tocarse en vivo y con público** *(autor, 2026-12-16)*: se graba ese registro, porque en una PC no funcionaría. La misión lo obliga a enfrentar su pánico escénico, y superarlo es su arco.
   - 🔴 **Y tocar en vivo es una gran parte del juego, no un beat final** 📗 *(R24, del autor)*. No alcanza con un clímax de dos minutos: **el tramo en el que tiene que tocar en vivo es un bloque grande de la aventura.** Eso lo convierte en la primera vez en su vida, a los 44, con el reclamo histórico de la banda encima — y con el resto de la banda mirando si esta vez aparece.
   - 🔴 **Esto ahora es el clímax del arco interno, no un dato de función** *(R23)*. El asalto final es donde **se le acaba la logística**: no hay ítem, no hay plan, no hay nadie a quien poner adelante. Ver el defecto en la sección 2.
 - **Qué le devuelve la memoria** 📗 *(R5)* — **De golpe, en el BAR 27.** Sale lúcido del primer acto: recupera toda su memoria de una vez y el resto del juego es rescatar a los demás.

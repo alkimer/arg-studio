@@ -34,7 +34,7 @@ Los `id` son los que usarán Adventure Creator y los agentes de arte. `snake_cas
 | `esc_iglesia_lopez_lecube` | **Iglesia de López Lecube** | Iglesia icónica, erguida en medio de la nada, imponente | 🟡 **La puerta al BAR 27** — ver sección Hallazgos |
 | `esc_la_sede` | **La Sede** — **Felipe Solá** | Club del pueblo: fichines, pooles, y a veces tocaba alguien | 🟢 *(R7)* Ahí está **`npc_el_cabeza`**, dueño y barman, la memoria del pueblo: es el que manda a Tocho al cementerio. 🟡 Candidata a **estudio de grabación** de LA CANCIÓN. 🟡 Tiene un **tablado al fondo** que El Cabeza usa para apilar sillas, sin saber para qué es |
 | `esc_casa_infancia` | **Antigua casa del autor** — **Felipe Solá** | La casa donde nació el autor | 🟡 La vieja habitación en casa de los padres: la ropa, la guitarra, las letras, las direcciones. Aunque sea al pasar |
-| `esc_sierra_ventana` | **Sierra de la Ventana** | Zona turística de sierras | 🟡 Sede de un recital masivo — el **debut mundial en vivo de Kelin** |
+| `esc_sierra_ventana` | **Sierra de la Ventana** | Zona turística de sierras | 📗 Un **show chico de Kelin que no se transmite**, ensayo general de su debut mundial (que sale días después desde IMPACTO FM): La Babosa sube en su lugar y graba LA CANCIÓN (autor, 2026-12-16). ~~🟡 Sede del debut mundial~~ |
 | `esc_casa_jim_exterior` | **Lo de Jim — exterior** — **Felipe Solá** | Frente y vereda de la casa, con el teléfono público | 🟢 Acceso al pasillo por la reja lateral abierta |
 | `esc_pasillo_casa_jim` | **Lo de Jim — pasillo** — **Felipe Solá** | Pasillo detrás de la reja, con dos sillas y una mesa de carrete de madera (arte viejo) | 🟢 por ahora sin función: 📗 desde 2026-11-27 Jim y Frames toman mate **adentro de la casa**, en una mesa de madera con una pata corta (ya no hay mesa de carrete) |
 | `esc_impacto_fm` | **IMPACTO FM** — **Felipe Solá** | Radio local | 🟢 **Decidido por el autor: es RADIO 1**, la radio maldita que emite las ondas de la amnesia. Aquí está el modelo de IA / Amnesia Soundwave |
@@ -79,6 +79,7 @@ cuatro escenarios.
 acordarse del *"hijo de los Kirchof"* y de que murió, sin tener idea de que tocaba la guitarra.
 Fuente de información y buen NPC.
 
+⚫ *Superado el 2026-12-16: primero el show chico de la sierra, después la radio.*
 **4. Sierra de la Ventana + IMPACTO FM dan un clímax de dos frentes.** El debut mundial de Kelin
 en la sierra ante una multitud, la máquina en la radio del pueblo. La operación coral estilo Los
 Simuladores reparte a los cinco entre los dos sitios: unos en el escenario, otros en la antena.

@@ -40,7 +40,7 @@
 
 - `esc_calle_cielo` — Calle principal del cielo de las muertes prematuras · De Inicio.pdf. En el demo es cinemática; si se hace jugable, es un escenario más.
 - `esc_hospital_penna` — Hospital Penna — terapia intensiva · Quedó fuera del demo cuando la apertura pasó a la morgue (R9). Se conserva para el juego completo.
-- `esc_sierra_ventana` — Sierra de la Ventana — el debut mundial
+- `esc_sierra_ventana` — Sierra de la Ventana — el show de Kelin
 - `esc_teatro_municipal` — Teatro Municipal de Bahía Blanca
 - `esc_uns` — Universidad Nacional del Sur
 
