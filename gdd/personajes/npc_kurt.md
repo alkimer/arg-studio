@@ -38,6 +38,7 @@
 
 - **Origen y pasado** 📗 — Uno de los rockstars que murieron a los 27. Habitante del BAR 27 junto a Hendrix, Morrison, Brian Jones y Janis Joplin.
 - **Secretos / información clave** 📗 + R2 — Conoce todo el estado del mundo: la amnesia, que es inducida, y qué hace falta para revertirla. 🟡 Lo que **no** dice de entrada: cómo consiguieron reclamar a Cristian —el tecnicismo del piano confiscado (R3)— y que el papeleo lo tenía asignado al cielo de los oficinistas.
+- **Lo que no sabe** 📗 *(autor, 2026-12-16)* — **Que Kelin Duma es Axel.** Lo que el bar sabe de los vivos les llega por algunos **médiums**, y ese dato nunca les llegó. No le oculta nada a Cristian sobre eso.
 - **Relaciones** — Tocho: contrato, no amistad 🟡 · Los otros cuatro: responsabilidad, sobre todo con Brian Jones, que es el que peor está (R2) 🟡 · El captador: empleado, y le da vergüenza sus métodos 🟡.
 
 ## 5. Expresión visual y comportamiento

@@ -124,6 +124,7 @@ autor.
   antes del Evento** (lápida en el cementerio de Felipe Solá). Disfraz: corte de pelo nuevo, lentes
   negros, maquillaje y ropa de escenario, **sin peluca**. Culpar a Cristian es la versión de Axel, no la
   tesis del juego.
+- **El BAR 27 NO sabe que Kelin Duma es Axel** (autor, 2026-12-16). Lo que sabe de los vivos le llega por algunos médiums. Cristian cree que Axel murió desde antes del Evento y descubre la verdad en el clímax.
 - **La morgue** (lo que está en Unity): cajón de pertenencias **37** entre 50; trae MP3, billetera
   vacía, servilleta y mapa. **No hay llaves ni celular.** El chofer está afuera y solo se le habla por el
   **intercomunicador** (voz de lata). No hay playón.

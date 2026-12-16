@@ -10,7 +10,7 @@
 ## 1. Perfil conceptual
 
 - **Logline** 🟡 — El dueño del club de un pueblo se acuerda de todos los que pasaron por ahí en cuarenta años, menos de lo único que hacían: tocar.
-- **Rol narrativo** 📗 *(R7)* — Soporte. Es **la memoria de Felipe Solá** y el que le dice a Tocho que Axel murió y dónde está su lápida. Y como dueño, es la puerta de La Sede.
+- **Rol narrativo** 📗 *(R7)* — Soporte. Es **la memoria de Felipe Solá** y el que le dice a Tocho ~~que Axel murió y~~ dónde está la lápida de Axel *(Tocho ya lo creía muerto desde antes del Evento; autor, 2026-12-16)*. Y como dueño, es la puerta de La Sede.
 - **Arquetipo y subversión** 🟡 — El barman que sabe todo. La subversión: **sabe todo salvo lo que el juego necesita**. Es un archivo con un agujero exacto del tamaño de la trama, y no lo sabe.
 
 ## 2. Psicología y motivación
@@ -50,7 +50,7 @@
 ## 6. Función en el juego
 
 - **Qué bloquea** 📗 *(R7)* — El acceso a **La Sede**. Y si La Sede es donde se graba LA CANCIÓN (🟡 en `gdd/locaciones.md`), es el que da permiso: eso le da función en el **tercer acto**, no solo de informante.
-- **Qué entrega** 📗 *(R7)* — La información de que **Axel murió** y **dónde está la lápida**. Es el que manda a Tocho al cementerio, o sea el que dispara la pista del epitafio (`npc_kelin_duma.md` el Sistema de interacción A).
+- **Qué entrega** 📗 *(R7)* — ~~La información de que **Axel murió** y~~ **dónde está la lápida** de Axel *(2026-12-16)*. Es el que manda a Tocho al cementerio, o sea el que dispara la pista del epitafio (`npc_kelin_duma.md` el Sistema de interacción A).
   - 🟡 Y genealogía del pueblo a demanda: quién vive dónde, de quién es cada casa. Sistema de información con cara.
 - **Habilidad que aporta** 🟡 — No es músico. Lo que aporta es **la llave del lugar** y saber dónde está todo.
 - **Qué le devuelve la memoria** 🟡 — No es amnésico de la música en el sentido dramático: es amnésico como todo el mundo. **Su momento es el tablado.** Si en el tercer acto suena música de verdad en su salón, El Cabeza entiende para qué era esa madera — y ese es su único beat emocional, que conviene guardar entero para el final.
@@ -59,7 +59,7 @@
 
 | Estado | Cuándo | Qué cambia visualmente | Qué cambia en diálogo |
 |--------|--------|------------------------|-----------------------|
-| **Barman** 📗 | Primera visita | Detrás de la barra, trapo, salón con sillas sobre el tablado | Genealogías, la noticia de Axel |
+| **Barman** 📗 | Primera visita | Detrás de la barra, trapo, salón con sillas sobre el tablado | Genealogías, dónde está la lápida de Axel |
 | 🟡 **Anfitrión** | Si se graba en La Sede | Sillas bajadas, tablado despejado | Colabora, no entiende para qué |
 | 🟡 **El del tablado** | Final | Escuchando | Su único momento sin trapo en la mano |
 
@@ -78,4 +78,5 @@
 ## 10. Procedencia y decisiones
 
 - **Del autor (R7):** existe, se llama **"El Cabeza"**, atiende y es dueño de **La Sede**, es **la memoria de Felipe Solá**, y es **el que le dice a Tocho que Axel murió y dónde está la lápida**. **Los Kirchof son los padres de Axel, el pueblo los recuerda y nunca aparecen.** La gente no recuerda que Axel tocaba la guitarra porque eso lo olvidaron todos.
+- **Del autor (2026-12-16):** Tocho cree que Axel murió **desde antes del Evento**; El Cabeza ya no le da la noticia, solo le dice dónde está la lápida. 🟡 La línea de muestra 1 hay que ajustarla.
 - **Abierto:** su nombre real · si La Sede es el estudio de grabación 🟡 · si el beat del tablado entra en el final · si se cruza con Palito.

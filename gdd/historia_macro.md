@@ -87,6 +87,8 @@ párrafo es nueva: si el autor la quiere cambiar, se cambia acá.)*
   - **Un fantasma se sostiene mientras se lo recuerde.** Brian Jones está medio borrado; Hendrix,
     nítido.
   - Los muertos **no pueden actuar sobre la tierra**.
+  - 📗 **Lo que saben de los vivos les llega por algunos médiums**, y es información parcial: el BAR 27
+    no sabe que Kelin Duma es Axel (autor, 2026-12-16).
 - **Qué es normal para los habitantes** *(resumen de las reglas de arriba)*: una sola radio, un solo artista, una tele que hipnotiza, y
   nadie que note que falta algo. El cuerpo sí lo nota: queda una tristeza sin nombre.
 
@@ -169,7 +171,7 @@ miembro están descartados.
 | `npc_chofer_ambulancia` | El chofer de la ambulancia | Lleva muertos «exclusivamente»; atiende además la estación de Felipe Solá | En la morgue, solo por el intercomunicador; en la estación, el que hay que sacar de al lado del tanque | Ver `secundarios.md` |
 | `npc_juan_perez` | Juan Pérez | El cuerpo de la camilla de al lado, que va a Darregueira | Cristian se hace pasar por él con su ficha | — |
 | `npc_palito` | Palito | REMEMORANTE, guardián del arsenal de La Babosa en La Tapera | Instrumentos, material de la banda, reconoce a Tocho por la púa | Viejo rockero; un ángel con alas negras: murió y nadie lo sabe, solo Cristian ve las alas; voz súper grave y rasposa |
-| `npc_el_cabeza` | El Cabeza | Dueño de La Sede, memoria de Felipe Solá | Le dice a Tocho que Axel murió y dónde está la lápida | 🟡 |
+| `npc_el_cabeza` | El Cabeza | Dueño de La Sede, memoria de Felipe Solá | Le dice a Tocho dónde está la lápida de Axel *(~~le cuenta que murió~~: Tocho ya lo creía, autor 2026-12-16)* | 🟡 |
 
 - 🔥 **Abierto y bloqueante para publicar:** **los cinco del BAR 27** (Kurt Cobain, Jimi Hendrix, Janis Joplin,
   Jim Morrison y Brian Jones) son personas reales con herederos. Ver `npc_kurt.md` sección 9 y la regla de nombres
@@ -211,7 +213,8 @@ tachan a medida que se cumplen:
     viste de rockero.
 - **Punto medio (giro):** 🔴 sin votar. Candidatos en `gdd/ideas/idea_v06.md`.
 - **Acto II:** 🟡 los rescates de Frames y Jim, y la búsqueda de Axel. 🟢 *(R6)* Tocho busca a Axel y
-  encuentra su lápida en el cementerio de Felipe Solá; cree que murió y sigue sin él.
+  encuentra su lápida en el cementerio de Felipe Solá; ya lo creía muerto desde antes del Evento (autor,
+  2026-12-16) y sigue sin él.
 - **Clímax:** 🟡 el asalto durante el debut mundial (ventana de máxima audiencia). 📗 Kelin se quita
   el disfraz: es Axel. 📗 Tocho tiene que tocar en vivo, y es un bloque grande del juego, no un beat
   final (R24).
@@ -424,6 +427,8 @@ siguen en pie:
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-12-16 — **El BAR 27 no sabe que Kelin Duma es Axel (autor):** lo que saben de los vivos les llega por algunos **médiums**, y ese dato nunca les llegó. Kurt no le oculta nada a Cristian: se enteran después, como todos. Descartado que el bar lo supiera y callara (por la excusa de no tocar, para no alertar a Axel, por miedo a que cambie de bando, por secreto burocrático o por un malentendido): al autor no le convenció ningún motivo.
+- 2026-12-16 — **Cristian cree que Axel murió desde antes del Evento (autor):** El Cabeza ya no le da la noticia. En el clímax se entera de que está vivo y es Kelin. 🔴 Cómo se entera queda abierto: está fuera del alcance de la demo.
 - 2026-12-15 — **La música hackeada sigue entre escenarios (autor):** lo que el MP3 pone en un parlante sigue sonando al pasar a un lugar sin parlantes. Se calla con el amplificador apagado y se corta al entrar a un lugar con un parlante sin hackear. Con videos o transiciones con audio baja al 10 %.
 - 2026-12-15 — **idle_charly (pedido del autor):** tercer idle especial, con las mismas reglas que idle_axl e idle_kurt; nunca sale el mismo dos veces seguidas. Cristian aparece flaco, descalzo, con chaleco, pantalón a rayas y bigote mitad negro y mitad blanco (75/25), escribe SAY NO MORE en el aire con un aerosol, la frase queda un momento y se deshace. Es un guiño visual: no hace falta reconocerlo para jugar, y la prueba de Wipi sigue siendo la lamparita.
 - 2026-12-15 — **idle_kurt (pedido del autor):** segundo idle especial, con las mismas reglas que idle_axl. Sale el humo, Cristian aparece vestido como Kurt Cobain, se descuelga la guitarra, la rompe contra el piso y vuelve a su traje. Entre los dos se van alternando. Es Cristian disfrazado, no el personaje Kurt del BAR 27.
