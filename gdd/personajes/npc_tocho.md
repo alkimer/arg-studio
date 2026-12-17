@@ -69,7 +69,8 @@
 
 ## 5. Expresión visual y comportamiento
 
-- **Rasgo físico distintivo** 📗 — **Look rollinga**: flequillo, corte tipo Mick Jagger, actitud de rocker. Cabello semilargo morocho, *shag haircut*. Cara y estilo tipo Juanse y Mick Jagger. Campera de cuero negra, remera blanca con "rockstar", zapatillas John Foos o botas de cuero negro, **Gibson Les Paul** a la espalda.
+- **Rasgo físico distintivo** 📗 — **Look rollinga**: flequillo, corte tipo Mick Jagger, actitud de rocker. Cabello semilargo morocho, *shag haircut*. Cara y estilo tipo Juanse y Mick Jagger. Campera de cuero negra, remera blanca con "rockstar", zapatillas John Foos o botas de cuero negro.
+- **Guitarras** 📗 (autor, 2026-12-17) — **Stratocaster roja** y **Telecaster negra**, ambas con desgaste moderado tipo relic. ⚫ La propuesta de Les Paul para el tráiler quedó superada. El ítem de juego `item_gibson` sigue siendo una propuesta independiente.
 - **Lenguaje corporal y postura** 🟡 — Con el traje roto: cansado, manos en los bolsillos, sacudiéndose el polvo del accidente. Con la ropa de rockero: peso adelante, pecho abierto. **La misma silueta, dos etapas.**
 - **Tics / gestos característicos** 🟡 — Se acomoda el cuello de una corbata que ya no lleva, y hace acordes con la mano izquierda sin darse cuenta cuando piensa.
 
@@ -82,7 +83,7 @@
   - 🔴 **Y tocar en vivo es una gran parte del juego, no un beat final** 📗 *(R24, del autor)*. No alcanza con un clímax de dos minutos: **el tramo en el que tiene que tocar en vivo es un bloque grande de la aventura.** Eso lo convierte en la primera vez en su vida, a los 44, con el reclamo histórico de la banda encima — y con el resto de la banda mirando si esta vez aparece.
   - 🔴 **Esto ahora es el clímax del arco interno, no un dato de función** *(R23)*. El asalto final es donde **se le acaba la logística**: no hay ítem, no hay plan, no hay nadie a quien poner adelante. Ver el defecto en la sección 2.
 - **Qué le devuelve la memoria** 📗 *(R5)* — **De golpe, en el BAR 27.** Sale lúcido del primer acto: recupera toda su memoria de una vez y el resto del juego es rescatar a los demás.
-  - 🟡 *(actualizado por R10 y 2026-11-29)* La **Gibson** en la vieja habitación deja de ser el disparador y pasa a ser la **confirmación física** de lo que ya recordó. **El cambio de ropa se mudó a la tapera (`pz_la_pared_secreta`)**; para cuando llega a buscar la Gibson ya está vestido de rockero, y su voz ya era la suya desde el BAR 27.
+  - 🟡 *(actualizado por R10 y 2026-11-29)* La **guitarra** en la vieja habitación deja de ser el disparador y pasa a ser la **confirmación física** de lo que ya recordó. **El cambio de ropa se mudó a la tapera (`pz_la_pared_secreta`)**; para cuando llega a buscar la guitarra ya está vestido de rockero, y su voz ya era la suya desde el BAR 27.
 
 ## 7. Estados y assets
 
@@ -90,7 +91,7 @@
 |--------|--------|------------------------|-----------------------|
 | **Traje roto del accidente** 📗 *(actualizado 2026-11-29)* | Hospital y llegada a Felipe Solá | Traje de oficina roto ~~y con manchas de sangre~~ *(sin sangre, autor 2026-12-07)* por el golpe del piano. **Roturas** 📗 *(autor, 2026-12-07)*: **rodilla derecha y omóplato derecho, nada más — sin codos rotos.** Gesto de los sprites: media sonrisa leve, boca cerrada, igual caminando y quieto. En Felipe Solá no pasa desapercibido: Wipi, Jim, Frames y el chofer de la estación lo comentan al verlo (su papá, hipnotizado con la tele, no se da cuenta) | Mismo tono ácido y lúcido de todo el juego (ya recuperó la memoria en el BAR 27) |
 | **Escape del Penna** 📗 *(morgue_v4, R18-R21)* | Desde el despertar hasta vestirse (si aplica) | **Desnudo, con un blureado** — no bata de hospital. Se viste con su propia ropa (`pz_la_ropa`) | Mismo tono: *"¿Qué esperaban ver? Tengan un poco de piedad."* |
-| **Rockero** 📗 *(R10: en la tapera, no en la vieja habitación)* | Desde `pz_la_pared_secreta` | Look rollinga completo: campera de cuero, remera "rockstar", Gibson (recién en la casa de la infancia) | Mismo tono (sin interruptor de voz) |
+| **Rockero** 📗 *(R10: en la tapera, no en la vieja habitación)* | Desde `pz_la_pared_secreta` | Look rollinga completo: campera de cuero, remera "rockstar", guitarra (recién en la casa de la infancia) | Mismo tono (sin interruptor de voz) |
 
 - **Sprites necesarios** — Walk cycle completo en los estados jugables. Es el personaje jugable: el asset más caro del juego.
 - **Hoja de expresiones** — Sí, la más completa: neutro, sorpresa, vergüenza, cansancio, decisión, y una de "se está acordando" para la escena del BAR 27.

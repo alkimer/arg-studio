@@ -2,9 +2,11 @@
 
 🟡 Intro en trabajo, creada el 2026-12-14 a partir de `v2`.
 
+**Retomar producción** · [Tablero para Marco](seguimiento/Doce-Oyentes-Tablero-de-produccion-v01.html) · [Estado para edición](seguimiento/Doce-Oyentes-Tablero-de-produccion-v01.md). Para retomar leer el encabezado del tablero hasta «Tareas». Abrir solo los documentos que requiera el paso. El resto de esta ficha conserva antecedentes.
+
 | | |
 |---|---|
-| **Se la nombra como** | «propuesta A», «intro doce oyentes» |
+| **Se la nombra como** | «12 oyentes», «intro 12 oyentes», «propuesta A», «intro doce oyentes» |
 | **Blender** | `~/Documents/BlenderProjects/intros/doce_oyentes/` · vigente: el que marca `output/intros/intros.json` |
 | **Escena del montaje** | `Edit` |
 | **Exports** | `~/Documents/BlenderProjects/exports/doce_oyentes/` |
@@ -24,7 +26,11 @@ Tráiler narrativo de 110 s con apertura en el intercomunicador.
 
 [Plan completo](plan_produccion_07.md) · [PDF](Doce-Oyentes-07-Plan.pdf) · [Planilla de los 27 planos](Doce-Oyentes-07-Planos.csv)
 
-El autor pidió rehacer todos los videos y todas las grabaciones de juego. La maqueta 06 de 2:11 queda como referencia. Se propone un corte de 1:50 con imágenes nuevas. El montaje vigente en Blender sigue siendo 05b. Próximo paso pendiente de revisión con el autor, hoja de Cristian de gira sin el aumento de cabeza de Unity. Aún no se produjo arte ni se gastaron créditos para esta propuesta.
+El autor pidió rehacer todos los videos y todas las grabaciones de juego. La maqueta 06 de 2:11 queda como referencia. Se propone un corte de 1:50 con imágenes nuevas. El montaje vigente en Blender sigue siendo 05b.
+
+**Material del paso 01A** · [Propuesta de caras de Cristian v01](arte/C-CINE/01-Propuesta-de-caras-de-Cristian-v01.md) · [Comparativa A, B y C](arte/C-CINE/01-Propuesta-de-caras-de-Cristian-v01.png). La comparativa usa fotogramas existentes, sin gasto de créditos.
+
+[Guion y antecedentes del montaje](guion.md)
 
 ## ⚫ Plan anterior de producción
 

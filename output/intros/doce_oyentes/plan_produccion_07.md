@@ -46,7 +46,7 @@ Separar las carpetas de juego y cine antes de elegir imágenes. Cada personaje t
 
 ### Cristian de cine   /   C-CINE
 
-Usar el Cristian de los videos compartidos, sin agrandar la cabeza. Seleccionar un fotograma legible de frente, uno a tres cuartos y un perfil de la misma versión. Los fotogramas de la maqueta sirven para detectar diferencias. No promediar los rostros de la cama, el desayuno y el intercom.
+Decisión de Marco del 17/12/2026 para esta intro. Rediseñar a Cristian con la mezcla de realismo y cartoon del fotograma B de la calle. Conservar su pelo, su atractivo y las proporciones de cine sin agrandar la cabeza. A los 44 atraviesa la rutina de oficina sin saber que extraña el rock. En el bar recupera la memoria. Mantener el rostro y cambiar la mirada. Marco prefirió B2 de la [comparativa de estilo v02](arte/C-CINE/01-Propuesta-de-caras-de-Cristian-44-v02.png). El 17/12/2026 aprobó la [hoja de tres vistas v01](arte/C-CINE/01B-Cristian-44-B2-frente-tres-cuartos-perfil-v01.png) como referencia de identidad.
 
 ### Vestuario de cine
 
@@ -62,11 +62,25 @@ Hoja de modelo horizontal, fondo gris, pies y ojos alineados, altura constante y
 
 ## 04 · La banda antes del Evento
 
-Propuesta de vestuario para la gira. Mantener edad y rasgos del reparto. El salto se cuenta con pelo, ropa, postura y luz. La gira es anterior al Evento, ocurrido hace seis meses.
+Propuesta de vestuario para la gira. El Evento ocurrió hace seis meses. El recuerdo de la banda corresponde a una época anterior. Para I5 e I6, Marco pidió que Cristian se vea un poco más joven que en la primera prueba de 33 años, sin fijar la fecha de la gira ni cambiar las edades de los demás.
 
 ### C-GIRA   /   Cristian, voz y segunda guitarra
 
-Melena oscura despareja y flequillo. Campera negra abierta, remera blanca ROCKSTAR, jean roto y botas. La púa entre índice y pulgar conecta la toma segura y la del pánico. La ficha menciona una Les Paul y el afiche muestra una guitarra roja de doble recorte. Dejar el modelo por decidir y evitar el cuerpo de la guitarra en el piloto.
+[Hoja de poses y expresiones v05](arte/C-GIRA/v05/01C-Cristian-rockero-poses-y-expresiones-v05.png). Marco eligió combinar el rostro de A con los gestos de C y simplificar el vestuario de gira para los planos I5 e I6. Marco aprobó la hoja v05 el 17/12/2026.
+
+Referencias v04 · [A · El cómplice](arte/C-GIRA/v04/01C-Cristian-A-Complice-poses-v04.png) · [C · El tímido](arte/C-GIRA/v04/01C-Cristian-C-Timido-poses-v04.png).
+
+⚫ Variante B de actuación v04 descartada por Marco. Cambiaba la cara y separaba los incisivos. Mantener la identidad al variar el gesto y conservar la dentadura sin esa separación.
+
+[Hoja de gira v03 · sin barba y con laterales más largos](arte/C-GIRA/v03/01C-Cristian-rockero-sin-barba-laterales-largos-v03.png). Anterior · [Hoja de gira v02 · flequillo más recto y rostro más joven](arte/C-GIRA/v02/01C-Cristian-rockero-flequillo-recto-cuatro-vistas-v02.png). Antecedente · [Hoja de gira v01 · 33 años, cuatro vistas y tres primeros planos](arte/C-GIRA/v01/01C-Cristian-rockero-33-cuatro-vistas-y-expresiones-v01.png). Consultar el tablero para ver su estado.
+
+Rostro afeitado. Shag oscuro con flequillo rollinga recto y marcado, laterales más largos y pegados a la cara, capas desparejas, inspirado en el indie y garage de los 2000 con aire de los 70. Desenfrenado en el ensayo, paralizado tras el telón. Para este tráiler, campera negra abierta sin estrella, remera blanca lisa sin letras, jean roto y botas. La ficha de juego conserva su vestuario. La púa entre índice y pulgar conecta la toma segura y la del pánico. Marco confirmó una Stratocaster roja y una Telecaster negra con desgaste moderado tipo relic. Evitar el cuerpo de la guitarra en el piloto.
+
+[Guitarras de Cristian v02](arte/C-GIRA/instrumentos/01C-Stratocaster-roja-y-Telecaster-negra-relic-v02.png). 🟡 Propuesta para I5 e I6 · Strato roja en ambas tomas. Tele negra en el garaje.
+
+⚫ [Propuesta de guitarra y púa v01](arte/C-GIRA/instrumentos/01C-Guitarra-Les-Paul-roja-y-pua-naranja-v01.png). La Les Paul queda superada por la aclaración del autor.
+
+🟡 La púa propuesta toma el naranja y el rayo del marcador del mapa. Mostrar el dibujo en el inserto de I4 y dejar que asome el borde naranja en I5 e I6. Pendiente de Marco.
 
 ### F-GIRA   /   Frames, primera guitarra
 

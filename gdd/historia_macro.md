@@ -445,6 +445,8 @@ siguen en pie:
 | **Wipi** | La planta de Cristian | Es varón. WIP = *work in progress* |
 
 ## 12. Decisiones
+
+- 2026-12-17 — **Guitarras de Cristian** (autor). Tocho tiene una Stratocaster roja y una Telecaster negra. Ambas tienen desgaste moderado tipo relic.
 ### Cerradas
 - 2026-12-17 — **Dos versiones de Cristian** (autor). El aumento de cabeza del 15 % corresponde a Unity y al gameplay real. En videos generados con IA se respetan las proporciones de los videos de referencia del autor, sin aumento.
 - 2026-12-16 — **Solo en el tráiler Doce oyentes** (autor). Por la muerte por piano, Música traslada a Cristian con una bolsa por reglamento. Tras el remate, mira el bar derruido, pregunta dónde está, Janis presenta el Bar 27 y llega la oferta. Ver output/intros/doce_oyentes/guion.md. La intro larga conserva su versión.

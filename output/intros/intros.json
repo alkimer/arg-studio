@@ -37,7 +37,9 @@
       "nombre": "Doce oyentes",
       "alias": [
         "propuesta A",
-        "intro doce oyentes"
+        "intro doce oyentes",
+        "12 oyentes",
+        "intro 12 oyentes"
       ],
       "estado": "activa",
       "descripcion": "Tráiler narrativo de 110 s con apertura en el intercomunicador y cierre con Wipi.",
@@ -51,8 +53,11 @@
       "exports_anteriores": [],
       "carpeta": "output/intros/doce_oyentes",
       "scripts_dir": "output/intros/doce_oyentes/scripts",
+      "tablero": "seguimiento/Doce-Oyentes-Tablero-de-produccion-v01.md",
+      "planos": "Doce-Oyentes-07-Planos.csv",
       "docs": [
         "output/intros/doce_oyentes/README.md",
+        "output/intros/doce_oyentes/seguimiento/Doce-Oyentes-Tablero-de-produccion-v01.md",
         "output/intros/doce_oyentes/guion.md",
         "output/intros/doce_oyentes/plan_produccion_07.md",
         "output/intros/doce_oyentes/plan_produccion_06.md"

@@ -26,8 +26,17 @@ relativas y moverlos las rompe. El registro apunta a donde están.
 
 1. **Buscala en el registro**, por id, nombre o alias: `python3 scripts/intro.py info "<lo que dijo>"`.
    Si no aparece, **preguntá**; no adivines por la fecha de los archivos.
-2. **Leé su ficha** (`output/intros/<id>/README.md`) y los `docs` que lista el registro.
+2. **Leé su ficha** (`output/intros/<id>/README.md`) y los `docs` que lista el registro. Si tiene `tablero`, para retomar basta con el encabezado de la ficha y «Para retomar» del tablero. Consultá el detalle correspondiente al paso activo.
 3. **Trabajá solo sobre su .blend vigente** (campo `blend_vigente`) y sus carpetas. Nada de otra intro.
+
+## Seguimiento por intro
+
+- Marco pide rutas absolutas copiables en todas las entregas. Reservá README para índices internos. Usá nombres descriptivos como `01-Propuesta-de-caras-de-Cristian-v01.png`. No pises entregas. Una revisión es v02, v03… aunque vuelva a una idea anterior.
+- Cada intro tiene en su propia carpeta `seguimiento/` (tablero), `arte/` (por personaje o escenario), `revisiones/` y `scripts/`. Separá también sus medios de Blender y exports. Si el autor encarga otro tráiler, creá una intro independiente por el registro. Si revisa una decisión del mismo tráiler, versioná el elemento dentro de esa intro.
+- Para otra intro, creá un tablero vacío `seguimiento/<Nombre>-Tablero-de-produccion-v01.md` con título y secciones «Para retomar», «Tareas» (paso, estado, resultado), «Decisiones vigentes», «Material de trabajo» e «Historial de cambios». Registralo en `tablero` relativo a su carpeta y en `docs` relativo al repo. Agregá `planos` cuando tenga su CSV. Compartí el formato y el generador, nunca tareas, decisiones ni enlaces a medios de otra intro.
+- Al retomar usá `python3 scripts/intro.py info "<nombre>"` y el encabezado del tablero indicado. Presentá una sola decisión a Marco. Al cerrar actualizá fecha, responsable, próximo paso, tareas y decisiones. Estados: Pendiente, En curso, En revisión, Hecho, Aprobado, Bloqueado y Reabierto. Solo Marco aprueba. Registrá el detalle por plano en su CSV.
+- Al revisar una decisión conservá la entrega anterior. Anotá fecha, paso, versión anterior y nueva, motivo y tareas o planos afectados en el historial, con lo reciente primero. Marcá Reabierto lo que necesite revisión. Mantené la última aprobación identificada hasta que Marco la sustituya. No vuelvas a aprobar por inferencia.
+- El tablero mantiene una ruta estable. Su versión indica el formato. Para actualizar la vista de navegador tras editar el tablero o el CSV ejecutá `/opt/anaconda3/bin/python3 scripts/tablero_intro_v01.py "<nombre>"`. No edites el HTML a mano. El comando con `--resumen` imprime solo el paso vigente y las rutas completas.
 
 ## Operaciones
 
