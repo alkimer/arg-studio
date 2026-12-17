@@ -141,6 +141,7 @@ El autor trabaja varias intros en paralelo (la **V2**, una de redes…) para des
     en cuanto la imagen está en disco — sube la imagen y su prompt juntos.
   - **para generar a mano** (Midjourney web): `nuevo <id> --herramienta midjourney …` queda
     ◐ pendiente; el autor sube la imagen desde el visor y elige de qué prompt salió.
+- **Voces de personajes** (autor, 2026-12-16). Consultar `output/audio/voces.json` antes de generar o editar diálogos en Unity, intros y tráilers. Reutilizar por personaje el mismo proveedor, identificador de voz, modelo y tratamiento. Si falta la voz, proponer una prueba y registrarla. No sustituir una voz ya asignada sin acordarlo con el autor. Conservar las referencias de audio.
 - **Antes de generar imagen, video o sonido, comparar proveedores y modelos.** Si el mismo modelo
   está disponible por AI/ML API, Google AI u otro proveedor conectado, consultar el precio vigente
   y las promociones en cada uno antes de elegir. Evaluar también qué modelo conviene para la tarea

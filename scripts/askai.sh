@@ -5,7 +5,8 @@
 # Solo para OPINIÓN: la respuesta se guarda en gdd/opiniones/ marcada como
 # externa y no aprobada. Nunca entra al canon sin que el autor la apruebe.
 #
-# Configuración: .claude/ai_providers.json  (ignorado por git — lleva claves)
+# Configuración: .claude/ai_providers.json  (proveedores y modelos, sin claves)
+# Claves:        .env de la raíz (ignorado por git); 'key_env' dice qué variable usa cada IA
 # Plantilla:     .claude/ai_providers.example.json
 # Biblia:        .claude/gemini_biblia.md — system prompt fijo con el juego y el
 #                tono; va en TODAS las llamadas, antes del rol (-r) si lo hay.
@@ -18,6 +19,7 @@ set -euo pipefail
 
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 CONF="$REPO/.claude/ai_providers.json"
+ENV_FILE="$REPO/.env"
 OUTBASE="$REPO/gdd/opiniones"
 BIBLIA="$REPO/.claude/gemini_biblia.md"
 
@@ -91,9 +93,20 @@ command -v curl >/dev/null || { echo "falta curl" >&2; exit 1; }
 
 if [ ! -f "$CONF" ]; then
   echo "No existe $CONF" >&2
-  echo "Copiá .claude/ai_providers.example.json y poné las claves." >&2
+  echo "Copiá .claude/ai_providers.example.json (las claves van en .env)." >&2
   exit 1
 fi
+
+# Lee una clave por nombre: variable de entorno o, si no está, línea NOMBRE=… de .env.
+clave_env() {
+  local nombre="$1" valor
+  [ -z "$nombre" ] && return 0
+  valor="$(printenv "$nombre" || true)"
+  if [ -z "$valor" ] && [ -f "$ENV_FILE" ]; then
+    valor="$(sed -n "s/^${nombre}=//p" "$ENV_FILE" | tail -n 1 | tr -d "\"'\r" | sed 's/^[[:space:]]*//; s/[[:space:]]*$//')"
+  fi
+  printf '%s' "$valor"
+}
 
 # ------------------------------------------------------------------ --list
 if [ "$PROVIDER" = "__list__" ]; then
@@ -101,8 +114,9 @@ if [ "$PROVIDER" = "__list__" ]; then
   echo
   printf "  %-12s %-22s %-24s %s\n" "ID" "NOMBRE" "MODELO" "ESTADO"
   printf "  %-12s %-22s %-24s %s\n" "------------" "----------------------" "------------------------" "----------"
-  jq -r '.proveedores | to_entries[] | [.key, .value.nombre, (if .value.modos then (.value.modos | to_entries | map(.key + "=" + .value.modelo) | join(" ")) else .value.modelo end), (if (.value.key // "") | length > 10 then "disponible" else "sin clave" end)] | @tsv' "$CONF" \
-    | while IFS=$'\t' read -r id nombre modelo estado; do
+  jq -r '.proveedores | to_entries[] | [.key, .value.nombre, (if .value.modos then (.value.modos | to_entries | map(.key + "=" + .value.modelo) | join(" ")) else .value.modelo end), (.value.key_env // "-")] | @tsv' "$CONF" \
+    | while IFS=$'\t' read -r id nombre modelo var; do
+        estado="sin clave"; k="$(clave_env "$var")"; [ ${#k} -ge 10 ] && estado="disponible"
         printf "  %-12s %-22s %-24s %s\n" "$id" "$nombre" "$modelo" "$estado"
       done
   echo
@@ -131,9 +145,10 @@ fi
 BASE=$(printf   '%s' "$P" | jq -r '.base')
 FORMATO=$(printf '%s' "$P" | jq -r '.formato')
 AUTH=$(printf   '%s' "$P" | jq -r '.auth')
-KEY=$(printf    '%s' "$P" | jq -r '.key // ""')
+KEY_ENV=$(printf '%s' "$P" | jq -r '.key_env // ""')
+KEY=$(clave_env "$KEY_ENV")
 
-[ ${#KEY} -lt 10 ] && { echo "'$PROVIDER' no tiene clave configurada en $CONF" >&2; exit 1; }
+[ ${#KEY} -lt 10 ] && { echo "'$PROVIDER' no tiene clave: falta ${KEY_ENV:-key_env} en $ENV_FILE" >&2; exit 1; }
 
 # Arma los argumentos de auth de curl en un ARRAY. No se puede pasar un header
 # con espacios por sustitución de comandos: el shell lo parte en palabras y curl

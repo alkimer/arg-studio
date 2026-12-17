@@ -287,8 +287,8 @@ YouTube, y crea, renombra, mueve y borra temas y carpetas. Trabaja directo sobre
   `validar.py --check`. Si la integridad se rompe, el agente se entera en el momento.
 - **Hook de git `pre-commit`**: bloquea el commit si el GDD tiene errores.
   Instalar una vez: `git config core.hooksPath .githooks`
-- **`.claude/ai_providers.json`** lleva las claves de API y está en `.gitignore`. Copiá
-  `ai_providers.example.json` y poné las tuyas.
+- **`.env`** lleva todas las claves de API y está en `.gitignore`. Copiá `.env.example` y poné las
+  tuyas. `.claude/ai_providers.json` solo tiene proveedores y modelos.
 
 ---
 

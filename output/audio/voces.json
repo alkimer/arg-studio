@@ -1,0 +1,242 @@
+{
+  "idioma": "en-US",
+  "alcance": "La Babosa · Unity, tráilers e intros",
+  "regla": "Mantener voz y modelo por personaje. Ante falta de acceso, reutilizar tomas o consultar antes de sustituir.",
+  "personajes": {
+    "npc_tocho": {
+      "nombre": "Cristian",
+      "estado": "referencia vigente",
+      "proveedor": "Google Flow + Gemini TTS",
+      "voz": "Orus + Seed-VC hacia CRISTIAN_01–05",
+      "modelo": "versión histórica sin identificar",
+      "referencia": "output/cinematicas/cin_intro/audio/voces_cristian/flow/CRISTIAN_01.wav",
+      "nota": "Orus sin el procesamiento no reproduce la voz final. Reutilizar las tomas aprobadas."
+    },
+    "npc_chofer_ambulancia": {
+      "nombre": "Chofer",
+      "estado": "referencia vigente",
+      "proveedor": "Gemini TTS",
+      "voz": "Charon",
+      "modelo": "versión histórica sin identificar",
+      "referencia": "intro_media/gameplay/VOZ_CHOFER_intercom.wav",
+      "nota": "Filtro de intercomunicador solo cuando habla por ese canal."
+    },
+    "npc_wip": {
+      "nombre": "Wipi",
+      "estado": "Aprobada por el autor para Wipi en inglés · Andre teasing B",
+      "proveedor": "ElevenLabs",
+      "modelo": "eleven_v4",
+      "voz": "Andre - Expressive, Natural",
+      "voice_id": "FQgUPi4jH6bRiCxESMYg",
+      "fecha": "2026-12-16",
+      "prueba_susurro": {
+        "voice_id": "FQgUPi4jH6bRiCxESMYg",
+        "model_id": "eleven_v4",
+        "prompt": "[low, raspy half-whisper] You moved to Bahía Blanca… [teasing] You took your guitars. You even took the extension cord. [chuckles softly] [hushed] And you left me here. [pause] [smiling, gravelly whisper] All green, bro. [playfully] This time, I'm coming with you. [long pause] [whispers] Hey, bro… I was one of the twelve. [warm, raspy] You guys were good.",
+        "proveedor": "ElevenLabs",
+        "fecha": "2026-12-16",
+        "estado": "Prueba de actuación, pendiente de elección. Mantener el audio del corte 03 hasta aprobación.",
+        "creditos": 357,
+        "tomas": [
+          {
+            "id": "MQnKg9BCxHWcby0kTudo",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Andre-susurro-A.mp3"
+          },
+          {
+            "id": "gHMPhVkTbx6FwR9TQNH9",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Andre-susurro-B.mp3"
+          }
+        ]
+      },
+      "prueba_black_zeus": {
+        "model_id": "eleven_v4",
+        "voice_id": "cpUc8NQiT2IC6Id44TZi",
+        "prompt": "[low, raspy half-whisper] You moved to Bahía Blanca… [teasing] You took your guitars. You even took the extension cord. [chuckles softly] [hushed] And you left me here. [pause] [smiling, gravelly whisper] All green, bro. [playfully] This time, I'm coming with you. [long pause] [whispers] Hey, bro… I was one of the twelve. [warm, raspy] You guys were good.",
+        "voz": "Black Zeus",
+        "proveedor": "ElevenLabs",
+        "estado": "Prueba con el texto de Andre. Sin sustituir la voz vigente.",
+        "creditos": 357,
+        "tomas": [
+          {
+            "id": "luIWUZx21ntsmeX2TZdE",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Black-Zeus-A.mp3"
+          },
+          {
+            "id": "eWdSu8srLacwsvOTDijb",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Black-Zeus-B.mp3"
+          }
+        ]
+      },
+      "nota_direccion": "Empezar con [teasing] desde You moved to Bahía Blanca. Reproche en broma entre amigos. Evitar low, half-whisper y raspy. Mantener la complicidad y el acento jamaiquino.",
+      "prueba_black_zeus_sin_low": {
+        "voice_id": "cpUc8NQiT2IC6Id44TZi",
+        "model_id": "eleven_v4",
+        "prompt": "[raspy half-whisper] You moved to Bahía Blanca… [teasing] You took your guitars. You even took the extension cord. [chuckles softly] [hushed] And you left me here. [pause] [smiling, gravelly whisper] All green, bro. [playfully] This time, I'm coming with you. [long pause] [whispers] Hey, bro… I was one of the twelve. [warm, raspy] You guys were good.",
+        "voz": "Black Zeus",
+        "proveedor": "ElevenLabs",
+        "estado": "Prueba sin low. Sin sustituir la voz vigente.",
+        "creditos": 352,
+        "tomas": [
+          {
+            "id": "VDr9cdyLI8tLIDfgJRAV",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Black-Zeus-sin-low-A.mp3"
+          },
+          {
+            "id": "XUYq8GCuFIH2PA4dEac9",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Black-Zeus-sin-low-B.mp3"
+          }
+        ]
+      },
+      "prueba_black_zeus_raspy": {
+        "voice_id": "cpUc8NQiT2IC6Id44TZi",
+        "model_id": "eleven_v4",
+        "prompt": "[raspy] You moved to Bahía Blanca… [teasing] You took your guitars. You even took the extension cord. [chuckles softly] [hushed] And you left me here. [pause] [smiling, gravelly whisper] All green, bro. [playfully] This time, I'm coming with you. [long pause] [whispers] Hey, bro… I was one of the twelve. [warm, raspy] You guys were good.",
+        "voz": "Black Zeus",
+        "proveedor": "ElevenLabs",
+        "estado": "Prueba con inicio raspy. Sin sustituir la voz vigente.",
+        "creditos": 339,
+        "tomas": [
+          {
+            "id": "HrH6mWZ2LsnyDKrucmbd",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Black-Zeus-raspy-A.mp3"
+          },
+          {
+            "id": "S4lxFB4mDOqtE3K7hRh5",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Black-Zeus-raspy-B.mp3"
+          }
+        ]
+      },
+      "prueba_black_zeus_natural": {
+        "voice_id": "cpUc8NQiT2IC6Id44TZi",
+        "model_id": "eleven_v4",
+        "prompt": "You moved to Bahía Blanca… [teasing] You took your guitars. You even took the extension cord. [chuckles softly] [hushed] And you left me here. [pause] [smiling, gravelly whisper] All green, bro. [playfully] This time, I'm coming with you. [long pause] [whispers] Hey, bro… I was one of the twelve. [warm] You guys were good.",
+        "voz": "Black Zeus",
+        "proveedor": "ElevenLabs",
+        "estado": "Prueba con inicio sin dirección. Sin sustituir la voz vigente.",
+        "creditos": 324,
+        "tomas": [
+          {
+            "id": "1UUsFO7Xu0KZdDJKv6s2",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Black-Zeus-natural-A.mp3"
+          },
+          {
+            "id": "A2Sz5mBAtC9FXd5BUn9J",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Black-Zeus-natural-B.mp3"
+          }
+        ]
+      },
+      "prueba_andre_natural": {
+        "voice_id": "FQgUPi4jH6bRiCxESMYg",
+        "model_id": "eleven_v4",
+        "prompt": "You moved to Bahía Blanca… [teasing] You took your guitars. You even took the extension cord. [chuckles softly] [hushed] And you left me here. [pause] [smiling, gravelly whisper] All green, bro. [playfully] This time, I'm coming with you. [long pause] [whispers] Hey, bro… I was one of the twelve. [warm] You guys were good.",
+        "voz": "Andre - Expressive, Natural",
+        "proveedor": "ElevenLabs",
+        "estado": "Prueba con inicio sin dirección, mismo texto que Black Zeus natural. Sin sustituir la voz vigente.",
+        "creditos": 324,
+        "tomas": [
+          {
+            "id": "oVD99KFuV0kHOto67Ndl",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Andre-natural-A.mp3"
+          },
+          {
+            "id": "EhC08RCJnY7cBFvlnxrD",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Andre-natural-B.mp3"
+          }
+        ]
+      },
+      "prueba_andre_teasing": {
+        "voice_id": "FQgUPi4jH6bRiCxESMYg",
+        "model_id": "eleven_v4",
+        "prompt": "[teasing] You moved to Bahía Blanca… [teasing] You took your guitars. You even took the extension cord. [chuckles softly] [hushed] And you left me here. [pause] [smiling, gravelly whisper] All green, bro. [playfully] This time, I'm coming with you. [long pause] [whispers] Hey, bro… I was one of the twelve. [warm] You guys were good.",
+        "voz": "Andre - Expressive, Natural",
+        "proveedor": "ElevenLabs",
+        "estado": "Toma B aprobada por el autor. Toma A archivada.",
+        "creditos": 334,
+        "tomas": [
+          {
+            "id": "XWndod53f5VmHuHsLP07",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Andre-teasing-A.mp3"
+          },
+          {
+            "id": "RN8oMCVTK9uwhIkKwzRy",
+            "archivo": "output/personajes/npc_wip/voz_pruebas/Wipi-Andre-teasing-B.mp3"
+          }
+        ]
+      },
+      "historial_corte03": {
+        "toma": "VKMuyy67bNvF3uW03tMi",
+        "tomas": [
+          "dY8FSs7U8eUGBe5LMtGB",
+          "VKMuyy67bNvF3uW03tMi"
+        ],
+        "direccion": "[teasing] You moved to Bahía Blanca. You took your guitars. You even took the extension cord. [quietly] And you left me here. [pause] [brightly] All green, bro! This time, I'm coming with you. [long pause] [softly] Hey, bro. I was one of the twelve. [pause] You guys were good.",
+        "referencia": "intros/doce_oyentes/media/corte03/wip1.mp3",
+        "creditos": 277
+      },
+      "referencia": "output/personajes/npc_wip/voz_pruebas/Wipi-Andre-teasing-B.mp3",
+      "toma": "RN8oMCVTK9uwhIkKwzRy",
+      "direccion": "[teasing] You moved to Bahía Blanca… [teasing] You took your guitars. You even took the extension cord. [chuckles softly] [hushed] And you left me here. [pause] [smiling, gravelly whisper] All green, bro. [playfully] This time, I'm coming with you. [long pause] [whispers] Hey, bro… I was one of the twelve. [warm] You guys were good.",
+      "library_file_id": "libfile_e95bb48a06c88191b9f03f2eb5704fc9"
+    },
+    "npc_jim": {
+      "nombre": "Jim",
+      "estado": "fijada para corte 03, pendiente de escucha del autor",
+      "proveedor": "ElevenLabs",
+      "modelo": "eleven_v4",
+      "voz": "J Thomas - Warm, Raspy & Real",
+      "voice_id": "f5gk6ENs9vgDBvfkTj7e",
+      "referencia": "intros/doce_oyentes/media/corte03/jim0.mp3",
+      "toma": "8m0yuUnEgKlqHSijCSyG",
+      "tomas": [
+        "8m0yuUnEgKlqHSijCSyG",
+        "EpSHbrHOIyAmvxRWGkjq"
+      ],
+      "direccion": "[incredulous] A tsunami warning? [exasperated] Cristian, we're in La Pampa!",
+      "fecha": "2026-12-16",
+      "creditos": 75
+    },
+    "bar27_voz_femenina": {
+      "nombre": "Janis Joplin · Bar 27",
+      "estado": "Referencia preferida por el autor el 2026-12-16",
+      "proveedor": "Google Flow",
+      "modelo": "Sin confirmar",
+      "voice_id": null,
+      "referencia": "intro_media/CLIP-M2_3D_1080p.mp4",
+      "archivo_autor": "~/Downloads/CLIP-3-D_d13a00a6.mp4",
+      "nota": "Misma toma. Correlación normalizada 0,99996 sin desfase, mono a 16 kHz. No hay identificador de voz en los metadatos. Reutilizar la interpretación original. No asignarle el ID de Tank.",
+      "anterior": {
+        "nombre": "Janis Joplin · Bar 27",
+        "estado": "Histórica. Solo corte 03. El autor prefiere el audio de CLIP 3D.",
+        "proveedor": "ElevenLabs",
+        "modelo": "eleven_v4",
+        "voz": "Tank - Podcast",
+        "voice_id": "9uirpavN3MGh2tlSKzrD",
+        "referencia": "intros/doce_oyentes/media/corte03/bar0.mp3",
+        "toma": "OmNqJ0It2oOeyiMhE18a",
+        "tomas": [
+          "OmNqJ0It2oOeyiMhE18a",
+          "9dW9u5TI40J3ezANNFp7"
+        ],
+        "direccion": "[warmly] We heard your records. You guys were good. [serious] But only a live performance can bring music back to the world. [pause] Record it. In front of an audience. [dryly] A real one.",
+        "fecha": "2026-12-16",
+        "creditos": 188
+      }
+    },
+    "bar27_oferta": {
+      "nombre": "Bar 27 · oferta",
+      "estado": "referencia histórica, sin ID reproducible. Usar el audio original.",
+      "referencia": "intro_media/CLIP_3_1080p_20261008174155.mp4"
+    },
+    "bar27_encargo": {
+      "nombre": "Bar 27 · encargo",
+      "estado": "referencia histórica, sin ID reproducible. Usar el audio original.",
+      "referencia": "intro_media/CLIP-M1_3C_1080p.mp4"
+    },
+    "policia_radio": {
+      "nombre": "Policía por radio",
+      "estado": "referencia histórica, sin ID reproducible. Usar el audio original.",
+      "referencia": "intro_media/VOZ_POLICIA_radio.wav"
+    }
+  },
+  "rutas": "output/ desde arg-studio. intro_media/ e intros/ desde ~/Documents/BlenderProjects/."
+}

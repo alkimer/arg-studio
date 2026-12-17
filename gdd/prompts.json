@@ -331,6 +331,72 @@
       "estado": "pendiente",
       "nota": "Reemplaza a la v1: sin descripción visual, solo lo que dice Cristian; acento americano",
       "imagenes": []
+    },
+    {
+      "id": "cin_intro__doce_oyentes_06_f2_el_miedo_detras_del_t",
+      "fecha": "2026-12-16",
+      "etiqueta": "Doce oyentes 06 · F2 · El miedo detrás del telón",
+      "herramienta": "flow",
+      "parametros": "16:9 · Pedir 5–8 s. Usar el centro.",
+      "prompt": "Use the supplied illustrated singer and backstage layout. Tight three-quarter profile, locked camera. From the dark wing he peeks through a narrow gap in a heavy curtain. Warm house lights touch his eye. He freezes, swallows, then takes a small step back into shadow. His grip stays hidden behind the fabric. Keep the microphone unattended and the left third dark. No performance, no dialogue. Preserve the original hand-painted 2D gouache style, shapes, palette and line weight. One continuous 16:9 shot. No new text, logos, subtitles or audio.",
+      "estado": "pendiente",
+      "nota": "Plan de Doce oyentes. Sin generar. Modelo y precio por confirmar. 00:57,50–01:00 · 2,50 s",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro__doce_oyentes_06_f1_ensayo_de_la_babosa",
+      "fecha": "2026-12-16",
+      "etiqueta": "Doce oyentes 06 · F1 · Ensayo de La Babosa",
+      "herramienta": "flow",
+      "parametros": "16:9 · Pedir 6–8 s. Elegir un compás.",
+      "prompt": "Animate the approved four-person rehearsal artwork in a cramped garage in rural Argentina. Exactly four musicians in the same positions. The drummer counts in with his sticks. The singer glances at the lead guitarist and smiles as they hit one chord together. The bassist stays turned away. Gentle shoulder motion, stable instruments, medium wide shot. No audience, no stage, no extra musicians. Preserve the original hand-painted 2D gouache style, shapes, palette and line weight. One continuous 16:9 shot. No new text, logos, subtitles or audio.",
+      "estado": "pendiente",
+      "nota": "Plan de Doce oyentes. Sin generar. Modelo y precio por confirmar. 00:44,67–00:48 · 3,33 s",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro__doce_oyentes_06_h1_cuatro_giras_por_la_p",
+      "fecha": "2026-12-16",
+      "etiqueta": "Doce oyentes 06 · H1 · Cuatro giras por la pampa",
+      "herramienta": "higgsfield",
+      "parametros": "16:9 · Pedir 5 s. Usar 2 s de marcha estable.",
+      "prompt": "Low parallel tracking shot of the exact illustrated touring van in the supplied frame, moving left to right along a flat two-lane road in the Argentine Pampas. Late sun, long grass, fence posts and a distant level horizon. Wheels roll on the road and secured gear stays fixed. Keep sky clear for titles. One constant-speed lateral move. No camera orbit, no traffic, no rain. Preserve the original hand-painted 2D gouache style, shapes, palette and line weight. One continuous 16:9 shot. No new text, logos, subtitles or audio.",
+      "estado": "pendiente",
+      "nota": "Plan de Doce oyentes. Sin generar. Modelo y precio por confirmar. 00:55,50–00:57,50 · 2,00 s",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro__doce_oyentes_06_f3_jim_escucha_la_excusa",
+      "fecha": "2026-12-16",
+      "etiqueta": "Doce oyentes 06 · F3 · Jim escucha la excusa",
+      "herramienta": "flow",
+      "parametros": "16:9 · Pedir 5–8 s. Usar la reacción.",
+      "prompt": "Using the supplied drummer reference, chest-up side view in the same backstage wing. The drummer in a light cap pauses mid-count, raises one eyebrow and slowly turns toward the unseen singer. Keep both sticks still and the mouth closed for later animation. Hold the deadpan reaction. Locked framing, warm rim light from the stage, dark teal shadows. No other character enters. Preserve the original hand-painted 2D gouache style, shapes, palette and line weight. One continuous 16:9 shot. No new text, logos, subtitles or audio.",
+      "estado": "pendiente",
+      "nota": "Plan de Doce oyentes. Sin generar. Modelo y precio por confirmar. 01:00–01:02,50 · 2,50 s",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro__doce_oyentes_06_r1_reserva_de_la_manana",
+      "fecha": "2026-12-16",
+      "etiqueta": "Doce oyentes 06 · R1 · Reserva de la mañana",
+      "herramienta": "flow",
+      "parametros": "16:9 · Solo si falla el espejo. Pedir 5 s.",
+      "prompt": "Close insert of the supplied bathroom sink. A toothbrush rests at the edge of the basin. One drop falls from the tap into the water. Static lens, muted green morning light, warm reflection at the mirror edge. No face, no hands, no text. Preserve the original hand-painted 2D gouache style, shapes, palette and line weight. One continuous 16:9 shot. No new text, logos, subtitles or audio.",
+      "estado": "pendiente",
+      "nota": "Plan de Doce oyentes. Sin generar. Modelo y precio por confirmar. 00:13,25–00:16 · máximo 2,75 s",
+      "imagenes": []
+    },
+    {
+      "id": "cin_intro__doce_oyentes_06_r2_reserva_del_piano",
+      "fecha": "2026-12-16",
+      "etiqueta": "Doce oyentes 06 · R2 · Reserva del piano",
+      "herramienta": "higgsfield",
+      "parametros": "16:9 · Solo si patina la rueda. Pedir 5 s.",
+      "prompt": "Ground-level tracking insert of the exact upright piano caster in the supplied street shot. The metal wheel turns as the heavy piano rolls downhill over the stones in the established screen direction. One small bounce at a seam. Match the existing warm backlight. No people, no impact, no camera spin. Preserve the original hand-painted 2D gouache style, shapes, palette and line weight. One continuous 16:9 shot. No new text, logos, subtitles or audio.",
+      "estado": "pendiente",
+      "nota": "Plan de Doce oyentes. Sin generar. Modelo y precio por confirmar. 00:26,25–00:27,25 · máximo 1,00 s",
+      "imagenes": []
     }
   ],
   "cin_intro_cielo": [

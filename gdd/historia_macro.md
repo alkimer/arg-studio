@@ -254,6 +254,15 @@ tachan a medida que se cumplen:
 
 ## 9. Guía de arte (biblia visual)
 
+### Cristian según el origen del plano
+
+- **Unity y grabaciones de gameplay real.** Usar el Cristian del juego, con la cabeza agrandada un 15 %. Las capturas ya incluyen el ajuste.
+- **Videos generados con IA.** Para los fotogramas de referencia y la animación, usar la versión de Cristian de los videos que compartió el autor, sin agrandar la cabeza.
+
+En una intro o un tráiler que combine ambos tipos de plano, conservar las proporciones de cada versión.
+
+### Estilo visual
+
 > **Contrato de estilo.** `agente-escenarios` y `agente-personajes` obedecen esta
 > sección al pie de la letra. Debe ser concreta, no evocadora.
 
@@ -437,6 +446,10 @@ siguen en pie:
 
 ## 12. Decisiones
 ### Cerradas
+- 2026-12-17 — **Dos versiones de Cristian** (autor). El aumento de cabeza del 15 % corresponde a Unity y al gameplay real. En videos generados con IA se respetan las proporciones de los videos de referencia del autor, sin aumento.
+- 2026-12-16 — **Solo en el tráiler Doce oyentes** (autor). Por la muerte por piano, Música traslada a Cristian con una bolsa por reglamento. Tras el remate, mira el bar derruido, pregunta dónde está, Janis presenta el Bar 27 y llega la oferta. Ver output/intros/doce_oyentes/guion.md. La intro larga conserva su versión.
+- 2026-12-16 — **Voz inglesa de Wipi** (autor). Andre, toma «teasing B», para el juego y las intros. Registro y referencia en `output/audio/voces.json` bajo `npc_wip`.
+- 2026-12-16 — **Doce oyentes** (autor). Wipi era uno de los doce oyentes mensuales de La Babosa. Cristian llegó a invocar una alerta de tsunami en La Pampa para cancelar un show. En el tráiler, el recuerdo de Wipi se reserva para el remate.
 - 2026-12-16 — **A Kelin lo dejan encerrado durante el show de la sierra (autor):** se entera de que una banda tocó en su lugar, pero no de cuál. Sigue sin saber que Cristian volvió hasta el clímax. 🔴 Dónde lo encierran y cómo se define más adelante: está fuera del alcance de la demo.
 - 2026-12-16 — **En IMPACTO FM hay dos antenas (autor):** la vieja, la de siempre de la FM del pueblo, y la que montó Axel, que provocó el Evento. Rompen la de Axel y pasan LA CANCIÓN por la vieja. Llega a todo el mundo porque todas las radios ya están enganchadas a la señal de IMPACTO FM, por obra del propio Axel.
 - 2026-12-16 — **El show de Sierra de la Ventana es el ensayo general del debut mundial de Kelin (autor):** el debut mundial sale días después, desde la radio, y sigue siendo el plazo del BAR 27. LA CANCIÓN suena cuando todo el planeta está escuchando.
@@ -503,7 +516,7 @@ siguen en pie:
 - 2026-12-02 — **Palito es un ángel con alas negras (autor).** Pelo largo, bigote, gorro, anteojos de sol, remera de banda sin mangas, jean y borcegos. Referencia: `output/personajes/npc_palito/referencias/palito-angel-alas-negras-ref.png`. Por eso no olvidó la música: el Evento borró la memoria de los humanos y a él no lo alcanzó (autor, 2026-12-02).
 - 2026-12-07 — **Las 16 animaciones nuevas de Cristian en Unity (autor: «que no resbale», «en las diagonales la cara mira hacia donde camina»):** 8 caminatas y 8 quietos v2 (MiniMax H3 Lite desde las imágenes quietas aprobadas; el quieto de frente es animado, 15 s a 12 fps). Clips en `Cristian2dPlayer/v2/` conectados a `CristianPlayer2D.controller`; los Talk_* usan el quieto de su dirección; los clips viejos quedan para volver atrás. Para que el pie apoyado no patine: **Settings Manager de AC** con `verticalReductionFactor` 0,2 (antes 0,15) y `rotationsAffectedByVerticalReduction` apagado (antes las caminatas de frente y espaldas cubrían de 20° a 160° de la pantalla); **cada ciclo remuestreado** para que el pie avance lo mismo que AC mueve al personaje (`scripts/sprites_v2.py`); **diagonales con el cuerpo girado ~20°**, no 45°; en las de abajo la **cabeza y la mirada van hacia el rumbo**, nunca a cámara. **Una sola paleta** para las 16 (`scripts/paleta_v2.py`, la del traje aprobado de `tocho_idle`): antes el traje cambiaba de tono al girar. Sombras: `ApoyosTocho` recalculado con las carpetas v2. Revisado en Play en los 9 escenarios: tamaño, pies sobre el piso, luz y sombra de contacto bien. Pendiente: en recorridos muy empinados hacia abajo en diagonal (55°–67° en pantalla) el pie todavía patina, porque las diagonales de abajo avanzan a ~30°.
 - 2026-12-08 — **Caminatas en diagonal hacia arriba rehechas (autor: «tiene como un paso raro»).** UR sale de un video nuevo con zancada larga y los pies por carriles separados; **UL es su espejo**, con los tajos del saco devueltos al omóplato derecho (`scripts/espejar_diagonal.py`). Los estados Walk_UR/UL (y WalkJim_UR/UL) corren a **velocidad 0,62** en el Animator: con el anti-deslizamiento de AC, Cristian avanza más lento en esas diagonales sin patinar y el paso tiene el mismo ritmo que en las otras direcciones (~1,5 s por ciclo).
-- 2026-12-08 — **Cristian: cabeza 15% más grande (autor: «la cabeza la veo muy chica»).** El diseño medía ~1/8 cabezas contando el pelo, con la cara (línea del pelo al mentón) en 8,5% del alto contra ~10% en un adulto. Se agrandó por programa (`scripts/cabeza_grande.py`, escala suave desde el cuello) en las 8 caminatas, las 8 quietas, Talk_D ~~y las 2 del taller de Jim~~: ~1/6,9 cabezas. Las proporciones del cuerpo no cambian. Pendiente: Empujar_Agarrar y Empujar_Todo (Morgue), de la serie vieja. Imagen nueva que se genere de Cristian: pedir la cabeza a esta escala.
+- 2026-12-08 — **Cristian: cabeza 15% más grande (autor: «la cabeza la veo muy chica»).** El diseño medía ~1/8 cabezas contando el pelo, con la cara (línea del pelo al mentón) en 8,5% del alto contra ~10% en un adulto. Se agrandó por programa (`scripts/cabeza_grande.py`, escala suave desde el cuello) en las 8 caminatas, las 8 quietas, Talk_D ~~y las 2 del taller de Jim~~: ~1/6,9 cabezas. Las proporciones del cuerpo no cambian. Pendiente: Empujar_Agarrar y Empujar_Todo (Morgue), de la serie vieja. ~~Imagen nueva que se genere de Cristian: pedir la cabeza a esta escala.~~ El ajuste corresponde a los sprites de Unity (aclaración del 17/12/2026).
 - ~~2026-12-07 — **En el taller de Jim, Cristian da menos pasos en vertical (autor: «tiene que dar montones de pasos para llegar»):** el fondo de `CasaJimInterior` está visto desde ~28° (el resto, ~12°). Esa escena usa **reducción vertical 0,65** (override en su SceneSettings) y caminatas de frente y de espaldas **vistas desde 28°**, con zancada más larga en pantalla (estados `WalkJim_*`/`IdleJim_*`; las otras 6 direcciones reusan las normales). Las elige la ActionList `Cristian_AnimPorEscena`, que corre en el evento global «Scene/Change/After» y al empezar el juego.~~ ⚫ Descartado el 2026-12-08 (ver la línea siguiente).
 - 2026-12-09 — **Axel / Kelin Duma (autor):** siempre fue un resentido, con hambre de fama y envidia;
   apostó a La Babosa y vio que nunca iba a llegar a nada por el pánico escénico de Cristian, y

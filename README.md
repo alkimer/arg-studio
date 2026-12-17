@@ -107,7 +107,7 @@ python3 scripts/validar.py              # 11 integrity checks + regenerates ESTA
 Optional pieces:
 
 - **Outside AIs for `/debatir` and `/opinion`:** copy `.claude/ai_providers.example.json` to
-  `.claude/ai_providers.json` (git-ignored) and add your own keys. `scripts/askai.sh --list` shows
+  `.claude/ai_providers.json`, and `.env.example` to `.env` (both git-ignored), and add your keys to `.env`. `scripts/askai.sh --list` shows
   which providers are configured.
 - **Unity dialogue map:** point `ARG_UNITY` at a local copy of the Unity project
   (default `~/UnityProjects/ARG2026`). Without it, the validator simply skips that step.
@@ -519,8 +519,8 @@ mission or making an NPC remember), its **mp3** and a **QR** to its website or p
   triggers `validar.py --check`. If integrity breaks, the agent finds out right away.
 - **`pre-commit` git hook**: blocks the commit if the GDD has errors.
   Install once: `git config core.hooksPath .githooks`
-- **`.claude/ai_providers.json`** holds the API keys and is in `.gitignore`. Copy
-  `ai_providers.example.json` and add your own.
+- **`.env`** holds all the API keys and is in `.gitignore`. Copy `.env.example` and add your own.
+  `.claude/ai_providers.json` only holds providers and models.
 
 ---
 

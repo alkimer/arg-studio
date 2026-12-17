@@ -150,4 +150,5 @@ autor.
 
 **Palito está muerto y nadie lo sabe (autor, 2026-12-07):** para el pueblo sigue vivo. Sus alas negras no las vio nunca nadie: **solo Cristian las ve**; ningún otro personaje las nombra ni reacciona a ellas. Voz **súper grave, rockera y rasposa**.
 
-- **Proporciones de Cristian (2026-12-08):** cabeza ~1/7 del alto contando el pelo (se agrandó 15%: la v1 tenía la cara chica, tipo figurín). De perfil: espalda derecha, sin encorvarse, muslos finos, cinturón a la cadera.
+- **Proporciones de Cristian (2026-12-17).** En Unity y grabaciones de gameplay real, cabeza agrandada un 15 % (~1/7 del alto contando el pelo). De perfil, espalda derecha, sin encorvarse, muslos finos, cinturón a la cadera.
+- **Videos generados con IA.** Usar al Cristian de los videos de referencia del autor, sin agrandar la cabeza. Aplicar este criterio también a los fotogramas que guían la generación.

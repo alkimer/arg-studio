@@ -4,6 +4,8 @@
 > Si sos una IA nueva en el proyecto: leé esto entero, después `CLAUDE.md` y `docs/ADVENTURE_CREATOR.md`.
 > El asistente interactivo de Claude Code para esto es `/animate` (`.claude/skills/animate/`).
 
+**Cristian (autor, 2026-12-17).** El ajuste de cabeza del 15 % se aplica al preparar los sprites para Unity. El gameplay real ya lo incluye. Para un plano de video generado con IA, tomar como referencia al Cristian de los videos compartidos por el autor y conservar su cabeza sin agrandar desde el primer fotograma.
+
 ## 1. Acceso y clave
 
 - **Proveedor:** AI/ML API (`aimlapi.com`). Un solo saldo en USD para todos los modelos de abajo.

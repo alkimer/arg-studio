@@ -40,11 +40,11 @@
         "intro doce oyentes"
       ],
       "estado": "activa",
-      "descripcion": "Tráiler narrativo de 95 s con apertura en el intercomunicador.",
+      "descripcion": "Tráiler narrativo de 110 s con apertura en el intercomunicador y cierre con Wipi.",
       "blend_dir": "~/Documents/BlenderProjects/intros/doce_oyentes",
       "blend_patron": "*.blend",
       "prefijo_variante": "doce_oyentes - ",
-      "blend_vigente": "doce_oyentes - corte 02.blend",
+      "blend_vigente": "doce_oyentes - corte 05b.blend",
       "escena": "Edit",
       "audio": "EN",
       "export_dir": "~/Documents/BlenderProjects/exports/doce_oyentes",
@@ -53,7 +53,9 @@
       "scripts_dir": "output/intros/doce_oyentes/scripts",
       "docs": [
         "output/intros/doce_oyentes/README.md",
-        "output/intros/doce_oyentes/guion.md"
+        "output/intros/doce_oyentes/guion.md",
+        "output/intros/doce_oyentes/plan_produccion_07.md",
+        "output/intros/doce_oyentes/plan_produccion_06.md"
       ],
       "nota": "",
       "creada": "2026-12-14",

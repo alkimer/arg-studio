@@ -35,7 +35,9 @@
 
 ## 3. Diseño de voz y diálogo
 
-- **Voz:** 📗 de jamaiquino. Medio drogado, colgado, entusiasmado.
+- 📗 Wipi era uno de los doce oyentes mensuales de La Babosa (autor, 2026-12-16). En «Doce oyentes» se lo confiesa a Cristian al final. Referencia de voz en `output/audio/voces.json`, entrada `npc_wip`.
+
+- **Voz:** 📗 de jamaiquino. Medio drogado, colgado, entusiasmado. En inglés, Andre «teasing B» (autor, 2026-12-16). Arranca con un reproche en broma desde «You moved to Bahía Blanca…».
 - **Lo escuchan todos:** 📗 no es una alucinación de Cristian. Cada NPC reacciona a una planta que
   habla.
 - 🟡 **Su música:** un jamaiquino en un mundo donde la IA borró la música es alguien a quien le

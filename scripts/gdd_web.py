@@ -992,8 +992,8 @@ def leccion_op(op: str, datos: dict | None = None, lid: str = "") -> list:
 
 # ───────────────────────────────────────────────────────────── suscripciones
 # Qué servicios se pagan, si están activos y cuánto queda. El registro no va a git
-# (.gitignore) y no guarda claves: las claves se leen de .env y de
-# .claude/ai_providers.json solo para el chequeo en vivo, y nunca se mandan al navegador.
+# (.gitignore) y no guarda claves: las claves se leen de .env solo para
+# el chequeo en vivo, y nunca se mandan al navegador.
 SUSCRIPCIONES = REPO / ".claude" / "suscripciones.json"
 CAMPOS_SUSCRIPCION = ("nombre", "uso", "tipo", "plan", "costo", "moneda", "periodo", "renueva",
                       "estado", "chequeo", "panel", "notas", "saldo", "chequeado")
@@ -1078,10 +1078,9 @@ def suscripcion_vivo(sid: str) -> dict:
                    "detalle": {c: r.get(c) for c in ("tier", "status", "character_count", "character_limit",
                                                     "next_character_count_reset_unix", "billing_period")}}
         elif tipo == "gemini":
-            k = (leer_json(REPO / ".claude" / "ai_providers.json", {}).get("proveedores", {})
-                 .get("gemini", {}).get("key") or _clave_env("GEMINI_API_KEY"))
+            k = _clave_env("GEMINI_API_KEY")
             if not k:
-                return {"ok": False, "error": "no hay clave de Gemini en .claude/ai_providers.json"}
+                return {"ok": False, "error": "falta GEMINI_API_KEY en .env (aistudio.google.com/apikey)"}
             r = _get_json("https://generativelanguage.googleapis.com/v1beta/models?pageSize=1", {"x-goog-api-key": k})
             res = {"estado": "activa", "saldo": "clave válida (Google no informa el saldo por API)",
                    "detalle": {"modelos": len(r.get("models", []))}}

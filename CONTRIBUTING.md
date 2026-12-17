@@ -25,8 +25,8 @@ python3 scripts/validar.py            # must finish without errors
 - **Ids are `snake_case` with a prefix** (`esc_`, `npc_`, `item_`, `pz_`), one id per asset.
 - **Design proposals don't go straight into canon.** They go to `gdd/debates/` or `gdd/opiniones/`
   marked 🟡 until the author approves them.
-- **Never commit secrets.** API keys live in `.claude/ai_providers.json`, which is git-ignored; copy
-  `.claude/ai_providers.example.json`.
+- **Never commit secrets.** API keys live only in `.env`, which is git-ignored; copy
+  `.env.example`.
 - **No third-party images.** Reference material you didn't create stays out of the repo.
 
 ## Language

@@ -1,7 +1,7 @@
 {
   "_comentario": [
-    "Copiá este archivo a .claude/ai_providers.json y poné las claves reales.",
-    "ai_providers.json está en .gitignore: NO se commitea nunca.",
+    "Copiá este archivo a .claude/ai_providers.json. Acá NO van claves.",
+    "'key_env' es el nombre de la variable que tiene la clave en el .env de la raíz (plantilla: .env.example).",
     "'formato' le dice al script cómo armar el request: gemini | openai | anthropic.",
     "'auth' es el método de autenticación: header_key | bearer | query.",
     "Si un proveedor no tiene clave, el script lo lista como no disponible."
@@ -13,7 +13,7 @@
       "base": "https://generativelanguage.googleapis.com/v1beta",
       "formato": "gemini",
       "auth": "header_key",
-      "key": "PONER_LA_CLAVE_ACA",
+      "key_env": "GEMINI_API_KEY",
       "modo_default": "profundo",
       "modos": {
         "rapido": {
@@ -34,7 +34,7 @@
       "base": "https://api.openai.com/v1",
       "formato": "openai",
       "auth": "bearer",
-      "key": ""
+      "key_env": "OPENAI_API_KEY"
     },
     "deepseek": {
       "nombre": "DeepSeek",
@@ -42,7 +42,7 @@
       "base": "https://api.deepseek.com/v1",
       "formato": "openai",
       "auth": "bearer",
-      "key": ""
+      "key_env": "DEEPSEEK_API_KEY"
     }
   }
 }
