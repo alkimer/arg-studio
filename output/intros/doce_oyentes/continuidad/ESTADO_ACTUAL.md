@@ -1,9 +1,19 @@
 # INTRO-12 OYENTES · Estado de continuidad
 
-Fecha y hora: 2026-12-18 16:57:34 -0300
+Fecha y hora: 2026-12-18 17:16:11 -0300
 IA anterior: ChatGPT
-Foco actual: la aprobación de la oferta y el encargo de 04A v02B
-Próximo paso inmediato: la confirmación de Marco de la voz de Jim (J Thomas, jim0) en los cuatro segundos de I7 v04
+Foco actual: la elección de J Thomas A2 como voz de Jim y su integración en I7
+Próximo paso inmediato: la prueba de la oferta de Morrison de 00:43,50 a 00:49 con el texto B y su referencia de voz original
+
+## 04A · J Thomas A2 aprobado para Jim
+
+[Jim · Ronda 1](../revisiones/04A-Jim-v01/Jim-ABC-1.mp4) · [Ronda 2](../revisiones/04A-Jim-v01/Jim-ABC-2.mp4) · [Tomas individuales](../revisiones/04A-Jim-v01/Revision.md)
+
+**Marco eligió A2 el 18/12/2026** · Usar J Thomas, eleven_v4, jim1.mp3, toma EpSHbrHOIyAmvxRWGkjq. A1 (jim0) queda como antecedente. Las opciones de Will y Callum quedan fuera del montaje por elección de A2. Las cuatro pruebas nuevas costaron 142 créditos en total. Esta integración fue local y sin consumo adicional.
+
+[Pub y telón · 9 s](../revisiones/04A-Jim-A2/04A-Pub-Jim-A2.mp4) · [Jim A2 · 4 s](../revisiones/04A-Jim-v01/Jim-A2.mp4) · [Oferta con Jim A2 · 31 s](../revisiones/04A-Jim-A2/04A-Oferta-Jim-A2.mp4)
+
+Usar Jim-A2.mp4 para I7 aislado. Los cortes de 9 y 31 segundos incluyen ZERO SHOWS y mantienen las imágenes de 04A v02B. Se ajustaron los subtítulos al inicio de la pregunta y el nivel de A2 en +1,1 dB para mantener el volumen de la mezcla anterior. Jim cierra la boca antes del corte en el cuadro 47. Verificados los cuadros y el audio. Registro de voces, CSV, plan y tablero actualizados. Blender y Unity sin cambios.
 
 ## 04A · Diálogo y separación de placas aprobados
 
@@ -11,7 +21,7 @@ Próximo paso inmediato: la confirmación de Marco de la voz de Jim (J Thomas, j
 
 **Marco eligió v02B el 18/12/2026** · Usar el texto de B y mantener la condición completa sobre el micrófono vacío de 00:56 a 00:58. «With an audience» y «Con público» terminan antes del mapa con FOUR TOURS de 00:58 a 01:00. ZERO SHOWS aparece después de la reacción de Cristian. Marco descartó la superposición de v01B porque sugería cuatro giras con público. v01A queda como antecedente por elección de B. Se conservan la respuesta y la bienvenida de Janis de 02A v06. Su explicación anterior sobre la memoria queda fuera de este tramo.
 
-**Voces pendientes** · Morrison «We’ll give you your life back. You give the world its music back.» Hendrix «We heard your records. Get the band back together.» Janis «Record one song. Live. With an audience.» Las tres réplicas están en pantalla. Falta grabarlas y probar los tiempos, especialmente los dos segundos de B8. Conservar las referencias de voz. La música sigue siendo guía. Revisar primero [Jim en I7 v04](../revisiones/03B-I7-Tras-el-telon-v04.mp4). La aprobación visual de I7 se mantiene. Plan 07, guion, CSV y tablero sincronizados. Sin cambios en el montaje de Blender.
+**Voces pendientes** · Morrison «We’ll give you your life back. You give the world its music back.» Hendrix «We heard your records. Get the band back together.» Janis «Record one song. Live. With an audience.» Las tres réplicas están en pantalla. Falta grabarlas y probar los tiempos, especialmente los dos segundos de B8. Conservar las referencias de voz. La música sigue siendo guía. La voz de Jim quedó aprobada en A2. La aprobación visual de I7 se mantiene. Plan 07, guion, CSV y tablero sincronizados. Sin cambios en el montaje de Blender.
 
 ### Antecedentes de v01
 
@@ -19,7 +29,7 @@ Próximo paso inmediato: la confirmación de Marco de la voz de Jim (J Thomas, j
 
 **Pruebas v01 del 18/12/2026** · De 00:38 a 01:09 del plan 07. Se compararon los diálogos de 00:43 a 01:00. A conserva la oferta y el encargo de 02A v06, las dos líneas de B8 y la explicación de Janis de CLIP-M2_3D. B presenta en pantalla la sección 11 sin sustituir las voces. No hay tomas compatibles para sus tres réplicas. La antigua voz de Tank sigue descartada. ChatGPT recomendó A antes de la corrección. Marco eligió v02B.
 
-Ambas incluyen el saludo de Janis, I5 v01B, las placas de referencia, la secuencia de 9 s de 03B v04 y ZERO SHOWS después de la reacción en el último segundo de I6. El mapa sin localidades es provisional. Verificados 744 cuadros a 24 fps y la sincronía de audio de ensayo y pub. Jim se oye completo en ambas. Después de elegir el texto, confirmar la voz de Jim con Marco y cerrar la música. No se modificaron los planos aprobados, el CSV ni el montaje de Blender. Sin servicios externos.
+Ambas incluyen el saludo de Janis, I5 v01B, las placas de referencia, la secuencia de 9 s de 03B v04 y ZERO SHOWS después de la reacción en el último segundo de I6. El mapa sin localidades es provisional. Verificados 744 cuadros a 24 fps y la sincronía de audio de ensayo y pub. Jim se oye completo en ambas. Jim quedó luego confirmado en A2. La música sigue pendiente. No se modificaron los planos aprobados, el CSV ni el montaje de Blender. Sin servicios externos.
 
 ## 03B · Garaje y telón
 
@@ -27,7 +37,7 @@ Ambas incluyen el saludo de Janis, I5 v01B, las placas de referencia, la secuenc
 
 El ensayo de 00:52 a 00:56 termina en seco para B8. Conservar B8 y B9 entre I5 e I5B. I7 v04 sigue aprobado. Registro de la toma en cin_intro, plan 07, tablero, mapa y CSV sincronizados. Sin cambios en Blender ni Unity.
 
-**I7 v04 aprobado por Marco el 18/12/2026** · Usar el MP4 aislado de 4 s para el montaje de I7. La secuencia de 9 s ya incluye I5B e I6. Referencias de [9 segundos con el pub](../revisiones/03B-Pub-tras-el-telon-v04.mp4) y [4 segundos de I7](../revisiones/03B-I7-Tras-el-telon-v04.mp4). El montaje aprobado sigue siendo v03B. En los 47 cuadros del contraplano se animaron por sustitución de dibujos los ojos y la boca de Jim, la reacción de Cristian y el gesto impaciente de Frames. Cristian se echa un poco atrás sin mover los pies, se aferra al telón y termina bajando los ojos. Axel queda de espaldas. Las baquetas y las guitarras permanecen inmóviles. Sin nuevos descartes.
+**I7 v04 aprobado por Marco el 18/12/2026** · Conservar la animación de 4 s. Para el montaje usar Jim-A2.mp4 con la voz aprobada en 04A. La secuencia de 9 s ya incluye I5B e I6. Referencias de [9 segundos con el pub](../revisiones/03B-Pub-tras-el-telon-v04.mp4) y [4 segundos de I7](../revisiones/03B-I7-Tras-el-telon-v04.mp4). El montaje aprobado sigue siendo v03B. En los 47 cuadros del contraplano se animaron por sustitución de dibujos los ojos y la boca de Jim, la reacción de Cristian y el gesto impaciente de Frames. Cristian se echa un poco atrás sin mover los pies, se aferra al telón y termina bajando los ojos. Axel queda de espaldas. Las baquetas y las guitarras permanecen inmóviles. Sin nuevos descartes.
 
 Tres planchas registradas en `$INTRO/arte/I7/v04/`. Generador local `scripts/banda_03b_v04.js`, intermedio `$INTRO/revisiones/03B-I7-v04/Banda-47f.mp4` y montaje con `scripts/i7_03b_v04.sh`. Comprobados en los dos MP4 los cuadros exteriores al contraplano, la pista de voz y efectos y los subtítulos frente a v03B. No se envió material a Google ni se consumieron créditos de video. No se tocó Blender o Unity. Aprobada la actuación de v04.
 
@@ -261,4 +271,4 @@ Las rutas abreviadas están definidas en `ESTRUCTURA.md`.
 | 01:09–01:39 | Morgue, MP3 y rayo al parlante, regreso a Felipe Solá, Wipi, pista, taller e iglesia. |
 | 01:39–01:50 | Afiche, confesión de Wipi, sonrisa de Cristian y cierre. |
 
-**Pendientes posteriores.** 03B cerrado. 04A–C, verificar la voz de Jim, grabar las tres réplicas de v02B, cerrar música, tomas restantes y living. 05A–B, dos capturas por acción G1–G7 y selección. 06A–B, variante nueva, mezcla, subtítulos, derechos, prueba narrativa, aprobación y exportación. El tablero detalla cada paso.
+**Pendientes posteriores.** 03B cerrado. 04A–C, grabar las tres réplicas de v02B, cerrar música, tomas restantes y living. 05A–B, dos capturas por acción G1–G7 y selección. 06A–B, variante nueva, mezcla, subtítulos, derechos, prueba narrativa, aprobación y exportación. El tablero detalla cada paso.

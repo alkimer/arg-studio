@@ -206,6 +206,8 @@ Utilitario de gira en la ruta pampeana. Cuatro sellos sobre el mapa. FOUR TOURS.
 
 [Contraplano v03](arte/I7/v03/03B-I7-Banda-tras-el-telon-v03.png). El mismo pub de La Pampa visto desde adentro del escenario. Tras asomarse en I6, Cristian se vuelve hacia sus compañeros sin soltar la tela. Transpira, sigue sin anteojos y no puede salir. Jim detiene la cuenta frente a la batería. Axel de espaldas y Frames con la guitarra esperan su señal. Detrás de Cristian, una rendija deja ver al público. No revelamos la excusa antes de oírla. La voz de Jim remata «La Pampa» sobre el micrófono solo del otro lado del telón.
 
+**Voz vigente · 04A** · Marco aprobó J Thomas A2 el 18/12. Usar [I7 con Jim A2](revisiones/04A-Jim-v01/Jim-A2.mp4). La [secuencia de 9 s](revisiones/04A-Jim-A2/04A-Pub-Jim-A2.mp4) y la [lectura de 31 s](revisiones/04A-Jim-A2/04A-Oferta-Jim-A2.mp4) conservan la animación v04 y las placas de v02B. Las referencias anteriores de I7 llevan A1.
+
 **Montaje v03B aprobado por Marco el 18/12** · [Secuencia de 9 s](revisiones/03B-Pub-tras-el-telon-v03B.mp4) · [I7 de 4 s](revisiones/03B-I7-v03/B/03B-I7-Tras-el-telon-v03B.mp4). Mantener a la banda 47 cuadros hasta que Jim termine «A tsunami warning?». Cortar al micrófono con el chasquido en el cuadro 1607 del plan. Los 49 cuadros restantes cubren «Cristian, we’re in La Pampa!». La [v03A](revisiones/03B-Pub-tras-el-telon-v03A.mp4) cortaba antes de terminar la pregunta. La referencia de montaje es v03B.
 
 **Animación v04 aprobada por Marco el 18/12** · [Secuencia de 9 s](revisiones/03B-Pub-tras-el-telon-v04.mp4) · [I7 de 4 s](revisiones/03B-I7-Tras-el-telon-v04.mp4). Cristian se repliega, mira al baterista y termina con los ojos bajos. Jim levanta la ceja y articula la pregunta. Frames reacciona y Axel sigue de espaldas. Los cambios se limitan a los primeros 47 cuadros de I7. Se conservan la mezcla y los subtítulos de v03B.
@@ -364,7 +366,7 @@ Marco eligió la B corregida el 18/12/2026. La oferta establece el intercambio y
 
 ### Continuidad de voces
 
-Cristian lleva el tratamiento Orus y Seed-VC registrado. Chofer, Charon filtrado por el intercom. Wipi, Andre «teasing B», conservar las dos tomas sin alterar tono ni velocidad. Jim, J Thomas, aún sujeto a escucha. La empleada es una mujer afrodescendiente de 50 años. Se oye fuera de campo, con el tono rutinario de quien sigue sellando expedientes. Marco aprobó la voz de Sharon Duvall (ElevenLabs, eleven_v4) el 17/12/2026. Usar la toma 1 de 02A-Empleada-v01 como referencia para el diálogo A. Conservar la radio y usar las voces originales como referencia para las nuevas réplicas.
+Cristian lleva el tratamiento Orus y Seed-VC registrado. Chofer, Charon filtrado por el intercom. Wipi, Andre «teasing B», conservar las dos tomas sin alterar tono ni velocidad. Para Jim usar J Thomas A2 (jim1), aprobado el 18/12. La empleada es una mujer afrodescendiente de 50 años. Se oye fuera de campo, con el tono rutinario de quien sigue sellando expedientes. Marco aprobó la voz de Sharon Duvall (ElevenLabs, eleven_v4) el 17/12/2026. Usar la toma 1 de 02A-Empleada-v01 como referencia para el diálogo A. Conservar la radio y usar las voces originales como referencia para las nuevas réplicas.
 
 ### Dos pruebas de sonido antes del montaje
 
@@ -444,7 +446,7 @@ Dos o tres sesiones. Derivar a Frames, Jim y Axel. Aprobar el garaje vacío, la 
 
 ### 04   /   Cerrar la voz y el resto de la imagen
 
-Dos o tres sesiones. Confirmar la voz de Jim y grabar las réplicas aprobadas de 04A v02B. Conservar el diálogo A del traslado. Montar intercom, mañana, accidente y trámite. Preparar I1 a I4 después de escuchar las voces. Componer B10 y B12 juntos. Revisar identidad antes de agregar luz o efectos.
+Dos o tres sesiones. Grabar las tres réplicas aprobadas de 04A v02B. Conservar el diálogo A del traslado. Montar intercom, mañana, accidente y trámite. Preparar I1 a I4 después de escuchar las voces. Componer B10 y B12 juntos. Revisar identidad antes de agregar luz o efectos.
 
 ### 05   /   Grabar y editar el juego
 

@@ -33,12 +33,15 @@ UNITY="/Users/marcoustarroz/UnityProjects/ARG2026"
 | `Doce-Oyentes-07-Planos.csv` | 28 planos. B = composición en Blender, I = video generado, G = captura de juego. Buscar por ID. Cuadros desde cero, salida excluida. Incluye tomas, intentos y costos. |
 | `guion.md` | Traslado al Bar 27 aprobado y antecedentes de los cortes. Para el orden propuesto del 07 usá el plan y el CSV. |
 | `README.md` | Índice, decisiones anteriores, montaje y mezcla. `plan_produccion_06.md` es histórico. `Doce-Oyentes-07-Plan.pdf` es anterior a las últimas decisiones de arte. |
+| `revisiones/04A-Jim-v01/Jim-A2.mp4` | I7 vigente de 4 s. J Thomas A2 y animación v04. |
+| `revisiones/04A-Jim-A2/` | Pub de 9 s y oferta de 31 s con Jim A2, subtítulos y placas de 04A v02B. Generador `scripts/jim_04a_a2.py`. |
+| `revisiones/04A-Jim-v01/Revision.md` | Dos rondas de tres voces para Jim, seis MP4 individuales, fuentes y registro. Reconstruir con `scripts/jim_04a_v01.py`. |
 | `revisiones/04A-Oferta-v02B.mp4` y `revisiones/04A-Oferta-v02B/04A-Condicion-v02B.mp4` | B aprobada de 31 s y recorte de 13 s. Texto y separación de placas aprobados. Tres voces pendientes. Generador local `scripts/oferta_04a_v02b.py` a partir de v01A y v01B. |
 | `revisiones/04A-Oferta-v01A.mp4` y `revisiones/04A-Oferta-v01B.mp4` | Pruebas de 31 s. A usa voces originales y B presenta las nuevas réplicas en pantalla. Ver `revisiones/04A-Oferta-v01/Revision.md` y `scripts/oferta_04a_v01.py`. |
 | `revisiones/03B-I5-Ensayo-v01A.mp4` y `revisiones/03B-I5-Ensayo-v01B.mp4` | Para I5 usar B, montaje aprobado de 4 s con cortes a Jim y Cristian. A queda como referencia del plano general. |
 | `revisiones/03B-I5-v01/Revision.md` | Fuente de 720p, prompt, registro y riff guía. Para reconstruir ambos MP4 desde la intro ejecutar `bash scripts/i5_03b_v01.sh`. |
-| `revisiones/03B-Pub-tras-el-telon-v04.mp4` | Secuencia aprobada con I5B, I6 e I7 v04. Usar para revisar el enlace de 9 s. |
-| `revisiones/03B-I7-Tras-el-telon-v04.mp4` | Toma aprobada de I7 para el montaje, 4 s con animación v04. |
+| `revisiones/03B-Pub-tras-el-telon-v04.mp4` | Secuencia aprobada con I5B, I6 e I7 v04. Antecedente con voz A1. |
+| `revisiones/03B-I7-Tras-el-telon-v04.mp4` | Referencia visual de I7 v04 con voz anterior A1. Para el montaje usar Jim-A2.mp4. |
 | `arte/I7/v04/` | Planchas de Jim, Cristian y Frames con prompts. Base de v03. |
 | `revisiones/03B-I7-v04/Banda-47f.mp4` | Contraplano de 47 cuadros. Ejecutar `node scripts/banda_03b_v04.js` y después `sh scripts/i7_03b_v04.sh` desde la carpeta de la intro. |
 | `arte/I7/v03/03B-I7-Banda-tras-el-telon-v03.png` | Contraplano de los cuatro músicos en el pub. Referencia del montaje aprobado I7 v03B tras I6. |

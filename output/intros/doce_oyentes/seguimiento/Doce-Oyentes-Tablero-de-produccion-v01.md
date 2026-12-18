@@ -2,9 +2,11 @@
 
 ## Para retomar
 
-**18 dic 2026 · ChatGPT · 04A · Diálogo B aprobado**
+**18 dic 2026 · ChatGPT · 04A · Jim A2 aprobado**
 
-**Próximo paso** · Confirmar la voz de Jim en [I7 v04 · 4 s](../revisiones/03B-I7-Tras-el-telon-v04.mp4). La toma es J Thomas, jim0.
+**Próximo paso** · Preparar la oferta de Morrison de 00:43,50 a 00:49 con su referencia de voz original.
+
+[Pub y telón · 9 s](../revisiones/04A-Jim-A2/04A-Pub-Jim-A2.mp4) · [Jim A2 · 4 s](../revisiones/04A-Jim-v01/Jim-A2.mp4) · [Oferta con Jim A2 · 31 s](../revisiones/04A-Jim-A2/04A-Oferta-Jim-A2.mp4)
 
 [04A v02B aprobada · 31 s](../revisiones/04A-Oferta-v02B.mp4) · [Condición y giras · 13 s](../revisiones/04A-Oferta-v02B/04A-Condicion-v02B.mp4)
 
@@ -103,7 +105,7 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 | 03A · Jim, batería | Aprobado | V05 con jeans claros y batería bordó en la cuenta, el golpe y la reacción. |
 | 03A · Axel | Aprobado | V03 de espaldas y en tres cuartos posterior con torso desnudo, pantalones de cuero negro, pelo rubio con corte de referencia y bajo de 4 cuerdas. La melena oculta la cara. |
 | 03B | Aprobado | Garaje vacío v03 y banda completa en el garaje `banda-v01` aprobados (`ESC-GARAJE/banda-v01`). I7 v03B aprobado en montaje. Animación v04 aprobada. I5 v01B aprobado con el riff guía. |
-| 04A | En curso | Diálogo v02B aprobado. Confirmar la voz de Jim y grabar las tres réplicas de B. Conservar el saludo de Janis. Conservar a Sharon Duvall. Cerrar voces y música. |
+| 04A | En curso | Diálogo v02B aprobado. J Thomas A2 aprobado para Jim. Grabar las tres réplicas de B. Conservar el saludo de Janis. Conservar a Sharon Duvall. Cerrar voces y música. |
 | 04B | Pendiente | Mañana, calle, bar y secundarios. Rodar I1–I4. Montar B1–B9. |
 | 04C | Pendiente | Living y remate de Wipi B10 y B12. Afiche B11 y cierre B13. |
 | 05A | Pendiente | Preparar partidas y grabar dos tomas por acción G1–G7. |
@@ -177,6 +179,8 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 
 | Fecha | Paso | Cambio y motivo | Qué revisar |
 | --- | --- | --- | --- |
+| 2026-12-18 | 04A | Marco eligió A2 de J Thomas. Se integró en los cortes de 9 y 31 segundos. | Preparar la oferta de Morrison. |
+| 2026-12-18 | 04A | Dos rondas de Jim con J Thomas, Will y Callum. Cuatro tomas nuevas por 142 créditos. | Elegir voz y toma de I7. |
 | 2026-12-18 | 04A | Marco eligió v02B con la condición completa antes del mapa. | Confirmar la voz de Jim en I7 v04. |
 | 2026-12-18 | 04A | v02B separa la condición y las giras, también en los subtítulos. | Comparar v01A con v02B. |
 | 2026-12-18 | 04A | Dos pruebas locales de 31 s con I5 v01B y el pub hasta I7 v04. | Elegir el diálogo A o B. |

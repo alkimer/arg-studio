@@ -180,13 +180,13 @@
     },
     "npc_jim": {
       "nombre": "Jim",
-      "estado": "fijada para corte 03, pendiente de escucha del autor",
+      "estado": "Aprobada por Marco para I7 de Doce oyentes el 18/12/2026, toma A2",
       "proveedor": "ElevenLabs",
       "modelo": "eleven_v4",
       "voz": "J Thomas - Warm, Raspy & Real",
       "voice_id": "f5gk6ENs9vgDBvfkTj7e",
-      "referencia": "intros/doce_oyentes/media/corte03/jim0.mp3",
-      "toma": "8m0yuUnEgKlqHSijCSyG",
+      "referencia": "intros/doce_oyentes/media/corte03/jim1.mp3",
+      "toma": "EpSHbrHOIyAmvxRWGkjq",
       "tomas": [
         "8m0yuUnEgKlqHSijCSyG",
         "EpSHbrHOIyAmvxRWGkjq"

@@ -1,0 +1,46 @@
+[
+  {
+    "file": "Will-1.mp3",
+    "name": "Will - Relaxed Optimist",
+    "model_id": "eleven_v4",
+    "voice_id": "bIHbv24MWmeRgasZH58o",
+    "prompt": "[incredulous] A tsunami warning? [exasperated] Cristian, we're in La Pampa!",
+    "id": "fngsfmWMpxRh16LV9ByD",
+    "flow_id": "87gkjVrfamBPbiuy5JlS",
+    "credits": 37.5,
+    "duration": 3.92
+  },
+  {
+    "file": "Will-2.mp3",
+    "name": "Will - Relaxed Optimist",
+    "model_id": "eleven_v4",
+    "voice_id": "bIHbv24MWmeRgasZH58o",
+    "prompt": "[incredulous] A tsunami warning? [exasperated] Cristian, we're in La Pampa!",
+    "id": "YmmETWRoq1LuwjxeH2NG",
+    "flow_id": "87gkjVrfamBPbiuy5JlS",
+    "credits": 37.5,
+    "duration": 4
+  },
+  {
+    "file": "Callum-1.mp3",
+    "name": "Callum - Husky Trickster",
+    "model_id": "eleven_v4",
+    "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+    "prompt": "[skeptical] A tsunami warning? [dryly] Cristian, we're in La Pampa!",
+    "id": "fndxgGtn5vgbxrmIhlrV",
+    "flow_id": "xhqpTkoZy3JkIpjk0Fkd",
+    "credits": 33.5,
+    "duration": 4.24
+  },
+  {
+    "file": "Callum-2.mp3",
+    "name": "Callum - Husky Trickster",
+    "model_id": "eleven_v4",
+    "voice_id": "N2lVS1w4EtoT3dr4eOWO",
+    "prompt": "[skeptical] A tsunami warning? [dryly] Cristian, we're in La Pampa!",
+    "id": "YQeAk76HTvGJL1dZqX6Y",
+    "flow_id": "xhqpTkoZy3JkIpjk0Fkd",
+    "credits": 33.5,
+    "duration": 4.08
+  }
+]
