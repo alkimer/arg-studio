@@ -390,7 +390,8 @@ En una intro o un tráiler que combine ambos tipos de plano, conservar las propo
   acerca a Cristian y da el detalle (el número, la letra chica, la pista).
 - **Combinar es `Usar` objeto con objeto.** Con un objeto del inventario agarrado, el cartel dice
   *«Usar Mapa con Control remoto»* (Cursor Manager: *Change cursor and Hotspot label*, 2026-11-30).
-- **Clic derecho en un ítem del inventario:** se abre en grande y Cristian lo describe (2026-11-27).
+- ~~**Clic derecho en un ítem del inventario:** se abre en grande y Cristian lo describe (2026-11-27).~~
+- **Clic en un ítem del inventario abre la misma rueda de verbos que el escenario, con Mirar, Examinar y Usar** (autor, 2026-12-18). Mirar: una frase corta. Examinar: se abre en grande y Cristian lo describe (lo que antes hacía el clic derecho). Usar: Cristian lo agarra para usarlo con otra cosa (el MP3 abre el reproductor). Con un ítem agarrado, clic derecho lo suelta.
 - **Caminar** es clic en el piso, sin verbo.
 - **Pistas:** Wipi, siempre en pantalla, contesta «¿Qué hago ahora?» con la pista del objetivo del
   momento (2026-11-29), **en tres escalones** (autor, 2026-12-01): la primera vez pregunta «¿Estás
@@ -446,6 +447,7 @@ siguen en pie:
 
 ## 12. Decisiones
 
+- 2026-12-18 — **Arreglos del feedback de Agustín (autor):** el inventario usa la rueda de verbos (Mirar, Examinar, Usar) en vez del clic derecho escondido; el chofer de la estación dice en el primer saludo que hace doble turno y atiende la estación, «Necesito gasoil» aparece recién cuando Papá presta la camioneta, y la opción «¿Dónde está la persona que atiende acá?» pasa a «¿Doble turno?»; los parlantes hackeados ya no dicen «música de plástico»; las fichas de la morgue nombran el PB y lo reconocen después de abrir el cajón; la ficha de Juan se ve en la camilla y su dibujo dice «Juan Perez». Detalle en `feedbacks/feedback_agustin_1812.md`.
 - 2026-12-17 — **Doce oyentes · arte aprobado por el autor**. La púa de Cristian (`item_pua_lababosa`, v05) es naranja con la B blanca de La Babosa, contorno negro y desgaste leve. En el ensayo y tras el telón lleva la Stratocaster roja.
 - 2026-12-17 — **Guitarras de Cristian** (autor). Tocho tiene una Stratocaster roja y una Telecaster negra. Ambas tienen desgaste moderado tipo relic.
 ### Cerradas
