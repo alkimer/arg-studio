@@ -1,0 +1,18 @@
+{
+  "fecha": "2026-12-17 19:48:33 -0300",
+  "personaje": "Janis · Bar 27 · I3",
+  "texto": "It’s policy.",
+  "sub_es": "Es el reglamento.",
+  "estado": "Personaje confirmado por Marco. Interpretación v04 en revisión.",
+  "fuente": "revisiones/02A-Lectura-bar-v01/guia1.mp3 entre 9,15 y 10,68 s. Interpretación guía de Sarah.",
+  "metodo": "Conversión local Seed-VC 0.4.3 v2, CPU float32, semilla 1207, 30 pasos, similaridad e inteligibilidad 0.7, duración 1.0. Entradas mono a 24 kHz.",
+  "referencias": {
+    "Janis-policy.wav": "Voz del personaje en intro_media/CLIP-1.2.mp4, 4,59–9,60 s. Elegida para enlazar con la misma bienvenida de B6.",
+    "Janis-policy-ref-3D.wav": "Comparación con la voz preferida en intro_media/CLIP-M2_3D_1080p.mp4, 0,99–9,84 s. Conservar la referencia general."
+  },
+  "intentos_locales": 2,
+  "costo_adicional_usd": 0,
+  "segundos_insertados": 1.15,
+  "montaje": "scripts/janis_02a_v04.py",
+  "salida": "revisiones/02A-Bar-A-v04.mp4"
+}

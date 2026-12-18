@@ -1,0 +1,65 @@
+{
+  "model": "gemini-2.5-flash-preview-tts",
+  "prompt": "Read aloud in natural American English as a 44-year-old man, a slightly bewildered rock musician. Two separate, quick conversational questions to a clerk. First, puzzled but direct. Pause for a full second. Then quietly incredulous, dry, stressing 'really'. Keep a brisk natural pace. Speak only these lines:\nHow do I get there?\n\nWas the bag really necessary?",
+  "voz": "Orus",
+  "usage": {
+    "promptTokenCount": 81,
+    "candidatesTokenCount": 151,
+    "totalTokenCount": 232,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 81
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "AUDIO",
+        "tokenCount": 151
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "fecha": "2026-12-17 19:37:37 -0300",
+  "proveedor": "Google Gemini TTS",
+  "modelo_historico": "Sin identificar. La v03 usa el modelo consignado en model.",
+  "generaciones_tts": 1,
+  "costo_usd": null,
+  "nota_costo": "El proveedor devolvió tokens de uso sin importe facturado.",
+  "archivo_orus": "orus.wav",
+  "procesamiento": {
+    "motor": "seed-vc 0.4.3 v2",
+    "referencia": "output/cinematicas/cin_intro/audio/voces_cristian/flow/CRISTIAN_01.wav a CRISTIAN_05.wav concatenados en orden, mono 24000 Hz",
+    "intentos_locales": 2,
+    "nota": "La primera conversión falló por conflicto Half/Float. La segunda se ejecutó en CPU con float32.",
+    "semilla": 1207,
+    "diffusion_steps": 30,
+    "length_adjust": 1.0,
+    "similarity_cfg_rate": 0.7,
+    "intelligibility_cfg_rate": 0.7,
+    "convert_style": false,
+    "resultado": "Cristian-Orus-SeedVC.wav"
+  },
+  "montaje": "scripts/cristian_02a_v03.py",
+  "salida": "revisiones/02A-Bar-A-v03.mp4",
+  "segmentos": [
+    {
+      "texto": "How do I get there?",
+      "origen_s": [
+        0.16,
+        1.47
+      ],
+      "destino_s": 2.99
+    },
+    {
+      "texto": "Was the bag really necessary?",
+      "origen_s": [
+        3.82,
+        5.9
+      ],
+      "destino_s": 6.52
+    }
+  ],
+  "segundos_insertados": 3.39,
+  "estado": "Prueba para revisión. Se conserva la toma original de What is this place? y la guía de Morrison."
+}

@@ -446,6 +446,7 @@ siguen en pie:
 
 ## 12. Decisiones
 
+- 2026-12-17 — **Doce oyentes · arte aprobado por el autor**. La púa de Cristian (`item_pua_lababosa`, v05) es naranja con la B blanca de La Babosa, contorno negro y desgaste leve. En el ensayo y tras el telón lleva la Stratocaster roja.
 - 2026-12-17 — **Guitarras de Cristian** (autor). Tocho tiene una Stratocaster roja y una Telecaster negra. Ambas tienen desgaste moderado tipo relic.
 ### Cerradas
 - 2026-12-17 — **Dos versiones de Cristian** (autor). El aumento de cabeza del 15 % corresponde a Unity y al gameplay real. En videos generados con IA se respetan las proporciones de los videos de referencia del autor, sin aumento.

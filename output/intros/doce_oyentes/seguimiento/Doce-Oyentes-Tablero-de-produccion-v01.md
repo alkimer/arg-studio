@@ -2,31 +2,102 @@
 
 ## Para retomar
 
-**17 dic 2026 · Propuesta 07 · Paso 01C · Guitarra y púa en revisión**
+**18 dic 2026 · ChatGPT · 03B · I5 en revisión**
 
-**Cristian de gira v05 aprobado.** Marco confirmó una Stratocaster roja y una Telecaster negra, ambas con desgaste moderado tipo relic. Falta elegir cuál lleva en las dos tomas.
+**Próximo paso** · Elegir el montaje del ensayo en el [garaje de Jim](../arte/ESC-GARAJE/banda-v01/03B-Garaje-banda-v01.png).
 
-![Guitarras de Cristian · Strato roja arriba y Tele negra abajo · v02](../arte/C-GIRA/instrumentos/01C-Stratocaster-roja-y-Telecaster-negra-relic-v02.png)
+[A · Plano general](../revisiones/03B-I5-Ensayo-v01A.mp4) · [B · Cortes a Jim y Cristian](../revisiones/03B-I5-Ensayo-v01B.mp4) · [Ficha de revisión](../revisiones/03B-I5-v01/Revision.md)
 
-**Propuesta de dirección** · Usar la Strato roja en ensayo y telón. Resalta contra la campera negra y coincide con el afiche anterior. La Tele negra puede quedar en un soporte en el garaje. La púa naranja con rayo negro del mapa queda pendiente.
+Una misma toma de cuatro segundos con el riff guía de 120 BPM. B anticipa la caja de Jim y destaca cómo Cristian levanta la guitarra en el segundo compás.
 
-**Luego** · 01D. Comparar la mano que da la entrada en el ensayo y la misma mano inmóvil detrás del telón.
+**I7 v04 aprobado**
+
+[Pub y telón con la banda animada · 9 s](../revisiones/03B-Pub-tras-el-telon-v04.mp4) · [I7 animado · 4 s](../revisiones/03B-I7-Tras-el-telon-v04.mp4)
+
+Cristian retrocede apenas, mira a Jim y baja la vista. Jim levanta la ceja y pregunta «A tsunami warning?». Frames gira la cabeza y Axel sigue de espaldas. Las baquetas y los instrumentos se mantienen quietos. Tras los 47 cuadros animados, el chasquido da paso al micrófono durante 49 cuadros.
+
+[Secuencia aprobada · 9 s](../revisiones/03B-Pub-tras-el-telon-v03B.mp4) · [I7 v03B · 4 s](../revisiones/03B-I7-v03/B/03B-I7-Tras-el-telon-v03B.mp4) · [Contraplano v03](../arte/I7/v03/03B-I7-Banda-tras-el-telon-v03.png)
+
+En la referencia v03B las imágenes son fijas. La [v03A](../revisiones/03B-Pub-tras-el-telon-v03A.mp4) cortaba durante la pregunta y se conserva como antecedente. El ensayo en el garaje queda para I5.
+
+[Micrófono sin cantante](../arte/I7/v01/03B-I7-Microfono-v01.png) · [Antecedente v02 en el garaje](../revisiones/03B-Pub-telon-y-Jim-v02.mp4) · [Antecedente v01](../revisiones/03B-Pub-telon-y-Jim-v01.mp4)
+
+[Garaje banda v01 · Aprobado](../arte/ESC-GARAJE/banda-v01/03B-Garaje-banda-v01.png) · [Garaje vacío v03 · Aprobado](../arte/ESC-GARAJE/v03/03B-Garaje-vacio-v03.png)
+
+[Garaje vacío v02 · Base anterior](../arte/ESC-GARAJE/v02/03B-Garaje-vacio-v02.png)
+
+[Garaje vacío v01 · Descartado por escala de botellas y ceniceros](../arte/ESC-GARAJE/v01/03B-Garaje-vacio-v01.png)
+
+[Axel v03 · Aprobado](../arte/A-GIRA/v03/03A-Axel-bajo-v03.png)
+
+[Axel v02 · Antecedente con campera y jeans](../arte/A-GIRA/v02/03A-Axel-bajo-v02.png)
+
+[Jim con batería y jeans claros v05 · Aprobado](../arte/J-GIRA/v05/03A-Jim-bateria-jeans-claros-v05.png)
+
+[Versión anterior con jeans oscuros](../arte/J-GIRA/v04/03A-Jim-bateria-v04.png)
+
+[Jim de gira v03 · Aprobado](../arte/J-GIRA/v03/03A-Jim-ojos-verdes-v03.png)
+
+[Comparar con Jim v02](../arte/J-GIRA/v02/03A-Jim-melena-afeitado-v02.png)
+
+[Comparar con Jim v01](../arte/J-GIRA/v01/03A-Jim-gorra-rapado-y-melena-v01.png)
+
+[Frames de gira v02 · Aprobado](../arte/F-GIRA/v02/03A-Frames-gira-v02.png)
+
+[Muestra de ojos avellana](../arte/F-GIRA/v02/03A-Frames-ojos-avellana-v02.png) · [Comparar con v01](../arte/F-GIRA/v01/03A-Frames-gira-v01.png)
+
+**Distribución aprobada** · Ensayo de 00:52 a 00:56, condición de 00:56 a 00:58, cuatro giras de 00:58 a 01:00, pub de 01:00 a 01:02 y primer plano hasta 01:05. Janis conserva sus cuatro segundos.
+
+[Pub y telón · 5 s](../revisiones/02B-Pub-y-telon-v07.mp4) · [Con ensayo · 9 s](../revisiones/02B-Ensayo-pub-telon-v07.mp4) · [Evaluación](../revisiones/02B-Pub-v07/Revision.md) · [Anterior v06](../revisiones/02B-Pub-y-telon-v06.mp4)
+
+[Piloto anterior · Ensayo y telón · 7 s](../revisiones/02B-Ensayo-y-telon-v01.mp4) · [Solo I6 · 3 s](../revisiones/02B-I6-Telon-v01.mp4) · [Evaluación](../revisiones/02B-I6-v01/Revision.md)
+
+[Lectura A v06 · Aprobada · 25 s](../revisiones/02A-Bar-A-v06.mp4)
+
+[Prueba de la empleada · A y B · 20 s](../revisiones/02A-Empleada-v01/Empleada-AB-v01.mp4)
+
+Las lecturas anteriores de 25 s usan la voz guía de Sarah y adelantan el saludo de Janis.
+
+[A · Texto del plan 07](../revisiones/02A-Lectura-bar-v01/02A-Bar-A-v01.mp4) · [B · Envío incluido](../revisiones/02A-Lectura-bar-v01/02A-Bar-B-v01.mp4) · [Mediciones](../revisiones/02A-Lectura-bar-v01/Lectura-bar-v01.md)
+
+[Prueba aprobada 02A v02 · Ensayo y telón · 7 segundos](../revisiones/02A-Ensayo-y-telon-v02.mp4)
+
+[Control de tiempos y ajustes propuestos para el bar](../revisiones/02A-Tiempos-del-guion-v01.md)
+
+La prueba une dos dibujos fijos sin las placas intermedias B8 y B9. Marco aprobó los silbidos de impaciencia, el murmullo y el silencio final.
+
+![I5 · Pose de ensayo aprobada · v02](../arte/C-GIRA/01D/v02/01D-I5-Cristian-tocando-Strato-anteojos-v02.png)
+
+![I6 · Primer plano frontal aprobado · v02](../arte/C-GIRA/01D/v02/01D-I6-Cristian-telon-entreabierto-sin-anteojos-v02.png)
+
+Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con su sonido. El ensayo fijo de la prueba sigue como referencia. El encuadre de banda y el garaje siguen abiertos.
 
 ## Tareas
 
 | Paso | Estado | Resultado a revisar |
 | --- | --- | --- |
-| 00 | Hecho | Análisis de la maqueta 06, plan 07 y desglose de 27 planos. |
+| 00 | Hecho | Análisis de la maqueta 06, plan 07 y desglose de 28 planos. |
 | 01A | Hecho | Marco prefirió B2 de la comparativa v02 como base de trabajo. |
 | 01B | Aprobado | Marco aprobó la hoja B2 v01 de 44 años, frente, tres cuartos y perfil. |
 | 01C | Aprobado | Cristian de gira v05. Cuatro poses y tres expresiones. |
-| 01C · Objetos | En revisión | Guitarras v02. Elegir la de ensayo y telón. La púa se revisa aparte. |
-| 01D | Pendiente | Dos poses con la misma mano en alto. Sonrisa de ensayo y bloqueo tras el telón. |
-| 02A | Pendiente | Montaje de las poses con guitarra, público y silencio. Lectura cronometrada del guion. |
-| 02B | Pendiente | Piloto I6. Aprobar si se entiende el miedo sin texto y se sostiene la identidad. |
-| 03A | Pendiente | Hojas de Frames, Jim y Axel. Resolver el pelo de Jim. Axel de espaldas. |
-| 03B | Pendiente | Garaje y telón con y sin músicos. Ensayo I5 y reacción de Jim I7. |
-| 04A | Pendiente | Elegir diálogo del bar, verificar Janis, Jim y empleada. Cerrar voces y música. |
+| 01C · Guitarra | Aprobado | Stratocaster roja para I5 e I6. |
+| 01C · Púa | Aprobado | B blanca con desgaste leve v05 para I4, I5 e I6. |
+| 01C · Anteojos | Hecho | Hoja v06 de referencia para el ensayo. |
+| 01D · I5 | Aprobado | Pose de ensayo v02. Cristian toca inclinado hacia atrás. |
+| 01D · I6 | Aprobado | Primer plano frontal v02. Cristian espía por el telón entreabierto, sin anteojos y transpirando. |
+| 02A · Montaje y sonido | Aprobado | Prueba de 7 s v02 con silbidos y silencio final. |
+| 02A · Voz de la empleada | Aprobado | Sharon Duvall de ElevenLabs. Toma 1 como referencia de B5. |
+| 02A · Traslado | Aprobado | Diálogo A en B5 e I3. Ajustar los efectos de la funda en montaje. |
+| 02A · Cristian | Aprobado | Dos preguntas con Orus y Seed-VC. La tercera pregunta conserva su voz original. |
+| 02A · Sello | Aprobado | Conservar el nivel de v06 a los 1,59 s, en la pausa de la empleada. |
+| 02A · Janis | Aprobado | Janis contesta «It’s policy» en I3 y da la bienvenida en B6. Saludo entre 38,46 y 43,25 s. |
+| 02B | Aprobado | Pub v07 de 2 s, corte a I6 de 3 s, chiflidos, impactos y silencio final. |
+| 03A · Frames | Aprobado | V02 de gira, afeitado y con ojos avellana. |
+| 03A · Jim, retrato | Aprobado | V03 con ojos verdes, melena y rostro afeitado. |
+| 03A · Jim, batería | Aprobado | V05 con jeans claros y batería bordó en la cuenta, el golpe y la reacción. |
+| 03A · Axel | Aprobado | V03 de espaldas y en tres cuartos posterior con torso desnudo, pantalones de cuero negro, pelo rubio con corte de referencia y bajo de 4 cuerdas. La melena oculta la cara. |
+| 03B | En curso | Garaje vacío v03 y banda completa en el garaje `banda-v01` aprobados (`ESC-GARAJE/banda-v01`). I7 v03B aprobado en montaje. Animación v04 aprobada. I5 v01A y v01B en revisión. |
+| 04A | Pendiente | Elegir la variante de 43 a 60 s y verificar a Jim. Conservar a Janis. Conservar a Sharon Duvall. Cerrar voces y música. |
 | 04B | Pendiente | Mañana, calle, bar y secundarios. Rodar I1–I4. Montar B1–B9. |
 | 04C | Pendiente | Living y remate de Wipi B10 y B12. Afiche B11 y cierre B13. |
 | 05A | Pendiente | Preparar partidas y grabar dos tomas por acción G1–G7. |
@@ -36,7 +107,13 @@
 
 ## Decisiones vigentes
 
-- **Guitarras** · Stratocaster roja y Telecaster negra, ambas con desgaste tipo relic. La Les Paul de la propuesta v01 queda fuera del tráiler.
+- **Telón** · Marco eligió I6 v02 frontal. La sala queda fuera de cuadro.
+
+- **Ensayo** · Marco aprobó la pose I5 v02 de Cristian tocando la Strato con anteojos negros. ⚫ Descartó el gesto de sostener la púa en alto en dos estados de ánimo.
+
+- **Púa de Cristian** · Marco aprobó la v05 naranja con la B blanca ligeramente gastada. Copia idéntica en `output/items/item_pua_lababosa/item_pua_lababosa.png`.
+
+- **Guitarras** · Stratocaster roja y Telecaster negra, ambas con desgaste moderado tipo relic. Marco eligió la Strato roja para I5 e I6. La Les Paul de la propuesta v01 queda fuera del tráiler.
 
 - **Rockero joven · 01C v05** · Marco aprobó la hoja que combina el rostro de A y la actuación de C. Para los videos de gira usar campera negra sin estrella, remera blanca lisa, jean roto y botas. Mantener los dientes juntos. Esta decisión se limita al tráiler.
 
@@ -53,6 +130,18 @@
 - **Voz de Wipi** · Andre, toma «teasing B». Conservar la interpretación elegida.
 
 ## Material de trabajo
+
+![Cristian de gira · Anteojos del ensayo · v06](../arte/C-GIRA/v06/01C-Cristian-poses-anteojos-negros-v06.png)
+
+![Púa aprobada · v05](../arte/C-GIRA/instrumentos/01C-Pua-naranja-B-blanca-desgaste-leve-v05.png)
+
+![Guitarras de Cristian · Strato roja arriba y Tele negra abajo · v02](../arte/C-GIRA/instrumentos/01C-Stratocaster-roja-y-Telecaster-negra-relic-v02.png)
+
+[Púa con rayo · v02](../arte/C-GIRA/instrumentos/01C-Pua-naranja-rayo-negro-v02.png)
+
+[Púa con B blanca · v03](../arte/C-GIRA/instrumentos/01C-Pua-naranja-B-La-Babosa-v03.png)
+
+⚫ [Púa con B negra · v04](../arte/C-GIRA/instrumentos/01C-Pua-naranja-B-negra-La-Babosa-v04.png). Marco prefirió la blanca.
 
 ![Cristian de gira · v05 aprobada](../arte/C-GIRA/v05/01C-Cristian-rockero-poses-y-expresiones-v05.png)
 
@@ -74,7 +163,7 @@
 
 [Plan de producción 07 · PDF original, anterior a la decisión de edades](../Doce-Oyentes-07-Plan.pdf)
 
-[Parte de rodaje · 27 planos](../Doce-Oyentes-07-Planos.csv)
+[Parte de rodaje · 28 planos](../Doce-Oyentes-07-Planos.csv)
 
 [Maqueta 06 · MP4 de referencia](../revisiones/Doce-Oyentes-Maqueta-06.mp4)
 
@@ -82,6 +171,59 @@
 
 | Fecha | Paso | Cambio y motivo | Qué revisar |
 | --- | --- | --- | --- |
+| 2026-12-18 | 03B | I5 animado a partir del garaje aprobado. Una toma, USD 0,28 estimados, y dos montajes con el riff local. | Elegir entre v01A y v01B. |
+| 2026-12-18 | 03B | Marco aprobó I7 v04, con el montaje de v03B y la actuación animada detrás del telón. | Preparar el ensayo I5. |
+| 2026-12-18 | 03B | Se animaron los 47 cuadros de la banda en v04. Se conservó el montaje v03B. | Revisar gestos y sincronización. |
+| 2026-12-18 | 03B | Marco eligió I7 v03B con la pregunta completa antes de cortar. | Conservar 47 cuadros de banda y 49 de micrófono al animar. |
+| 2026-12-18 | 03B | Marco ubicó a la banda detrás del telón del pub para I7. El garaje de Felipe Solá queda para I5. | Revisar v03A y v03B. |
+| 2026-12-18 | 03B | Marco aprobó el remate I7 v01. V02 conserva el audio y el corte. | Revisar la expresión animada de Jim. |
+| 2026-12-18 | 03B | Se armó I7 v01 con la voz existente y el corte al micrófono en el cuadro 25. | Revisar con Marco en contexto. |
+| 2026-12-18 | 03B | Marco aprobó `banda-v01` (`03B-Garaje-banda-v01.png`) como escena completa de la banda en el garaje para I5. | Armar el plano de reacción de Jim + escenario vacío para I7. |
+| 2026-12-18 | 03B | Marco aprobó el garaje vacío `v03` (`03B-Garaje-vacio-v03.png`). | Encuadre de los 4 músicos en el garaje para I5 y reacción de Jim para I7. |
+| 2026-12-18 | 03B | Garaje vacío v03 sobre v02: flyer de gira con fechas en lugar del poster negro de La Babosa, poster ROCK AND ROLL y graffitis en paredes (`gemini-3-pro-image`, ~USD 0,14). | Revisar `03B-Garaje-vacio-v03.png` antes de ubicar a la banda. |
+| 2026-12-18 | 03B | Garaje vacío v02: se quitaron ceniceros y botellas gigantes de v01; botellas y colillas a escala real, suciedad leve y variantes gastadas de posters en fondo y pared derecha (`gemini-3-pro-image`, ~USD 0,14). | Revisar `03B-Garaje-vacio-v02.png` antes de ubicar a la banda. |
+| 2026-12-18 | 03B | Propuesta de garaje vacío v01 a partir de `taller-jim-vacio-sombras-originales.png` y `_la_babosa_logo.png` (Gemini API `gemini-3-pro-image`, ~USD 0,14). | Revisar distribución de posters, piso y limpieza antes de sumar a la banda. |
+| 2026-12-18 | 03A → 03B | Marco aprobó la hoja de Axel v03 para I5 (03A cerrado). | Preparar el garaje vacío de 03B antes de reunir a la banda. |
+| 2026-12-18 | 03A | Axel v03 sobre v02: torso desnudo, pantalones de cuero negro y pelo rubio con corte ochentoso según foto de referencia (Gemini API `gemini-3-pro-image`, ~USD 0,14). | Revisar las dos poses para I5. |
+| 2026-12-18 | 03A | Axel v02 oculta el perfil que se veía en v01. | Revisar las dos poses para I5. |
+| 2026-12-18 | 03A | Marco aprobó la hoja de Jim v05 con jeans claros. | Preparar a Axel de espaldas. |
+| 2026-12-18 | 03A | Marco pidió aclarar los jeans de Jim en las tres poses. | Revisar v05 con jeans azul lavado. |
+| 2026-12-18 | 03A | Marco aprobó el retrato de Jim v03 con ojos verdes. | Hoja con batería para I5 e I7. |
+| 2026-12-18 | 03A | Marco pidió ojos más verdes para Jim. Se conservaron los demás rasgos de v02. | Revisar v03. |
+| 2026-12-18 | 03A | Marco eligió a Jim con melena bajo la gorra y pidió quitar la barba y rejuvenecer el rostro. | Revisar Jim v02. |
+| 2026-12-18 | 03A | Marco aprobó la hoja v02 de Frames. Se conserva v01 como antecedente. | Comparar las dos siluetas de Jim. |
+| 2026-12-18 | 03A | Marco pidió ojos marrón verdoso algo más claros y un rostro más joven sin barba. Se conservaron la v01 y la prueba de color. | Evaluar v02. |
+| 2026-12-18 | 03A | Primera hoja de Frames. Tres vistas con guitarra y dos expresiones. | Evaluar la identidad y la guitarra marfil. |
+| 2026-12-18 | 02B → 03A | Marco aprobó la distribución. B8 y B9 duran 2 s cada uno. I5B ocupa los cuadros 1440–1487. Total de 2.640 cuadros. | Frames de gira. |
+| 2026-12-18 | 02B | Marco aprobó la secuencia v07 con el público enojado y el primer plano de Cristian. | Confirmar el encaje de los dos segundos de pub dentro de 1:50. |
+| 2026-12-18 | 02B | Marco pidió que toda la sala chifle, agite los brazos y tire botellas y otros objetos. Una toma de Google por unos USD 0,28, más animación y sonido locales. | Revisar v07. |
+| 2026-12-18 | 02B | Marco descartó v04 por las miradas laterales. Nueva ilustración de espaldas, prueba local v05 y una toma autorizada en Google para v06. USD 0,28 estimados. | Evaluar v06 antes de ajustar 07. |
+| 2026-12-18 | 02B | Marco aprobó la escala de Cristian en [v03](../revisiones/02B-Pub-y-telon-v03.mp4). Una toma autorizada del público con Google. Se usaron 2 s en v04, USD 0,28 estimados. | Revisar el movimiento antes de decidir si el plano entra en 07. |
+| 2026-12-17 | 02B | Marco vio la cabeza demasiado grande en [v02](../revisiones/02B-Pub-y-telon-v02.mp4). En v03 se ajustaron rostro, mano y abertura del telón. | Evaluar escala. |
+| 2026-12-17 | 02B | Marco pidió probar un plano general del pub. Prueba v02 con 2 s de público y 3 s de Cristian. | Evaluar el corte antes de ajustar el plan. |
+| 2026-12-17 | 02B | Una toma de I6 con Omni 1.2 Flash. Se eligieron los primeros 72 cuadros para revisión. | Evaluar v01. |
+| 2026-12-17 | 02A → 02B | Marco aprobó la voz de Janis y el ritmo de la bienvenida en v06. | Probar I6. |
+| 2026-12-17 | 02A | Marco aprobó el nivel del sello de B5 en v06. | Revisar la respuesta y la bienvenida de Janis. |
+| 2026-12-17 | 02A | Marco pidió reforzar un poco más el sello de [v05](../revisiones/02A-Bar-A-v05.mp4). | Escuchar v06. |
+| 2026-12-17 | 02A | Marco pidió más volumen para el sello del formulario. La v05 conserva la imagen de [v04](../revisiones/02A-Bar-A-v04.mp4). | Revisar el golpe. |
+| 2026-12-17 | 02A | Marco aclaró que Janis responde en el bar. La v04 corrige el audio y la placa de [v03](../revisiones/02A-Bar-A-v03.mp4). | Escuchar respuesta y bienvenida. |
+| 2026-12-17 | 02A | Marco detectó la guía de Sarah en Cristian. Se corrigieron las dos preguntas de la [v02](../revisiones/02A-Bar-A-v02.mp4) en v03. | Escuchar la continuidad de Cristian. |
+| 2026-12-17 | 02A | Marco eligió A para el traslado. Se armó la lectura A v02 con Sharon. | Confirmar entrada de Janis. |
+| 2026-12-17 | 02A | Marco aprobó la voz de Sharon Duvall para B5. | Elegir el diálogo A o B. |
+| 2026-12-17 | 02A | Marco definió el perfil de la empleada de B5. Se probó a Sharon Duvall en ambas versiones. | Evaluar la voz. |
+| 2026-12-17 | 02A | Dos lecturas con voz guía y entrada anticipada de Janis. Marco confirmó la regeneración completa y habilitó propuestas nuevas. | Revisar la variante B frente a A. |
+| 2026-12-17 | 02A | Marco aprobó la prueba v02 con silbidos de impaciencia. | Queda la lectura del trámite y del bar. |
+| 2026-12-17 | 02A | [v01 con aplausos](../revisiones/02A-Ensayo-y-telon-v01.mp4) → v02 con murmullo y silbidos. Marco señaló que Cristian aún no salió a escena. | Escuchar v02. Imágenes y duración intactas. |
+| 2026-12-17 | 02A | Primera prueba local con las dos poses v02 y sonido provisional. Se midieron las voces disponibles. | Evaluar claridad sin placas y medir el trámite. |
+| 2026-12-17 | 01D → 02A | Marco eligió el primer plano frontal v02. Se conserva [v03 desde bambalinas](../arte/C-GIRA/01D/v03/01D-I6-Cristian-panico-entre-bambalinas-v03.png) como alternativa. | Probar el contraste entre I5 v02 e I6 v02 con sonido. |
+| 2026-12-17 | 01D · I6 | Marco pidió otra toma para comparar. La v03 muestra a Cristian de perfil y al público por la abertura. | Se conservan v02 y v03 en revisión. |
+| 2026-12-17 | 01D | Marco aprobó la pose I5 v02 con anteojos. I6 v01 → v02. Marco pidió que se asome sin anteojos, asustado y transpirando. | Revisar I6 v02 antes de 02A. |
+| 2026-12-17 | 01C y 01D | Se agrega v06 con anteojos. I5 v01 → v02 por pedido de Marco de mostrarlo tocando. Se descarta la comparación con púa en alto y se conservan las dos v01. | Revisar I5, luego replantear I6. |
+| 2026-12-17 | 01D | Primera pareja de poses v01. Se usó I5 como referencia para I6 para mantener el agarre de la púa. | Evaluar el bloqueo antes de 02A. |
+| 2026-12-17 | 01C → 01D | Marco aprobó la púa v05 con el desgaste leve de uso. Se guardó como item_pua_lababosa. | Comparar el gesto de I5 e I6. |
+| 2026-12-17 | 01C · Púa | v03 → v05. Marco prefirió la B blanca y pidió apenas más desgaste. Se descartó la B negra v04 por esa preferencia. | Confirmar v05 para I4, I5 e I6. |
+| 2026-12-17 | 01C · Púa | Rayo v02 → B blanca v03. Marco propuso usar el logo de la banda. | Conservar las alternativas. |
+| 2026-12-17 | 01C · Guitarra | Marco eligió la Stratocaster roja de la lámina v02 para las dos tomas. | I5 e I6. En el piloto I6 queda fuera de cuadro el cuerpo de la guitarra. |
 | 2026-12-17 | 01C · Objetos | v01 → v02. Marco aclaró cuáles son sus guitarras y el desgaste. Queda superada la propuesta de Les Paul. | Elegir guitarra para I5 e I6. Púa sin aprobar. |
 | 2026-12-17 | 01C | Marco aprobó el diseño de Cristian de gira v05. Se presenta por separado la propuesta de guitarra y púa v01. | Validar objetos antes de 01D. |
 | 2026-12-17 | 01C | v04 A y C → v05. Marco autorizó combinar las dos hojas y retirar la estrella y la estampa para facilitar la continuidad en video. | Revisar v05 antes de elegir guitarra y púa. |

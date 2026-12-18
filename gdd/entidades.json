@@ -734,6 +734,17 @@
       "imagen": "output/items/item_inventario_flight_case/flight-case-4-huecos.png",
       "ficha": "output/items/item_inventario_flight_case/item_inventario_flight_case.md",
       "nota": "Recurso de interfaz global, visible por primera vez al recoger las pertenencias en la morgue. Flight case negro en perspectiva con dos extremos fijos y un hueco repetible por ítem."
+    },
+    "item_pua_lababosa": {
+      "nombre": "Púa de La Babosa",
+      "estado": "aprobado",
+      "escenario": "esc_bar_27",
+      "npcs": [
+        "npc_tocho"
+      ],
+      "imagen": "output/items/item_pua_lababosa/item_pua_lababosa.png",
+      "ficha": "output/items/item_pua_lababosa/item_pua_lababosa.md",
+      "nota": "2026-12-17. Marco aprobó el diseño v05 para Doce oyentes. Púa naranja de Cristian con la B blanca de la banda, contorno negro y desgaste leve. Inserto del Bar 27 (I4), ensayo y telón (I5 e I6). Recurso visual de la intro."
     }
   },
   "puzzles": {

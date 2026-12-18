@@ -1,0 +1,27 @@
+{
+  "prueba": "02A · Empleada afrodescendiente de 50 años, fuera de campo. Perfil y voz de Sharon Duvall aprobados por Marco el 17/12/2026.",
+  "proveedor": "ElevenLabs",
+  "model_id": "eleven_v4",
+  "voice_id": "hCLMtDrFPq4THEIO6zWf",
+  "prompt": "[matter-of-fact] Death by piano. Music Department.\n[short pause] [dryly] Transportation is included.\n[long pause] [matter-of-fact] Death by piano. Music Department.\n[short pause] [dryly] Delivery's included.",
+  "voz": "Sharon Duvall-Warm, confident, engaging",
+  "categoria": "middle-aged",
+  "flow_id": "iX1faicpo2hNOgrmrtv3",
+  "estimacion": {
+    "creditos": 207,
+    "usd": 0.0414
+  },
+  "tomas": [
+    {
+      "archivo": "Empleada-1.mp3",
+      "generation_id": "AcE3cJrPi2pvDbBpJEsA",
+      "duracion_s": 10.64
+    },
+    {
+      "archivo": "Empleada-2.mp3",
+      "generation_id": "Thc1uGbIdrDZatJuo2nT",
+      "duracion_s": 10.72
+    }
+  ],
+  "uso": "Toma 1. Dos variantes de 10 s en Empleada-AB-v01.mp4. Guía de Cristian y Morrison de 02A-Lectura-bar-v01. La toma 1 es la referencia de voz. Marco eligió el texto A el 17/12/2026. Usar el primer bloque de la toma 1."
+}

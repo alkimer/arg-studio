@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | escenarios | 13 | 5 | 0 | 4 | 22 |
 | personajes | 15 | 3 | 1 | 4 | 23 |
-| items | 22 | 8 | 0 | 13 | 43 |
+| items | 23 | 8 | 0 | 13 | 44 |
 | puzzles | 9 | 12 | 0 | 11 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
 | cinematicas | 0 | 2 | 0 | 0 | 2 |
@@ -87,6 +87,7 @@
 - `item_parlante1` — parlante1
 - `item_pendrive` — Pendrive con muchos tangos (en un cajón)
 - `item_pilas` — Pilas (del control remoto)
+- `item_pua_lababosa` — Púa de La Babosa
 - `item_referencia_historica` — Cartel de referencia histórica de López Lecube
 - `item_remito_para_pegar` — Remito-para-pegar
 - `item_servilleta` — Servilleta del BAR 27 — el diario de misión

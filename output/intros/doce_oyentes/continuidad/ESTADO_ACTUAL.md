@@ -1,21 +1,171 @@
 # INTRO-12 OYENTES · Estado de continuidad
 
-Fecha y hora: 2026-12-17 13:51:08 -0300  
-IA anterior: ChatGPT  
-Foco actual: la guitarra y la púa de Cristian para el ensayo y el telón  
-Próximo paso inmediato: la prueba de la púa naranja con rayo negro
+Fecha y hora: 2026-12-18 15:53:55 -0300
+IA anterior: ChatGPT
+Foco actual: los dos montajes del ensayo I5 en el garaje de Jim
+Próximo paso inmediato: la elección de Marco entre I5 v01A en plano general y v01B con cortes a Jim y Cristian
 
-## Continuidad en ARG-Studio
+## 03B · Garaje y telón
 
-A pedido de Marco, los cuatro archivos de relevo de esta intro están en `/Users/marcoustarroz/PycharmProjects/arg-studio/output/intros/doce_oyentes/continuidad`. El respaldo de ChatGPT quedó como antecedente. La instalación conserva el plan, la maqueta, el montaje y las decisiones creativas. Sigue pendiente actualizar la elección de guitarra en el tablero y el plan y regenerar el HTML al retomar 01C.
+**I5 v01 en revisión · 18/12/2026** · [A · Plano general](../revisiones/03B-I5-Ensayo-v01A.mp4) y [B · Cortes a Jim y Cristian](../revisiones/03B-I5-Ensayo-v01B.mp4). Marco aprobó el encuadre de la banda y autorizó una toma de 4 s a 720p con Gemini Omni 1.2 Flash por USD 0,28 estimados. Se usó una vez para la ilustración y el prompt. Sin reenvíos. [Ficha y materiales](../revisiones/03B-I5-v01/Revision.md). Ambos cortes duran 96 cuadros y usan únicamente el riff guía local de 120 BPM. B es la propuesta de ChatGPT, pendiente de elección. Hay pérdida de detalle en los acercamientos y la digitación es aproximada. Ninguna variante descartada. No usar el audio del original de Google en el montaje.
 
-## 01C · Objetos en revisión
+El ensayo de 00:52 a 00:56 termina en seco para B8. Conservar B8 y B9 entre I5 e I5B. I7 v04 sigue aprobado. Registro de la toma en cin_intro, plan 07, tablero, mapa y CSV sincronizados. Sin cambios en Blender ni Unity.
 
-**La guitarra ya está elegida.** Marco confirmó «con la strato roja» el 17/12/2026 a las 11:43:33 de Argentina, después de la actualización del tablero de las 11:42. Usar la **Stratocaster roja** en I5 e I6. El tablero y la sección de instrumentos del plan aún la presentan como propuesta. Al retomar, registrar la elección allí y regenerar el HTML sin volver a pedirla. Este traspaso dejó intactos los archivos de producción.
+**I7 v04 aprobado por Marco el 18/12/2026** · Usar el MP4 aislado de 4 s para el montaje de I7. La secuencia de 9 s ya incluye I5B e I6. Referencias de [9 segundos con el pub](../revisiones/03B-Pub-tras-el-telon-v04.mp4) y [4 segundos de I7](../revisiones/03B-I7-Tras-el-telon-v04.mp4). El montaje aprobado sigue siendo v03B. En los 47 cuadros del contraplano se animaron por sustitución de dibujos los ojos y la boca de Jim, la reacción de Cristian y el gesto impaciente de Frames. Cristian se echa un poco atrás sin mover los pies, se aferra al telón y termina bajando los ojos. Axel queda de espaldas. Las baquetas y las guitarras permanecen inmóviles. Sin nuevos descartes.
 
-**La púa sigue pendiente.** Mostrarle a Marco una prueba aislada que tome el naranja y el rayo negro del marcador del mapa. Probar el dibujo legible en el inserto del Bar 27 (I4) y el borde naranja entre pulgar e índice en I5 e I6. Evaluar si se sigue la mano sin perder la expresión. Es una propuesta. La v01 de instrumentos solo sirve como referencia de la púa.
+Tres planchas registradas en `$INTRO/arte/I7/v04/`. Generador local `scripts/banda_03b_v04.js`, intermedio `$INTRO/revisiones/03B-I7-v04/Banda-47f.mp4` y montaje con `scripts/i7_03b_v04.sh`. Comprobados en los dos MP4 los cuadros exteriores al contraplano, la pista de voz y efectos y los subtítulos frente a v03B. No se envió material a Google ni se consumieron créditos de video. No se tocó Blender o Unity. Aprobada la actuación de v04.
 
-**Después de validar la púa**, pasar a 01D. Comparar dos poses del mismo Cristian con idéntica mano en alto. En el ensayo sonríe y da la entrada. Tras el telón se paraliza al oír al público. En 02A probar guitarra, público y silencio sobre los dibujos y cronometrar el guion. Si el miedo se entiende sin texto, pasar al piloto I6 en 02B. Evitar mostrar el cuerpo de la guitarra en ese primer plano.
+**I7 · Corrección de Marco el 18/12/2026** · Después de asomarse y ver al público en I6, Cristian se vuelve sin poder salir. Mostrar el mismo telón desde atrás, con los cuatro listos para tocar. El pub de la gira está en La Pampa. La localidad queda sin definir. El garaje de Felipe Solá, provincia de Buenos Aires, solo corresponde a I5. Se descarta como ubicación de I7 en v01 y v02. Conservar el remate sobre el micrófono vacío y los cinco segundos aprobados de I5B + I6.
+
+**I7 v03B · Montaje aprobado por Marco el 18/12/2026** · [Secuencia con el pub y el telón](../revisiones/03B-Pub-tras-el-telon-v03B.mp4) de 9 s y [plano I7 aislado](../revisiones/03B-I7-v03/B/03B-I7-Tras-el-telon-v03B.mp4) de 4 s. A 24 fps, la banda ocupa los cuadros 1560 a 1606 del plan. Jim termina «A tsunami warning?» antes del chasquido y el corte al micrófono en 1607. Mantener el micrófono hasta el cuadro 1655 incluido para «Cristian, we’re in La Pampa!». Se descarta [v03A](../revisiones/03B-Pub-tras-el-telon-v03A.mp4), que interrumpía la pregunta con el corte a los 25 cuadros. B sustituye también el ritmo de v01.
+
+El contraplano `$INTRO/arte/I7/v03/03B-I7-Banda-tras-el-telon-v03.png` muestra a Cristian sin anteojos sujetando la tela y mirando a Jim mientras Frames y Axel esperan. Ilustración registrada en cin_intro. Generador de las pruebas `$INTRO/scripts/i7_03b_v03.py` con argumento B. La aprobación corresponde al montaje con imágenes fijas. Marco aprobó la animación v04 con este montaje. Mantener la voz de referencia y los tiempos de v03B. Sin cambios en Blender ni Unity.
+
+**I7 v02 · Antecedente de animación facial en el garaje** · Referencia en `$INTRO/revisiones/03B-Pub-telon-y-Jim-v02.mp4` o el plano aislado `$INTRO/revisiones/03B-I7-Jim-y-microfono-v02.mp4`. Jim parpadea y articula el arranque de «A tsunami» durante 25 cuadros. Quedan fijos el cuerpo, la baqueta y los 71 cuadros del micrófono. Las pistas de audio y los subtítulos coinciden con v01. Se verificaron las duraciones y el corte. Plancha de expresiones `$INTRO/arte/I7/v02/03B-I7-Jim-expresiones-v02.png`, registrada con npc_jim. Generador local `$INTRO/scripts/i7_03b_v02.js`. Sin envío a proveedores de video ni cambios en Blender. La ubicación queda sustituida por el pub de v03.
+
+**I7 v01 · Remate aprobado por Marco el 18/12/2026** · Referencia en `$INTRO/revisiones/03B-Pub-telon-y-Jim-v01.mp4` (9 s con los 5 s de pub y telón v07). Prueba aislada en `$INTRO/revisiones/03B-I7-Jim-y-microfono-v01.mp4` (4 s, 96 cuadros, 1080p a 24 fps). Propuesta de montaje con imágenes fijas. Jim frena la cuenta durante 25 cuadros y al oír «tsunami» la punta de la baqueta da paso a la rejilla del micrófono. El telón queda cerrado los 71 cuadros restantes. La voz dice «La Pampa» sobre el escenario sin cantante. El ritmo de v01 queda sustituido por el montaje v03B. No se generó video externo ni se modificó el montaje de Blender.
+
+Ilustraciones en `$INTRO/arte/I7/v01/03B-I7-Jim-v01.png` y `$INTRO/arte/I7/v01/03B-I7-Microfono-v01.png`. Referencias de Jim v03, batería v05, garaje con banda v01 y Pub-base-v05. Dos generaciones con OpenAI ImageGen, registradas en npc_jim y cin_intro. Se reutilizó `$MONTAJE/media/corte03/jim0.mp3` sin cambiar la velocidad. La voz sigue pendiente de aprobación. Golpe de baqueta y chasquido de prueba sintetizados localmente. Subtítulos ES seleccionables. Generador `$INTRO/scripts/i7_03b_v01.py`. Sin nuevos descartes.
+
+**Garaje banda v01 aprobado por Marco el 18/12/2026** · `$INTRO/arte/ESC-GARAJE/banda-v01/03B-Garaje-banda-v01.png` (2752 × 1536). Generado vía Google Gemini API (`gemini-3-pro-image`, 1 toma autorizada, ~USD 0,19) componiendo 6 referencias (`03B-Garaje-vacio-v03.png`, `03A-Frames-gira-v02.png`, `01D-I5-Cristian-tocando-Strato-anteojos-v02.png`, `03A-Jim-bateria-jeans-claros-v05.png`, `03A-Axel-bajo-v03.png`, `01C-Stratocaster-roja-y-Telecaster-negra-relic-v02.png`). Incluye a los 4 músicos en sus posiciones y looks aprobados, amplis, monitores, pedaleras, cables, Telecaster negra relic y guitarra acústica en soportes, y 2 pies de micrófono. Marco aprobó la toma tal como está el 18/12. Prompt registrado en `cin_intro`.
+
+**Garaje vacío v03 aprobado por Marco el 18/12/2026** · `$INTRO/arte/ESC-GARAJE/v03/03B-Garaje-vacio-v03.png` (2752 × 1536). Editado sobre v02 vía Google Gemini API (`gemini-3-pro-image`, 1 toma autorizada, ~USD 0,14). Reemplaza el poster negro de La Babosa del fondo por un flyer de gira con fechas, suma un poster que dice «ROCK AND ROLL» y graffitis gastados en las paredes, conservando el piso sucio, pocas botellas vacías a escala real y colillas apagadas (sin ceniceros). Prompt registrado en `esc_casa_jim_interior`. Tablero, ESTRUCTURA y CSV actualizados.
+
+**Garaje vacío v02 · Antecedente** · `$INTRO/arte/ESC-GARAJE/v02/03B-Garaje-vacio-v02.png`. Base sobre la que Marco pidió los ajustes de posters y graffitis de v03.
+
+**Garaje vacío v01 · Descartado** · `$INTRO/arte/ESC-GARAJE/v01/03B-Garaje-vacio-v01.png`. Descartado por Marco porque las botellas y ceniceros tenían escala gigante y faltaban posters variados en el fondo.
+
+## 03A · Banda (Cerrado el 18/12/2026)
+
+**Axel v03 aprobado por Marco el 18/12/2026** · `$INTRO/arte/A-GIRA/v03/03A-Axel-bajo-v03.png` (2752 × 1536). Torso desnudo, pantalones de cuero negro con cinturón, botas negras y pelo rubio con corte ochentoso en capas (según referencia de Marco). Se conservan las dos poses (de espaldas esperando la cuenta y tres cuartos posterior tocando con la melena ocultando por completo el rostro), la correa marrón cruzada y el bajo de cuatro cuerdas con acabado sunburst. Generado vía Google Gemini API (`gemini-3-pro-image`, 1 toma autorizada, ~USD 0,14). Prompt registrado en npc_kelin_duma. Tablero, plan, ESTRUCTURA y CSV de I5 actualizados.
+
+**Axel v02 · Antecedente** · `$INTRO/arte/A-GIRA/v02/03A-Axel-bajo-v02.png`. Campera de jean oscura mate, jean lavado, pelo castaño oscuro ocultando el perfil que se veía en v01. Sustituida por v03 a pedido de Marco. Sin cambios en Unity ni en el montaje.
+
+**Axel v01 · Antecedente** · `$INTRO/arte/A-GIRA/v01/03A-Axel-bajo-v01.png`. Se descartó para el ensayo porque se veía parte del perfil en la pose de tres cuartos. En v02 se adelantó el pelo. Ambos prompts registrados en npc_kelin_duma, la entidad de Axel. Sin cambios en Unity ni en el montaje.
+
+**Jim v05 aprobado por Marco el 18/12/2026** · `$INTRO/arte/J-GIRA/v05/03A-Jim-bateria-jeans-claros-v05.png`. El 18/12 Marco pidió aclarar los jeans de v04. Se integró el azul lavado en las tres poses, con las roturas en las rodillas. Se conserva el retrato v03 como referencia aprobada. Prompt registrado con npc_jim. Tablero, plan y referencias de I5 e I7 actualizados. Mantener la batería bordó de la hoja aprobada.
+
+**Jim v04 · Antecedente** · `$INTRO/arte/J-GIRA/v04/03A-Jim-bateria-v04.png`. Cuenta inicial de frente, golpe al plato de perfil y pausa con el rostro en tres cuartos y una baqueta suspendida. La batería bordó con aros cromados es una propuesta para I5 e I7. En la última vista el cuerpo sigue casi frontal. Se descartó el tono oscuro de los jeans a pedido de Marco.
+
+**Jim v03 aprobado por Marco el 18/12/2026** · `$INTRO/arte/J-GIRA/v03/03A-Jim-ojos-verdes-v03.png`. Conservar la melena bajo la gorra clara hacia atrás, el rostro joven afeitado, los ojos verdes y la expresión incrédula de I7. Marco pidió ojos más verdes. Se aplicaron los iris verde oliva sobre la v02, conservando el resto del retrato. Prompt registrado con npc_jim.
+
+**Jim v02 · Antecedente** · `$INTRO/arte/J-GIRA/v02/03A-Jim-melena-afeitado-v02.png`. Retrato individual con la melena elegida, gorra clara hacia atrás y dos baquetas. Rostro más joven, sin barba. La edad exacta queda abierta. Conservar la expresión incrédula de I7. Prompt registrado con npc_jim.
+
+**Jim de gira · Melena elegida por Marco el 18/12** · `$INTRO/arte/J-GIRA/v01/03A-Jim-gorra-rapado-y-melena-v01.png`. Misma gorra clara hacia atrás, barba corta y baqueta suspendida. A la izquierda, rapado. A la derecha, melena ondulada hasta los hombros. Marco eligió la derecha por la melena y pidió quitarle la barba y rejuvenecer el rostro unos años. Descartar el rapado para la gira. Se usó el retrato v03 para la hoja de batería v04. Referencias de identidad en `$REPO/output/personajes/npc_jim/JIM FULL BODY.png` y `$REPO/output/personajes/npc_jim/jim-sentado-taller-transparente.png`. Estilo de Frames v02. Prompt registrado con npc_jim. Sin cambios en Unity.
+
+**Frames v02 aprobado por Marco el 18/12/2026** · `$INTRO/arte/F-GIRA/v02/03A-Frames-gira-v02.png`. Marco pidió aclarar un poco el marrón de los ojos con verde y rejuvenecerlo un poco, sin barba. La hoja v02 combina ambos pedidos. Muestra de color en `$INTRO/arte/F-GIRA/v02/03A-Frames-ojos-avellana-v02.png`. La prueba v02a todavía se veía muy marrón. No se fijó una edad exacta. Mantener la hoja con la guitarra marfil en el ensayo. La aprobación corresponde al diseño de gira. El montaje de banda sigue pendiente.
+
+**Antecedente** · `$INTRO/arte/F-GIRA/v01/03A-Frames-gira-v01.png`. Tres vistas de cuerpo entero y dos expresiones. Se usó la referencia de identidad `$REPO/output/personajes/npc_frames/frames-full-body-v5-mod-cut.png` con el estilo de Cristian de gira v06. Se propuso la guitarra marfil tipo Jazzmaster con golpeador carey para distinguirla de la Strato roja de Cristian. La mano derecha en el ataque tiene desenfoque de movimiento. Para comprobar los dedos usar la vista frontal. Prompts registrados con npc_frames. Sin cambios en Unity.
+
+Marco aprobó el encaje y pasar a las hojas de Frames, Jim y Axel. Primero Frames, luego la decisión sobre el pelo de Jim y después Axel de espaldas. La imagen de banda en el garaje queda para 03B.
+
+## 02B · Aprobado por Marco el 18/12/2026
+
+**NO modificar** · Conservar los dos segundos del pub de v07, el corte directo a los tres segundos de I6 y la mezcla que desemboca en silencio. La prueba de nueve segundos incluye el ensayo fijo como referencia. La toma definitiva de banda de I5 queda pendiente.
+
+**Distribución aprobada por Marco el 18/12** · Mantener el ensayo de 00:52 a 00:56. Mostrar juntas las dos líneas de la condición en B8 de 00:56 a 00:58 y adelantar el mapa con FOUR TOURS de B9 a 00:58–01:00. Janis sigue hablando durante los cuatro segundos. Usar los cinco segundos aprobados de 01:00 a 01:05, sin texto sobre el pub. Conservar ZERO SHOWS después de la reacción y a Jim desde 01:05. Plan y CSV actualizados con I5B en los cuadros 1440–1487. Mantener intactos 05b y la maqueta 06.
+
+### Producción de la toma
+
+Marco pide que todos chiflen y agiten los brazos hacia el escenario y que tiren botellas de cerveza y otros objetos porque están enojados. Se reemplaza la actuación contenida de v06. Conservar las miradas hacia el escenario, la escala de Cristian, el ensayo, I6 y la llegada al silencio. Mantener intacto el montaje completo hasta revisar la prueba. Marco autorizó expresamente compartir la base v05 y el nuevo prompt con Google por una sola toma de 4 s a 720p. Se completó en un intento. Estimación de USD 0,28. Ambos prompts registrados con npc_tocho.
+
+**Referencia aprobada** · `$INTRO/revisiones/02B-Pub-y-telon-v07.mp4` (5 s) y `$INTRO/revisiones/02B-Ensayo-pub-telon-v07.mp4` (9 s). Los cuadros 18–65 incluyen lanzamientos de papel. Se agregaron siete gestos, dos botellas de cerveza y una lata con golpes en los cuadros 23, 35 y 43 del pub. Se reforzaron los chiflidos y abucheos. La reacción se reparte entre la gente, con algunos espectadores tapados al fondo. Verificado el ensayo, el primer plano y el silencio final. El render local se hizo por CPU tras fallar Metal al iniciar Blender. Revisión y originales en `$INTRO/revisiones/02B-Pub-v07/`. Generador `$INTRO/scripts/pub_animado_02b_v07.sh`.
+
+
+## 02B · Antecedente v06
+
+Marco descartó v04 porque varios espectadores miran al costado. El hombre de la remera con el rayo gira a la izquierda. Todo el público debe mantener la vista en el telón durante el plano completo. Última ilustración en `$INTRO/revisiones/02B-Pub-v05/Pub-base-v05.png`, con las nucas hacia cámara. Conservar escala v03, sonido, ensayo e I6. La animación local v05 está en `$INTRO/revisiones/02B-Pub-y-telon-v05.mp4` y `$INTRO/revisiones/02B-Ensayo-pub-telon-v05.mp4`. Marco autorizó enviar la nueva ilustración y el prompt a Google para una sola toma de 4 s a 720p por unos USD 0,28. Toma terminada en un intento. Se registraron ambos prompts con npc_tocho.
+
+**Prueba anterior** · `$INTRO/revisiones/02B-Pub-y-telon-v06.mp4` (5 s) y `$INTRO/revisiones/02B-Ensayo-pub-telon-v06.mp4` (9 s). La selección 33–80 inclusive mantiene a todo el público de espaldas durante 48 cuadros. El movimiento se concentra en los brazos a la derecha. Se verificaron las dos mezclas, el ensayo y el primer plano cuadro por cuadro contra v03. Se conservó el centro del telón de v03. Original y control en `$INTRO/revisiones/02B-Pub-v06/`. Generador en `$INTRO/scripts/pub_animado_02b_v06.sh`.
+
+
+## 02B · Antecedente v04
+
+Relevo de ChatGPT del 17/12 a las 22:24:06, actualizado con la aprobación del 18/12 a las 07:18:36. Marco aprobó la escala de Cristian en v03 y dio el visto bueno para animar al público. Conservar la cabeza, la mano y la abertura, el micrófono vacío, los gritos y silbidos, el corte a I6 y el silencio final. Descartada la escala de v02. En ese momento todavía se evaluaba la inserción. Se extrajo el cuadro inicial en `$INTRO/revisiones/02B-Pub-v04/Pub-base-v03.png`. Tras el bloqueo inicial, Marco autorizó expresamente el envío de esa imagen y su prompt a Google para una toma de 4 s a 720p con Gemini Omni 1.2 Flash (USD 0,28 estimados). Toma completada en un intento. Original, consumo y evaluación en `$INTRO/revisiones/02B-Pub-v04/`. Prompt registrado con npc_tocho.
+
+**Versión descartada** · `$INTRO/revisiones/02B-Pub-y-telon-v04.mp4` (5 s) y `$INTRO/revisiones/02B-Ensayo-pub-telon-v04.mp4` (9 s). El script `$INTRO/scripts/pub_animado_02b_v04.sh` combina los cuadros 12–59 de la toma con el centro del telón de v03. Se verificaron sin cambios ambas mezclas, el ensayo y los 72 cuadros de I6. Se descartó el audio generado. Observar los brazos superpuestos a la derecha al evaluar el gesto de impaciencia.
+
+## 02B · Escala del pub aprobada en v03
+
+Marco indicó que la cabeza seguía demasiado grande en v02. La v03 reduce a la mitad su altura aproximada y ajusta la mano y la abertura. El montaje usa solo la zona central del telón de `$INTRO/revisiones/02B-Pub-v03/Pub-escenario-v03.png` sobre el pub v02. Se verificaron el audio íntegro, los 72 cuadros del primer plano y el ensayo sin cambios. El pub sigue fijo.
+
+**Prueba anterior con público fijo** · `$INTRO/revisiones/02B-Pub-y-telon-v03.mp4` (5 s) y `$INTRO/revisiones/02B-Ensayo-pub-telon-v03.mp4` (9 s). Generador `$INTRO/scripts/pub_escala_02b_v03.sh`. Conservar v02 como fuente. No se generó video externo. La inserción del pub sigue en evaluación.
+
+## 02B · Origen del plano de ubicación
+
+Marco planteó que podría costar entender el primer plano del telón y pidió probar una vista del escenario de un pub desde el público que grita. **Prueba anterior** en `$INTRO/revisiones/02B-Ensayo-pub-telon-v02.mp4` (9 s). Ensayo fijo de 0 a 4 s, plano general fijo de 4 a 6 s, primer plano animado de I6 de 6 a 9 s. Corte aislado `$INTRO/revisiones/02B-Pub-y-telon-v02.mp4` (5 s). La gente ve un micrófono vacío. Cristian espía sin salir. En el primer plano el público sigue fuera de cuadro. Se mantienen los silbidos y el silencio final.
+
+Los dos PNG y los sonidos están en `$INTRO/revisiones/02B-Pub-v02/`. Se usó Pub-escenario-v02.png. Descartada la imagen v01 porque la cabeza parecía demasiado grande para el escenario. Los dos prompts están registrados con npc_tocho. Se sumaron tres gritos de cuatro variantes de ElevenLabs (USD 0,02 estimados, ver sonido/tomas.json) al ambiente procesado de 02A. Generador local `$INTRO/scripts/pub_02b_v02.py`.
+
+La inserción se aprobó en v07. Se ubicó de 01:00 a 01:02 en el plan 07. La autorización original de Google cubrió I6. La toma del pub se autorizó aparte el 18/12.
+
+## 02B · Piloto I6 aprobado dentro de v07
+
+Marco autorizó enviar a Google la referencia frontal I6 v02 y el prompt para una sola toma de 4 s a 720p. Terminada en un intento con Gemini Omni 1.2 Flash. Estimación de USD 0,28. Sin solicitud de otra toma. Se guardaron el original, ID, consumo, prompt y control de cinco momentos en `$INTRO/revisiones/02B-I6-v01/`.
+
+**Comparativa anterior** · `$INTRO/revisiones/02B-Ensayo-y-telon-v01.mp4` (7 s, 1080p). Mantiene la imagen fija del ensayo de 02A y el audio aprobado. I6 entra en el segundo 4. Plano aislado `$INTRO/revisiones/02B-I6-Telon-v01.mp4` (3 s, 720p). Generador local `$INTRO/scripts/piloto_02b_v01.sh`. Se eligieron los cuadros 0–71. Cristian cambia la mirada y se queda paralizado antes del silencio. El dedo medio se extiende un poco al ajustar el agarre. Evaluación técnica de ChatGPT 9/10. Marco aprobó esta toma en la secuencia v07 del 18/12. Conservar para 01:02–01:05. El montaje 05b sigue intacto.
+
+## 02A · Cerrado el 17/12/2026
+
+Marco confirmó la voz de Janis, el ritmo de la bienvenida y el conjunto de la lectura A v06. Conservar el diálogo, la interpretación de Cristian, el sello y el sonido de la prueba de ensayo y telón v02. El corte 05b y la maqueta 06 siguen intactos.
+
+## 02A · Sello del formulario
+
+**Marco aprobó el nivel del sello de B5 el 17/12/2026.** La referencia aprobada para el golpe es `$INTRO/revisiones/02A-Bar-A-v06.mp4`. El nivel medio del golpe subió 2,37 dB frente a v05, con un pico estimado de −1,12 dBTP. Se verificaron la pausa de la empleada, el nivel de las voces y la pista de video idéntica de 600 cuadros. Generador `sh scripts/sello_02a_v06.sh` desde la carpeta de la intro. Usa v04 como fuente y limita suavemente los picos del sello. Sin costo adicional. Marco aprobó también la respuesta y la bienvenida de Janis.
+
+### Antecedente v05
+
+Marco pidió que el sello sonara más fuerte. La mezcla `$INTRO/revisiones/02A-Bar-A-v05.mp4` sube el golpe de v04 en 9,5 dB entre 1,59 y 1,78 s (28,59 a 28,78 s de la intro) con rampas de 10 ms. Marco pidió subirlo de nuevo en v06. Se comprobó la pausa entre «Death by piano» y «Music Department», sin saturación. El video se copió idéntico (600 cuadros, 25 s). Se conserva el nivel de las voces y la intervención de Janis. Generador local `sh scripts/sello_02a_v05.sh` desde la carpeta de la intro. Sin generaciones nuevas. La v06 sustituye este nivel.
+
+## 02A · Janis responde en I3
+
+**Decisión de Marco del 17/12/2026.** Al preguntar por la bolsa, Cristian ya está en el Bar 27. Janis le contesta «It’s policy» fuera de campo. Tras «What is this place?», la misma Janis le da la bienvenida y recién entonces se nombra el bar. Morrison interviene después con la oferta.
+
+**Lectura anterior, referencia de Janis.** `$INTRO/revisiones/02A-Bar-A-v04.mp4`, 25 s, 600 cuadros a 24 fps. Se verificaron el audio y las placas. La réplica del segundo 8,93 usa Seed-VC local con la voz de Janis del saludo de CLIP-1.2. No se modificaron las demás intervenciones. El saludo empieza en 11,46 s (38,46 s de la intro). Las dos pruebas y la procedencia están en `$INTRO/revisiones/02A-Janis-v04/`. Generador `$INTRO/scripts/janis_02a_v04.py`. Marco aprobó la interpretación y el enlace en v06. Conservar la referencia de CLIP-M2_3D para la explicación posterior.
+
+## 02A · Corrección de voz de Cristian
+
+Marco dijo que le gustan las voces y señaló la voz femenina de Cristian en «How do I get there?». En v02 la guía de Sarah había quedado también en «Was the bag really necessary?». En `$INTRO/revisiones/02A-Bar-A-v03.mp4` ambas preguntas usan Orus con Seed-VC hacia CRISTIAN_01–05. El modelo histórico de Gemini sigue sin identificar. Se usó gemini-2.5-flash-preview-tts en esta prueba. Referencias y consumo en `$INTRO/revisiones/02A-Cristian-v03/origen.json`. Montaje en `$INTRO/scripts/cristian_02a_v03.py`.
+
+Se verificaron los mismos 600 cuadros de v02 y se escuchó la mezcla completa. Las intervenciones nuevas están en los segundos 3 y 6,5 de la prueba. La tercera pregunta conserva la toma original en el segundo 10. Las demás voces siguen como en v02. La guía de «It’s policy» de v03 fue reemplazada en v04.
+
+## 02A · Diálogo A aprobado el 17/12/2026
+
+Marco eligió A. Empleada «Transportation is included.» / «El traslado está incluido». Cristian «Was the bag really necessary?» / «¿Era necesaria la bolsa?». Janis «It’s policy.» / «Es el reglamento» (asignación corregida en v04). Se conserva la versión B solo como antecedente.
+
+**Prueba anterior** · `$INTRO/revisiones/02A-Bar-A-v02.mp4`, verificada, 25 s a 24 fps. Une los primeros 240 cuadros de Empleada-AB-v01 con los cuadros 240 a 599 de 02A-Bar-A-v01 y el audio correspondiente. Sin generaciones nuevas. Con Sharon quedan unos 0,39 s desde la cola de su frase hasta la pregunta de Cristian. Al montar, anticipar el movimiento de la funda y superponer los pasos al cambio de plano si hace falta. Los efectos son provisorios.
+
+## 02A · Voz aprobada
+
+**Marco aprobó a Sharon Duvall el 17/12/2026.** La comparación original es `$INTRO/revisiones/02A-Empleada-v01/Empleada-AB-v01.mp4`. A ocupa los primeros 10 s y B los últimos 10 s. Ambas usan `Empleada-1.mp3` como referencia. Sarah sigue como guía de Cristian y Morrison. Las dos tomas, sus identificadores y el costo estimado conjunto de 207 créditos (USD 0,0414) están registrados en `tomas.json` de la misma carpeta. Generador local en `$INTRO/scripts/empleada_02a_v01.py`. La prueba v03 reemplaza las dos guías de Cristian. La v04 reemplaza la guía del reglamento con Janis.
+
+## 02A · Antecedentes y saludo aprobado
+
+**Directiva de Marco del 17/12/2026.** Regenerar todos los videos y las capturas. Hay libertad para proponer cambios. Mantener las decisiones aprobadas, las referencias de voz y el original 05b.
+
+**Lecturas previas de 25 segundos.** En `$INTRO/revisiones/02A-Lectura-bar-v01/` están `02A-Bar-A-v01.mp4`, `02A-Bar-B-v01.mp4`, `Lectura-bar-v01.md` y las dos tomas con registro en `tomas.json`. Se comprobaron las lecturas del tramo 27–52 s, 600 cuadros a 24 fps cada una. Sarah de ElevenLabs marca el ritmo de las primeras cinco intervenciones. La lectura local quedó descartada porque salió muda. El resto usa referencias de audio. No se modificaron las voces del proyecto.
+
+**Aprobado en v06.** Janis responde a los 8,93 s de la prueba y da la bienvenida entre 38,46 y 43,25 s de la intro. Los últimos seis cuadros se oyen en I4. Morrison entra a los 43,50 s. En 04A mantener la interpretación preferida de la explicación posterior.
+
+## 02A · Ensayo y telón aprobados
+
+**Marco aprobó la prueba de siete segundos el 17/12/2026.** `$INTRO/revisiones/02A-Ensayo-y-telon-v02.mp4` conserva los 168 cuadros y el riff de v01. El murmullo y los silbidos del público impaciente ceden al silencio hacia 5,8 s. Marco pidió quitar los aplausos porque Cristian aún no salió al escenario. Se conserva v01 como antecedente. El generador `$INTRO/scripts/prueba_02a_v02.py` usa el riff del script v01, el video de v01 y silbidos aislados de la grabación compartida con un fondo de voces procesadas y sintetizadas. Sin cambios en 05b ni en el plan de tiempos. B8 y B9 se omiten solo para esta prueba.
+
+## 01D cerrado
+
+**I5 aprobado por Marco el 17/12/2026.** Cristian toca la Strato roja con anteojos negros, inclinado hacia atrás y con el mástil casi vertical. Referencia de actuación `$INTRO/arte/C-GIRA/01D/v02/01D-I5-Cristian-tocando-Strato-anteojos-v02.png` (1672 × 941). La hoja `$INTRO/arte/C-GIRA/v06/01C-Cristian-poses-anteojos-negros-v06.png` sirve de referencia para los anteojos del ensayo. La aprobación corresponde a Cristian en I5. Siguen provisionales el garaje, la iluminación y el encuadre de banda.
+
+**I6 v02 frontal aprobado por Marco el 17/12/2026.** Marco pidió que Cristian mire desde atrás del telón entreabierto, asustado, transpirando y sin anteojos. La toma elegida `$INTRO/arte/C-GIRA/01D/v02/01D-I6-Cristian-telon-entreabierto-sin-anteojos-v02.png` (1672 × 941) toma el rostro de la hoja aprobada C-GIRA v05. La cámara está del lado del público. Cristian aprieta un borde de la tela y espía por la abertura. La guitarra queda fuera de cuadro. No se ve al público ni se repite la púa en alto.
+
+**I6 v03, alternativa conservada.** `$INTRO/arte/C-GIRA/01D/v03/01D-I6-Cristian-panico-entre-bambalinas-v03.png` muestra la sala desde bambalinas. Marco prefirió la frontal v02. Mantener v03 en el historial.
+
+Marco aprobó el 17/12/2026 la púa v05. Se guardó en `$REPO/output/items/item_pua_lababosa/item_pua_lababosa.png` con su ficha y prompt. Es una copia idéntica de `$INTRO/arte/C-GIRA/instrumentos/01C-Pua-naranja-B-blanca-desgaste-leve-v05.png`. La v05 parte de la B blanca v03 y añade el mínimo desgaste de uso que pidió Marco. La v02 con rayo queda como antecedente.
+
+La Stratocaster roja ya estaba confirmada por Marco para I5 e I6 el 17/12 a las 11:43:33 de Argentina. Se sincronizaron el plan 07, el tablero y los planos I4–I6. El montaje 05b y la maqueta 06 siguen intactos.
+
+**Guardado local.** Se verificó la copia idéntica y el tablero regenerado. El validador no agregó avisos. Quedó pendiente el commit de 01C y 01D porque el entorno impidió crear `.git/index.lock`. Sin cambios en Unity.
+
+**Después de 02A**, se completó el piloto de I6 en 02B.
 
 ## Decisiones aprobadas · NO modificar sin indicación expresa de Marco
 
@@ -23,27 +173,45 @@ A pedido de Marco, los cuatro archivos de relevo de esta intro están en `/Users
 
 - Abrir en el intercomunicador. El chofer se burla de los números de Spotify y Cristian defiende a sus doce oyentes. Guardar la identidad de uno de ellos para el remate.
 - Hace seis meses, el Evento hizo que el mundo olvidara la música real. Explicitarlo antes de mostrar a Kelin Duma en todos los canales. Su canción simple y repetitiva sigue hasta el impacto del piano. Corte al golpe, doce cuadros de negro y radio policial.
-- El traslado es un trámite oficial. Muerte por piano, expediente, sello de Música, traslado incluido, funda negra, Kurt la retira, respuesta seca de Morrison sobre el reglamento, paneo del bar y bienvenida de Janis. Reservar para Janis el nombre Bar 27. El texto de la empleada y los tiempos siguen abiertos.
+- El traslado es un trámite oficial. Muerte por piano, expediente, sello de Música, traslado incluido, funda negra y llegada al Bar 27. Kurt retira la funda. Janis responde sobre el reglamento y luego le da la bienvenida durante el paneo. Reservar para Janis el nombre Bar 27. Mantener el texto A aprobado el 17/12/2026 para B5 e I3. Mantener la entrada aprobada del saludo sobre B6 y su final sobre I4.
 - Vida a cambio de recuperar la música. Reunir a La Babosa y grabar un tema **en vivo, con público e instrumentos reales**. Solo esa grabación difundida por radio puede devolver la memoria musical al mundo. Un disco de estudio no alcanza.
 - Cuatro giras, cero conciertos. Mostrar el miedo escénico sin mostrar a Cristian actuando en público. Mantener la excusa de la alerta de tsunami en La Pampa. No revelar la identidad del bajista, cómo reúnen público ni soluciones de los puzzles.
 - Conservar el reproche de Wipi por la mudanza, las guitarras y el alargue, «All green, bro» y su decisión de ir con Cristian. Después del afiche, pausa y confesión de Wipi en el living. Era uno de los doce. Dar tiempo a la reacción de Cristian.
 
 ### Imagen, banda e instrumentos
 
+- **01D, ensayo I5 v02.** Pose aprobada con anteojos negros y la Strato roja. Para I6, Marco indicó que Cristian se asoma sin anteojos, con miedo y sudor. Marco eligió I6 v02 frontal, con el público fuera de cuadro.
+
 - Rehacer los videos y las capturas de Unity. Se conservan diseños, fondos y voces aprobados. La maqueta orienta el ritmo y la actuación. Ningún clip viejo entra en la pista de imagen final.
 - **01A–01B, presente.** B2 de la comparativa v02 y tres vistas v01 aprobadas. Cristian tiene 44 años, pelo de B y atractivo de rockero, entre realismo y cartoon. Vive en piloto automático. Al recuperar la memoria en el bar cambia su mirada, conserva rostro y edad. Cine con proporciones naturales. Unity y sus sprites mantienen el aumento de cabeza del 15 % ya aplicado.
+- **01C, púa v05.** Naranja, B blanca con antenas y goteos, contorno negro y desgaste leve. Aprobada por Marco para I4, I5 e I6.
 - **01C, gira v05.** Cuatro poses y tres expresiones. Rostro de A y actuación de C de la v04. Afeitado, dientes juntos, shag rollinga oscuro, flequillo recto y laterales largos pegados a la cara. Más joven que la primera prueba de 33, sin fijar el año de gira. Campera negra abierta sin estrella, remera blanca lisa, jean roto y botas. Este vestuario se limita al tráiler.
 - Cristian canta y toca segunda guitarra, Frames primera guitarra, Jim batería y Axel bajo, de espaldas. Stratocaster roja y Telecaster negra, ambas con desgaste moderado tipo relic. **Strato roja en ensayo y telón.** La Tele en un soporte del garaje sigue siendo una sugerencia.
+- **03A, Axel v03 aprobado el 18/12/2026.** Torso desnudo, pantalones de cuero negro, pelo rubio con corte ochentoso en capas y rostro completamente oculto; bajo de cuatro cuerdas tobacco sunburst.
+- **03B, Garaje vacío v03 aprobado el 18/12/2026.** Base del taller de Jim vaciada, piso con suciedad leve, pocas botellas vacías a escala real y colillas apagadas (sin ceniceros), flyer de gira con fechas, poster «ROCK AND ROLL», posters de La Babosa y graffitis gastados.
+- **03B, Garaje banda v01 aprobado el 18/12/2026.** Escena completa en el garaje v03 con Frames (izquierda, Jazzmaster marfil), Cristian (centro, anteojos negros y Strato roja), Jim (fondo, gorra atrás, chaleco marrón, jeans claros rotos y batería bordó), Axel (derecha de espaldas, torso desnudo, pelo rubio tapando la cara, pantalones de cuero negro y bajo sunburst de 4 cuerdas), amplis, pedaleras, cables y la Telecaster negra relic en soporte.
 
 ### Sonido y producción
 
-- Mantener una voz por personaje según `$REPO/output/audio/voces.json`. Cristian usa Orus con Seed-VC y el chofer Charon filtrado por el intercom. Conservar tomas aprobadas. Wipi usa Andre «teasing B» sin modificar velocidad ni tono. Janis conserva la interpretación de `CLIP-M2_3D_1080p.mp4`. Comparar el saludo provisional de `CLIP-1.2` antes de cerrar continuidad.
+- **Sello de B5 aprobado en 02A-Bar-A-v06.mp4.** Conservar el nivel del golpe a los 1,59 s de la prueba (28,59 s de la intro), entre «Death by piano» y «Music Department».
+
+- **Empleada de Música, B5.** Mujer afrodescendiente de 50 años. Atiende fuera de campo. Usar Sharon Duvall de ElevenLabs, modelo `eleven_v4`, voz `hCLMtDrFPq4THEIO6zWf` registrada en `$REPO/output/audio/voces.json` para el diálogo A. La lectura genérica de Sarah se conserva únicamente como referencia de tiempos.
+
+- **02A v02 aprobada.** Conservar el murmullo y los silbidos de espera que se apagan hasta el silencio. El riff sigue siendo provisional. La aprobación no incluye cambios en el diálogo ni en los tiempos del bar.
+
+- Mantener una voz por personaje según `$REPO/output/audio/voces.json`. Cristian usa Orus con Seed-VC y el chofer Charon filtrado por el intercom. Conservar tomas aprobadas. Wipi usa Andre «teasing B» sin modificar velocidad ni tono. Janis conserva la interpretación de `CLIP-M2_3D_1080p.mp4`. La bienvenida de `CLIP-1.2` y «It’s policy» en la lectura A v06 están aprobadas.
 - Se aprobó extender hasta **1:50** y usar servicios pagos comparando precio y calidad. Probar primero en local. Proveedor, gasto concreto y duración definitiva del 07 siguen abiertos. Registrar intentos, costo y segundos útiles. Verificar derechos antes de publicar.
 
 ## Descartes y motivos
 
 | Dejar fuera | Por qué |
 | --- | --- |
+| Garaje vacío v01 | Botellas y ceniceros en escala gigante; Marco pidió quitar ceniceros, dejar pocas colillas y botellas vacías chicas a escala real y variar posters. Aprobada v03 el 18/12. |
+| Axel v01 y v02 (pelo castaño, campera de jean y jeans) | En v01 se veía parte del perfil en tres cuartos; en v02–v03 Marco pidió reemplazar campera, jeans y pelo castaño por torso desnudo, pantalones de cuero negro y pelo rubio con corte ochentoso. Aprobada v03 el 18/12. |
+| Pub v06 | El movimiento se concentraba a la derecha. Marco pidió el enojo de toda la sala, con chiflidos y objetos. Sustituido por v07 el 18/12. |
+| Morrison como voz de «It’s policy» en el guion y Sarah en las lecturas hasta v03 | Marco aclaró el 17/12 que Janis atiende a Cristian en el bar. Asignación corregida en v04. |
+| Sarah en las preguntas de Cristian de v02 | Era una lectura de tiempos. Marco detectó el cambio de voz. La versión v03 usa Orus con Seed-VC. |
+| Traslado B · «Delivery’s included» / «In a bag?» | Marco eligió el diálogo A el 17/12/2026. Conservar la comparación de 20 s. |
 | «Except for this guy» | La toma del televisor confundía a quién le quedaba memoria musical. |
 | SKIP AD y una letra ingeniosa sobre no sacarse la canción de la cabeza | El botón distraía del accidente y la frase contrariaba la música de plástico de Kelin. |
 | Golpe por detrás para llevarlo al bar | El traslado resultaba confuso. La funda ahora forma parte del procedimiento. |
@@ -51,6 +219,9 @@ A pedido de Marco, los cuatro archivos de relevo de esta intro están en `/Users
 | A como rostro base del presente y primeras pruebas de gira | Marco prefirió B2. Para el joven pidió menos edad aparente, sin barba y otro corte de pelo. |
 | B «Bromista» de gira v04, incluida su instrucción de generación | Cambiaba la cara y separaba los incisivos. No confundir con B2 del presente, aprobada. |
 | Estrella de la campera y estampa de la remera | Se quitaron para mantener continuidad entre tomas. |
+| Aplausos al final de 02A v01 | Cristian todavía no salió a escena. Marco pidió silbidos de impaciencia. Marco aprobó la prueba 02A v02. |
+| Ensayo y telón 01D v01 | Marco rechazó el paralelismo de levantar la púa en ambas tomas. El 17/12 pidió verlo tocar de verdad. I5 v02 e I6 v02 aprobados. |
+| Púa con B negra v04 | Marco descartó el negro pleno y prefirió la B blanca de la v03 con leve desgaste en la v05. |
 | Les Paul roja v01 | Marco aclaró cuáles son las guitarras de Cristian para este tráiler. No cambiar la ficha del juego. |
 | Plan 06 como método de producción | Reutilizaba video anterior. Marco pidió rehacer todos los videos y las capturas. |
 
@@ -64,14 +235,14 @@ Las rutas abreviadas están definidas en `ESTRUCTURA.md`.
 | Última maqueta visible | `$INTRO/revisiones/Doce-Oyentes-Maqueta-06.mp4`. 2:11, 3.144 cuadros. Incluye indicaciones internas y voces de referencia. |
 | Montaje editable vigente | `$MONTAJE/doce_oyentes - corte 05b.blend`, escena `Edit`. Export de 1:50, 2.640 cuadros. Preservar el original. Ambos MP4 se verificaron a 1920 × 1080 y 24 fps. |
 
-**Propuesta 07 en 27 planos.** Siete de IA, siete de Unity y trece de Blender. Objetivo de 2.640 cuadros a 24 fps, 1080p, audio inglés a 48 kHz, títulos EN y subtítulos ES.
+**Propuesta 07 en 28 planos.** Ocho de IA, siete de Unity y trece de Blender. Objetivo de 2.640 cuadros a 24 fps, 1080p, audio inglés a 48 kHz, títulos EN y subtítulos ES.
 
 | Tiempo propuesto | Acción |
 | --- | --- |
 | 00:00–00:27 | Intercom, mañana, Evento, Kelin y piano. |
 | 00:27–00:52 | Trámite, llegada al Bar 27, trato, púa y encargo de reunir a la banda. |
-| 00:52–01:09 | I5 ensayo, condición del vivo, cuatro giras, I6 bloqueo tras el telón, I7 Jim y tsunami. |
+| 00:52–01:09 | I5 ensayo, condición del vivo, cuatro giras, I5B público, I6 bloqueo tras el telón, I7 Jim y tsunami. |
 | 01:09–01:39 | Morgue, MP3 y rayo al parlante, regreso a Felipe Solá, Wipi, pista, taller e iglesia. |
 | 01:39–01:50 | Afiche, confesión de Wipi, sonrisa de Cristian y cierre. |
 
-**Pendientes posteriores.** 03A–B, banda, pelo de Jim, garaje y telón. 04A–C, elegir una sola versión del diálogo del bar, verificar voces de Janis, Jim y empleada, música, tomas restantes y living. 05A–B, dos capturas por acción G1–G7 y selección. 06A–B, variante nueva, mezcla, subtítulos, derechos, prueba narrativa, aprobación y exportación. El tablero detalla cada paso.
+**Pendientes posteriores.** 03B, revisar I5 v01A y v01B con Marco. Al elegir, registrar la toma elegida y sus 4 segundos útiles en el CSV. 04A–C, decidir la variante de la oferta y el encargo de 43 a 60 s, verificar a Jim y conservar las interpretaciones aprobadas de Janis, música, tomas restantes y living. 05A–B, dos capturas por acción G1–G7 y selección. 06A–B, variante nueva, mezcla, subtítulos, derechos, prueba narrativa, aprobación y exportación. El tablero detalla cada paso.

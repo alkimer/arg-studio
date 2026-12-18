@@ -11,12 +11,12 @@
 | 0–3 s | Tras las puertas, ficha con foto y piano. Sello de Música. Administrativa fuera de campo, de rutina. | Death by piano. Music Department. | Muerte por piano. Departamento de Música. |
 | 3–6 s | Cristian fuera de campo. La administrativa sigue trabajando. | How do I get there? / Transportation is included. | ¿Y cómo llego? / El traslado está incluido. |
 | 6–8 s | Tela sobre cámara al terminar «included». Negro, pasos, silla. Kurt retira la funda. | — | — |
-| 8–11 s | Cristian mira la funda. Morrison responde con absoluta seriedad. | Was the bag really necessary? / It’s policy. | ¿Era necesaria la bolsa? / Es el reglamento. |
+| 8–11 s | Ya en la mesa del Bar 27, Cristian mira la funda. Janis responde con absoluta seriedad desde fuera de cuadro. | Was the bag really necessary? / It’s policy. | ¿Era necesaria la bolsa? / Es el reglamento. |
 | 11–14 s | Media pausa. Desde los ojos de Cristian, paneo hacia la barra y la rockola. Crujido. | What is this place? | ¿Qué es este lugar? |
 | 14–19 s | Volvemos a la mesa. Janis lo recibe con orgullo pese a la ruina. | Welcome to Bar 27. Home of the rockers who died at 27. | Bienvenido al Bar 27. Acá vivimos los rockeros que murieron a los 27. |
 | 19–25 s | Morrison se inclina hacia Cristian. Entra la oferta original. | We’ll give you your life back. In return, give real music back to the world. | Te devolvemos la vida. A cambio, devolvele la música real al mundo. |
 
-Retomar el pedido de Hendrix de reunir a La Babosa, el ensayo y la condición de grabar en vivo con público. Conservar la explicación de Janis sobre recuperar la memoria. La frase de la administrativa y los tiempos son de trabajo. El deterioro se ve en el paneo, sin otra réplica de Cristian.
+Retomar el pedido de Hendrix de reunir a La Babosa, el ensayo y la condición de grabar en vivo con público. Conservar la explicación de Janis sobre recuperar la memoria. Marco aprobó el 17/12/2026 el diálogo A del traslado de la tabla y la voz de Sharon Duvall para la administrativa. En la lectura A v06 del plan 07 están aprobadas la voz de Janis y la bienvenida entre 38,46 y 43,25 s de la intro. La tabla conserva los tiempos relativos de la propuesta anterior. El deterioro se ve en el paneo, sin otra réplica de Cristian.
 
 # Doce oyentes · corte 05b
 

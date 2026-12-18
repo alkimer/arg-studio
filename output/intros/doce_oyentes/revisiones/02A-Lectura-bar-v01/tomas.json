@@ -1,0 +1,12 @@
+{
+  "uso": "Lectura provisional A y B. Sarah. Sin asignación de voz a personajes.",
+  "voice_id": "EXAVITQu4vr4xnSDxMaL",
+  "model_id": "eleven_v4",
+  "prompt": "[matter-of-fact] Death by piano. Music Department.\n[short pause] [confused] How do I get there?\n[short pause] [dryly] Transportation is included.\n[pause] [incredulous] Was the bag really necessary?\n[short pause] [deadpan] It's policy.\n[long pause] [matter-of-fact] Death by piano. Music Department.\n[short pause] [confused] How do I get there?\n[short pause] [dryly] Delivery's included.\n[pause] [incredulous] In a bag?\n[short pause] [deadpan] It's policy.",
+  "flow": "LKfyC3GHdgkYWBsTpVnJ",
+  "tomas": {
+    "guia1.mp3": "2FZKT5J35vVD0KMfvkkA",
+    "guia2.mp3": "nq02jq7gonHojpPQ1BXU"
+  },
+  "creditos_estimados": 455
+}

@@ -1,0 +1,35 @@
+{
+  "node_type": "sfx",
+  "model_id": "eleven_text_to_sound_v2",
+  "context": "Short impatient crowd effect. No dialogue or applause.",
+  "prompt": "4 seconds of sound from inside a small packed rock pub: a nearby restless group of 20 adult men and women booing a late band, a couple of angry overlapping wordless yells, one loud human whistle in the distance, impatient human voices, dry close perspective. Raw natural sound, no intelligible words, no applause, no clapping, no music, no stadium reverb.",
+  "flow_id": "8Wbpe1uszbWYpZyiCeDS",
+  "coste_estimado_usd": 0.02,
+  "creditos": 100,
+  "tomas": [
+    {
+      "archivo": "pub-1.mp3",
+      "generation_id": "jBfLeSh1iseApLScixPV",
+      "duracion_s": 1,
+      "uso": "Descartada, ruido breve sin voces claras"
+    },
+    {
+      "archivo": "pub-2.mp3",
+      "generation_id": "oGNh5vU4oGbZRDIuKuYv",
+      "duracion_s": 1,
+      "uso": "Grito superpuesto"
+    },
+    {
+      "archivo": "pub-3.mp3",
+      "generation_id": "HSpDiveFEeRdOp3EtLHa",
+      "duracion_s": 1,
+      "uso": "Grito superpuesto"
+    },
+    {
+      "archivo": "pub-4.mp3",
+      "generation_id": "6wAWAWodCDdRxnslmG6R",
+      "duracion_s": 1,
+      "uso": "Grito superpuesto"
+    }
+  ]
+}

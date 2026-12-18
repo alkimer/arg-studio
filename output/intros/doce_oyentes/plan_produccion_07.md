@@ -1,8 +1,8 @@
 # Doce oyentes · Producción desde cero · Propuesta 07
 
-🟡 Propuesta del 17/12/2026. No cambia el canon ni el montaje vigente. [Planilla de rodaje](Doce-Oyentes-07-Planos.csv) · [PDF](Doce-Oyentes-07-Plan.pdf)
+🟡 Propuesta actualizada el 18/12/2026. No cambia el canon ni el montaje vigente. [Planilla de rodaje](Doce-Oyentes-07-Planos.csv) · [PDF](Doce-Oyentes-07-Plan.pdf)
 
-27 planos · 7 de IA (28 s) · 7 de Unity (21 s) · 13 de Blender (61 s) · 110 s a 24 fps.
+28 planos · 8 de IA (30 s) · 7 de Unity (21 s) · 13 de Blender (59 s) · 110 s a 24 fps.
 
 ## 01 · Doce oyentes
 
@@ -14,11 +14,13 @@ Abrir con una cifra que da vergüenza. Cerrar con uno de esos doce oyentes mirá
 
 ### Qué se produce desde cero
 
-Se rehacen 7 planos de IA (28 s), 7 capturas de Unity (21 s) y 13 composiciones en Blender (61 s). La maqueta 06 sirve para comparar actuación y ritmo. Se reutilizan diseños, fondos, voces aprobadas y composiciones nuevas dentro del mismo corte. Ningún clip viejo entra en la pista de imagen final.
+El desglose incluye 8 planos de IA (30 s), 7 capturas de Unity (21 s) y 13 composiciones en Blender (59 s). La maqueta 06 sirve para comparar actuación y ritmo. Se reutilizan diseños, fondos, voces aprobadas y composiciones nuevas dentro del mismo corte. Ningún clip viejo entra en la pista de imagen final.
 
 ### Primer día
 
-Preparar dos retratos del mismo Cristian de gira. Sonríe en el ensayo y se paraliza tras el telón. Montarlos con un compás de guitarra, ruido de público y silencio. Si se entiende el miedo sin leer una placa, vale la pena animarlo.
+**Prueba 02B aprobada el 18/12.** [Pub y telón v07](revisiones/02B-Pub-y-telon-v07.mp4) conserva 2 s de público enojado y 3 s de I6. [Prueba con ensayo fijo](revisiones/02B-Ensayo-pub-telon-v07.mp4). El ensayo animado de I5 se revisa por separado.
+
+**Distribución aprobada el 18/12.** La condición y las cuatro giras duran dos segundos cada una. Janis habla de 00:56 a 01:00. El plano del pub y el primer plano de Cristian ocupan los cinco segundos siguientes, sin mover la entrada de Jim.
 
 ## 02 · Qué cambia y por qué
 
@@ -30,11 +32,11 @@ La pausa de Cristian después de la cargada del chofer vende el personaje. Conse
 
 ### 00:35–00:56   /   Hacer funcionar el trámite
 
-La cartelera de voces pendientes ocupa el lugar del gag. Convertir la caída del piano en el golpe del sello. La empleada sigue atendiendo sin levantar la vista. Cortar a negro con la funda. La pregunta sobre la bolsa recibe una respuesta seca y el bar aparece por la mirada de Cristian.
+La cartelera de voces pendientes ocupa el lugar del gag. Convertir la caída del piano en el golpe del sello. La empleada sigue atendiendo sin levantar la vista. Cortar a negro con la funda. Cuando Cristian pregunta por la bolsa ya está en el Bar 27. Janis le responde con sequedad. El paneo sigue la mirada de Cristian.
 
 ### 01:05–01:25   /   Hacer visible el miedo
 
-Las placas de ensayo y telón anuncian lo que falta. Reemplazarlas por un mismo gesto. Cristian levanta la púa para arrancar en la sala. Detrás del telón levanta la misma mano y no puede bajarla. El chiste de Jim llega cuando ya lo entendimos.
+Cristian toca la Strato con anteojos negros en el garaje. Tras el telón se asoma sin anteojos y transpira de miedo. El chiste de Jim llega cuando ya entendimos el miedo. ⚫ Marco descartó el recurso de levantar la púa dos veces porque prefiere verlo tocar.
 
 ### 01:28–02:11   /   Recuperar el ritmo
 
@@ -68,31 +70,35 @@ Propuesta de vestuario para la gira. El Evento ocurrió hace seis meses. El recu
 
 [Hoja de poses y expresiones v05](arte/C-GIRA/v05/01C-Cristian-rockero-poses-y-expresiones-v05.png). Marco eligió combinar el rostro de A con los gestos de C y simplificar el vestuario de gira para los planos I5 e I6. Marco aprobó la hoja v05 el 17/12/2026.
 
+Referencias del ensayo · [Variante con anteojos v06](arte/C-GIRA/v06/01C-Cristian-poses-anteojos-negros-v06.png) y [ensayo I5 v02](arte/C-GIRA/01D/v02/01D-I5-Cristian-tocando-Strato-anteojos-v02.png). Marco aprobó la pose de Cristian para el ensayo.
+
 Referencias v04 · [A · El cómplice](arte/C-GIRA/v04/01C-Cristian-A-Complice-poses-v04.png) · [C · El tímido](arte/C-GIRA/v04/01C-Cristian-C-Timido-poses-v04.png).
 
 ⚫ Variante B de actuación v04 descartada por Marco. Cambiaba la cara y separaba los incisivos. Mantener la identidad al variar el gesto y conservar la dentadura sin esa separación.
 
 [Hoja de gira v03 · sin barba y con laterales más largos](arte/C-GIRA/v03/01C-Cristian-rockero-sin-barba-laterales-largos-v03.png). Anterior · [Hoja de gira v02 · flequillo más recto y rostro más joven](arte/C-GIRA/v02/01C-Cristian-rockero-flequillo-recto-cuatro-vistas-v02.png). Antecedente · [Hoja de gira v01 · 33 años, cuatro vistas y tres primeros planos](arte/C-GIRA/v01/01C-Cristian-rockero-33-cuatro-vistas-y-expresiones-v01.png). Consultar el tablero para ver su estado.
 
-Rostro afeitado. Shag oscuro con flequillo rollinga recto y marcado, laterales más largos y pegados a la cara, capas desparejas, inspirado en el indie y garage de los 2000 con aire de los 70. Desenfrenado en el ensayo, paralizado tras el telón. Para este tráiler, campera negra abierta sin estrella, remera blanca lisa sin letras, jean roto y botas. La ficha de juego conserva su vestuario. La púa entre índice y pulgar conecta la toma segura y la del pánico. Marco confirmó una Stratocaster roja y una Telecaster negra con desgaste moderado tipo relic. Evitar el cuerpo de la guitarra en el piloto.
+Rostro afeitado. Shag oscuro con flequillo rollinga recto y marcado, laterales más largos y pegados a la cara, capas desparejas, inspirado en el indie y garage de los 2000 con aire de los 70. Desenfrenado en el ensayo, paralizado tras el telón. Para este tráiler, campera negra abierta sin estrella, remera blanca lisa sin letras, jean roto y botas. La ficha de juego conserva su vestuario. Marco confirmó una Stratocaster roja y una Telecaster negra con desgaste moderado tipo relic. Evitar el cuerpo de la guitarra en el piloto.
 
-[Guitarras de Cristian v02](arte/C-GIRA/instrumentos/01C-Stratocaster-roja-y-Telecaster-negra-relic-v02.png). 🟡 Propuesta para I5 e I6 · Strato roja en ambas tomas. Tele negra en el garaje.
+[Guitarras de Cristian v02](arte/C-GIRA/instrumentos/01C-Stratocaster-roja-y-Telecaster-negra-relic-v02.png). Marco eligió la Stratocaster roja para el ensayo (I5) y el telón (I6). 🟡 La Telecaster negra en un soporte del garaje sigue como propuesta.
 
 ⚫ [Propuesta de guitarra y púa v01](arte/C-GIRA/instrumentos/01C-Guitarra-Les-Paul-roja-y-pua-naranja-v01.png). La Les Paul queda superada por la aclaración del autor.
 
-🟡 La púa propuesta toma el naranja y el rayo del marcador del mapa. Mostrar el dibujo en el inserto de I4 y dejar que asome el borde naranja en I5 e I6. Pendiente de Marco.
+**Aprobada por Marco** · [Púa naranja con la B blanca de La Babosa y desgaste leve · v05](arte/C-GIRA/instrumentos/01C-Pua-naranja-B-blanca-desgaste-leve-v05.png). Marco prefirió la B blanca de la v03 y pidió un poco de desgaste en la tinta. Mostrar la B en el inserto de I4. En I5 se usa la púa al tocar. El rayo v02 queda como antecedente. ⚫ Marco descartó la B negra v04 porque prefiere la blanca.
 
 ### F-GIRA   /   Frames, primera guitarra
+
+**[Hoja de Frames v02](arte/F-GIRA/v02/03A-Frames-gira-v02.png) aprobada el 18/12.** Marco pidió un rostro algo más joven, afeitado y con ojos avellana, mezcla de marrón y verde oliva. [Comparar con v01](arte/F-GIRA/v01/03A-Frames-gira-v01.png). La hoja usa una guitarra tipo Jazzmaster marfil con golpeador carey.
 
 Partir de frames-full-body-v5-mod-cut.png. Delgado, más bajo que Jim, sin barba. Alargar el pelo negro en los laterales y la nuca conservando el flequillo. Cuero entallado, remera negra y jean gris gastado. Clavar el primer acorde mirando a Cristian, hombro izquierdo hacia cámara.
 
 ### J-GIRA   /   Jim, batería
 
-Partir de JIM FULL BODY.png y la vista sentada. Mantener cara, complexión y gorra clara hacia atrás. Chaleco de cuero, remera blanca sin mangas y jean roto. La ficha actual lo describe pelado. Probar la melena de gira bajo la gorra en un dibujo alternativo antes de fijarla. Dos baquetas, una suspendida al oír la excusa.
+Partir de JIM FULL BODY.png y la vista sentada. Mantener cara, complexión y gorra clara hacia atrás. Chaleco de cuero, remera blanca sin mangas y jean azul claro lavado con roturas. La ficha actual lo describe pelado. [Comparación v01](arte/J-GIRA/v01/03A-Jim-gorra-rapado-y-melena-v01.png). Marco eligió la melena de la derecha bajo la gorra para la gira. [Retrato v03 aprobado por Marco el 18/12](arte/J-GIRA/v03/03A-Jim-ojos-verdes-v03.png). Jim aparece afeitado, unos años más joven y con ojos más verdes que en [v02](arte/J-GIRA/v02/03A-Jim-melena-afeitado-v02.png). Dos baquetas, una suspendida al oír la excusa. [Hoja v05 aprobada por Marco el 18/12](arte/J-GIRA/v05/03A-Jim-bateria-jeans-claros-v05.png). Conservar la batería bordó con aros cromados de la hoja para I5 e I7.
 
 ### A-GIRA   /   Axel, bajo
 
-Espalda o tres cuartos posterior. Pelo largo tapando la nuca, campera oscura mate, jean lavado, bajo de cuatro cuerdas en diagonal. Diseñar solo los ángulos que entran al ensayo. La cara queda fuera de campo en las referencias y en todo el plano.
+Espalda o tres cuartos posterior. Pelo largo rubio con corte ochentoso en capas tapando la nuca y el rostro, torso desnudo, pantalones de cuero negro, bajo de cuatro cuerdas en diagonal. Diseñar solo los ángulos que entran al ensayo. La cara queda fuera de campo en las referencias y en todo el plano. [Hoja v03 aprobada por Marco el 18/12](arte/A-GIRA/v03/03A-Axel-bajo-v03.png) (antecedente con campera y jeans en [v02](arte/A-GIRA/v02/03A-Axel-bajo-v02.png)). En espera, de espaldas. Al tocar, en tres cuartos posterior y con la melena rubia por delante del rostro.
 
 ## 05 · Las hojas que hacen falta
 
@@ -100,7 +106,7 @@ Aprobar primero el dibujo más riesgoso. El objetivo de una hoja de poses es pod
 
 ### 01   /   Cristian, una hoja de actuación
 
-En una fila ubicar el gesto neutro, la sonrisa privada y el bloqueo. Abajo, plano medio de ensayo, mano con púa en alto y retroceso detrás del telón. En ambos planos mantener la cámara del mismo lado, la misma mano y el mismo hombro iluminado. Guardar la púa como objeto separado.
+En el ensayo mostrar el cuerpo entero, una pierna flexionada, el torso inclinado hacia atrás y el mástil casi vertical. Para el telón mostrar los ojos de Cristian mientras espía al público sin anteojos. Mantener la púa como objeto separado.
 
 ### 02   /   La banda, una hoja de escala y otra de acción
 
@@ -148,7 +154,7 @@ Rueda que escapa de la carga policial. Piano cuesta abajo. Corte a negro al golp
 
 ### 00:27–00:33    B5    /    Blender
 
-Abrir puertas sobre el expediente. El sello MUSIC DEPARTMENT cae como el piano. La funda negra tapa cámara. Leer causa y destino. Empleada fuera de campo.
+Abrir puertas sobre el expediente. El sello MUSIC DEPARTMENT cae como el piano. Conservar el nivel del golpe contra el formulario aprobado en la lectura A v06, a los 1,59 s de la prueba. La funda negra tapa cámara. Leer causa y destino. Empleada fuera de campo.
 
 ## 07 · El precio de volver
 
@@ -156,11 +162,11 @@ El bar ofrece una segunda oportunidad. El ensayo muestra por qué lo eligieron. 
 
 ### 00:33–00:37    I3    /    IA
 
-Pasos y silla. Desde el hombro de Cristian, retiran la funda una sola vez. Él la mira. Respuesta seca fuera de cuadro. Tela opaca. Sin manos atravesando la cara.
+Pasos y silla. Desde el hombro de Cristian vemos cómo Kurt le retira la funda en la mesa del Bar 27. Cristian la mira y pregunta. Janis responde fuera de campo. Tela opaca. Sin manos atravesando la cara.
 
 ### 00:37–00:43    B6    /    Blender
 
-La mirada descubre el Bar 27. Recorrer vasos vacíos, rockola rota y cartel. Janis lo recibe desde fuera de campo. El letrero se lee antes de terminar la bienvenida.
+La mirada descubre el Bar 27. Recorrer vasos vacíos, rockola rota y cartel. Janis lo recibe desde fuera de campo. El letrero se lee antes de terminar la bienvenida. Janis empieza a los 38,46 s y se la sigue oyendo seis cuadros después del corte a I4.
 
 ### 00:43–00:49    I4    /    IA
 
@@ -172,23 +178,39 @@ La aguja de un vúmetro despierta. El nombre LA BABOSA aparece en un estuche. En
 
 ### 00:52–00:56    I5    /    IA
 
-Ensayo vacío. Los cuatro entran juntos. Cristian canta y se vuelve hacia Frames sonriendo. Dos guitarras, un bajo y una batería. Axel de espaldas.
+Ensayo sin público. Cristian toca la Stratocaster roja con anteojos negros, inclinado hacia atrás. La pose individual v02 está aprobada. Para el plano de banda conservar dos guitarras, un bajo y una batería, con Axel de espaldas.
 
-### 00:56–01:00    B8    /    Blender
+**I5 en revisión · 18/12** · [A · Plano general](revisiones/03B-I5-Ensayo-v01A.mp4) y [B · Cortes al riff](revisiones/03B-I5-Ensayo-v01B.mp4) comparten una toma de 96 cuadros y el mismo riff guía local de 120 BPM. B acerca a Jim en el cuadro 33, a Cristian en el 48 y vuelve al general en el 72. [Ficha y fuentes](revisiones/03B-I5-v01/Revision.md).
 
-Cortar el riff en seco. RECORD IT LIVE. Luego IN FRONT OF AN AUDIENCE. Sobre el micrófono vacío entra el primer murmullo. Leer la condición mientras Janis explica lo que se juega.
+### 00:56–00:58    B8    /    Blender
 
-### 01:00–01:02    B9    /    Blender
+Cortar el riff en seco. Mostrar RECORD IT LIVE. e IN FRONT OF AN AUDIENCE. en dos líneas simultáneas sobre el micrófono vacío. La voz de Janis continúa durante B9.
 
-Utilitario de gira en la ruta pampeana. Cuatro sellos sobre el mapa. FOUR TOURS. El último golpe se convierte en un latido.
+### 00:58–01:00    B9    /    Blender
+
+Utilitario de gira en la ruta pampeana. Cuatro sellos sobre el mapa. FOUR TOURS. El último sello da paso al público cuando termina la frase de Janis.
+
+### 01:00–01:02    I5B    /    IA y composición local
+
+**Plano general aprobado.** Usar los primeros 48 cuadros de [02B v07](revisiones/02B-Pub-y-telon-v07.mp4). El público chifla, agita los brazos y tira papeles, botellas y una lata hacia el escenario. Cristian espía entre los pliegues del telón. Conservar el sonido continuo hasta el silencio de I6. Sin placas sobre el pub.
 
 ### 01:02–01:05    I6    /    IA
 
-Primer plano tras el telón. Ve un mar de luces, deja de respirar y retrocede. ZERO SHOWS solo después de la reacción. Contrastar su mirada con la sonrisa del ensayo. Jamás lo vemos actuar en público.
+**Animación aprobada en 02B v07 el 18/12** · Conservar los cuadros 0–71 de la toma de I6 y la transición de los chiflidos al silencio.
+
+**Actuación aprobada por Marco · [Frontal v02](arte/C-GIRA/01D/v02/01D-I6-Cristian-telon-entreabierto-sin-anteojos-v02.png).** Sin anteojos y transpirando, Cristian aprieta el telón y espía por la abertura. Se paraliza al oír los silbidos impacientes del público que espera que salga. Evitar aplausos. La sala y la guitarra quedan fuera de cuadro. ZERO SHOWS solo después de la reacción. Jamás lo vemos actuar en público.
+
+[Alternativa conservada · v03 desde bambalinas](arte/C-GIRA/01D/v03/01D-I6-Cristian-panico-entre-bambalinas-v03.png). Marco prefirió el primer plano frontal para I6.
 
 ### 01:05–01:09    I7    /    IA
 
-Jim frena la cuenta, incrédulo. Al oír «tsunami», cortar al micrófono solo. El golpe de la baqueta se vuelve un chasquido eléctrico. La excusa no se lee antes de oírse. Dejar «La Pampa» sobre el vacío.
+[Contraplano v03](arte/I7/v03/03B-I7-Banda-tras-el-telon-v03.png). El mismo pub de La Pampa visto desde adentro del escenario. Tras asomarse en I6, Cristian se vuelve hacia sus compañeros sin soltar la tela. Transpira, sigue sin anteojos y no puede salir. Jim detiene la cuenta frente a la batería. Axel de espaldas y Frames con la guitarra esperan su señal. Detrás de Cristian, una rendija deja ver al público. No revelamos la excusa antes de oírla. La voz de Jim remata «La Pampa» sobre el micrófono solo del otro lado del telón.
+
+**Montaje v03B aprobado por Marco el 18/12** · [Secuencia de 9 s](revisiones/03B-Pub-tras-el-telon-v03B.mp4) · [I7 de 4 s](revisiones/03B-I7-v03/B/03B-I7-Tras-el-telon-v03B.mp4). Mantener a la banda 47 cuadros hasta que Jim termine «A tsunami warning?». Cortar al micrófono con el chasquido en el cuadro 1607 del plan. Los 49 cuadros restantes cubren «Cristian, we’re in La Pampa!». La [v03A](revisiones/03B-Pub-tras-el-telon-v03A.mp4) cortaba antes de terminar la pregunta. La referencia de montaje es v03B.
+
+**Animación v04 aprobada por Marco el 18/12** · [Secuencia de 9 s](revisiones/03B-Pub-tras-el-telon-v04.mp4) · [I7 de 4 s](revisiones/03B-I7-Tras-el-telon-v04.mp4). Cristian se repliega, mira al baterista y termina con los ojos bajos. Jim levanta la ceja y articula la pregunta. Frames reacciona y Axel sigue de espaldas. Los cambios se limitan a los primeros 47 cuadros de I7. Se conservan la mezcla y los subtítulos de v03B.
+
+**Antecedentes** · Marco aprobó el remate de [v01](revisiones/03B-Pub-telon-y-Jim-v01.mp4). [V02](revisiones/03B-Pub-telon-y-Jim-v02.mp4) ensayaba el gesto de Jim. El 18/12 Marco corrigió la ubicación de I7 porque el taller de Jim está en Felipe Solá, provincia de Buenos Aires. Reservar el garaje para I5.
 
 ## 08 · El juego y la promesa
 
@@ -240,7 +262,7 @@ Cierre sobre negro. #SAVETHEMUSIC. Un único clic del intercom. Último cuadro 2
 
 ## 09 · La burocracia del cielo
 
-Tiempos orientativos en minutos y segundos. Conservar el tono seco de las tomas existentes. La administrativa puede seguir sellando expedientes mientras contesta. El sonido de la tela cuenta el viaje.
+Tiempos orientativos en minutos y segundos. Conservar el tono seco de las tomas existentes. Marco aprobó el diálogo A de 00:27 a 00:37 el 17/12/2026. La administrativa puede seguir sellando expedientes mientras contesta. El sonido de la tela cuenta el viaje.
 
 ### 00:00–00:06  /  Chofer
 
@@ -278,7 +300,7 @@ Transportation is included.  /  El traslado está incluido.
 
 Was the bag really necessary?  /  ¿Era necesaria la bolsa?
 
-### 00:36–00:37  /  Morrison
+### 00:36–00:37  /  Janis
 
 It’s policy.  /  Es el reglamento.
 
@@ -286,7 +308,7 @@ It’s policy.  /  Es el reglamento.
 
 What is this place?  /  ¿Qué es este lugar?
 
-### 00:39–00:43  /  Janis
+### 00:38,46–00:43,25  /  Janis
 
 Welcome to Bar 27. Home of the rockers who died at 27.  /  Bienvenido al Bar 27. Acá vivimos los rockeros que murieron a los 27.
 
@@ -294,7 +316,7 @@ Welcome to Bar 27. Home of the rockers who died at 27.  /  Bienvenido al Bar 27.
 
 Dar a la placa de los 56 s su propio tiempo de lectura. Adelantarla sobre el último acorde si compite con Janis. La frase de Wipi queda sola, sin canción debajo.
 
-### 00:43–00:49  /  Oferta
+### 00:43,50–00:49  /  Morrison · Oferta
 
 We’ll give you your life back. In return, give real music back to the world.  /  Te devolvemos la vida. A cambio, devolvele la música real al mundo.
 
@@ -302,7 +324,7 @@ We’ll give you your life back. In return, give real music back to the world.  
 
 Reunite your old rock band. Record a rock song.  /  Reuní a tu vieja banda. Grabá un tema de rock.
 
-### 00:56–01:00  /  Placa
+### 00:56–00:58  /  Placa en dos líneas
 
 RECORD IT LIVE. IN FRONT OF AN AUDIENCE.  /  Grábenlo en vivo. Con público.
 
@@ -310,9 +332,13 @@ RECORD IT LIVE. IN FRONT OF AN AUDIENCE.  /  Grábenlo en vivo. Con público.
 
 Then the whole world will remember real music again.  /  Así el mundo entero volverá a recordar la música real.
 
-### 01:00–01:05  /  Placas
+### 00:58–01:00  /  Placa de gira
 
-FOUR TOURS. ZERO SHOWS.  /  Cuatro giras. Cero conciertos.
+FOUR TOURS.  /  Cuatro giras.
+
+### 01:02–01:05  /  Placa al final de I6, después de la reacción
+
+ZERO SHOWS.  /  Cero conciertos.
 
 ### 01:05–01:09  /  Jim
 
@@ -352,11 +378,11 @@ La versión de trabajo conserva las interpretaciones disponibles. Esta variante 
 
 ### Continuidad de voces
 
-Cristian lleva el tratamiento Orus y Seed-VC registrado. Chofer, Charon filtrado por el intercom. Wipi, Andre «teasing B», conservar las dos tomas sin alterar tono ni velocidad. Jim, J Thomas, aún sujeto a escucha. La empleada necesita prueba. Mantener audio original de oferta, encargo y radio cuando corresponda.
+Cristian lleva el tratamiento Orus y Seed-VC registrado. Chofer, Charon filtrado por el intercom. Wipi, Andre «teasing B», conservar las dos tomas sin alterar tono ni velocidad. Jim, J Thomas, aún sujeto a escucha. La empleada es una mujer afrodescendiente de 50 años. Se oye fuera de campo, con el tono rutinario de quien sigue sellando expedientes. Marco aprobó la voz de Sharon Duvall (ElevenLabs, eleven_v4) el 17/12/2026. Usar la toma 1 de 02A-Empleada-v01 como referencia para el diálogo A. Mantener audio original de oferta, encargo y radio cuando corresponda.
 
 ### Dos pruebas de sonido antes del montaje
 
-Comparar el saludo de Janis en CLIP-1.2 con la referencia elegida CLIP-M2_3D. No sustituirla por Tank. Si no empatan, usar el cartel BAR 27 y la voz preferida donde esté disponible. Verificar los tiempos con voces reales, dar aire al trámite y quitar primero esperas o un cambio de canal.
+Conservar la respuesta y el saludo aprobados de Janis en v06. Para su explicación posterior mantener CLIP-M2_3D. Verificar los tiempos con voces reales, dar aire al trámite y quitar primero esperas o un cambio de canal.
 
 ### Música
 
@@ -394,7 +420,11 @@ Precios de lista consultados el 17/12/2026. Se paga por la salida generada, incl
 
 Con Wan 3.0 en Higgsfield a 720p desde imagen, 4 × USD 0,075 = USD 0,30 por intento. Dos intentos cuestan USD 0,60. El mismo ensayo en Flow con Omni a 720p cuesta 12 créditos por salida de 4 s, 24 en dos intentos. Mantener los saldos separados. [3–6]
 
-### Siete tomas   /   28 segundos útiles
+### Plano adicional I5B   /   2 segundos útiles aprobados
+
+Las tres generaciones del pub v04, v06 y v07 suman unos USD 0,84. El piloto I6 suma otros USD 0,28. Total estimado de video en 02B, USD 1,12. No volver a generar estos dos planos.
+
+### Estimación inicial de I1 a I7   /   28 segundos útiles, sin I5B
 
 Duraciones de salida para I1 a I7, en orden, de 4, 5, 5, 7, 5, 4 y 5 segundos. Una ronda suma 35 s. En Higgsfield, una ronda a 720p cuesta USD 2,63. Dos rondas completas suman USD 5,25. Una ronda adicional a 1080p agrega USD 5,25. Solo imágenes de entrada, sin video de referencia. [3–4]
 
@@ -420,7 +450,7 @@ Una sesión. Seleccionar cara y perfil de cine de los videos de referencia. Dibu
 
 ### 02   /   Fijar el contraste
 
-Una sesión. Montar los dos dibujos con el mismo golpe de púa y la entrada del público. Hacer una lectura provisional del guion con cronómetro. Si el cambio se entiende sin placas, recién entonces probar I6.
+Marco aprobó la [prueba 02A v02](revisiones/02A-Ensayo-y-telon-v02.mp4) con el riff provisional, el murmullo, los silbidos de espera y el silencio final. En la [lectura A v06](revisiones/02A-Bar-A-v06.mp4) se escucha a Janis responder a Cristian y darle la bienvenida. Marco aprobó el enlace y el ritmo de la bienvenida. 02A cerrado.
 
 ### 03   /   Completar la gira y las locaciones
 
@@ -428,7 +458,7 @@ Dos o tres sesiones. Derivar a Frames, Jim y Axel. Aprobar el garaje vacío, la 
 
 ### 04   /   Cerrar la voz y el resto de la imagen
 
-Dos o tres sesiones. Elegir la versión de diálogo según las tomas disponibles. Montar intercom, mañana, accidente y trámite. Preparar I1 a I4 después de escuchar las voces. Componer B10 y B12 juntos. Revisar identidad antes de agregar luz o efectos.
+Dos o tres sesiones. Elegir la versión de 43 a 60 s según las tomas disponibles. Conservar el diálogo A del traslado. Montar intercom, mañana, accidente y trámite. Preparar I1 a I4 después de escuchar las voces. Componer B10 y B12 juntos. Revisar identidad antes de agregar luz o efectos.
 
 ### 05   /   Grabar y editar el juego
 

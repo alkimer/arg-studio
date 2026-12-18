@@ -232,6 +232,18 @@
       "estado": "referencia histórica, sin ID reproducible. Usar el audio original.",
       "referencia": "intro_media/CLIP-M1_3C_1080p.mp4"
     },
+    "doce_oyentes_empleada": {
+      "nombre": "Empleada de Música · Doce oyentes · B5",
+      "estado": "Voz aprobada por Marco el 17/12/2026. Diálogo A aprobado. Transportation is included.",
+      "proveedor": "ElevenLabs",
+      "voz": "Sharon Duvall",
+      "modelo": "eleven_v4",
+      "voice_id": "hCLMtDrFPq4THEIO6zWf",
+      "generation_id": "AcE3cJrPi2pvDbBpJEsA",
+      "referencia": "output/intros/doce_oyentes/revisiones/02A-Empleada-v01/Empleada-1.mp3",
+      "perfil": "Mujer afrodescendiente de 50 años. Inglés de EE. UU. Atención de rutina fuera de campo.",
+      "prueba": "output/intros/doce_oyentes/revisiones/02A-Empleada-v01/Empleada-AB-v01.mp4"
+    },
     "policia_radio": {
       "nombre": "Policía por radio",
       "estado": "referencia histórica, sin ID reproducible. Usar el audio original.",

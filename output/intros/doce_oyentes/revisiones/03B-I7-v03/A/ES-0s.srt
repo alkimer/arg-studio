@@ -1,0 +1,7 @@
+1
+00:00:01,042 --> 00:00:01,920
+¿Alerta de tsunami?
+
+2
+00:00:02,000 --> 00:00:03,980
+¡Cristian, estamos en La Pampa!

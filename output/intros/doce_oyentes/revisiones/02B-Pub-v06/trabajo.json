@@ -1,0 +1,38 @@
+{
+  "id": "v1_ChdOZ3dsYTdDWElyYlQwX2dQdV8tc3dBTRIXTmd3bGE3Q1hJcmJUMF9nUHVfLXN3QU0",
+  "status": "completed",
+  "model": "gemini-omni-1.2-flash",
+  "usage": {
+    "total_tokens": 25077,
+    "total_input_tokens": 1360,
+    "input_tokens_by_modality": [
+      {
+        "modality": "image",
+        "tokens": 1100
+      },
+      {
+        "modality": "text",
+        "tokens": 260
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 23168,
+    "output_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 23168
+      }
+    ],
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 549,
+    "initial_input_tokens": 1360
+  },
+  "created": "2026-12-18T10:34:51Z",
+  "updated": "2026-12-18T10:34:51Z",
+  "formato": {
+    "type": "video",
+    "resolution": "720p",
+    "duration": "4s",
+    "aspect_ratio": "16:9"
+  }
+}
