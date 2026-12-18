@@ -1,15 +1,23 @@
 # INTRO-12 OYENTES · Estado de continuidad
 
-Fecha y hora: 2026-12-18 16:31:34 -0300
+Fecha y hora: 2026-12-18 16:57:34 -0300
 IA anterior: ChatGPT
-Foco actual: la oferta y el encargo de 04A en el Bar 27
-Próximo paso inmediato: la elección de Marco entre el diálogo A con las voces originales y la variante B de tres réplicas en pantalla
+Foco actual: la aprobación de la oferta y el encargo de 04A v02B
+Próximo paso inmediato: la confirmación de Marco de la voz de Jim (J Thomas, jim0) en los cuatro segundos de I7 v04
 
-## 04A · Oferta y encargo en revisión
+## 04A · Diálogo y separación de placas aprobados
+
+[B corregida · 13 s](../revisiones/04A-Oferta-v02B/04A-Condicion-v02B.mp4) · [B v02 completa · 31 s](../revisiones/04A-Oferta-v02B.mp4) · [A · Tomas originales](../revisiones/04A-Oferta-v01A.mp4)
+
+**Marco eligió v02B el 18/12/2026** · Usar el texto de B y mantener la condición completa sobre el micrófono vacío de 00:56 a 00:58. «With an audience» y «Con público» terminan antes del mapa con FOUR TOURS de 00:58 a 01:00. ZERO SHOWS aparece después de la reacción de Cristian. Marco descartó la superposición de v01B porque sugería cuatro giras con público. v01A queda como antecedente por elección de B. Se conservan la respuesta y la bienvenida de Janis de 02A v06. Su explicación anterior sobre la memoria queda fuera de este tramo.
+
+**Voces pendientes** · Morrison «We’ll give you your life back. You give the world its music back.» Hendrix «We heard your records. Get the band back together.» Janis «Record one song. Live. With an audience.» Las tres réplicas están en pantalla. Falta grabarlas y probar los tiempos, especialmente los dos segundos de B8. Conservar las referencias de voz. La música sigue siendo guía. Revisar primero [Jim en I7 v04](../revisiones/03B-I7-Tras-el-telon-v04.mp4). La aprobación visual de I7 se mantiene. Plan 07, guion, CSV y tablero sincronizados. Sin cambios en el montaje de Blender.
+
+### Antecedentes de v01
 
 [A · Tomas originales](../revisiones/04A-Oferta-v01A.mp4) · [B · Lectura en pantalla](../revisiones/04A-Oferta-v01B.mp4) · [Comparación](../revisiones/04A-Oferta-v01/Revision.md)
 
-**Pruebas v01 del 18/12/2026** · De 00:38 a 01:09 del plan 07. Elegir el diálogo de 00:43 a 01:00. A conserva la oferta y el encargo de 02A v06, las dos líneas de B8 y la explicación de Janis de CLIP-M2_3D. B presenta en pantalla la sección 11 sin sustituir las voces. No hay tomas compatibles para sus tres réplicas. La antigua voz de Tank sigue descartada. ChatGPT recomienda A. Marco todavía no eligió.
+**Pruebas v01 del 18/12/2026** · De 00:38 a 01:09 del plan 07. Se compararon los diálogos de 00:43 a 01:00. A conserva la oferta y el encargo de 02A v06, las dos líneas de B8 y la explicación de Janis de CLIP-M2_3D. B presenta en pantalla la sección 11 sin sustituir las voces. No hay tomas compatibles para sus tres réplicas. La antigua voz de Tank sigue descartada. ChatGPT recomendó A antes de la corrección. Marco eligió v02B.
 
 Ambas incluyen el saludo de Janis, I5 v01B, las placas de referencia, la secuencia de 9 s de 03B v04 y ZERO SHOWS después de la reacción en el último segundo de I6. El mapa sin localidades es provisional. Verificados 744 cuadros a 24 fps y la sincronía de audio de ensayo y pub. Jim se oye completo en ambas. Después de elegir el texto, confirmar la voz de Jim con Marco y cerrar la música. No se modificaron los planos aprobados, el CSV ni el montaje de Blender. Sin servicios externos.
 
@@ -71,7 +79,7 @@ Marco aprobó el encaje y pasar a las hojas de Frames, Jim y Axel. Primero Frame
 
 **NO modificar** · Conservar los dos segundos del pub de v07, el corte directo a los tres segundos de I6 y la mezcla que desemboca en silencio. La prueba de nueve segundos incluye el ensayo fijo como referencia. La toma definitiva de banda de I5 queda pendiente.
 
-**Distribución aprobada por Marco el 18/12** · Mantener el ensayo de 00:52 a 00:56. Mostrar juntas las dos líneas de la condición en B8 de 00:56 a 00:58 y adelantar el mapa con FOUR TOURS de B9 a 00:58–01:00. Janis sigue hablando durante los cuatro segundos. Usar los cinco segundos aprobados de 01:00 a 01:05, sin texto sobre el pub. Conservar ZERO SHOWS después de la reacción y a Jim desde 01:05. Plan y CSV actualizados con I5B en los cuadros 1440–1487. Mantener intactos 05b y la maqueta 06.
+**Distribución aprobada por Marco el 18/12** · Mantener el ensayo de 00:52 a 00:56. Mostrar junta la condición en B8 de 00:56 a 00:58 y adelantar el mapa con FOUR TOURS de B9 a 00:58–01:00. La explicación de cuatro segundos de Janis correspondía a A y quedó sustituida por v02B. Usar los cinco segundos aprobados de 01:00 a 01:05, sin texto sobre el pub. Conservar ZERO SHOWS después de la reacción y a Jim desde 01:05. Plan y CSV actualizados con I5B en los cuadros 1440–1487. Mantener intactos 05b y la maqueta 06.
 
 ### Producción de la toma
 
@@ -153,7 +161,7 @@ Marco eligió A. Empleada «Transportation is included.» / «El traslado está 
 
 **Lecturas previas de 25 segundos.** En `$INTRO/revisiones/02A-Lectura-bar-v01/` están `02A-Bar-A-v01.mp4`, `02A-Bar-B-v01.mp4`, `Lectura-bar-v01.md` y las dos tomas con registro en `tomas.json`. Se comprobaron las lecturas del tramo 27–52 s, 600 cuadros a 24 fps cada una. Sarah de ElevenLabs marca el ritmo de las primeras cinco intervenciones. La lectura local quedó descartada porque salió muda. El resto usa referencias de audio. No se modificaron las voces del proyecto.
 
-**Aprobado en v06.** Janis responde a los 8,93 s de la prueba y da la bienvenida entre 38,46 y 43,25 s de la intro. Los últimos seis cuadros se oyen en I4. Morrison entra a los 43,50 s. En 04A mantener la interpretación preferida de la explicación posterior.
+**Aprobado en v06.** Janis responde a los 8,93 s de la prueba y da la bienvenida entre 38,46 y 43,25 s de la intro. Los últimos seis cuadros se oyen en I4. Morrison entra a los 43,50 s. En 04A v02B cambió el texto posterior. Mantener la referencia de voz.
 
 ## 02A · Ensayo y telón aprobados
 
@@ -207,7 +215,7 @@ La Stratocaster roja ya estaba confirmada por Marco para I5 e I6 el 17/12 a las 
 
 - **02A v02 aprobada.** Conservar el murmullo y los silbidos de espera que se apagan hasta el silencio. El riff sigue siendo provisional. La aprobación no incluye cambios en el diálogo ni en los tiempos del bar.
 
-- Mantener una voz por personaje según `$REPO/output/audio/voces.json`. Cristian usa Orus con Seed-VC y el chofer Charon filtrado por el intercom. Conservar tomas aprobadas. Wipi usa Andre «teasing B» sin modificar velocidad ni tono. Janis conserva la interpretación de `CLIP-M2_3D_1080p.mp4`. La bienvenida de `CLIP-1.2` y «It’s policy» en la lectura A v06 están aprobadas.
+- Mantener una voz por personaje según `$REPO/output/audio/voces.json`. Cristian usa Orus con Seed-VC y el chofer Charon filtrado por el intercom. Conservar tomas aprobadas. Wipi usa Andre «teasing B» sin modificar velocidad ni tono. Janis conserva como referencia de voz la interpretación de `CLIP-M2_3D_1080p.mp4`. La bienvenida de `CLIP-1.2` y «It’s policy» en la lectura A v06 están aprobadas.
 - Se aprobó extender hasta **1:50** y usar servicios pagos comparando precio y calidad. Probar primero en local. Proveedor, gasto concreto y duración definitiva del 07 siguen abiertos. Registrar intentos, costo y segundos útiles. Verificar derechos antes de publicar.
 
 ## Descartes y motivos
@@ -253,4 +261,4 @@ Las rutas abreviadas están definidas en `ESTRUCTURA.md`.
 | 01:09–01:39 | Morgue, MP3 y rayo al parlante, regreso a Felipe Solá, Wipi, pista, taller e iglesia. |
 | 01:39–01:50 | Afiche, confesión de Wipi, sonrisa de Cristian y cierre. |
 
-**Pendientes posteriores.** 03B cerrado. 04A–C, decidir la variante de la oferta y el encargo de 43 a 60 s, verificar a Jim y conservar las interpretaciones aprobadas de Janis, música, tomas restantes y living. 05A–B, dos capturas por acción G1–G7 y selección. 06A–B, variante nueva, mezcla, subtítulos, derechos, prueba narrativa, aprobación y exportación. El tablero detalla cada paso.
+**Pendientes posteriores.** 03B cerrado. 04A–C, verificar la voz de Jim, grabar las tres réplicas de v02B, cerrar música, tomas restantes y living. 05A–B, dos capturas por acción G1–G7 y selección. 06A–B, variante nueva, mezcla, subtítulos, derechos, prueba narrativa, aprobación y exportación. El tablero detalla cada paso.

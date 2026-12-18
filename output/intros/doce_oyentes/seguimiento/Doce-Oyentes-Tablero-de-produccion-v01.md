@@ -2,13 +2,13 @@
 
 ## Para retomar
 
-**18 dic 2026 · ChatGPT · 04A en revisión**
+**18 dic 2026 · ChatGPT · 04A · Diálogo B aprobado**
 
-**Próximo paso** · Elegir el diálogo de la oferta y el encargo entre 00:43 y 01:00.
+**Próximo paso** · Confirmar la voz de Jim en [I7 v04 · 4 s](../revisiones/03B-I7-Tras-el-telon-v04.mp4). La toma es J Thomas, jim0.
 
-[A · Tomas originales](../revisiones/04A-Oferta-v01A.mp4) · [B · Lectura en pantalla](../revisiones/04A-Oferta-v01B.mp4) · [Comparación](../revisiones/04A-Oferta-v01/Revision.md)
+[04A v02B aprobada · 31 s](../revisiones/04A-Oferta-v02B.mp4) · [Condición y giras · 13 s](../revisiones/04A-Oferta-v02B/04A-Condicion-v02B.mp4)
 
-Ambas pruebas van desde la bienvenida de Janis hasta el remate de Jim. La B conserva el saludo y presenta las tres réplicas nuevas sin voz de reemplazo. Tras decidir el texto, verificar con Marco la voz de Jim.
+Marco eligió el diálogo y las placas de v02B. Quedan por grabar tres réplicas. La condición termina en el micrófono antes de que aparezca FOUR TOURS en el mapa.
 
 **I5 v01B aprobado · 4 s**
 
@@ -52,7 +52,7 @@ En la referencia v03B las imágenes son fijas. La [v03A](../revisiones/03B-Pub-t
 
 [Muestra de ojos avellana](../arte/F-GIRA/v02/03A-Frames-ojos-avellana-v02.png) · [Comparar con v01](../arte/F-GIRA/v01/03A-Frames-gira-v01.png)
 
-**Distribución aprobada** · Ensayo de 00:52 a 00:56, condición de 00:56 a 00:58, cuatro giras de 00:58 a 01:00, pub de 01:00 a 01:02 y primer plano hasta 01:05. Janis conserva sus cuatro segundos.
+**Distribución aprobada** · Ensayo de 00:52 a 00:56, condición de 00:56 a 00:58, cuatro giras de 00:58 a 01:00, pub de 01:00 a 01:02 y primer plano hasta 01:05. La condición de v02B termina antes del mapa.
 
 [Pub y telón · 5 s](../revisiones/02B-Pub-y-telon-v07.mp4) · [Con ensayo · 9 s](../revisiones/02B-Ensayo-pub-telon-v07.mp4) · [Evaluación](../revisiones/02B-Pub-v07/Revision.md) · [Anterior v06](../revisiones/02B-Pub-y-telon-v06.mp4)
 
@@ -103,7 +103,7 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 | 03A · Jim, batería | Aprobado | V05 con jeans claros y batería bordó en la cuenta, el golpe y la reacción. |
 | 03A · Axel | Aprobado | V03 de espaldas y en tres cuartos posterior con torso desnudo, pantalones de cuero negro, pelo rubio con corte de referencia y bajo de 4 cuerdas. La melena oculta la cara. |
 | 03B | Aprobado | Garaje vacío v03 y banda completa en el garaje `banda-v01` aprobados (`ESC-GARAJE/banda-v01`). I7 v03B aprobado en montaje. Animación v04 aprobada. I5 v01B aprobado con el riff guía. |
-| 04A | En curso | Elegir la variante de 43 a 60 s y verificar a Jim. Conservar a Janis. Conservar a Sharon Duvall. Cerrar voces y música. |
+| 04A | En curso | Diálogo v02B aprobado. Confirmar la voz de Jim y grabar las tres réplicas de B. Conservar el saludo de Janis. Conservar a Sharon Duvall. Cerrar voces y música. |
 | 04B | Pendiente | Mañana, calle, bar y secundarios. Rodar I1–I4. Montar B1–B9. |
 | 04C | Pendiente | Living y remate de Wipi B10 y B12. Afiche B11 y cierre B13. |
 | 05A | Pendiente | Preparar partidas y grabar dos tomas por acción G1–G7. |
@@ -177,6 +177,8 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 
 | Fecha | Paso | Cambio y motivo | Qué revisar |
 | --- | --- | --- | --- |
+| 2026-12-18 | 04A | Marco eligió v02B con la condición completa antes del mapa. | Confirmar la voz de Jim en I7 v04. |
+| 2026-12-18 | 04A | v02B separa la condición y las giras, también en los subtítulos. | Comparar v01A con v02B. |
 | 2026-12-18 | 04A | Dos pruebas locales de 31 s con I5 v01B y el pub hasta I7 v04. | Elegir el diálogo A o B. |
 | 2026-12-18 | 03B → 04A | Marco eligió I5 v01B con cortes a Jim y Cristian. Los 96 cuadros quedan aprobados. | Comparar las dos versiones del diálogo de 43 a 60 s. |
 | 2026-12-18 | 03B | I5 animado a partir del garaje aprobado. Una toma, USD 0,28 estimados, y dos montajes con el riff local. | Elegir entre v01A y v01B. |

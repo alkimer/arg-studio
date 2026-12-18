@@ -20,7 +20,7 @@ El desglose incluye 8 planos de IA (30 s), 7 capturas de Unity (21 s) y 13 compo
 
 **Prueba 02B aprobada el 18/12.** [Pub y telón v07](revisiones/02B-Pub-y-telon-v07.mp4) conserva 2 s de público enojado y 3 s de I6. [Prueba con ensayo fijo](revisiones/02B-Ensayo-pub-telon-v07.mp4). El ensayo animado de I5 quedó aprobado en v01B.
 
-**Distribución aprobada el 18/12.** La condición y las cuatro giras duran dos segundos cada una. Janis habla de 00:56 a 01:00. El plano del pub y el primer plano de Cristian ocupan los cinco segundos siguientes, sin mover la entrada de Jim.
+**Distribución aprobada el 18/12.** La condición y las cuatro giras duran dos segundos cada una. En 04A v02B la condición completa termina a 00:58, antes del mapa. El plano del pub y el primer plano de Cristian ocupan los cinco segundos siguientes, sin mover la entrada de Jim.
 
 ## 02 · Qué cambia y por qué
 
@@ -184,11 +184,11 @@ Ensayo sin público. Cristian toca la Stratocaster roja con anteojos negros, inc
 
 ### 00:56–00:58    B8    /    Blender
 
-Cortar el riff en seco. Mostrar RECORD IT LIVE. e IN FRONT OF AN AUDIENCE. en dos líneas simultáneas sobre el micrófono vacío. La voz de Janis continúa durante B9.
+Cortar el riff en seco. Mostrar simultáneamente «Record one song.», «Live.» y «With an audience.» sobre el micrófono vacío durante los 48 cuadros. Terminar la condición y su subtítulo antes del mapa.
 
 ### 00:58–01:00    B9    /    Blender
 
-Utilitario de gira en la ruta pampeana. Cuatro sellos sobre el mapa. FOUR TOURS. El último sello da paso al público cuando termina la frase de Janis.
+Utilitario de gira en la ruta pampeana. Cuatro sellos sobre el mapa. FOUR TOURS. El último sello da paso al público. La condición ya terminó en B8.
 
 ### 01:00–01:02    I5B    /    IA y composición local
 
@@ -314,23 +314,19 @@ Welcome to Bar 27. Home of the rockers who died at 27.  /  Bienvenido al Bar 27.
 
 ## 10 · Uno de los doce
 
-Dar a la placa de los 56 s su propio tiempo de lectura. Adelantarla sobre el último acorde si compite con Janis. La frase de Wipi queda sola, sin canción debajo.
+**04A v02B aprobada por Marco el 18/12/2026** · [Lectura de 31 s](revisiones/04A-Oferta-v02B.mp4) y [recorte de 13 s](revisiones/04A-Oferta-v02B/04A-Condicion-v02B.mp4). Las tres réplicas se presentan en pantalla. Quedan pendientes las grabaciones. La frase de Wipi queda sola, sin canción debajo.
 
 ### 00:43,50–00:49  /  Morrison · Oferta
 
-We’ll give you your life back. In return, give real music back to the world.  /  Te devolvemos la vida. A cambio, devolvele la música real al mundo.
+We’ll give you your life back. You give the world its music back.  /  Te devolvemos la vida. Vos devolvele la música al mundo.
 
-### 00:49–00:52  /  Encargo
+### 00:49–00:52  /  Hendrix · Encargo
 
-Reunite your old rock band. Record a rock song.  /  Reuní a tu vieja banda. Grabá un tema de rock.
+We heard your records. Get the band back together.  /  Escuchamos sus discos. Volvé a juntar a la banda.
 
-### 00:56–00:58  /  Placa en dos líneas
+### 00:56–00:58  /  Janis · Condición sobre el micrófono
 
-RECORD IT LIVE. IN FRONT OF AN AUDIENCE.  /  Grábenlo en vivo. Con público.
-
-### 00:56–01:00  /  Janis
-
-Then the whole world will remember real music again.  /  Así el mundo entero volverá a recordar la música real.
+Record one song. Live. With an audience.  /  Graben un tema. En vivo. Con público.
 
 ### 00:58–01:00  /  Placa de gira
 
@@ -360,29 +356,19 @@ Rock and roll never dies. Apparently, neither do I.  /  El rock and roll nunca m
 
 Hey, bro… I was one of the twelve. You guys were good.  /  Che, hermano… Yo era uno de los doce. Eran muy buenos.
 
-## 11 · Probar antes de grabar
+## 11 · Pruebas de voz para 04A v02B
 
-La versión de trabajo conserva las interpretaciones disponibles. Esta variante de tres réplicas reemplaza el bloque de 43 a 60 segundos si se consiguen tomas vocales coherentes. No se suman las dos versiones.
+Marco eligió la B corregida el 18/12/2026. La oferta establece el intercambio y el encargo explica por qué eligieron a Cristian. La condición se presenta completa sobre el micrófono vacío. En la prueba de voz comprobar si se entiende en dos segundos. Mantener la separación respecto de FOUR TOURS en el mapa.
 
-### 43–49   /   La oferta, más personal
-
-“We’ll give you your life back. You give the world its music back.”  /  «Te devolvemos la vida. Vos devolvele la música al mundo». Cristian reconoce la púa. Entra el zumbido de un amplificador.
-
-### 49–52   /   El motivo de la elección
-
-“We heard your records. Get the band back together.”  /  «Escuchamos sus discos. Volvé a juntar a la banda». El ensayo, a todo volumen, responde a la pregunta de por qué lo eligieron.
-
-### 56–60   /   El giro
-
-“Record one song. Live.” Una pausa de medio segundo. “With an audience.”  /  «Graben un tema. En vivo. Con público». Quitar la placa redundante. Entra el murmullo antes del corte al telón. Reservar el elogio para Wipi.
+**Antecedentes** · [A v01](revisiones/04A-Oferta-v01A.mp4) conservaba las interpretaciones originales y la explicación de Janis sobre la memoria. [B v01](revisiones/04A-Oferta-v01B.mp4) superponía «With an audience» y «FOUR TOURS», lo que sugería cuatro giras con público. Usar la versión v02B de la sección 10.
 
 ### Continuidad de voces
 
-Cristian lleva el tratamiento Orus y Seed-VC registrado. Chofer, Charon filtrado por el intercom. Wipi, Andre «teasing B», conservar las dos tomas sin alterar tono ni velocidad. Jim, J Thomas, aún sujeto a escucha. La empleada es una mujer afrodescendiente de 50 años. Se oye fuera de campo, con el tono rutinario de quien sigue sellando expedientes. Marco aprobó la voz de Sharon Duvall (ElevenLabs, eleven_v4) el 17/12/2026. Usar la toma 1 de 02A-Empleada-v01 como referencia para el diálogo A. Mantener audio original de oferta, encargo y radio cuando corresponda.
+Cristian lleva el tratamiento Orus y Seed-VC registrado. Chofer, Charon filtrado por el intercom. Wipi, Andre «teasing B», conservar las dos tomas sin alterar tono ni velocidad. Jim, J Thomas, aún sujeto a escucha. La empleada es una mujer afrodescendiente de 50 años. Se oye fuera de campo, con el tono rutinario de quien sigue sellando expedientes. Marco aprobó la voz de Sharon Duvall (ElevenLabs, eleven_v4) el 17/12/2026. Usar la toma 1 de 02A-Empleada-v01 como referencia para el diálogo A. Conservar la radio y usar las voces originales como referencia para las nuevas réplicas.
 
 ### Dos pruebas de sonido antes del montaje
 
-Conservar la respuesta y el saludo aprobados de Janis en v06. Para su explicación posterior mantener CLIP-M2_3D. Verificar los tiempos con voces reales, dar aire al trámite y quitar primero esperas o un cambio de canal.
+Conservar la respuesta y el saludo aprobados de Janis en v06. Usar CLIP-M2_3D como referencia de voz para la condición de Janis. Verificar los tiempos con voces reales, dar aire al trámite y quitar primero esperas o un cambio de canal.
 
 ### Música
 
@@ -458,7 +444,7 @@ Dos o tres sesiones. Derivar a Frames, Jim y Axel. Aprobar el garaje vacío, la 
 
 ### 04   /   Cerrar la voz y el resto de la imagen
 
-Dos o tres sesiones. Elegir la versión de 43 a 60 s según las tomas disponibles. Conservar el diálogo A del traslado. Montar intercom, mañana, accidente y trámite. Preparar I1 a I4 después de escuchar las voces. Componer B10 y B12 juntos. Revisar identidad antes de agregar luz o efectos.
+Dos o tres sesiones. Confirmar la voz de Jim y grabar las réplicas aprobadas de 04A v02B. Conservar el diálogo A del traslado. Montar intercom, mañana, accidente y trámite. Preparar I1 a I4 después de escuchar las voces. Componer B10 y B12 juntos. Revisar identidad antes de agregar luz o efectos.
 
 ### 05   /   Grabar y editar el juego
 

@@ -33,6 +33,7 @@ UNITY="/Users/marcoustarroz/UnityProjects/ARG2026"
 | `Doce-Oyentes-07-Planos.csv` | 28 planos. B = composición en Blender, I = video generado, G = captura de juego. Buscar por ID. Cuadros desde cero, salida excluida. Incluye tomas, intentos y costos. |
 | `guion.md` | Traslado al Bar 27 aprobado y antecedentes de los cortes. Para el orden propuesto del 07 usá el plan y el CSV. |
 | `README.md` | Índice, decisiones anteriores, montaje y mezcla. `plan_produccion_06.md` es histórico. `Doce-Oyentes-07-Plan.pdf` es anterior a las últimas decisiones de arte. |
+| `revisiones/04A-Oferta-v02B.mp4` y `revisiones/04A-Oferta-v02B/04A-Condicion-v02B.mp4` | B aprobada de 31 s y recorte de 13 s. Texto y separación de placas aprobados. Tres voces pendientes. Generador local `scripts/oferta_04a_v02b.py` a partir de v01A y v01B. |
 | `revisiones/04A-Oferta-v01A.mp4` y `revisiones/04A-Oferta-v01B.mp4` | Pruebas de 31 s. A usa voces originales y B presenta las nuevas réplicas en pantalla. Ver `revisiones/04A-Oferta-v01/Revision.md` y `scripts/oferta_04a_v01.py`. |
 | `revisiones/03B-I5-Ensayo-v01A.mp4` y `revisiones/03B-I5-Ensayo-v01B.mp4` | Para I5 usar B, montaje aprobado de 4 s con cortes a Jim y Cristian. A queda como referencia del plano general. |
 | `revisiones/03B-I5-v01/Revision.md` | Fuente de 720p, prompt, registro y riff guía. Para reconstruir ambos MP4 desde la intro ejecutar `bash scripts/i5_03b_v01.sh`. |
