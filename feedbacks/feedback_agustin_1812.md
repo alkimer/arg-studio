@@ -300,7 +300,7 @@ cambios del autor sin guardar.
 | 2 | `Examinar_ficha-*` (inventario) nombran el número: «Mi ficha de la morgue: «PB: #37»…» / «La ficha del finado Pérez: «PB: #12»…». Y el punto 10 hace que Examinar se encuentre. | ✅ |
 | 3 | Si `Cajon37Vaciado`: en la camilla, «Juan Pérez, DNI 28372505, «PB: #12». Ahora lo entiendo: PB es el número de su cajón.»; en el inventario, «…«PB: #37»: el cajón donde guardaron mis cosas…» y «…«PB: #12»: el número de su cajón…». | ✅ |
 | 4 | Acción propia de AC **`Object: Check parlante con MP3`** (`Scripts/AccionesAC/ActionParlanteSuena.cs`, lee `ParlanteHackeable.EstaHackeado`) al principio de `Parlante1_woofer_ondas: Mirar` (morgue) y `Parlante2: Mirar` (pasillo de Jim), con frase nueva si suena el MP3. Living: `Parlante: Examinar` consulta `ParlantePapaHackeado`. | ✅ Morgue, en las dos ramas. Pasillo y living no se probaron en Play. |
-| 5 | Cristian dice la opción antes de la respuesta en Morgue 1, 3 y 6, y en Papá 0 (tango) y 1 («Nada, pa», con la variante «Seguí escuchando música real» si `TeleApagada`). | ✅ Morgue 3 |
+| 5 | Cristian dice la opción antes de la respuesta en Morgue 1, 3 y 6, y en Papá 0 (tango) y 1 («Nada, pa», con la variante «Seguí escuchando música real» si `TeleApagada`). **Agregado después:** las dos opciones de pista de Wipi (prefab `WipiHUD`, listas `WipiHUD_Pista` y `WipiHUD_PistaOtra`), «¿Qué hago ahora?» y «Dame otra pista.», que arrancaban con Wipi. Las confirmaciones de esas pistas ya arrancaban con Cristian. | ✅ Morgue 3 y la pista de Wipi |
 | 6 | Estación: el primer saludo dice «Llegaste tarde: ahora atiendo la estación. Doble turno.». «Necesito gasoil» se prende solo con `PapaPrestoCamioncito` (*Variable: Check* + *Toggle option* en `Chofer: Hablar`). La opción 6 pasa a **«¿Doble turno?»** («De día llevo muertos y de noche les cargo combustible a los vivos…»). | ✅ Con y sin camioneta |
 | 7 | En las tres escenas con mapa, un `Marker2D: mapa frente a la camara`, hijo de la `NavCam`, y *Object: Teleport* del `MapaFelipeSola` a ese marker antes de mostrarlo («Ir al pueblo: abrir mapa» y «Tanque: Wipi y mapa»). **La causa era doble:** la cámara de lo de Jim está más arriba *y* las cámaras siguen a Cristian en horizontal, así que el mapa también podía salir corrido de costado. | ✅ Lo de Jim, con Cristian en la punta derecha: mapa centrado y completo |
 | 8 | **Sin cambios.** En las capturas de Play del editor (ventana 1534×1020) aparecen bandas negras arriba y abajo en todas las escenas, porque el proyecto fuerza 16:9. Es probable que sea lo que vio Agustín en una pantalla 16:10. Sigue faltando su captura. | — |
@@ -308,10 +308,9 @@ cambios del autor sin guardar.
 | 10 | Settings Manager: inventario en **Multiple** con *Select item if Interaction is unhandled* = Usar. Cada ítem tiene **Mirar** (lista nueva `Inventario/Mirar_<ítem>`, 19 frases), **Examinar** (su `Examinar_*` de siempre) y **Usar** (agarra el ítem para usarlo con otra cosa; el MP3 abre el reproductor). Las listas `Usar_*` que ya existían siguen sin conectar: si se conectaran, Usar dejaría de agarrar el ítem y no se podría combinar. | ✅ La rueda muestra solo Mirar/Examinar/Usar/Cerrar; Usar agarra, Mirar habla, Examinar abre en grande. ⚠️ Falta probarla con el mouse de verdad: por código la rueda se cierra sola enseguida porque el cursor no está encima. |
 
 **Quedó para el autor:**
-- **Guardar `PasilloCasaJim`**: el arreglo del parlante del pasillo está aplicado en la escena abierta, junto con los
-  cambios que ya tenía sin guardar, y no se guardó para no pisarlos.
+- ~~Guardar `PasilloCasaJim`~~: la escena apareció guardada a las 16:43 (no la guardó Claude) y el arreglo del parlante está en disco.
 - Probar a mano la rueda del inventario: clic en un ítem, elegir cada verbo, y combinar (Usar pilas → control sin pilas).
 - Checkin en Unity Version Control: escenas Morgue, CasaPadresCristianInterior, EstacionFelipeSola, CasaJimExterior y
   CasaPadresCristianFrente; Settings, Inventory y Speech Manager; `ActionParlanteSuena.cs`; 19 listas `Mirar_*`; los dos
-  `Examinar_ficha-*`; y las dos imágenes de la ficha de Juan.
+  `Examinar_ficha-*`; `WipiHUD_Pista` y `WipiHUD_PistaOtra`; y las dos imágenes de la ficha de Juan.
 - De paso se vio que el botón «Menú» de arriba a la izquierda queda encima del logo de La Babosa en el mapa.
