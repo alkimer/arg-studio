@@ -117,7 +117,7 @@ autor.
 
 ## Hechos cerrados que más se pisan (autor, actualizado 2026-12-01)
 
-- **La Babosa son 4:** Tocho (voz y 2ª guitarra), Frames (1ª guitarra; invertidas el 2026-12-13), Jim (batería), Axel (bajo).
+- **La Babosa son 4:** Tocho (voz y 2ª guitarra), Frames (1ª guitarra; invertidas el 2026-12-13), Jim (batería), Axel (bajo). Cristian cree que Axel murió; en la banda **reunida** del juego completo Frames toca el bajo y Tocho es la única guitarra (autor, 2026-12-18).
   **Nunca tocó en vivo.** No existen Maira, el bajista sin nombre ni un quinto miembro.
 - **Axel / Kelin Duma (autor, 2026-12-09):** siempre fue un resentido con hambre de fama; apostó a La
   Babosa y vio que no iba a llegar por el **pánico escénico de Cristian**. **Fingió su muerte unos meses

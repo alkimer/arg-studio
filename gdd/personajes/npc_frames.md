@@ -14,7 +14,7 @@
 ## 1. Perfil conceptual
 
 - **Logline:** 🔴
-- **Rol narrativo:** 📗 **primera guitarra de La Babosa** (autor, 2026-12-13; ~~segunda guitarra, 2026-11-14~~). Tocho es voz y segunda guitarra.
+- **Rol narrativo:** 📗 **primera guitarra de La Babosa** (autor, 2026-12-13; ~~segunda guitarra, 2026-11-14~~). Tocho es voz y segunda guitarra. 📗 **En la banda reunida (juego completo) toca el bajo**, el lugar que dejó Axel; Tocho queda como única guitarra (autor, 2026-12-18).
 - **Arquetipo y subversión:** 🔴
 
 ## 2. Psicología y motivación
