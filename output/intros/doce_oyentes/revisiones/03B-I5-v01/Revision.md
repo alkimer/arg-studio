@@ -1,8 +1,8 @@
 # Ensayo I5 · 18 de diciembre de 2026
 
-**En revisión** · 00:52–00:56 del plan 07, cuadros 1248 a 1343 inclusive. El ensayo transcurre en el garaje de Jim en Felipe Solá. En 00:56 se corta la música para B8.
+**Versión B aprobada por Marco el 18/12/2026** · 00:52–00:56 del plan 07, cuadros 1248 a 1343 inclusive. El ensayo transcurre en el garaje de Jim en Felipe Solá. En 00:56 se corta la música para B8.
 
-[Versión A](../03B-I5-Ensayo-v01A.mp4) mantiene a los cuatro en cuadro. [Versión B](../03B-I5-Ensayo-v01B.mp4) usa los mismos fotogramas en el mismo orden y cambia el encuadre al ritmo del riff.
+La [versión A de referencia](../03B-I5-Ensayo-v01A.mp4) mantiene a los cuatro en cuadro. [Versión B](../03B-I5-Ensayo-v01B.mp4) usa los mismos fotogramas en el mismo orden y cambia el encuadre al ritmo del riff.
 
 | Cuadros locales incluidos en B | Acción |
 | --- | --- |

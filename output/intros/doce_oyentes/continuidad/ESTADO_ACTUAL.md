@@ -1,13 +1,21 @@
 # INTRO-12 OYENTES · Estado de continuidad
 
-Fecha y hora: 2026-12-18 15:53:55 -0300
+Fecha y hora: 2026-12-18 16:31:34 -0300
 IA anterior: ChatGPT
-Foco actual: los dos montajes del ensayo I5 en el garaje de Jim
-Próximo paso inmediato: la elección de Marco entre I5 v01A en plano general y v01B con cortes a Jim y Cristian
+Foco actual: la oferta y el encargo de 04A en el Bar 27
+Próximo paso inmediato: la elección de Marco entre el diálogo A con las voces originales y la variante B de tres réplicas en pantalla
+
+## 04A · Oferta y encargo en revisión
+
+[A · Tomas originales](../revisiones/04A-Oferta-v01A.mp4) · [B · Lectura en pantalla](../revisiones/04A-Oferta-v01B.mp4) · [Comparación](../revisiones/04A-Oferta-v01/Revision.md)
+
+**Pruebas v01 del 18/12/2026** · De 00:38 a 01:09 del plan 07. Elegir el diálogo de 00:43 a 01:00. A conserva la oferta y el encargo de 02A v06, las dos líneas de B8 y la explicación de Janis de CLIP-M2_3D. B presenta en pantalla la sección 11 sin sustituir las voces. No hay tomas compatibles para sus tres réplicas. La antigua voz de Tank sigue descartada. ChatGPT recomienda A. Marco todavía no eligió.
+
+Ambas incluyen el saludo de Janis, I5 v01B, las placas de referencia, la secuencia de 9 s de 03B v04 y ZERO SHOWS después de la reacción en el último segundo de I6. El mapa sin localidades es provisional. Verificados 744 cuadros a 24 fps y la sincronía de audio de ensayo y pub. Jim se oye completo en ambas. Después de elegir el texto, confirmar la voz de Jim con Marco y cerrar la música. No se modificaron los planos aprobados, el CSV ni el montaje de Blender. Sin servicios externos.
 
 ## 03B · Garaje y telón
 
-**I5 v01 en revisión · 18/12/2026** · [A · Plano general](../revisiones/03B-I5-Ensayo-v01A.mp4) y [B · Cortes a Jim y Cristian](../revisiones/03B-I5-Ensayo-v01B.mp4). Marco aprobó el encuadre de la banda y autorizó una toma de 4 s a 720p con Gemini Omni 1.2 Flash por USD 0,28 estimados. Se usó una vez para la ilustración y el prompt. Sin reenvíos. [Ficha y materiales](../revisiones/03B-I5-v01/Revision.md). Ambos cortes duran 96 cuadros y usan únicamente el riff guía local de 120 BPM. B es la propuesta de ChatGPT, pendiente de elección. Hay pérdida de detalle en los acercamientos y la digitación es aproximada. Ninguna variante descartada. No usar el audio del original de Google en el montaje.
+**I5 v01B aprobado por Marco · 18/12/2026** · [A · Plano general](../revisiones/03B-I5-Ensayo-v01A.mp4) y [B · Cortes a Jim y Cristian](../revisiones/03B-I5-Ensayo-v01B.mp4). Marco aprobó el encuadre de la banda y autorizó una toma de 4 s a 720p con Gemini Omni 1.2 Flash por USD 0,28 estimados. Se usó una vez para la ilustración y el prompt. Sin reenvíos. [Ficha y materiales](../revisiones/03B-I5-v01/Revision.md). Ambos cortes duran 96 cuadros y usan únicamente el riff guía local de 120 BPM. Usar los 96 cuadros de B, con cortes a Jim y Cristian y regreso al plano general. La música definitiva queda pendiente. Hay pérdida de detalle en los acercamientos y la digitación es aproximada. A queda como referencia del plano general tras la elección de B. No usar el audio del original de Google en el montaje.
 
 El ensayo de 00:52 a 00:56 termina en seco para B8. Conservar B8 y B9 entre I5 e I5B. I7 v04 sigue aprobado. Registro de la toma en cin_intro, plan 07, tablero, mapa y CSV sincronizados. Sin cambios en Blender ni Unity.
 
@@ -245,4 +253,4 @@ Las rutas abreviadas están definidas en `ESTRUCTURA.md`.
 | 01:09–01:39 | Morgue, MP3 y rayo al parlante, regreso a Felipe Solá, Wipi, pista, taller e iglesia. |
 | 01:39–01:50 | Afiche, confesión de Wipi, sonrisa de Cristian y cierre. |
 
-**Pendientes posteriores.** 03B, revisar I5 v01A y v01B con Marco. Al elegir, registrar la toma elegida y sus 4 segundos útiles en el CSV. 04A–C, decidir la variante de la oferta y el encargo de 43 a 60 s, verificar a Jim y conservar las interpretaciones aprobadas de Janis, música, tomas restantes y living. 05A–B, dos capturas por acción G1–G7 y selección. 06A–B, variante nueva, mezcla, subtítulos, derechos, prueba narrativa, aprobación y exportación. El tablero detalla cada paso.
+**Pendientes posteriores.** 03B cerrado. 04A–C, decidir la variante de la oferta y el encargo de 43 a 60 s, verificar a Jim y conservar las interpretaciones aprobadas de Janis, música, tomas restantes y living. 05A–B, dos capturas por acción G1–G7 y selección. 06A–B, variante nueva, mezcla, subtítulos, derechos, prueba narrativa, aprobación y exportación. El tablero detalla cada paso.

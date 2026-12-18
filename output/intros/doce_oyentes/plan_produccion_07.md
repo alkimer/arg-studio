@@ -18,7 +18,7 @@ El desglose incluye 8 planos de IA (30 s), 7 capturas de Unity (21 s) y 13 compo
 
 ### Primer día
 
-**Prueba 02B aprobada el 18/12.** [Pub y telón v07](revisiones/02B-Pub-y-telon-v07.mp4) conserva 2 s de público enojado y 3 s de I6. [Prueba con ensayo fijo](revisiones/02B-Ensayo-pub-telon-v07.mp4). El ensayo animado de I5 se revisa por separado.
+**Prueba 02B aprobada el 18/12.** [Pub y telón v07](revisiones/02B-Pub-y-telon-v07.mp4) conserva 2 s de público enojado y 3 s de I6. [Prueba con ensayo fijo](revisiones/02B-Ensayo-pub-telon-v07.mp4). El ensayo animado de I5 quedó aprobado en v01B.
 
 **Distribución aprobada el 18/12.** La condición y las cuatro giras duran dos segundos cada una. Janis habla de 00:56 a 01:00. El plano del pub y el primer plano de Cristian ocupan los cinco segundos siguientes, sin mover la entrada de Jim.
 
@@ -180,7 +180,7 @@ La aguja de un vúmetro despierta. El nombre LA BABOSA aparece en un estuche. En
 
 Ensayo sin público. Cristian toca la Stratocaster roja con anteojos negros, inclinado hacia atrás. La pose individual v02 está aprobada. Para el plano de banda conservar dos guitarras, un bajo y una batería, con Axel de espaldas.
 
-**I5 en revisión · 18/12** · [A · Plano general](revisiones/03B-I5-Ensayo-v01A.mp4) y [B · Cortes al riff](revisiones/03B-I5-Ensayo-v01B.mp4) comparten una toma de 96 cuadros y el mismo riff guía local de 120 BPM. B acerca a Jim en el cuadro 33, a Cristian en el 48 y vuelve al general en el 72. [Ficha y fuentes](revisiones/03B-I5-v01/Revision.md).
+**I5 v01B aprobado por Marco · 18/12/2026** · [A · Plano general](revisiones/03B-I5-Ensayo-v01A.mp4) y [B · Cortes al riff](revisiones/03B-I5-Ensayo-v01B.mp4) comparten una toma de 96 cuadros y el mismo riff guía local de 120 BPM. Usar B para los 4 s completos. El montaje acerca a Jim en el cuadro 33, a Cristian en el 48 y vuelve al general en el 72. [Ficha y fuentes](revisiones/03B-I5-v01/Revision.md).
 
 ### 00:56–00:58    B8    /    Blender
 

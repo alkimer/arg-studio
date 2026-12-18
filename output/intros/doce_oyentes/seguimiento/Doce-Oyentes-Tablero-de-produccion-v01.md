@@ -2,11 +2,17 @@
 
 ## Para retomar
 
-**18 dic 2026 · ChatGPT · 03B · I5 en revisión**
+**18 dic 2026 · ChatGPT · 04A en revisión**
 
-**Próximo paso** · Elegir el montaje del ensayo en el [garaje de Jim](../arte/ESC-GARAJE/banda-v01/03B-Garaje-banda-v01.png).
+**Próximo paso** · Elegir el diálogo de la oferta y el encargo entre 00:43 y 01:00.
 
-[A · Plano general](../revisiones/03B-I5-Ensayo-v01A.mp4) · [B · Cortes a Jim y Cristian](../revisiones/03B-I5-Ensayo-v01B.mp4) · [Ficha de revisión](../revisiones/03B-I5-v01/Revision.md)
+[A · Tomas originales](../revisiones/04A-Oferta-v01A.mp4) · [B · Lectura en pantalla](../revisiones/04A-Oferta-v01B.mp4) · [Comparación](../revisiones/04A-Oferta-v01/Revision.md)
+
+Ambas pruebas van desde la bienvenida de Janis hasta el remate de Jim. La B conserva el saludo y presenta las tres réplicas nuevas sin voz de reemplazo. Tras decidir el texto, verificar con Marco la voz de Jim.
+
+**I5 v01B aprobado · 4 s**
+
+[A · Referencia de plano general](../revisiones/03B-I5-Ensayo-v01A.mp4) · [B · Montaje aprobado con cortes a Jim y Cristian](../revisiones/03B-I5-Ensayo-v01B.mp4) · [Ficha de revisión](../revisiones/03B-I5-v01/Revision.md)
 
 Una misma toma de cuatro segundos con el riff guía de 120 BPM. B anticipa la caja de Jim y destaca cómo Cristian levanta la guitarra en el segundo compás.
 
@@ -96,8 +102,8 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 | 03A · Jim, retrato | Aprobado | V03 con ojos verdes, melena y rostro afeitado. |
 | 03A · Jim, batería | Aprobado | V05 con jeans claros y batería bordó en la cuenta, el golpe y la reacción. |
 | 03A · Axel | Aprobado | V03 de espaldas y en tres cuartos posterior con torso desnudo, pantalones de cuero negro, pelo rubio con corte de referencia y bajo de 4 cuerdas. La melena oculta la cara. |
-| 03B | En curso | Garaje vacío v03 y banda completa en el garaje `banda-v01` aprobados (`ESC-GARAJE/banda-v01`). I7 v03B aprobado en montaje. Animación v04 aprobada. I5 v01A y v01B en revisión. |
-| 04A | Pendiente | Elegir la variante de 43 a 60 s y verificar a Jim. Conservar a Janis. Conservar a Sharon Duvall. Cerrar voces y música. |
+| 03B | Aprobado | Garaje vacío v03 y banda completa en el garaje `banda-v01` aprobados (`ESC-GARAJE/banda-v01`). I7 v03B aprobado en montaje. Animación v04 aprobada. I5 v01B aprobado con el riff guía. |
+| 04A | En curso | Elegir la variante de 43 a 60 s y verificar a Jim. Conservar a Janis. Conservar a Sharon Duvall. Cerrar voces y música. |
 | 04B | Pendiente | Mañana, calle, bar y secundarios. Rodar I1–I4. Montar B1–B9. |
 | 04C | Pendiente | Living y remate de Wipi B10 y B12. Afiche B11 y cierre B13. |
 | 05A | Pendiente | Preparar partidas y grabar dos tomas por acción G1–G7. |
@@ -171,6 +177,8 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 
 | Fecha | Paso | Cambio y motivo | Qué revisar |
 | --- | --- | --- | --- |
+| 2026-12-18 | 04A | Dos pruebas locales de 31 s con I5 v01B y el pub hasta I7 v04. | Elegir el diálogo A o B. |
+| 2026-12-18 | 03B → 04A | Marco eligió I5 v01B con cortes a Jim y Cristian. Los 96 cuadros quedan aprobados. | Comparar las dos versiones del diálogo de 43 a 60 s. |
 | 2026-12-18 | 03B | I5 animado a partir del garaje aprobado. Una toma, USD 0,28 estimados, y dos montajes con el riff local. | Elegir entre v01A y v01B. |
 | 2026-12-18 | 03B | Marco aprobó I7 v04, con el montaje de v03B y la actuación animada detrás del telón. | Preparar el ensayo I5. |
 | 2026-12-18 | 03B | Se animaron los 47 cuadros de la banda en v04. Se conservó el montaje v03B. | Revisar gestos y sincronización. |
