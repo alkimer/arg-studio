@@ -1,0 +1,35 @@
+1
+00:00:00,450 --> 00:00:02,440
+Bienvenido al Bar 27.
+
+2
+00:00:02,450 --> 00:00:05,250
+Acá vivimos los rockeros que murieron a los 27.
+
+3
+00:00:05,500 --> 00:00:07,360
+Te devolvemos la vida.
+
+4
+00:00:07,620 --> 00:00:10,320
+Vos devolvele la música al mundo.
+
+5
+00:00:11,000 --> 00:00:12,330
+Escuchamos sus discos.
+
+6
+00:00:12,340 --> 00:00:13,990
+Volvé a juntar a la banda.
+
+7
+00:00:18,000 --> 00:00:21,583
+Graben un tema. En vivo. Con público.
+
+8
+00:00:29,000 --> 00:00:30,620
+¿Alerta de tsunami?
+
+9
+00:00:30,750 --> 00:00:32,740
+¡Cristian, estamos en La Pampa!

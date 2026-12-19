@@ -1,0 +1,24 @@
+{
+  "mp3": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3",
+  "sha256": "6c5e94787cf4e0ea82a300a33e3c261c2cd1777a9218626b1f36d2e73e1cd1a7",
+  "video": "03B-I5-Ensayo-v01B.mp4",
+  "voz_B8": "Janis-B8-v01.wav",
+  "frecuencia": 48000,
+  "duracion_s": 4,
+  "fundidos_ms": [
+    2,
+    7
+  ],
+  "cortes": {
+    "A": {
+      "desde_s": 0.1,
+      "hasta_s": 4.1,
+      "ganancia_dB": -8.3
+    },
+    "B": {
+      "desde_s": 60.69,
+      "hasta_s": 64.69,
+      "ganancia_dB": -8.4
+    }
+  }
+}

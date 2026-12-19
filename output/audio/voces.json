@@ -224,13 +224,19 @@
     },
     "bar27_oferta": {
       "nombre": "Bar 27 · oferta",
-      "estado": "referencia histórica, sin ID reproducible. Usar el audio original.",
-      "referencia": "intro_media/CLIP_3_1080p_20261008174155.mp4"
+      "estado": "Morrison v01 aprobado por Marco para I4 de Doce oyentes el 18/12/2026",
+      "referencia": "intro_media/CLIP_3_1080p_20261008174155.mp4",
+      "toma_aprobada": "output/intros/doce_oyentes/revisiones/04A-Morrison-v01/Morrison-I4-v01.wav",
+      "nota": "Pista de 6 s desde 00:43, con ambiente. Primera oración de la referencia original y segunda con Seed-VC v2 sobre la lectura guía 2. Conservar este empalme.",
+      "registro": "output/intros/doce_oyentes/revisiones/04A-Morrison-v01/fuentes/origen.json"
     },
     "bar27_encargo": {
       "nombre": "Bar 27 · encargo",
-      "estado": "referencia histórica, sin ID reproducible. Usar el audio original.",
-      "referencia": "intro_media/CLIP-M1_3C_1080p.mp4"
+      "estado": "Hendrix v01 aprobado por Marco para B7 de Doce oyentes el 18/12/2026",
+      "referencia": "intro_media/CLIP-M1_3C_1080p.mp4",
+      "toma_aprobada": "output/intros/doce_oyentes/revisiones/04A-Hendrix-v01/Hendrix-B7-v01.wav",
+      "nota": "Solo voz. Pista de 3 s desde 00:49, sin acelerar. Primera lectura guía de Troy convertida localmente con Seed-VC v2 a la referencia de voz del bar. El riff entra en 00:52.",
+      "registro": "output/intros/doce_oyentes/revisiones/04A-Hendrix-v01/fuentes/origen.json"
     },
     "doce_oyentes_empleada": {
       "nombre": "Empleada de Música · Doce oyentes · B5",

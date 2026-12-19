@@ -182,9 +182,11 @@ Ensayo sin público. Cristian toca la Stratocaster roja con anteojos negros, inc
 
 **I5 v01B aprobado por Marco · 18/12/2026** · [A · Plano general](revisiones/03B-I5-Ensayo-v01A.mp4) y [B · Cortes al riff](revisiones/03B-I5-Ensayo-v01B.mp4) comparten una toma de 96 cuadros y el mismo riff guía local de 120 BPM. Usar B para los 4 s completos. El montaje acerca a Jim en el cuadro 33, a Cristian en el 48 y vuelve al general en el 72. [Ficha y fuentes](revisiones/03B-I5-v01/Revision.md).
 
+**Música I5 · 18/12/2026** · Marco descartó el riff guía y eligió «I don't look back» de [MGO] en Unity. Conservar el montaje visual v01B en ambos casos. Pruebas anteriores [A · inicio en 0,100 s](revisiones/04A-Musica-v01/04A-Ensayo-y-telon-A.mp4) y [B · inicio en 60,690 s](revisiones/04A-Musica-v01/04A-Ensayo-y-telon-B.mp4). Marco observó que el movimiento no acompañaba la canción. En revisión [Sincronía v02](revisiones/04A-Sincronia-v02/04A-Ensayo-y-telon-v02.mp4) con el inicio A y nuevos tiempos para Jim y Cristian.
+
 ### 00:56–00:58    B8    /    Blender
 
-Cortar el riff en seco. Mostrar simultáneamente «Record one song.», «Live.» y «With an audience.» sobre el micrófono vacío durante los 48 cuadros. Terminar la condición y su subtítulo antes del mapa.
+En la maqueta v02 se prueban 90 cuadros de micrófono hasta 00:59,750 para conservar la voz natural de Janis. Hasta la aprobación se conservan los tiempos de referencia del plan. Cortar la música en seco. Mostrar simultáneamente «Record one song.», «Live.» y «With an audience.» sobre el micrófono vacío durante los 48 cuadros. Terminar la condición y su subtítulo antes del mapa.
 
 ### 00:58–01:00    B9    /    Blender
 
@@ -316,7 +318,7 @@ Welcome to Bar 27. Home of the rockers who died at 27.  /  Bienvenido al Bar 27.
 
 ## 10 · Uno de los doce
 
-**04A v02B aprobada por Marco el 18/12/2026** · [Lectura de 31 s](revisiones/04A-Oferta-v02B.mp4) y [recorte de 13 s](revisiones/04A-Oferta-v02B/04A-Condicion-v02B.mp4). Las tres réplicas se presentan en pantalla. Quedan pendientes las grabaciones. La frase de Wipi queda sola, sin canción debajo.
+**04A v02B aprobada por Marco el 18/12/2026** · [Lectura de 31 s](revisiones/04A-Oferta-v02B.mp4) y [recorte de 13 s](revisiones/04A-Oferta-v02B/04A-Condicion-v02B.mp4). Marco aprobó la [interpretación de Morrison v01](revisiones/04A-Morrison-v01/04A-Bar-Morrison-v01.mp4) el 18/12. Montar la [pista de I4](revisiones/04A-Morrison-v01/Morrison-I4-v01.wav) desde 00:43. Incluye ambiente. Marco aprobó [Hendrix v01](revisiones/04A-Hendrix-v01/04A-Ensayo-Hendrix-v01.mp4) el 18/12. Montar la [pista de voz de B7](revisiones/04A-Hendrix-v01/Hendrix-B7-v01.wav) de 00:49 a 00:52. La voz acelerada v01 quedó descartada. En revisión [Janis v02 a velocidad natural](revisiones/04A-Sincronia-v02/04A-Oferta-v02.mp4). La frase de Wipi queda sola, sin canción debajo.
 
 ### 00:43,50–00:49  /  Morrison · Oferta
 
@@ -374,7 +376,7 @@ Conservar la respuesta y el saludo aprobados de Janis en v06. Usar CLIP-M2_3D co
 
 ### Música
 
-Grabar un riff propio de dos compases a 120 bpm para los cuatro segundos del ensayo. Sale del ensayo, se interrumpe con el público y vuelve desde el parlante del juego. Mantener la canción de Kelin hasta el piano. Revisar permisos de todos los audios y artes ajenos antes de publicar.
+Usar cuatro segundos de «I don't look back» a velocidad original. Cortar al entrar el micrófono vacío en 00:56. Para G2 queda previsto retomar el fragmento elegido desde el parlante del juego. Mantener la canción de Kelin hasta el piano. Revisar permisos de todos los audios y artes ajenos antes de publicar.
 
 ## 12 · Higgsfield o Flow
 
@@ -446,7 +448,7 @@ Dos o tres sesiones. Derivar a Frames, Jim y Axel. Aprobar el garaje vacío, la 
 
 ### 04   /   Cerrar la voz y el resto de la imagen
 
-Dos o tres sesiones. Grabar las tres réplicas aprobadas de 04A v02B. Conservar el diálogo A del traslado. Montar intercom, mañana, accidente y trámite. Preparar I1 a I4 después de escuchar las voces. Componer B10 y B12 juntos. Revisar identidad antes de agregar luz o efectos.
+Dos o tres sesiones. Mantener Morrison v01 y Hendrix v01. Revisar la sincronía v02 del ensayo y la voz natural de Janis. Conservar el diálogo A del traslado. Montar intercom, mañana, accidente y trámite. Preparar I1 a I4 después de escuchar las voces. Componer B10 y B12 juntos. Revisar identidad antes de agregar luz o efectos.
 
 ### 05   /   Grabar y editar el juego
 

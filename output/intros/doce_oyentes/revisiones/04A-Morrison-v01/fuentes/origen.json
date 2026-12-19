@@ -1,0 +1,34 @@
+{
+  "fecha": "2026-12-18",
+  "estado": "Interpretación y empalme de I4 aprobados por Marco el 18/12/2026 para 04A v02B.",
+  "personaje": "Morrison · Bar 27",
+  "referencia": "intro_media/CLIP_3_1080p_20261008174155.mp4",
+  "texto": "We'll give you your life back. You give the world its music back.",
+  "guias": {
+    "proveedor": "ElevenLabs",
+    "nombre": "Viktor - Low & Controlled",
+    "prompt": "[serious] We'll give you your life back. [short pause] You give the world its music back.",
+    "model_id": "eleven_v4",
+    "voice_id": "uaxKHICSWYoCjpdMFP7V",
+    "tomas": [
+      {
+        "archivo": "guide1.mp3",
+        "id": "3KSah2wW02dNjS93J1Hi",
+        "creditos": 44.5
+      },
+      {
+        "archivo": "guide2.mp3",
+        "id": "Na6TjVatUlWQDuE7vnOC",
+        "creditos": 44.5
+      }
+    ],
+    "creditos": 89
+  },
+  "conversion": "Seed-VC v2 local, 30 pasos, semilla 1207, similaridad e inteligibilidad 0.7, referencia entre 1,47 y 6,59 s de la oferta original. No se envió el audio del bar.",
+  "montaje": {
+    "primera_oracion": "Original de CLIP_3 desde 1,47 hasta 2,86 s. Entrada del corte en 43,39 s y primer fonema cerca de 43,50 s.",
+    "segunda_oracion": "SeedVC-2.wav desde 2,18 s. Entrada del corte en 45,43 s, después del sonido de púa.",
+    "script": "scripts/morrison_04a_v01.py",
+    "pista": "Morrison-I4-v01.wav, mono 48 kHz, 6 s desde 00:43. Incluye ambiente del bar."
+  }
+}

@@ -2,21 +2,33 @@
 
 ## Para retomar
 
-**18 dic 2026 · ChatGPT · 04A · Jim A2 aprobado**
+**18 dic 2026 · ChatGPT · 04A · Sincronía v02**
 
-**Próximo paso** · Preparar la oferta de Morrison de 00:43,50 a 00:49 con su referencia de voz original.
+**Próximo paso** · Revisar la banda al pulso de «I don't look back» y la frase de Janis a velocidad natural. La maqueta extiende el micrófono a 3,75 s. El plan 07 mantiene los tiempos de referencia hasta la aprobación.
+
+[Ensayo y telón · 14,75 s](../revisiones/04A-Sincronia-v02/04A-Ensayo-y-telon-v02.mp4) · [Oferta completa · 32,75 s](../revisiones/04A-Sincronia-v02/04A-Oferta-v02.mp4)
+
+**Hendrix v01 aprobado**
+
+[Oferta, encargo y ensayo · 13 s](../revisiones/04A-Hendrix-v01/04A-Ensayo-Hendrix-v01.mp4) · [Lectura de 31 s](../revisiones/04A-Hendrix-v01/04A-Oferta-Hendrix-v01.mp4)
+
+**Morrison v01 aprobado**
+
+[Janis y Morrison · 11 s](../revisiones/04A-Morrison-v01/04A-Bar-Morrison-v01.mp4) · [Secuencia con Jim A2 · 31 s](../revisiones/04A-Morrison-v01/04A-Oferta-Morrison-v01.mp4)
+
+**Jim A2 aprobado**
 
 [Pub y telón · 9 s](../revisiones/04A-Jim-A2/04A-Pub-Jim-A2.mp4) · [Jim A2 · 4 s](../revisiones/04A-Jim-v01/Jim-A2.mp4) · [Oferta con Jim A2 · 31 s](../revisiones/04A-Jim-A2/04A-Oferta-Jim-A2.mp4)
 
 [04A v02B aprobada · 31 s](../revisiones/04A-Oferta-v02B.mp4) · [Condición y giras · 13 s](../revisiones/04A-Oferta-v02B/04A-Condicion-v02B.mp4)
 
-Marco eligió el diálogo y las placas de v02B. Quedan por grabar tres réplicas. La condición termina en el micrófono antes de que aparezca FOUR TOURS en el mapa.
+Marco eligió el diálogo y las placas de v02B. Morrison v01 aprobado. Hendrix v01 aprobado. Condición de Janis v02 en revisión. La condición termina en el micrófono antes de que aparezca FOUR TOURS en el mapa.
 
 **I5 v01B aprobado · 4 s**
 
 [A · Referencia de plano general](../revisiones/03B-I5-Ensayo-v01A.mp4) · [B · Montaje aprobado con cortes a Jim y Cristian](../revisiones/03B-I5-Ensayo-v01B.mp4) · [Ficha de revisión](../revisiones/03B-I5-v01/Revision.md)
 
-Una misma toma de cuatro segundos con el riff guía de 120 BPM. B anticipa la caja de Jim y destaca cómo Cristian levanta la guitarra en el segundo compás.
+Ambos archivos históricos incluyen el riff guía de 120 BPM que Marco descartó. B anticipa la caja de Jim y destaca cómo Cristian levanta la guitarra en el segundo compás.
 
 **I7 v04 aprobado**
 
@@ -104,8 +116,8 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 | 03A · Jim, retrato | Aprobado | V03 con ojos verdes, melena y rostro afeitado. |
 | 03A · Jim, batería | Aprobado | V05 con jeans claros y batería bordó en la cuenta, el golpe y la reacción. |
 | 03A · Axel | Aprobado | V03 de espaldas y en tres cuartos posterior con torso desnudo, pantalones de cuero negro, pelo rubio con corte de referencia y bajo de 4 cuerdas. La melena oculta la cara. |
-| 03B | Aprobado | Garaje vacío v03 y banda completa en el garaje `banda-v01` aprobados (`ESC-GARAJE/banda-v01`). I7 v03B aprobado en montaje. Animación v04 aprobada. I5 v01B aprobado con el riff guía. |
-| 04A | En curso | Diálogo v02B aprobado. J Thomas A2 aprobado para Jim. Grabar las tres réplicas de B. Conservar el saludo de Janis. Conservar a Sharon Duvall. Cerrar voces y música. |
+| 03B | Aprobado | Garaje vacío v03 y banda completa en el garaje `banda-v01` aprobados (`ESC-GARAJE/banda-v01`). I7 v03B aprobado en montaje. Animación v04 aprobada. Imagen I5 v01B aprobada. Música en 04A. |
+| 04A | En curso | Diálogo v02B aprobado. J Thomas A2 aprobado para Jim. Morrison v01 aprobado. Hendrix v01 aprobado. Revisar I5 y Janis sin acelerar en Sincronía v02. Conservar el saludo de Janis. Conservar a Sharon Duvall. Cerrar voces y música. |
 | 04B | Pendiente | Mañana, calle, bar y secundarios. Rodar I1–I4. Montar B1–B9. |
 | 04C | Pendiente | Living y remate de Wipi B10 y B12. Afiche B11 y cierre B13. |
 | 05A | Pendiente | Preparar partidas y grabar dos tomas por acción G1–G7. |
@@ -179,6 +191,12 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 
 | Fecha | Paso | Cambio y motivo | Qué revisar |
 | --- | --- | --- | --- |
+| 2026-12-18 | 04A | Marco observó el desajuste de I5 y la voz acelerada en B8. Nuevo montaje v02 con el inicio del tema y la voz original completa. | Revisar sincronía y duración antes de desplazar el mapa. |
+| 2026-12-18 | 04A | Marco descartó el riff guía e indicó el MP3 «I don't look back» de [MGO]. Janis v01 en B8, dos guías por 54 créditos. | Elegir audio A o B de I5. Después revisar B8. |
+| 2026-12-18 | 04A | Marco aprobó la voz de Hendrix v01 en B7. | Probar la condición de Janis entre 00:56 y 00:58. |
+| 2026-12-18 | 04A | Hendrix v01 sobre la oferta aprobada, dos guías por 69 créditos. | Revisar el encargo antes del ensayo. |
+| 2026-12-18 | 04A | Marco aprobó la voz y el empalme de Morrison v01 en I4. | Preparar Hendrix en B7. |
+| 2026-12-18 | 04A | Morrison v01. Primera frase original y segunda con conversión local. Dos lecturas guía por 89 créditos. | Escuchar el empalme de I4. |
 | 2026-12-18 | 04A | Marco eligió A2 de J Thomas. Se integró en los cortes de 9 y 31 segundos. | Preparar la oferta de Morrison. |
 | 2026-12-18 | 04A | Dos rondas de Jim con J Thomas, Will y Callum. Cuatro tomas nuevas por 142 créditos. | Elegir voz y toma de I7. |
 | 2026-12-18 | 04A | Marco eligió v02B con la condición completa antes del mapa. | Confirmar la voz de Jim en I7 v04. |

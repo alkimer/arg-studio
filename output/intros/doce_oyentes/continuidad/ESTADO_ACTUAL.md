@@ -1,9 +1,47 @@
 # INTRO-12 OYENTES · Estado de continuidad
 
-Fecha y hora: 2026-12-18 17:16:11 -0300
+Fecha y hora: 2026-12-18 20:17:07 -0300
 IA anterior: ChatGPT
-Foco actual: la elección de J Thomas A2 como voz de Jim y su integración en I7
-Próximo paso inmediato: la prueba de la oferta de Morrison de 00:43,50 a 00:49 con el texto B y su referencia de voz original
+Foco actual: la sincronía de I5 con «I don't look back» y la voz de Janis sin acelerar en B8
+Próximo paso inmediato: la revisión de Sincronía v02 con Marco, empezando por el ensayo y el paso al micrófono
+
+## 04A · Sincronía v02 en revisión
+
+[Ensayo y telón · 14,75 s](../revisiones/04A-Sincronia-v02/04A-Ensayo-y-telon-v02.mp4) · [Oferta completa · 32,75 s](../revisiones/04A-Sincronia-v02/04A-Oferta-v02.mp4)
+
+**18/12/2026** · Marco observó el desfase de la animación con la música y la aceleración de Janis. Quedan como antecedentes el montaje sin ajuste de imagen de Música v01 y la voz acelerada de B8 v01. Conservar «I don't look back» de [MGO], el texto de v02B y las voces aprobadas de Hendrix, Morrison y Jim. No volver al riff de 120 BPM.
+
+**Propuesta** · Se usó el fragmento inicial A a velocidad original, todavía sin elección definitiva de Marco. Montaje nuevo de 96 cuadros a partir de la animación original del garaje. Se ajustaron movimientos y cortes a unos 95 BPM, con acentos de Jim en 16, 46 y 77 y el rasgueo de Cristian en 61. No hay regeneración ni sincronía de digitación nota por nota. Se usó la toma completa SeedVC-1.wav de Janis al 100 % con sus pausas, sin recortes. Micrófono de 3,75 s en lugar de 2 s, mapa a 00:59,750. El mapa y lo siguiente se desplazan 42 cuadros solo en la prueba. Revisar antes de cambiar la duración del plan y el CSV de 110 s.
+
+**Archivos** · `revisiones/04A-Sincronia-v02/` incluye 04A-Ensayo-v02.mp4, Janis-B8-natural-v02.wav y origen.json. Generador local `scripts/sincronia_04a_v02.py`. Verificados cortes de 96, 354 y 786 cuadros, voz y entrada del mapa. Sin costo adicional. Maqueta local sin cambios en Unity ni Blender. Mapa de archivos, tablero, plan y CSV actualizados con la propuesta. Sin bloqueos técnicos.
+
+## Antecedente · Música de I5 y prueba de Janis en B8
+
+[A · Inicio](../revisiones/04A-Musica-v01/04A-Ensayo-y-telon-A.mp4) · [B · Guitarra](../revisiones/04A-Musica-v01/04A-Ensayo-y-telon-B.mp4) · [A · 31 s](../revisiones/04A-Musica-v01/04A-Oferta-A.mp4) · [B · 31 s](../revisiones/04A-Musica-v01/04A-Oferta-B.mp4)
+
+**18/12/2026 · Decisión de Marco** · Sustituir el riff guía de 120 BPM porque no le gustó. «New Emotions» fue una confusión de título. El tema indicado es `/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3`. Conservar la imagen aprobada de I5 v01B con los cortes a Jim y Cristian, las placas v02B y las voces ya aprobadas de Morrison v01, Hendrix v01 y Jim A2.
+
+**En revisión** · A usa 0,100–4,100 s y B usa 60,690–64,690 s del MP3. A y B en esta ronda identifican solo audio. La canción va a velocidad natural desde 00:52 y corta en seco al entrar el micrófono vacío en 00:56. Se verificaron los flujos de video idénticos a sus originales en las seis pruebas de 96, 312 y 744 cuadros. Niveles de los ensayos de 4 s en AAC de −15,4 y −15,3 LUFS. En `revisiones/04A-Musica-v01/` están los ensayos de 4 s, las pistas WAV estéreo a 48 kHz, las secuencias de 13 y 31 s y `origen.json`. Regenerar con `scripts/musica_i5_04a_v01.py`. Música montada localmente sin gasto.
+
+**Después de la elección** · Registrar la pista elegida y revisar con Marco [la condición de Janis v01](../revisiones/04A-Janis-v01/04A-Condicion-Janis-v01.mp4). Ya está incluida en las pruebas de 13 y 31 s. «Record one song. Live. With an audience.» ocupa 00:56–00:58 antes de FOUR TOURS. Dos guías Sarah de ElevenLabs por 54 créditos en total y conversión local Seed-VC con la referencia del bar. La primera guía se montó acortando pausas y acelerando cada frase sin cambiar el tono. Pista `revisiones/04A-Janis-v01/Janis-B8-v01.wav`, registro `fuentes/origen.json` en esa carpeta y generador `scripts/janis_04a_v01.py`. Pendiente de aprobación antes de registrar la voz como definitiva.
+
+Maquetas de revisión. Sin cambios en Blender, Unity ni los originales. Se actualizaron mapa, tablero MD y HTML, plan 07 y CSV de 28 planos y 110 s. Sin bloqueos técnicos.
+
+## 04A · Voz de Hendrix v01 aprobada
+
+[Oferta, encargo y ensayo · 13 s](../revisiones/04A-Hendrix-v01/04A-Ensayo-Hendrix-v01.mp4) · [Lectura de 31 s](../revisiones/04A-Hendrix-v01/04A-Oferta-Hendrix-v01.mp4)
+
+**18/12/2026** · Marco aprobó la voz de Hendrix v01 para el texto B «We heard your records. Get the band back together.» Se eligió para la prueba la primera de dos guías de Troy (ElevenLabs eleven_v4, 69 créditos en total) por la claridad de «Get». Ambas se convirtieron en la Mac con Seed-VC v2 y la referencia del personaje en CLIP-M1_3C_1080p.mp4. El audio del bar quedó local. Voz aprobada registrada en voces.json y en el CSV de planos. Se conserva la segunda lectura como antecedente. El plano visual de B7 aún está pendiente.
+
+Pista de tres segundos `revisiones/04A-Hendrix-v01/Hendrix-B7-v01.wav` desde 00:49. Sin acelerar. La frase termina unos 0,46 s antes del riff. Verificados audio, subtítulos y entrada de I5 en 00:52. Se conservaron los 744 cuadros del corte largo, Morrison v01 y Jim A2. La condición de Janis sigue en pantalla sin la nueva voz. Seguir con la prueba de «Record one song. Live. With an audience.» antes del mapa. Sin cambios en Blender ni Unity.
+
+## 04A · Voz de Morrison v01 aprobada
+
+[Janis y Morrison · 11 s](../revisiones/04A-Morrison-v01/04A-Bar-Morrison-v01.mp4) · [Secuencia con Jim A2 · 31 s](../revisiones/04A-Morrison-v01/04A-Oferta-Morrison-v01.mp4)
+
+**18/12/2026** · Marco aprobó el empalme y la interpretación v01 sobre el texto B. Mantener la pista de seis segundos `revisiones/04A-Morrison-v01/Morrison-I4-v01.wav` desde 00:43. Incluye ambiente. El contraplano visual de Cristian sigue en producción. «We’ll give you your life back» proviene de la grabación original de la oferta. Para «You give the world its music back» se usó la segunda lectura guía de Viktor de ElevenLabs, convertida localmente con Seed-VC v2 hacia el timbre del clip del bar. Dos guías, 89 créditos. El audio original permaneció en la Mac. Se conservan las dos pruebas y el registro en `revisiones/04A-Morrison-v01/fuentes/`.
+
+Revisados el empalme, el audio y los subtítulos. Se recortó una sílaba previa al inicio del extracto y se quitó el ruido tras «life back». Los 744 cuadros del corte largo coinciden con la versión de Jim A2. La oferta ocupa I4. Toma registrada en voces y planos. La prueba posterior de Hendrix v01 incorpora su voz. Las aprobaciones anteriores se mantienen. Sin cambios en Blender o Unity.
 
 ## 04A · J Thomas A2 aprobado para Jim
 
@@ -21,7 +59,7 @@ Usar Jim-A2.mp4 para I7 aislado. Los cortes de 9 y 31 segundos incluyen ZERO SHO
 
 **Marco eligió v02B el 18/12/2026** · Usar el texto de B y mantener la condición completa sobre el micrófono vacío de 00:56 a 00:58. «With an audience» y «Con público» terminan antes del mapa con FOUR TOURS de 00:58 a 01:00. ZERO SHOWS aparece después de la reacción de Cristian. Marco descartó la superposición de v01B porque sugería cuatro giras con público. v01A queda como antecedente por elección de B. Se conservan la respuesta y la bienvenida de Janis de 02A v06. Su explicación anterior sobre la memoria queda fuera de este tramo.
 
-**Voces pendientes** · Morrison «We’ll give you your life back. You give the world its music back.» Hendrix «We heard your records. Get the band back together.» Janis «Record one song. Live. With an audience.» Las tres réplicas están en pantalla. Falta grabarlas y probar los tiempos, especialmente los dos segundos de B8. Conservar las referencias de voz. La música sigue siendo guía. La voz de Jim quedó aprobada en A2. La aprobación visual de I7 se mantiene. Plan 07, guion, CSV y tablero sincronizados. Sin cambios en el montaje de Blender.
+**Diálogo aprobado** · Morrison «We’ll give you your life back. You give the world its music back.» Hendrix «We heard your records. Get the band back together.» Janis «Record one song. Live. With an audience.» Voces de Morrison v01 y Hendrix v01 aprobadas. Pendiente la condición de Janis en los dos segundos de B8. Conservar las referencias de voz. La música sigue siendo guía. La voz de Jim quedó aprobada en A2. La aprobación visual de I7 se mantiene. Plan 07, guion, CSV y tablero sincronizados. Sin cambios en el montaje de Blender.
 
 ### Antecedentes de v01
 
@@ -271,4 +309,4 @@ Las rutas abreviadas están definidas en `ESTRUCTURA.md`.
 | 01:09–01:39 | Morgue, MP3 y rayo al parlante, regreso a Felipe Solá, Wipi, pista, taller e iglesia. |
 | 01:39–01:50 | Afiche, confesión de Wipi, sonrisa de Cristian y cierre. |
 
-**Pendientes posteriores.** 03B cerrado. 04A–C, grabar las tres réplicas de v02B, cerrar música, tomas restantes y living. 05A–B, dos capturas por acción G1–G7 y selección. 06A–B, variante nueva, mezcla, subtítulos, derechos, prueba narrativa, aprobación y exportación. El tablero detalla cada paso.
+**Pendientes posteriores.** 03B cerrado. 04A–C, grabar la condición de Janis de v02B, cerrar música, tomas restantes y living. 05A–B, dos capturas por acción G1–G7 y selección. 06A–B, variante nueva, mezcla, subtítulos, derechos, prueba narrativa, aprobación y exportación. El tablero detalla cada paso.

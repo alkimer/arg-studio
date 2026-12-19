@@ -1,0 +1,28 @@
+{
+  "fecha": "2026-12-18",
+  "estado": "Prueba de B8 para 04A v02B. Pendiente de revisión.",
+  "personaje": "Janis · Bar 27",
+  "referencia": "intro_media/CLIP-M2_3D_1080p.mp4",
+  "texto": "Record one song. Live. With an audience.",
+  "guias": {
+    "proveedor": "ElevenLabs",
+    "nombre": "Sarah - Mature, Reassuring, Confident",
+    "model_id": "eleven_v4",
+    "voice_id": "EXAVITQu4vr4xnSDxMaL",
+    "prompt": "[brisk, firm] Record one song. Live. With an audience.",
+    "tomas": [
+      {
+        "archivo": "guide1.mp3",
+        "id": "SclLybsvUho9qZvuBUOc",
+        "creditos": 27
+      },
+      {
+        "archivo": "guide2.mp3",
+        "id": "bGNOggWTfjrDvTt9TBOi",
+        "creditos": 27
+      }
+    ],
+    "creditos": 54
+  },
+  "conversion": "Seed-VC v2 en la Mac, semilla 1207, 30 pasos, similaridad e inteligibilidad 0.7. Referencia de 0,99 a 9,84 s del clip del bar. Entradas mono 24 kHz con cola de 160 ms en cada guía. No se envió el material de referencia."
+}

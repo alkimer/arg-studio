@@ -33,6 +33,11 @@ UNITY="/Users/marcoustarroz/UnityProjects/ARG2026"
 | `Doce-Oyentes-07-Planos.csv` | 28 planos. B = composición en Blender, I = video generado, G = captura de juego. Buscar por ID. Cuadros desde cero, salida excluida. Incluye tomas, intentos y costos. |
 | `guion.md` | Traslado al Bar 27 aprobado y antecedentes de los cortes. Para el orden propuesto del 07 usá el plan y el CSV. |
 | `README.md` | Índice, decisiones anteriores, montaje y mezcla. `plan_produccion_06.md` es histórico. `Doce-Oyentes-07-Plan.pdf` es anterior a las últimas decisiones de arte. |
+| `revisiones/04A-Sincronia-v02/` | Prueba vigente de I5 y B8 con la banda a unos 95 BPM y voz natural. Ensayo de 4 s, prueba de 14,75 s y oferta de 32,75 s. Pista Janis-B8-natural-v02.wav y correspondencia de cuadros en `origen.json`. Montaje local con `scripts/sincronia_04a_v02.py`. |
+| `revisiones/04A-Musica-v01/` | I5 v01B con «I don't look back». A desde 0,100 s y B desde 60,690 s. Cortes de 4, 13 y 31 s, pistas de 4 s y registro en `origen.json`. Reconstruir con `scripts/musica_i5_04a_v01.py` y el MP3 de Unity. |
+| `revisiones/04A-Janis-v01/` | Antecedente acelerado descartado. Pista Janis-B8-v01.wav de 00:56 a 00:58, corte de 13 s, subtítulos y registro en `fuentes/origen.json`. Generador `scripts/janis_04a_v01.py`. |
+| `revisiones/04A-Hendrix-v01/` | Voz de B7 aprobada. Usar Hendrix-B7-v01.wav desde 00:49. Pista de voz, cortes de 13 y 31 s, subtítulos y `fuentes/origen.json`. Montaje con `scripts/hendrix_04a_v01.py`. |
+| `revisiones/04A-Morrison-v01/` | Oferta v01 aprobada. Usar Morrison-I4-v01.wav desde 00:43. Cortes de 11 y 31 s, pista de I4, subtítulos y registro en `fuentes/origen.json`. Montaje local con `scripts/morrison_04a_v01.py`. |
 | `revisiones/04A-Jim-v01/Jim-A2.mp4` | I7 vigente de 4 s. J Thomas A2 y animación v04. |
 | `revisiones/04A-Jim-A2/` | Pub de 9 s y oferta de 31 s con Jim A2, subtítulos y placas de 04A v02B. Generador `scripts/jim_04a_a2.py`. |
 | `revisiones/04A-Jim-v01/Revision.md` | Dos rondas de tres voces para Jim, seis MP4 individuales, fuentes y registro. Reconstruir con `scripts/jim_04a_v01.py`. |

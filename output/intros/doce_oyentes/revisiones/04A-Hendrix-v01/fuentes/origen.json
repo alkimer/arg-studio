@@ -1,0 +1,36 @@
+{
+  "fecha": "2026-12-18",
+  "estado": "Voz de Hendrix v01 aprobada por Marco el 18/12/2026 para B7 de 04A v02B. Conservar SeedVC-1.wav como fuente de la pista.",
+  "personaje": "Hendrix · Bar 27",
+  "referencia": "intro_media/CLIP-M1_3C_1080p.mp4",
+  "texto": "We heard your records. Get the band back together.",
+  "guias": {
+    "proveedor": "ElevenLabs",
+    "nombre": "Troy - Calm & Confident",
+    "model_id": "eleven_v4",
+    "voice_id": "jFOQToVKn0v3i9IWdV05",
+    "prompt": "[confident, brisk] We heard your records. Get the band back together.",
+    "tomas": [
+      {
+        "archivo": "guide1.mp3",
+        "id": "2SR2N92h3ZVzXZ17i75F",
+        "creditos": 34.5
+      },
+      {
+        "archivo": "guide2.mp3",
+        "id": "f5BTJkAbHyqjqVK1U2Ac",
+        "creditos": 34.5
+      }
+    ],
+    "creditos": 69
+  },
+  "conversion": "Seed-VC v2 local, 30 pasos, semilla 1207, similaridad e inteligibilidad 0.7, referencia desde 1,26 hasta 9,31 s del encargo anterior. Entradas mono 24 kHz, 160 ms de margen al final de cada guía. El audio del bar quedó en la Mac.",
+  "montaje": {
+    "eleccion_de_prueba": "SeedVC-1.wav. Se distingue mejor el inicio de Get the band back together. Segunda lectura conservada.",
+    "pista": "Hendrix-B7-v01.wav, mono 48 kHz, 3 s desde 00:49. Solo voz.",
+    "entrada_s": 0.075,
+    "ganancia_db": 6.3,
+    "velocidad": 1,
+    "script": "scripts/hendrix_04a_v01.py"
+  }
+}
