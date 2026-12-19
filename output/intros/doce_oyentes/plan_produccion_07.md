@@ -2,7 +2,7 @@
 
 🟡 Propuesta actualizada el 18/12/2026. No cambia el canon ni el montaje vigente. [Planilla de rodaje](Doce-Oyentes-07-Planos.csv) · [PDF](Doce-Oyentes-07-Plan.pdf)
 
-28 planos · 8 de IA (30 s) · 7 de Unity (21 s) · 13 de Blender (59 s) · 110 s a 24 fps.
+28 planos · 8 de IA (30 s) · 7 de Unity (21 s) · 13 de Blender (60,75 s) · 111,75 s a 24 fps.
 
 ## 01 · Doce oyentes
 
@@ -14,17 +14,17 @@ Abrir con una cifra que da vergüenza. Cerrar con uno de esos doce oyentes mirá
 
 ### Qué se produce desde cero
 
-El desglose incluye 8 planos de IA (30 s), 7 capturas de Unity (21 s) y 13 composiciones en Blender (59 s). La maqueta 06 sirve para comparar actuación y ritmo. Se reutilizan diseños, fondos, voces aprobadas y composiciones nuevas dentro del mismo corte. Ningún clip viejo entra en la pista de imagen final.
+El desglose incluye 8 planos de IA (30 s), 7 capturas de Unity (21 s) y 13 composiciones en Blender (60,75 s). La maqueta 06 sirve para comparar actuación y ritmo. Se reutilizan diseños, fondos, voces aprobadas y composiciones nuevas dentro del mismo corte. Ningún clip viejo entra en la pista de imagen final.
 
 ### Primer día
 
 **Prueba 02B aprobada el 18/12.** [Pub y telón v07](revisiones/02B-Pub-y-telon-v07.mp4) conserva 2 s de público enojado y 3 s de I6. [Prueba con ensayo fijo](revisiones/02B-Ensayo-pub-telon-v07.mp4). El ensayo animado de I5 quedó aprobado en v01B.
 
-**Distribución aprobada el 18/12.** La condición y las cuatro giras duran dos segundos cada una. En 04A v02B la condición completa termina a 00:58, antes del mapa. El plano del pub y el primer plano de Cristian ocupan los cinco segundos siguientes, sin mover la entrada de Jim.
+**Distribución aprobada el 18/12.** La condición dura 3,75 s desde la aprobación de Sincronía v02 y termina a 00:59,750, antes del mapa. Las cuatro giras duran dos segundos. El plano del pub y el primer plano de Cristian ocupan los cinco segundos siguientes, sin mover la entrada de Jim.
 
 ## 02 · Qué cambia y por qué
 
-La maqueta dura 2:11 y tiene 3.144 cuadros. El montaje propuesto dura 1:50 y tiene 2.640. La diferencia es de 21 segundos. El 05b sigue siendo el montaje vigente en Blender.
+La maqueta dura 2:11 y tiene 3.144 cuadros. El montaje propuesto dura 1:51,75 y tiene 2.682. La diferencia es de 19,25 segundos. El 05b sigue siendo el montaje vigente en Blender.
 
 ### 00:00–00:29   /   Conservar la primera broma
 
@@ -84,7 +84,7 @@ Rostro afeitado. Shag oscuro con flequillo rollinga recto y marcado, laterales m
 
 ⚫ [Propuesta de guitarra y púa v01](arte/C-GIRA/instrumentos/01C-Guitarra-Les-Paul-roja-y-pua-naranja-v01.png). La Les Paul queda superada por la aclaración del autor.
 
-**Aprobada por Marco** · [Púa naranja con la B blanca de La Babosa y desgaste leve · v05](arte/C-GIRA/instrumentos/01C-Pua-naranja-B-blanca-desgaste-leve-v05.png). Marco prefirió la B blanca de la v03 y pidió un poco de desgaste en la tinta. Mostrar la B en el inserto de I4. En I5 se usa la púa al tocar. El rayo v02 queda como antecedente. ⚫ Marco descartó la B negra v04 porque prefiere la blanca.
+**Aprobada por Marco** · [Púa naranja con la B blanca de La Babosa y desgaste leve · v05](arte/C-GIRA/instrumentos/01C-Pua-naranja-B-blanca-desgaste-leve-v05.png). Marco prefirió la B blanca de la v03 y pidió un poco de desgaste en la tinta. Sin inserto en el Bar 27. En I5 se usa la púa al tocar. El rayo v02 queda como antecedente. ⚫ Marco descartó la B negra v04 porque prefiere la blanca.
 
 ### F-GIRA   /   Frames, primera guitarra
 
@@ -150,11 +150,11 @@ Perfil de Cristian con traje sano y auriculares. Detrás de él baja la calle. E
 
 ### 00:24–00:27    B4    /    Blender
 
-Rueda que escapa de la carga policial. Piano cuesta abajo. Corte a negro al golpe. La sirena cruza el corte. Últimos 12 cuadros negros. Misma dirección, sin botón de anuncio.
+**[B4 v01](revisiones/04B-B4-v01/04B-B4-Piano-Traslado-v01.mp4) aprobado por Marco el 19/12/2026.** Detalle de la rueda. El piano se suelta de la carga policial con la rueda unida y baja por la calle. Corte a negro al golpe. La sirena cruza el corte. Últimos 12 cuadros negros. Misma dirección, sin botón de anuncio.
 
 ### 00:27–00:33    B5    /    Blender
 
-Abrir puertas sobre el expediente. El sello MUSIC DEPARTMENT cae como el piano. Conservar el nivel del golpe contra el formulario aprobado en la lectura A v06, a los 1,59 s de la prueba. La funda negra tapa cámara. Leer causa y destino. Empleada fuera de campo.
+**[B5 v01](revisiones/04B-B5-v01/04B-B5-Traslado-Bar-27-v01.mp4) aprobado por Marco el 19/12/2026.** Abrir puertas sobre el expediente. El sello MUSIC DEPARTMENT cae como el piano. Conservar el nivel del golpe contra el formulario aprobado en la lectura A v06, a los 1,59 s de la prueba. La funda negra tapa cámara. Leer causa y destino. Empleada fuera de campo.
 
 ## 07 · El precio de volver
 
@@ -162,19 +162,27 @@ El bar ofrece una segunda oportunidad. El ensayo muestra por qué lo eligieron. 
 
 ### 00:33–00:37    I3    /    IA
 
-Pasos y silla. Desde el hombro de Cristian vemos cómo Kurt le retira la funda en la mesa del Bar 27. Cristian la mira y pregunta. Janis responde fuera de campo. Tela opaca. Sin manos atravesando la cara.
+**[I3 v02](revisiones/04B-I3-v02/04B-I3-B6-I4-v02.mp4) aprobado por Marco el 19/12/2026.** Kurt retira la funda en contrapicado durante 15 cuadros. Pasamos a las manos de Cristian en primera persona durante 81 cuadros. Janis responde fuera de campo. Marco descartó las poses del rostro de v01 para esta pregunta.
+
+⚫ Encuadre anterior. Pasos y silla. Desde el hombro de Cristian vemos cómo Kurt le retira la funda en la mesa del Bar 27. Cristian la mira y pregunta. Janis responde fuera de campo. Tela opaca. Sin manos atravesando la cara.
 
 ### 00:37–00:43    B6    /    Blender
 
-La mirada descubre el Bar 27. Recorrer vasos vacíos, rockola rota y cartel. Janis lo recibe desde fuera de campo. El letrero se lee antes de terminar la bienvenida. Janis empieza a los 38,46 s y se la sigue oyendo seis cuadros después del corte a I4.
+**[B6 v01](revisiones/04B-B6-v01/04B-B6-I4-Bar-27-v01.mp4) aprobado por Marco el 19/12/2026.** La mirada descubre el Bar 27. Recorrer vasos vacíos, rockola rota y cartel. Janis lo recibe desde fuera de campo. El letrero se lee antes de terminar la bienvenida. Janis empieza a los 38,46 s y se la sigue oyendo seis cuadros después del corte a I4.
 
 ### 00:43–00:49    I4    /    IA
 
-Contraplano de Cristian escuchando la oferta. Los dedos encuentran una vieja púa en su bolsillo. Se reconoce el rostro del bar. La púa va en un inserto separado.
+**19/12/2026 · ChatGPT · 04B · [I4 v01 con Morrison](revisiones/04B-I4-Contraplano-v01/04B-I4-Contraplano-Morrison-v01.mp4) aprobado por Marco.** Conservar los seis segundos completos de 00:43 a 00:49 con los tres músicos en imagen fija, el final de Janis y la voz de Morrison. El plan 07 ubicaba aquí la reacción de Cristian y la púa. Quedan fuera de esta toma, con la reacción trasladada a B7.
+
+⚫ Propuesta anterior para estos seis segundos. Contraplano de Cristian escuchando la oferta. Los dedos encuentran una vieja púa en su bolsillo. Se reconoce el rostro del bar. La púa va en un inserto separado.
 
 ### 00:49–00:52    B7    /    Blender
 
-La aguja de un vúmetro despierta. El nombre LA BABOSA aparece en un estuche. Entra la cuenta de Jim. Oír el encargo sin mostrar bocas.
+**19/12/2026 · ChatGPT · B7 · [Montaje v01](revisiones/04B-B7-v01/04B-I4-B7-Ensayo-v01.mp4) aprobado por Marco. Conservar el ritmo y los 34 cuadros fijos.** Primer plano de Cristian mientras habla Hendrix y corte al ensayo al oír «band». Sin púa en el Bar 27 porque no se explicó por qué Cristian la llevaría en el traje ni de dónde la sacaría Morrison. Se reemplaza la propuesta del vúmetro y el estuche. El diseño v05 sigue aprobado para el resto de la intro.
+
+Prueba de 13 s desde 00:43. Tras I4, recorte de la pose de escucha durante 38 cuadros y primer cuadro del garaje durante 34 desde 00:50,583. A 00:52 entran el movimiento y la música de I5 v02. Audio de 04A Sincronía v02. Sin cambios en Blender.
+
+⚫ Propuesta anterior. La aguja de un vúmetro despierta. El nombre LA BABOSA aparece en un estuche. Entra la cuenta de Jim. Oír el encargo sin mostrar bocas.
 
 ### 00:52–00:56    I5    /    IA
 
@@ -182,21 +190,21 @@ Ensayo sin público. Cristian toca la Stratocaster roja con anteojos negros, inc
 
 **I5 v01B aprobado por Marco · 18/12/2026** · [A · Plano general](revisiones/03B-I5-Ensayo-v01A.mp4) y [B · Cortes al riff](revisiones/03B-I5-Ensayo-v01B.mp4) comparten una toma de 96 cuadros y el mismo riff guía local de 120 BPM. Usar B para los 4 s completos. El montaje acerca a Jim en el cuadro 33, a Cristian en el 48 y vuelve al general en el 72. [Ficha y fuentes](revisiones/03B-I5-v01/Revision.md).
 
-**Música I5 · 18/12/2026** · Marco descartó el riff guía y eligió «I don't look back» de [MGO] en Unity. Conservar el montaje visual v01B en ambos casos. Pruebas anteriores [A · inicio en 0,100 s](revisiones/04A-Musica-v01/04A-Ensayo-y-telon-A.mp4) y [B · inicio en 60,690 s](revisiones/04A-Musica-v01/04A-Ensayo-y-telon-B.mp4). Marco observó que el movimiento no acompañaba la canción. En revisión [Sincronía v02](revisiones/04A-Sincronia-v02/04A-Ensayo-y-telon-v02.mp4) con el inicio A y nuevos tiempos para Jim y Cristian.
+**Música I5 · 18/12/2026** · Marco descartó el riff guía y eligió «I don't look back» de [MGO] en Unity. Conservar el montaje visual v01B en ambos casos. Pruebas anteriores [A · inicio en 0,100 s](revisiones/04A-Musica-v01/04A-Ensayo-y-telon-A.mp4) y [B · inicio en 60,690 s](revisiones/04A-Musica-v01/04A-Ensayo-y-telon-B.mp4). Marco observó que el movimiento no acompañaba la canción. Marco aprobó [Sincronía v02](revisiones/04A-Sincronia-v02/04A-Ensayo-y-telon-v02.mp4) el 18/12 con el inicio A y nuevos tiempos para Jim y Cristian. Usar [los 4 s de v02](revisiones/04A-Sincronia-v02/04A-Ensayo-v02.mp4) en lugar de los cortes de v01B.
 
-### 00:56–00:58    B8    /    Blender
+### 00:56–00:59,750    B8    /    Blender
 
-En la maqueta v02 se prueban 90 cuadros de micrófono hasta 00:59,750 para conservar la voz natural de Janis. Hasta la aprobación se conservan los tiempos de referencia del plan. Cortar la música en seco. Mostrar simultáneamente «Record one song.», «Live.» y «With an audience.» sobre el micrófono vacío durante los 48 cuadros. Terminar la condición y su subtítulo antes del mapa.
+Marco aprobó la [placa de B8](revisiones/04B-B8-v01/04B-I4-a-B8-v01.mp4) el 19/12/2026 tras aprobar Sincronía v02 el 18/12. El micrófono dura 90 cuadros, hasta 00:59,750, para conservar la voz natural de Janis. Cortar la música en seco. Mostrar simultáneamente «Record one song.», «Live.» y «With an audience.» sobre el micrófono vacío durante los 90 cuadros. Terminar la condición y su subtítulo antes del mapa.
 
-### 00:58–01:00    B9    /    Blender
+### 00:59,750–01:01,750    B9    /    Blender
 
-Utilitario de gira en la ruta pampeana. Cuatro sellos sobre el mapa. FOUR TOURS. El último sello da paso al público. La condición ya terminó en B8.
+**[B9 v01](revisiones/04B-B9-v01/04B-Ensayo-B9-Pub-v01.mp4) aprobado por Marco el 19/12/2026.** Utilitario de gira en la ruta pampeana. Cuatro sellos sobre el mapa. FOUR TOURS. El último sello da paso al público. La condición ya terminó en B8.
 
-### 01:00–01:02    I5B    /    IA y composición local
+### 01:01,750–01:03,750    I5B    /    IA y composición local
 
 **Plano general aprobado.** Usar los primeros 48 cuadros de [02B v07](revisiones/02B-Pub-y-telon-v07.mp4). El público chifla, agita los brazos y tira papeles, botellas y una lata hacia el escenario. Cristian espía entre los pliegues del telón. Conservar el sonido continuo hasta el silencio de I6. Sin placas sobre el pub.
 
-### 01:02–01:05    I6    /    IA
+### 01:03,750–01:06,750    I6    /    IA
 
 **Animación aprobada en 02B v07 el 18/12** · Conservar los cuadros 0–71 de la toma de I6 y la transición de los chiflidos al silencio.
 
@@ -204,13 +212,13 @@ Utilitario de gira en la ruta pampeana. Cuatro sellos sobre el mapa. FOUR TOURS.
 
 [Alternativa conservada · v03 desde bambalinas](arte/C-GIRA/01D/v03/01D-I6-Cristian-panico-entre-bambalinas-v03.png). Marco prefirió el primer plano frontal para I6.
 
-### 01:05–01:09    I7    /    IA
+### 01:06,750–01:10,750    I7    /    IA
 
 [Contraplano v03](arte/I7/v03/03B-I7-Banda-tras-el-telon-v03.png). El mismo pub de La Pampa visto desde adentro del escenario. Tras asomarse en I6, Cristian se vuelve hacia sus compañeros sin soltar la tela. Transpira, sigue sin anteojos y no puede salir. Jim detiene la cuenta frente a la batería. Axel de espaldas y Frames con la guitarra esperan su señal. Detrás de Cristian, una rendija deja ver al público. No revelamos la excusa antes de oírla. La voz de Jim remata «La Pampa» sobre el micrófono solo del otro lado del telón.
 
 **Voz vigente · 04A** · Marco aprobó J Thomas A2 el 18/12. Usar [I7 con Jim A2](revisiones/04A-Jim-v01/Jim-A2.mp4). La [secuencia de 9 s](revisiones/04A-Jim-A2/04A-Pub-Jim-A2.mp4) y la [lectura de 31 s](revisiones/04A-Jim-A2/04A-Oferta-Jim-A2.mp4) conservan la animación v04 y las placas de v02B. Las referencias anteriores de I7 llevan A1.
 
-**Montaje v03B aprobado por Marco el 18/12** · [Secuencia de 9 s](revisiones/03B-Pub-tras-el-telon-v03B.mp4) · [I7 de 4 s](revisiones/03B-I7-v03/B/03B-I7-Tras-el-telon-v03B.mp4). Mantener a la banda 47 cuadros hasta que Jim termine «A tsunami warning?». Cortar al micrófono con el chasquido en el cuadro 1607 del plan. Los 49 cuadros restantes cubren «Cristian, we’re in La Pampa!». La [v03A](revisiones/03B-Pub-tras-el-telon-v03A.mp4) cortaba antes de terminar la pregunta. La referencia de montaje es v03B.
+**Montaje v03B aprobado por Marco el 18/12** · [Secuencia de 9 s](revisiones/03B-Pub-tras-el-telon-v03B.mp4) · [I7 de 4 s](revisiones/03B-I7-v03/B/03B-I7-Tras-el-telon-v03B.mp4). Mantener a la banda 47 cuadros hasta que Jim termine «A tsunami warning?». Cortar al micrófono con el chasquido en el cuadro 1649 del plan. Los 49 cuadros restantes cubren «Cristian, we’re in La Pampa!». La [v03A](revisiones/03B-Pub-tras-el-telon-v03A.mp4) cortaba antes de terminar la pregunta. La referencia de montaje es v03B.
 
 **Animación v04 aprobada por Marco el 18/12** · [Secuencia de 9 s](revisiones/03B-Pub-tras-el-telon-v04.mp4) · [I7 de 4 s](revisiones/03B-I7-Tras-el-telon-v04.mp4). Cristian se repliega, mira al baterista y termina con los ojos bajos. Jim levanta la ceja y articula la pregunta. Frames reacciona y Axel sigue de espaldas. Los cambios se limitan a los primeros 47 cuadros de I7. Se conservan la mezcla y los subtítulos de v03B.
 
@@ -220,47 +228,47 @@ Utilitario de gira en la ruta pampeana. Cuatro sellos sobre el mapa. FOUR TOURS.
 
 El jugador elige, apunta y ve un resultado. El tráiler termina en lo que siente Cristian al descubrir que alguien sí lo escuchaba.
 
-### 01:09–01:12    G1    /    Unity
+### 01:10,750–01:13,750    G1    /    Unity
 
 Morgue. Partida nueva. La descarga da paso a Cristian incorporándose en la camilla. Grabar 12 s. Se ven cabeza y hombros levantarse.
 
-### 01:12–01:20    G2    /    Unity
+### 01:13,750–01:21,750    G2    /    Unity
 
 Morgue. MP3 disponible, parlante sin liberar. Elegir tema, pulsar rayo, apuntar y hacer clic. El riff del ensayo regresa con la descarga. Grabar 20 s. Cursor legible y consecuencia visible.
 
-### 01:20–01:22    G3    /    Unity
+### 01:21,750–01:23,750    G3    /    Unity
 
 CasaPadresCristianFrente. Caminar hacia la puerta. Entra Wipi desde adentro. Grabar 8 s. Movimiento antes de cruzar.
 
-### 01:22–01:24    G4    /    Unity
+### 01:23,750–01:25,750    G4    /    Unity
 
 CasaPadresCristianInterior. Entrar antes de WipiSaludado. Empatar la dirección de marcha. Grabar 10 s. Evitar superponer dos conversaciones.
 
-### 01:24–01:33    B10    /    Blender
+### 01:25,750–01:34,750    B10    /    Blender
 
 Living recompuesto a partir de arte del juego. Wipi reclama el alargue. Cristian baja la vista. Al decir «All green» la planta se inclina hacia él. Conservar escala de los sprites del juego y apoyo de la maceta. Rotular internamente como escena montada.
 
-### 01:33–01:35    G5    /    Unity
+### 01:34,750–01:36,750    G5    /    Unity
 
 HUD de Wipi. Con el saludo ya hecho y la ayuda disponible, pedir la primera pista. Grabar 12 s. Mostrar la nube sin revelar la solución.
 
-### 01:35–01:37    G6    /    Unity
+### 01:36,750–01:38,750    G6    /    Unity
 
 CasaJimInterior. Acercarse a Jim y Frames antes de la conversación. Grabar 8 s. Se reconocen ambos sin enseñar la solución de la mesa.
 
-### 01:37–01:39    G7    /    Unity
+### 01:38,750–01:40,750    G7    /    Unity
 
 IglesiaLopezLecubeExterior. Avanzar hacia la puerta de noche. Grabar 8 s. Mostrar escala, sin revelar el portal.
 
-### 01:39–01:43    B11    /    Blender
+### 01:40,750–01:44,750    B11    /    Blender
 
 Afiche nuevo de La Babosa. La púa de Cristian forma el acento del logo. COMING SOON. La música se apaga. Dos segundos completos de lectura en teléfono.
 
-### 01:43–01:49    B12    /    Blender
+### 01:44,750–01:50,750    B12    /    Blender
 
 Regresar al mismo living de B10, segundos después. Wipi le confía que era uno de los doce. Cristian tarda en sonreír. Dejar que se vea la respuesta, sin diálogo de Cristian.
 
-### 01:49–01:50    B13    /    Blender
+### 01:50,750–01:51,750    B13    /    Blender
 
 Cierre sobre negro. #SAVETHEMUSIC. Un único clic del intercom. Último cuadro 2639, sin cola accidental.
 
@@ -318,7 +326,7 @@ Welcome to Bar 27. Home of the rockers who died at 27.  /  Bienvenido al Bar 27.
 
 ## 10 · Uno de los doce
 
-**04A v02B aprobada por Marco el 18/12/2026** · [Lectura de 31 s](revisiones/04A-Oferta-v02B.mp4) y [recorte de 13 s](revisiones/04A-Oferta-v02B/04A-Condicion-v02B.mp4). Marco aprobó la [interpretación de Morrison v01](revisiones/04A-Morrison-v01/04A-Bar-Morrison-v01.mp4) el 18/12. Montar la [pista de I4](revisiones/04A-Morrison-v01/Morrison-I4-v01.wav) desde 00:43. Incluye ambiente. Marco aprobó [Hendrix v01](revisiones/04A-Hendrix-v01/04A-Ensayo-Hendrix-v01.mp4) el 18/12. Montar la [pista de voz de B7](revisiones/04A-Hendrix-v01/Hendrix-B7-v01.wav) de 00:49 a 00:52. La voz acelerada v01 quedó descartada. En revisión [Janis v02 a velocidad natural](revisiones/04A-Sincronia-v02/04A-Oferta-v02.mp4). La frase de Wipi queda sola, sin canción debajo.
+**04A v02B aprobada por Marco el 18/12/2026** · [Lectura de 31 s](revisiones/04A-Oferta-v02B.mp4) y [recorte de 13 s](revisiones/04A-Oferta-v02B/04A-Condicion-v02B.mp4). Marco aprobó la [interpretación de Morrison v01](revisiones/04A-Morrison-v01/04A-Bar-Morrison-v01.mp4) el 18/12. Montar la [pista de I4](revisiones/04A-Morrison-v01/Morrison-I4-v01.wav) desde 00:43. Incluye ambiente. Marco aprobó [Hendrix v01](revisiones/04A-Hendrix-v01/04A-Ensayo-Hendrix-v01.mp4) el 18/12. Montar la [pista de voz de B7](revisiones/04A-Hendrix-v01/Hendrix-B7-v01.wav) de 00:49 a 00:52. La voz acelerada v01 quedó descartada. Marco aprobó [Janis v02 a velocidad natural](revisiones/04A-Sincronia-v02/04A-Oferta-v02.mp4). La frase de Wipi queda sola, sin canción debajo.
 
 ### 00:43,50–00:49  /  Morrison · Oferta
 
@@ -328,35 +336,35 @@ We’ll give you your life back. You give the world its music back.  /  Te devol
 
 We heard your records. Get the band back together.  /  Escuchamos sus discos. Volvé a juntar a la banda.
 
-### 00:56–00:58  /  Janis · Condición sobre el micrófono
+### 00:56–00:59,750  /  Janis · Condición sobre el micrófono
 
 Record one song. Live. With an audience.  /  Graben un tema. En vivo. Con público.
 
-### 00:58–01:00  /  Placa de gira
+### 00:59,750–01:01,750  /  Placa de gira
 
 FOUR TOURS.  /  Cuatro giras.
 
-### 01:02–01:05  /  Placa al final de I6, después de la reacción
+### 01:03,750–01:06,750  /  Placa al final de I6, después de la reacción
 
 ZERO SHOWS.  /  Cero conciertos.
 
-### 01:05–01:09  /  Jim
+### 01:06,750–01:10,750  /  Jim
 
 A tsunami warning? Cristian, we’re in La Pampa!  /  ¿Alerta de tsunami? ¡Cristian, estamos en La Pampa!
 
-### 01:20–01:26  /  Wipi
+### 01:21,750–01:27,750  /  Wipi
 
 You moved to Bahía Blanca. You took your guitars. You even took the extension cord.  /  Te mudaste a Bahía Blanca. Te llevaste las guitarras. Hasta el alargue te llevaste.
 
-### 01:26–01:33  /  Wipi
+### 01:27,750–01:34,750  /  Wipi
 
 And you left me here. All green, bro! This time, I’m coming with you.  /  Y a mí me dejaste acá. ¡All green, bro! Esta vez me voy con vos.
 
-### 01:34–01:39  /  Cristian
+### 01:35,750–01:40,750  /  Cristian
 
 Rock and roll never dies. Apparently, neither do I.  /  El rock and roll nunca muere. Parece que yo tampoco.
 
-### 01:43–01:49  /  Wipi
+### 01:44,750–01:50,750  /  Wipi
 
 Hey, bro… I was one of the twelve. You guys were good.  /  Che, hermano… Yo era uno de los doce. Eran muy buenos.
 
@@ -376,7 +384,7 @@ Conservar la respuesta y el saludo aprobados de Janis en v06. Usar CLIP-M2_3D co
 
 ### Música
 
-Usar cuatro segundos de «I don't look back» a velocidad original. Cortar al entrar el micrófono vacío en 00:56. Para G2 queda previsto retomar el fragmento elegido desde el parlante del juego. Mantener la canción de Kelin hasta el piano. Revisar permisos de todos los audios y artes ajenos antes de publicar.
+Usar cuatro segundos de «I don't look back» a velocidad original. Cortar al entrar el micrófono vacío en 00:56. El fragmento elegido es el inicio A, de 0,100 a 4,100 s del tema. Para G2 queda previsto retomarlo desde el parlante del juego. Mantener la canción de Kelin hasta el piano. Revisar permisos de todos los audios y artes ajenos antes de publicar.
 
 ## 12 · Higgsfield o Flow
 
@@ -448,7 +456,7 @@ Dos o tres sesiones. Derivar a Frames, Jim y Axel. Aprobar el garaje vacío, la 
 
 ### 04   /   Cerrar la voz y el resto de la imagen
 
-Dos o tres sesiones. Mantener Morrison v01 y Hendrix v01. Revisar la sincronía v02 del ensayo y la voz natural de Janis. Conservar el diálogo A del traslado. Montar intercom, mañana, accidente y trámite. Preparar I1 a I4 después de escuchar las voces. Componer B10 y B12 juntos. Revisar identidad antes de agregar luz o efectos.
+Dos o tres sesiones. Mantener Morrison v01 y Hendrix v01. Mantener la Sincronía v02 del ensayo y la voz natural de Janis, aprobadas el 18/12. Conservar el diálogo A del traslado. Montar intercom, mañana, accidente y trámite. Preparar I1 a I4 después de escuchar las voces. Componer B10 y B12 juntos. Revisar identidad antes de agregar luz o efectos.
 
 ### 05   /   Grabar y editar el juego
 
@@ -472,7 +480,7 @@ Mostrar el corte sin explicación previa. ¿Qué olvidó el mundo? ¿Por qué le
 
 ### Prueba técnica
 
-1920 × 1080 a 24 fps, 2.640 cuadros en esta propuesta. Audio inglés a 48 kHz, subtítulos ES y títulos EN. Revisar legibilidad, zona segura, extremos del audio y rutas. Conservar mezcla y pistas separadas. Si cambian diálogos, recalcular el CSV antes de bloquear el corte.
+1920 × 1080 a 24 fps, 2.682 cuadros en esta propuesta. Audio inglés a 48 kHz, subtítulos ES y títulos EN. Revisar legibilidad, zona segura, extremos del audio y rutas. Conservar mezcla y pistas separadas. Si cambian diálogos, recalcular el CSV antes de bloquear el corte.
 
 ### Material revisado
 

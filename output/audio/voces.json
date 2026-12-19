@@ -204,6 +204,14 @@
       "referencia": "intro_media/CLIP-M2_3D_1080p.mp4",
       "archivo_autor": "~/Downloads/CLIP-3-D_d13a00a6.mp4",
       "nota": "Misma toma. Correlación normalizada 0,99996 sin desfase, mono a 16 kHz. No hay identificador de voz en los metadatos. Reutilizar la interpretación original. No asignarle el ID de Tank.",
+      "tomas_aprobadas": {
+        "doce_oyentes_B8": {
+          "estado": "Janis v02 aprobada por Marco para B8 de Doce oyentes el 18/12/2026",
+          "toma_aprobada": "output/intros/doce_oyentes/revisiones/04A-Sincronia-v02/Janis-B8-natural-v02.wav",
+          "nota": "Pista de 3,75 s desde 00:56, sin acelerar. Primera lectura guía de Sarah convertida localmente con Seed-VC v2 a la referencia de voz del bar. Descartada v01 por aceleración.",
+          "registro": "output/intros/doce_oyentes/revisiones/04A-Janis-v01/fuentes/origen.json"
+        }
+      },
       "anterior": {
         "nombre": "Janis Joplin · Bar 27",
         "estado": "Histórica. Solo corte 03. El autor prefiere el audio de CLIP 3D.",

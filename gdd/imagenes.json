@@ -5258,5 +5258,47 @@
     "job": "v1_ChdNSUFsYTRHeEh0Nnd5dE1Qb3V5Si1RYxIXTUlBbGE0R3hIdDZ3eXRNUG91eUotUWM",
     "costo": "USD 0,28 estimados",
     "embebido": false
+  },
+  "output/intros/doce_oyentes/arte/I4/v01/04B-I4-1-Cristian-escucha-v01.png": {
+    "comentarios": [],
+    "fecha": "2026-12-18",
+    "origen": "generada por MCP (Google Gemini API)",
+    "prompt": "Create ONE single film frame, not a character sheet. Image 1 is the approved model sheet of the man: keep exactly the same face, age 44, messy dark brown hair, heavy brows, stubble, black suit jacket, off-white shirt and loosened thin black tie. Image 2 shows ONLY the location and its light: a ruined bar at night, dark green peeling walls, one hanging lamp, worn wooden table with empty glasses. Do NOT include any of the people, the guitar or the neon sign from image 2. Shot: the reverse angle of image 2. Medium shot from across the table, seen from the chest up and slightly to the left of center, the man sits alone behind the table edge, face turned a little toward the right of frame, looking at someone just off camera on the right. He is listening to an offer, tired and distrustful, mouth closed, one brow slightly tense. His right forearm goes down below the table edge toward his jacket pocket, the hand is out of sight. A soft warm pool of light from the hanging lamp above lights his hair, brow and shoulders, deep teal shadows behind, out of focus empty bar shelves. Two empty glasses at the near edge of the table. Hand painted adult animated film frame, semi-realistic cartoon with visible brushwork, natural film proportions, no enlarged head. Widescreen 16:9, full bleed. No text, no captions, no border, no watermark.",
+    "prompt_origen": "el historial de prompts (Doce 04B I4 Cristian escucha v01)",
+    "prompt_id": "npc_tocho__doce_04b_i4_cristian_escucha_v01",
+    "herramienta": "Google Gemini API",
+    "modelo": "gemini-3-pro-image",
+    "parametros": "aspectRatio=16:9, imageSize=2K",
+    "job": "r-Mla47NKruko_UPqJbn0A0",
+    "costo": "USD 0,14 estimados",
+    "embebido": true
+  },
+  "output/intros/doce_oyentes/arte/I4/v01/04B-I4-2-Cristian-reconoce-v01.png": {
+    "comentarios": [],
+    "fecha": "2026-12-18",
+    "origen": "generada por MCP (Google Gemini API)",
+    "prompt": "Edit image 1, the film frame. Keep the camera, framing, scale, background, table, glasses, clothes, hair, light and brushwork exactly the same, so both frames can be cut together as two poses of one shot. Change ONLY the acting: his fingers have just found something familiar in his jacket pocket. His eyes drop down toward the pocket, the distrust melts, the brows lift slightly at the inner ends, the lips part a few millimeters. A quiet restrained surprise, a memory coming back, no smile, no tears. Head tilted down only a few degrees. The hand stays hidden. Image 2 is the model sheet, use it only to keep his face identical. Hand painted adult animated film frame, semi-realistic cartoon with visible brushwork, natural film proportions, no enlarged head. Widescreen 16:9, full bleed. No text, no captions, no border, no watermark.",
+    "prompt_origen": "el historial de prompts (Doce 04B I4 Cristian reconoce v01)",
+    "prompt_id": "npc_tocho__doce_04b_i4_cristian_reconoce_v01",
+    "herramienta": "Google Gemini API",
+    "modelo": "gemini-3-pro-image",
+    "parametros": "aspectRatio=16:9, imageSize=2K",
+    "job": "1-Mla-bONpTAxdIP183NkA0",
+    "costo": "USD 0,14 estimados",
+    "embebido": true
+  },
+  "output/intros/doce_oyentes/arte/I4/v01/04B-I4-3-Pua-v01.png": {
+    "comentarios": [],
+    "fecha": "2026-12-18",
+    "origen": "generada por MCP (Google Gemini API)",
+    "prompt": "Create ONE film insert shot in the same scene and light as image 2. Extreme close-up at the side pocket of the man's black suit jacket: his adult LEFT hand, with the white shirt cuff showing at the wrist as in image 2, anatomically correct with one thumb and four fingers, draws an old guitar pick out of the pocket, held between thumb and index finger. The pick is exactly the one in image 1: orange, cream-white dripping letter B with two slug antennae and black outline, light wear. The B faces the camera, upright, readable and not covered by the fingers. The pick has real size, about three centimeters. Warm lamp light catches its edge, everything else falls into deep teal shadow. No face in frame. Hand painted adult animated film frame, semi-realistic cartoon with visible brushwork, natural film proportions, no enlarged head. Widescreen 16:9, full bleed. No text, no captions, no border, no watermark.",
+    "prompt_origen": "el historial de prompts (Doce 04B I4 inserto púa v01)",
+    "prompt_id": "item_pua_lababosa__doce_04b_i4_inserto_pua_v01",
+    "herramienta": "Google Gemini API",
+    "modelo": "gemini-3-pro-image",
+    "parametros": "aspectRatio=16:9, imageSize=2K",
+    "job": "1-Mla-b6I8KvytMPt7PnsQQ",
+    "costo": "USD 0,14 estimados",
+    "embebido": true
   }
 }

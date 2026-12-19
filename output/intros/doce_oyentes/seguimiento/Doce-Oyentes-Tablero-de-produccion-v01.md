@@ -2,9 +2,31 @@
 
 ## Para retomar
 
-**18 dic 2026 · ChatGPT · 04A · Sincronía v02**
+**19/12/2026 · ChatGPT · [B4 v01 aprobado por Marco](../revisiones/04B-B4-v01/04B-B4-Piano-Traslado-v01.mp4).** 25 s de 00:24 a 00:49. Rueda en detalle, plano general de la carga policial y piano detrás de Cristian. En intro-3.mp4 la rueda sigue unida al piano al soltarse la carga. Conservar esta toma. Intro-4.mp4 hasta el cuadro 91. Kelin p3 desde 18 s hasta el golpe, conservar continuidad al preparar I2. Impacto en cuadro 60, negro del 60 al 71, sirena y breve ruido de radio. B5 comienza en el cuadro 72. Generador scripts/b4_04b_v01.py sin costo adicional ni cambios en Blender.
 
-**Próximo paso** · Revisar la banda al pulso de «I don't look back» y la frase de Janis a velocidad natural. La maqueta extiende el micrófono a 3,75 s. El plan 07 mantiene los tiempos de referencia hasta la aprobación.
+**19/12/2026 · ChatGPT · [B5 v01 aprobado por Marco](../revisiones/04B-B5-v01/04B-B5-Traslado-Bar-27-v01.mp4).** 22 s de 00:27 a 00:49. Primeros 144 cuadros de B5 con puertas de intro-5-cielo.mp4, expediente con foto B2, sello MUSIC DEPARTMENT en cuadro 38 y funda negra. Voz y golpe de 02A-Bar-A-v06. Nivel medio del golpe verificado en −18 dB y pico de −1,1 dB por canal. Desde el segundo 6 sigue I3 v02 con B6 e I4. Subtítulos ES opcionales. Sin cambios en Blender. Generadores locales scripts/b5_04b_v01.swift y scripts/b5_04b_v01.sh sin costo adicional.
+
+**19/12/2026 · ChatGPT · [I3 v02](../revisiones/04B-I3-v02/04B-I3-B6-I4-v02.mp4) aprobado por Marco.** Marco descartó el plano de la cara de Cristian de los segundos 1 a 4 de v01. Conservar el antecedente. En v02 se mantienen los primeros 15 cuadros de Kurt y se sustituyen las dos poses por 81 cuadros de las manos desde el punto de vista de Cristian (CLIP-1-NEW_1080p_20261008184100.mp4, cuadros 8 a 88). Audio y video desde B6 verificados contra v01. Sin cambios en B7 ni Blender. Generador scripts/i3_04b_v02.sh.
+
+**19/12/2026 · ChatGPT · [I3 con B6 e I4](../revisiones/04B-I3-v01/04B-I3-B6-I4-v01.mp4) superado por v02.** I3 ocupa los primeros 96 cuadros. Kurt retira la funda en contrapicado, cuadros 55–69 de intro-7.6.mp4 con corrección a negro. Después, poses fijas de Cristian de arte/I4/v01 en orden 2 y 1, sin sincronía labial. Revisar el cambio de estilo y ángulo. El plan sobre el hombro sigue como referencia. Audio de 02A-Bar-A-v06 de 6 a 10 s. Desde el segundo 4 se conservan B6 e I4. Generador scripts/i3_04b_v01.js, sin costo ni cambios en Blender.
+
+**19/12/2026 · ChatGPT · [B6 e I4 v01](../revisiones/04B-B6-v01/04B-B6-I4-Bar-27-v01.mp4) · B6 v01 aprobado por Marco.** De 00:37 a 00:49. Paneo digital sobre el cuadro 64 de CLIP_2_bar_20261008165325.mp4 desde los vasos hacia la rockola y el neón BAR 27 redibujado por legibilidad. Cristian de 02A-Bar-A-v06 y bienvenida y oferta de 04A Sincronía v02. Corte a I4 aprobado en el cuadro 144. ES opcional. Sin costo ni cambios en Blender. Generadores scripts/b6_neon_v01.swift y scripts/b6_04b_v01.sh.
+
+**19/12/2026 · ChatGPT · [B9 v01 aprobado por Marco](../revisiones/04B-B9-v01/04B-Ensayo-B9-Pub-v01.mp4).** Desde 7,75 hasta 9,75 s de la prueba. Utilitario animado sobre mapa-general-v2, cuatro sellos cada 12 cuadros y corte al pub. Audio idéntico a 04A Sincronía v02. Sin cambios en Blender. Generador local sin costo adicional con scripts/b9_04b_v01.sh y scripts/b9_04b_v01.swift.
+
+**19/12/2026 · 04B · [B8 en contexto](../revisiones/04B-B8-v01/04B-I4-a-B8-v01.mp4) aprobado por Marco. Conservar la placa del micrófono y el corte seco.** De 00:43 a 00:59,750. I4 y B7 aprobados, ensayo sincronizado y 90 cuadros del micrófono desde 00:56. Se reutilizó la placa de 04A Sincronía v02 con las tres líneas juntas y la voz natural aprobada de Janis. Subtítulos ES opcionales. Sin cambios en Blender.
+
+**19/12/2026 · ChatGPT · B7 · [Montaje v01](../revisiones/04B-B7-v01/04B-I4-B7-Ensayo-v01.mp4) aprobado por Marco. Conservar el ritmo y los 34 cuadros fijos.** Primer plano de Cristian mientras habla Hendrix y corte al ensayo al oír «band». Sin púa en el Bar 27 porque no se explicó por qué Cristian la llevaría en el traje ni de dónde la sacaría Morrison. Se reemplaza la propuesta del vúmetro y el estuche. El diseño v05 sigue aprobado para el resto de la intro.
+
+**Próximo paso** · Preparar I2 con Cristian caminando con auriculares y mantener la música de Kelin hasta el impacto de B4.
+
+**B7 aprobado** · Prueba de 13 s desde 00:43. Tras I4, recorte de la pose de escucha durante 38 cuadros y primer cuadro del garaje durante 34 desde 00:50,583. A 00:52 entran el movimiento y la música de I5 v02. Audio de 04A Sincronía v02. Sin cambios en Blender.
+
+**Antecedente de I4 fuera del corte aprobado**
+
+[I4 · Dos poses con Morrison · 6 s](../revisiones/04B-I4-v01/04B-I4-Poses-Morrison-v01.mp4)
+
+**Propuesta anterior** · Revisar las dos poses de [I4](../arte/I4/v01/04B-I4-1-Cristian-escucha-v01.png) ([pose 2](../arte/I4/v01/04B-I4-2-Cristian-reconoce-v01.png)) y corregir el inserto de la púa. El micrófono dura 3,75 s y el plan 07 queda en 111,75 s.
 
 [Ensayo y telón · 14,75 s](../revisiones/04A-Sincronia-v02/04A-Ensayo-y-telon-v02.mp4) · [Oferta completa · 32,75 s](../revisiones/04A-Sincronia-v02/04A-Oferta-v02.mp4)
 
@@ -22,7 +44,7 @@
 
 [04A v02B aprobada · 31 s](../revisiones/04A-Oferta-v02B.mp4) · [Condición y giras · 13 s](../revisiones/04A-Oferta-v02B/04A-Condicion-v02B.mp4)
 
-Marco eligió el diálogo y las placas de v02B. Morrison v01 aprobado. Hendrix v01 aprobado. Condición de Janis v02 en revisión. La condición termina en el micrófono antes de que aparezca FOUR TOURS en el mapa.
+Marco eligió el diálogo y las placas de v02B. Morrison v01 aprobado. Hendrix v01 aprobado. Condición de Janis v02 aprobada. La condición termina en el micrófono antes de que aparezca FOUR TOURS en el mapa.
 
 **I5 v01B aprobado · 4 s**
 
@@ -66,7 +88,7 @@ En la referencia v03B las imágenes son fijas. La [v03A](../revisiones/03B-Pub-t
 
 [Muestra de ojos avellana](../arte/F-GIRA/v02/03A-Frames-ojos-avellana-v02.png) · [Comparar con v01](../arte/F-GIRA/v01/03A-Frames-gira-v01.png)
 
-**Distribución aprobada** · Ensayo de 00:52 a 00:56, condición de 00:56 a 00:58, cuatro giras de 00:58 a 01:00, pub de 01:00 a 01:02 y primer plano hasta 01:05. La condición de v02B termina antes del mapa.
+**Distribución aprobada** · Ensayo de 00:52 a 00:56, condición de 00:56 a 00:59,750, cuatro giras hasta 01:01,750, pub hasta 01:03,750 y primer plano hasta 01:06,750. La condición de v02B termina antes del mapa.
 
 [Pub y telón · 5 s](../revisiones/02B-Pub-y-telon-v07.mp4) · [Con ensayo · 9 s](../revisiones/02B-Ensayo-pub-telon-v07.mp4) · [Evaluación](../revisiones/02B-Pub-v07/Revision.md) · [Anterior v06](../revisiones/02B-Pub-y-telon-v06.mp4)
 
@@ -101,7 +123,7 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 | 01B | Aprobado | Marco aprobó la hoja B2 v01 de 44 años, frente, tres cuartos y perfil. |
 | 01C | Aprobado | Cristian de gira v05. Cuatro poses y tres expresiones. |
 | 01C · Guitarra | Aprobado | Stratocaster roja para I5 e I6. |
-| 01C · Púa | Aprobado | B blanca con desgaste leve v05 para I4, I5 e I6. |
+| 01C · Púa | Aprobado | B blanca con desgaste leve v05 para I5 e I6. |
 | 01C · Anteojos | Hecho | Hoja v06 de referencia para el ensayo. |
 | 01D · I5 | Aprobado | Pose de ensayo v02. Cristian toca inclinado hacia atrás. |
 | 01D · I6 | Aprobado | Primer plano frontal v02. Cristian espía por el telón entreabierto, sin anteojos y transpirando. |
@@ -117,8 +139,8 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 | 03A · Jim, batería | Aprobado | V05 con jeans claros y batería bordó en la cuenta, el golpe y la reacción. |
 | 03A · Axel | Aprobado | V03 de espaldas y en tres cuartos posterior con torso desnudo, pantalones de cuero negro, pelo rubio con corte de referencia y bajo de 4 cuerdas. La melena oculta la cara. |
 | 03B | Aprobado | Garaje vacío v03 y banda completa en el garaje `banda-v01` aprobados (`ESC-GARAJE/banda-v01`). I7 v03B aprobado en montaje. Animación v04 aprobada. Imagen I5 v01B aprobada. Música en 04A. |
-| 04A | En curso | Diálogo v02B aprobado. J Thomas A2 aprobado para Jim. Morrison v01 aprobado. Hendrix v01 aprobado. Revisar I5 y Janis sin acelerar en Sincronía v02. Conservar el saludo de Janis. Conservar a Sharon Duvall. Cerrar voces y música. |
-| 04B | Pendiente | Mañana, calle, bar y secundarios. Rodar I1–I4. Montar B1–B9. |
+| 04A | Aprobado | Diálogo v02B aprobado. J Thomas A2 aprobado para Jim. Morrison v01 aprobado. Hendrix v01 aprobado. I5 y Janis sin acelerar aprobados en Sincronía v02. Conservar el saludo de Janis. Conservar a Sharon Duvall. |
+| 04B | En curso | Contraplano de los músicos aprobado. I4 v01 aprobado. B7 v01 aprobado sin púa. B8 aprobado. B9 v01 aprobado por Marco. B6 v01 aprobado por Marco. I3 v02 aprobado. B5 v01 aprobado por Marco. B4 v01 aprobado por Marco. Mañana, calle, bar y secundarios. Rodar I1–I4. Montar B1–B9. |
 | 04C | Pendiente | Living y remate de Wipi B10 y B12. Afiche B11 y cierre B13. |
 | 05A | Pendiente | Preparar partidas y grabar dos tomas por acción G1–G7. |
 | 05B | Pendiente | Elegir las tomas de juego y empatar movimiento, cursor y sonido. |
@@ -126,6 +148,24 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 | 06B | Pendiente | Pruebas narrativas y técnicas. Aprobación final, exportación y verificación. |
 
 ## Decisiones vigentes
+
+B4 v01 aprobado por Marco el 19/12/2026. El piano se suelta con la rueda unida. Conservar el golpe en el cuadro 60, 12 cuadros en negro y la sirena hasta B5.
+
+B5 v01 aprobado por Marco el 19/12/2026. Conservar las puertas, el expediente, el golpe del sello en el cuadro 38 y el empalme de la funda negra con I3 v02.
+
+I3 v02 aprobado por Marco el 19/12/2026. Conservar los 15 cuadros de Kurt y los 81 de las manos de Cristian en primera persona.
+
+B6 v01 aprobado por Marco el 19/12/2026. Conservar los 144 cuadros del paneo, el neón BAR 27 y el final de la bienvenida sobre I4.
+
+B9 v01 aprobado por Marco el 19/12/2026. Conservar los 48 cuadros, el utilitario, los cuatro sellos y el corte al público.
+
+B8 aprobado por Marco el 19/12/2026. Mantener los 90 cuadros del micrófono con las tres líneas juntas y la voz natural de Janis.
+
+**19/12/2026 · ChatGPT · B7 · [Montaje v01](../revisiones/04B-B7-v01/04B-I4-B7-Ensayo-v01.mp4) aprobado por Marco. Conservar el ritmo y los 34 cuadros fijos.** Primer plano de Cristian mientras habla Hendrix y corte al ensayo al oír «band». Sin púa en el Bar 27 porque no se explicó por qué Cristian la llevaría en el traje ni de dónde la sacaría Morrison. Se reemplaza la propuesta del vúmetro y el estuche. El diseño v05 sigue aprobado para el resto de la intro.
+
+**19/12/2026 · ChatGPT · 04B · [I4 v01 con Morrison](../revisiones/04B-I4-Contraplano-v01/04B-I4-Contraplano-Morrison-v01.mp4) aprobado por Marco.** Conservar los seis segundos completos de 00:43 a 00:49 con los tres músicos en imagen fija, el final de Janis y la voz de Morrison. El plan 07 ubicaba aquí la reacción de Cristian y la púa. Quedan fuera de esta toma, con la reacción trasladada a B7. Sin cambios en Blender ni en B7.
+
+**19/12/2026 · I4 · [Contraplano v01](../arte/I4/contraplano-v01/04B-I4-Hendrix-Morrison-Janis-v01.png) aprobado por Marco.** Desde Cristian se ven Hendrix a la izquierda, Jim Morrison al centro y Janis a la derecha. Conservar el encuadre. Fotograma 156 de CLIP_3_1080p_20261008174155.mp4 a los 6,5 s, 1920 × 1080. Sin costo nuevo. Marco pidió ver a los tres músicos, por lo que se deja de lado la propuesta de redibujar a Cristian para este contraplano. El inserto quedó descartado. Sin cambios en el montaje ni en 04A.
 
 - **Telón** · Marco eligió I6 v02 frontal. La sala queda fuera de cuadro.
 
@@ -145,7 +185,7 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 - **Pasado · aspecto más joven que en la primera prueba de 33 años** · El mismo músico con actitud desenfrenada en el ensayo. Rostro afeitado. Shag rollinga con flequillo recto y laterales largos pegados a la cara. Referencias de pelo del indie y garage de los 2000 con aire de los 70. El miedo aparece al enfrentar al público. La edad aparente no fija una fecha para la gira.
 
 - **Cristian** · Unity y gameplay conservan la cabeza agrandada un 15 %. En los videos de IA se usan las proporciones de cine, sin agrandarla.
-- **Imagen** · Rehacer los videos y las capturas. La maqueta 06 es referencia. El plan 07 propone 110 s a 24 fps. El montaje vigente se consulta en el registro de Blender.
+- **Imagen** · Rehacer los videos y las capturas. La maqueta 06 es referencia. El plan 07 propone 111,75 s a 24 fps. El montaje vigente se consulta en el registro de Blender.
 - **Historia** · Cuatro giras sin conciertos, excusa del tsunami en La Pampa y Wipi como uno de los doce. El traslado por la muerte bajo el piano es un trámite oficial. Mantener fuera el botón de anuncio.
 - **Voz de Wipi** · Andre, toma «teasing B». Conservar la interpretación elegida.
 
@@ -189,8 +229,33 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 
 ## Historial de cambios
 
+**19/12/2026 · ChatGPT · [B4 v01 aprobado por Marco](../revisiones/04B-B4-v01/04B-B4-Piano-Traslado-v01.mp4).** 25 s de 00:24 a 00:49. Rueda en detalle, plano general de la carga policial y piano detrás de Cristian. En intro-3.mp4 la rueda sigue unida al piano al soltarse la carga. Conservar esta toma. Intro-4.mp4 hasta el cuadro 91. Kelin p3 desde 18 s hasta el golpe, conservar continuidad al preparar I2. Impacto en cuadro 60, negro del 60 al 71, sirena y breve ruido de radio. B5 comienza en el cuadro 72. Generador scripts/b4_04b_v01.py sin costo adicional ni cambios en Blender.
+
+**19/12/2026 · ChatGPT · [B5 v01 aprobado por Marco](../revisiones/04B-B5-v01/04B-B5-Traslado-Bar-27-v01.mp4).** 22 s de 00:27 a 00:49. Primeros 144 cuadros de B5 con puertas de intro-5-cielo.mp4, expediente con foto B2, sello MUSIC DEPARTMENT en cuadro 38 y funda negra. Voz y golpe de 02A-Bar-A-v06. Nivel medio del golpe verificado en −18 dB y pico de −1,1 dB por canal. Desde el segundo 6 sigue I3 v02 con B6 e I4. Subtítulos ES opcionales. Sin cambios en Blender. Generadores locales scripts/b5_04b_v01.swift y scripts/b5_04b_v01.sh sin costo adicional.
+
+**19/12/2026 · ChatGPT · [I3 v02](../revisiones/04B-I3-v02/04B-I3-B6-I4-v02.mp4) aprobado por Marco.** Marco descartó el plano de la cara de Cristian de los segundos 1 a 4 de v01. Conservar el antecedente. En v02 se mantienen los primeros 15 cuadros de Kurt y se sustituyen las dos poses por 81 cuadros de las manos desde el punto de vista de Cristian (CLIP-1-NEW_1080p_20261008184100.mp4, cuadros 8 a 88). Audio y video desde B6 verificados contra v01. Sin cambios en B7 ni Blender. Generador scripts/i3_04b_v02.sh.
+
+**19/12/2026 · ChatGPT · [I3 con B6 e I4](../revisiones/04B-I3-v01/04B-I3-B6-I4-v01.mp4) superado por v02.** I3 ocupa los primeros 96 cuadros. Kurt retira la funda en contrapicado, cuadros 55–69 de intro-7.6.mp4 con corrección a negro. Después, poses fijas de Cristian de arte/I4/v01 en orden 2 y 1, sin sincronía labial. Revisar el cambio de estilo y ángulo. El plan sobre el hombro sigue como referencia. Audio de 02A-Bar-A-v06 de 6 a 10 s. Desde el segundo 4 se conservan B6 e I4. Generador scripts/i3_04b_v01.js, sin costo ni cambios en Blender.
+
+**19/12/2026 · ChatGPT · [B6 e I4 v01](../revisiones/04B-B6-v01/04B-B6-I4-Bar-27-v01.mp4) · B6 v01 aprobado por Marco.** De 00:37 a 00:49. Paneo digital sobre el cuadro 64 de CLIP_2_bar_20261008165325.mp4 desde los vasos hacia la rockola y el neón BAR 27 redibujado por legibilidad. Cristian de 02A-Bar-A-v06 y bienvenida y oferta de 04A Sincronía v02. Corte a I4 aprobado en el cuadro 144. ES opcional. Sin costo ni cambios en Blender. Generadores scripts/b6_neon_v01.swift y scripts/b6_04b_v01.sh.
+
+**19/12/2026 · ChatGPT · [B9 v01 aprobado por Marco](../revisiones/04B-B9-v01/04B-Ensayo-B9-Pub-v01.mp4).** Desde 7,75 hasta 9,75 s de la prueba. Utilitario animado sobre mapa-general-v2, cuatro sellos cada 12 cuadros y corte al pub. Audio idéntico a 04A Sincronía v02. Sin cambios en Blender. Generador local sin costo adicional con scripts/b9_04b_v01.sh y scripts/b9_04b_v01.swift.
+
+**19/12/2026 · 04B · [B8 en contexto](../revisiones/04B-B8-v01/04B-I4-a-B8-v01.mp4) aprobado por Marco. Conservar la placa del micrófono y el corte seco.** De 00:43 a 00:59,750. I4 y B7 aprobados, ensayo sincronizado y 90 cuadros del micrófono desde 00:56. Se reutilizó la placa de 04A Sincronía v02 con las tres líneas juntas y la voz natural aprobada de Janis. Subtítulos ES opcionales. Sin cambios en Blender.
+
+**19/12/2026 · ChatGPT · B7 · [Montaje v01](../revisiones/04B-B7-v01/04B-I4-B7-Ensayo-v01.mp4) aprobado por Marco. Conservar el ritmo y los 34 cuadros fijos.** Primer plano de Cristian mientras habla Hendrix y corte al ensayo al oír «band». Sin púa en el Bar 27 porque no se explicó por qué Cristian la llevaría en el traje ni de dónde la sacaría Morrison. Se reemplaza la propuesta del vúmetro y el estuche. El diseño v05 sigue aprobado para el resto de la intro.
+
+**19/12/2026 · ChatGPT · 04B · [I4 v01 con Morrison](../revisiones/04B-I4-Contraplano-v01/04B-I4-Contraplano-Morrison-v01.mp4) aprobado por Marco.** Conservar los seis segundos completos de 00:43 a 00:49 con los tres músicos en imagen fija, el final de Janis y la voz de Morrison. El plan 07 ubicaba aquí la reacción de Cristian y la púa. Quedan fuera de esta toma, con la reacción trasladada a B7. Sin cambios en Blender ni en B7.
+
+**19/12/2026 · ChatGPT · 04B · [I4 con Morrison · 6 s](../revisiones/04B-I4-Contraplano-v01/04B-I4-Contraplano-Morrison-v01.mp4) en revisión.** Contraplano fijo aprobado durante 144 cuadros a 24 fps. Audio de 04A-Oferta-v02.mp4 de 5 a 11 s con el final de Janis y Morrison v01. Subtítulos ES opcionales de la oferta. Sin animación ni cambios en Blender. Pendientes las poses de Cristian y el inserto de la púa.
+
+**19/12/2026 · I4 · [Contraplano v01](../arte/I4/contraplano-v01/04B-I4-Hendrix-Morrison-Janis-v01.png) aprobado por Marco.** Desde Cristian se ven Hendrix a la izquierda, Jim Morrison al centro y Janis a la derecha. Conservar el encuadre. Fotograma 156 de CLIP_3_1080p_20261008174155.mp4 a los 6,5 s, 1920 × 1080. Sin costo nuevo. Marco pidió ver a los tres músicos, por lo que se deja de lado la propuesta de redibujar a Cristian para este contraplano. El inserto quedó descartado. Sin cambios en el montaje ni en 04A.
+
 | Fecha | Paso | Cambio y motivo | Qué revisar |
 | --- | --- | --- | --- |
+| 2026-12-19 | 04B | Poses de I4 con Morrison, 6 s, sin inserto. | Revisar el cambio de mirada en el cuadro 100. |
+| 2026-12-18 | 04B | Tres dibujos de I4 por USD 0,42 estimados. El inserto de la púa v01 salió con la mano y el bolsillo equivocados. | Revisar las poses y rehacer el inserto. |
+| 2026-12-18 | 04A → 04B | Marco aprobó Sincronía v02. Inicio A de la canción, Janis natural y micrófono de 90 cuadros. Total de 2.682 cuadros. | Elegir el primer plano de 04B. |
 | 2026-12-18 | 04A | Marco observó el desajuste de I5 y la voz acelerada en B8. Nuevo montaje v02 con el inicio del tema y la voz original completa. | Revisar sincronía y duración antes de desplazar el mapa. |
 | 2026-12-18 | 04A | Marco descartó el riff guía e indicó el MP3 «I don't look back» de [MGO]. Janis v01 en B8, dos guías por 54 créditos. | Elegir audio A o B de I5. Después revisar B8. |
 | 2026-12-18 | 04A | Marco aprobó la voz de Hendrix v01 en B7. | Probar la condición de Janis entre 00:56 y 00:58. |
@@ -253,7 +318,7 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 | 2026-12-17 | 01C y 01D | Se agrega v06 con anteojos. I5 v01 → v02 por pedido de Marco de mostrarlo tocando. Se descarta la comparación con púa en alto y se conservan las dos v01. | Revisar I5, luego replantear I6. |
 | 2026-12-17 | 01D | Primera pareja de poses v01. Se usó I5 como referencia para I6 para mantener el agarre de la púa. | Evaluar el bloqueo antes de 02A. |
 | 2026-12-17 | 01C → 01D | Marco aprobó la púa v05 con el desgaste leve de uso. Se guardó como item_pua_lababosa. | Comparar el gesto de I5 e I6. |
-| 2026-12-17 | 01C · Púa | v03 → v05. Marco prefirió la B blanca y pidió apenas más desgaste. Se descartó la B negra v04 por esa preferencia. | Confirmar v05 para I4, I5 e I6. |
+| 2026-12-17 | 01C · Púa | v03 → v05. Marco prefirió la B blanca y pidió apenas más desgaste. Se descartó la B negra v04 por esa preferencia. | Confirmar v05 para I5 e I6. |
 | 2026-12-17 | 01C · Púa | Rayo v02 → B blanca v03. Marco propuso usar el logo de la banda. | Conservar las alternativas. |
 | 2026-12-17 | 01C · Guitarra | Marco eligió la Stratocaster roja de la lámina v02 para las dos tomas. | I5 e I6. En el piloto I6 queda fuera de cuadro el cuerpo de la guitarra. |
 | 2026-12-17 | 01C · Objetos | v01 → v02. Marco aclaró cuáles son sus guitarras y el desgaste. Queda superada la propuesta de Les Paul. | Elegir guitarra para I5 e I6. Púa sin aprobar. |

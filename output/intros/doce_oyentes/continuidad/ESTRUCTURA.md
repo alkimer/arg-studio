@@ -22,7 +22,7 @@ EXPORTS="$BLENDER/exports/doce_oyentes"
 UNITY="/Users/marcoustarroz/UnityProjects/ARG2026"
 ```
 
-**02B aprobado el 18/12** · `revisiones/02B-Pub-y-telon-v07.mp4` (5 s) y `revisiones/02B-Ensayo-pub-telon-v07.mp4` (9 s con ensayo de referencia). Distribución aprobada. El pub I5B entra a 01:00 y corta a I6 a 01:02. La continuación con Jim está en 03B / I7.
+**02B aprobado el 18/12** · `revisiones/02B-Pub-y-telon-v07.mp4` (5 s) y `revisiones/02B-Ensayo-pub-telon-v07.mp4` (9 s con ensayo de referencia). Distribución aprobada. El pub I5B entra a 01:01,750 y corta a I6 a 01:03,750. La continuación con Jim está en 03B / I7.
 
 ## Producción dentro de `$INTRO`
 
@@ -33,7 +33,9 @@ UNITY="/Users/marcoustarroz/UnityProjects/ARG2026"
 | `Doce-Oyentes-07-Planos.csv` | 28 planos. B = composición en Blender, I = video generado, G = captura de juego. Buscar por ID. Cuadros desde cero, salida excluida. Incluye tomas, intentos y costos. |
 | `guion.md` | Traslado al Bar 27 aprobado y antecedentes de los cortes. Para el orden propuesto del 07 usá el plan y el CSV. |
 | `README.md` | Índice, decisiones anteriores, montaje y mezcla. `plan_produccion_06.md` es histórico. `Doce-Oyentes-07-Plan.pdf` es anterior a las últimas decisiones de arte. |
-| `revisiones/04A-Sincronia-v02/` | Prueba vigente de I5 y B8 con la banda a unos 95 BPM y voz natural. Ensayo de 4 s, prueba de 14,75 s y oferta de 32,75 s. Pista Janis-B8-natural-v02.wav y correspondencia de cuadros en `origen.json`. Montaje local con `scripts/sincronia_04a_v02.py`. |
+| `revisiones/04B-I4-v01/04B-I4-Poses-Morrison-v01.mp4` | Prueba de poses con Morrison, sin inserto. Cambio en el cuadro 100 de 144. |
+| `arte/I4/v01/` | Poses 1 y 2 de Cristian en el bar, en revisión, e inserto de la púa v01 que no se usa. Incluye prompts y referencia del bar. Generador `scripts/i4_04b_v01.py`. |
+| `revisiones/04A-Sincronia-v02/` | Versión aprobada el 18/12 de I5 y B8 con la banda a unos 95 BPM y voz natural. Ensayo de 4 s, prueba de 14,75 s y oferta de 32,75 s. Pista Janis-B8-natural-v02.wav y correspondencia de cuadros en `origen.json`. Montaje local con `scripts/sincronia_04a_v02.py`. |
 | `revisiones/04A-Musica-v01/` | I5 v01B con «I don't look back». A desde 0,100 s y B desde 60,690 s. Cortes de 4, 13 y 31 s, pistas de 4 s y registro en `origen.json`. Reconstruir con `scripts/musica_i5_04a_v01.py` y el MP3 de Unity. |
 | `revisiones/04A-Janis-v01/` | Antecedente acelerado descartado. Pista Janis-B8-v01.wav de 00:56 a 00:58, corte de 13 s, subtítulos y registro en `fuentes/origen.json`. Generador `scripts/janis_04a_v01.py`. |
 | `revisiones/04A-Hendrix-v01/` | Voz de B7 aprobada. Usar Hendrix-B7-v01.wav desde 00:49. Pista de voz, cortes de 13 y 31 s, subtítulos y `fuentes/origen.json`. Montaje con `scripts/hendrix_04a_v01.py`. |

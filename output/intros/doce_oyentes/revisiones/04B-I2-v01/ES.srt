@@ -1,0 +1,44 @@
+1
+00:00:07,000 --> 00:00:08,500
+Muerte por piano.
+
+2
+00:00:08,610 --> 00:00:09,960
+Departamento de Música.
+
+3
+00:00:10,000 --> 00:00:11,390
+¿Y cómo llego?
+
+4
+00:00:11,460 --> 00:00:13,000
+El traslado está incluido.
+
+5
+00:00:13,490 --> 00:00:15,790
+¿Era necesaria la bolsa?
+
+6
+00:00:15,870 --> 00:00:16,940
+Es el reglamento.
+
+7
+00:00:17,000 --> 00:00:18,350
+¿Qué es este lugar?
+
+8
+00:00:18,450 --> 00:00:20,440
+Bienvenido al Bar 27.
+
+9
+00:00:20,450 --> 00:00:23,250
+Acá vivimos los rockeros que murieron a los 27.
+
+10
+00:00:23,500 --> 00:00:25,360
+Te devolvemos la vida.
+
+11
+00:00:25,620 --> 00:00:28,320
+Vos devolvele la música al mundo.
+

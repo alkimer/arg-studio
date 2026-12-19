@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:01,350
+¿Qué es este lugar?
+
+2
+00:00:01,450 --> 00:00:03,440
+Bienvenido al Bar 27.
+
+3
+00:00:03,450 --> 00:00:06,250
+Acá vivimos los rockeros que murieron a los 27.
+
+4
+00:00:06,500 --> 00:00:08,360
+Te devolvemos la vida.
+
+5
+00:00:08,620 --> 00:00:11,320
+Vos devolvele la música al mundo.
