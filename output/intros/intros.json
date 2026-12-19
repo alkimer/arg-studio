@@ -46,7 +46,7 @@
       "blend_dir": "~/Documents/BlenderProjects/intros/doce_oyentes",
       "blend_patron": "*.blend",
       "prefijo_variante": "doce_oyentes - ",
-      "blend_vigente": "doce_oyentes - corte 05b.blend",
+      "blend_vigente": "doce_oyentes - corte 06.blend",
       "escena": "Edit",
       "audio": "EN",
       "export_dir": "~/Documents/BlenderProjects/exports/doce_oyentes",
@@ -65,6 +65,35 @@
       "nota": "",
       "creada": "2026-12-14",
       "desde": "v2"
+    },
+    {
+      "id": "mashup",
+      "nombre": "Mashup",
+      "alias": [
+        "mashup",
+        "intro mashup"
+      ],
+      "estado": "activa",
+      "descripcion": "Mezcla de lo que a Marco le gusta de la intro original (V2) y de Doce oyentes. Nombre interno de trabajo.",
+      "blend_dir": "~/Documents/BlenderProjects/intros/mashup",
+      "blend_patron": "*.blend",
+      "prefijo_variante": "mashup - ",
+      "blend_vigente": "",
+      "escena": "Edit",
+      "audio": "EN",
+      "export_dir": "~/Documents/BlenderProjects/exports/mashup",
+      "exports_anteriores": [],
+      "carpeta": "output/intros/mashup",
+      "scripts_dir": "output/intros/mashup/scripts",
+      "docs": [
+        "output/intros/mashup/README.md",
+        "output/intros/mashup/guion.md",
+        "output/intros/mashup/seguimiento/Mashup-Tablero-de-produccion-v01.md",
+        "output/intros/mashup/continuidad/ESTADO_ACTUAL.md"
+      ],
+      "nota": "",
+      "creada": "2026-12-19",
+      "tablero": "seguimiento/Mashup-Tablero-de-produccion-v01.md"
     }
   ]
 }

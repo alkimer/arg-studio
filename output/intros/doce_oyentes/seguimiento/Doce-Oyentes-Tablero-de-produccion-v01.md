@@ -2,6 +2,46 @@
 
 ## Para retomar
 
+**19/12/2026 · Claude Code · Corte 06 visto sin aprobación.** Marco dijo que «12 oyentes» no lo termina de convencer, sin señalar planos. Sigue en una intro nueva, `mashup`, que mezcla esta con la original. Los 27 planos conservan su aprobación y el corte 06 queda como está. No está descartada ni en pausa formal, eso lo decide Marco.
+
+**19/12/2026 · Claude Code · Corte 06 en revisión, sin aprobar.** Primer montaje completo con los 27 planos aprobados, 107,75 s y 2.586 cuadros. Variante nueva `doce_oyentes - corte 06.blend`, ahora vigente. El corte 05b no cambió. Export `BlenderProjects/exports/doce_oyentes/ARG intro doce_oyentes corte 06_EN_subES_2026-12-19.mp4`. Cada plano es una tira propia y las tomas están copiadas en `media/corte06`. El sonido es `mezcla06.wav`, unión de los audios aprobados sin cambiar niveles, −15,7 LUFS y pico de −0,9 dB. Subtítulos ES corridos donde tapaban placas en inglés. Verificados los 27 planos, la sincronía y las rutas. Generadores scripts/mezcla06.py y scripts/montaje06.py. Pendientes, revisión de Marco, derechos de audios y artes ajenos y versión sin subtítulos.
+
+**19/12/2026 · Claude Code · [G5, G6 y G7 v01](../revisiones/05-G5-G7-v01/05-G5-G7-v01.mp4) aprobados por Marco. NO modificar.** 2 s cada una, 144 cuadros, capturas reales de Unity en 4K. [G5](../revisiones/05-G5-G7-v01/05-G5-Pista-v01.mp4), clic en «What do I do now?» y nube de Wipi con «López Lecube's too far to walk, brother.», sin mostrar el resto de la pista. La tele sigue apagada. [G6](../revisiones/05-G5-G7-v01/05-G6-Jim-v01.mp4), Cristian se acerca a Jim y Frames con Jim ya saludado, para que no salte la charla. [G7](../revisiones/05-G5-G7-v01/05-G7-Iglesia-v01.mp4), avanza hacia la iglesia de noche, con Wipi en la esquina y los demás paneles ocultos solo en la grabación. Voz de Cristian desde 1 s. «I don't look back» entra en G5 y llega a B11 en el punto exacto del tema (129,863 s). [Versión con B10 y B11](../revisiones/05-G5-G7-v01/05-G5-G7-con-contexto-v01.mp4). Generador scripts/g5g7_05_v01.py sin costo. Las escenas no cambiaron en disco.
+
+**19/12/2026 · Claude Code · [G4 v02](../revisiones/05-G4-v02/05-G4-Living-v02.mp4) aprobado por Marco. NO modificar.** Misma caminata, encuadre y sonido que v01, con la tele apagada por pedido de Marco para empatar con B10. Se aplicó en Play el estado que deja el control remoto del juego. [Versión con G2, G3 y B10](../revisiones/05-G4-v02/05-G3-G4-con-contexto-v02.mp4). Generador scripts/g4_05_v02.py sin costo. Las escenas no cambiaron en disco.
+
+**19/12/2026 · Claude Code · [G3 y G4 v01](../revisiones/05-G3-G4-v01/05-G3-G4-Casa-v01.mp4). G3 v01 aprobado por Marco, NO modificar. G4 v01 descartado porque la tele con Kelin no coincidía con B10.** 2 s y 2 s, 96 cuadros, capturas reales de Unity en 4K. [G3](../revisiones/05-G3-G4-v01/05-G3-Frente-v01.mp4) muestra a Cristian caminando hasta la puerta al atardecer. [G4](../revisiones/05-G3-G4-v01/05-G4-Living-v01.mp4) lo muestra entrando al living hacia la derecha, con Wipi al fondo y antes de toda charla. La voz teasing B de Wipi arranca en G3 apagada, como desde adentro, y se aclara al entrar, con la ganancia de B10. La canción de G2 se aleja en 28 cuadros. [Versión con el final de G2 y B10](../revisiones/05-G3-G4-v01/05-G3-G4-con-contexto-v01.mp4). En G4 v01 la tele pasaba a Kelin y en B10 está apagada. Generador scripts/g3g4_05_v01.py sin costo. Las escenas no cambiaron en disco.
+
+**19/12/2026 · Claude Code · [G2 v01](../revisiones/05-G2-v01/05-G2-Hackeo-v01.mp4) aprobado por Marco. NO modificar.** 8 s, 192 cuadros. Captura real de Unity en 4K con el juego en inglés. Elige «I don't look back» de [MGO], pulsa el rayo, hace clic en el parlante, sale el rayo y las notas reemplazan a los rayos de Kelin. Cortes solo sobre esperas. En el montaje se agrandó el cursor, se marcó cada clic y se dejó quieto el reloj del tema. La preescucha del MP3 no suena, para que la canción vuelva recién con el rayo, en el cuadro 151, desde 0,100 s como en el ensayo. Voz de Kelin y efectos del juego. [Versión con G1 delante](../revisiones/05-G2-v01/05-G1-G2-con-contexto-v01.mp4). Toma completa y recorrido del mouse en BlenderProjects/intros/doce_oyentes/media/capturas. Generador scripts/g2_05_v01.py sin costo. La escena Morgue no se guardó ni cambió en disco.
+
+**19/12/2026 · Claude Code · [G1 v01](../revisiones/05-G1-v01/05-G1-Camilla-v01.mp4) aprobado por Marco. NO modificar.** 3 s, 72 cuadros. No es una captura de Unity. La partida nueva de la morgue arranca con Cristian hablando y no tiene la acción de incorporarse. Usa gameplay/se_levanta_camilla_v2.mp4 desde el cuadro 16, reencuadrada, con un único destello y descarga al comienzo. Es una excepción a la regla de no usar clips viejos en la imagen final y la decide Marco. [Versión con I7 delante](../revisiones/05-G1-v01/05-G1-con-pub-v01.mp4). Generador scripts/g1_05_v01.py sin costo ni cambios en Unity.
+
+**19/12/2026 · Claude Code · [B13 v01](../revisiones/04C-B13-v01/04C-B13-Cierre-v01.mp4) aprobado por Marco. NO modificar.** 1 s, 24 cuadros. Dos cuadros en negro y, con el clic, #SAVETHEMUSIC en las letras rojas originales de la_babosa_cierre.png, 22 cuadros de lectura (0,92 s). Un único clic, el del botón de intercomunicador_hablar.wav sin su pitido. [Versión con B12 delante](../revisiones/04C-B13-v01/04C-B12-B13-con-contexto-v01.mp4) para juzgar el corte. Generador scripts/b13_04c_v01.py sin costo ni cambios en Blender o Unity.
+
+**19/12/2026 · Claude Code · [B12 v01](../revisiones/04C-B12-v01/04C-B12-Confesion-v01.mp4) aprobado por Marco. NO modificar.** 6 s, 144 cuadros, dos encuadres del living de B10. Wipi confiesa con la voz teasing B (13,1 a 17,9 s de la toma) y la boca por sonido. En el cuadro 72 corta a Cristian, que escucha serio «You guys were good» y empieza a sonreír en el 117, cuando termina la frase. La sonrisa queda hasta el final. Sin diálogo de Cristian, sin música, solo el fuego. Gestos de cris2_talk_DL_c. Generador scripts/b12_04c_v01.py sin costo ni cambios en Blender o Unity.
+
+**19/12/2026 · Claude Code · [B11 v01](../revisiones/04C-B11-v01/04C-B11-Afiche-v01.mp4) aprobado por Marco. NO modificar.** 4 s, 96 cuadros. Telón y micrófono vacío del final de 03B-Pub-tras-el-telon-v04.mp4, letras originales de la_babosa_cierre.png y púa v05, que cae en el cuadro 22 con el último golpe de «I don't look back» (130,78 s del tema). COMING SOON desde el cuadro 32, 2,7 s de lectura. La canción se apaga con su final real. Sin el retrato del afiche viejo. Generador scripts/b11_04c_v01.py sin costo ni cambios en Blender o Unity.
+
+**19/12/2026 · Claude Code · [B10 v01](../revisiones/04C-B10-v01/04C-B10-Living-v01.mp4) aprobado por Marco. NO modificar.** 9 s, 216 cuadros. [Versión de 13 s](../revisiones/04C-B10-v01/04C-B10-con-voz-previa-v01.mp4) con los 4 s de voz que van sobre G3 y G4, todavía sin capturar. General del living con Wipi y Cristian hasta el cuadro 104, Cristian baja la cabeza con «you left me here». Después Wipi más cerca, la planta se inclina hacia él con «All green» y la maceta queda fija. Living, Cristian y Wipi salen del arte del juego, voz Andre teasing B. Bocas por sonido. Generador scripts/b10_04c_v01.py sin costo ni cambios en Blender o Unity.
+
+**19/12/2026 · Claude Code · Tiempos corridos.** Sin I2, todo lo que sigue a B3 empieza 96 cuadros (4 s) antes. La intro queda en 107,75 s y 2.586 cuadros. Actualizados el CSV y los títulos del plan 07. Las notas anteriores conservan los tiempos viejos, desde 00:24 hay que restarles 4 s. El montaje 05b de Blender no cambia.
+
+**19/12/2026 · Claude Code · [B1 v02](../revisiones/04B-B1-v02/04B-B1-Intercom-Despertar-v02.mp4) aprobado por Marco. NO modificar.** Corrige solo la sincronía de labios de la v01. La cabeza usa el movimiento original a velocidad normal, con un solo cambio de sentido, y la boca cambia de pose según cada sonido de la voz. Las poses salen de los mismos videos del juego. Mismo audio, subtítulos, duración y encuadres que la v01, con I1 v01 intacto. Generador scripts/b1_04b_v02.py sin costo ni cambios en Blender o Unity.
+
+**19/12/2026 · Claude Code · [B1 v01](../revisiones/04B-B1-v01/04B-B1-Intercom-Despertar-v01.mp4) descartado por Marco. La sincronía de labios se veía horrible, porque los cuadros iban y venían según el volumen y movían también la cabeza. Se conserva como antecedente.** 45 s, de 00:00 hasta el final de I4. B1 ocupa los primeros 240 cuadros y corta a I1 v01, que se conserva intacto. Parlante en detalle hasta el cuadro 46, pantalla partida con el chofer hasta el 147 y Cristian más cerca hasta el 239. Usa los videos animados del juego (output/ui/intercomunicador) y las voces registradas VOZ_CHOFER_intercom.wav y VOZ_CRISTIAN_intercom_v2.wav. Los cuadros de boca se eligen según la voz, sin fundidos. Cristian tarda 19 cuadros en contestar. No hay luz roja como pedía el plan porque el intercomunicador del juego no la tiene. A revisar, Cristian se ve más joven que en la cocina. Subtítulos ES opcionales. Generador scripts/b1_04b_v01.py sin costo ni cambios en Blender o Unity.
+
+**19/12/2026 · Claude Code · [I1 v01](../revisiones/04B-I1-v01/04B-I1-Despertar-Cafe-v01.mp4) aprobado por Marco. NO modificar.** 35 s. I1 ocupa los primeros 72 cuadros y corta a B2 v02, que se conserva intacto. Cuadros 24 a 95 de intro-1.mp4, con una sola apertura de ojos y el celular a las 7:30. Placa EARLIER THAT MORNING arriba a la izquierda, con el estilo de la placa de B2. Dos pares de pitidos de alarma y, al abrir los ojos, Kelin por el parlante del celular, que sigue en la tele de B2. Subtítulos ES opcionales. Generador scripts/i1_04b_v01.py sin costo ni cambios en Blender.
+
+**19/12/2026 · Claude Code · [B2 v02 animado](../revisiones/04B-B2-v02/04B-B2-Cafe-Canales-v02.mp4) aprobado por Marco. NO modificar.** 32 s. B2 ocupa los primeros 96 cuadros y corta a B3 v01, que se conserva intacto. Cristian parpadea, toma un sorbo, apoya la taza y sigue mirando la tele. Canal 4 de B3 montado en la pantalla. La placa del Evento va en cuatro renglones para no chocar con la taza. Kelin p3 corre desde 11 s, más baja, y sigue sin salto hacia B3. No se usa el audio de Google. Una toma de Gemini Omni 1.2 Flash a 720p por Google directo, USD 0,28 estimados, autorizada por Marco y ampliada a 1080p. B2 suma unos USD 0,42. Original, prompt y consumo en revisiones/04B-B2-v02/. Generadores scripts/b2_cafe_video_v02.py (se cobra) y scripts/b2_cafe_montaje_v02.py (local).
+
+**19/12/2026 · Claude Code · [B2 v02 · dibujo del café](../arte/B2/v02/04B-B2-Cristian-cafe-v02.png) aprobado por Marco.** Cristian de traje, sin anteojos, toma café y mira desganado la tele. [Cuadro con Kelin y la placa](../arte/B2/v02/04B-B2-Cuadro-con-placa-v02.png) armado localmente con el canal 4 de B3 v01. Marco aprobó ubicar la placa del Evento sobre esta toma. Una generación de Gemini 3 Pro Image por Google directo, USD 0,14 estimados, autorizada por Marco. La animación de 4 s con Gemini Omni 1.2 Flash por unos USD 0,28 fue autorizada. Generadores scripts/b2_cafe_04b_v02.py (se cobra) y scripts/b2_cafe_cuadro_v02.py (local). Prompt registrado en cin_intro.
+
+**19/12/2026 · Claude Code · [B2 v01](../revisiones/04B-B2-v01/04B-B2-Evento-Canales-v01.mp4) descartado por Marco.** No le gustó el reflejo con la corbata. **Pedido de Marco para B2** · Cristian toma café y mira desganado la tele, donde está Kelin Duma. Falta definir con él dónde va la placa del Evento. Antecedente de v01. 32 s. B2 ocupa los primeros 96 cuadros y corta a B3 v01, que se conserva intacto. Vidrio apagado con el mismo marco que B3 y la placa del Evento con la tipografía y los colores del corte 05b. Cristian reflejado en espejo a partir de la hoja aprobada C-CINE 01B, ajustándose el nudo a doses. Las manos están dibujadas por código y son más simples que la cara. El televisor se enciende del cuadro 90 al 95 y entra el canal 4. Sonido de cuarto y reloj, sin Kelin hasta B3. Subtítulos ES opcionales. Si las manos no convencen, la alternativa es una ilustración con IA, que tiene costo y requiere autorización. Generador scripts/b2_04b_v01.py sin costo ni cambios en Blender.
+
+**19/12/2026 · Claude Code · [B3 v01](../revisiones/04B-B3-v01/04B-B3-Canales-Piano-v01.mp4) aprobado por Marco. NO modificar.** 28 s. B3 ocupa los primeros 72 cuadros y corta directo a B4 v01, que se conserva intacto. Tres canales de 22, 22 y 24 cuadros con dos de nieve entre ellos. Siempre los mismos dibujos de Kelin, de intro-2.5_kelin_tv.mp4, cuadros 62 a 68. Solo se usa la pantalla porque en ese clip Cristian lleva camisa escocesa y anteojos y en B2 ya se anuda la corbata. **Textos aprobados** · Canal 5 «KELIN 3 - 3 KELIN» y canal 6 «TODAY: KELIN / TOMORROW: KELIN». El zócalo del canal 4 es el del clip original. La placa «KELIN DUMA ON EVERY CHANNEL» del plan queda afuera porque los tres canales ya lo cuentan. Kelin p3 corre desde 15 s con sonido de televisor y se abre en el corte, donde B4 la retoma en 18 s. Subtítulos ES opcionales. Generador scripts/b3_04b_v01.py sin costo ni cambios en Blender.
+
+**19/12/2026 · Claude Code · [I2 v01](../revisiones/04B-I2-v01/04B-I2-Cristian-Calle-v01.mp4) descartado por Marco.** El plano de Cristian caminando de costado está de más. No volver a proponerlo. B3 corta directo a B4 v01, que no cambia y ya muestra a Cristian con traje y auriculares. La prueba la generó ChatGPT a las 12:36 sin registrarla. Se conserva como antecedente con sus generadores scripts/i2_04b_v01.*. **Por sincronizar** · Al quitar I2 la intro baja 4 s, de 111,75 a 107,75 s y de 2.682 a 2.586 cuadros. Los tiempos del plan 07 y del CSV desde B4 siguen sin correr 96 cuadros. Sin cambios en Blender.
+
 **19/12/2026 · ChatGPT · [B4 v01 aprobado por Marco](../revisiones/04B-B4-v01/04B-B4-Piano-Traslado-v01.mp4).** 25 s de 00:24 a 00:49. Rueda en detalle, plano general de la carga policial y piano detrás de Cristian. En intro-3.mp4 la rueda sigue unida al piano al soltarse la carga. Conservar esta toma. Intro-4.mp4 hasta el cuadro 91. Kelin p3 desde 18 s hasta el golpe, conservar continuidad al preparar I2. Impacto en cuadro 60, negro del 60 al 71, sirena y breve ruido de radio. B5 comienza en el cuadro 72. Generador scripts/b4_04b_v01.py sin costo adicional ni cambios en Blender.
 
 **19/12/2026 · ChatGPT · [B5 v01 aprobado por Marco](../revisiones/04B-B5-v01/04B-B5-Traslado-Bar-27-v01.mp4).** 22 s de 00:27 a 00:49. Primeros 144 cuadros de B5 con puertas de intro-5-cielo.mp4, expediente con foto B2, sello MUSIC DEPARTMENT en cuadro 38 y funda negra. Voz y golpe de 02A-Bar-A-v06. Nivel medio del golpe verificado en −18 dB y pico de −1,1 dB por canal. Desde el segundo 6 sigue I3 v02 con B6 e I4. Subtítulos ES opcionales. Sin cambios en Blender. Generadores locales scripts/b5_04b_v01.swift y scripts/b5_04b_v01.sh sin costo adicional.
@@ -18,7 +58,7 @@
 
 **19/12/2026 · ChatGPT · B7 · [Montaje v01](../revisiones/04B-B7-v01/04B-I4-B7-Ensayo-v01.mp4) aprobado por Marco. Conservar el ritmo y los 34 cuadros fijos.** Primer plano de Cristian mientras habla Hendrix y corte al ensayo al oír «band». Sin púa en el Bar 27 porque no se explicó por qué Cristian la llevaría en el traje ni de dónde la sacaría Morrison. Se reemplaza la propuesta del vúmetro y el estuche. El diseño v05 sigue aprobado para el resto de la intro.
 
-**Próximo paso** · Preparar I2 con Cristian caminando con auriculares y mantener la música de Kelin hasta el impacto de B4.
+**Próximo paso** · Marco revisa el corte 06 completo.
 
 **B7 aprobado** · Prueba de 13 s desde 00:43. Tras I4, recorte de la pose de escucha durante 38 cuadros y primer cuadro del garaje durante 34 desde 00:50,583. A 00:52 entran el movimiento y la música de I5 v02. Audio de 04A Sincronía v02. Sin cambios en Blender.
 
@@ -140,14 +180,36 @@ Marco aprobó el plano general animado de v07 y el corte al primer plano I6 con 
 | 03A · Axel | Aprobado | V03 de espaldas y en tres cuartos posterior con torso desnudo, pantalones de cuero negro, pelo rubio con corte de referencia y bajo de 4 cuerdas. La melena oculta la cara. |
 | 03B | Aprobado | Garaje vacío v03 y banda completa en el garaje `banda-v01` aprobados (`ESC-GARAJE/banda-v01`). I7 v03B aprobado en montaje. Animación v04 aprobada. Imagen I5 v01B aprobada. Música en 04A. |
 | 04A | Aprobado | Diálogo v02B aprobado. J Thomas A2 aprobado para Jim. Morrison v01 aprobado. Hendrix v01 aprobado. I5 y Janis sin acelerar aprobados en Sincronía v02. Conservar el saludo de Janis. Conservar a Sharon Duvall. |
-| 04B | En curso | Contraplano de los músicos aprobado. I4 v01 aprobado. B7 v01 aprobado sin púa. B8 aprobado. B9 v01 aprobado por Marco. B6 v01 aprobado por Marco. I3 v02 aprobado. B5 v01 aprobado por Marco. B4 v01 aprobado por Marco. Mañana, calle, bar y secundarios. Rodar I1–I4. Montar B1–B9. |
-| 04C | Pendiente | Living y remate de Wipi B10 y B12. Afiche B11 y cierre B13. |
-| 05A | Pendiente | Preparar partidas y grabar dos tomas por acción G1–G7. |
-| 05B | Pendiente | Elegir las tomas de juego y empatar movimiento, cursor y sonido. |
-| 06A | Pendiente | Montaje nuevo, mezcla, títulos EN y subtítulos ES. Revisar derechos. |
+| 04B | En curso | Contraplano de los músicos aprobado. I4 v01 aprobado. B7 v01 aprobado sin púa. B8 aprobado. B9 v01 aprobado por Marco. B6 v01 aprobado por Marco. I3 v02 aprobado. B5 v01 aprobado por Marco. B4 v01 aprobado por Marco. B3 v01 aprobado por Marco. B2 v02 aprobado por Marco. I1 v01 aprobado por Marco. B1 v02 aprobado por Marco. I2 descartado. Mañana, bar y secundarios. Rodar I1. Montar B1–B9. |
+| 04C | Completa. B10 v01, B11 v01, B12 v01 y B13 v01 aprobados | Living y remate de Wipi B10 y B12. Afiche B11 y cierre B13. |
+| 05A | G1 v01, G2 v01, G3 v01, G4 v02, G5 v01, G6 v01 y G7 v01 aprobados | Preparar partidas y grabar dos tomas por acción G1–G7. |
+| 05B | Hecho. Tomas elegidas y aprobadas | Elegir las tomas de juego y empatar movimiento, cursor y sonido. |
+| 06A | Corte 06 en revisión. Falta revisar derechos | Montaje nuevo, mezcla, títulos EN y subtítulos ES. Revisar derechos. |
 | 06B | Pendiente | Pruebas narrativas y técnicas. Aprobación final, exportación y verificación. |
 
 ## Decisiones vigentes
+
+G3 v01 aprobado por Marco el 19/12/2026. La tele del living va apagada en G4, igual que en B10 y B12.
+
+G2 v01 aprobado por Marco el 19/12/2026. La canción vuelve recién con el rayo, aunque en el juego suene antes en el MP3.
+
+G1 v01 aprobado por Marco el 19/12/2026. Usa la toma previa de la camilla como excepción, porque el juego no muestra esa acción.
+
+B13 v01 aprobado por Marco el 19/12/2026. Con él termina la etapa 04C.
+
+B12 v01 aprobado por Marco el 19/12/2026. La sonrisa de Cristian llega cuando Wipi termina de hablar.
+
+B11 v01 aprobado por Marco el 19/12/2026. Afiche con telón, micrófono vacío y púa, sin retrato.
+
+B10 v01 aprobado por Marco el 19/12/2026. Living con Wipi y Cristian, y la planta se inclina con «All green».
+
+B1 v02 aprobado por Marco el 19/12/2026. Intercomunicador con los videos del juego y bocas por sonido, con corte a I1 v01.
+
+I1 v01 aprobado por Marco el 19/12/2026. Despertar de las 7:30 con una sola apertura de ojos y Kelin por el celular, con corte a la cocina.
+
+B2 v02 aprobado por Marco el 19/12/2026. Cristian de traje toma café y mira desganado a Kelin en la tele. La placa del Evento va sobre esta toma.
+
+B3 v01 aprobado por Marco el 19/12/2026. Conservar los tres canales con sus textos, la misma pose de Kelin y el corte directo a B4.
 
 B4 v01 aprobado por Marco el 19/12/2026. El piano se suelta con la rueda unida. Conservar el golpe en el cuadro 60, 12 cuadros en negro y la sirena hasta B5.
 
@@ -185,7 +247,7 @@ B8 aprobado por Marco el 19/12/2026. Mantener los 90 cuadros del micrófono con 
 - **Pasado · aspecto más joven que en la primera prueba de 33 años** · El mismo músico con actitud desenfrenada en el ensayo. Rostro afeitado. Shag rollinga con flequillo recto y laterales largos pegados a la cara. Referencias de pelo del indie y garage de los 2000 con aire de los 70. El miedo aparece al enfrentar al público. La edad aparente no fija una fecha para la gira.
 
 - **Cristian** · Unity y gameplay conservan la cabeza agrandada un 15 %. En los videos de IA se usan las proporciones de cine, sin agrandarla.
-- **Imagen** · Rehacer los videos y las capturas. La maqueta 06 es referencia. El plan 07 propone 111,75 s a 24 fps. El montaje vigente se consulta en el registro de Blender.
+- **Imagen** · Rehacer los videos y las capturas. La maqueta 06 es referencia. El plan 07 propone 107,75 s a 24 fps. El montaje vigente se consulta en el registro de Blender.
 - **Historia** · Cuatro giras sin conciertos, excusa del tsunami en La Pampa y Wipi como uno de los doce. El traslado por la muerte bajo el piano es un trámite oficial. Mantener fuera el botón de anuncio.
 - **Voz de Wipi** · Andre, toma «teasing B». Conservar la interpretación elegida.
 

@@ -452,6 +452,38 @@
       "imagenes": [
         "output/intros/doce_oyentes/revisiones/03B-I5-v01/Ensayo-original-v01.mp4"
       ]
+    },
+    {
+      "id": "cin_intro__doce_oyentes_b2_v02_cristian_con_el_cafe",
+      "fecha": "2026-12-19",
+      "etiqueta": "doce_oyentes · B2 v02 · Cristian con el café",
+      "herramienta": "Google AI (API directa)",
+      "modelo": "gemini-3-pro-image",
+      "parametros": "16:9 · 2K · 2 referencias",
+      "prompt": "Create ONE single film frame, not a character sheet. Image 1 is the approved model sheet of the man: keep exactly the same face, age 44, messy dark brown hair, heavy brows, stubble, black suit jacket, off-white shirt and loosened thin black tie. He wears NO glasses. Image 2 shows ONLY the location, its light and the television: a small dark apartment kitchen early in the morning, teal shadows, a counter and a flat TV. Do NOT copy the person, the plaid shirt, the glasses or the spoon from image 2. Shot: medium shot, eye level, locked camera. On the right third of the frame the man sits slumped at the kitchen table, dressed for work, seen in three-quarter view facing left toward the television. One adult hand, anatomically correct with one thumb and four fingers, holds a plain chipped ceramic coffee mug just below his mouth, about to take a sip he does not really want, a thin wisp of steam rising. The face is fully visible above the mug. Acting: bored, drained, resigned, eyelids half closed, eyes fixed on the TV screen, shoulders dropped, his other forearm resting on the table. Deadpan comedy, no sadness, no tears. On the left, in the middle ground on the counter, the flat TV is switched on and turned toward the camera, its whole screen and all four corners visible and unobstructed, about one third of the frame width. The screen shows ONLY a plain, empty, evenly lit pale blue surface: no picture, no person, no text, no logo. The cold blue light of the screen falls on his face and the mug, a weak warm morning light from a window behind him rims his hair and shoulder. Keep the lower left area below the TV dark, simple and uncluttered, a plain counter front in shadow. Hand painted adult animated film frame, semi-realistic cartoon with visible brushwork, natural film proportions, no enlarged head, same painterly finish as both images. Widescreen 16:9, full bleed. No text anywhere, no captions, no border, no watermark.",
+      "estado": "generado",
+      "nota": "En revisión. Pantalla lisa para montar el canal 4 de B3 v01.",
+      "job": "hLgma-_MJOKyytMPutX1sAY",
+      "costo": "USD 0,14 estimados",
+      "imagenes": [
+        "output/intros/doce_oyentes/arte/B2/v02/04B-B2-Cristian-cafe-v02.png"
+      ]
+    },
+    {
+      "id": "cin_intro__doce_oyentes_b2_v02_animacion_del_cafe",
+      "fecha": "2026-12-19",
+      "etiqueta": "doce_oyentes · B2 v02 · animación del café",
+      "herramienta": "Google AI (API directa)",
+      "modelo": "gemini-omni-1.2-flash",
+      "parametros": "16:9 · 720p · 4s · primer cuadro",
+      "prompt": "Use the attached illustration as the precise FIRST FRAME of a four-second 16:9 hand-painted cinematic animated shot. LOCKED CAMERA, no drift, no zoom, no cut, no change of style. Preserve exactly this tired middle-aged man's illustrated face, messy dark hair, stubble, black suit, off-white shirt, loose black tie, the chipped mug, the kitchen, the light and the visible brushwork. Acting, deadpan and drained: he keeps his eyes on the television at left the whole time. First second: one slow heavy blink, he does not react to what he sees. Then he raises the mug the short distance to his lips and takes one small joyless sip, the hand and the mug moving together as one solid object, same grip, same five fingers. By second three he lowers the mug back to where it started, his shoulders sink a little in a quiet sigh through the nose, eyelids half closed, resigned. Hold with subtle breathing until the end. Thin steam rises gently from the mug. The other forearm stays resting on the table. The television does not move and its screen stays a plain, empty, evenly lit pale blue surface for the whole shot: no picture, no flicker, no text. Nothing ever passes in front of the screen. Natural restrained motion, no talking, no smile, no head turn toward camera. No new people, hands, objects, titles, lettering or logos. Only soft quiet room tone, no music, no voice.",
+      "estado": "generado",
+      "nota": "En revisión. Se usa solo la imagen. Canal 4 y placa montados localmente.",
+      "job": "v1_ChdXcmttYV92aUxJZkN4ZElQNExTenFRaxIXV3JrbWFfdmlMSWZDeGRJUDRMU3pxUWs",
+      "costo": "USD 0,28 estimados",
+      "imagenes": [
+        "output/intros/doce_oyentes/revisiones/04B-B2-v02/B2-cafe-original-v02.mp4"
+      ]
     }
   ],
   "cin_intro_cielo": [

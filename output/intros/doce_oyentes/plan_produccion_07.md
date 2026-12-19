@@ -2,7 +2,9 @@
 
 🟡 Propuesta actualizada el 18/12/2026. No cambia el canon ni el montaje vigente. [Planilla de rodaje](Doce-Oyentes-07-Planos.csv) · [PDF](Doce-Oyentes-07-Plan.pdf)
 
-28 planos · 8 de IA (30 s) · 7 de Unity (21 s) · 13 de Blender (60,75 s) · 111,75 s a 24 fps.
+27 planos · 8 de IA (30 s) · 7 de Unity (21 s) · 12 de Blender (56,75 s) · 107,75 s a 24 fps.
+
+I2 se descartó el 19/12/2026. Los títulos y el CSV ya tienen los tiempos corridos. Los tiempos citados dentro de las notas son anteriores, desde 00:24 hay que restarles 4 s.
 
 ## 01 · Doce oyentes
 
@@ -24,7 +26,7 @@ El desglose incluye 8 planos de IA (30 s), 7 capturas de Unity (21 s) y 13 compo
 
 ## 02 · Qué cambia y por qué
 
-La maqueta dura 2:11 y tiene 3.144 cuadros. El montaje propuesto dura 1:51,75 y tiene 2.682. La diferencia es de 19,25 segundos. El 05b sigue siendo el montaje vigente en Blender.
+La maqueta dura 2:11 y tiene 3.144 cuadros. El montaje propuesto dura 1:47,75 y tiene 2.586. La diferencia es de 23,25 segundos. El 05b sigue siendo el montaje vigente en Blender.
 
 ### 00:00–00:29   /   Conservar la primera broma
 
@@ -132,27 +134,41 @@ El clic del intercom, la alarma, el golpe y el sello forman una sola secuencia r
 
 Intercom en pantalla partida. Entrar con la voz del chofer. La luz roja se apaga. Cristian tarda un instante en defender a sus doce oyentes. Mismo dedo y botón. Dejar aire al final de «listeners».
 
+[B1 v02](revisiones/04B-B1-v02/04B-B1-Intercom-Despertar-v02.mp4) aprobado por Marco el 19/12/2026. B1 v01 descartado por la sincronía de labios.
+
 ### 00:10–00:13    I1    /    IA
 
 La alarma imita el pitido del intercom. Ojos de Cristian en la almohada. Celular a las 07:30. Una sola apertura de ojos. Hora y texto en edición.
 
+[I1 v01](revisiones/04B-I1-v01/04B-I1-Despertar-Cafe-v01.mp4) aprobado por Marco el 19/12/2026.
+
 ### 00:13–00:17    B2    /    Blender
 
-Televisor frío. La placa del Evento ocupa el vidrio. En el reflejo, Cristian ya anudándose la corbata. Se entiende el salto a esa mañana. Sin duplicar texto.
+**Pedido de Marco del 19/12/2026.** Cristian toma café y mira desganado la tele, donde está Kelin Duma. La placa del Evento va sobre esta toma.
+
+[B2 v02](revisiones/04B-B2-v02/04B-B2-Cafe-Canales-v02.mp4) aprobado por Marco el 19/12/2026.
+
+~~Televisor frío. La placa del Evento ocupa el vidrio. En el reflejo, Cristian ya anudándose la corbata. Se entiende el salto a esa mañana. Sin duplicar texto.~~
+
+⚫ [B2 v01](revisiones/04B-B2-v01/04B-B2-Evento-Canales-v01.mp4) descartado por Marco el 19/12/2026. No le gustó el reflejo con la corbata.
 
 ### 00:17–00:20    B3    /    Blender
 
 Tres cambios de canal y el mismo cantante en idéntica pose. La canción de Kelin sigue a tiempo. El chiste se entiende aun sin audio.
 
-### 00:20–00:24    I2    /    IA
+[B3 v01](revisiones/04B-B3-v01/04B-B3-Canales-Piano-v01.mp4) aprobado por Marco el 19/12/2026. Noticias, fútbol y pronóstico, con los textos dentro de la pantalla en lugar de la placa.
 
-Perfil de Cristian con traje sano y auriculares. Detrás de él baja la calle. Entra una sombra. Mantener dirección y escala. Sigue sin oír el peligro.
+### Descartado    I2    /    IA
 
-### 00:24–00:27    B4    /    Blender
+⚫ **Descartado por Marco el 19/12/2026** porque la toma de costado está de más. B3 corta directo a B4. [I2 v01](revisiones/04B-I2-v01/04B-I2-Cristian-Calle-v01.mp4) queda como antecedente. Los tiempos siguientes todavía no descuentan estos 4 s.
+
+~~Perfil de Cristian con traje sano y auriculares. Detrás de él baja la calle. Entra una sombra. Mantener dirección y escala. Sigue sin oír el peligro.~~
+
+### 00:20–00:23    B4    /    Blender
 
 **[B4 v01](revisiones/04B-B4-v01/04B-B4-Piano-Traslado-v01.mp4) aprobado por Marco el 19/12/2026.** Detalle de la rueda. El piano se suelta de la carga policial con la rueda unida y baja por la calle. Corte a negro al golpe. La sirena cruza el corte. Últimos 12 cuadros negros. Misma dirección, sin botón de anuncio.
 
-### 00:27–00:33    B5    /    Blender
+### 00:23–00:29    B5    /    Blender
 
 **[B5 v01](revisiones/04B-B5-v01/04B-B5-Traslado-Bar-27-v01.mp4) aprobado por Marco el 19/12/2026.** Abrir puertas sobre el expediente. El sello MUSIC DEPARTMENT cae como el piano. Conservar el nivel del golpe contra el formulario aprobado en la lectura A v06, a los 1,59 s de la prueba. La funda negra tapa cámara. Leer causa y destino. Empleada fuera de campo.
 
@@ -160,23 +176,23 @@ Perfil de Cristian con traje sano y auriculares. Detrás de él baja la calle. E
 
 El bar ofrece una segunda oportunidad. El ensayo muestra por qué lo eligieron. El público revela por qué tal vez eligieron al hombre equivocado.
 
-### 00:33–00:37    I3    /    IA
+### 00:29–00:33    I3    /    IA
 
 **[I3 v02](revisiones/04B-I3-v02/04B-I3-B6-I4-v02.mp4) aprobado por Marco el 19/12/2026.** Kurt retira la funda en contrapicado durante 15 cuadros. Pasamos a las manos de Cristian en primera persona durante 81 cuadros. Janis responde fuera de campo. Marco descartó las poses del rostro de v01 para esta pregunta.
 
 ⚫ Encuadre anterior. Pasos y silla. Desde el hombro de Cristian vemos cómo Kurt le retira la funda en la mesa del Bar 27. Cristian la mira y pregunta. Janis responde fuera de campo. Tela opaca. Sin manos atravesando la cara.
 
-### 00:37–00:43    B6    /    Blender
+### 00:33–00:39    B6    /    Blender
 
 **[B6 v01](revisiones/04B-B6-v01/04B-B6-I4-Bar-27-v01.mp4) aprobado por Marco el 19/12/2026.** La mirada descubre el Bar 27. Recorrer vasos vacíos, rockola rota y cartel. Janis lo recibe desde fuera de campo. El letrero se lee antes de terminar la bienvenida. Janis empieza a los 38,46 s y se la sigue oyendo seis cuadros después del corte a I4.
 
-### 00:43–00:49    I4    /    IA
+### 00:39–00:45    I4    /    IA
 
 **19/12/2026 · ChatGPT · 04B · [I4 v01 con Morrison](revisiones/04B-I4-Contraplano-v01/04B-I4-Contraplano-Morrison-v01.mp4) aprobado por Marco.** Conservar los seis segundos completos de 00:43 a 00:49 con los tres músicos en imagen fija, el final de Janis y la voz de Morrison. El plan 07 ubicaba aquí la reacción de Cristian y la púa. Quedan fuera de esta toma, con la reacción trasladada a B7.
 
 ⚫ Propuesta anterior para estos seis segundos. Contraplano de Cristian escuchando la oferta. Los dedos encuentran una vieja púa en su bolsillo. Se reconoce el rostro del bar. La púa va en un inserto separado.
 
-### 00:49–00:52    B7    /    Blender
+### 00:45–00:48    B7    /    Blender
 
 **19/12/2026 · ChatGPT · B7 · [Montaje v01](revisiones/04B-B7-v01/04B-I4-B7-Ensayo-v01.mp4) aprobado por Marco. Conservar el ritmo y los 34 cuadros fijos.** Primer plano de Cristian mientras habla Hendrix y corte al ensayo al oír «band». Sin púa en el Bar 27 porque no se explicó por qué Cristian la llevaría en el traje ni de dónde la sacaría Morrison. Se reemplaza la propuesta del vúmetro y el estuche. El diseño v05 sigue aprobado para el resto de la intro.
 
@@ -184,7 +200,7 @@ Prueba de 13 s desde 00:43. Tras I4, recorte de la pose de escucha durante 38 cu
 
 ⚫ Propuesta anterior. La aguja de un vúmetro despierta. El nombre LA BABOSA aparece en un estuche. Entra la cuenta de Jim. Oír el encargo sin mostrar bocas.
 
-### 00:52–00:56    I5    /    IA
+### 00:48–00:52    I5    /    IA
 
 Ensayo sin público. Cristian toca la Stratocaster roja con anteojos negros, inclinado hacia atrás. La pose individual v02 está aprobada. Para el plano de banda conservar dos guitarras, un bajo y una batería, con Axel de espaldas.
 
@@ -192,19 +208,19 @@ Ensayo sin público. Cristian toca la Stratocaster roja con anteojos negros, inc
 
 **Música I5 · 18/12/2026** · Marco descartó el riff guía y eligió «I don't look back» de [MGO] en Unity. Conservar el montaje visual v01B en ambos casos. Pruebas anteriores [A · inicio en 0,100 s](revisiones/04A-Musica-v01/04A-Ensayo-y-telon-A.mp4) y [B · inicio en 60,690 s](revisiones/04A-Musica-v01/04A-Ensayo-y-telon-B.mp4). Marco observó que el movimiento no acompañaba la canción. Marco aprobó [Sincronía v02](revisiones/04A-Sincronia-v02/04A-Ensayo-y-telon-v02.mp4) el 18/12 con el inicio A y nuevos tiempos para Jim y Cristian. Usar [los 4 s de v02](revisiones/04A-Sincronia-v02/04A-Ensayo-v02.mp4) en lugar de los cortes de v01B.
 
-### 00:56–00:59,750    B8    /    Blender
+### 00:52–00:55,750    B8    /    Blender
 
 Marco aprobó la [placa de B8](revisiones/04B-B8-v01/04B-I4-a-B8-v01.mp4) el 19/12/2026 tras aprobar Sincronía v02 el 18/12. El micrófono dura 90 cuadros, hasta 00:59,750, para conservar la voz natural de Janis. Cortar la música en seco. Mostrar simultáneamente «Record one song.», «Live.» y «With an audience.» sobre el micrófono vacío durante los 90 cuadros. Terminar la condición y su subtítulo antes del mapa.
 
-### 00:59,750–01:01,750    B9    /    Blender
+### 00:55,750–00:57,750    B9    /    Blender
 
 **[B9 v01](revisiones/04B-B9-v01/04B-Ensayo-B9-Pub-v01.mp4) aprobado por Marco el 19/12/2026.** Utilitario de gira en la ruta pampeana. Cuatro sellos sobre el mapa. FOUR TOURS. El último sello da paso al público. La condición ya terminó en B8.
 
-### 01:01,750–01:03,750    I5B    /    IA y composición local
+### 00:57,750–00:59,750    I5B    /    IA y composición local
 
 **Plano general aprobado.** Usar los primeros 48 cuadros de [02B v07](revisiones/02B-Pub-y-telon-v07.mp4). El público chifla, agita los brazos y tira papeles, botellas y una lata hacia el escenario. Cristian espía entre los pliegues del telón. Conservar el sonido continuo hasta el silencio de I6. Sin placas sobre el pub.
 
-### 01:03,750–01:06,750    I6    /    IA
+### 00:59,750–01:02,750    I6    /    IA
 
 **Animación aprobada en 02B v07 el 18/12** · Conservar los cuadros 0–71 de la toma de I6 y la transición de los chiflidos al silencio.
 
@@ -212,7 +228,7 @@ Marco aprobó la [placa de B8](revisiones/04B-B8-v01/04B-I4-a-B8-v01.mp4) el 19/
 
 [Alternativa conservada · v03 desde bambalinas](arte/C-GIRA/01D/v03/01D-I6-Cristian-panico-entre-bambalinas-v03.png). Marco prefirió el primer plano frontal para I6.
 
-### 01:06,750–01:10,750    I7    /    IA
+### 01:02,750–01:06,750    I7    /    IA
 
 [Contraplano v03](arte/I7/v03/03B-I7-Banda-tras-el-telon-v03.png). El mismo pub de La Pampa visto desde adentro del escenario. Tras asomarse en I6, Cristian se vuelve hacia sus compañeros sin soltar la tela. Transpira, sigue sin anteojos y no puede salir. Jim detiene la cuenta frente a la batería. Axel de espaldas y Frames con la guitarra esperan su señal. Detrás de Cristian, una rendija deja ver al público. No revelamos la excusa antes de oírla. La voz de Jim remata «La Pampa» sobre el micrófono solo del otro lado del telón.
 
@@ -228,49 +244,71 @@ Marco aprobó la [placa de B8](revisiones/04B-B8-v01/04B-I4-a-B8-v01.mp4) el 19/
 
 El jugador elige, apunta y ve un resultado. El tráiler termina en lo que siente Cristian al descubrir que alguien sí lo escuchaba.
 
-### 01:10,750–01:13,750    G1    /    Unity
+### 01:06,750–01:09,750    G1    /    Unity
 
 Morgue. Partida nueva. La descarga da paso a Cristian incorporándose en la camilla. Grabar 12 s. Se ven cabeza y hombros levantarse.
 
-### 01:13,750–01:21,750    G2    /    Unity
+[G1 v01](revisiones/05-G1-v01/05-G1-Camilla-v01.mp4) aprobado por Marco el 19/12/2026. Usa la toma existente de la camilla porque el juego no muestra esta acción.
+
+### 01:09,750–01:17,750    G2    /    Unity
 
 Morgue. MP3 disponible, parlante sin liberar. Elegir tema, pulsar rayo, apuntar y hacer clic. El riff del ensayo regresa con la descarga. Grabar 20 s. Cursor legible y consecuencia visible.
 
-### 01:21,750–01:23,750    G3    /    Unity
+[G2 v01](revisiones/05-G2-v01/05-G2-Hackeo-v01.mp4) aprobado por Marco el 19/12/2026.
+
+### 01:17,750–01:19,750    G3    /    Unity
 
 CasaPadresCristianFrente. Caminar hacia la puerta. Entra Wipi desde adentro. Grabar 8 s. Movimiento antes de cruzar.
 
-### 01:23,750–01:25,750    G4    /    Unity
+[G3 v01](revisiones/05-G3-G4-v01/05-G3-Frente-v01.mp4) aprobado por Marco el 19/12/2026.
+
+### 01:19,750–01:21,750    G4    /    Unity
 
 CasaPadresCristianInterior. Entrar antes de WipiSaludado. Empatar la dirección de marcha. Grabar 10 s. Evitar superponer dos conversaciones.
 
-### 01:25,750–01:34,750    B10    /    Blender
+[G4 v02](revisiones/05-G4-v02/05-G4-Living-v02.mp4) aprobado por Marco el 19/12/2026, con la tele apagada. ⚫ ~~[G4 v01](revisiones/05-G3-G4-v01/05-G4-Living-v01.mp4)~~ descartado porque la tele con Kelin no coincidía con B10.
+
+### 01:21,750–01:30,750    B10    /    Blender
 
 Living recompuesto a partir de arte del juego. Wipi reclama el alargue. Cristian baja la vista. Al decir «All green» la planta se inclina hacia él. Conservar escala de los sprites del juego y apoyo de la maceta. Rotular internamente como escena montada.
 
-### 01:34,750–01:36,750    G5    /    Unity
+[B10 v01](revisiones/04C-B10-v01/04C-B10-Living-v01.mp4) aprobado por Marco el 19/12/2026.
+
+### 01:30,750–01:32,750    G5    /    Unity
 
 HUD de Wipi. Con el saludo ya hecho y la ayuda disponible, pedir la primera pista. Grabar 12 s. Mostrar la nube sin revelar la solución.
 
-### 01:36,750–01:38,750    G6    /    Unity
+[G5 v01](revisiones/05-G5-G7-v01/05-G5-Pista-v01.mp4) aprobado por Marco el 19/12/2026.
+
+### 01:32,750–01:34,750    G6    /    Unity
 
 CasaJimInterior. Acercarse a Jim y Frames antes de la conversación. Grabar 8 s. Se reconocen ambos sin enseñar la solución de la mesa.
 
-### 01:38,750–01:40,750    G7    /    Unity
+[G6 v01](revisiones/05-G5-G7-v01/05-G6-Jim-v01.mp4) aprobado por Marco el 19/12/2026.
+
+### 01:34,750–01:36,750    G7    /    Unity
 
 IglesiaLopezLecubeExterior. Avanzar hacia la puerta de noche. Grabar 8 s. Mostrar escala, sin revelar el portal.
 
-### 01:40,750–01:44,750    B11    /    Blender
+[G7 v01](revisiones/05-G5-G7-v01/05-G7-Iglesia-v01.mp4) aprobado por Marco el 19/12/2026.
+
+### 01:36,750–01:40,750    B11    /    Blender
 
 Afiche nuevo de La Babosa. La púa de Cristian forma el acento del logo. COMING SOON. La música se apaga. Dos segundos completos de lectura en teléfono.
 
-### 01:44,750–01:50,750    B12    /    Blender
+[B11 v01](revisiones/04C-B11-v01/04C-B11-Afiche-v01.mp4) aprobado por Marco el 19/12/2026.
+
+### 01:40,750–01:46,750    B12    /    Blender
 
 Regresar al mismo living de B10, segundos después. Wipi le confía que era uno de los doce. Cristian tarda en sonreír. Dejar que se vea la respuesta, sin diálogo de Cristian.
 
-### 01:50,750–01:51,750    B13    /    Blender
+[B12 v01](revisiones/04C-B12-v01/04C-B12-Confesion-v01.mp4) aprobado por Marco el 19/12/2026.
 
-Cierre sobre negro. #SAVETHEMUSIC. Un único clic del intercom. Último cuadro 2639, sin cola accidental.
+### 01:46,750–01:47,750    B13    /    Blender
+
+Cierre sobre negro. #SAVETHEMUSIC. Un único clic del intercom. Último cuadro 2585, sin cola accidental.
+
+[B13 v01](revisiones/04C-B13-v01/04C-B13-Cierre-v01.mp4) aprobado por Marco el 19/12/2026.
 
 ## 09 · La burocracia del cielo
 
@@ -294,33 +332,39 @@ SIX MONTHS AGO, THE EVENT MADE THE WORLD FORGET REAL MUSIC.  /  Hace seis meses,
 
 ### 00:17–00:20  /  TV
 
-KELIN DUMA ON EVERY CHANNEL  /  Kelin Duma en todos los canales.
+~~KELIN DUMA ON EVERY CHANNEL  /  Kelin Duma en todos los canales.~~
 
-### 00:27–00:30  /  Empleada
+KELIN DUMA ANNOUNCES NEW SINGLE  /  Kelin Duma anuncia nuevo tema.
+
+KELIN 3 - 3 KELIN  /  Kelin 3, Kelin 3.
+
+TODAY: KELIN. TOMORROW: KELIN.  /  Hoy: Kelin. Mañana: Kelin.
+
+### 00:23–00:26  /  Empleada
 
 Death by piano. Music Department.  /  Muerte por piano. Departamento de Música.
 
-### 00:30–00:31  /  Cristian
+### 00:26–00:27  /  Cristian
 
 How do I get there?  /  ¿Y cómo llego?
 
-### 00:31–00:33  /  Empleada
+### 00:27–00:29  /  Empleada
 
 Transportation is included.  /  El traslado está incluido.
 
-### 00:33–00:36  /  Cristian
+### 00:29–00:32  /  Cristian
 
 Was the bag really necessary?  /  ¿Era necesaria la bolsa?
 
-### 00:36–00:37  /  Janis
+### 00:32–00:33  /  Janis
 
 It’s policy.  /  Es el reglamento.
 
-### 00:37–00:39  /  Cristian
+### 00:33–00:35  /  Cristian
 
 What is this place?  /  ¿Qué es este lugar?
 
-### 00:38,46–00:43,25  /  Janis
+### 00:34,46–00:39,25  /  Janis
 
 Welcome to Bar 27. Home of the rockers who died at 27.  /  Bienvenido al Bar 27. Acá vivimos los rockeros que murieron a los 27.
 
@@ -328,43 +372,43 @@ Welcome to Bar 27. Home of the rockers who died at 27.  /  Bienvenido al Bar 27.
 
 **04A v02B aprobada por Marco el 18/12/2026** · [Lectura de 31 s](revisiones/04A-Oferta-v02B.mp4) y [recorte de 13 s](revisiones/04A-Oferta-v02B/04A-Condicion-v02B.mp4). Marco aprobó la [interpretación de Morrison v01](revisiones/04A-Morrison-v01/04A-Bar-Morrison-v01.mp4) el 18/12. Montar la [pista de I4](revisiones/04A-Morrison-v01/Morrison-I4-v01.wav) desde 00:43. Incluye ambiente. Marco aprobó [Hendrix v01](revisiones/04A-Hendrix-v01/04A-Ensayo-Hendrix-v01.mp4) el 18/12. Montar la [pista de voz de B7](revisiones/04A-Hendrix-v01/Hendrix-B7-v01.wav) de 00:49 a 00:52. La voz acelerada v01 quedó descartada. Marco aprobó [Janis v02 a velocidad natural](revisiones/04A-Sincronia-v02/04A-Oferta-v02.mp4). La frase de Wipi queda sola, sin canción debajo.
 
-### 00:43,50–00:49  /  Morrison · Oferta
+### 00:39,50–00:45  /  Morrison · Oferta
 
 We’ll give you your life back. You give the world its music back.  /  Te devolvemos la vida. Vos devolvele la música al mundo.
 
-### 00:49–00:52  /  Hendrix · Encargo
+### 00:45–00:48  /  Hendrix · Encargo
 
 We heard your records. Get the band back together.  /  Escuchamos sus discos. Volvé a juntar a la banda.
 
-### 00:56–00:59,750  /  Janis · Condición sobre el micrófono
+### 00:52–00:55,750  /  Janis · Condición sobre el micrófono
 
 Record one song. Live. With an audience.  /  Graben un tema. En vivo. Con público.
 
-### 00:59,750–01:01,750  /  Placa de gira
+### 00:55,750–00:57,750  /  Placa de gira
 
 FOUR TOURS.  /  Cuatro giras.
 
-### 01:03,750–01:06,750  /  Placa al final de I6, después de la reacción
+### 00:59,750–01:02,750  /  Placa al final de I6, después de la reacción
 
 ZERO SHOWS.  /  Cero conciertos.
 
-### 01:06,750–01:10,750  /  Jim
+### 01:02,750–01:06,750  /  Jim
 
 A tsunami warning? Cristian, we’re in La Pampa!  /  ¿Alerta de tsunami? ¡Cristian, estamos en La Pampa!
 
-### 01:21,750–01:27,750  /  Wipi
+### 01:17,750–01:23,750  /  Wipi
 
 You moved to Bahía Blanca. You took your guitars. You even took the extension cord.  /  Te mudaste a Bahía Blanca. Te llevaste las guitarras. Hasta el alargue te llevaste.
 
-### 01:27,750–01:34,750  /  Wipi
+### 01:23,750–01:30,750  /  Wipi
 
 And you left me here. All green, bro! This time, I’m coming with you.  /  Y a mí me dejaste acá. ¡All green, bro! Esta vez me voy con vos.
 
-### 01:35,750–01:40,750  /  Cristian
+### 01:31,750–01:36,750  /  Cristian
 
 Rock and roll never dies. Apparently, neither do I.  /  El rock and roll nunca muere. Parece que yo tampoco.
 
-### 01:44,750–01:50,750  /  Wipi
+### 01:40,750–01:46,750  /  Wipi
 
 Hey, bro… I was one of the twelve. You guys were good.  /  Che, hermano… Yo era uno de los doce. Eran muy buenos.
 
@@ -480,7 +524,7 @@ Mostrar el corte sin explicación previa. ¿Qué olvidó el mundo? ¿Por qué le
 
 ### Prueba técnica
 
-1920 × 1080 a 24 fps, 2.682 cuadros en esta propuesta. Audio inglés a 48 kHz, subtítulos ES y títulos EN. Revisar legibilidad, zona segura, extremos del audio y rutas. Conservar mezcla y pistas separadas. Si cambian diálogos, recalcular el CSV antes de bloquear el corte.
+1920 × 1080 a 24 fps, 2.586 cuadros en esta propuesta. Audio inglés a 48 kHz, subtítulos ES y títulos EN. Revisar legibilidad, zona segura, extremos del audio y rutas. Conservar mezcla y pistas separadas. Si cambian diálogos, recalcular el CSV antes de bloquear el corte.
 
 ### Material revisado
 

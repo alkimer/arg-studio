@@ -33,6 +33,22 @@ UNITY="/Users/marcoustarroz/UnityProjects/ARG2026"
 | `Doce-Oyentes-07-Planos.csv` | 28 planos. B = composición en Blender, I = video generado, G = captura de juego. Buscar por ID. Cuadros desde cero, salida excluida. Incluye tomas, intentos y costos. |
 | `guion.md` | Traslado al Bar 27 aprobado y antecedentes de los cortes. Para el orden propuesto del 07 usá el plan y el CSV. |
 | `README.md` | Índice, decisiones anteriores, montaje y mezcla. `plan_produccion_06.md` es histórico. `Doce-Oyentes-07-Plan.pdf` es anterior a las últimas decisiones de arte. |
+| `BlenderProjects/intros/doce_oyentes/doce_oyentes - corte 06.blend` | Montaje completo vigente, en revisión. Tomas y mezcla en `media/corte06`. Generadores `scripts/mezcla06.py` y `scripts/montaje06.py`. |
+| `revisiones/05-G5-G7-v01/05-G5-G7-v01.mp4` | G5, G6 y G7 aprobados el 19/12. 6 s. También por separado, con `ES.srt`. Generador `scripts/g5g7_05_v01.py`. |
+| `revisiones/05-G4-v02/05-G4-Living-v02.mp4` | G4 aprobado el 19/12, tele apagada. 2 s. Generador `scripts/g4_05_v02.py`. |
+| `revisiones/05-G3-G4-v01/05-G3-G4-Casa-v01.mp4` | G3 aprobado el 19/12, G4 v01 descartado. 4 s. También por separado. Generador `scripts/g3g4_05_v01.py`. |
+| `revisiones/05-G2-v01/05-G2-Hackeo-v01.mp4` | G2 aprobado el 19/12. 8 s. Generador `scripts/g2_05_v01.py`. |
+| `revisiones/05-G1-v01/05-G1-Camilla-v01.mp4` | G1 aprobado el 19/12. 3 s. Generador `scripts/g1_05_v01.py`. |
+| `revisiones/04C-B13-v01/04C-B13-Cierre-v01.mp4` | B13 aprobado el 19/12. 1 s. Generador `scripts/b13_04c_v01.py`. |
+| `revisiones/04C-B12-v01/04C-B12-Confesion-v01.mp4` | B12 aprobado el 19/12. 6 s. Generador `scripts/b12_04c_v01.py`. |
+| `revisiones/04C-B11-v01/04C-B11-Afiche-v01.mp4` | B11 aprobado el 19/12. 4 s. Generador `scripts/b11_04c_v01.py`. |
+| `revisiones/04C-B10-v01/04C-B10-Living-v01.mp4` | B10 aprobado el 19/12. 9 s. `04C-B10-con-voz-previa-v01.mp4` suma los 4 s de voz previos. Generador `scripts/b10_04c_v01.py`. |
+| `revisiones/04B-B1-v02/04B-B1-Intercom-Despertar-v02.mp4` | B1 aprobado el 19/12, con corte a I1 v01. 45 s, el arranque completo hasta I4. Generador `scripts/b1_04b_v02.py`. |
+| `revisiones/04B-B1-v01/04B-B1-Intercom-Despertar-v01.mp4` | B1 descartado por la sincronía de labios. Generador `scripts/b1_04b_v01.py`. |
+| `revisiones/04B-I1-v01/04B-I1-Despertar-Cafe-v01.mp4` | I1 aprobado el 19/12, con corte a B2 v02. 35 s. Generador `scripts/i1_04b_v01.py`. |
+| `revisiones/04B-B2-v02/04B-B2-Cafe-Canales-v02.mp4` | B2 con el café, aprobado el 19/12. Dibujo aprobado en `arte/B2/v02/`. Original de Google, prompt y consumo en la misma carpeta. `revisiones/04B-B2-v01/` quedó descartado. |
+| `revisiones/04B-B3-v01/04B-B3-Canales-Piano-v01.mp4` | B3 aprobado el 19/12, con corte directo a B4 v01. 28 s. Generador `scripts/b3_04b_v01.py`. |
+| `revisiones/04B-I2-v01/` | ⚫ I2 descartado por Marco. La toma de costado está de más. |
 | `revisiones/04B-I4-v01/04B-I4-Poses-Morrison-v01.mp4` | Prueba de poses con Morrison, sin inserto. Cambio en el cuadro 100 de 144. |
 | `arte/I4/v01/` | Poses 1 y 2 de Cristian en el bar, en revisión, e inserto de la púa v01 que no se usa. Incluye prompts y referencia del bar. Generador `scripts/i4_04b_v01.py`. |
 | `revisiones/04A-Sincronia-v02/` | Versión aprobada el 18/12 de I5 y B8 con la banda a unos 95 BPM y voz natural. Ensayo de 4 s, prueba de 14,75 s y oferta de 32,75 s. Pista Janis-B8-natural-v02.wav y correspondencia de cuadros en `origen.json`. Montaje local con `scripts/sincronia_04a_v02.py`. |
