@@ -1,0 +1,15 @@
+Modelo: bytedance/seedream-5-0-pro (AI/ML API), 2720x1536, 21/12/2026. v05.
+Toma 17 del Mashup. Marco pasó una captura de la morgue del juego (referencia-morgue-juego-marco.jpg) y pidió usarla como referencia: camillas bien separadas, con Cristian parado en el pasillo entre las dos; el cadáver de la izquierda con los pies asomando; fichas de metal al costado de cada camilla; cajonera numerada a la izquierda y parlante en la pared. Para el cuadro de partida, Cristian todavía está sentado en su camilla (la derecha, que en la captura está vacía) y el parlante no está hackeado (sin rayos).
+Imagen 1: captura del juego (lugar, disposición, encuadre, luz y paleta). Imagen 2: camilla-seedream-5-pro-v04.jpg (cómo se pinta y cómo está sentado Cristian). Imagen 3: cara de cine tono C.
+
+Paint the place of image 1 as a frame of the same animated film as image 2.
+
+LAYOUT, FRAMING, LIGHT AND PALETTE come from image 1, keep them faithfully: the same wide frontal view of the morgue; on the left the small window glowing warm orange, below it a wall of small numbered steel drawers, a wooden door, a small round wall speaker beside the electrical panels; at the back the four steel refrigerator doors; on the right the yellow alarm box with the red light, a small metal side table with papers, the big steel cold room door. Two steel gurneys on wheels, complete with legs and wheels on the floor, parallel with the head ends toward the refrigerator doors, standing FAR apart, with a wide empty aisle of floor in the middle of the frame between them, exactly as in image 1. Dim cold dark green light from the fluorescent tubes on the ceiling, deep green black shadows, wet worn tiled floor; the only warm light is the orange glow from the window spilling on the floor at the left. The wall speaker is quiet: no sparks, no red zigzags.
+
+LEFT GURNEY: a dead body lying on its back completely covered by a grey white sheet, the bare feet sticking out at the end, still. On the side rail of the left gurney a small metal frame holder with a white card, typed in black: "JUAN PÉREZ".
+
+RIGHT GURNEY: Cristian, the face in image 3 (messy dark hair, short stubble, NO glasses), the same man as in image 2, has just come back to life and sits up on this gurney, facing the camera, the sheet sliding into his lap, hands pressed on the mattress beside him, eyes open and dazed, brow tense, a quiet believable expression. Black suit torn at one knee and dusty, white shirt, loose thin black tie. On the side rail of the right gurney a small metal frame holder with a white card, typed in black: "CRISTIAN GUTIÉRREZ".
+
+PAINTING like image 2: hand painted 2D game cinematic, muted gouache, flat angular patches of color, hair and dark cloth in solid masses, a fine dark contour line that cuts the figures out, loose dry brush strokes, scratchy ragged edges. Believable proportions.
+
+No sparks, no blood, no gore, no glasses, no 3D, no photo. No other text than the two name cards and the small numbers on the drawers.

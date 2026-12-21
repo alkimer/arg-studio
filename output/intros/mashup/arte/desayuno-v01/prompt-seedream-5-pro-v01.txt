@@ -1,0 +1,16 @@
+Modelo: bytedance/seedream-5-0-pro (AI/ML API), 2720x1536, USD 0,105, job 01a298ee-d912-79e8-9329-31698b972b8e, 21/12/2026.
+Toma 6 del Mashup (desayuno, Kelin en la tele), estilo cartoon flow alk, con la receta aprobada del despertar v03.
+Imagen 1: toma6-original-cuadro1.png (cuadro 0 de intro-2.5_kelin_tv.mp4, composición). Imágenes 2 y 3: referencias de la guía, piano y bolsa. Imagen 4: duo-seedream-5-pro-v01.jpg. Imagen 5: cara de cine tono C. Imagen 6: la tele con Kelin del 12 oyentes (recorte de 04B-B2-Cuadro-con-Kelin-v02.png).
+Corrige lo marcado en la lista de tomas: sin anteojos, y café, taza y plato en vez de la cuchara que gotea al aire.
+
+Paint a NEW frame of the same animated film as images 2, 3 and 4. It must look like it was painted by the same hand on the same day.
+
+STYLE comes only from images 2, 3 and 4, copy it exactly: hand painted 2D game cinematic, muted gouache; flat angular patches of color with two or three values per object; hair and dark cloth melt into solid blue black or green black masses with almost no drawing inside; one strong low raking morning sunlight, pale cream and warm peach, thrown in big patches with sharp cut edges and long graphic shadows; a thin bright broken rim of warm light on hair, ear, nose, shoulder and fingers that appears and stops; a fine dark contour line that cuts the figure out, like the men in image 4; loose dry brush strokes that overshoot the shapes, scratchy ragged edges; thin tangled lines of cables, papers, dishes and clutter in a worn kitchen; detailed background, calm figure. Cold grey blue and teal shadows against warm cream, ochre and peach light. Believable proportions, not cartoonish. Slightly tilted camera, nothing straight.
+
+COMPOSITION comes from image 1, keep it: over the shoulder shot from behind and to the right of a man at a small kitchen counter, his head and shoulder large on the right, in profile looking left at a television on the counter at the back left. A shallow depth of field: the man sharp, the TV a little soft.
+
+The man is Cristian, the man on the left in image 4 and the face in image 5: messy dark hair, short stubble, tired face, NO glasses. He wears a worn dark blue plaid flannel shirt. Morning breakfast: he holds a chipped white coffee mug near his chin with one hand, steam rising; in front of him on the counter a plate with a half eaten toast, a spoon resting in the mug or on the plate, crumbs, a jar. He stares at the TV, bored and dejected, half awake.
+
+The TV shows image 6: Kelin Duma, a blond pop star with a mullet, black sunglasses, open shiny black jacket with silver chains, holding a microphone, on a blue studio background, with a lower third banner "LIVE" and "KELIN DUMA ANNOUNCES NEW SINGLE". The TV glow is cool blue, the only cool light source; the warm sun comes from a window on the right behind him and cuts a hard peach stripe across the counter, his shoulder and the wall.
+
+No glasses on Cristian, no dripping spoon in the air, no smooth digital painting, no neon colors, no thick even comic outline around everything, no strand by strand hair, no anime, no 3D, no photo. Only the text on the TV banner. No other text.

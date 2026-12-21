@@ -1,0 +1,19 @@
+Hand-painted 2D animated film shot, 16:9, in the exact visual style of the piano street reference image: visible gouache brushwork, thin broken line accents, broad simplified planes of shadow, muted cinematic palette, deep soft shadows, a thin warm rim light on hair and shoulders, slightly soft painted background with depth. The face mostly in shade with only a few lit planes. Natural adult proportions. Use the piano image only for style: no street, no piano, no earphones.
+
+SCENE: inside a hospital morgue, close shot of one man at a wall intercom. On the right half of the frame, an old green metal intercom box with a round-hole speaker grille, one yellow button labeled SPEAK and one blue button labeled READY. Behind him, a dark green metal door.
+
+CHARACTER: Cristian, the man from the character sheet. Exactly that face: 44 years old, tired and handsome, messy dark brown hair with loose strands over the forehead, thick eyebrows, half-lidded brown eyes, very short stubble, natural skin tone. Black suit jacket, cream shirt with open collar, loose dark tie. He is on the left half of the frame, turned three quarters toward the right, head and shoulders visible, his index finger holding down the yellow button during the whole shot.
+
+ACTION: he leans slightly toward the intercom and answers right away, offended, defending his band with hurt pride. Eyebrows raised toward the center, a small lift of the chin on the word "twelve". After the line he closes his mouth and holds the look at the intercom, a little less sure of himself. One blink.
+
+DIALOGUE: only Cristian speaks. In a warm, slightly hoarse American English male voice, indignant but not shouting, he says exactly: "Hey! We had twelve monthly listeners." Then he is silent, mouth closed, until the end of the shot.
+
+He looks at the intercom, never at the camera.
+
+CAMERA: completely static, eye level, no zoom, no cuts.
+
+LIGHT: cold green-teal morgue light, restrained but with the face clearly readable. Skin tone natural, not orange.
+
+SOUND: his voice, close and natural, a faint electrical hum. No music.
+
+Avoid: subtitles, captions, any other text, extra people, extra fingers, bright saturated green, thick comic outlines, glossy skin, anime look, photorealism, 3D look, changes of face or clothes during the shot.

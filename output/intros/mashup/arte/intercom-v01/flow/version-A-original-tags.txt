@@ -1,0 +1,27 @@
+Hand-painted 2D animated film shot, 16:9, in the exact visual style of the piano street reference image: visible gouache brushwork, thin broken line accents, broad simplified planes of shadow, muted cinematic palette, deep soft shadows, a thin warm rim light on hair and shoulders, slightly soft painted background with depth. Faces mostly in shade with only a few lit planes. Natural adult proportions. Use the piano image only for style: no street, no piano, no earphones.
+
+SCENE: one single continuous shot with a split composition, showing both sides of one wall at a hospital morgue door. The corner of the wall stands in the center of the frame and separates the two men, who cannot see each other. On each side of the corner there is the same old green metal intercom box with a round-hole speaker grille, one yellow button labeled SPEAK and one blue button labeled READY. Above the right intercom, a small metal plate reads MORGUE.
+
+LEFT SIDE, inside the morgue: @Cristian, exactly as in his character reference: 44 years old, tired and handsome, messy dark brown hair with loose strands over the forehead, thick eyebrows, half-lidded brown eyes, very short stubble, natural skin tone. Black suit jacket, cream shirt with open collar, loose dark tie. Head and shoulders, turned toward the right, facing his intercom. Behind him, a dark green metal door.
+
+RIGHT SIDE, in the corridor: @Driver, exactly as in his character reference: an ambulance driver, heavy-set man in his fifties, big brown walrus moustache, thick eyebrows, brown hair combed back with grey sides, dark navy work shirt. Head and shoulders, turned toward the left, facing his intercom.
+
+They take turns. Only one mouth moves at a time.
+
+FIRST, @Driver on the RIGHT holds down his yellow button with his index finger and speaks, deadpan and mocking, in a deep, gravelly, dry American English voice. He says exactly: "You were dead, man. Clinically. Like your band's Spotify numbers." While he speaks, @Cristian on the left listens in silence with his mouth closed, and his eyebrows rise slowly, offended.
+
+THEN @Driver closes his mouth, takes his finger off the button and stays silent until the end.
+
+IMMEDIATELY AFTER, @Cristian on the LEFT presses his own yellow button with his index finger, leans slightly toward the intercom and answers with hurt pride, in a warm, slightly hoarse American English male voice, indignant but not shouting. He says exactly: "Hey! We had twelve monthly listeners." While he speaks, @Driver on the right listens with his mouth closed and raises one eyebrow.
+
+@Cristian closes his mouth and holds the look at the intercom, a little less sure of himself, until the end of the shot.
+
+Both men look at their intercoms, never at the camera.
+
+CAMERA: completely static, eye level, no zoom, no cuts.
+
+LIGHT: cold green-teal light on the left side, dim warm corridor light on the right side, both restrained but with the faces clearly readable. Skin tones natural, not orange.
+
+SOUND: both voices clear, a light intercom filter on @Driver's voice, a button click before each line, a faint electrical hum. No music.
+
+Avoid: both men talking at once, the wrong man speaking a line, subtitles, captions, any other text, extra people, extra hands or fingers, bright saturated green, thick comic outlines, glossy skin, anime look, photorealism, 3D look, changes of face or clothes during the shot.

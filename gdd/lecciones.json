@@ -1,5 +1,5 @@
 {
-  "ultimo_id": 9,
+  "ultimo_id": 11,
   "lecciones": [
     {
       "id": "L-001",
@@ -40,6 +40,22 @@
       "area": "unity y adventure creator",
       "que_paso": "Al armar por script la cutscene «Tanque: Wipi y mapa» de la estación se le agregó un ConstantID que quedó con id 0. El OnStart de la escena no tenía ConstantID, así que AC lo guardaba como 0 al salir; al volver, buscó el 0 y puso «Tanque: Wipi y mapa» como OnStart. La estación quedó con las dos mangueras, el chofer afuera, los objetos del mapa encendidos tapando los hotspots y nada respondía. Solo fallaba al volver a la escena, no en la primera visita.",
       "leccion": "Después de AddComponent<AC.ConstantID>() llamar siempre a AssignInitialValue() (el id automático lo pone el Inspector, no el código). Todo Cutscene: OnStart/OnLoad lleva su propio ConstantID (ya lo tienen las siete escenas). Al probar una escena, probar también salir y volver a entrar. Ver docs/UNITY_CLI_PARA_IAS.md, sección 7."
+    },
+    {
+      "id": "L-010",
+      "fecha": "2026-12-21",
+      "titulo": "Una imagen «en estilo cartoon flow alk» sin compararla con lo aprobado",
+      "area": "herramientas de IA",
+      "que_paso": "Para la toma 5 del Mashup se pasó el despertar al estilo ALK tres veces. La v01 usó como guía el intercom v08 y salió saturada, turquesa y de dibujo animado; la v02 copió el duo v01 pero quedó chata, sin la luz cálida dura ni el contorno. Recién la v03, con las referencias originales (piano y bolsa) más el duo v01, la aprobó Marco.",
+      "leccion": "Antes de mostrar una imagen en este estilo, ponerla al lado de duo-seedream-5-pro-v01.jpg y despertar-seedream-5-pro-v03.jpg, recorrer la lista de output/intros/mashup/arte/estilo-cartoon-flow-alk/GUIA.md (luz cálida dura de un lado contra sombras frías, contorno fino, filo de luz, proporciones creíbles, manchas planas, fondo cargado, paleta corta) y correr output/intros/mashup/scripts/medir_estilo_alk.py. Pedirla con el duo v01 y dos referencias de la guía como estilo, no con una sola imagen generada."
+    },
+    {
+      "id": "L-011",
+      "fecha": "2026-12-21",
+      "titulo": "Mostrar una imagen generada sin revisar el cuerpo ampliado",
+      "area": "herramientas de IA",
+      "que_paso": "En la toma 17 del Mashup (Cristian revive en la camilla) se mostró la v06 revisando el lugar, la disposición y las fichas, pero no el cuerpo: Cristian tenía las piernas cortadas (muslos que terminaban en la rodilla, sin pantorrillas ni pies). Lo vio Marco.",
+      "leccion": "Antes de mostrar una imagen con personas, ampliar cada figura (recortar y mirar) y contar: cabeza, dos brazos y manos con cinco dedos, dos piernas enteras con pies, ropa continua; y chequear que la pose tenga sentido con el objeto (en qué punta de la camilla está la cadera, hacia dónde van las piernas). Recién después mostrarla."
     }
   ]
 }

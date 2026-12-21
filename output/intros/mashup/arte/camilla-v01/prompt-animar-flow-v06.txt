@@ -1,0 +1,13 @@
+Toma 17 del Mashup: Cristian revive y se levanta de la camilla. Para Google Flow (Veo) con PRIMER y ÚLTIMO cuadro:
+  primer cuadro: camilla-inicio-v01.png (los dos cuerpos acostados y tapados)
+  último cuadro: camilla-partida-v09.png (Cristian sentado en el borde, pies casi en el piso)
+4 s (si Flow da 5 u 8, mejor 5), 16:9, sin diálogo.
+v06: pedido de Marco, Flow no puede arrancar con Cristian ya sentado. Los v01 a v05 quedan ⚫.
+
+Animate between these two painted frames as a 2D hand painted animated film shot. Keep the art style, the layout, the light, the colors and the camera exactly as in both images: same gouache texture, same dim cold green fluorescent light, same warm orange glow from the small window on the left. Locked camera, no zoom, no camera move, no cuts.
+
+Two corpses lie covered by white sheets on two gurneys. The body on the left gurney, with its bare feet sticking out, never moves during the whole shot. For a moment everything is still and silent. Then the fluorescent tube flickers, and the body on the right gurney suddenly gasps: the sheet over its chest rises with a deep breath, and the man sits up abruptly, the sheet sliding off his head and down his body. He is dazed and confused, blinks, and looks at the covered body on the other gurney. He slowly swings his legs over the left edge of his gurney toward the aisle, the sheet falling across his thigh, and ends sitting on the edge of the gurney with his bare feet just above the cold wet floor, one hand on his knee, staring at the other body, exactly as in the last frame.
+
+Sound: silence and the buzz of the fluorescent tube, then one sharp gasp of breath, the rustle of the sheet, the creak of the metal gurney, a low hum of the refrigerators. No music, no speech, no words.
+
+No camera cuts, no new characters, the left body never moves, no change of clothes or face, no shoes, no text, no subtitles, no glasses.

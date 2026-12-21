@@ -1,0 +1,10 @@
+Modelo: bytedance/seedream-5-0-pro (AI/ML API), 2720x1536, 21/12/2026. Cuadro inicial v02.
+Toma 17 del Mashup. Marco sobre el inicio v01: no se tienen que ver las manos, y lo que asoma de Cristian son sus zapatos, porque tiene puesto el traje roto y los zapatos. Juan Pérez sigue con los pies descalzos.
+Imagen 1: camilla-inicio-seedream-5-pro-v01.jpg (base).
+
+Repaint image 1 keeping EVERYTHING exactly the same (camera, framing, room, light, palette, both gurneys, the left body with its bare feet, the two name cards, the painting style). Change only the covered body on the right gurney:
+
+1. No hands, no arms and no skin are visible on the right body: the white sheet covers it completely from the head to the ankles, the arms lie under the sheet along the sides of the body, only their soft shape shows through the cloth.
+2. At the near end of the right gurney, what sticks out from under the sheet is a pair of worn black leather dress shoes, toes up, with a strip of dark suit trousers above them: the dead man is dressed in a suit and shoes. No bare feet on the right gurney.
+
+No other change. No blood, no 3D, no photo. No other text than the two name cards and the numbers on the drawers.

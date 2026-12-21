@@ -1,0 +1,11 @@
+Modelo: bytedance/seedream-5-0-pro (AI/ML API), 2720x1536, 21/12/2026. v09.
+Toma 17 del Mashup. ⚫ La v08 (USD 0,093, job 01a299a3-9ed9-7477-a5bc-e55fc16ff0b1) repitió el problema de la v07: camilla de Cristian casi cuadrada y pies pegados al cuerpo; con el encuadre de frente el modelo no estira las piernas. v09 cambia la pose: sentado de costado en el borde de la camilla, piernas colgando hacia el pasillo (el gesto de levantarse que pidió Marco).
+Imagen 1: camilla-seedream-5-pro-v06.jpg (base). Imagen 2: cara de cine tono C.
+
+Repaint image 1 keeping the room, the camera, the light, the palette, BOTH gurneys exactly as they are (same size, place and shape), the left gurney with the covered body and its bare feet, the two name cards and the painting style exactly the same. Change only the man on the right gurney:
+
+He has just come back to life and is getting off his gurney: he sits SIDEWAYS on the LEFT edge of the right gurney, the edge that faces the empty aisle between the two gurneys, his body turned three quarters toward the camera and the aisle. His two whole legs hang down over the side of the gurney into the aisle, knees bent at the edge of the mattress, shins hanging down, his two bare feet just above the wet floor, about to touch it. Black suit trousers, one torn at the knee. The white sheet has slipped off him and hangs from the gurney, partly draped over his thigh. One hand grips the edge of the mattress beside his hip, the other rests on his knee. He looks toward the covered body on the other gurney, dazed and confused, eyes open, brow tense, a quiet believable expression. Complete believable anatomy: two arms, two hands with five fingers, two full legs from hip to knee to foot, the legs as long as a real man's.
+
+Same face as image 2 (messy dark hair, short stubble, no glasses). Same black suit jacket, white shirt, loose thin black tie.
+
+No other change. No blood, no glasses, no 3D, no photo. No other text than the two name cards and the numbers on the drawers.

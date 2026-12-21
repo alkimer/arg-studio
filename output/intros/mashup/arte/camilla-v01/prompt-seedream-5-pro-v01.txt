@@ -1,0 +1,16 @@
+Modelo: bytedance/seedream-5-0-pro (AI/ML API), 2720x1536, 21/12/2026.
+Toma 17 del Mashup (Cristian revive en la camilla de la morgue), estilo cartoon flow alk, con la receta aprobada del despertar v03.
+Imagen 1: toma17-original-cuadro63.jpg (la morgue del juego, para el lugar). Imágenes 2 y 3: referencias de la guía, piano y bolsa. Imagen 4: duo-seedream-5-pro-v01.jpg. Imagen 5: cara de cine tono C.
+Pedido de Marco: la toma original no le gusta (la sábana sube como cortina y Cristian queda rígido). Plano más cerca, Cristian se incorpora de golpe.
+
+Paint a NEW frame of the same animated film as images 2, 3 and 4. It must look like it was painted by the same hand on the same day.
+
+STYLE comes only from images 2, 3 and 4, copy it exactly: hand painted 2D game cinematic, muted gouache; flat angular patches of color with two or three values per object; hair and dark cloth melt into solid blue black or green black masses with almost no drawing inside; one strong low raking light, pale cream and warm peach, thrown in big patches with sharp cut edges and long graphic shadows; a thin bright broken rim of warm light on hair, ear, nose, shoulder and fingers that appears and stops; a fine dark contour line that cuts the figure out, like the men in image 4; loose dry brush strokes that overshoot the shapes, scratchy ragged edges; detailed worn background, calm composition. Cold grey blue and teal shadows against warm cream, ochre and peach light. Believable proportions, not cartoonish. Slightly tilted camera, nothing straight.
+
+PLACE comes from image 1: an old cold municipal morgue with a wall of steel refrigerator doors, cracked green tiles, a red alarm box on the wall, a second body under a sheet on another gurney in the background, cables and a metal side table. Same place, but a closer, lower camera.
+
+ACTION: medium shot, camera low beside a steel gurney, three quarter view. Cristian, the man on the left in image 4 and the face in image 5 (messy dark hair, short stubble, NO glasses), has just come back to life: he jolts upright to sitting on the gurney, gasping, eyes wide open, one hand gripping the edge of the gurney, the white sheet sliding off his chest and falling in heavy folds over his legs and to the floor. A paper toe tag hangs from a string on his ankle. He wears a dark suit with white shirt and a loose thin tie, the suit torn at the shoulder and dusty, like after a piano fell on him.
+
+LIGHT: the warm low sun enters from a high small barred window on the left and cuts one hard peach stripe across his face, chest and the sheet, with the bar shadows on the wall; everything else is cold teal grey fluorescent gloom.
+
+No glasses, no blood, no gore, no smooth digital painting, no neon colors, no thick even comic outline around everything, no strand by strand hair, no anime, no 3D, no photo. No text.

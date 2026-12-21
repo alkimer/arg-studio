@@ -10,7 +10,7 @@
 | **Exports** | `~/Documents/BlenderProjects/exports/mashup/` |
 | **Scripts de montaje** | `output/intros/mashup/scripts/` |
 
-Sin .blend todavía: guardalo en la carpeta de Blender con el nombre de la variante.
+Vigente: `mashup - borrador 04.blend`, en revisión.
 
 ## Para qué es
 

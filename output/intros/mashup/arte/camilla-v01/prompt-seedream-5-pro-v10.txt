@@ -1,0 +1,5 @@
+Modelo: bytedance/seedream-5-0-pro (AI/ML API), 2720x1536, 21/12/2026. v10 (último cuadro).
+Toma 17 del Mashup. La v09 tenía a Cristian descalzo; Marco: tiene el traje roto y los zapatos puestos. v10 solo le pone zapatos y medias oscuras, para coincidir con el cuadro inicial v02.
+Imagen 1: camilla-seedream-5-pro-v09.jpg (base).
+
+Repaint image 1 keeping EVERYTHING exactly the same (camera, framing, room, light, palette, both gurneys, the left body with its bare feet, the two name cards, the man's pose, face, hands, suit and the sheet, the painting style). Change only the man's feet: he is NOT barefoot, he wears dark socks and worn black leather dress shoes, the shoes just above the wet floor in the same place where his bare feet were. The trousers reach down to the shoes. No other change. No blood, no 3D, no photo. No other text than the two name cards and the numbers on the drawers.

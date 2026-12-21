@@ -1,0 +1,12 @@
+Modelo: bytedance/seedream-5-0-pro (AI/ML API), 2720x1536, USD 0,096, job 01a298cb-7df1-7540-996d-50da37c3e05f, 21/12/2026.
+Imagen 1: primer cuadro de la toma 5 (04B-B1-Intercom-Despertar-v02.mp4, cuadro 240) -> toma5-original-cuadro1.png
+Imagen 2: estilo ALK, arte/intercom-v02/intercom-partida-v08.png
+Imagen 3: cara de cine aprobada, arte/cristian-cine/Cristian-cine-44-tono-C-natural-calida-v02.png
+
+Repaint image 1 in the exact painting style of image 2. Keep the composition of image 1: low close-up of a man asleep in bed, face turned toward camera and resting on a light blue pillow, a blue blanket in the left foreground, a phone standing on the right showing "7:30", "Playing", "KELIN DUMA" and a glowing teal sound wave, a dark messy bedroom behind, the blurred wooden edge of a nightstand at the bottom. Eyes closed, mouth slightly open, tired.
+
+The man is the one in image 3: same face, short dark hair, short stubble, warm natural skin. Not a thick beard, not brown hair, no glasses.
+
+Style of image 2: hand painted 2D game cinematic frame, muted gouache texture, flat angular patches of color with two or three values per object, deep blue green blacks that swallow the hair and the corners of the room, one strong pale cream light in large hard edged patches across the pillow and his cheek, a thin broken rim of light on hair, nose and ear, face in warm shadow with very little detail, hair as one dark mass with loose strands only on the edge, dry brush and scratches, fine tangled lines of a phone cable and loose papers in the background, slightly tilted camera, nothing straight. Short palette: green grey and teal shadows against cream and ochre, the teal glow of the phone as the only accent.
+
+No outlines around everything, no strand by strand hair, no pores, no 3D, no anime, no photo. Only the text on the phone screen. No other text.

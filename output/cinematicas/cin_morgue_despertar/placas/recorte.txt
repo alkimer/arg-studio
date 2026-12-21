@@ -1,0 +1,1 @@
+Recorte 4:3 sobre la placa 4K: x=648 y=134 w=2544 h=1908

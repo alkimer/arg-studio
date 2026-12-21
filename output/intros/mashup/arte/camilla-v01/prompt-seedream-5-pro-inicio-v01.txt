@@ -1,0 +1,9 @@
+Modelo: bytedance/seedream-5-0-pro (AI/ML API), 2720x1536, 21/12/2026. Cuadro inicial v01.
+Toma 17 del Mashup. Pedido de Marco: Flow no puede arrancar con Cristian ya sentado; quiere dos referencias, primer cuadro con los dos cuerpos acostados y tapados, último cuadro levantándose (camilla-partida-v09.png). Este es el primer cuadro, hecho sobre la v09 para que la cámara y el lugar coincidan.
+Imagen 1: camilla-seedream-5-pro-v09.jpg (base).
+
+Repaint image 1 keeping EVERYTHING exactly the same: the camera, the framing, the room, the light, the palette, both gurneys in the same place, size and shape, the left gurney with the covered body and its bare feet, the two name cards, the painting style. Change only the right gurney:
+
+Nobody sits on the right gurney anymore. Instead a second dead body lies flat on its back on the right gurney, completely covered from head to feet by a white sheet, still, exactly like the body on the left gurney: the sheet shows the shape of the head at the far end near the refrigerator doors, the chest, the hands and the legs, and only the two bare feet stick out at the near end of the gurney, toes up. The sheet hangs a little over the sides. Both gurneys now look the same: two covered corpses lying side by side with the wide empty aisle between them.
+
+No person sitting or standing anywhere. No other change. No blood, no 3D, no photo. No other text than the two name cards and the numbers on the drawers.

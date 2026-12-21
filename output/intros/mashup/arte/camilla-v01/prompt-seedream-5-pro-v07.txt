@@ -1,0 +1,11 @@
+Modelo: bytedance/seedream-5-0-pro (AI/ML API), 2720x1536, 21/12/2026. v07.
+Toma 17 del Mashup. ⚫ La v06 tenía las piernas de Cristian cortadas (sentado en la punta de la camilla, muslos que terminan en la rodilla, sin pantorrillas ni pies); lo marcó Marco. v07 corrige solo eso sobre la v06: Cristian se incorpora desde la cabecera, con las piernas enteras estiradas bajo la sábana hacia la cámara y los pies al final, como Juan Pérez.
+Imagen 1: camilla-seedream-5-pro-v06.jpg (base). Imagen 2: cara de cine tono C.
+
+Repaint image 1 keeping EVERYTHING exactly the same (the room, the camera, the light, the palette, both gurneys, the left body with its feet, the two name cards, the painting style), and fix only the man on the right gurney, whose legs are cut off:
+
+He was lying on his back on the right gurney with his head at the far end, toward the refrigerator doors, and he has just sat up. So his hips are at the FAR half of the gurney, his upper body rises upright from there, and his two whole legs lie stretched straight out along the gurney toward the camera under the white sheet: thighs, knees, shins, and at the near end of the gurney his two bare feet stick out from under the sheet, toes up, like the dead body on the left gurney. The sheet has slid down from his chest to his waist. His hands press on the mattress beside his hips. Complete, believable anatomy, nothing cut off, the legs as long as a real man's.
+
+Same face as image 2 (messy dark hair, short stubble, no glasses), dazed, eyes open, brow tense, quiet believable expression. Same black suit jacket, white shirt, loose thin black tie.
+
+No other change. No blood, no glasses, no 3D, no photo. No other text than the two name cards and the numbers on the drawers.
