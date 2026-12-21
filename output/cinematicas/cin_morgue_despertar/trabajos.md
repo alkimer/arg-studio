@@ -31,9 +31,36 @@ posición donde arranca el gameplay. La versión para Google Flow quedó ⏸ pen
   las placas), con corrección de color y un poco de nitidez. Primera versión con «fantasma» de Cristian parado (tomaba
   fondo de la placa final) → corregido: el fondo nunca sale de la placa final.
 
+## v5: el haz de la música real (2026-12-21, pedido de Marco)
+«Que empiece la escena con un rayo o una luz con notas musicales que cae sobre la camilla, dando la idea de que vuelve
+a la vida; de fondo la música de Kelin Duma lejana, con eco, y luego cae el rayo.»
+- Notas y no rayos: en el juego los rayos rojos son Kelin y las notas de colores son la música real.
+- `efecto_haz.py` (dibujado, sin IA, 4K): 0,4 s quieto, el tubo parpadea, entra un haz dorado desde arriba sobre la camilla
+  derecha (0,9 s), caen 14 notas del sprite `item_sonido_animacion_realmusic` que se meten en la sábana con una chispa,
+  un pulso de luz recorre el cuerpo de los zapatos a la cabeza (2,4-3 s) y el haz se apaga (3,5 s). Sigue el v4
+  (sin 8 de sus 12 cuadros quietos). 250 cuadros, 10,42 s.
+- Audio (`audio/despertar_mezcla_v01.wav`): Kelin (`kelin_duma_parlante.mp3` desde 0,7 s, que es cuando arranca el video)
+  con pasa-bajos 650 Hz, eco triple y −11 dB, fundido de salida al final; sonido del haz (Stable Audio, USD 0,04,
+  `audio/sfx_haz_stable_audio_v01.wav`) a 0,92 s, y otra vez a −9 dB a 2,45 s para el pulso.
+- En el juego el parlante sigue sonando seco al 10 % durante el video (`MusicaHackeada.Baja`) y sube solo al terminar:
+  Kelin pasa de lejana a presente justo antes de «¿Qué es esa música exasperante?».
+- Total gastado en la cinemática: USD 0,56.
+
+## v6: más dramático (2026-12-21)
+Marco: «más dramático, que las luces titilen más; el efecto de sonido es horrible, hacelo con ElevenLabs; que el rayo dure
+por lo menos 2 s más». ⚫ v5 y su sonido Stable Audio.
+- `efecto_haz.py` v2: el tubo titila fuerte de 0,3 a 1,7 s (sala a oscuras al 28 %, fogonazos, chispazos) y sigue titilando
+  más suave mientras cae el haz; el haz entra a 1,5 s, también titila, y dura hasta 6 s (antes 0,9 a 3,5 s); caen 30 notas;
+  pulso más fuerte a 4,7-5,4 s. 310 cuadros, 12,92 s.
+- Sonido: ElevenLabs `eleven_text_to_sound_v3`, 7 s, 2 variantes (24 créditos del plan). Elegida la A (zumbido bajo y golpe
+  grande que crece a 1,0-1,4 s). En la mezcla (`audio/despertar_mezcla_v02.wav`): A desde 0,25 s, así el golpe cae con el haz;
+  latido = el golpe de A con pasa-bajos 180 Hz a 4,75 s; Kelin lejana con eco como en v5.
+- Detalle conocido: durante el negro del arranque (~0,6 s) el parlante suena a volumen normal y recién baja al 10 % cuando
+  el video empieza (MusicaHackeada mira VideoPlayer.isPlaying).
+
 ## Integración en Unity
-- `Assets/ARG2026/Cinematicas/cin_morgue_despertar.mp4` = `cin_morgue_despertar_v4.mp4`. Cambiar de versión = reemplazar ese archivo.
-- Morgue: GameObject `Cinematica_DespertarMorgue` (VideoPlayer CameraNearPlane sobre MainCamera, sin audio, ConstantID).
+- `Assets/ARG2026/Cinematicas/cin_morgue_despertar.mp4` = `cin_morgue_despertar_v6.mp4`. Cambiar de versión = reemplazar ese archivo.
+- Morgue: GameObject `Cinematica_DespertarMorgue` (VideoPlayer CameraNearPlane sobre MainCamera, ConstantID; desde v5 con audio → AudioSource propio + AC.Sound tipo SFX, `cin_morgue_despertar_audio.cs`).
 - `Cutscene: OnStart`: Engine: Play movie clip en el índice 2, dentro de la rama de primera vez (acción 0 = Variable: Check
   `CajonTexto`). No hay variable nueva: se ve solo la primera vez, antes de «¿Qué pasó? ¿Qué es esa música exasperante?».
 - Script reproducible e idempotente: `scripts/unity_eval/cin_morgue_despertar.cs`.

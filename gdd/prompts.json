@@ -7556,6 +7556,36 @@
       "imagenes": [
         "output/cinematicas/cin_morgue_despertar/miniatura_v3_cuadro100.png"
       ]
+    },
+    {
+      "id": "npc_tocho__morgue_despertar_sonido_del_haz_de_luz_c",
+      "fecha": "2026-12-21",
+      "etiqueta": "Morgue despertar: sonido del haz de luz con notas (v01)",
+      "herramienta": "AI/ML API",
+      "modelo": "stable-audio",
+      "parametros": "4 s. Audio: output/cinematicas/cin_morgue_despertar/audio/sfx_haz_stable_audio_v01.wav; mezcla output/cinematicas/cin_morgue_despertar/audio/despertar_mezcla_v01.wav (Kelin lejana con eco + haz ×2). Imagen = cuadro 62 del video v5 (efecto dibujado sin IA, efecto_haz.py)",
+      "prompt": "Magical cinematic sound effect, no drums, no voices: a warm golden beam of light descends from the sky. It starts with a soft rising shimmer of bells and a sustained electric guitar harmonic chord swelling with reverb, tiny sparkling chime notes falling one after another like musical notes raining down, then a deep soft impact whoosh with a warm glowing hum and a single gentle heartbeat thump at the end. Ethereal, hopeful, rock and roll magic.",
+      "estado": "generado",
+      "job": "01a29a0c-ebca-7aa2-b530-c6128aeb4d88",
+      "costo": "0.039",
+      "imagenes": [
+        "output/cinematicas/cin_morgue_despertar/miniatura_v5_haz.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__morgue_despertar_sonido_del_haz_v02_elev",
+      "fecha": "2026-12-21",
+      "etiqueta": "Morgue despertar: sonido del haz v02 (ElevenLabs, variante A elegida)",
+      "herramienta": "ElevenLabs",
+      "modelo": "eleven_text_to_sound_v3",
+      "parametros": "7 s, prompt_influence 0.3, 2 variantes (A y B, 12 créditos c/u con 50 % de descuento). Audio: output/cinematicas/cin_morgue_despertar/audio/sfx_haz_elevenlabs_a.mp3 (B: _b.mp3); mezcla output/cinematicas/cin_morgue_despertar/audio/despertar_mezcla_v02.wav. Imagen = cuadro 80 del video v6",
+      "prompt": "Cinematic supernatural resurrection. A broken fluorescent tube buzzes and stutters with sharp electric clicks, then a huge beam of holy light slams down with a deep thunder boom, a long rising roar and a massive distorted electric guitar power chord swelling in cathedral reverb, bright notes raining down, building intensity, ending in one deep heartbeat boom and a ringing hum. No voices.",
+      "estado": "generado",
+      "job": "flow qeJHl6rRqxPj7HoanKHj / IP62q7fEcKieX7diMmsK",
+      "costo": "0.0047",
+      "imagenes": [
+        "output/cinematicas/cin_morgue_despertar/miniatura_v6_haz.png"
+      ]
     }
   ],
   "npc_kelin_duma": [
