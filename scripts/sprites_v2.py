@@ -86,6 +86,13 @@ HABLA: dict[str, tuple[str, str, int, int, int]] = {
     # 2026-12-12: segundo clip de frente, más sutil (labios apenas, hombros con la respiración); se alterna con talk_D.
     # La cara del video no vuelve exacta a la pose del cuadro 1: se cierra con un fundido de 3 cuadros al primero.
     "talk_D_b": ("D", "cris_v2_talk_D2_minimax.mp4", 11, 97, 2, 3),
+    # 2026-12-21: clips por expresión (AC [expression:Nombre]; ver HablaAlAzar.grupos). El de una expresión
+    # suena solo cuando la línea la pide; sin token, Neutral. talk_D y talk_D_b quedan como «Contento».
+    # ~~pensativo (cris_v2_talk_D_pensativo_minimax.mp4) y neutral (…_neutral_…)~~ — descartados: sonreía y se reía
+    "talk_D_neutral": ("D", "cris_v2_talk_D_neutral2_minimax.mp4", 4, 156, 2),
+    "talk_D_desconcertado": ("D", "cris_v2_talk_D_desconcertado_minimax.mp4", 4, 156, 2),
+    "talk_D_fastidiado": ("D", "cris_v2_talk_D_fastidiado_minimax.mp4", 4, 156, 2),
+    "talk_D_pensativo": ("D", "cris_v2_talk_D_pensativo2_minimax.mp4", 4, 156, 2),
 }
 
 
