@@ -96,3 +96,7 @@ output/personajes/npc_tocho/idle_v2/diagonales_45/
 
 # Caché de prompts embebidos del visor: se rearma sola si falta.
 gdd/.cache_prompts_embebidos.json
+
+# Fotogramas sueltos de las grabaciones del juego (Unity → JPG): pesan GB y el video
+# armado (.mp4, por LFS) queda al lado. GitHub corta los push de más de 2 GB.
+output/**/grabacion/cuadros*/*.jpg
