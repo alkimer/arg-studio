@@ -14,7 +14,7 @@ Decisiones de Marco (23/12):
 - Cutscene en tiempo real, no video.
 - La versión del mashup es el corte corto: `reencuentro-juego-corto-v07.mp4` (antes v06), ver `output/intros/mashup/`.
 
-## Qué pasa (≈ 39 s, v03)
+## Qué pasa (≈ 39 s, v04)
 
 | t | Cristian | Papá | Wipi |
 |---|---|---|---|
@@ -22,7 +22,7 @@ Decisiones de Marco (23/12):
 | 2,0 | «Hey, Dad!» con su lipsync (`HablaHeyDad_DL`) | | |
 | 3,7 | | «Hey, son! Good to see you...» levantando la cabeza hacia Cristian, con una sonrisa; «Shh. Kelin's on.» vuelve a la tele y la señala; termina en su pose de siempre (`PapaMiraSenala`) | |
 | 8,6 | camina hasta Wipi y se agacha | | |
-| 16,7 | levanta la cabeza hacia ella | | arranca el reclamo: «You moved to Bahía Blanca. You took your guitars. You even took the extension cord. And you left me here.» |
+| 16,7 | levanta la cabeza hacia ella | | (v04: el cuerpo se mueve de corrido y solo se sincroniza la boca) arranca el reclamo: «You moved to Bahía Blanca. You took your guitars. You even took the extension cord. And you left me here.» |
 | 26,2 | la mira | | «No hard feelings! All green, bro!» |
 | 29,1 | el abrazo, 0,3 s después de la voz | | |
 | 33,0 | funde a negro; «This time, I'm coming with you.» entra a mitad del fundido | | |
@@ -64,7 +64,31 @@ Decisiones de Marco (23/12):
 
 ## Revisión
 
-### v03, 23/12/2026: `grabacion/reencuentro-casa-v03.mp4` (39,0 s)
+### v04, 23/12/2026: `grabacion/reencuentro-casa-v04.mp4` (39,0 s)
+Corrección de Marco a la v03: «Wipi al hablar hace como unos movimientos epilépticos con las manos ramas… ¿no podés
+sincronizar la boca nomás, pero que el cuerpo se mueva natural?».
+- **Causa:** el lipsync v02 (`output/intros/mashup/scripts/lipsync_wipi_v02.py`) elegía cuadros enteros del bucle de
+  hablar según la boca, y para eso iba y volvía (45-46-45-46, 4-5-6-5-4): en el reclamo, 32 vueltas de sentido, 24 de
+  ellas a menos de 6 cuadros de la anterior, y 11 saltos. Las ramas temblaban con la boca.
+- **Arreglo, sin gasto:** `output/intros/mashup/scripts/lipsync_wipi_v03.py`. El cuerpo recorre el bucle
+  `wipi_girada_izq_habla` de corrido, de a un cuadro, entre los cuadros 0 y 72 (el 73-75 son fundidos del empalme del
+  bucle y el 72→0 es un salto de pose; se evitan). Da la vuelta solo en las puntas o, muy pocas veces, donde el cuerpo
+  casi no se mueve. Solo la boca se pega encima, sacada de otro cuadro del bucle (±6) alineado sobre la cara con ECC
+  (≥ 0,8; si no alinea, queda la boca propia del cuadro). La máscara tapa las dos bocas enteras, la de abajo y la que se
+  pega, para que no queden dientes dobles. Arranque y final elegidos contra la pose del idle girado, medida con los
+  sprites ubicados por su pivote, como en el juego.
+- Reclamo: 215 cuadros, 4 vueltas, 0 saltos, 0 quietos; boca pegada en 111. «No hard feelings»: 66 cuadros, 1 vuelta,
+  0 saltos; boca pegada en 44. Correlación boca-voz del clip: 0,94 y 0,94.
+- En Unity: `scripts/unity_eval/importar_lipsync_wipi_v03.cs` importa `Characters/Wipi/Sprites/wipi_te_fuiste_v03/` y
+  `wipi_no_hard_feelings_v03/` con los ajustes de `wipi_girada_izq_habla` (248×384, pivote y PPU 191 iguales) y rearma
+  los clips de los estados `WipiTeFuiste` y `WipiNoHardFeelings`, con la misma duración: la cutscene no cambia de tiempos.
+- Revisado: verificar_bocas 0 problemas (Cristian 0,91, Papá 0,56, reclamo 0,78, «No hard feelings» 0,72); cada clip
+  arranca en el mismo cuadro que su voz, sin deriva (±0,02 s); empalmes idle↔hablar y hablar→abrazo mirados a tamaño
+  completo; tira de cuadros seguidos del juego sin temblor de ramas.
+- Ojo: `WipiNoHardFeelings` también lo usa el reencuentro corto del mashup. El `reencuentro-juego-corto-v07.mp4` ya
+  renderizado no cambia; si se vuelve a grabar, sale con el cuerpo nuevo.
+
+### v03 (superada por la v04), 23/12/2026: `grabacion/reencuentro-casa-v03.mp4` (39,0 s)
 Corrección de Marco a la v02: «el papá lo mira a Cristian, y luego señala la tele cuando dice lo de Kelin».
 - Video `videos/papa-mira-y-senala-kling-v01.mp4`: Kling 3 Pro por ElevenLabs, 5 s, con `papa_idle_00` del juego sobre
   verde como cuadro inicial y final (`claves/papa_inicio_verde.png/.json`). Prompt `prompts/papa-mira-y-senala-kling-v01.txt`,

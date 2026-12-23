@@ -1,9 +1,11 @@
 # INTRO-MASHUP · Estado de continuidad
 
-Fecha y hora: 2026-12-23 15:18:55 -0300
+Fecha y hora: 2026-12-23 16:16:40 -0300
 IA anterior: Claude Code
-Foco actual: la entrada de Cristian a su casa: el mashup usa el reencuentro corto v07 (aprobado) y la cutscene del juego va por la v03 (Papá mira a Cristian y señala la tele); el borrador 19 sigue vigente
-Próximo paso inmediato: que Marco mire la cutscene v03 y diga en qué segundo oye el «But» de Wipi; armar el borrador 20 con reencuentro-juego-corto-v07.mp4 en lugar del clip de Flow del B10
+Foco actual: la entrada de Cristian a su casa: el mashup usa el reencuentro corto v07 (aprobado) y la cutscene del juego va por la v04 (Papá mira a Cristian y señala la tele; Wipi mueve el cuerpo de corrido y solo se sincroniza la boca); el borrador 19 sigue vigente
+Próximo paso inmediato: que Marco mire la cutscene v04 y diga en qué segundo oye el «But» de Wipi; armar el borrador 20 con reencuentro-juego-corto-v07.mp4 en lugar del clip de Flow del B10
+
+**23/12/2026 · Claude Code · Cutscene del juego v04: Wipi mueve el cuerpo de corrido y solo se sincroniza la boca.** 🟡 Propuesto. Marco sobre la v03: «está mucho mejor, sin embargo Wipi al hablar hace como unos movimientos epilépticos con las manos ramas… ¿no podés sincronizar la boca nomás pero que el cuerpo se mueva natural?». Causa: el lipsync v02 de Wipi elegía cuadros enteros e iba y venía entre vecinos. ✅ `output/intros/mashup/scripts/lipsync_wipi_v03.py`: cuerpo de corrido sobre el bucle de hablar (sin los cuadros fundidos 73-75), boca pegada de otro cuadro alineado. Clips `WipiTeFuiste` y `WipiNoHardFeelings` rearmados en Unity con la misma duración; `output/cinematicas/cin_casa_reencuentro/grabacion/reencuentro-casa-v04.mp4` (39,0 s), verificación en su `trabajos.md` (verificar_bocas: 0 problemas). Sin gasto. ⚫ La cutscene v03 queda superada. ⏳ Sigue pendiente el «But».
 
 **23/12/2026 · Claude Code · Cutscene del juego v03: Papá mira a Cristian y señala la tele.** 🟡 Propuesto. Marco aprobó el corto v07 («está bien») y pidió para la cutscene: «el papá lo mira a Cristian, y luego señala la tele cuando dice lo de Kelin» y «Wipi, a diferencia de la versión juego corto, dice BUT no hard feelings bro». ✅ Papá: Kling 3 Pro por ElevenLabs desde `papa_idle_00` (USD 0,68, a la primera); boca sincronizada acá, gratis, con las bocas del mismo clip (HeyGen por AI/ML API no corrió por saldo). Clip `PapaMiraSenala` en Unity; `output/cinematicas/cin_casa_reencuentro/grabacion/reencuentro-casa-v03.mp4` (39,0 s), detalle y verificación en su `trabajos.md` (verificar_bocas: 0 problemas). ⏳ El «But»: no aparece en el audio de la v02 ni en Unity (Wipi1273.wav es el mismo de la v07 y arranca en «No»); falta que Marco diga en qué segundo lo oye. ⚫ La cutscene v02 queda superada.
 
