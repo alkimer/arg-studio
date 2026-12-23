@@ -1,0 +1,9 @@
+2D animation for a hand-painted point-and-click adventure game, on a flat pure chroma-green background (#00FF00) that never changes.
+
+The character is exactly the young man from the first frame: messy black curly hair, smooth clean-shaven face with a soft jaw and a small closed-mouth smile, worn black suit jacket and trousers, white shirt with open collar, thin black tie with a silver clip, black belt, black leather shoes, one torn hole at his right knee. He is turned three-quarters toward the lower right of the screen.
+
+Action: he stands relaxed for half a second, then calmly and naturally crouches down, bending both knees deeply until he is squatting low on the balls of his feet, heels slightly raised. His back rounds a little and his forearms come to rest loosely on top of his knees, hands relaxed. As he lowers, his head turns gently to the lower right and tilts down, looking warmly at a small potted plant friend standing on the floor beside him (not shown). Then he settles and stays still in the crouch, breathing softly, until the end. Realistic weight and balance, smooth unhurried motion. His shoes stay planted on exactly the same spot the whole time.
+
+Camera: static locked-off full-body shot, no zoom, no pan, no tilt, no cut. The whole figure stays inside the frame.
+
+Style: keep exactly the hand-painted illustration of the first frame, same line work, same colors, same flat even lighting, same face proportions in every frame. No shadow on the background, no floor.

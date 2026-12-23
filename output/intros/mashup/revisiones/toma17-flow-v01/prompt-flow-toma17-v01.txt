@@ -1,0 +1,7 @@
+Toma 17 · Cristian revive en la camilla · para Google Flow (22/12/2026)
+Start frame: toma17-inicio-tapado-16x9.png   (Cristian tapado con la sábana, asoman los zapatos)
+End frame:   toma17-final-cristian-parado-16x9.png   (la placa exacta del juego: Cristian parado frente a las heladeras)
+Ingrediente: @Cristian = output/personajes/npc_tocho/model_sheet/cristian_model_sheet_v2a.png (traje roto: rodilla y omóplato derechos)
+Duración: 8 s · 16:9 · sin diálogo
+
+Hand painted 2D animated film. The painted style of the first frame stays exactly the same for the whole shot. Static camera, no zoom, no cut. A cold green morgue at night, the fluorescent tube on the ceiling flickers. On the right stretcher a body lies under a white sheet, only the black shoes show. A warm golden light falls from above onto the stretcher. The sheet moves, @Cristian takes a deep breath, pulls the sheet off, sits up slowly, swings his legs down and stands up next to the stretcher, confused and amazed to be alive. He walks one step to the center and stays still in the exact pose of the last frame, looking ahead with a soft smile. The left stretcher with the other body never moves. No music, no voices.

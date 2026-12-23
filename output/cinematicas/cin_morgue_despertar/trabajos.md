@@ -59,7 +59,7 @@ por lo menos 2 s más». ⚫ v5 y su sonido Stable Audio.
   el video empieza (MusicaHackeada mira VideoPlayer.isPlaying).
 
 ## Integración en Unity
-- `Assets/ARG2026/Cinematicas/cin_morgue_despertar.mp4` = `cin_morgue_despertar_v6.mp4`. Cambiar de versión = reemplazar ese archivo.
+- `Assets/ARG2026/Cinematicas/cin_morgue_despertar.mp4` = `cin_morgue_despertar_v8.mp4` desde el 22/12/2026 (antes v6, después v7). Cambiar de versión = reemplazar ese archivo.
 - Morgue: GameObject `Cinematica_DespertarMorgue` (VideoPlayer CameraNearPlane sobre MainCamera, ConstantID; desde v5 con audio → AudioSource propio + AC.Sound tipo SFX, `cin_morgue_despertar_audio.cs`).
 - `Cutscene: OnStart`: Engine: Play movie clip en el índice 2, dentro de la rama de primera vez (acción 0 = Variable: Check
   `CajonTexto`). No hay variable nueva: se ve solo la primera vez, antes de «¿Qué pasó? ¿Qué es esa música exasperante?».
@@ -74,3 +74,21 @@ por lo menos 2 s más». ⚫ v5 y su sonido Stable Audio.
 ## Pendiente
 - Sin sonido (sábana, respiración): se puede sumar con un Sound: Play en paralelo.
 - Para la intro Mashup, esta misma pieza puede reemplazar la toma 17.
+
+## v7 (21/12/2026) — franjas negras fijas, y a la intro Mashup
+La v6 con las franjas negras de los costados y de arriba/abajo pintadas de negro (fuera del recorte 4:3 x=648 y=134 w=2544 h=1908): el destello del tubo las aclaraba a gris y parecía que el cuadro cambiaba de tamaño. Copiada a Unity (`Assets/ARG2026/Cinematicas/cin_morgue_despertar.mp4`). En 1080p es la toma 17 (G1) del borrador 09 de la intro Mashup: `output/intros/mashup/revisiones/toma17-unity-v01/G1-camilla-unity-v02.mp4`. Sin costo.
+
+## v8 (22/12/2026) — el despertar nuevo de la intro Mashup, en el juego
+Marco, sobre la toma 17 nueva de la Mashup (`output/intros/mashup/revisiones/toma17-flow-v01/toma17-haz-kling-veo-v03.mp4`): «ok, usala en
+el mashup y en el juego». ⚫ v7 (lo que se mueve venía del crudo MiniMax de 1024×768: se veía borroso y la cara rara).
+- `montar_v8.py` → `cin_morgue_despertar_v8.mp4`: 3840×2160, 356 cuadros, 14,83 s, franjas negras fijas fuera del 4:3 como la v7.
+  El haz (`efecto_haz.py`, 144 cuadros) sale en 4K nativo; después los cuadros de Kling 3 Pro + Veo 3.1 (1080p 16:9, desde el 40)
+  escalados a 2544×1431 en las filas 222-1653. Las franjas que el 16:9 no tiene (88 filas arriba, 389 abajo: techo y piso) salen
+  de la placa, corridas cuadro a cuadro al color del video (2 a 6 de 255) y con 32 filas de fundido en la costura; Cristian nunca llega ahí.
+  Fundido de 6 cuadros entre el haz y el video. El último cuadro es la placa del juego.
+- Sonido `audio/despertar_mezcla_v03.wav`: la misma mezcla de la v6 (Kelin lejana con eco, haz A de ElevenLabs, latido), estirada a
+  14,83 s; idéntica a la v02 hasta 11,5 s y el fundido de Kelin pasa a 13,5-14,83 s.
+- Copiada a Unity e importada: 356 cuadros, 14,83 s, 3840×2160, 1 pista de audio. Mismo asset (mismo .meta), sin tocar la escena.
+- Detalles conocidos: la camisa se abre un instante al pararse (~12 s) y la sábana desaparece al levantarla (~8,5 s).
+- Sin probar en Play: la escena Morgue tenía cambios sin guardar en el Editor y no se entró en Play.
+- Costo: el de la toma 17 de la Mashup (12.993 créditos de ElevenLabs ≈ USD 2,60); el montaje para el juego, sin costo.

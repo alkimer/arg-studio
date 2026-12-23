@@ -1,0 +1,69 @@
+Prompts para Google Flow · Reencuentro en la casa de los padres · v03 (21/12/2026)
+Decisión de Marco (21/12): dos animaciones. Juego: la primera vez que Cristian entra a la casa van las dos. Intro mashup: solo la animación 2, desde que está en cuclillas hablando con Wipi.
+Un clip por persona que habla (Flow cruza las voces si hablan dos). Las voces de Flow se reemplazan después en ElevenLabs: Wipi = Andre (voces.json); Papá = prueba pendiente; Cristian = voces.json.
+
+Ingredientes:
+  @Cristian = output/personajes/npc_tocho/model_sheet/cristian_model_sheet_v2a.png
+  @Wipi     = output/personajes/npc_wip/referencias/wipi-cuerpo-entero-repintado.png
+  @Papa     = output/personajes/npc_papa_cristian/referencias/papa-cristian-character-sheet.png
+
+Cuadros (carpeta output/intros/mashup/arte/reencuentro-wipi-v03-papa/):
+  A = reencuentro-entrada-papa-seedream-5-5-v02.png
+  B = PENDIENTE: Cristian abraza a Papá en el sillón (sin créditos en ElevenLabs al generarlo)
+  C = reencuentro-cuclillas-papa-seedream-5-5-v01.png
+  D = reencuentro-abrazo-wipi-papa-seedream-5-5-v01.png
+
+Lo que va en todos los clips: Hand painted 2D animated film, the painted style of the first frame stays exactly the same the whole shot. Static camera. The room never changes. The fire flickers. The TV keeps playing the glossy pop music video with its cold bluish light. @Cristian wears his worn black suit torn at the right knee and over the right shoulder blade, exactly as in the frames. @Papa never takes his eyes off the TV. No music, no text on screen.
+
+════ ANIMACIÓN 1 · Papá (solo juego) ════
+CLIP 1A · cuadro inicial A → cuadro final B · habla solo @Cristian
+@Cristian closes the front door behind him and sees @Papa in the armchair. A tired, tender smile. He walks over to him and says, warmly: "Hey, Dad!" He leans down over the armchair and hugs @Papa from the side. @Papa stays seated, eyes on the TV. @Wipi watches from its pot by the fireplace, silent.
+
+CLIP 1B · cuadro inicial B → cuadro final B · habla solo @Papa
+@Papa, still hugged and still looking at the TV, pats @Cristian's back and says with a faint distracted smile: "Hey, son! Good to see you..." Then, hushed, lifting a finger: "Shh. Kelin's on." @Cristian lets go slowly, a little hurt, and stands up.
+
+CLIP 1C · cuadro inicial B → cuadro final C · sin diálogo
+@Cristian looks at @Papa for a second, sighs, turns around and sees @Wipi by the fireplace. His face lights up. He walks to the pot and crouches down in front of @Wipi, face to face. @Papa keeps watching the TV.
+
+════ ANIMACIÓN 2 · Wipi (juego e intro mashup) · vigente v02 (22/12/2026) ════
+Cadena de cuadros: C → C → C → D, y corte a primer plano E → E. Cada clip arranca en el cuadro con que termina el anterior.
+  C = reencuentro-cuclillas-papa-seedream-5-5-v01.png
+  D = reencuentro-abrazo-wipi-papa-seedream-5-5-v01.png
+  E = reencuentro-abrazo-wipi-primer-plano-recorte-v01.png (recorte de D a 1920x1080; el corte de plano general a primer plano no salta)
+Ingredientes 2A–2C: @Cristian, @Wipi, @Papa. En 2D solo @Cristian y @Wipi.
+⚫ v01: terminaba en el abrazo con «All green, bro!» y faltaba «This time, I'm coming with you», que está en la toma aprobada de Wipi (Marco, 22/12).
+
+CLIP 2A · start C → end C · only Wipi speaks
+Hand painted 2D animated film. The painted style of the first frame stays exactly the same for the whole shot. Static camera, no zoom, no cut. The room never changes. Night, the fire flickers, the TV keeps playing a glossy pop music video with its cold bluish light.
+
+@Cristian stays crouched in front of @Wipi, face to face, in his worn black suit torn at the right knee. @Wipi looks him straight in the eye with a lazy, teasing half smile and speaks in a slow, low, raspy voice, gesturing with one leaf hand: "You moved to Bahía Blanca. You took your guitars. You even took the extension cord. And you left me here." @Cristian listens without speaking, a guilty little smile, eyes down for a moment, then back on @Wipi.
+
+In the background @Papa sits in the armchair and never takes his eyes off the TV. He does not speak.
+
+Only @Wipi speaks. The shot ends with both in the same position as the first frame. No music, no text on screen, no subtitles.
+
+⚫ CLIP 2B · descartado por Marco (22/12): sin el «I'm so sorry» de Cristian; Wipi pasa directo al «No hard feelings».
+CLIP 2B · start C → end C · only Cristian speaks
+Hand painted 2D animated film. The painted style of the first frame stays exactly the same for the whole shot. Static camera, no zoom, no cut. The room never changes. Night, the fire flickers, the TV keeps playing a glossy pop music video with its cold bluish light.
+
+@Cristian, still crouched face to face with @Wipi, rubs the back of his neck, looks at @Wipi with sincere regret and says softly: "I'm so sorry, bro. I really am." @Wipi listens in silence, looking at him, its teasing face slowly softening.
+
+In the background @Papa sits in the armchair and never takes his eyes off the TV. He does not speak.
+
+Only @Cristian speaks. The shot ends with both in the same position as the first frame. No music, no text on screen, no subtitles.
+
+CLIP 2C · start C → end D · only Wipi speaks
+Hand painted 2D animated film. The painted style of the first frame stays exactly the same for the whole shot. Static camera, no zoom, no cut. The room never changes. Night, the fire flickers, the TV keeps playing a glossy pop music video with its cold bluish light.
+
+@Wipi breaks into a wide, warm smile and says in a raspy voice: "No hard feelings! All green, bro!" @Cristian laughs softly, lowers one knee to the floor and they hug: @Wipi wraps both leaf arms around his neck, @Cristian holds the stem with one hand and the back of @Wipi's head with the other. Both close their eyes and smile. @Cristian has exactly two hands, @Wipi two leaf arms.
+
+In the background @Papa sits in the armchair and never takes his eyes off the TV, not noticing the hug. He does not speak.
+
+Only @Wipi speaks. No music, no text on screen, no subtitles.
+
+CLIP 2D · start E → end E · close shot · only Wipi speaks
+Hand painted 2D animated film. The painted style of the first frame stays exactly the same for the whole shot. Close shot. Very slow, gentle push-in of the camera, almost imperceptible. The background stays the same, softly lit by warm firelight.
+
+@Cristian and @Wipi hold their hug with eyes closed. After a moment @Wipi, still hugging him, says close to his ear in a low, raspy, playful voice: "This time, I'm coming with you." @Cristian smiles wider without opening his eyes, breathes out and gives @Wipi two soft pats on the back of the head. @Wipi squeezes his neck a little tighter with both leaf arms. @Cristian has exactly two hands, @Wipi two leaf arms. His jacket keeps the torn slashes over his right shoulder blade.
+
+Only @Wipi speaks. Only the soft crackle of the fire. No music, no text on screen, no subtitles.

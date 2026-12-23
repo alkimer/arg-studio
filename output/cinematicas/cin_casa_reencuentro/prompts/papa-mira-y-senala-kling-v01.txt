@@ -1,0 +1,15 @@
+2D animation for a hand-painted point-and-click adventure game, on a flat pure chroma-green background (#00FF00) that never changes.
+
+The character is exactly the old man from the first frame: about 70 years old, thin, short grey hair, lined face, dark brown ribbed zip-neck sweater, dark grey trousers, brown leather boots, sitting in the same worn brown leather armchair. He faces the right of the screen, watching a TV that is off-screen to the right.
+
+Action, 5 seconds, while he talks (his mouth moves as he speaks):
+0 to 1 s: he turns his head a little away from the viewer and lifts his chin to look up at his grown son, who is standing a few meters away, off-screen to the upper right, further back in the room. A small warm smile.
+1 to 2.5 s: he keeps looking up at his son, talking kindly.
+2.5 to 3 s: he turns his head back to the TV on the right.
+3 to 4.2 s: still looking at the TV, he lifts the hand closest to the viewer off his knee and points at the TV to the right with his index finger, as if saying "shh, it's on".
+4.2 to 5 s: he lowers the hand back onto his knee and settles into exactly the same pose as the first frame.
+His body, legs, boots and the armchair stay in place the whole time; only the head, neck and that arm move. Calm, natural, unhurried old-man motion.
+
+Camera: static locked-off shot, no zoom, no pan, no tilt, no cut. The whole figure and the armchair stay inside the frame.
+
+Style: keep exactly the hand-painted illustration of the first frame, same line work, same colors, same warm lighting, same face proportions in every frame. No shadow on the background, no floor.

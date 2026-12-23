@@ -1,0 +1,17 @@
+{
+ "frames": 124,
+ "tam": [
+  496,
+  516
+ ],
+ "pivote": [
+  0.1938,
+  0.01161
+ ],
+ "fps": 24,
+ "cabeza_rampa": {
+  "cuadros": 40,
+  "cuello_px": 99,
+  "pad_arriba": 24
+ }
+}

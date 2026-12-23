@@ -1,0 +1,14 @@
+2D animation for a hand-painted point-and-click adventure game, on a flat pure chroma-green background (#00FF00) that never changes.
+
+The character is exactly the young man from the first frame, crouching low on the balls of his feet with his forearms resting on his knees: messy black curly hair, smooth clean-shaven young face, black suit, white shirt, thin black tie, torn hole at his right knee. A small potted plant friend stands on the floor just to his right (not shown); her face is about as high as his shoulders.
+
+Action timeline:
+0 to 1 second: he slowly lifts his head and turns it to his right, looking at his small friend's face at shoulder height, with a warm, slightly guilty smile.
+1 to 4 seconds: he listens quietly, mouth closed, with one slow blink and a small nod.
+4 to 6.5 seconds: he speaks softly and sincerely, a short apology, lips and jaw moving clearly, eyebrows raised a little in regret.
+6.5 to 8 seconds: he goes quiet, mouth closed, a small tender smile, and settles back into exactly the listening pose of second 2.
+Only his head, face and a little of his shoulders move. His body, arms, hands, knees and shoes stay still the whole time.
+
+Camera: static locked-off full-body shot, no zoom, no pan, no tilt, no cut.
+
+Style: keep exactly the hand-painted illustration of the first frame, same line work, same colors, same flat even lighting, same face proportions in every frame. No shadow, no floor.

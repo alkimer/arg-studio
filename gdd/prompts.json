@@ -1668,6 +1668,61 @@
       "imagenes": [
         "output/personajes/npc_papa_cristian/animaciones/idle_piernas/candidata_t1/cuadros/papa_piernas_30.png"
       ]
+    },
+    {
+      "id": "npc_papa_cristian__reencuentro_en_la_casa_v03_cristian_entr",
+      "fecha": "2026-12-21",
+      "etiqueta": "Reencuentro en la casa v03 · Cristian entra, Papá mira la tele",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5.5",
+      "prompt": "Modelo: bytedance-seedream-5.5 (edición, ElevenLabs Creative por MCP, 50 % de descuento), 2720x1536, 21/12/2026.\nMotivo: Marco repensó la escena (21/12): al entrar, Cristian saluda primero a Papá, sentado en el sillón como en Unity («Hey Dad!»), y lo abraza; después se agacha a hablar con Wipi. Papá abraza sin sacar los ojos de la tele, donde está Kelin (aprobado por Marco: puntos 1 a 3).\nReferencias: cuadros v02 con el traje roto; output/personajes/npc_papa_cristian/referencias/papa-cristian-sentado-sillon.png y papa-cristian-character-sheet.png; un cuadro de Assets/ARG2026/Scenes/Visuals/CasaPadresCristianInterior/tele_kelin_videoclip_sheet.png.\n⚫ entrada v01: la tele mostraba un círculo rojo (usé tele_pantalla_kelin.png, que es el brillo, no el video) y Cristian tenía otra vez un tajo en el frente del hombro. Corregido en la v02.\n\nEntrada (v01, 179 créditos): Edit image 1 and keep everything else exactly the same ... Add the old father from images 2 and 3, sitting in the single leather armchair at the far left of the room, in front of the window with the lace curtains ... eyes fixed on the TV, not looking at the door ... The TV on the stand is switched ON ...\nEntrada (v02, 130 créditos): Fix two things: 1. The TV screen: replace the red circle with the music video of image 2 ... 2. remove the small torn rip on the FRONT of his jacket ...\nCuclillas y abrazo con Wipi (v01, 130 créditos cada uno): Edit image 1 and keep everything else exactly the same ... Add two things, copied exactly from image 2: 1. The old father sitting in the leather armchair at the far left ... eyes fixed on the TV on the right ... 2. The TV on the stand switched ON showing the same pop music video as in image 2 ...",
+      "estado": "generado",
+      "costo": "130–179 créditos ElevenLabs (~USD 0,03)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-v03-papa/reencuentro-entrada-papa-seedream-5-5-v02.png"
+      ]
+    },
+    {
+      "id": "npc_papa_cristian__reencuentro_en_la_casa_v03_cristian_en_c",
+      "fecha": "2026-12-21",
+      "etiqueta": "Reencuentro en la casa v03 · Cristian en cuclillas frente a Wipi, Papá de fondo",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5.5",
+      "prompt": "Modelo: bytedance-seedream-5.5 (edición, ElevenLabs Creative por MCP, 50 % de descuento), 2720x1536, 21/12/2026.\nMotivo: Marco repensó la escena (21/12): al entrar, Cristian saluda primero a Papá, sentado en el sillón como en Unity («Hey Dad!»), y lo abraza; después se agacha a hablar con Wipi. Papá abraza sin sacar los ojos de la tele, donde está Kelin (aprobado por Marco: puntos 1 a 3).\nReferencias: cuadros v02 con el traje roto; output/personajes/npc_papa_cristian/referencias/papa-cristian-sentado-sillon.png y papa-cristian-character-sheet.png; un cuadro de Assets/ARG2026/Scenes/Visuals/CasaPadresCristianInterior/tele_kelin_videoclip_sheet.png.\n⚫ entrada v01: la tele mostraba un círculo rojo (usé tele_pantalla_kelin.png, que es el brillo, no el video) y Cristian tenía otra vez un tajo en el frente del hombro. Corregido en la v02.\n\nEntrada (v01, 179 créditos): Edit image 1 and keep everything else exactly the same ... Add the old father from images 2 and 3, sitting in the single leather armchair at the far left of the room, in front of the window with the lace curtains ... eyes fixed on the TV, not looking at the door ... The TV on the stand is switched ON ...\nEntrada (v02, 130 créditos): Fix two things: 1. The TV screen: replace the red circle with the music video of image 2 ... 2. remove the small torn rip on the FRONT of his jacket ...\nCuclillas y abrazo con Wipi (v01, 130 créditos cada uno): Edit image 1 and keep everything else exactly the same ... Add two things, copied exactly from image 2: 1. The old father sitting in the leather armchair at the far left ... eyes fixed on the TV on the right ... 2. The TV on the stand switched ON showing the same pop music video as in image 2 ...",
+      "estado": "generado",
+      "costo": "130–179 créditos ElevenLabs (~USD 0,03)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-v03-papa/reencuentro-cuclillas-papa-seedream-5-5-v01.png"
+      ]
+    },
+    {
+      "id": "npc_papa_cristian__reencuentro_en_la_casa_v03_abrazo_con_wi",
+      "fecha": "2026-12-21",
+      "etiqueta": "Reencuentro en la casa v03 · abrazo con Wipi, Papá de fondo",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5.5",
+      "prompt": "Modelo: bytedance-seedream-5.5 (edición, ElevenLabs Creative por MCP, 50 % de descuento), 2720x1536, 21/12/2026.\nMotivo: Marco repensó la escena (21/12): al entrar, Cristian saluda primero a Papá, sentado en el sillón como en Unity («Hey Dad!»), y lo abraza; después se agacha a hablar con Wipi. Papá abraza sin sacar los ojos de la tele, donde está Kelin (aprobado por Marco: puntos 1 a 3).\nReferencias: cuadros v02 con el traje roto; output/personajes/npc_papa_cristian/referencias/papa-cristian-sentado-sillon.png y papa-cristian-character-sheet.png; un cuadro de Assets/ARG2026/Scenes/Visuals/CasaPadresCristianInterior/tele_kelin_videoclip_sheet.png.\n⚫ entrada v01: la tele mostraba un círculo rojo (usé tele_pantalla_kelin.png, que es el brillo, no el video) y Cristian tenía otra vez un tajo en el frente del hombro. Corregido en la v02.\n\nEntrada (v01, 179 créditos): Edit image 1 and keep everything else exactly the same ... Add the old father from images 2 and 3, sitting in the single leather armchair at the far left of the room, in front of the window with the lace curtains ... eyes fixed on the TV, not looking at the door ... The TV on the stand is switched ON ...\nEntrada (v02, 130 créditos): Fix two things: 1. The TV screen: replace the red circle with the music video of image 2 ... 2. remove the small torn rip on the FRONT of his jacket ...\nCuclillas y abrazo con Wipi (v01, 130 créditos cada uno): Edit image 1 and keep everything else exactly the same ... Add two things, copied exactly from image 2: 1. The old father sitting in the leather armchair at the far left ... eyes fixed on the TV on the right ... 2. The TV on the stand switched ON showing the same pop music video as in image 2 ...",
+      "estado": "generado",
+      "costo": "130–179 créditos ElevenLabs (~USD 0,03)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-v03-papa/reencuentro-abrazo-wipi-papa-seedream-5-5-v01.png"
+      ]
+    },
+    {
+      "id": "npc_papa_cristian__reencuentro_en_casa_v03_papa_mira_a_cris",
+      "fecha": "2026-12-23",
+      "etiqueta": "reencuentro en casa v03: Papá mira a Cristian y señala la tele",
+      "herramienta": "elevenlabs",
+      "modelo": "kling-3-pro",
+      "parametros": "5 s, 1:1, 1080p (sale 1440²), sin audio; cuadro inicial y final claves/papa_inicio_verde.png (papa_idle_00 del juego sobre verde); negativo en prompts/papa-negativo-v01.txt",
+      "prompt": "2D animation for a hand-painted point-and-click adventure game, on a flat pure chroma-green background (#00FF00) that never changes.\n\nThe character is exactly the old man from the first frame: about 70 years old, thin, short grey hair, lined face, dark brown ribbed zip-neck sweater, dark grey trousers, brown leather boots, sitting in the same worn brown leather armchair. He faces the right of the screen, watching a TV that is off-screen to the right.\n\nAction, 5 seconds, while he talks (his mouth moves as he speaks):\n0 to 1 s: he turns his head a little away from the viewer and lifts his chin to look up at his grown son, who is standing a few meters away, off-screen to the upper right, further back in the room. A small warm smile.\n1 to 2.5 s: he keeps looking up at his son, talking kindly.\n2.5 to 3 s: he turns his head back to the TV on the right.\n3 to 4.2 s: still looking at the TV, he lifts the hand closest to the viewer off his knee and points at the TV to the right with his index finger, as if saying \"shh, it's on\".\n4.2 to 5 s: he lowers the hand back onto his knee and settles into exactly the same pose as the first frame.\nHis body, legs, boots and the armchair stay in place the whole time; only the head, neck and that arm move. Calm, natural, unhurried old-man motion.\n\nCamera: static locked-off shot, no zoom, no pan, no tilt, no cut. The whole figure and the armchair stay inside the frame.\n\nStyle: keep exactly the hand-painted illustration of the first frame, same line work, same colors, same warm lighting, same face proportions in every frame. No shadow on the background, no floor.",
+      "estado": "generado",
+      "nota": "cara igual al juego en todo el clip; boca re-sincronizada con lipsync/papa_kling_boca_v01.py (bocas del mismo clip); HeyGen por AI/ML API rechazado por saldo",
+      "job": "G6rY0DSaJlHDpkYOWATz",
+      "costo": "3.394 créditos (USD 0,68)",
+      "imagenes": [
+        "output/cinematicas/cin_casa_reencuentro/videos/papa-mira-y-senala-kling-v01.mp4"
+      ]
     }
   ],
   "item_pendrive": [
@@ -4662,6 +4717,161 @@
       "costo": "4363 créditos, USD 0,87 con 50 % de descuento",
       "imagenes": [
         "output/intros/mashup/revisiones/wipi-v02/wipi-omnihuman-v02.mp4"
+      ]
+    },
+    {
+      "id": "npc_wip__mashup_reencuentro_con_wipi_cuadro_inici",
+      "fecha": "2026-12-21",
+      "etiqueta": "Mashup · reencuentro con Wipi · cuadro inicial v01 (Flow)",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5-pro",
+      "prompt": "Modelo: bytedance-seedream-5-pro (ElevenLabs Creative por MCP, 50 % de descuento de lanzamiento), 2048x1152 · 16:9, 477 créditos (~USD 0,095), 21/12/2026.\nMotivo: Marco pidió rehacer el reencuentro con Wipi (B10) para animarlo con Google Flow: el de gameplay se ve raro (Wipi no lo mira a la cara, animaciones feas). Cuadro INICIAL; termina en un abrazo.\nImágenes: 1 02-bar27-bolsa, 2 04-piano-se-viene, 3 duo-seedream-5-pro-v01, 4 cara de cine de Cristian, 5 wipi-cuerpo-entero-repintado, 6 wipi-base-v02 (living, solo lugar).\nUn primer intento con «cannabis» y «joint» en el texto fue rechazado por la moderación del proveedor; esta versión no los nombra.\n\nPaint a NEW frame of the same animated film as images 1, 2 and 3. It must look like it was painted by the same hand on the same day.\n\nSTYLE comes only from images 1, 2 and 3, copy it exactly: hand painted 2D game cinematic, muted gouache; flat angular patches of color with two or three values per object; hair and dark cloth melt into solid blue black or green black masses with almost no drawing inside; one strong low raking late afternoon sunlight, pale cream and warm peach, thrown in big patches with sharp cut edges and long graphic shadows; a thin bright broken rim of warm light on hair, ear, nose, fingers and leaves that appears and stops; a fine dark contour line that cuts the figures out, like the men in image 3; loose dry brush strokes that overshoot the shapes, scratchy ragged edges; detailed worn background, calm figures. Cold grey blue and teal shadows against warm cream, ochre and peach light. Slightly tilted camera, nothing straight.\n\nPLACE comes from image 6: the living room of an old family house in a small Argentine farming town: worn terracotta floor tiles, a brown leather armchair, dark wooden sideboard with an old radio, a brick fireplace, wooden doors, clutter, a framed horse picture. Sunset light comes in hard from a window on the left.\n\nTHE SCENE, a medium shot at eye level of the plant: Cristian, the man in image 4 and the man on the left in image 3 (messy dark hair, short stubble, tired thin face, black suit, white shirt, loose thin black tie), is crouching on the floor on the right, knees bent, forearms on his knees, his face at the same height as the plant, looking straight into its eyes, a small surprised half smile, moved. On the left, a little closer to camera, the cartoon plant character from image 5: a leafy green plant in a terracotta pot with a round green face, a knitted cap in green, yellow and red stripes, black dreadlocks, sleepy half closed eyes, leaf hands. He looks straight back into Cristian's eyes, his leaf arms opening wide, a big happy grin. They look at each other, face to face, three quarter profiles, a small gap of warm light between their faces. A friendly, tender reunion of two old friends.\n\nThe plant character keeps exactly the design of image 5 (same face, cap, stem, pot), painted in the film style. Count: Cristian has two arms, two hands with five fingers, two legs, two shoes, all inside the frame. The plant has one stem, two leaf arms and one pot.\n\nNo smooth digital painting, no soft blur everywhere, no neon colors, no thick even comic outline around everything, no strand by strand hair, no pores, no anime, no 3D, no photo, no text.",
+      "estado": "generado",
+      "job": "4AsnuZwfanrkUIEEKDVX",
+      "costo": "477 créditos ElevenLabs (~USD 0,095)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-v01/reencuentro-inicio-seedream-5-pro-v01.png"
+      ]
+    },
+    {
+      "id": "npc_wip__mashup_reencuentro_con_wipi_cuadro_final",
+      "fecha": "2026-12-21",
+      "etiqueta": "Mashup · reencuentro con Wipi · cuadro final, el abrazo v03 (Flow)",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5-pro + seedream-5.5 (edición)",
+      "prompt": "Modelo: bytedance-seedream-5-pro (ElevenLabs Creative por MCP, 50 % de descuento de lanzamiento), 2048x1152 · 16:9, 436 créditos (~USD 0,087), 21/12/2026.\nMotivo: Marco pidió rehacer el reencuentro con Wipi (B10) para animarlo con Google Flow: el de gameplay se ve raro (Wipi no lo mira a la cara, animaciones feas). Cuadro FINAL; termina en un abrazo.\nImágenes: 1 reencuentro-inicio-seedream-5-pro-v01.png, 2 duo-seedream-5-pro-v01, 3 cara de cine de Cristian.\n⚫ La v01 del final (prompt-seedream-5-pro-v01-final.txt, hecha en paralelo con las referencias de estilo) tenía otra habitación y otra luz que el inicio: Flow no puede unirlas sin deformar el fondo. Esta v02 se pinta a partir del inicio. ⚫ Defecto de la v02: Cristian con tres manos; corregido en la v03.\n\nImage 1 is the first frame of a shot. Paint the LAST frame of the same shot, a few seconds later: the same room, the same camera, the same light, the same painting style, everything in the room exactly where it is in image 1 (window and leather armchair on the left, sideboard with the old radio, brick fireplace in the middle, horse picture, wooden door and table on the right, floor tiles and the hard stripes of sunset light on the floor).\n\nWhat changed: the hug. Cristian (the man in image 1, also the man on the left in image 2 and the face in image 3) has moved forward on his knees to the pot and hugs the plant character, holding the terracotta pot against his chest with both arms, his cheek resting against the side of the plant's round green face, eyes closed, a quiet moved smile. The plant character from image 1, same design, same striped knitted cap, same dreadlocks, same pot, wraps both leaf arms around Cristian's neck, his eyes closed too, a happy tender grin. Nothing in his leaf hands. A warm stripe of sunset light falls across both faces. They are in the middle of the room, in front of the fireplace, a little bigger in frame than in image 1.\n\nKeep the style of image 1 and image 2: hand painted gouache, flat angular patches with sharp cut light, a thin broken warm rim of light on hair, ear, nose and leaves, a fine dark contour that cuts the figures out, dry brush. Count: Cristian has two arms and two hands with five fingers around the pot, both knees on the floor, two shoes. The plant has one stem, two leaf arms and one pot.\n\nNo smooth digital painting, no soft blur, no neon, no anime, no 3D, no photo, no text.",
+      "estado": "generado",
+      "job": "LI2YQ4ufHFUbBZOT9KLh / yQrc4Go6Gvibs2qVhkhb",
+      "costo": "436 + 106 créditos ElevenLabs (~USD 0,11)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-v01/reencuentro-final-seedream-5-5-v03.png"
+      ]
+    },
+    {
+      "id": "npc_wip__mashup_reencuentro_con_wipi_final_v01_de",
+      "fecha": "2026-12-21",
+      "etiqueta": "Mashup · reencuentro con Wipi · final v01 ⚫ DESCARTADO (otra habitación que el inicio)",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5-pro",
+      "prompt": "Modelo: bytedance/seedream-5-0-pro (AI/ML API), 2720x1536, 21/12/2026.\nMotivo: Marco pidió rehacer el reencuentro con Wipi (B10) con Google Flow porque el de gameplay se ve raro (Wipi no lo mira a la cara, animaciones feas). Cuadro FINAL: el abrazo.\nImágenes 1, 2 y 3: estilo (02-bar27-bolsa, 04-piano-se-viene, duo-seedream-5-pro-v01). Imagen 4: cara de cine de Cristian. Imagen 5: Wipi (wipi-cuerpo-entero-repintado). Imagen 6: el living de la casa (wipi-base-v02, solo lugar).\n\nPaint a NEW frame of the same animated film as images 1, 2 and 3. It must look like it was painted by the same hand on the same day.\n\nSTYLE comes only from images 1, 2 and 3, copy it exactly: hand painted 2D game cinematic, muted gouache; flat angular patches of color with two or three values per object; hair and dark cloth melt into solid blue black or green black masses with almost no drawing inside; one strong low raking late afternoon sunlight, pale cream and warm peach, thrown in big patches with sharp cut edges and long graphic shadows; a thin bright broken rim of warm light on hair, ear, nose, fingers and leaves that appears and stops; a fine dark contour line that cuts the figures out, like the men in image 3; loose dry brush strokes that overshoot the shapes, scratchy ragged edges; detailed worn background, calm figures. Cold grey blue and teal shadows against warm cream, ochre and peach light. Slightly tilted camera, nothing straight.\n\nPLACE comes from image 6: the living room of an old family house in a small Argentine farming town: worn terracotta floor tiles, a brown leather armchair, dark wooden sideboard with an old radio, a brick fireplace, wooden doors, clutter, a framed horse picture. Sunset light comes in hard from a window on the left.\n\nTHE SCENE, a medium close shot at eye level of the plant, same place and light: the hug. Cristian, the man in image 4 and the man on the left in image 3 (messy dark hair, short stubble, tired thin face, black suit, white shirt, loose thin black tie), kneels on the floor and hugs WIPI, the plant from image 5, holding the terracotta pot against his chest with both arms, his cheek resting against the side of Wipi's round green face, his eyes closed, a quiet moved smile. Wipi wraps both leaf arms around Cristian's neck, his eyes closed too, a happy tender grin, the joint still between two leaves behind Cristian's head with a thin curl of smoke. A warm stripe of sunset light falls across both faces.\n\nWipi keeps exactly the design of image 5 (same face, cap, stem, pot), painted in the film style. Count: Cristian has two arms and two hands with five fingers around the pot, his knees on the floor. Wipi has one stem, two leaf arms and one pot.\n\nNo smooth digital painting, no soft blur everywhere, no neon colors, no thick even comic outline around everything, no strand by strand hair, no pores, no anime, no 3D, no photo, no text.",
+      "estado": "generado",
+      "job": "YigbXJVQ0c4hGq0AwE2g",
+      "costo": "477 créditos ElevenLabs (~USD 0,095)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-v01/reencuentro-final-seedream-5-pro-v01.png"
+      ]
+    },
+    {
+      "id": "npc_wip__mashup_reencuentro_con_wipi_v02_living_d",
+      "fecha": "2026-12-21",
+      "etiqueta": "Mashup · reencuentro con Wipi v02 (living del juego) · cuadro inicial (Flow)",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5-pro",
+      "prompt": "Modelo: bytedance-seedream-5-pro (ElevenLabs Creative por MCP, 50 % de descuento), 2048x1152 · 16:9, 464 créditos (~USD 0,093), 21/12/2026.\nMotivo de la v02: Marco: «no me gustan, el escenario tiene que respetar el interior casa padres cristian, ahí se reencuentra con wipi». ⚫ La carpeta reencuentro-wipi-v01 inventaba otro living (luz de atardecer por una ventana, otra chimenea).\nImágenes: 1 el fondo del juego (Assets/ARG2026/Scenes/Visuals/CasaPadresCristianInterior/casa-padres-cristian-living.png), 2 duo-seedream-5-pro-v01, 3 02-bar27-bolsa, 4 cara de cine de Cristian, 5 wipi-cuerpo-entero-repintado.\n\nTHE PLACE is image 1, and it must be respected exactly: this exact living room of the family house, same architecture and same furniture in the same places, seen from the same point of view, only a little closer and a little lower. From left to right: the window with wooden blinds and white lace curtains, the brown leather armchair and the small wooden coffee table with a bowl, the wooden door with the star shaped glass panel, the wooden wainscoting, the big double glass door open onto the dining room with the hanging lamp and the table and chairs glowing warm, the framed horse head painting, the flat TV on the wooden TV stand with the old radio, and the brick fireplace with a fire burning on the right. Same terracotta grey floor tiles. The back of the leather sofa is in the foreground at the bottom left. Evening: the only light is the warm orange fire on the right and the warm light from the dining room doorway, against cold dim blue grey shadows and the cold blue night in the window.\n\nSTYLE comes from images 2 and 3: hand painted 2D game cinematic, muted gouache; flat angular patches of color; hair and dark cloth melt into solid dark masses; the warm firelight thrown in hard patches with sharp cut edges and long graphic shadows on the floor; a thin bright broken rim of warm firelight on hair, ear, nose, fingers and leaves; a fine dark contour line that cuts the figures out, like the men in image 2; loose dry brush strokes, scratchy edges. Paint the room of image 1 in this style without moving anything in it.\n\nTHE SCENE, in the open floor between the sofa and the fireplace, in front of the TV stand: Cristian, the man in image 4 and the man on the left in image 2 (messy dark hair, short stubble, tired thin face, black suit, white shirt, loose thin black tie), crouches on the floor, knees bent, forearms on his knees, his face at the height of the plant, looking straight into its eyes, a surprised, moved half smile. Facing him on the floor, a step closer to the fireplace, the cartoon plant character from image 5: a leafy green plant in a terracotta pot with a round green face, a knitted cap with green, yellow and red stripes, black dreadlocks, sleepy half closed eyes, leaf hands. He looks straight back into Cristian's eyes, his leaf arms opening wide, a big happy grin. Face to face, in three quarter profile, the fire lighting both faces from the side.\n\nThe plant character keeps exactly the design of image 5, painted in the film style. Count: Cristian has two arms, two hands with five fingers, two legs, two shoes. The plant has one stem, two leaf arms and one pot.\n\nNo smooth digital painting, no soft blur, no neon colors, no thick even comic outline, no anime, no 3D, no photo, no text.",
+      "estado": "generado",
+      "job": "5knix7lIBXEvGzK9F0ys",
+      "costo": "464 créditos ElevenLabs (~USD 0,093)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-v02/reencuentro-inicio-seedream-5-pro-v01.png"
+      ]
+    },
+    {
+      "id": "npc_wip__mashup_reencuentro_con_wipi_v02_living_d_2",
+      "fecha": "2026-12-21",
+      "etiqueta": "Mashup · reencuentro con Wipi v02 (living del juego) · cuadro final, el abrazo (Flow)",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5-pro",
+      "prompt": "Modelo: bytedance-seedream-5-pro (ElevenLabs Creative por MCP, 50 % de descuento), 2048x1152 · 16:9, 436 créditos (~USD 0,087), 21/12/2026.\nMotivo de la v02: Marco: «no me gustan, el escenario tiene que respetar el interior casa padres cristian, ahí se reencuentra con wipi». ⚫ La carpeta reencuentro-wipi-v01 inventaba otro living (luz de atardecer por una ventana, otra chimenea).\nImágenes: 1 reencuentro-inicio-seedream-5-pro-v01.png de esta carpeta, 2 duo-seedream-5-pro-v01, 3 cara de cine de Cristian.\n\nImage 1 is the first frame of a shot. Paint the LAST frame of the same shot, a few seconds later: the same room, the same camera, the same framing, the same light, the same painting style. Every object in the room stays exactly where it is in image 1: the window with blinds and lace curtains, the leather sofa back and the coffee table with the bowl on the left, the door with the star shaped glass, the open double glass door to the dining room with the hanging lamp, the horse painting, the TV on its stand with the old radio, and the brick fireplace with the fire on the right. Same floor tiles, same firelight.\n\nWhat changed: the hug, in the same spot on the floor, between the sofa and the fireplace. Cristian (the man in image 1, also the man on the left in image 2 and the face in image 3) has dropped onto both knees and moved forward to the pot. He hugs the plant character, his left arm around the pot and his right hand gently on the back of the plant's round head, his cheek resting against the side of the plant's green face, eyes closed, a quiet moved smile. The plant character, same design as in image 1, same striped knitted cap, same dreadlocks, same pot, wraps both leaf arms around Cristian's neck, his eyes closed too, a happy tender grin. Nothing in his leaf hands. The warm firelight from the right falls across both faces.\n\nCount: Cristian has exactly two arms and exactly two hands with five fingers, both knees on the floor, two shoes. The plant has one stem, two leaf arms and one pot.\n\nNo smooth digital painting, no soft blur, no neon, no anime, no 3D, no photo, no text.",
+      "estado": "generado",
+      "job": "Oal6wzMux06VJQ8ydmGt",
+      "costo": "436 créditos ElevenLabs (~USD 0,087)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-v02/reencuentro-final-seedream-5-pro-v01.png"
+      ]
+    },
+    {
+      "id": "npc_wip__mashup_reencuentro_con_wipi_v02_cristian",
+      "fecha": "2026-12-21",
+      "etiqueta": "Mashup · reencuentro con Wipi v02 · Cristian entra por la puerta (Flow clip 1)",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5-pro",
+      "prompt": "Modelo: bytedance-seedream-5-pro (ElevenLabs Creative por MCP, 50 % de descuento), 2048x1152 · 16:9, 436 créditos (~USD 0,087), 21/12/2026.\nMotivo: Marco quiere que Cristian entre a la casa y se acerque a Wipi; primer cuadro del clip 1 de Flow.\nImágenes: 1 reencuentro-inicio-seedream-5-pro-v01.png, 2 duo-seedream-5-pro-v01, 3 cara de cine de Cristian.\n\nImage 1 is a frame of a shot. Paint an EARLIER frame of the same shot, a few seconds before: the same room, the same camera, the same framing, the same firelight, the same painting style. Every object stays exactly where it is in image 1: the window with blinds and lace curtains, the leather sofa back and the coffee table with the bowl on the left, the open double glass door to the dining room with the hanging lamp, the horse painting, the TV on its stand with the old radio, the brick fireplace with the fire on the right, the same floor tiles.\n\nWhat changed: the wooden door with the star shaped glass panel, on the left of the back wall, is now open inward, and Cristian (the man crouching in image 1, also the man on the left in image 2 and the face in image 3; messy dark hair, short stubble, tired thin face, black suit, white shirt, loose thin black tie) has just stepped into the room through it, standing upright in the doorway, one hand still on the door knob, the cold blue night behind him, looking across the room toward the plant. The plant character stands exactly where he is in image 1, in his terracotta pot on the floor near the fireplace, same design, same striped knitted cap, same dreadlocks; he has turned toward the door and looks at Cristian with his half closed eyes and a slow, teasing smile, leaf arms down. The open floor between them is empty.\n\nCount: Cristian has two arms, two hands with five fingers, two legs, two shoes. The plant has one stem, two leaf arms and one pot.\n\nNo smooth digital painting, no soft blur, no neon, no anime, no 3D, no photo, no text.",
+      "estado": "generado",
+      "job": "vqbdpKkEDzFMeUABKOsG",
+      "costo": "436 créditos ElevenLabs (~USD 0,087)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-v02/reencuentro-entrada-seedream-5-pro-v01.png"
+      ]
+    },
+    {
+      "id": "npc_wip__transicion_clips_wipi_video",
+      "fecha": "2026-12-22",
+      "etiqueta": "transición clips Wipi (video)",
+      "herramienta": "elevenlabs",
+      "modelo": "kling-3-pro",
+      "prompt": "Kling 3 Pro (ElevenLabs, flow lDwIBaJh4912PmzxohcV, gen lVz8h2wgLDViLKL4wZa5) · 2026-12-22 · 3 s, 1080p, sin audio · 1018 créditos (~USD 0,20, 50 % MCP)\nstart_frame: union-inicio-ultimo-cuadro-clip1.png (cuadro 239 de clip-2b-flow-v01.mp4)\nend_frame:   union-final-primer-cuadro-clip2.png (cuadro 0 de clip-2c-flow-v01.mp4)\nnegative: camera movement, zoom, pan, cut, new characters, style change, 3D render, photorealistic, extra limbs, blur\n\nHand painted 2D animated film, one continuous shot. The painted style of the first frame stays exactly the same for the whole shot. Static camera, locked off, no zoom, no cut. Night living room lit by the fireplace, the TV keeps playing a music video with cold bluish light, the old man stays seated in the armchair in the background. Cristian keeps crouching in the same place, smiling warmly at Wipi. Wipi, the small green plant in a clay pot wearing a red, yellow and green knitted hat with dreadlocks, slowly opens his eyes after a sad pause, smiles, and lifts his leaf arm in a relaxed, friendly gesture, about to speak. Subtle, natural, gentle motion only.",
+      "estado": "generado",
+      "nota": "Video output/intros/mashup/arte/reencuentro-wipi-v03-papa/flow/union-1-2/transicion-kling3pro-v01.mp4; cuadro 36 como muestra",
+      "job": "lVz8h2wgLDViLKL4wZa5",
+      "costo": "1018 créditos ~USD 0,20",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-v03-papa/flow/union-1-2/transicion-kling3pro-v01-cuadro36.png"
+      ]
+    },
+    {
+      "id": "npc_wip__reencuentro_wipi_en_el_juego_girada_a_la",
+      "fecha": "2026-12-22",
+      "etiqueta": "reencuentro Wipi en el juego: girada a la derecha",
+      "herramienta": "elevenlabs",
+      "modelo": "gpt-image-2.5-sunburst",
+      "prompt": "The same cartoon plant character as image 1, for a hand-painted 2D point-and-click adventure game: a leafy green plant with a round green face growing from a curvy stem in a terracotta pot, a big striped knitted cap in green, yellow and red, dark dreadlocks, droopy relaxed red-rimmed eyes, leaf hands. Copy image 1 exactly: same design, size in the frame, colors, painted style, the same flat plain warm grey background and the same pot at the same place.\n\nChange only the pose: the stem bends so the head and body turn about 30 degrees toward the screen RIGHT, and the face looks toward the screen right and slightly up, at someone crouching next to it (not drawn), with a friendly, laid-back, slightly reproachful smirk, mouth closed. The leaf hands are relaxed, one holding the same small white rolled cigarette as in image 1. The pot does not move and keeps the same shape and position.\n\nComplete figure with margin, no floor, no shadow, no text, no other objects. Clean contours, soft painterly shading, no photorealism, no 3D render look.",
+      "estado": "generado",
+      "job": "3n6bPy1CQUy382fFYd14",
+      "costo": "255 créditos (50 % MCP)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-juego-v01/claves/wipi-girada-derecha-v01.png"
+      ]
+    },
+    {
+      "id": "npc_wip__reencuentro_wipi_en_el_juego_abrazo_cuad",
+      "fecha": "2026-12-22",
+      "etiqueta": "reencuentro Wipi en el juego: abrazo (cuadro final)",
+      "herramienta": "elevenlabs",
+      "modelo": "gpt-image-2.5-sunburst",
+      "prompt": "Edit image 1, a scene for a hand-painted 2D point-and-click adventure game. Keep exactly the same two characters, their size, the same flat plain warm grey background, the same camera, the same painted style and colors. The terracotta pot stays exactly where it is, same size, on the same floor line, and the man's shoes stay where they are.\n\nThe two old friends hug: the man (Cristian, image 2 is his model sheet) stays crouching on the balls of his feet and leans in toward the screen left, wrapping both arms gently around the small cartoon plant character, one arm around her stem and the other hand on the back of her knitted cap. His cheek rests against the side of her cap, eyes closed, a warm, moved smile with mouth closed. The cartoon plant character (image 3: round green face, striped green-yellow-red knitted cap, dreadlocks, leaf hands, curvy stem in a terracotta pot) bends her stem toward him and hugs him back with both leaf hands around his neck and shoulders, eyes closed, a happy content smile. Her small white rolled cigarette stays in one leaf hand, away from his face.\n\nHis suit: worn black jacket and trousers, white shirt with open collar, thin black tie with silver clip, black shoes; ONE torn hole at his right knee (screen-left leg); torn slashes over his right shoulder blade (visible only if his back shows). Five fingers on each human hand. Arms and hands must not pass through each other.\n\nNo floor, no shadow, no text, no other objects. Clean dark contours, soft painterly shading, no photorealism, no 3D render look.",
+      "estado": "generado",
+      "job": "KzESJ8eFSqJxcfUKUPdo",
+      "costo": "482 créditos (50 % MCP)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-juego-v01/claves/abrazo-final-v01.png"
+      ]
+    },
+    {
+      "id": "npc_wip__reencuentro_wipi_habla_girada",
+      "fecha": "2026-12-22",
+      "etiqueta": "reencuentro Wipi: habla girada",
+      "herramienta": "elevenlabs",
+      "modelo": "minimax-h3",
+      "prompt": "Hand-painted 2D adventure game character animation on a flat plain warm grey background. The small cartoon plant character in the terracotta pot, wearing the striped knitted cap, talks to someone crouching to the right of the screen: her mouth opens and closes clearly as she speaks in a laid-back, teasing, slightly reproachful way, her droopy eyes blink slowly, her head bobs gently and her leaf hands gesture a little, one still holding the small white rolled cigarette. The stem sways softly. The pot never moves. She ends in exactly the same pose as she started. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "job": "zsyfEg26dj1vR43ot4M0",
+      "costo": "1.818 créditos",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-juego-v01/videos/wipi-habla-minimax-v01.mp4"
+      ]
+    },
+    {
+      "id": "npc_wip__reencuentro_wipi_abrazo",
+      "fecha": "2026-12-22",
+      "etiqueta": "reencuentro Wipi: abrazo",
+      "herramienta": "elevenlabs",
+      "modelo": "minimax-h3",
+      "prompt": "Hand-painted 2D adventure game animation on a flat plain warm grey background. The crouching man in the black suit and the small cartoon plant character in the terracotta pot, two old friends reunited, slowly lean toward each other and hug warmly: he wraps his arms around her stem and cap, she bends her stem and wraps her leaf hands around his neck. They close their eyes and smile, then hold the hug, breathing gently. Smooth, tender, unhurried motion. The pot and his shoes stay on the same spot. Locked static camera, no zoom, no pan, no cuts. Same flat grey background and lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "job": "W588mCV6ocsoWdbc3ic0",
+      "costo": "1.818 créditos",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-juego-v01/videos/abrazo-minimax-v01.mp4"
       ]
     }
   ],
@@ -7682,6 +7892,132 @@
       "imagenes": [
         "output/personajes/npc_tocho/animaciones_v2/expresiones/descartado_neutral_v01.png"
       ]
+    },
+    {
+      "id": "npc_tocho__mashup_reencuentro_con_wipi_v02_cristian",
+      "fecha": "2026-12-21",
+      "etiqueta": "Mashup · reencuentro con Wipi v02 · Cristian entra por la puerta, con el traje roto",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5.5",
+      "prompt": "Modelo: bytedance-seedream-5.5 (edición, ElevenLabs Creative por MCP, 50 % de descuento), 2720x1536, 130 créditos por cuadro (~USD 0,026), 21/12/2026.\nMotivo: Marco: «Cristian tiene el traje roto, ¿te acordás de cómo está definido el personaje? ¿por qué no verificaste eso? ¿lo pediste siquiera en el prompt?». Los cuadros v01 tenían el traje sano. Canon: output/personajes/npc_tocho/model_sheet_traje_roto.md (rodilla derecha y omóplato derecho). Lección L-012.\nImágenes: 1 el cuadro v01 (entrada, inicio o final), 2 output/personajes/npc_tocho/model_sheet/cristian_model_sheet_v2a.png.\nLa entrada necesitó una corrección más (reencuentro-entrada-seedream-5-5-v03-traje-roto.png, 106 créditos): la v02 le había puesto un tajo en el frente del hombro.\n\nEdit image 1 and keep everything else exactly the same: same room, same light, same painting style, same framing, same plant character, same pose and face of the man.\n\nChange only the man's suit so it matches his model sheet in image 2, the suit damaged in an accident: one torn hole in the trousers at his own RIGHT KNEE, showing a little skin; his left knee intact. If his upper back near the right shoulder is visible, add the short diagonal torn slashes on the jacket over his right shoulder blade. Both sleeves and elbows intact. Also match image 2: a worn black suit, white shirt with open collar partly untucked, loose thin black tie with a small silver tie clip, black belt, black dress shoes. No blood, no other damage. Paint the tear in the same gouache style as the rest of the image.",
+      "estado": "generado",
+      "costo": "130 créditos ElevenLabs (~USD 0,026)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-v02/reencuentro-entrada-seedream-5-5-v03-traje-roto.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__mashup_reencuentro_con_wipi_v02_cuadro_i",
+      "fecha": "2026-12-21",
+      "etiqueta": "Mashup · reencuentro con Wipi v02 · cuadro inicial, con el traje roto",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5.5",
+      "prompt": "Modelo: bytedance-seedream-5.5 (edición, ElevenLabs Creative por MCP, 50 % de descuento), 2720x1536, 130 créditos por cuadro (~USD 0,026), 21/12/2026.\nMotivo: Marco: «Cristian tiene el traje roto, ¿te acordás de cómo está definido el personaje? ¿por qué no verificaste eso? ¿lo pediste siquiera en el prompt?». Los cuadros v01 tenían el traje sano. Canon: output/personajes/npc_tocho/model_sheet_traje_roto.md (rodilla derecha y omóplato derecho). Lección L-012.\nImágenes: 1 el cuadro v01 (entrada, inicio o final), 2 output/personajes/npc_tocho/model_sheet/cristian_model_sheet_v2a.png.\nLa entrada necesitó una corrección más (reencuentro-entrada-seedream-5-5-v03-traje-roto.png, 106 créditos): la v02 le había puesto un tajo en el frente del hombro.\n\nEdit image 1 and keep everything else exactly the same: same room, same light, same painting style, same framing, same plant character, same pose and face of the man.\n\nChange only the man's suit so it matches his model sheet in image 2, the suit damaged in an accident: one torn hole in the trousers at his own RIGHT KNEE, showing a little skin; his left knee intact. If his upper back near the right shoulder is visible, add the short diagonal torn slashes on the jacket over his right shoulder blade. Both sleeves and elbows intact. Also match image 2: a worn black suit, white shirt with open collar partly untucked, loose thin black tie with a small silver tie clip, black belt, black dress shoes. No blood, no other damage. Paint the tear in the same gouache style as the rest of the image.",
+      "estado": "generado",
+      "costo": "130 créditos ElevenLabs (~USD 0,026)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-v02/reencuentro-inicio-seedream-5-5-v02-traje-roto.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__mashup_reencuentro_con_wipi_v02_cuadro_f",
+      "fecha": "2026-12-21",
+      "etiqueta": "Mashup · reencuentro con Wipi v02 · cuadro final, el abrazo, con el traje roto",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5.5",
+      "prompt": "Modelo: bytedance-seedream-5.5 (edición, ElevenLabs Creative por MCP, 50 % de descuento), 2720x1536, 130 créditos por cuadro (~USD 0,026), 21/12/2026.\nMotivo: Marco: «Cristian tiene el traje roto, ¿te acordás de cómo está definido el personaje? ¿por qué no verificaste eso? ¿lo pediste siquiera en el prompt?». Los cuadros v01 tenían el traje sano. Canon: output/personajes/npc_tocho/model_sheet_traje_roto.md (rodilla derecha y omóplato derecho). Lección L-012.\nImágenes: 1 el cuadro v01 (entrada, inicio o final), 2 output/personajes/npc_tocho/model_sheet/cristian_model_sheet_v2a.png.\nLa entrada necesitó una corrección más (reencuentro-entrada-seedream-5-5-v03-traje-roto.png, 106 créditos): la v02 le había puesto un tajo en el frente del hombro.\n\nEdit image 1 and keep everything else exactly the same: same room, same light, same painting style, same framing, same plant character, same pose and face of the man.\n\nChange only the man's suit so it matches his model sheet in image 2, the suit damaged in an accident: one torn hole in the trousers at his own RIGHT KNEE, showing a little skin; his left knee intact. If his upper back near the right shoulder is visible, add the short diagonal torn slashes on the jacket over his right shoulder blade. Both sleeves and elbows intact. Also match image 2: a worn black suit, white shirt with open collar partly untucked, loose thin black tie with a small silver tie clip, black belt, black dress shoes. No blood, no other damage. Paint the tear in the same gouache style as the rest of the image.",
+      "estado": "generado",
+      "costo": "130 créditos ElevenLabs (~USD 0,026)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-v02/reencuentro-final-seedream-5-5-v02-traje-roto.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__morgue_despertar_video_v03_1080p",
+      "fecha": "2026-12-22",
+      "etiqueta": "morgue despertar video v03 1080p",
+      "herramienta": "elevenlabs",
+      "modelo": "kling-3-pro",
+      "prompt": "Kling 3 Pro (ElevenLabs, flow MjzYBFHF7MBfiX6Jb1Mn, gen mLs7CDPtBTXCSwOV6OQo) · 2026-12-22 · 8 s, 1080p 16:9, sin audio · 5430 créditos (~USD 1,09, precio completo)\nstart_frame: toma17-inicio-tapado-16x9.png · end_frame: toma17-final-cristian-parado-16x9.png (placa exacta del juego)\nnegative: camera movement, zoom, cut, extra people, blur, low resolution, distorted face, photorealistic, 3D render\n\nHand painted 2D animated film, the exact painted style, line work and colors of the first frame for the whole shot. Static locked camera, no zoom, no cut. A cold green morgue at night; the fluorescent tube on the ceiling flickers once. On the right stretcher a man lies under a white sheet, only his black shoes show. A warm golden light falls from above onto that stretcher. The sheet moves, the young man with messy black hair, black suit, white shirt and thin black tie takes a deep breath, pulls the sheet off, sits up slowly, swings his legs down and stands up next to the stretcher, amazed to be alive. He takes one step to the center and stays still in the exact pose of the last frame, facing the camera with a soft smile. His face stays clean and consistent, same proportions as in the last frame. The left stretcher with the other body never moves. Silent.",
+      "estado": "generado",
+      "nota": "Video output/intros/mashup/revisiones/toma17-flow-v01/toma17-kling3pro-v01.mp4 (193 cuadros, 1920x1080); cuadro 124 como muestra",
+      "job": "mLs7CDPtBTXCSwOV6OQo",
+      "costo": "5430 créditos ~USD 1,09",
+      "imagenes": [
+        "output/intros/mashup/revisiones/toma17-flow-v01/toma17-kling3pro-v01-cuadro124.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__morgue_despertar_sabana_v01",
+      "fecha": "2026-12-22",
+      "etiqueta": "morgue despertar sábana v01",
+      "herramienta": "elevenlabs",
+      "modelo": "kling-3-pro",
+      "prompt": "Kling 3 Pro (ElevenLabs, flow MjzYBFHF7MBfiX6Jb1Mn, gen YWNPhjcT32E2Xa7KLOrt) · 2026-12-22 · 4 s, 1080p, sin audio · 2715 créditos (~USD 0,54)\nstart_frame: sabana-inicio-kling-cuadro80.png · end_frame: sabana-final-kling-cuadro134.png (cuadros del despertar v03)\nnegative: camera movement, zoom, cut, sheet melting, sheet dissolving, sheet morphing into the mattress, extra people, extra hands, blur, distorted face, photorealistic, 3D render\n\nHand painted 2D animated film, the exact painted style, line work and colors of the first frame for the whole shot. Static locked camera, no zoom, no cut. A young man in a black suit lies on the right stretcher completely covered by a thin white sheet, only his shoes show. His hand comes out from under the sheet, grabs its top edge and pulls the sheet down off his face and chest in one clear physical motion; the cloth folds and wrinkles, slides down over his legs and falls to the side, staying crumpled on the stretcher. He sits up slowly, confused, swings his legs off the stretcher and ends sitting on its edge with both feet on the floor, in the exact pose of the last frame. The sheet behaves like real fabric the whole time, it never melts or merges into the mattress. The left stretcher with the other body never moves. Silent.",
+      "estado": "generado",
+      "nota": "Video output/intros/mashup/revisiones/toma17-flow-v01/sabana-v01/sabana-kling3pro-v01.mp4 (97 cuadros); reemplaza los cuadros 80-133 del despertar v03",
+      "job": "YWNPhjcT32E2Xa7KLOrt",
+      "costo": "2715 créditos ~USD 0,54",
+      "imagenes": [
+        "output/intros/mashup/revisiones/toma17-flow-v01/sabana-v01/sabana-kling3pro-v01-cuadro60.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__morgue_despertar_levantarse_v01_veo",
+      "fecha": "2026-12-22",
+      "etiqueta": "morgue despertar levantarse v01 Veo",
+      "herramienta": "elevenlabs",
+      "modelo": "veo-3.1-generate-001",
+      "prompt": "Veo 3.1 (ElevenLabs, flow MjzYBFHF7MBfiX6Jb1Mn, gen nJTjwLninRtA5keaTqNL) · 2026-12-22 · 4 s, 1080p, sin audio · 4848 créditos (~USD 0,97)\nstart_frame: levantarse-inicio-cuadro158.png (cuadro 158 de toma17-kling3pro-v02-sabana.mp4) · end_frame: toma17-final-cristian-parado-16x9.png (placa del juego)\nnegative: deformed face, distorted face, melting face, asymmetric eyes, blurry face, face morphing, camera movement, zoom, cut, extra people, extra limbs, photorealistic, 3D render\n\nHand painted 2D animated film, the exact painted style, line work and colors of the first frame for the whole shot. Static locked camera, no zoom, no cut. The young man in a black suit lying on the right stretcher sits up, swings his legs off the stretcher, puts both feet on the floor and stands up, then takes one step forward to the center and stays still in the exact pose of the last frame, facing the camera with a soft smile. Calm, steady, natural movement. His face stays perfectly clean, sharp and identical to his face in the last frame in every frame: same eyes, nose, mouth and proportions, never smeared or distorted. The sheet stays crumpled on the stretcher. The left stretcher with the other body never moves. Silent.",
+      "estado": "generado",
+      "nota": "Video output/intros/mashup/revisiones/toma17-flow-v01/levantarse-v01/levantarse-veo31-v01.mp4 (96 cuadros); reemplaza desde el cuadro 158 de toma17-kling3pro-v02-sabana.mp4",
+      "job": "nJTjwLninRtA5keaTqNL",
+      "costo": "4848 créditos ~USD 0,97",
+      "imagenes": [
+        "output/intros/mashup/revisiones/toma17-flow-v01/levantarse-v01/levantarse-veo31-v01-cuadro30.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__reencuentro_wipi_en_el_juego_cuclillas_d",
+      "fecha": "2026-12-22",
+      "etiqueta": "reencuentro Wipi en el juego: cuclillas DL",
+      "herramienta": "elevenlabs",
+      "modelo": "gpt-image-2.5-sunburst",
+      "prompt": "Game sprite of the same man as image 1, for a hand-painted 2D point-and-click adventure game. Copy image 1 exactly: same face, closed-mouth half-smile, tousled dark curly hair, body proportions, clothes, colors, lighting, painted style, the same camera angle (about 12 degrees from above), the same flat pure green background (#00FF00) and the same scale in the frame. Image 2 is his model sheet: follow it for the suit and its damage.\n\nNew pose: he is CROUCHING DOWN low, squatting on the balls of his feet with both knees deeply bent, heels slightly raised, his body about 20 degrees turned toward the screen left like in image 1. His forearms rest loosely on top of his knees, hands relaxed and hanging. His back is slightly rounded, leaning a little forward. His head is turned toward the screen left and tilted slightly down, looking warmly at something small on the floor to the lower left (a small potted plant about knee height, not drawn). Both eyes visible. Same gentle closed-mouth half-smile, a bit tender.\n\nThe figure is complete from hair to shoes, standing on the same floor line as image 1 (his shoes at the same place and size in the frame as in image 1), so he is lower and the top half of the frame is empty green.\n\nClothing: worn black suit jacket and trousers, white shirt with open collar partly untucked, loose thin black tie with a small silver tie clip, black belt, black leather dress shoes. Damage, anatomical: ONE torn hole on the trousers at his RIGHT KNEE only (the screen-left leg), showing a little skin; torn slashes on the jacket over his right shoulder blade (hidden from this angle). Both sleeves and elbows intact. No other damage, no blood. Five fingers on each hand.\n\nNo floor, no shadow, no text, no other objects. Clean dark contours, soft painterly shading, no photorealism, no 3D render look.",
+      "estado": "generado",
+      "job": "81Pb0a8HFhe7gpPxrQ5l",
+      "costo": "376 créditos (50 % MCP)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-juego-v01/claves/cristian-cuclillas-DL-v01.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__reencuentro_wipi_se_agacha_dl",
+      "fecha": "2026-12-22",
+      "etiqueta": "reencuentro Wipi: se agacha DL",
+      "herramienta": "elevenlabs",
+      "modelo": "minimax-h3",
+      "prompt": "Hand-painted 2D adventure game character animation on a flat pure green background. The man in the black suit stands relaxed, then calmly and naturally crouches down, bending both knees until he is squatting on the balls of his feet, forearms coming to rest on his knees, his head turning toward the lower left of the screen, looking tenderly at something small on the floor. Smooth, unhurried, realistic body mechanics; his shoes stay planted on the same spot. Locked static camera, no zoom, no pan, no cuts. Same flat green background and lighting throughout. Keep the hand-painted illustration style, the same face and the same torn suit.",
+      "estado": "generado",
+      "job": "qTruGIIA3dp1NcsLQZKF",
+      "costo": "1.818 créditos",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-juego-v01/videos/cristian-agacharse-minimax-v01.mp4"
+      ]
+    },
+    {
+      "id": "npc_tocho__reencuentro_wipi_habla_en_cuclillas_dl",
+      "fecha": "2026-12-22",
+      "etiqueta": "reencuentro Wipi: habla en cuclillas DL",
+      "herramienta": "elevenlabs",
+      "modelo": "minimax-h3",
+      "prompt": "Hand-painted 2D adventure game character animation on a flat pure green background. The man in the black suit stays crouching on the balls of his feet, forearms on his knees, looking toward the lower left of the screen at a small friend on the floor. For the first half he talks softly and sincerely, apologizing: his lips and jaw move clearly, a guilty, tender expression, a small sad smile, one slow blink. Then he goes quiet and listens, mouth closed, with a small nod. Only his head, face and a little of his shoulders move; his body, arms, hands and shoes stay still. He ends in exactly the same pose as he started. Locked static camera, no zoom, no pan, no cuts. Same flat green background and lighting throughout. Keep the hand-painted illustration style.",
+      "estado": "generado",
+      "job": "GBy2ahqmbSSQ9K7G7QC2",
+      "costo": "1.818 créditos",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-juego-v01/videos/cristian-habla-cuclillas-minimax-v01.mp4"
+      ]
     }
   ],
   "npc_kelin_duma": [
@@ -7740,6 +8076,72 @@
       "costo": "USD 0,14 estimados",
       "imagenes": [
         "output/intros/doce_oyentes/arte/I4/v01/04B-I4-3-Pua-v01.png"
+      ]
+    }
+  ],
+  "npc_wipi": [
+    {
+      "id": "npc_wipi__reencuentro_wipi_en_el_juego_v02_cristia",
+      "fecha": "2026-12-22",
+      "etiqueta": "reencuentro Wipi en el juego v02: Cristian se agacha (DR)",
+      "herramienta": "elevenlabs",
+      "modelo": "kling-3-pro",
+      "parametros": "5 s, 9:16, 1080p, sin audio; start frame claves/inicio-cristian-parado-DR-v01.png (sprite real cris2_idle_DR_cab115_00 x1,35); negativo en prompts/video1-negativo.txt",
+      "prompt": "2D animation for a hand-painted point-and-click adventure game, on a flat pure chroma-green background (#00FF00) that never changes.\n\nThe character is exactly the young man from the first frame: messy black curly hair, smooth clean-shaven face with a soft jaw and a small closed-mouth smile, worn black suit jacket and trousers, white shirt with open collar, thin black tie with a silver clip, black belt, black leather shoes, one torn hole at his right knee. He is turned three-quarters toward the lower right of the screen.\n\nAction: he stands relaxed for half a second, then calmly and naturally crouches down, bending both knees deeply until he is squatting low on the balls of his feet, heels slightly raised. His back rounds a little and his forearms come to rest loosely on top of his knees, hands relaxed. As he lowers, his head turns gently to the lower right and tilts down, looking warmly at a small potted plant friend standing on the floor beside him (not shown). Then he settles and stays still in the crouch, breathing softly, until the end. Realistic weight and balance, smooth unhurried motion. His shoes stay planted on exactly the same spot the whole time.\n\nCamera: static locked-off full-body shot, no zoom, no pan, no tilt, no cut. The whole figure stays inside the frame.\n\nStyle: keep exactly the hand-painted illustration of the first frame, same line work, same colors, same flat even lighting, same face proportions in every frame. No shadow on the background, no floor.",
+      "estado": "generado",
+      "nota": "cara igual al juego en cuadros 0/60/120",
+      "job": "YVFl37WPLdFdsVvaZinH",
+      "costo": "3.394 créditos (USD 0,68)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-juego-v02/videos/cristian-agacharse-DR-kling-v01.mp4"
+      ]
+    },
+    {
+      "id": "npc_wipi__reencuentro_wipi_en_el_juego_v02_cristia_2",
+      "fecha": "2026-12-22",
+      "etiqueta": "reencuentro Wipi en el juego v02: Cristian en cuclillas mira, escucha y habla (DR)",
+      "herramienta": "elevenlabs",
+      "modelo": "kling-3-pro",
+      "parametros": "8 s, 9:16, 1080p, sin audio; start frame = último cuadro del video 1",
+      "prompt": "2D animation for a hand-painted point-and-click adventure game, on a flat pure chroma-green background (#00FF00) that never changes.\n\nThe character is exactly the young man from the first frame, crouching low on the balls of his feet with his forearms resting on his knees: messy black curly hair, smooth clean-shaven young face, black suit, white shirt, thin black tie, torn hole at his right knee. A small potted plant friend stands on the floor just to his right (not shown); her face is about as high as his shoulders.\n\nAction timeline:\n0 to 1 second: he slowly lifts his head and turns it to his right, looking at his small friend's face at shoulder height, with a warm, slightly guilty smile.\n1 to 4 seconds: he listens quietly, mouth closed, with one slow blink and a small nod.\n4 to 6.5 seconds: he speaks softly and sincerely, a short apology, lips and jaw moving clearly, eyebrows raised a little in regret.\n6.5 to 8 seconds: he goes quiet, mouth closed, a small tender smile, and settles back into exactly the listening pose of second 2.\nOnly his head, face and a little of his shoulders move. His body, arms, hands, knees and shoes stay still the whole time.\n\nCamera: static locked-off full-body shot, no zoom, no pan, no tilt, no cut.\n\nStyle: keep exactly the hand-painted illustration of the first frame, same line work, same colors, same flat even lighting, same face proportions in every frame. No shadow, no floor.",
+      "estado": "generado",
+      "nota": "cortes 0-40 mira, 40-104 escucha, 136-168 habla",
+      "job": "a5ohMLFXnbsplcv0ChHB",
+      "costo": "5.430 créditos (USD 1,09)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-juego-v02/videos/cristian-cuclillas-DR-kling-v01.mp4"
+      ]
+    },
+    {
+      "id": "npc_wipi__reencuentro_wipi_en_el_juego_v02_abrazo_",
+      "fecha": "2026-12-22",
+      "etiqueta": "reencuentro Wipi en el juego v02: abrazo v01 (descartado)",
+      "herramienta": "elevenlabs",
+      "modelo": "kling-3-pro",
+      "parametros": "6 s, 1:1, 1080p, sin audio; start frame claves/inicio-abrazo-DR-v01.png",
+      "prompt": "2D animation for a hand-painted point-and-click adventure game, on a flat pure blue background (#0000FF) that never changes.\n\nTwo old friends reunited, exactly as in the first frame. On the left, the young man crouching on the balls of his feet: messy black curly hair, smooth clean-shaven young face, black suit, white shirt, thin black tie, torn hole at his right knee. On the right, his small cartoon plant friend growing from a terracotta pot: round green face, big striped green, yellow and red knitted cap, dark dreadlocks, curvy stem and leaf hands, one leaf hand holding a small white stick.\n\nAction timeline:\n0 to 1.5 seconds: they look at each other and smile; he leans gently toward her, still crouching.\n1.5 to 3 seconds: he wraps one arm softly around her stem and rests the other hand on the back of her cap; she bends her stem toward him and wraps both leaf hands around his neck; his cheek rests against the side of her cap.\n3 to 6 seconds: they hold the hug with eyes closed and warm, moved smiles, breathing slowly, almost still. The small white stick stays in her leaf hand, away from his face.\nThe terracotta pot never moves and his shoes stay planted on the same spot the whole time.\n\nCamera: static locked-off shot, no zoom, no pan, no tilt, no cut. Both characters stay fully inside the frame.\n\nStyle: keep exactly the hand-painted illustration of the first frame, same line work, same colors, same flat even lighting, same faces in every frame. No shadow, no floor.",
+      "estado": "generado",
+      "nota": "descartado: Wipi fuera de modelo (ojos saltones y pompón, gorro chico y sin rastas en el abrazo), humo agregado, fondo celeste",
+      "job": "EPX0rFcPXOK5Boz6yNhB",
+      "costo": "4.072 créditos (USD 0,81)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-juego-v02/videos/abrazo-DR-kling-v01.mp4"
+      ]
+    },
+    {
+      "id": "npc_wipi__reencuentro_wipi_en_el_juego_v02_abrazo__2",
+      "fecha": "2026-12-22",
+      "etiqueta": "reencuentro Wipi en el juego v02: abrazo v02",
+      "herramienta": "elevenlabs",
+      "modelo": "kling-3-pro",
+      "parametros": "5 s, 1:1, 1080p, sin audio; start frame claves/inicio-abrazo-DR-v01.png; negativo con redesign, googly eyes, pompom, smoke, light blue background",
+      "prompt": "2D animation for a hand-painted point-and-click adventure game, on a flat solid pure blue background (#0000FF) that stays exactly the same saturated blue in every frame.\n\nTwo old friends reunited, exactly as in the first frame. On the left, the young man crouching on the balls of his feet: messy black curly hair, smooth clean-shaven young face, black suit, white shirt, thin black tie, torn hole at his right knee. On the right, his small cartoon plant friend growing from a terracotta pot.\n\nHer design never changes in any frame: the same big wide striped green, yellow and red knitted cap with no pompom, the same long dark dreadlocks hanging down, the same sleepy half-closed reddish eyes and calm smile, the same thin curvy stem and leaf hands, the same size.\n\nAction timeline:\n0 to 1.5 seconds: he smiles warmly at her and slowly leans toward her, still crouching.\n1.5 to 3 seconds: he gently puts one arm around her stem; she bends her stem slowly toward him, rests the side of her cap against his chest and lays one leaf hand on his shoulder; he closes his eyes.\n3 to 5 seconds: they stay in that soft hug with calm, moved smiles, breathing slowly, almost still.\nThe terracotta pot never moves and his shoes stay planted on the same spot the whole time.\n\nCamera: static locked-off shot, no zoom, no pan, no tilt, no cut. Both characters stay fully inside the frame.\n\nStyle: keep exactly the hand-painted illustration of the first frame, same line work, same colors, same flat even lighting. No smoke, no shadow, no floor.",
+      "estado": "generado",
+      "nota": "Wipi en modelo; abre más los ojos rojos entre 0,5 y 1,8 s",
+      "job": "wdM7cD4x9E9AQsdReeyg",
+      "costo": "3.394 créditos (USD 0,68)",
+      "imagenes": [
+        "output/intros/mashup/arte/reencuentro-wipi-juego-v02/videos/abrazo-DR-kling-v02.mp4"
       ]
     }
   ]

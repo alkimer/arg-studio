@@ -10,7 +10,16 @@
       "voz": "Orus + Seed-VC hacia CRISTIAN_01–05",
       "modelo": "versión histórica sin identificar",
       "referencia": "output/cinematicas/cin_intro/audio/voces_cristian/flow/CRISTIAN_01.wav",
-      "nota": "Orus sin el procesamiento no reproduce la voz final. Reutilizar las tomas aprobadas."
+      "nota": "Orus sin el procesamiento no reproduce la voz final. Reutilizar las tomas aprobadas.",
+      "toma_hey_dad": {
+        "fecha": "2026-12-23",
+        "texto": "Hey, Dad!",
+        "proveedor": "Gemini TTS (gemini-2.5-pro-preview-tts, Orus) + Seed-VC hacia CRISTIAN_01–03",
+        "prompt": "Say warmly and casually, a tired young man happy to be home, greeting his old father as he walks into the living room: Hey, Dad!",
+        "archivo": "output/cinematicas/cin_casa_reencuentro/voces/cristian-hey-dad-v01.wav",
+        "uso": "cutscene «Reencuentro en casa: primera vez» (línea AC 1270)",
+        "nota": "Tres tomas de Gemini; la 3 decía «Gad» y la 2 salió «He dead» tras Seed-VC: se usó la 1."
+      }
     },
     "npc_chofer_ambulancia": {
       "nombre": "Chofer",
@@ -176,7 +185,89 @@
       "referencia": "output/personajes/npc_wip/voz_pruebas/Wipi-Andre-teasing-B.mp3",
       "toma": "RN8oMCVTK9uwhIkKwzRy",
       "direccion": "[teasing] You moved to Bahía Blanca… [teasing] You took your guitars. You even took the extension cord. [chuckles softly] [hushed] And you left me here. [pause] [smiling, gravelly whisper] All green, bro. [playfully] This time, I'm coming with you. [long pause] [whispers] Hey, bro… I was one of the twelve. [warm] You guys were good.",
-      "library_file_id": "libfile_e95bb48a06c88191b9f03f2eb5704fc9"
+      "library_file_id": "libfile_e95bb48a06c88191b9f03f2eb5704fc9",
+      "reencuentro_flow_sts": {
+        "fecha": "2026-12-22",
+        "proveedor": "ElevenLabs",
+        "modelo": "eleven_voice_changer_v2",
+        "voice_id": "FQgUPi4jH6bRiCxESMYg",
+        "fuente": "voz de Wipi generada por Google Flow (clips 2b, 2c, 2d), aislada con audio_isolation",
+        "creditos": 740,
+        "tomas": [
+          "output/intros/mashup/arte/reencuentro-wipi-v03-papa/flow/wipi-andre-sts-A.mp3",
+          "output/intros/mashup/arte/reencuentro-wipi-v03-papa/flow/wipi-andre-sts-B.mp3"
+        ],
+        "estado": "Descartada por el autor (22/12/2026): prefiere la voz original de Flow"
+      },
+      "reencuentro_diseno_voz_v01": {
+        "fecha": "2026-12-22",
+        "proveedor": "ElevenLabs",
+        "modelo": "eleven_ttv_v4",
+        "pedido_autor": "como la de Flow pero más fumanchera, más susurrada, acento inglés americano con jamaiquino, afrodescendiente",
+        "descripcion": "Laid-back stoner Rasta man of African descent, Jamaican accent blended with American English. Soft, husky, half-whispered voice, slow relaxed drawl, mellow and warm, a bit sleepy and hoarse, like he is sharing a secret with an old friend.",
+        "previews": {
+          "1": "49lgf6lJjuMOsN8MnetR",
+          "2": "TtFPE3zbTvGptDISX07b",
+          "3": "Y8tQrCd9Y0YaisvcS60h"
+        },
+        "archivos": "output/intros/mashup/arte/reencuentro-wipi-v03-papa/flow/voz-diseno-v01/",
+        "estado": "Descartadas por el autor (22/12/2026): no le gustó ninguna"
+      },
+      "reencuentro_biblioteca_v01": {
+        "fecha": "2026-12-22",
+        "proveedor": "ElevenLabs",
+        "modelo": "eleven_v4",
+        "creditos": 765,
+        "pedido_autor": "voz de afroamericano yankee, más fumona, aireada, susurrando pero con gracia",
+        "texto": "[whispering, laid-back, stoned and mellow] You moved to Bahía Blanca. ... [chuckles softly] No hard feelings! All green, bro! [warm, airy whisper] This time, I'm coming with you.",
+        "candidatas": {
+          "1-trey": "7WFXnV3RliG36epJXuCr",
+          "2-kendis": "vPKxEqHrOFRtjZNc6MMX",
+          "3-chris": "3l5GeO9qXiy3jQMbcFtT",
+          "4-jamal": "TVXI3QldmALsuhmYb6Kc",
+          "5-andreas-caribe": "0aXgh8m15tTcq0dsi6OD",
+          "6-big-e": "HQGPWHDpDHVQkuYefgzx"
+        },
+        "archivos": "output/intros/mashup/arte/reencuentro-wipi-v03-papa/flow/voz-biblioteca-v01/",
+        "estado": "Descartadas por el autor (22/12/2026), incluida Jamal tras probarla en el video"
+      },
+      "reencuentro_jamal_v01": {
+        "fecha": "2026-12-22",
+        "voice_id": "TVXI3QldmALsuhmYb6Kc",
+        "nombre": "Jamal - Raw & Gritty",
+        "sts": {
+          "modelo": "eleven_voice_changer_v2",
+          "fuente": "voz-flow-aislada-v01.mp3",
+          "archivo": "flow/wipi-jamal-sts.mp3",
+          "creditos": 185,
+          "video": "flow/reencuentro-wipi-montaje-v03-jamal-sts.mp4"
+        },
+        "tts_encajado": {
+          "modelo": "eleven_v4",
+          "archivo": "flow/voz-biblioteca-v01/4-jamal.mp3",
+          "video": "flow/reencuentro-wipi-montaje-v03-jamal-tts.mp4",
+          "nota": "cada frase pegada al arranque de la frase de Flow, sin estirar"
+        },
+        "estado": "Descartada por el autor (22/12/2026): «no me gusta»"
+      },
+      "preferencia_flow": {
+        "fecha": "2026-12-22",
+        "decision": "Para Wipi en los clips de Google Flow se usa la voz que genera Flow, sin convertirla: «las voces que vienen de Flow son las que más me gustan para Wipi».",
+        "tratamiento": "aislar la voz (ElevenLabs voice-isolator) para sacar el fondo de cada clip y unir sin saltos",
+        "descartadas": [
+          "Andre por speech-to-speech",
+          "3 voces diseñadas (voz-diseno-v01)",
+          "6 voces de biblioteca afroamericanas (voz-biblioteca-v01)",
+          "Jamal STS y TTS"
+        ],
+        "pendiente": "decidir si la voz de Wipi en el juego (Andre) sigue o se busca algo parecido a la de Flow",
+        "archivos": "output/intros/mashup/arte/reencuentro-wipi-v03-papa/flow/"
+      },
+      "uso_juego": {
+        "fecha": "2026-12-23",
+        "nota": "En la cutscene del primer ingreso (líneas AC 1272–1274) Wipi habla con la voz de Flow aislada, como en los clips de Flow (Marco, 22/12: «las voces que vienen de Flow son las que más me gustan para Wipi»).",
+        "archivos": "output/cinematicas/cin_casa_reencuentro/voces/wipi-1-te-fuiste-v01.wav, wipi-2-no-hard-feelings-v01.wav, wipi-3-me-voy-con-vos-v01.wav"
+      }
     },
     "npc_jim": {
       "nombre": "Jim",
@@ -262,6 +353,47 @@
       "nombre": "Policía por radio",
       "estado": "referencia histórica, sin ID reproducible. Usar el audio original.",
       "referencia": "intro_media/VOZ_POLICIA_radio.wav"
+    },
+    "npc_papa_cristian": {
+      "nombre": "Papá",
+      "estado": "Aprobada por el autor (21/12/2026) · Michael Moody",
+      "proveedor": "ElevenLabs",
+      "modelo": "eleven_v4",
+      "prueba": {
+        "fecha": "2026-12-21",
+        "texto_en": "[warm, eyes on the TV] Hey, son! Good to see you... [hushed] Shh. Kelin's on.",
+        "texto_es": "¡Hijo! Qué bueno verte... Shh. Está Kelin.",
+        "carpeta": "output/personajes/npc_papa_cristian/voz/pruebas-2026-12-21/",
+        "candidatas": [
+          {
+            "voz": "Michael Moody - Grandfatherly warm and deep",
+            "voice_id": "PerZoH0r6nxBZXCoIPpv",
+            "archivo": "papa_en_michael_moody.mp3"
+          },
+          {
+            "voz": "Grandpa Dave - Mature",
+            "voice_id": "W6LGAzr52MjJazvXqoXq",
+            "archivo": "papa_en_grandpa_dave.mp3"
+          },
+          {
+            "voz": "Abuelo Ramon - Warm, Wise and Raspy (rioplatense)",
+            "voice_id": "sRJO39TFBL0JSuZYwaTn",
+            "archivo": "papa_en_abuelo_ramon.mp3 / papa_es_abuelo_ramon.mp3"
+          }
+        ],
+        "creditos": 160,
+        "nota": "En la toma en español el modelo leyó en voz alta la etiqueta en castellano; se recortaron los primeros 2 s. Las etiquetas van en inglés aunque el texto sea en español.",
+        "eleccion": "Michael Moody (Marco, 21/12/2026). Descartadas: Grandpa Dave y Abuelo Ramon."
+      },
+      "voz": "Michael Moody - Grandfatherly warm and deep",
+      "voice_id": "PerZoH0r6nxBZXCoIPpv",
+      "fecha": "2026-12-21",
+      "referencia": "output/personajes/npc_papa_cristian/voz/pruebas-2026-12-21/papa_en_michael_moody.mp3",
+      "uso_juego": {
+        "fecha": "2026-12-23",
+        "archivo": "output/cinematicas/cin_casa_reencuentro/voces/papa-hey-son-v01.wav",
+        "nota": "La toma aprobada (papa_en_michael_moody.mp3) sin silencios y a −16 LUFS; línea AC 1271 de la cutscene del primer ingreso."
+      }
     }
   },
   "rutas": "output/ desde arg-studio. intro_media/ e intros/ desde ~/Documents/BlenderProjects/."

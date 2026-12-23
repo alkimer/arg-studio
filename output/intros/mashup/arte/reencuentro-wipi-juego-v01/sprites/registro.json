@@ -1,0 +1,84 @@
+{
+ "cristian": {
+  "escala": 1.2815,
+  "cris2_agacharse_DL": {
+   "frames": 124,
+   "tam": [
+    488,
+    1164
+   ],
+   "pivote": [
+    0.48053,
+    0.00601
+   ],
+   "fps": 24
+  },
+  "cris2_cuclillas_DL": {
+   "frames": 72,
+   "tam": [
+    496,
+    748
+   ],
+   "pivote": [
+    0.48286,
+    0.00535
+   ],
+   "fps": 24
+  },
+  "cris2_cuclillas_habla_DL": {
+   "frames": 70,
+   "tam": [
+    496,
+    748
+   ],
+   "pivote": [
+    0.48286,
+    0.00535
+   ],
+   "fps": 24
+  }
+ },
+ "wipi": {
+  "escala": 0.3896,
+  "ancho_maceta_sprite": 99.1,
+  "wipi_girada_idle": {
+   "frames": 60,
+   "tam": [
+    196,
+    376
+   ],
+   "pivote": [
+    0.49768,
+    0.01458
+   ],
+   "fps": 24
+  },
+  "wipi_girada_habla": {
+   "frames": 76,
+   "tam": [
+    248,
+    384
+   ],
+   "pivote": [
+    0.45381,
+    0.01427
+   ],
+   "fps": 24
+  }
+ },
+ "abrazo": {
+  "escala": 0.8057,
+  "abrazo_wipi_cristian": {
+   "frames": 124,
+   "tam": [
+    496,
+    492
+   ],
+   "pivote": [
+    0.1938,
+    0.01218
+   ],
+   "fps": 24
+  }
+ }
+}

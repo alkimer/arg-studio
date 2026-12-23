@@ -16,7 +16,7 @@
 | items | 23 | 8 | 0 | 13 | 44 |
 | puzzles | 9 | 12 | 0 | 11 | 32 |
 | mapas | 1 | 2 | 0 | 0 | 3 |
-| cinematicas | 0 | 2 | 0 | 0 | 2 |
+| cinematicas | 0 | 3 | 0 | 0 | 3 |
 
 ## Escenarios
 
@@ -157,6 +157,7 @@
 
 **🟡 En discusión — estado actual según la última charla**
 
+- `cin_casa_reencuentro` — Primer ingreso a la casa de los padres: saludo a Papá y reencuentro con Wipi · ~44 s, cutscene de AC en tiempo real con los sprites del juego (Marco, 23/12/2026): «Hey, Dad!», Papá contesta sin sacar la vista de la tele, Cristian se agacha junto a Wipi, el reclamo de Bahía Blanca, «No hard feelings! All green, bro!», el abrazo de la v06 del mashup y «This time, I'm coming with you» con fundido a negro. Reemplaza al video viejo cin_casa_padres_reencuentro.mp4 de la puerta (Papá de pie, otro living) y al intento con Flow.
 - `cin_intro` — Intro, parte 1: la mañana de Tocho y el piano · ~26 s, basado en docs/original/ARG-INTRO.pdf: despertador, espejo, desayuno, confiscación, el piano baja rodando la calle y choca a Cristian de atrás. Sin el hombre de la camisa de fuerza ni el "Oh oh" (decisión del autor, 2026-09-30). Sigue en cin_intro_cielo.
 - `cin_intro_cielo` — Intro, parte 2: el cielo · ~40 s. Puerta del cielo ('HEAVEN OF PREMATURE DEATHS'), calle principal (Sena vs Villanova, Van Gogh sin verse), el BAR 27 apagado, Poe recitando, el palazo del captador y la bolsa. Sin diálogo generado: voces aparte. Viene de cin_intro.
 

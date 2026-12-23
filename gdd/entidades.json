@@ -1312,6 +1312,20 @@
       ],
       "nota": "~40 s. Puerta del cielo ('HEAVEN OF PREMATURE DEATHS'), calle principal (Sena vs Villanova, Van Gogh sin verse), el BAR 27 apagado, Poe recitando, el palazo del captador y la bolsa. Sin diálogo generado: voces aparte. Viene de cin_intro.",
       "imagen": "output/cinematicas/cin_intro_cielo/panel-2.png"
+    },
+    "cin_casa_reencuentro": {
+      "nombre": "Primer ingreso a la casa de los padres: saludo a Papá y reencuentro con Wipi",
+      "estado": "propuesto",
+      "ficha": "output/cinematicas/cin_casa_reencuentro/trabajos.md",
+      "personajes": [
+        "npc_tocho",
+        "npc_papa_cristian",
+        "npc_wip"
+      ],
+      "escenarios": [
+        "esc_casa_padres_cristian"
+      ],
+      "nota": "~44 s, cutscene de AC en tiempo real con los sprites del juego (Marco, 23/12/2026): «Hey, Dad!», Papá contesta sin sacar la vista de la tele, Cristian se agacha junto a Wipi, el reclamo de Bahía Blanca, «No hard feelings! All green, bro!», el abrazo de la v06 del mashup y «This time, I'm coming with you» con fundido a negro. Reemplaza al video viejo cin_casa_padres_reencuentro.mp4 de la puerta (Papá de pie, otro living) y al intento con Flow."
     }
   }
 }

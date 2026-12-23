@@ -56,6 +56,14 @@
       "area": "herramientas de IA",
       "que_paso": "En la toma 17 del Mashup (Cristian revive en la camilla) se mostró la v06 revisando el lugar, la disposición y las fichas, pero no el cuerpo: Cristian tenía las piernas cortadas (muslos que terminaban en la rodilla, sin pantorrillas ni pies). Lo vio Marco.",
       "leccion": "Antes de mostrar una imagen con personas, ampliar cada figura (recortar y mirar) y contar: cabeza, dos brazos y manos con cinco dedos, dos piernas enteras con pies, ropa continua; y chequear que la pose tenga sentido con el objeto (en qué punta de la camilla está la cadera, hacia dónde van las piernas). Recién después mostrarla."
+    },
+    {
+      "id": "L-012",
+      "fecha": "2026-12-21",
+      "titulo": "Cristian sin el traje roto en los cuadros del reencuentro",
+      "area": "herramientas de IA",
+      "que_paso": "Generé cuatro cuadros del reencuentro con Wipi con Cristian de traje sano. Usé de referencia solo la hoja de cara de cine y no leí el model sheet del tramo. Marco: «¿te acordás de cómo está definido el personaje? ¿lo pediste siquiera en el prompt?».",
+      "leccion": "Antes de cada prompt de un personaje, leer su ficha y el model sheet del tramo de la historia en que está (Cristian después del piano: output/personajes/npc_tocho/model_sheet_traje_roto.md, rodilla y omóplato derechos rotos), pasar ese model sheet como referencia, describir la ropa en el prompt y revisar la ropa ampliada antes de mostrar."
     }
   ]
 }

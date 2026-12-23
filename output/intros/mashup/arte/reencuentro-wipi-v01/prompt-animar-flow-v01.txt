@@ -1,0 +1,6 @@
+Para Google Flow (Frames to Video). Primer cuadro: reencuentro-inicio-seedream-5-pro-v01.png. Último cuadro: reencuentro-final-seedream-5-5-v03.png. 8 s, 16:9. 21/12/2026.
+Sin diálogo en Flow: las voces de Wipi y Cristian ya están asignadas (output/audio/voces.json) y se ponen después en el montaje.
+
+Hand painted 2D animated film, the painted style of the first frame stays exactly the same the whole shot, no change of look. Static camera, a very slow push in.
+A man in a black suit crouches in an old living room in front of a small potted plant character with a striped knitted cap and dreadlocks. They look straight into each other's eyes. The plant grins wide and opens his leaf arms, delighted. The man's face goes from surprise to a moved smile, he drops softly onto his knees, moves forward and hugs the pot against his chest; the plant wraps a leaf arm around his neck and leans his cheek against the man's face. Both close their eyes and stay still, hugging, at the end.
+Gentle, small, believable movements, no exaggerated cartoon squash, no extra hands or arms, the room does not change. No speech, no text, no subtitles. Only quiet room tone.

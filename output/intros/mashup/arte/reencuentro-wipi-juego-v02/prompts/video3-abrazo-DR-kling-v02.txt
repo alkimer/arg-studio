@@ -1,0 +1,15 @@
+2D animation for a hand-painted point-and-click adventure game, on a flat solid pure blue background (#0000FF) that stays exactly the same saturated blue in every frame.
+
+Two old friends reunited, exactly as in the first frame. On the left, the young man crouching on the balls of his feet: messy black curly hair, smooth clean-shaven young face, black suit, white shirt, thin black tie, torn hole at his right knee. On the right, his small cartoon plant friend growing from a terracotta pot.
+
+Her design never changes in any frame: the same big wide striped green, yellow and red knitted cap with no pompom, the same long dark dreadlocks hanging down, the same sleepy half-closed reddish eyes and calm smile, the same thin curvy stem and leaf hands, the same size.
+
+Action timeline:
+0 to 1.5 seconds: he smiles warmly at her and slowly leans toward her, still crouching.
+1.5 to 3 seconds: he gently puts one arm around her stem; she bends her stem slowly toward him, rests the side of her cap against his chest and lays one leaf hand on his shoulder; he closes his eyes.
+3 to 5 seconds: they stay in that soft hug with calm, moved smiles, breathing slowly, almost still.
+The terracotta pot never moves and his shoes stay planted on the same spot the whole time.
+
+Camera: static locked-off shot, no zoom, no pan, no tilt, no cut. Both characters stay fully inside the frame.
+
+Style: keep exactly the hand-painted illustration of the first frame, same line work, same colors, same flat even lighting. No smoke, no shadow, no floor.

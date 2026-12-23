@@ -32,6 +32,8 @@
 
 ## 3. Diseño de voz y diálogo
 
+- **Voz:** 📗 Michael Moody (ElevenLabs, `PerZoH0r6nxBZXCoIPpv`, eleven_v4), elegida por el autor el 2026-12-21. Registro en `output/audio/voces.json`.
+
 - **Registro y vocabulario:** 🔴
 - **Ritmo de habla:** 📗 cuando un tema lo entusiasma, se larga a hablar.
 - **Subtexto y tono:** 🔴

@@ -1,0 +1,11 @@
+Modelo: bytedance-seedream-5-pro (ElevenLabs Creative por MCP, 50 % de descuento), 2048x1152 · 16:9, 436 créditos (~USD 0,087), 21/12/2026.
+Motivo de la v02: Marco: «no me gustan, el escenario tiene que respetar el interior casa padres cristian, ahí se reencuentra con wipi». ⚫ La carpeta reencuentro-wipi-v01 inventaba otro living (luz de atardecer por una ventana, otra chimenea).
+Imágenes: 1 reencuentro-inicio-seedream-5-pro-v01.png de esta carpeta, 2 duo-seedream-5-pro-v01, 3 cara de cine de Cristian.
+
+Image 1 is the first frame of a shot. Paint the LAST frame of the same shot, a few seconds later: the same room, the same camera, the same framing, the same light, the same painting style. Every object in the room stays exactly where it is in image 1: the window with blinds and lace curtains, the leather sofa back and the coffee table with the bowl on the left, the door with the star shaped glass, the open double glass door to the dining room with the hanging lamp, the horse painting, the TV on its stand with the old radio, and the brick fireplace with the fire on the right. Same floor tiles, same firelight.
+
+What changed: the hug, in the same spot on the floor, between the sofa and the fireplace. Cristian (the man in image 1, also the man on the left in image 2 and the face in image 3) has dropped onto both knees and moved forward to the pot. He hugs the plant character, his left arm around the pot and his right hand gently on the back of the plant's round head, his cheek resting against the side of the plant's green face, eyes closed, a quiet moved smile. The plant character, same design as in image 1, same striped knitted cap, same dreadlocks, same pot, wraps both leaf arms around Cristian's neck, his eyes closed too, a happy tender grin. Nothing in his leaf hands. The warm firelight from the right falls across both faces.
+
+Count: Cristian has exactly two arms and exactly two hands with five fingers, both knees on the floor, two shoes. The plant has one stem, two leaf arms and one pot.
+
+No smooth digital painting, no soft blur, no neon, no anime, no 3D, no photo, no text.

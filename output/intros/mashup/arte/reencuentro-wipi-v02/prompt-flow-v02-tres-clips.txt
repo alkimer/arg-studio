@@ -1,0 +1,29 @@
+Google Flow, reencuentro con Wipi v02, 21/12/2026. Pedido de Marco: «Cristian entra a la casa, se acerca a Wipi, Wipi le dice lo de Bahía Blanca, Cristian le dice I am so sorry, y cuando Wipi le dice All green bro, se abrazan». Personajes arrobados.
+Ingredientes en Flow (nombrarlos así para que funcione la arroba):
+  @Cristian = output/personajes/npc_tocho/model_sheet/cristian_model_sheet_v2a.png (cuerpo y traje roto; la hoja de cara de cine NO, no tiene el traje)
+  @Wipi     = output/personajes/npc_wip/referencias/wipi-cuerpo-entero-repintado.png
+Tres clips de 8 s, 16:9, uno por persona que habla (Flow cruza las líneas si hablan dos en el mismo clip). Cada clip termina en el cuadro donde empieza el siguiente.
+Las voces de Flow se reemplazan después en ElevenLabs (speech to speech) por las asignadas en output/audio/voces.json: Wipi = Andre, eleven_v4. Así se conservan el ritmo y la boca de Flow.
+
+CLIP 1 · Cristian entra; habla Wipi
+Primer cuadro: reencuentro-entrada-seedream-5-5-v03-traje-roto.png · Último cuadro: reencuentro-inicio-seedream-5-5-v02-traje-roto.png
+
+Hand painted 2D animated film, the painted style of the first frame stays exactly the same the whole shot. @Cristian wears his worn black suit torn at the right knee and over the right shoulder blade, exactly as in the frames, the whole shot. Static camera. The living room of an old family house at night, lit only by the fireplace.
+@Cristian closes the front door behind him and walks slowly across the room toward @Wipi, the potted plant by the fireplace, then crouches down in front of him, face to face, a little guilty.
+While @Cristian walks, @Wipi watches him with half closed eyes and a slow teasing smile, and speaks to him with a relaxed, playful Jamaican accent, like an old friend scolding him as a joke: "You moved to Bahía Blanca. You took your guitars. You even took the extension cord. And you left me here."
+Only @Wipi speaks in this clip. @Cristian keeps his mouth closed. Gentle, believable movements, the room does not change, the fire keeps flickering. No music, no text, no subtitles.
+
+CLIP 2 · habla Cristian
+Primer cuadro: reencuentro-inicio-seedream-5-5-v02-traje-roto.png · Último cuadro: reencuentro-inicio-seedream-5-5-v02-traje-roto.png
+
+Hand painted 2D animated film, the painted style of the first frame stays exactly the same the whole shot. @Cristian wears his worn black suit torn at the right knee and over the right shoulder blade, exactly as in the frames, the whole shot. Static camera, a very slow push in. The living room of an old family house at night, lit only by the fireplace.
+@Cristian, crouching in front of @Wipi, lowers his eyes for a moment, then looks at him and says quietly, sincere, a tired man's voice: "I'm so sorry, bro. I really am."
+Only @Cristian speaks in this clip. @Wipi listens with his mouth closed, his grin slowly coming back. Gentle, small movements, the room does not change, the fire keeps flickering. No music, no text, no subtitles.
+
+CLIP 3 · habla Wipi y se abrazan
+Primer cuadro: reencuentro-inicio-seedream-5-5-v02-traje-roto.png · Último cuadro: reencuentro-final-seedream-5-5-v02-traje-roto.png
+
+Hand painted 2D animated film, the painted style of the first frame stays exactly the same the whole shot. @Cristian wears his worn black suit torn at the right knee and over the right shoulder blade, exactly as in the frames, the whole shot. Static camera, a very slow push in. The living room of an old family house at night, lit only by the fireplace.
+@Wipi grins wide, opens his leaf arms and says with a warm, happy Jamaican accent: "All green, bro!"
+@Cristian smiles, moved, drops softly onto both knees and hugs @Wipi, one hand on the stem and the other gently on the back of his head; @Wipi wraps both leaf arms around @Cristian's neck and leans his cheek against his face. Both close their eyes and stay still, hugging, at the end.
+Only @Wipi speaks, once, at the start. No extra hands or arms, the room does not change, the fire keeps flickering. No music, no text, no subtitles.
