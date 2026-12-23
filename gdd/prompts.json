@@ -8018,6 +8018,149 @@
       "imagenes": [
         "output/intros/mashup/arte/reencuentro-wipi-juego-v01/videos/cristian-habla-cuclillas-minimax-v01.mp4"
       ]
+    },
+    {
+      "id": "npc_tocho__mashup_panico_tras_el_telon_estilo_alk_v",
+      "fecha": "2026-12-23",
+      "etiqueta": "mashup · pánico tras el telón · estilo ALK v01",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5-pro",
+      "parametros": "16:9, 2K (2048x1152); refs: 03B-I7-Banda-tras-el-telon-v03 (composición), piano, bolsa, duo v01 (estilo)",
+      "prompt": "Repaint image 1 as a NEW frame of the same animated film as images 2, 3 and 4. It must look like it was painted by the same hand on the same day as images 2, 3 and 4.\n\nSTYLE comes only from images 2, 3 and 4, copy it exactly: hand painted 2D game cinematic, muted gouache; flat angular patches of color with two or three values per object; hair, leather jackets and dark corners melt into solid blue black or green black masses with almost no drawing inside; one strong hard warm light, pale cream and warm peach, thrown in big patches with sharp cut edges and long graphic shadows; a thin bright broken rim of warm light on hair, ears, noses, shoulders and fingers that appears and stops; a fine dark contour line that cuts each figure out, like the men in image 4; loose dry brush strokes that overshoot the shapes, scratchy ragged edges; thin tangled lines of cables, ropes and gaffer tape in the background; worn, scratched stage floor boards and battered road cases; detailed worn background, calm figures. Cold grey blue and teal shadows against warm cream, ochre and peach light; the red velvet curtain is the single color accent, deep and muted, not glossy. Slightly tilted camera, nothing straight.\n\nCOMPOSITION, CHARACTERS AND MOMENT come only from image 1, keep them exactly: backstage of a tiny pub, behind a closed red velvet front curtain, four young rock musicians waiting and not playing. Left foreground: the drummer in large side profile, seated at his drums, worn backwards baseball cap, sleeveless dark vest, drumsticks in both hands, a big brass cymbal in front of him. Behind the cymbal: the shirtless bass player seen from the back, long messy blond hair, leather strap across his bare back, black leather trousers. Just right of center: Cristian, the singer, the focal point: messy black shag hair, open black leather jacket, plain white T-shirt, ripped dark jeans, red worn Stratocaster with white pickguard hanging from his strap; his back nearly pressed against the curtain, one hand still clenching the edge of the red velvet at shoulder height, knees buckling, shoulders hunched, frozen in stage fright, sweating, eyes wide with panic. A hairline opening in the curtain next to his fingers lets through a sliver of blinding gold pub light and a glimpse of out of focus crowd silhouettes, and throws a hard amber line across the dark floor. Right: the other guitarist, black bowl haircut, black leather jacket, cream offset guitar, standing still and staring at Cristian. Amp on the right, ropes hanging top right.\n\nLIGHT: the hard warm light comes only from the slit in the curtain and from a warm stage light behind the curtain top, cutting peach patches and sharp rims on Cristian's scared face, his hand on the velvet, the cymbal, the drummer's arm and the blond hair. Everything away from that light falls into cold blue green shadow.\n\nKeep every person's face, hair, clothes, instrument, hands and position from image 1; five fingers on each hand. Natural adult proportions, not caricature.\n\nNo smooth digital painting, no glossy oil painting, no soft blur everywhere, no neon colors, no thick even comic outline around everything, no strand by strand hair, no pores, no wrinkles drawn line by line, no anime, no 3D, no photo. No text.",
+      "estado": "generado",
+      "nota": "Oscura para el estilo: luz clara 71 y superficie clara 6 % en medir_estilo_alk.py",
+      "job": "6JbaNnFO0BRj0KIakp3W",
+      "costo": "450 créditos ElevenLabs (≈ USD 0,09, con 50 % de descuento MCP)",
+      "imagenes": [
+        "output/intros/mashup/arte/panico-telon-alk-v01/panico-telon-seedream-5-pro-v01.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__mashup_panico_tras_el_telon_estilo_alk_v_2",
+      "fecha": "2026-12-23",
+      "etiqueta": "mashup · pánico tras el telón · estilo ALK v02",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5-pro",
+      "parametros": "16:9, 2K (2048x1152); mismas 4 refs que la v01",
+      "prompt": "Repaint image 1 as a NEW frame of the same animated film as images 2, 3 and 4. It must look like it was painted by the same hand on the same day as images 2, 3 and 4.\n\nSTYLE comes only from images 2, 3 and 4, copy it exactly: hand painted 2D game cinematic, muted gouache; flat angular patches of color with two or three values per object; hair, leather jackets and dark corners melt into solid blue black or green black masses with almost no drawing inside; one strong hard warm light, pale cream and warm peach, thrown in big patches with sharp cut edges and long graphic shadows; a thin bright broken rim of warm light on hair, ears, noses, shoulders and fingers that appears and stops; a fine dark contour line that cuts each figure out, like the men in image 4; loose dry brush strokes that overshoot the shapes, scratchy ragged edges; thin tangled lines of cables, ropes and gaffer tape in the background; worn, scratched stage floor boards and battered road cases; detailed worn background, calm figures. Cold grey blue and teal shadows against warm cream, ochre and peach light; the red velvet curtain is the single color accent, deep and muted, not glossy. Slightly tilted camera, nothing straight.\n\nCOMPOSITION, CHARACTERS AND MOMENT come only from image 1, keep them exactly: backstage of a tiny pub, behind a closed red velvet front curtain, four young rock musicians waiting and not playing. Left foreground: the drummer in large side profile, seated at his drums, worn backwards baseball cap, sleeveless dark vest, drumsticks in both hands, a big brass cymbal in front of him. Behind the cymbal: the shirtless bass player seen from the back, long messy blond hair, leather strap across his bare back, black leather trousers. Just right of center: Cristian, the singer, the focal point: messy black shag hair, open black leather jacket, plain white T-shirt, ripped dark jeans, red worn Stratocaster with white pickguard hanging from his strap; his back nearly pressed against the curtain, one hand still clenching the edge of the red velvet at shoulder height, knees buckling, shoulders hunched, frozen in stage fright, sweating, eyes wide with panic. A hairline opening in the curtain next to his fingers lets through a sliver of blinding gold pub light and a glimpse of out of focus crowd silhouettes, and throws a hard amber line across the dark floor. Right: the other guitarist, black bowl haircut, black leather jacket, cream offset guitar, standing still and staring at Cristian. Amp on the right, ropes hanging top right.\n\nLIGHT, the most important part: the scene must be much BRIGHTER than a dark backstage. A bare warm work lamp hanging high at the top left of the backstage throws one strong low raking light, pale cream and warm peach, across the whole frame from left to right, cut into big hard-edged stripes and patches with long graphic shadows: big pale peach patches on the drummer's bare shoulder and arm, the brass cymbal, the shirtless bass player's back and blond hair, the red velvet folds, Cristian's frightened face, white T-shirt and red guitar, and long bright stripes on the floor boards. A second, blinding gold light pours through the slit in the curtain next to Cristian's fingers and throws a hard amber line across the floor. About a fifth of the picture is pale lit surface. Only what is away from the lamp falls into cold grey blue and teal shadow, like images 2, 3 and 4.\n\nKeep every person's face, hair, clothes, instrument, hands and position from image 1; five fingers on each hand. Natural adult proportions, not caricature.\n\nNo smooth digital painting, no glossy oil painting, no soft blur everywhere, no neon colors, no thick even comic outline around everything, no strand by strand hair, no pores, no wrinkles drawn line by line, no anime, no 3D, no photo. No text.",
+      "estado": "generado",
+      "nota": "Lámpara de trabajo arriba a la izquierda; luz clara 79 y superficie clara 8 % (cerca del mínimo 80 / 10 %)",
+      "job": "tijXl6PappNoDnwEYTdL",
+      "costo": "450 créditos ElevenLabs (≈ USD 0,09, con 50 % de descuento MCP)",
+      "imagenes": [
+        "output/intros/mashup/arte/panico-telon-alk-v01/panico-telon-seedream-5-pro-v02.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__mashup_panico_tras_el_telon_estilo_alk_v_3",
+      "fecha": "2026-12-23",
+      "etiqueta": "mashup · pánico tras el telón · estilo ALK v03 (telón cerrado)",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5.5",
+      "parametros": "edición de la v02, 16:9, 2720x1536",
+      "prompt": "Edit this image, change only the curtain opening and keep everything else exactly as it is: the same four musicians, poses, faces, hands, instruments, colors, hand-painted gouache style, contour lines and light.\n\nThe red velvet curtain behind the singer in the black leather jacket must be completely closed from top to bottom: remove the tall bright slit that runs from the floor up to his shoulder and the crowd seen through it, and paint closed red velvet folds there, matching the rest of the curtain. Keep only one small opening, a narrow gap about the size of his face, at his eye level right next to his hand that pulls the edge of the curtain aside, as if he has just been spying through it: through that small gap a thin sliver of blinding gold pub light and a hint of blurred crowd heads. Remove the long amber line of light on the floor in front of the curtain; the floor there stays in cold shadow with only a faint warm glow under the curtain hem. His hand keeps clenching the edge of the velvet at the gap.\n\nDo not change anything else. No text.",
+      "estado": "generado",
+      "nota": "Pedido de Marco: telón cerrado entero y solo una rendija chica por donde espía Cristian",
+      "job": "cwV9pN8fkPeIDKKCBwxE",
+      "costo": "106 créditos ElevenLabs (≈ USD 0,02)",
+      "imagenes": [
+        "output/intros/mashup/arte/panico-telon-alk-v01/panico-telon-seedream-5-5-v03.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__mashup_pub_cristian_espia_tras_el_telon_",
+      "fecha": "2026-12-23",
+      "etiqueta": "mashup · pub, Cristian espía tras el telón · estilo ALK v01",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5-pro",
+      "parametros": "16:9, 2048x1152; refs: cuadro del pub (composición), piano, bolsa, duo v01",
+      "prompt": "Repaint the realistic painting of the pub crowd in front of the red curtain as a NEW frame of the same animated film as the other images (the man at the piano, the men with the bag, the two-man scene and the band behind the curtain). It must look painted by the same hand on the same day as those images.\n\nSTYLE comes only from the other images, copy it exactly: hand painted 2D game cinematic, muted gouache; flat angular patches of color with two or three values per object; hair, leather jackets and dark corners melt into solid blue black or green black masses with almost no drawing inside; strong hard warm light, pale cream and warm peach, thrown in big patches with sharp cut edges and long graphic shadows; a thin bright broken rim of warm light on hair, ears, shoulders, fists and fingers that appears and stops; a fine dark contour line that cuts each figure out; loose dry brush strokes that overshoot the shapes, scratchy ragged edges; worn brick, peeling posters, rusty pipes and scratched stage boards. Cold grey blue and teal shadows against warm cream, ochre and peach light; the red velvet curtain is the single color accent, deep and muted, not glossy, the same curtain as in the band image. Slightly tilted camera, nothing straight.\n\nCOMPOSITION AND MOMENT come only from the realistic pub painting, keep them exactly: a small grungy rock pub seen from behind the audience. A low wooden stage with a closed red velvet curtain, a lone microphone on a stand at the left, a floor monitor, two tall black speakers, four old stage spotlights on a pipe above, a caged wall lamp on the brick wall at left, bottles and a candle on a shelf and a night window at right. The crowd fills the lower half, all seen from behind: messy curly long hair, leather and denim jackets, a black T-shirt with a lightning bolt, a red striped shirt, raised fists, one man shouting with hands around his mouth, one holding a beer, one waving a white napkin, all impatient for the band. In the exact center, through a tiny gap in the curtain, only the head and one hand of Cristian peek out: messy black shag hair, wide terrified eyes, pale sweating face, small but readable, the young singer from the band image.\n\nLIGHT, the most important part: much BRIGHTER than the realistic painting. The four spotlights throw hard cream and peach cones onto the curtain, cutting it into big lit patches and dark folds; one cone lands on the gap where Cristian's frightened face peeks out. The wall lamp throws a warm patch on the brick and on the heads at left. Raised fists, shoulders and hair in the crowd catch sharp broken rims of warm light. About a fifth of the picture is pale lit surface. Everything else falls into cold grey blue and teal shadow.\n\nNatural adult proportions, not caricature; five fingers on every hand, every raised arm attached to a body.\n\nNo smooth digital painting, no glossy oil painting, no soft blur everywhere, no neon colors, no thick even comic outline around everything, no strand by strand hair, no pores, no wrinkles drawn line by line, no anime, no 3D, no photo. No text, no letters on the posters.",
+      "estado": "generado",
+      "nota": "Abertura demasiado grande (medio cuerpo afuera) y telón rosado bajo los conos",
+      "job": "EtSVR6l041qtjIURpBAf",
+      "costo": "464 créditos ElevenLabs (≈ USD 0,09)",
+      "imagenes": [
+        "output/intros/mashup/arte/pub-telon-alk-v01/pub-telon-seedream-5-pro-v01.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__mashup_pub_cristian_espia_alk_v02_telon_",
+      "fecha": "2026-12-23",
+      "etiqueta": "mashup · pub, Cristian espía · ALK v02 (telón cerrado)",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5.5",
+      "parametros": "edición de la v01, 2720x1536",
+      "prompt": "Edit this image, change only the curtain and keep everything else exactly as it is: the same crowd, raised fists, heads, stage, microphone, speakers, spotlights, walls, hand-painted gouache style, contour lines and composition.\n\n1. The red velvet curtain must be completely closed from top to bottom, one continuous wall of vertical folds: remove the big dark split in the middle and the young man's shoulder, arm and body that come out of it. Keep only one small narrow gap in the exact center, at head height, just big enough for his face: through it only the face of the frightened young singer peeks out, messy black shag hair, wide scared eyes, and the fingertips of one hand holding the edge of the velvet. Natural young adult face, not a child, not big cartoon eyes.\n\n2. The curtain must stay deep muted red velvet everywhere, also where the spotlight cones hit it: the lit patches are a warmer, brighter red with peach highlights on the fold ridges, never pale pink or salmon. The dark folds between them are deep crimson and almost black red.\n\nDo not change anything else. No text.",
+      "estado": "generado",
+      "nota": "Rendija chica, pero quedó una raya oscura arriba y el telón salmón",
+      "job": "xnrqe1FOJevGh7PYw1H1",
+      "costo": "106 créditos ElevenLabs (≈ USD 0,02)",
+      "imagenes": [
+        "output/intros/mashup/arte/pub-telon-alk-v01/pub-telon-seedream-5-5-v02.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__mashup_pub_cristian_espia_alk_v03_telon_",
+      "fecha": "2026-12-23",
+      "etiqueta": "mashup · pub, Cristian espía · ALK v03 (telón más rojo)",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5.5",
+      "parametros": "edición de la v02, 2720x1536",
+      "prompt": "Edit this image, change only the curtain color and the dark line above the peeking face; keep everything else exactly as it is: the crowd, fists, stage, microphone, speakers, spotlights, walls, the peeking young man's face and hand, the hand-painted gouache style and composition.\n\n1. Remove the dark vertical split line that runs from the top of the curtain down to the peeking face: the curtain above his head is closed, continuous red velvet folds. The only opening is the small gap around his face and hand.\n\n2. Recolor the whole curtain to deep muted crimson red velvet like a theatre curtain: where the spotlight cones hit, the folds are a warm saturated red with only thin peach highlights on the ridges, never pink, salmon or coral. The shadowed folds are dark wine red. The light cones in the air stay as they are.\n\nDo not change anything else. No text.",
+      "estado": "generado",
+      "nota": "Telón más rojo; la raya oscura arriba de la cabeza sigue",
+      "job": "lgYHmmqVDLpwNY361xLc",
+      "costo": "106 créditos ElevenLabs (≈ USD 0,02)",
+      "imagenes": [
+        "output/intros/mashup/arte/pub-telon-alk-v01/pub-telon-seedream-5-5-v03.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__mashup_pub_cristian_espia_alk_v04_cara_d",
+      "fecha": "2026-12-23",
+      "etiqueta": "mashup · pub, Cristian espía · ALK v04 (cara de Cristian)",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5.5",
+      "parametros": "edición de la v03 con refs 01C-Cristian-rockero-poses-y-expresiones-v05 y 01D-I6-Cristian-panico-entre-bambalinas-v03",
+      "prompt": "Edit the image of the pub crowd in front of the red curtain. Change only the face, hair and hand of the young man peeking through the small gap in the center of the curtain; keep everything else exactly as it is: the crowd, fists, stage, microphone, speakers, spotlights, red curtain, walls, hand-painted gouache style, contour lines and light.\n\nThe peeking man must be the same person as the man in the character sheet with full-body poses and in the close-up of the sweating man by the curtain: a man of about 30, not a boy. His haircut: a dark brown, almost black shaggy mop with a heavy straight fringe cut just over the eyebrows, the hair falling over his ears and down the sides to the jaw, messy layered ends. His face: long and slim, high cheekbones, a long straight nose, a defined jaw, thick dark eyebrows, clean shaven, slightly tanned skin. Expression of stage fright exactly like the sweating close-up: eyes wide open, eyebrows raised, mouth slightly open, drops of sweat on his forehead and temple.\n\nMake his head about one and a half times bigger than now so the face is readable, still peeking out of a small gap in the closed curtain at head height, with only the fingers of one hand holding the velvet edge. Paint him in the same flat gouache style as the rest of the picture, lit by the spotlight cone: warm peach light on one side of his face, cold shadow on the other, fine dark contour. Natural adult proportions, not cartoon eyes, not a child.\n\nAlso close the dark vertical line above his head: the curtain above him is continuous red velvet.\n\nDo not change anything else. No text.",
+      "estado": "generado",
+      "nota": "Cara y corte correctos, pero la cabeza quedó gigante y flotando",
+      "job": "mEdCk2EhS03cQPCxt6cd",
+      "costo": "155 créditos ElevenLabs (≈ USD 0,03)",
+      "imagenes": [
+        "output/intros/mashup/arte/pub-telon-alk-v01/pub-telon-seedream-5-5-v04.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__mashup_pub_cristian_espia_alk_v05_cabeza",
+      "fecha": "2026-12-23",
+      "etiqueta": "mashup · pub, Cristian espía · ALK v05 (cabeza a escala)",
+      "herramienta": "elevenlabs",
+      "modelo": "bytedance-seedream-5.5",
+      "parametros": "edición de la v04",
+      "prompt": "Edit this image. The peeking man's head in the curtain gap is far too big for the distance of the stage: shrink his head and his hand to about 60 % of their current size, so his head is clearly smaller than the heads of the people in the crowd near the camera, like a real person standing on that stage behind the curtain. Keep exactly the same face, haircut with the heavy straight fringe, sweat and scared expression, only smaller. His head pokes out of a narrow gap in the closed curtain at standing head height, with a hint of his neck and the collar of a black leather jacket inside the gap, so it does not look like a floating head; the fingers of one hand hold the velvet edge just below his chin.\n\nFill the space left around him with closed red velvet folds that match the rest of the curtain, and close the dark vertical line above his head: the curtain above him is continuous red velvet.\n\nKeep everything else exactly as it is: the crowd, fists, stage, microphone, speakers, spotlights, walls, colors, hand-painted gouache style and composition. No text.",
+      "estado": "generado",
+      "nota": "Escala bien, pero la abertura volvió a abrirse de arriba hasta el pecho",
+      "job": "OH1lmBYEQmzXHLQ8USVY",
+      "costo": "106 créditos ElevenLabs (≈ USD 0,02)",
+      "imagenes": [
+        "output/intros/mashup/arte/pub-telon-alk-v01/pub-telon-seedream-5-5-v05.png"
+      ]
+    },
+    {
+      "id": "npc_tocho__mashup_pub_cristian_espia_alk_v06_telon_",
+      "fecha": "2026-12-23",
+      "etiqueta": "mashup · pub, Cristian espía · ALK v06 (telón cerrado a mano)",
+      "herramienta": "local",
+      "modelo": "retoque OpenCV",
+      "parametros": "v05 con la abertura tapada por tela del mismo telón desplazada",
+      "prompt": "Retoque local sin IA: sobre la v05, la cuña oscura arriba de la cabeza y el torso debajo de la mano se taparon con tela del mismo telón, desplazada 130 px.",
+      "estado": "generado",
+      "nota": "Abertura chica solo alrededor de la cara y el cuello",
+      "costo": "sin costo",
+      "imagenes": [
+        "output/intros/mashup/arte/pub-telon-alk-v01/pub-telon-alk-v06.png"
+      ]
     }
   ],
   "npc_kelin_duma": [
