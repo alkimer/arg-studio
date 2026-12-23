@@ -1,0 +1,1159 @@
+{
+ "fps": 24,
+ "fin": 3458,
+ "res": [
+  1920,
+  1080
+ ],
+ "tiras": [
+  {
+   "nombre": "son_placa_golpe",
+   "tipo": "SOUND",
+   "canal": 2,
+   "a": 0,
+   "b": 84,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_placa_golpe.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "PLACA 1 · fondo negro",
+   "tipo": "COLOR",
+   "canal": 4,
+   "a": 0,
+   "b": 84
+  },
+  {
+   "nombre": "SUB_ES_0004",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 4,
+   "b": 84,
+   "texto": "Un extraño Evento hizo que el mundo entero\nolvidara la música real.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "PLACA_EN_1",
+   "tipo": "TEXT",
+   "canal": 13,
+   "a": 4,
+   "b": 84,
+   "texto": "A strange Event made\nthe whole world\nforget real music.",
+   "tam": 92.0,
+   "pos": [
+    0.5,
+    0.5600000023841858
+   ],
+   "caja": false
+  },
+  {
+   "nombre": "PLACA 2 · fondo negro",
+   "tipo": "COLOR",
+   "canal": 5,
+   "a": 84,
+   "b": 144
+  },
+  {
+   "nombre": "SUB_ES_0084",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 84,
+   "b": 144,
+   "texto": "Ahora solo existe Kelin Duma.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "PLACA_EN_2",
+   "tipo": "TEXT",
+   "canal": 13,
+   "a": 84,
+   "b": 144,
+   "texto": "Now there's only",
+   "tam": 92.0,
+   "pos": [
+    0.5,
+    0.6800000071525574
+   ],
+   "caja": false
+  },
+  {
+   "nombre": "PLACA_EN_2_KELIN_0",
+   "tipo": "TEXT",
+   "canal": 14,
+   "a": 84,
+   "b": 144,
+   "texto": "KELIN DUMA",
+   "tam": 180.0,
+   "pos": [
+    0.4973958432674408,
+    0.5
+   ],
+   "caja": false
+  },
+  {
+   "nombre": "PLACA_EN_2_KELIN_1",
+   "tipo": "TEXT",
+   "canal": 15,
+   "a": 84,
+   "b": 144,
+   "texto": "KELIN DUMA",
+   "tam": 180.0,
+   "pos": [
+    0.5026041865348816,
+    0.5
+   ],
+   "caja": false
+  },
+  {
+   "nombre": "PLACA_EN_2_KELIN_2",
+   "tipo": "TEXT",
+   "canal": 16,
+   "a": 84,
+   "b": 144,
+   "texto": "KELIN DUMA",
+   "tam": 180.0,
+   "pos": [
+    0.5,
+    0.5
+   ],
+   "caja": false
+  },
+  {
+   "nombre": "PLACA 3 · fondo negro",
+   "tipo": "COLOR",
+   "canal": 4,
+   "a": 144,
+   "b": 240
+  },
+  {
+   "nombre": "SUB_ES_0144",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 144,
+   "b": 182,
+   "texto": "Cristian era rockero.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "PLACA_EN_3_0",
+   "tipo": "TEXT",
+   "canal": 13,
+   "a": 144,
+   "b": 240,
+   "texto": "Cristian was a rocker.",
+   "tam": 92.0,
+   "pos": [
+    0.5,
+    0.6399999856948853
+   ],
+   "caja": false
+  },
+  {
+   "nombre": "SUB_ES_0182",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 182,
+   "b": 240,
+   "texto": "También se olvidó de eso.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "PLACA_EN_3_1",
+   "tipo": "TEXT",
+   "canal": 14,
+   "a": 182,
+   "b": 240,
+   "texto": "He forgot that too.",
+   "tam": 92.0,
+   "pos": [
+    0.5,
+    0.46000000834465027
+   ],
+   "caja": false
+  },
+  {
+   "nombre": "son_placa4_golpe",
+   "tipo": "SOUND",
+   "canal": 1,
+   "a": 240,
+   "b": 312,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_placa4_golpe.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "PLACA 4 · fondo negro",
+   "tipo": "COLOR",
+   "canal": 5,
+   "a": 240,
+   "b": 312
+  },
+  {
+   "nombre": "SUB_ES_0244",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 244,
+   "b": 312,
+   "texto": "Hoy Cristian va a morir.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "PLACA_EN_4",
+   "tipo": "TEXT",
+   "canal": 13,
+   "a": 244,
+   "b": 312,
+   "texto": "Today, Cristian\nis going to die.",
+   "tam": 92.0,
+   "pos": [
+    0.5,
+    0.5600000023841858
+   ],
+   "caja": false
+  },
+  {
+   "nombre": "son_celular",
+   "tipo": "SOUND",
+   "canal": 2,
+   "a": 312,
+   "b": 384,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_celular.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "I1 · toma5-despertar-flow-v02",
+   "tipo": "MOVIE",
+   "canal": 4,
+   "a": 312,
+   "b": 384,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/toma5-despertar-flow-v02.mp4"
+  },
+  {
+   "nombre": "son_tele",
+   "tipo": "SOUND",
+   "canal": 1,
+   "a": 384,
+   "b": 484,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_tele.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "A2 desayuno · toma6-desayuno-flow-v01",
+   "tipo": "MOVIE",
+   "canal": 5,
+   "a": 384,
+   "b": 484,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/toma6-desayuno-flow-v01.mp4"
+  },
+  {
+   "nombre": "son_B4_I3",
+   "tipo": "SOUND",
+   "canal": 2,
+   "a": 484,
+   "b": 794,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_B4_I3.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "B4 · 04B-B1-Intercom-Despertar-v02",
+   "tipo": "MOVIE",
+   "canal": 4,
+   "a": 484,
+   "b": 556,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/04B-B1-Intercom-Despertar-v02.mp4"
+  },
+  {
+   "nombre": "B5 · B5-cielo-bolsa-v01",
+   "tipo": "MOVIE",
+   "canal": 5,
+   "a": 556,
+   "b": 748,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/B5-cielo-bolsa-v01.mp4"
+  },
+  {
+   "nombre": "SUB_ES_0604",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 604,
+   "b": 640,
+   "texto": "Muerte por piano.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "SUB_ES_0643",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 643,
+   "b": 675,
+   "texto": "Departamento de Música.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "SUB_ES_0676",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 676,
+   "b": 709,
+   "texto": "¿Y cómo llego?",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "SUB_ES_0711",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 711,
+   "b": 748,
+   "texto": "El traslado está incluido.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "I3 · I3-saca-bolsa-v01",
+   "tipo": "MOVIE",
+   "canal": 4,
+   "a": 748,
+   "b": 764,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/I3-saca-bolsa-v01.mp4"
+  },
+  {
+   "nombre": "son_A5_bienvenida",
+   "tipo": "SOUND",
+   "canal": 1,
+   "a": 764,
+   "b": 887,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_A5_bienvenida.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "A5 bienvenida · CLIP-1-NEW_1080p_20261008184100",
+   "tipo": "MOVIE",
+   "canal": 5,
+   "a": 764,
+   "b": 887,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/CLIP-1-NEW_1080p_20261008184100.mp4"
+  },
+  {
+   "nombre": "SUB_ES_0778",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 778,
+   "b": 885,
+   "texto": "Bienvenido al BAR 27. Acá vivimos\nlos rockeros que murieron a los 27.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "PARP_1_sup",
+   "tipo": "IMAGE",
+   "canal": 9,
+   "a": 881,
+   "b": 896
+  },
+  {
+   "nombre": "PARP_1_inf",
+   "tipo": "IMAGE",
+   "canal": 10,
+   "a": 881,
+   "b": 896
+  },
+  {
+   "nombre": "son_A5_bar_fundido",
+   "tipo": "SOUND",
+   "canal": 2,
+   "a": 887,
+   "b": 1127,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_A5_bar_fundido.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "A5 bar fundido · CLIP-2.1_1080p_20261009102640",
+   "tipo": "MOVIE",
+   "canal": 4,
+   "a": 887,
+   "b": 1127,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/CLIP-2.1_1080p_20261009102640.mp4"
+  },
+  {
+   "nombre": "voz_cristian_fundido",
+   "tipo": "SOUND",
+   "canal": 3,
+   "a": 897,
+   "b": 951,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/voz_cristian_fundido.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "SUB_ES_0899",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 899,
+   "b": 952,
+   "texto": "Pero… esto se cae a pedazos.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "SUB_ES_0954",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 954,
+   "b": 1072,
+   "texto": "El bar vive de cada canción de rock que suena allá abajo.\nDesde el Evento, no suena ninguna.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "SUB_ES_1078",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 1078,
+   "b": 1126,
+   "texto": "Sin canciones no hay regalías. Estamos fundidos.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "PARP_2_sup",
+   "tipo": "IMAGE",
+   "canal": 9,
+   "a": 1121,
+   "b": 1136
+  },
+  {
+   "nombre": "PARP_2_inf",
+   "tipo": "IMAGE",
+   "canal": 10,
+   "a": 1121,
+   "b": 1136
+  },
+  {
+   "nombre": "son_A5_trato",
+   "tipo": "SOUND",
+   "canal": 1,
+   "a": 1127,
+   "b": 1261,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_A5_trato.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "A5 trato · CLIP_3_1080p_20261008174155",
+   "tipo": "MOVIE",
+   "canal": 5,
+   "a": 1127,
+   "b": 1261,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/CLIP_3_1080p_20261008174155.mp4"
+  },
+  {
+   "nombre": "SUB_ES_1141",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 1141,
+   "b": 1260,
+   "texto": "Te devolvemos la vida. A cambio,\ndevolvele la música real al mundo.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "PARP_3_sup",
+   "tipo": "IMAGE",
+   "canal": 9,
+   "a": 1255,
+   "b": 1270
+  },
+  {
+   "nombre": "PARP_3_inf",
+   "tipo": "IMAGE",
+   "canal": 10,
+   "a": 1255,
+   "b": 1270
+  },
+  {
+   "nombre": "son_A5_banda_antena",
+   "tipo": "SOUND",
+   "canal": 2,
+   "a": 1261,
+   "b": 1467,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_A5_banda_antena.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "A5 banda y antena · CLIP-M1_3C_1080p",
+   "tipo": "MOVIE",
+   "canal": 4,
+   "a": 1261,
+   "b": 1467,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/CLIP-M1_3C_1080p.mp4"
+  },
+  {
+   "nombre": "SUB_ES_1271",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 1271,
+   "b": 1344,
+   "texto": "Reuní a tu vieja banda de rock.\nGrabá una canción de rock.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "SUB_ES_1348",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 1348,
+   "b": 1387,
+   "texto": "Andá a la radio de Kelin Duma.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "SUB_ES_1388",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 1388,
+   "b": 1465,
+   "texto": "Vas a tener que romper la antena\nque causó el Evento… y pasar tu canción.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "PARP_4_sup",
+   "tipo": "IMAGE",
+   "canal": 9,
+   "a": 1461,
+   "b": 1476
+  },
+  {
+   "nombre": "PARP_4_inf",
+   "tipo": "IMAGE",
+   "canal": 10,
+   "a": 1461,
+   "b": 1476
+  },
+  {
+   "nombre": "son_A5_morgue",
+   "tipo": "SOUND",
+   "canal": 1,
+   "a": 1467,
+   "b": 1687,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_A5_morgue.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "A5 morgue · CLIP-M2_3D_1080p",
+   "tipo": "MOVIE",
+   "canal": 5,
+   "a": 1467,
+   "b": 1687,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/CLIP-M2_3D_1080p.mp4"
+  },
+  {
+   "nombre": "SUB_ES_1471",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 1471,
+   "b": 1540,
+   "texto": "Y el mundo entero va a volver a recordar\nla música real.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "SUB_ES_1545",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 1545,
+   "b": 1613,
+   "texto": "Y no te asustes, corazón:\nte vas a despertar en una morgue.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "SUB_ES_1620",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 1620,
+   "b": 1686,
+   "texto": "Mapa, MP3 e instrucciones incluidos.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "PARP_5_sup",
+   "tipo": "IMAGE",
+   "canal": 9,
+   "a": 1681,
+   "b": 1696
+  },
+  {
+   "nombre": "PARP_5_inf",
+   "tipo": "IMAGE",
+   "canal": 10,
+   "a": 1681,
+   "b": 1696
+  },
+  {
+   "nombre": "son_A5_no",
+   "tipo": "SOUND",
+   "canal": 2,
+   "a": 1687,
+   "b": 1725,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_A5_no.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "A5 y si digo que no · CLIP_3_1080p_20261008174155",
+   "tipo": "MOVIE",
+   "canal": 4,
+   "a": 1687,
+   "b": 1725,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/CLIP_3_1080p_20261008174155.mp4"
+  },
+  {
+   "nombre": "voz_cristian_no",
+   "tipo": "SOUND",
+   "canal": 3,
+   "a": 1689,
+   "b": 1719,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/voz_cristian_no.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "SUB_ES_1689",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 1689,
+   "b": 1724,
+   "texto": "¿Y si digo que no?",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "son_A5_oficinistas",
+   "tipo": "SOUND",
+   "canal": 1,
+   "a": 1725,
+   "b": 1917,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_A5_oficinistas.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "A5 oficinistas y zurdo · CLIP-4_1080p_20261008175346",
+   "tipo": "MOVIE",
+   "canal": 5,
+   "a": 1725,
+   "b": 1917,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/CLIP-4_1080p_20261008175346.mp4"
+  },
+  {
+   "nombre": "SUB_ES_1737",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 1737,
+   "b": 1817,
+   "texto": "Hay un cielo para oficinistas. Te va a encantar.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "voz_cristian_zurdo",
+   "tipo": "SOUND",
+   "canal": 3,
+   "a": 1822,
+   "b": 1858,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/voz_cristian_zurdo.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "SUB_ES_1822",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 1822,
+   "b": 1869,
+   "texto": "¿Pero vos no eras zurdo?",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "musica_dont_look_back",
+   "tipo": "SOUND",
+   "canal": 3,
+   "a": 1917,
+   "b": 3051,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/musica_dont_look_back.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "G1 · toma17-haz-kling-veo-v03",
+   "tipo": "MOVIE",
+   "canal": 4,
+   "a": 1917,
+   "b": 2273,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/toma17-haz-kling-veo-v03.mp4"
+  },
+  {
+   "nombre": "G2 · 05-G2-Hackeo-v01",
+   "tipo": "MOVIE",
+   "canal": 5,
+   "a": 2273,
+   "b": 2465,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/05-G2-Hackeo-v01.mp4"
+  },
+  {
+   "nombre": "son_B1",
+   "tipo": "SOUND",
+   "canal": 1,
+   "a": 2465,
+   "b": 2705,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_B1.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "B1 · intercom-toma-1-simple-A-v04",
+   "tipo": "MOVIE",
+   "canal": 4,
+   "a": 2465,
+   "b": 2705,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/intercom-toma-1-simple-A-v04.mp4"
+  },
+  {
+   "nombre": "SUB_ES_2469",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 2469,
+   "b": 2531,
+   "texto": "Estabas muerto, loco. Clínicamente.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "SUB_ES_2537",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 2537,
+   "b": 2591,
+   "texto": "Como los números de tu banda en Spotify.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "SUB_ES_2616",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 2616,
+   "b": 2702,
+   "texto": "¡Ey! Teníamos doce oyentes mensuales.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "G3 · 05-G3-Frente-v01",
+   "tipo": "MOVIE",
+   "canal": 5,
+   "a": 2705,
+   "b": 2753,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/05-G3-Frente-v01.mp4"
+  },
+  {
+   "nombre": "G4 · 05-G4-Living-v02",
+   "tipo": "MOVIE",
+   "canal": 4,
+   "a": 2753,
+   "b": 2801,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/05-G4-Living-v02.mp4"
+  },
+  {
+   "nombre": "voz_wipi_reencuentro",
+   "tipo": "SOUND",
+   "canal": 2,
+   "a": 2801,
+   "b": 3051,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/voz_wipi_reencuentro.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "B10 · reencuentro-juego-corto-v07",
+   "tipo": "MOVIE",
+   "canal": 5,
+   "a": 2801,
+   "b": 3051,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/reencuentro-juego-corto-v07.mp4"
+  },
+  {
+   "nombre": "SUB_ES_2829",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 2829,
+   "b": 2897,
+   "texto": "¡Sin rencores! ¡All green, bro!",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "son_G5_cierre",
+   "tipo": "SOUND",
+   "canal": 1,
+   "a": 3051,
+   "b": 3459,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_G5_cierre.wav",
+   "vol": 1.0
+  },
+  {
+   "nombre": "G5 · 05-G5-Pista-v01",
+   "tipo": "MOVIE",
+   "canal": 4,
+   "a": 3051,
+   "b": 3099,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/05-G5-Pista-v01.mp4"
+  },
+  {
+   "nombre": "SUB_ES_3075",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 3075,
+   "b": 3128,
+   "texto": "El rock and roll nunca muere.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "G6 · 05-G6-Jim-v01",
+   "tipo": "MOVIE",
+   "canal": 5,
+   "a": 3099,
+   "b": 3147,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/05-G6-Jim-v01.mp4"
+  },
+  {
+   "nombre": "SUB_ES_3130",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 3130,
+   "b": 3188,
+   "texto": "Parece que yo tampoco.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "G7 · 05-G7-Iglesia-v01",
+   "tipo": "MOVIE",
+   "canal": 4,
+   "a": 3147,
+   "b": 3195,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/05-G7-Iglesia-v01.mp4"
+  },
+  {
+   "nombre": "B11 · 04C-B11-Afiche-v01",
+   "tipo": "MOVIE",
+   "canal": 5,
+   "a": 3195,
+   "b": 3291,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/04C-B11-Afiche-v01.mp4"
+  },
+  {
+   "nombre": "SUB_ES_3227",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 3227,
+   "b": 3289,
+   "texto": "Próximamente.",
+   "tam": 48.0,
+   "pos": [
+    0.23999999463558197,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "B12 · B12-wipi-v02",
+   "tipo": "MOVIE",
+   "canal": 4,
+   "a": 3291,
+   "b": 3435,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/B12-wipi-v02.mp4"
+  },
+  {
+   "nombre": "SUB_ES_3305",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 3305,
+   "b": 3329,
+   "texto": "Che, hermano…",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "SUB_ES_3332",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 3332,
+   "b": 3373,
+   "texto": "Yo era uno de los doce.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "SUB_ES_3376",
+   "tipo": "TEXT",
+   "canal": 12,
+   "a": 3376,
+   "b": 3409,
+   "texto": "Eran muy buenos.",
+   "tam": 48.0,
+   "pos": [
+    0.5,
+    0.09799999743700027
+   ],
+   "caja": true
+  },
+  {
+   "nombre": "B13 · 04C-B13-Cierre-v01",
+   "tipo": "MOVIE",
+   "canal": 5,
+   "a": 3435,
+   "b": 3459,
+   "archivo": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/04C-B13-Cierre-v01.mp4"
+  }
+ ],
+ "marcas": [
+  [
+   0,
+   "PLACA 1"
+  ],
+  [
+   84,
+   "PLACA 2"
+  ],
+  [
+   144,
+   "PLACA 3"
+  ],
+  [
+   240,
+   "PLACA 4"
+  ],
+  [
+   312,
+   "I1"
+  ],
+  [
+   384,
+   "A2 desayuno"
+  ],
+  [
+   484,
+   "B4"
+  ],
+  [
+   556,
+   "B5"
+  ],
+  [
+   748,
+   "I3"
+  ],
+  [
+   764,
+   "A5 bienvenida"
+  ],
+  [
+   887,
+   "A5 bar fundido"
+  ],
+  [
+   1127,
+   "A5 trato"
+  ],
+  [
+   1261,
+   "A5 banda y antena"
+  ],
+  [
+   1467,
+   "A5 morgue"
+  ],
+  [
+   1687,
+   "A5 y si digo que no"
+  ],
+  [
+   1725,
+   "A5 oficinistas y zurdo"
+  ],
+  [
+   1917,
+   "G1"
+  ],
+  [
+   2273,
+   "G2"
+  ],
+  [
+   2465,
+   "B1"
+  ],
+  [
+   2705,
+   "G3"
+  ],
+  [
+   2753,
+   "G4"
+  ],
+  [
+   2801,
+   "B10"
+  ],
+  [
+   3051,
+   "G5"
+  ],
+  [
+   3099,
+   "G6"
+  ],
+  [
+   3147,
+   "G7"
+  ],
+  [
+   3195,
+   "B11"
+  ],
+  [
+   3291,
+   "B12"
+  ],
+  [
+   3435,
+   "B13"
+  ]
+ ]
+}

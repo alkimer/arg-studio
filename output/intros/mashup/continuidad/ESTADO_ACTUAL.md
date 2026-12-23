@@ -1,9 +1,11 @@
 # INTRO-MASHUP · Estado de continuidad
 
-Fecha y hora: 2026-12-23 16:16:40 -0300
+Fecha y hora: 2026-12-23 16:49:27 -0300
 IA anterior: Claude Code
-Foco actual: la entrada de Cristian a su casa: el mashup usa el reencuentro corto v07 (aprobado) y la cutscene del juego va por la v04 (Papá mira a Cristian y señala la tele; Wipi mueve el cuerpo de corrido y solo se sincroniza la boca); el borrador 19 sigue vigente
-Próximo paso inmediato: que Marco mire la cutscene v04 y diga en qué segundo oye el «But» de Wipi; armar el borrador 20 con reencuentro-juego-corto-v07.mp4 en lugar del clip de Flow del B10
+Foco actual: el borrador 20 del mashup, con el reencuentro corto del juego v07 en el B10; la cutscene del juego va por la v04
+Próximo paso inmediato: que Marco mire el borrador 20 y la cutscene v04, y diga en qué segundo oye el «But» de Wipi
+
+**23/12/2026 · Claude Code · Borrador 20: el reencuentro corto del juego en el B10.** 🟡 Propuesto. Marco: «sí» a armar el borrador 20 con `reencuentro-juego-corto-v07.mp4` en lugar del clip de Flow del B10. B10 = `arte/reencuentro-wipi-juego-v02/grabacion/reencuentro-juego-corto-v07.mp4`, cuadros 0-249 (10,4 s): se cortan los 250-255 porque en el 251 aparece el ícono de la interfaz del juego. Voz de Flow aislada, sin el «But»; subtítulo «¡Sin rencores! ¡All green, bro!» con los tiempos de la voz nueva. Todo lo posterior se corre 121 cuadros: 144,1 s, 3.459 cuadros. Generador `scripts/borrador20.py`, `mashup - borrador 20.blend` (vigente), export `BlenderProjects/exports/mashup/ARG intro mashup borrador 20_EN_subES_2026-12-23.mp4`. Revisado: empalmes G4→B10 y B10→G5, sin ícono, voz y canción a nivel. Detalle conocido: en la G4 la tele está apagada y no se ve a Papá; en el B10 la tele está prendida y Papá en el sillón (otro encuadre). Sin gasto. ⚫ El 19 queda superado.
 
 **23/12/2026 · Claude Code · Cutscene del juego v04: Wipi mueve el cuerpo de corrido y solo se sincroniza la boca.** 🟡 Propuesto. Marco sobre la v03: «está mucho mejor, sin embargo Wipi al hablar hace como unos movimientos epilépticos con las manos ramas… ¿no podés sincronizar la boca nomás pero que el cuerpo se mueva natural?». Causa: el lipsync v02 de Wipi elegía cuadros enteros e iba y venía entre vecinos. ✅ `output/intros/mashup/scripts/lipsync_wipi_v03.py`: cuerpo de corrido sobre el bucle de hablar (sin los cuadros fundidos 73-75), boca pegada de otro cuadro alineado. Clips `WipiTeFuiste` y `WipiNoHardFeelings` rearmados en Unity con la misma duración; `output/cinematicas/cin_casa_reencuentro/grabacion/reencuentro-casa-v04.mp4` (39,0 s), verificación en su `trabajos.md` (verificar_bocas: 0 problemas). Sin gasto. ⚫ La cutscene v03 queda superada. ⏳ Sigue pendiente el «But».
 

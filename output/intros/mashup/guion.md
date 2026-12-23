@@ -1,5 +1,7 @@
 # Mashup · guion y montaje
 
+⚫ **SUPERADO** por `output/intros/mashup/intro-mashup-borrador20-documento.md` (borrador 20, 23/12/2026). Esto es historial de los borradores 02-04.
+
 🟡 Propuesta, 2026-12-19.
 
 ## Borrador 04 (mismos tiempos que el 03, con Wipi nuevo en B10 y B12)

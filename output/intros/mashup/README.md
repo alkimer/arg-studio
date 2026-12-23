@@ -10,7 +10,7 @@
 | **Exports** | `~/Documents/BlenderProjects/exports/mashup/` |
 | **Scripts de montaje** | `output/intros/mashup/scripts/` |
 
-Vigente: `mashup - borrador 04.blend`, en revisión.
+Vigente: ~~`mashup - borrador 04.blend`~~ hoy `mashup - borrador 20.blend` (lo marca `intros.json`). Documento completo: `intro-mashup-borrador20-documento.md`.
 
 ## Para qué es
 

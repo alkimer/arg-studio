@@ -78,7 +78,7 @@
       "blend_dir": "~/Documents/BlenderProjects/intros/mashup",
       "blend_patron": "*.blend",
       "prefijo_variante": "mashup - ",
-      "blend_vigente": "mashup - borrador 19.blend",
+      "blend_vigente": "mashup - borrador 20.blend",
       "escena": "Edit",
       "audio": "EN",
       "export_dir": "~/Documents/BlenderProjects/exports/mashup",
@@ -87,6 +87,7 @@
       "scripts_dir": "output/intros/mashup/scripts",
       "docs": [
         "output/intros/mashup/README.md",
+        "output/intros/mashup/intro-mashup-borrador20-documento.md",
         "output/intros/mashup/guion.md",
         "output/intros/mashup/seguimiento/Mashup-Tablero-de-produccion-v01.md",
         "output/intros/mashup/continuidad/ESTADO_ACTUAL.md"
