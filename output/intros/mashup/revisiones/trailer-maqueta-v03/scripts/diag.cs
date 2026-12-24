@@ -1,0 +1,2 @@
+var p=AC.KickStarter.player; var f=p.GetComponentInChildren<AC.FollowSortingMap>(); var sm=AC.KickStarter.sceneSettings.sortingMap;
+return UnityEngine.SceneManagement.SceneManager.GetActiveScene().name+" pos="+p.transform.position.ToString("F2")+" ls="+p.transform.localScale.x.ToString("F3")+" esperada="+(sm.GetScale(p.transform.position)/100f).ToString("F3")+" mapaSeguido="+(f.GetSortingMap()?f.GetSortingMap().gameObject.scene.name:"NULO/DESTRUIDO")+" players="+UnityEngine.Object.FindObjectsByType<AC.Player>(UnityEngine.FindObjectsInactive.Include).Length;

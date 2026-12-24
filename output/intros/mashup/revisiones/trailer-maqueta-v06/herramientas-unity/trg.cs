@@ -1,0 +1,1 @@
+var sb=new System.Text.StringBuilder(UnityEngine.SceneManagement.SceneManager.GetActiveScene().name+"\n"); foreach(var t in UnityEngine.Object.FindObjectsByType<AC.AC_Trigger>(UnityEngine.FindObjectsInactive.Include)){ var c=t.GetComponent<UnityEngine.Collider2D>(); sb.AppendLine(t.name+" "+(c?c.bounds.min+" "+c.bounds.max:"")); } return sb.ToString();

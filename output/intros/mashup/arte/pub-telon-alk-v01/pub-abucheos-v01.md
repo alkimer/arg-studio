@@ -1,0 +1,2 @@
+# Pub · Abucheos v01
+🟡 Maqueta local sobre pub-telon-alk-v14.png, 4 s a 24 fps. Público enojado ante el telón cerrado, un vaso y cuatro botellas. Movimiento 2D por capas y trayectorias programadas en animar-abucheos-v01.py. Sonido sintético provisional en audio-abucheos-v01.py. Sin modelo generativo ni consumo de créditos. pub-abucheos-v01.mp4 incluye la guía, pub-abucheos-v01-mudo.mp4 es el plano limpio para montaje. No integrado al borrador 20.

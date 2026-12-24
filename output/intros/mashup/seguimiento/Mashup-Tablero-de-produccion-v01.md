@@ -2,6 +2,16 @@
 
 ## Para retomar
 
+**24/12/2026 · Claude Code · Tráiler Mashup v07 🟡 En revisión.** [Video](../revisiones/trailer-maqueta-v07/La-Babosa-Trailer-Mashup-v07.mp4) · [Traspaso completo](../Traspaso-trailer-v07.md). Pendientes: aprobación de Marco, checkin en Unity Version Control y locución. ⚫ Las v01 a v06 quedan superadas.
+
+**24/12/2026 · ChatGPT · Traspaso del tráiler.** Leer primero [Montaje-v02.md](../Montaje-v02.md). Incluye las fuentes directas, cuadros, originales del corte 20, cierre de Wipi, audios y rutas absolutas. Marco observó inconsistencias de escala de Cristian y pidió detener la investigación para dejar el traspaso. Quedan seis recapturas recomendadas y una condicional. Causa sin determinar. No se regrabó ni modificó el video durante el traspaso.
+
+**24/12/2026 · ChatGPT · Tráiler Mashup v02 🟡 En revisión.** [Maqueta](../revisiones/trailer-maqueta-v02/La-Babosa-Trailer-Mashup-v02.mp4) · [Tiempos](../revisiones/trailer-maqueta-v02/Montaje-v02.md) · [Hackeo](../revisiones/trailer-maqueta-v02/Hackeo-MP3-v02.mp4). 3063 cuadros, 24 fps, 127,625 s. El editable de la intro sigue siendo el borrador 20. Nueva grabación en Unity Play con permiso de Marco para Unity MCP en esta sesión. La v01 queda como antecedente. Se reemplazaron las seis referencias estáticas y la toma de espaldas del hackeo por una de perfil. La locución sigue escrita. Sin gasto. El viaje real de la morgue usa una ambulancia animada, y el intercomunicador ofrece Usar. La llamada se amplió en Play. Se mantienen la música de MGO y el cierre sobre Wipi.
+
+**Control de Wipi.** El Animator del HUD usa UnscaledTime y el clip tiene 132 cuadros a 24 fps. La captura anterior mostraba saltos. Para estas tomas se usó AnimatorUpdateMode.Normal en Play con Time.captureFramerate=24 y lectura al final de cada cuadro. Se verificaron las secuencias y se cotejaron 408 cuadros del HUD exportado con sus tomas. Sin cambios persistentes en Unity. Capturas y registros en revisiones/trailer-maqueta-v02/capturas. Para repetir el montaje usar montaje.py con esas capturas. capturas.py requiere los JPG temporales de Play.
+
+**24/12/2026 · ChatGPT · Tráiler Mashup, maqueta v01 🟡 En revisión.** 114,75 s a 24 fps. [Video](../revisiones/trailer-maqueta-v01/La-Babosa-Trailer-Mashup-v01.mp4) · [Montaje y capturas](../revisiones/trailer-maqueta-v01/Montaje-v01.md) · generador montaje.py en esa carpeta. Borrador 20 sigue vigente en Blender. Marco pidió público furioso y Cristian sin asomarse, luego cerrar la confesión sobre Wipi porque quería quitar la reacción de Cristian. El cierre v02 sustituye al v01 en esta prueba. Se prueba texto para la voz sobre el público. Faltan locución y seis capturas señaladas en el video. Sin generación nueva. La consulta del «But» de la cutscene v04 queda separada.
+
 **23/12/2026 · Claude Code · Borrador 20: el reencuentro corto del juego en el B10.** 🟡 Propuesto. Marco: «sí» a armar el borrador 20 con `reencuentro-juego-corto-v07.mp4` en lugar del clip de Flow del B10. B10 = `arte/reencuentro-wipi-juego-v02/grabacion/reencuentro-juego-corto-v07.mp4`, cuadros 0-249 (10,4 s): se cortan los 250-255 porque en el 251 aparece el ícono de la interfaz del juego. Voz de Flow aislada, sin el «But»; subtítulo «¡Sin rencores! ¡All green, bro!» con los tiempos de la voz nueva. Todo lo posterior se corre 121 cuadros: 144,1 s, 3.459 cuadros. Generador `scripts/borrador20.py`, `mashup - borrador 20.blend` (vigente), export `BlenderProjects/exports/mashup/ARG intro mashup borrador 20_EN_subES_2026-12-23.mp4`. Revisado: empalmes G4→B10 y B10→G5, sin ícono, voz y canción a nivel. Detalle conocido: en la G4 la tele está apagada y no se ve a Papá; en el B10 la tele está prendida y Papá en el sillón (otro encuadre). Sin gasto. ⚫ El 19 queda superado.
 
 **23/12/2026 · Claude Code · Cutscene del juego v04: Wipi mueve el cuerpo de corrido y solo se sincroniza la boca.** 🟡 Propuesto. Marco sobre la v03: «está mucho mejor, sin embargo Wipi al hablar hace como unos movimientos epilépticos con las manos ramas… ¿no podés sincronizar la boca nomás pero que el cuerpo se mueva natural?». Causa: el lipsync v02 de Wipi elegía cuadros enteros e iba y venía entre vecinos. ✅ `output/intros/mashup/scripts/lipsync_wipi_v03.py`: cuerpo de corrido sobre el bucle de hablar (sin los cuadros fundidos 73-75), boca pegada de otro cuadro alineado. Clips `WipiTeFuiste` y `WipiNoHardFeelings` rearmados en Unity con la misma duración; `output/cinematicas/cin_casa_reencuentro/grabacion/reencuentro-casa-v04.mp4` (39,0 s), verificación en su `trabajos.md` (verificar_bocas: 0 problemas). Sin gasto. ⚫ La cutscene v03 queda superada. ⏳ Sigue pendiente el «But».
@@ -129,6 +139,9 @@
 
 | Paso | Estado | Resultado |
 |---|---|---|
+| Tráiler · v07 | En revisión | Falta que Marco la apruebe, el checkin en Unity Version Control y la locución. Ver [traspaso completo](../Traspaso-trailer-v07.md). |
+| Tráiler · Maqueta v02 | Hecho | ⚫ Superada. La escala de Cristian se corrigió en la v03. |
+| Tráiler · Maqueta v01 | Hecho | Antecedente de v02.  Seis capturas señaladas y locución escrita. Revisar ritmo con Marco. |
 | 01 · Elegir qué conservar de cada intro | Aprobado | Orden en guion.md |
 | 02 · Orden de escenas | Aprobado | guion.md |
 | 03 · Primer montaje en Blender | Aprobado | mashup - borrador 04.blend |
@@ -144,5 +157,11 @@
 - [Lista de tomas](tomas-borrador-04.md)
 
 ## Historial de cambios
+
+- 24/12/2026 · ChatGPT · Traspaso v02. Marco señaló diferencias en la escala de Cristian. Investigación pausada.
+
+- 24/12/2026 · ChatGPT · v01 → v02. Se reemplazan las placas de captura, se corrige la aceleración del HUD y se presenta el rock under durante el hackeo.
+
+- 24/12/2026 · ChatGPT · Maqueta v01 a partir del 20. El cierre v02 elimina la reacción de Cristian a pedido de Marco.
 
 - 19/12/2026 · Claude Code · Alta de la intro y del tablero.

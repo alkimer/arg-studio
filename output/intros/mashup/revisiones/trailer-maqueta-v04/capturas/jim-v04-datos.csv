@@ -1,0 +1,436 @@
+n,t,sprite,x,y,escala,esperada,cx,cy,estado,texto
+0,406.9938,cris2_agacharse_DR_120,-6.050,-2.680,1.7221,1.7221,1000,300,Normal,
+1,407.0355,cris2_agacharse_DR_120,-6.050,-2.680,1.7221,1.7221,1000,300,Normal,
+2,407.0772,cris2_agacharse_DR_120,-6.050,-2.680,1.7221,1.7221,1000,300,Normal,
+3,407.1188,cris2_walk_R_cab115_00,-5.992,-2.677,1.7216,1.7216,1000,300,Normal,
+4,407.1605,cris2_walk_R_cab115_01,-5.911,-2.673,1.7209,1.7209,1000,300,Normal,
+5,407.2022,cris2_walk_R_cab115_02,-5.829,-2.668,1.7201,1.7201,1000,300,Normal,
+6,407.2438,cris2_walk_R_cab115_03,-5.748,-2.664,1.7194,1.7194,1000,300,Normal,
+7,407.2855,cris2_walk_R_cab115_04,-5.666,-2.660,1.7186,1.7186,1000,300,Normal,
+8,407.3272,cris2_walk_R_cab115_05,-5.585,-2.655,1.7179,1.7179,1000,300,Normal,
+9,407.3688,cris2_walk_R_cab115_06,-5.503,-2.651,1.7171,1.7171,1000,300,Normal,
+10,407.4105,cris2_walk_R_cab115_07,-5.422,-2.646,1.7164,1.7164,1000,300,Normal,
+11,407.4522,cris2_walk_R_cab115_07,-5.422,-2.646,1.7164,1.7164,1000,300,Normal,
+12,407.4938,cris2_walk_R_cab115_09,-5.340,-2.642,1.7156,1.7156,1000,300,Normal,
+13,407.5355,cris2_walk_R_cab115_10,-5.259,-2.638,1.7149,1.7149,1000,300,Normal,
+14,407.5772,cris2_walk_R_cab115_11,-5.177,-2.633,1.7141,1.7141,1000,300,Normal,
+15,407.6188,cris2_walk_R_cab115_12,-5.096,-2.629,1.7134,1.7134,1000,300,Normal,
+16,407.6605,cris2_walk_R_cab115_13,-5.015,-2.625,1.7126,1.7126,1000,300,Normal,
+17,407.7022,cris2_walk_R_cab115_14,-4.933,-2.620,1.7119,1.7119,1000,300,Normal,
+18,407.7438,cris2_walk_R_cab115_15,-4.852,-2.616,1.7111,1.7111,1000,300,Normal,
+19,407.7855,cris2_walk_R_cab115_15,-4.852,-2.616,1.7111,1.7111,1000,300,Normal,
+20,407.8272,cris2_walk_R_cab115_17,-4.771,-2.612,1.7104,1.7104,1000,300,Normal,
+#llega 21 (-4.69, -2.61, 0.00)
+21,407.8688,cris2_walk_R_cab115_18,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+22,407.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+23,407.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+24,407.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+25,408.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+26,408.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+27,408.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+28,408.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+29,408.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+30,408.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+31,408.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+32,408.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+33,408.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+34,408.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+35,408.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+36,408.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+37,408.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+38,408.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+39,408.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+40,408.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+41,408.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+42,408.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+43,408.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+#habla 44 Hey, Cristian! Look who showed up.
+44,408.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+45,408.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+46,408.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+47,408.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+48,408.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+49,409.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+50,409.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+51,409.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+52,409.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+53,409.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+54,409.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+55,409.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+56,409.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+57,409.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+58,409.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+59,409.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+60,409.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+61,409.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+62,409.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+63,409.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+64,409.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+65,409.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+66,409.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+67,409.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+68,409.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+69,409.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+70,409.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+71,409.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+72,409.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+73,410.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+74,410.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+75,410.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+76,410.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+77,410.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+78,410.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+79,410.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+80,410.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+81,410.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+82,410.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+83,410.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+84,410.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+85,410.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+86,410.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+87,410.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+88,410.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+89,410.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+90,410.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+91,410.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+92,410.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+93,410.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+94,410.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+95,410.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+96,410.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+97,411.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+98,411.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+99,411.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+100,411.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+101,411.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+102,411.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+103,411.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+104,411.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+105,411.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+106,411.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+107,411.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+108,411.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+109,411.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Cutscene,Hey; Cristian! Look who showed up.
+#habla 110 
+110,411.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+111,411.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+112,411.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+113,411.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,Normal,
+114,411.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,DialogOptions,
+115,411.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,DialogOptions,
+116,411.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,DialogOptions,
+117,411.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,DialogOptions,
+118,411.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,1000,300,DialogOptions,
+119,411.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,992,301,DialogOptions,
+120,411.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,970,306,DialogOptions,
+121,412.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,935,312,DialogOptions,
+122,412.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,891,320,DialogOptions,
+123,412.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,838,330,DialogOptions,
+124,412.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,779,341,DialogOptions,
+125,412.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,715,353,DialogOptions,
+126,412.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,650,365,DialogOptions,
+127,412.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,585,377,DialogOptions,
+128,412.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,521,389,DialogOptions,
+129,412.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,462,400,DialogOptions,
+130,412.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,409,410,DialogOptions,
+131,412.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,365,418,DialogOptions,
+132,412.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,330,424,DialogOptions,
+133,412.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,308,429,DialogOptions,
+134,412.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+135,412.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+136,412.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+137,412.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+138,412.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+139,412.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+140,412.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+141,412.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+142,412.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+143,412.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+144,412.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+145,413.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+146,413.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+147,413.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+148,413.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+149,413.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+150,413.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+151,413.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+152,413.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+153,413.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+154,413.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+155,413.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+156,413.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+157,413.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+158,413.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+159,413.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+160,413.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+161,413.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+162,413.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+163,413.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+164,413.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+165,413.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+166,413.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+167,413.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,DialogOptions,
+#habla 168 Do you guys remember La Babosa? We used to rehearse here.
+168,413.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+169,414.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+170,414.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+171,414.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+172,414.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+173,414.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+174,414.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+175,414.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+176,414.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+177,414.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+178,414.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+179,414.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+180,414.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+181,414.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+182,414.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+183,414.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+184,414.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+185,414.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+186,414.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+187,414.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+188,414.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+189,414.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+190,414.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+191,414.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+192,414.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+193,415.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+194,415.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+195,415.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+196,415.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+197,415.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+198,415.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+199,415.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+200,415.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+201,415.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+202,415.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+203,415.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+204,415.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+205,415.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+206,415.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+207,415.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+208,415.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+209,415.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+210,415.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+211,415.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+212,415.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+213,415.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+214,415.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+215,415.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+216,415.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+217,416.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+218,416.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+219,416.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+220,416.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+221,416.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+222,416.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+223,416.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+224,416.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+225,416.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+226,416.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+227,416.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+228,416.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+229,416.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+230,416.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+231,416.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+232,416.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+233,416.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+234,416.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+235,416.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+236,416.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+237,416.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+238,416.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+239,416.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+240,416.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+241,417.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+242,417.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+243,417.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+244,417.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+245,417.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+246,417.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+247,417.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+248,417.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+249,417.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+250,417.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+251,417.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,Do you guys remember La Babosa? We used to rehearse here.
+252,417.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,
+#habla 253 La Babosa? Is that a band or a garden slug?
+253,417.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+254,417.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+255,417.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+256,417.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+257,417.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+258,417.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+259,417.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+260,417.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+261,417.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+262,417.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+263,417.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+264,417.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+265,418.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+266,418.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+267,418.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+268,418.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+269,418.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+270,418.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+271,418.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+272,418.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+273,418.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+274,418.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+275,418.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+276,418.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+277,418.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+278,418.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+279,418.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+280,418.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+281,418.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+282,418.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+283,418.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+284,418.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+285,418.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+286,418.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+287,418.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+288,418.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+289,419.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+290,419.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+291,419.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+292,419.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+293,419.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+294,419.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+295,419.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+296,419.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+297,419.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+298,419.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+299,419.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+300,419.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+301,419.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+302,419.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+303,419.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+304,419.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+305,419.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+306,419.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+307,419.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+308,419.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+309,419.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+310,419.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+311,419.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+312,419.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+313,420.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+314,420.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+315,420.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+316,420.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+317,420.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+318,420.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+319,420.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+320,420.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+321,420.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+322,420.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+323,420.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+324,420.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+325,420.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+326,420.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+327,420.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+328,420.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+329,420.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+330,420.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+331,420.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+332,420.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+333,420.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+334,420.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+335,420.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+336,420.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+337,421.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+338,421.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+339,421.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+340,421.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+341,421.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+342,421.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+343,421.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+344,421.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+345,421.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+346,421.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+347,421.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+348,421.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+349,421.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+350,421.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+351,421.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+352,421.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+353,421.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+354,421.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+355,421.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+356,421.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+357,421.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+358,421.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+359,421.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+360,421.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+361,422.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+362,422.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+363,422.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+364,422.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+365,422.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+366,422.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+367,422.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+368,422.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+369,422.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+370,422.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+371,422.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+372,422.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+373,422.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+374,422.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+375,422.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+376,422.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+377,422.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+378,422.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+379,422.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+380,422.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+381,422.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+382,422.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+383,422.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+384,422.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+385,423.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+386,423.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+387,423.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+388,423.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+389,423.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+390,423.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+391,423.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+392,423.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+393,423.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+394,423.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+395,423.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+396,423.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+397,423.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+398,423.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+399,423.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+400,423.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+401,423.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+402,423.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+403,423.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+404,423.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+405,423.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+406,423.9105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+407,423.9522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+408,423.9938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+409,424.0355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+410,424.0772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+411,424.1188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+412,424.1605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+413,424.2022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+414,424.2438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+415,424.2855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+416,424.3272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+417,424.3688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+418,424.4105,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+419,424.4522,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+420,424.4938,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+421,424.5355,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+422,424.5772,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+423,424.6188,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+424,424.6605,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+425,424.7022,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+426,424.7438,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+427,424.7855,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+428,424.8272,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?
+429,424.8688,cris2_idle_R_cab115_00,-4.690,-2.607,1.7096,1.7096,300,430,Cutscene,La Babosa? Is that a band or a garden slug?

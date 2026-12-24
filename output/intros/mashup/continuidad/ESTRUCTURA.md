@@ -2,6 +2,9 @@
 
 | Qué | Dónde |
 |---|---|
+| **Tráiler vigente (v07): traspaso completo** | [Traspaso-trailer-v07.md](../Traspaso-trailer-v07.md) |
+| Herramientas para grabar el juego | `output/intros/mashup/revisiones/trailer-maqueta-v06/herramientas-unity/` |
+| ⚫ Tráiler v02, rutas y recapturas de Unity | [Montaje-v02.md](../Montaje-v02.md) |
 | Estado y próximo paso | `output/intros/mashup/continuidad/ESTADO_ACTUAL.md` |
 | Ficha | `output/intros/mashup/README.md` |
 | **Documento completo del borrador vigente (20): planos, diálogos, textos, música, huecos y descartes** | `output/intros/mashup/intro-mashup-borrador20-documento.md` (hojas de cuadros en `revisiones/borrador20-hojas/`) |

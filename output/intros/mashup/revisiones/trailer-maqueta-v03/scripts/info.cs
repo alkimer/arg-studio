@@ -1,0 +1,12 @@
+var sb=new System.Text.StringBuilder();
+if(!UnityEditor.EditorApplication.isPlaying||AC.KickStarter.stateHandler==null) return "no listo";
+var p=AC.KickStarter.player; 
+sb.AppendLine("escena="+UnityEngine.SceneManagement.SceneManager.GetActiveScene().name+" estado="+AC.KickStarter.stateHandler.gameState+" t="+UnityEngine.Time.time+" cap="+UnityEngine.Time.captureFramerate);
+sb.AppendLine("player="+p.name+" pos="+p.transform.position.ToString("F3")+" ls="+p.transform.localScale.ToString("F3")+" spriteScale="+p.spriteScale+" lockScale="+p.lockScale+" child="+p.spriteChild.name+" childLS="+p.spriteChild.localScale.ToString("F3")+" childLP="+p.spriteChild.localPosition.ToString("F3"));
+var sr=p.spriteChild.GetComponent<UnityEngine.SpriteRenderer>(); sb.AppendLine("sprite="+sr.sprite.name+" bounds="+sr.bounds.min.ToString("F2")+sr.bounds.max.ToString("F2"));
+var c=AC.KickStarter.mainCamera.GetComponent<UnityEngine.Camera>(); sb.AppendLine("cam ortho="+c.orthographic+" size="+c.orthographicSize+" pos="+c.transform.position.ToString("F2")+" rect="+c.rect+" screen="+UnityEngine.Screen.width+"x"+UnityEngine.Screen.height+" attached="+(AC.KickStarter.mainCamera.attachedCamera?AC.KickStarter.mainCamera.attachedCamera.name:""));
+var sm=AC.KickStarter.sceneSettings.sortingMap; sb.AppendLine("map="+sm.name+" pos="+sm.transform.position.ToString("F2")+" fwd="+sm.transform.forward.ToString("F2"));
+for(int i=0;i<sm.sortingAreas.Count;i++) sb.AppendLine("  area y="+sm.GetAreaPosition(i).y.ToString("F2")+" s="+sm.sortingAreas[i].scale);
+foreach(var m in UnityEngine.Object.FindObjectsByType<AC.Marker>(UnityEngine.FindObjectsInactive.Include)) sb.AppendLine("  marker "+m.name+" "+m.transform.position.ToString("F2")+" s="+sm.GetScale(m.transform.position).ToString("F0"));
+foreach(var m in UnityEngine.Object.FindObjectsByType<AC.PlayerStart>(UnityEngine.FindObjectsInactive.Include)) sb.AppendLine("  start "+m.name+" "+m.transform.position.ToString("F2")+" s="+sm.GetScale(m.transform.position).ToString("F0"));
+return sb.ToString();

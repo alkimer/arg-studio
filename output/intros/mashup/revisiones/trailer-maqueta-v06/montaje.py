@@ -1,0 +1,104 @@
+from pathlib import Path
+import subprocess as sp, numpy as np, tempfile
+from PIL import Image,ImageDraw,ImageFont
+D=Path(__file__).resolve().parent
+R=D.parents[4];O=R/'output'; U=Path.home()/'UnityProjects/ARG2026/Assets'
+B=Path.home()/'Documents/BlenderProjects'
+M=B/'intros/mashup/media/borrador20'; E=next((B/'exports/mashup').glob('*20_EN_subES_2026-12-23.mp4'))
+C=D.parent/'cierre-publico-telon-v02/Cierre-Mashup-Wipi-v02.mp4'
+tmp=tempfile.TemporaryDirectory();T=Path(tmp.name)
+F=Path('/System/Library/Fonts/Supplemental')
+def font(n,b=True):return ImageFont.truetype(str(F/('DIN Condensed Bold.ttf' if b else 'Arial Bold.ttf')),n)
+white='#fff5db';orange='#ff932e'
+def run(*args):sp.run(list(map(str,['ffmpeg','-loglevel','error','-y',*args])),check=True)
+def sound(p):
+ return np.frombuffer(sp.check_output(['ffmpeg','-v','error','-i',str(p),'-vn','-ac','2','-ar','48000','-f','f32le','-']),np.float32).reshape(-1,2)
+G=D.parent/"trailer-maqueta-v02/capturas";N=D.parent/"trailer-maqueta-v03/capturas";P=D.parent/"trailer-maqueta-v04/capturas";J=D/"capturas";src=sound(E); mix=np.zeros((4500*2000,2),np.float32);timeline=[];k=0
+def put(a,x,db=0,fade=300):
+ y=x.copy()*10**(db/20);y[:fade]*=np.linspace(0,1,fade)[:,None];y[-fade:]*=np.linspace(1,0,fade)[:,None];mix[a*2000:a*2000+len(y)]+=y
+def shot(name,n,p=E,start=0,audio=False,vo=None,loc='',todo='',card=None):
+ global k
+ j=len(timeline);timeline.append((k,n,name,vo,todo));print(k,name,flush=True)
+ if audio:put(k,src[start*2000:(start+n)*2000] if p==E else sound(audio)[:n*2000])
+ im=Image.new('RGBA',(1920,1080));d=ImageDraw.Draw(im)
+ def txt(x,y,s,size,c=white,b=True,anchor='mm'):
+  f=font(size,b)
+  while d.textlength(s,font=f)>1740:size-=2;f=font(size,b)
+  d.text((x,y),s,font=f,fill=c,anchor=anchor,stroke_width=1,stroke_fill='#18140e')
+ if loc:
+  w=font(45).getlength(loc)+82;d.rectangle((64,60,64+w,138),fill=(6,13,15,225));d.rectangle((64,60,73,138),fill=orange);txt(103,103,loc,45,anchor='lm')
+  if name.startswith("Ambulancia"):
+   im2=Image.new("RGBA",im.size);im2.alpha_composite(im,(0,838));im=im2;d=ImageDraw.Draw(im)
+ if vo:
+  d.rectangle((0,837,1920,1080),fill=(4,10,12,225));txt(960,909,vo[0],69);txt(960,1000,vo[1],40,orange,False)
+ if todo:
+  d.rectangle((0,870,1920,1080),fill=(4,10,12,235));txt(960,927,'ACÁ HACER VIDEO   /   UNITY',44,orange);txt(960,1005,todo,46,white,False)
+ if card:
+  d.rectangle((0,0,1920,1080),fill='#091214')
+  txt(960,510,card[0],168);d.polygon([(748,618),(1180,610),(1160,626),(735,632)],fill=orange);txt(960,734,card[1],51,white,False)
+ im.save(T/'overlay.png')
+ still=str(p).endswith('.png')
+ args=['-loop','1','-framerate','24'] if still else ['-ss',str(start/24)]
+ vf='fps=24,scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=0x091214,setsar=1,tpad=stop_mode=clone:stop=2'
+ run(*args,'-i',p,'-i',T/'overlay.png','-filter_complex','[0:v]'+vf+'[v];[v][1:v]overlay=0:0:format=yuv420,setsar=1,setparams=range=tv:color_primaries=bt709:color_trc=bt709:colorspace=bt709','-frames:v',n,'-an','-c:v','libx264','-preset','veryfast','-crf',16,'-video_track_timescale',24000,T/f'{j}.mp4')
+ k+=n
+shot('Póster de apertura',48,P/'poster-v04.mp4',0)
+shot('Despertar',72,start=312,audio=True,vo=('The world forgot real music.','El mundo olvidó la música real.'))
+shot('Kelin en la tele',84,start=384,audio=True,vo=('Only Kelin Duma was left.','Solo quedó Kelin Duma.'))
+shot('Piano',72,start=484,audio=True)
+shot('Expediente y capucha',180,start=568,audio=True)
+shot('Bar 27',16,start=748,audio=True)
+shot('El trato',134,start=1127,audio=True)
+morgue=k
+shot('El haz',114,start=1940,loc='BAHÍA BLANCA  /  ARGENTINA')
+shot('Cristian vuelve',102,start=2109,vo=('Cristian, a former rocker, gets a second chance.','Cristian, un exrockero, tiene otra oportunidad.'))
+shot('Elegir un tema de MGO',104,G/'hack.mp4',3)
+shot('Apuntar al parlante',79,N/'ray-v03.mp4',0,vo=("Hack Kelin Duma’s speakers.","Hackeá los parlantes kelindumizados."))
+hit=k+137-79
+shot('Rayo y cambio de música',143,N/'ray-v03.mp4',79,vo=("Play tracks by real underground rock bands.","Hacé sonar a bandas de rock reales del under."))
+shot('Género',42,card=('POINT. CLICK. ROCK.','Apuntá. Hacé clic. Rockeá.'))
+shot('Usar el intercomunicador',86,N/'wheel-v03.mp4',0)
+driver=k
+shot('Doce oyentes',240,start=2465,audio=M/'son_B1.wav')
+travel=k
+shot('Ambulancia desde Bahía Blanca',54,G/'map.mp4',0,loc='REAL TOWNS IN ARGENTINA  /  PUEBLOS REALES DE ARGENTINA')
+shot('Viaje a Felipe Solá',58,G/'map.mp4',149)
+shot('Llegada',96,U/'ARG2026/Cinematicas/cin_llegada_estacion.mp4',30,loc='FELIPE SOLÁ  /  ARGENTINA',vo=('First, he owes an old friend an apology.','Primero, le debe una disculpa a un viejo amigo.'))
+shot('Casa',56,P/'house-v04.mp4',0,vo=('He left him behind.','Lo dejó atrás.'))
+wipi=k
+shot('Reencuentro',160,start=2801,audio=M/'voz_wipi_reencuentro.wav')
+band=k
+shot('La misión',66,card=('GET THE BAND BACK TOGETHER','Volvé a reunir a la banda.'))
+shot('Jim lo ve entrar y lo saluda',105,J/'jim6-v06.mp4',3)
+shot('Opciones de diálogo',52,J/'jim6-v06.mp4',114)
+shot('Cristian pregunta por La Babosa',85,J/'jim6-v06.mp4',174)
+shot('Jim responde',102,J/'jim6-v06.mp4',259)
+shot('Marcar en el teléfono',82,N/'dial-v03.mp4',0)
+shot('Wipi y el chofer',72,N/'call-v03.mp4',0)
+shot('Iglesia',56,N/'church-v03.mp4',0,loc='LÓPEZ LECUBE  /  ARGENTINA')
+shot('Libro y dos teclas',88,G/'organ.mp4',1)
+shot('Grabación',62,card=('RECORD ONE SONG.','Graben una canción.'))
+shot('En vivo',32,card=('LIVE.','En vivo.'))
+shot('Miedo',58,vo=("He’s faced death.","Ya se enfrentó a la muerte."),start=559)
+shot('Público',72,C,0,vo=("He’s never faced an audience.","Nunca se enfrentó a un público."))
+shot('Telón, título y Wipi',360,C,72)
+end=k-432
+put(end,sound(C)[:432*2000])
+song=sound(U/"StreamingAssets/Musica/[MGO]/I don't look back.mp3")[4800:]
+song=song*(.13/np.sqrt(np.mean(song**2)))
+def music(a,b,off,points):
+ s=song[off*2000:(off+b-a)*2000];v=np.interp(np.arange(len(s))/2000,*zip(*points));put(a,s*10**(v[:,None]/20),fade=480)
+music(morgue,driver,0,[(0,-28),(110,-14),(216,-10),(hit-morgue-1,-10),(hit-morgue,0)])
+music(travel,end-90,driver-morgue,[(0,-4),(wipi-travel-6,-5),(wipi-travel,-16),(wipi-travel+95,-16),(band-travel,0)])
+put(0,sound(M/'son_placa_golpe.wav')[:48*2000],-6)
+put(end-58,sound(M/'son_placa_golpe.wav')[:58*2000],-6)
+mix=mix[:k*2000];mix*=min(1,.97/np.abs(mix).max());mix.astype('f4').tofile(T/'mix.raw')
+(T/'list.txt').write_text(''.join(f"file {i}.mp4\n" for i in range(len(timeline))))
+run('-f','concat','-safe',0,'-i',T/'list.txt','-f','f32le','-ar',48000,'-ac',2,'-i',T/'mix.raw','-c:v','copy','-c:a','aac','-b:a','256k','-movflags','+faststart',D/'La-Babosa-Trailer-Mashup-v06.mp4')
+def tc(a):return f'{a//1440:02}:{a//24%60:02}.{a%24:02}'
+(D/'Montaje-v06.md').write_text('# La Babosa · Maqueta del tráiler v06\n\n🟡 En revisión · 24/12/2026 · 24 fps · '+tc(k)+' (minutos, segundos y cuadros). Voz guía escrita en inglés con traducción. Gameplay con Cristian regrabado en Play con la escala del Sorting Map verificada en cada cuadro. Lista del MP3, mapa y órgano vienen de la v02. Se abrevia el viaje con un corte de recorrido. El cursor se reforzó en montaje. Base Mashup 20 y cierre Wipi v02.\n\n| Entrada | Plano | Locución propuesta en inglés |\n|---|---|---|\n'+''.join(f'| {tc(a)} | {name} | {vo[0] if vo else todo} |\n' for a,n,name,vo,todo in timeline))
+print(k,k/24)
+dest=D/'La-Babosa-Trailer-Mashup-v06.mp4'
+run('-i',dest,'-map',0,'-c','copy','-bsf:v','setts=pts=round(PTS/1000)*1000:dts=round(DTS/1000)*1000:duration=1000','-video_track_timescale',24000,'-movflags','+faststart',T/'exact.mp4')
+import shutil
+shutil.move(T/'exact.mp4',dest)

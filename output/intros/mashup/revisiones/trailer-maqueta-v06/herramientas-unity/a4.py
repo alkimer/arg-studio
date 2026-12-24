@@ -1,0 +1,6 @@
+from toma import *
+from a2 import hito
+carga('CasaJimInterior'); exec(open('a3.py').read())
+hito('DistraerChoferEstacion'); carga('CasaJimExterior'); ev(open(S+'diag.cs').read()); foto('ext')
+ev('''var sb=new System.Text.StringBuilder(); foreach(var m in AC.PlayerMenus.GetMenus()) if(m.title.Contains("elef")||m.title.Contains("lamada")){ sb.AppendLine(m.title+" on="+m.IsOn()+" src="+m.menuSource+" canvas="+(m.RuntimeCanvas?m.RuntimeCanvas.name:"-")+" rect="+(m.rectTransform?m.rectTransform.rect.ToString():"")); foreach(var e in m.elements) sb.AppendLine("   "+e.title+" "+e.GetType().Name);} return sb.ToString();''')
+ev('''var sb=new System.Text.StringBuilder(); foreach(var c in UnityEngine.Object.FindObjectsByType<AC.ActionList>(UnityEngine.FindObjectsInactive.Include)) if(c.name.Contains("lamad")||c.name.Contains("elefono")) { sb.AppendLine("## "+c.name); foreach(var a in c.actions){ var s="  "+a.GetType().Name; foreach(var nm in new[]{"messageText","menuToChange","elementToChange","changeType","actionList","invActionList","variableID","boolValue","intValue","conversation"}){var f=a.GetType().GetField(nm); if(f!=null) s+=" "+nm+"="+f.GetValue(a);} sb.AppendLine(s);} } return sb.ToString();''')

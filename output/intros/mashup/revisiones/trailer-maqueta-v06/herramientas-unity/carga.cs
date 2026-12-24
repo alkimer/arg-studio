@@ -1,0 +1,1 @@
+UnityEditor.SceneManagement.EditorSceneManager.LoadSceneInPlayMode("Assets/ARG2026/Scenes/CasaPadresCristianFrente.unity",new UnityEngine.SceneManagement.LoadSceneParameters(UnityEngine.SceneManagement.LoadSceneMode.Single)); return "ok";

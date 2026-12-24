@@ -1,0 +1,12 @@
+if(UnityEditor.EditorApplication.isPlaying) return "PLAYING";
+var sb=new System.Text.StringBuilder(); for(int k=0;k<UnityEngine.SceneManagement.SceneManager.sceneCount;k++){var q=UnityEngine.SceneManagement.SceneManager.GetSceneAt(k); sb.AppendLine(q.name+" dirty="+q.isDirty);}
+var path="Assets/ARG2026/Scenes/CasaJimInterior.unity"; var s=UnityEngine.SceneManagement.SceneManager.GetSceneByPath(path); bool abri=!s.isLoaded;
+if(abri) s=UnityEditor.SceneManagement.EditorSceneManager.OpenScene(path,UnityEditor.SceneManagement.OpenSceneMode.Additive);
+foreach(var r in s.GetRootGameObjects()){
+ foreach(var t in r.GetComponentsInChildren<UnityEngine.Transform>(true)) if(t.name=="Mirar a Jim y Frames"||t.name=="Default PlayerStart"||t.name=="Marker charla Jim"||t.name=="Salida a la vereda"||t.name=="Umbral puerta"||t.name=="Jim"||t.name=="Frames"){ sb.Append(t.name+" "+t.position.ToString("F2")+" rot="+t.eulerAngles+" comps:"); foreach(var c in t.GetComponents<UnityEngine.Component>()) sb.Append(c.GetType().Name+","); sb.AppendLine(); }
+ foreach(var h in r.GetComponentsInChildren<AC.Hotspot>(true)) sb.AppendLine("HS "+h.name+" walkTo="+(h.walkToMarker?h.walkToMarker.name:"-")+" centre="+(h.centrePoint?h.centrePoint.name:"-")+" usos="+string.Join("/",System.Linq.Enumerable.Select(h.useButtons,b=>b.playerAction+(b.faceAfter?"F":""))));
+ foreach(var c in r.GetComponentsInChildren<AC.PlayerStart>(true)) { sb.Append("PS "+c.name+" prev="+c.previousSceneName+" chooseBy="+c.chooseSceneBy); sb.AppendLine(); }
+ foreach(var c in r.GetComponentsInChildren<AC.ActionList>(true)){ bool main=c.name=="Cutscene: OnStart"||c.name=="Jim y Frames: saludo"; int i=0; foreach(var a in c.actions){ var j=UnityEngine.JsonUtility.ToJson(a); if(main&&!(a is AC.ActionSpeech)){ sb.Append("["+c.name+"] "+i+" "+a.GetType().Name+" "+(a is AC.ActionVarCheck?"var="+((AC.ActionVarCheck)a).variableID:"")); foreach(var e in a.endings) sb.Append(" ->"+e.resultAction+":"+e.skipAction); if(a is AC.ActionSystemLock) sb.Append(" "+j); sb.AppendLine(); } foreach(var nm in new[]{"Mirar a Jim y Frames","Marker charla Jim","Default PlayerStart"}) foreach(var f in a.GetType().GetFields()){ var v=f.GetValue(a) as UnityEngine.Object; if(v!=null&&v.name==nm) sb.AppendLine("USA "+c.name+" "+i+" "+a.GetType().Name+" "+nm); } i++; } if(main) sb.AppendLine(c.name+" total="+c.actions.Count); }
+}
+if(abri) UnityEditor.SceneManagement.EditorSceneManager.CloseScene(s,true);
+return sb.ToString();

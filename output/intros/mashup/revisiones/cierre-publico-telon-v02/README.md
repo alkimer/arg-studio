@@ -1,0 +1,1 @@
+🟡 24/12/2026 · Cierre Mashup v02 en revisión. Marco pidió conservar la animación de Wipi y eliminar la reacción de Cristian al final. A los 14 s pasamos a un primer plano de la confesión original de wipi-v01. Se sostiene la sonrisa sin subtítulo durante 26 cuadros antes de #SAVETHEMUSIC. Audio intacto de la v01. Borrador 20 sin cambios.
