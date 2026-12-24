@@ -1,0 +1,31 @@
+{
+  "voice_id": "voice_vc_e73ffe29789c_46cff0d9a19d47199fcf55ee538cdd97",
+  "seconds": 14,
+  "seed": 241226,
+  "caption": {
+    "language": "English",
+    "description": "Solo American cinematic trailer narration. Quiet authority and measured gravity, telling a story remembered intimately. Let real music land, pause briefly after called it, then emphasize The Event with a low decisive finish. Final two lines absolutely serious, dry understatement with a subtle stress on never. Close studio microphone, dry clean isolated speech, silence between passages. No music or effects."
+  },
+  "transcript": [
+    {
+      "start": 0.35,
+      "end": 4.05,
+      "text": "One day, the world forgot real music."
+    },
+    {
+      "start": 4.55,
+      "end": 7.15,
+      "text": "They called it: The Event."
+    },
+    {
+      "start": 8.35,
+      "end": 10.12,
+      "text": "He’s faced death."
+    },
+    {
+      "start": 10.75,
+      "end": 13.6,
+      "text": "He’s never faced an audience."
+    }
+  ]
+}

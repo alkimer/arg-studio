@@ -1,9 +1,27 @@
 # INTRO-MASHUP · Estado de continuidad
 
-Fecha y hora: 2026-12-24 12:14:43 -0300
-IA anterior: Claude Code
-Foco actual: el tráiler Mashup v07
-Próximo paso inmediato: la revisión de la v07 por Marco; después, la locución
+Fecha y hora: 2026-12-24 19:21:36 -0300
+IA anterior: ChatGPT
+Foco actual: MASHUP - CANDIDATO 2
+Próximo paso inmediato: revisión del ritmo del cierre por Marco.
+
+**24/12/2026 · ChatGPT · 🟡 En revisión.** [MASHUP - CANDIDATO 2](../revisiones/mashup-candidato-2/MASHUP-CANDIDATO-2.mp4) · [Cierre opción A](../revisiones/mashup-candidato-2/Cierre-opcion-A.mp4). RECORD ONE SONG de 4,25 s, LIVE en silencio, público de 1 s, banda y reencuadre de Cristian. Candidato 1 conservado.
+
+**24/12/2026 · ChatGPT · 🟡 En revisión.** [MASHUP - CANDIDATO 1](../revisiones/mashup-candidato-1/MASHUP-CANDIDATO-1.mp4). Corte musical en LIVE y corrección de Wipi. [Prueba del telón](../revisiones/mashup-candidato-1/Prueba-telon.mp4) separada del candidato.
+
+**24/12/2026 · ChatGPT · 🟡 En revisión.** Verifiqué la [v13 de Claude Code](../revisiones/trailer-maqueta-v13/La-Babosa-Mashup-G1-v13.mp4) y extraje [Hendrix, antena, chiste y morgue](../revisiones/trailer-maqueta-v13/Hendrix-antena-y-morgue-v13.mp4). El encargo incluye la radio, romper la antena y pasar la canción.
+
+**24/12/2026 · ChatGPT · [Mashup G1 v12](../revisiones/trailer-maqueta-v12/La-Babosa-Mashup-G1-v12.mp4) 🟡 En revisión.** [Extracto](../revisiones/trailer-maqueta-v12/Hendrix-y-morgue-v12.mp4). Cristian pregunta si Hendrix era zurdo. Corte a morgue con música al nivel pleno hasta el chofer. Se conserva la guía intermedia escrita.
+
+**24/12/2026 · ChatGPT · [Mashup G1 v11](../revisiones/trailer-maqueta-v11/La-Babosa-Mashup-G1-v11.mp4) 🟡 En revisión.** Hendrix da el encargo. Sin exterior de los padres. Rock desde la morgue y música continua durante la llegada y el reencuentro. Confirmar a qué plano corresponde «la tapera», ausente como locación en v10. Guía central escrita. [Detalle](../revisiones/trailer-maqueta-v11/README.md).
+
+**24/12/2026 · ChatGPT · [Mashup v10](../revisiones/trailer-maqueta-v10/La-Babosa-Mashup-G1-v10.mp4) 🟡 En revisión.** G1 elegida por Marco. Apertura y remate mezclados sobre v09, textos intermedios vigentes. [Narración central pendiente de transferencia](../revisiones/trailer-maqueta-v10/README.md).
+
+**24/12/2026 · ChatGPT · [Comparativa G1–G5](../revisiones/casting-narrador-v03/Comparativa-G1-G5.mp4) 🟡 En revisión.** Voz G, texto E, base v09. G5 usa la última frase de G4 porque la voz leyó indicaciones. Marco eligió G1 para ambos pasajes. Se conservan v08 y v09.
+
+**24/12/2026 · ChatGPT · Voz E v09 🟡 En revisión.** [Prueba de 24 s](../revisiones/trailer-maqueta-v09/Prueba-voz-E-v09.mp4) · [Tráiler completo](../revisiones/trailer-maqueta-v09/La-Babosa-Trailer-Mashup-v09.mp4). Marco aportó el WAV de E. “One day, the world forgot real music. They called it: The Event.” Apertura y remate narrados. Guía intermedia escrita. Pendiente de elección frente a G v08.
+
+**24/12/2026 · ChatGPT · Tráiler v08 🟡 En revisión.** [Prueba de 24 s](../revisiones/trailer-maqueta-v08/Prueba-voz-G-v08.mp4) · [Montaje completo](../revisiones/trailer-maqueta-v08/La-Babosa-Trailer-Mashup-v08.mp4). Marco aportó la voz G de Sound VoiceCaster. Escuchar la apertura y el remate del público antes de elegir narrador. E queda en reserva. La guía intermedia sigue escrita. Se conserva v07 y el editable de la intro sigue en borrador 20.
 
 **24/12/2026 · Claude Code · Tráiler Mashup v07 🟡 En revisión.** [Video](../revisiones/trailer-maqueta-v07/La-Babosa-Trailer-Mashup-v07.mp4) · [Traspaso completo](../Traspaso-trailer-v07.md) · 3232 cuadros, 134,67 s. Marco notó que Cristian no movía la boca en el taller. Dos causas, corregidas en el juego: (1) `Talk_R`, `Talk_L` y `Talk_DR` de Cristian eran la pose quieta; ahora tienen animación propia (`scripts/habla_perfil.py`, sin gasto); (2) el giro de cabeza agregado hoy a OnStart de CasaJimInterior dejaba a Jim trabado en ese gesto; se sumó un Reset To Idle. Respaldo: `ARG2026/Backups/antes_habla_perfil_2026-12-24/`. Falta el checkin. ⚫ La v06 queda superada.
 

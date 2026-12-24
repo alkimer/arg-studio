@@ -1,0 +1,50 @@
+{
+  "voice_id": "voice_vc_e73ffe29789c_2338aa3bc88241a180bea24674929b03",
+  "seconds": 34,
+  "caption": {
+    "language": "English",
+    "description": "One American cinematic trailer narrator throughout. Confidential, ominous, almost whispered, measured with quiet authority. Dry, intimate close studio microphone. Subtle warmth on the old friend, then firm resolve. Leave clean silent pauses between sentences. Give the last word Live the weight of an impossible demand, pronounced like a live concert, rhyming with five. Isolated spoken voice, silent background, no music, no effects, no reverb."
+  },
+  "transcript": [
+    {
+      "start": 0.4,
+      "end": 4.4,
+      "text": "Cristian used to sing in a rock band."
+    },
+    {
+      "start": 5,
+      "end": 8.15,
+      "text": "One song could bring it all back."
+    },
+    {
+      "start": 9,
+      "end": 11.65,
+      "text": "Hack Kelin Duma’s speakers."
+    },
+    {
+      "start": 12.35,
+      "end": 16.05,
+      "text": "Play tracks by real underground rock bands."
+    },
+    {
+      "start": 17,
+      "end": 22.65,
+      "text": "But first, he owes an apology to the friend he left behind."
+    },
+    {
+      "start": 23.65,
+      "end": 26.5,
+      "text": "Now he needs his old band back."
+    },
+    {
+      "start": 28,
+      "end": 30.3,
+      "text": "Record one song."
+    },
+    {
+      "start": 31.35,
+      "end": 32.65,
+      "text": "Live."
+    }
+  ]
+}

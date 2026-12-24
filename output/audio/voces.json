@@ -3,6 +3,15 @@
   "alcance": "La Babosa · Unity, tráilers e intros",
   "regla": "Mantener voz y modelo por personaje. Ante falta de acceso, reutilizar tomas o consultar antes de sustituir.",
   "personajes": {
+    "narrador_mashup": {
+      "nombre": "Narrador del tráiler Mashup",
+      "estado": "G1 elegida por Marco el 24/12/2026 para el tráiler Mashup",
+      "proveedor": "Sound",
+      "voz": "voice_vc_e73ffe29789c_2338aa3bc88241a180bea24674929b03",
+      "modelo": "VoiceCaster, versión de síntesis no informada",
+      "referencia": "output/intros/mashup/revisiones/casting-narrador-v03/G1-voz.wav",
+      "nota": "Interpretación G1 confidencial y contenida con el texto de E. Reutilizar la grabación en apertura y remate. Filtro de graves a 58 Hz, normalización a −17,8 LUFS y pico máximo de voz de −2,2 dBTP."
+    },
     "npc_tocho": {
       "nombre": "Cristian",
       "estado": "referencia vigente",

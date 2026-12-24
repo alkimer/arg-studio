@@ -1,0 +1,137 @@
+{
+  "voice_id": "voice_vc_e73ffe29789c_2338aa3bc88241a180bea24674929b03",
+  "seconds": 75,
+  "caption": {
+    "language": "English",
+    "description": "A studio audition reel. The same solo American trailer narrator reads the same four lines five times, making strikingly different acting choices each time while retaining identical voice, accent and microphone placement. A silent reset between readings. Spoken words only. Clean dry close mic, no music, no effects, no spoken labels."
+  },
+  "sections": [
+    {
+      "description": "Confidential ominous whisper",
+      "start": 0,
+      "end": 15
+    },
+    {
+      "description": "Epic authoritative trailer announcement",
+      "start": 15,
+      "end": 30
+    },
+    {
+      "description": "Personal memory of a loss",
+      "start": 30,
+      "end": 45
+    },
+    {
+      "description": "Urgent warning of imminent danger",
+      "start": 45,
+      "end": 60
+    },
+    {
+      "description": "Deadpan comedy",
+      "start": 60,
+      "end": 75
+    }
+  ],
+  "transcript": [
+    {
+      "start": 0.4,
+      "end": 4.1,
+      "text": "[In confidence, close and hushed, stress forgot] One day, the world forgot real music."
+    },
+    {
+      "start": 4.6,
+      "end": 7.2,
+      "text": "[Secret revealed after a long pause] They called it: The Event."
+    },
+    {
+      "start": 8.4,
+      "end": 10,
+      "text": "[Barely voiced, chilling] He’s faced death."
+    },
+    {
+      "start": 10.8,
+      "end": 13.6,
+      "text": "[Quiet, almost afraid of the last word] He’s never faced an audience."
+    },
+    {
+      "start": 15.35,
+      "end": 18.9,
+      "text": "[Grand and commanding, project WORLD] One day, the world forgot real music."
+    },
+    {
+      "start": 19.3,
+      "end": 22,
+      "text": "[Build in volume to a decisive falling Event] They called it: The Event."
+    },
+    {
+      "start": 23.5,
+      "end": 24.9,
+      "text": "[Short and forceful] He’s faced death."
+    },
+    {
+      "start": 25.55,
+      "end": 28.5,
+      "text": "[Strong contrast on NEVER, full resonance] He’s never faced an audience."
+    },
+    {
+      "start": 30.35,
+      "end": 34.28,
+      "text": "[Tender and wistful, lingering on real music] One day, the world forgot real music."
+    },
+    {
+      "start": 34.65,
+      "end": 37.22,
+      "text": "[A reluctant admission with a soft finish] They called it: The Event."
+    },
+    {
+      "start": 38.2,
+      "end": 40.15,
+      "text": "[Sympathetic and unhurried] He’s faced death."
+    },
+    {
+      "start": 40.65,
+      "end": 43.7,
+      "text": "[Protective warmth for the man who is afraid] He’s never faced an audience."
+    },
+    {
+      "start": 45.55,
+      "end": 48.65,
+      "text": "[Brisk, urgent warning, clipped One day] One day, the world forgot real music."
+    },
+    {
+      "start": 49.12,
+      "end": 51.85,
+      "text": "[Tense, sharp attack on Event] They called it: The Event."
+    },
+    {
+      "start": 53.35,
+      "end": 54.85,
+      "text": "[A sudden drop to a low register] He’s faced death."
+    },
+    {
+      "start": 55.7,
+      "end": 58.3,
+      "text": "[Accelerate then stop just before audience] He’s never faced an audience."
+    },
+    {
+      "start": 60.4,
+      "end": 63.85,
+      "text": "[Calm, factual, absolutely straight-faced] One day, the world forgot real music."
+    },
+    {
+      "start": 64.6,
+      "end": 66.95,
+      "text": "[Underplay the revelation, almost casual] They called it: The Event."
+    },
+    {
+      "start": 68.32,
+      "end": 69.8,
+      "text": "[Matter of fact, a clean stop] He’s faced death."
+    },
+    {
+      "start": 70.95,
+      "end": 73.58,
+      "text": "[Dry wry twist, a tiny smile only on audience] He’s never faced an audience."
+    }
+  ]
+}

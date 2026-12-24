@@ -2,6 +2,24 @@
 
 ## Para retomar
 
+**24/12/2026 · ChatGPT · 🟡 En revisión.** [MASHUP - CANDIDATO 2](../revisiones/mashup-candidato-2/MASHUP-CANDIDATO-2.mp4) · [Cierre opción A](../revisiones/mashup-candidato-2/Cierre-opcion-A.mp4). RECORD ONE SONG de 4,25 s, LIVE en silencio, público de 1 s, banda y reencuadre de Cristian. Candidato 1 conservado.
+
+**24/12/2026 · ChatGPT · 🟡 En revisión.** [MASHUP - CANDIDATO 1](../revisiones/mashup-candidato-1/MASHUP-CANDIDATO-1.mp4). Corte musical en LIVE y corrección de Wipi. [Prueba del telón](../revisiones/mashup-candidato-1/Prueba-telon.mp4) separada del candidato.
+
+**24/12/2026 · Claude Code · [Mashup G1 v13](../revisiones/trailer-maqueta-v13/La-Babosa-Mashup-G1-v13.mp4) 🟡 En revisión.** [Extracto](../revisiones/trailer-maqueta-v13/Porton-Hendrix-y-morgue-v13.mp4) · [Detalle](../revisiones/trailer-maqueta-v13/README.md). Portón del cielo a velocidad original en sus dos apariciones (Marco: acelerado no le gusta) y encargo completo de Hendrix, con la radio y la antena. Sigue el chiste del zurdo y la música a pleno desde la morgue. 145,9 s. Sin gasto. ⚫ La v12 queda superada.
+
+**24/12/2026 · ChatGPT · [Mashup G1 v12](../revisiones/trailer-maqueta-v12/La-Babosa-Mashup-G1-v12.mp4) 🟡 En revisión.** [Extracto](../revisiones/trailer-maqueta-v12/Hendrix-y-morgue-v12.mp4). Cristian pregunta si Hendrix era zurdo. Corte a morgue con música al nivel pleno hasta el chofer. Se conserva la guía intermedia escrita.
+
+**24/12/2026 · ChatGPT · [Mashup G1 v11](../revisiones/trailer-maqueta-v11/La-Babosa-Mashup-G1-v11.mp4) 🟡 En revisión.** Hendrix da el encargo. Sin exterior de los padres. Rock desde la morgue y música continua durante la llegada y el reencuentro. Confirmar a qué plano corresponde «la tapera», ausente como locación en v10. Guía central escrita. [Detalle](../revisiones/trailer-maqueta-v11/README.md).
+
+**24/12/2026 · ChatGPT · [Mashup v10](../revisiones/trailer-maqueta-v10/La-Babosa-Mashup-G1-v10.mp4) 🟡 En revisión.** G1 elegida por Marco. Apertura y remate mezclados sobre v09, textos intermedios vigentes. [Narración central pendiente de transferencia](../revisiones/trailer-maqueta-v10/README.md).
+
+**24/12/2026 · ChatGPT · [Comparativa G1–G5](../revisiones/casting-narrador-v03/Comparativa-G1-G5.mp4) 🟡 En revisión.** Voz G, texto E, base v09. G5 usa la última frase de G4 porque la voz leyó indicaciones. Marco eligió G1 para ambos pasajes. Se conservan v08 y v09.
+
+**24/12/2026 · ChatGPT · Voz E v09 🟡 En revisión.** [Prueba de 24 s](../revisiones/trailer-maqueta-v09/Prueba-voz-E-v09.mp4) · [Tráiler completo](../revisiones/trailer-maqueta-v09/La-Babosa-Trailer-Mashup-v09.mp4). Marco aportó el WAV de E. “One day, the world forgot real music. They called it: The Event.” Apertura y remate narrados. Guía intermedia escrita. Pendiente de elección frente a G v08.
+
+**24/12/2026 · ChatGPT · Tráiler v08 🟡 En revisión.** [Prueba de 24 s](../revisiones/trailer-maqueta-v08/Prueba-voz-G-v08.mp4) · [Montaje completo](../revisiones/trailer-maqueta-v08/La-Babosa-Trailer-Mashup-v08.mp4). Marco aportó la voz G de Sound VoiceCaster. Escuchar la apertura y el remate del público antes de elegir narrador. E queda en reserva. La guía intermedia sigue escrita. Se conserva v07 y el editable de la intro sigue en borrador 20.
+
 **24/12/2026 · Claude Code · Tráiler Mashup v07 🟡 En revisión.** [Video](../revisiones/trailer-maqueta-v07/La-Babosa-Trailer-Mashup-v07.mp4) · [Traspaso completo](../Traspaso-trailer-v07.md). Pendientes: aprobación de Marco, checkin en Unity Version Control y locución. ⚫ Las v01 a v06 quedan superadas.
 
 **24/12/2026 · ChatGPT · Traspaso del tráiler.** Leer primero [Montaje-v02.md](../Montaje-v02.md). Incluye las fuentes directas, cuadros, originales del corte 20, cierre de Wipi, audios y rutas absolutas. Marco observó inconsistencias de escala de Cristian y pidió detener la investigación para dejar el traspaso. Quedan seis recapturas recomendadas y una condicional. Causa sin determinar. No se regrabó ni modificó el video durante el traspaso.
@@ -139,6 +157,14 @@
 
 | Paso | Estado | Resultado |
 |---|---|---|
+| Candidato 2 | En revisión | Cierre A con público abreviado. |
+| Candidato 1 | En revisión | Comparar el cierre con la prueba del telón. |
+| Tráiler v12 | En revisión | Chiste del zurdo y música plena en la morgue. |
+| Tráiler v11 | En revisión | Hendrix, música y llegada a casa. Confirmar entrada del rock. |
+| Tráiler v10 | En revisión | G1 en apertura y remate. Falta integrar la narración central. |
+| Casting G · v03 | Aprobado | Marco eligió G1. |
+| Tráiler · v09 | En revisión | Voz E mezclada, pendiente de elección. |
+| Tráiler · v08 | En revisión | Marco evalúa voz G en dos pasajes. |
 | Tráiler · v07 | En revisión | Falta que Marco la apruebe, el checkin en Unity Version Control y la locución. Ver [traspaso completo](../Traspaso-trailer-v07.md). |
 | Tráiler · Maqueta v02 | Hecho | ⚫ Superada. La escala de Cristian se corrigió en la v03. |
 | Tráiler · Maqueta v01 | Hecho | Antecedente de v02.  Seis capturas señaladas y locución escrita. Revisar ritmo con Marco. |
@@ -149,6 +175,14 @@
 
 ## Decisiones vigentes
 
+- Marco eligió la opción A y pidió quitar los dos últimos segundos del público y dejar que termine la canción.
+
+- Conservar MASHUP - CANDIDATO 1 como referencia. La prueba de miedo escénico queda aparte.
+
+- Música al nivel pleno en toda la morgue, incluido el hackeo, después del chiste del zurdo (Marco, 24/12/2026).
+
+- Voz G1 con texto de E para el tráiler (Marco, 24/12/2026).
+
 - Nombre interno, Mashup (Marco, 19/12/2026).
 
 ## Material de trabajo
@@ -157,6 +191,27 @@
 - [Lista de tomas](tomas-borrador-04.md)
 
 ## Historial de cambios
+
+- 24/12/2026 · ChatGPT · Candidato 2. Cierre A con 3,5 s de caída del acorde, sin regreso al cielo ni narración final.
+
+- 24/12/2026 · ChatGPT · v13 → Candidato 1. Final musical en LIVE, reparación del cuadro 3451 de Wipi y prueba independiente.
+
+- 24/12/2026 · ChatGPT · v11 → v12. Se recuperan 68 cuadros de Bar 27 y se elimina la atenuación de hasta 5 dB en el hackeo.
+
+- 24/12/2026 · Claude Code · v12 → v13. Portón sin acelerar y encargo completo de Hendrix, a pedido de Marco.
+- 24/12/2026 · ChatGPT · v10 → v11. Se agrega el encargo de Hendrix, se retira el exterior de los padres y se rehace la continuidad musical a pedido de Marco.
+
+- 24/12/2026 · ChatGPT · v09 → v10. Se sustituyó E por G1 a pedido de Marco.
+
+- 24/12/2026 · ChatGPT · Comparativa G1–G5 sobre v09. Se corrigió la lectura de indicaciones en G5.
+
+- 24/12/2026 · ChatGPT · Marco prefiere G con la apertura de v09. Se exploran cinco lecturas antes de montar la v10.
+
+- 24/12/2026 · ChatGPT · v09 mezclada y revisada con el WAV original de E. Se mantienen las pruebas anteriores.
+
+- 24/12/2026 · ChatGPT · G v08 → prueba E v09. Marco pidió contar primero el olvido y revelar después el nombre del Evento.
+
+- 24/12/2026 · ChatGPT · v07 → v08. Se prueba la voz G con subtítulos breves y mezcla ajustada. Plano limpio del cielo para evitar dos subtítulos simultáneos.
 
 - 24/12/2026 · ChatGPT · Traspaso v02. Marco señaló diferencias en la escala de Cristian. Investigación pausada.
 

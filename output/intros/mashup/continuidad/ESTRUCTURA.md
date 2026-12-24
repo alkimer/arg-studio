@@ -2,7 +2,16 @@
 
 | Qué | Dónde |
 |---|---|
-| **Tráiler vigente (v07): traspaso completo** | [Traspaso-trailer-v07.md](../Traspaso-trailer-v07.md) |
+| MASHUP - CANDIDATO 2 · v15 | [Opción A](../revisiones/mashup-candidato-2/README.md) |
+| MASHUP - CANDIDATO 1 · v14 | [Montaje y prueba del telón](../revisiones/mashup-candidato-1/README.md) |
+| Tráiler v13 · G1 | [Montaje](../revisiones/trailer-maqueta-v13/README.md) |
+| Tráiler v12 · G1 | [Montaje](../revisiones/trailer-maqueta-v12/README.md) |
+| Tráiler v11 · G1 | [Montaje](../revisiones/trailer-maqueta-v11/README.md) |
+| Tráiler v10 · G1 | [Montaje](../revisiones/trailer-maqueta-v10/README.md) |
+| Casting G1–G5 | [Comparativa](../revisiones/casting-narrador-v03/Comparativa-G1-G5.mp4) |
+| Tráiler v09 · prueba E | [Montaje](../revisiones/trailer-maqueta-v09/README.md) |
+| Tráiler v08 · prueba G | [Montaje](../revisiones/trailer-maqueta-v08/Montaje-v08.md) |
+| **Base v07 y traspaso completo** | [Traspaso-trailer-v07.md](../Traspaso-trailer-v07.md) |
 | Herramientas para grabar el juego | `output/intros/mashup/revisiones/trailer-maqueta-v06/herramientas-unity/` |
 | ⚫ Tráiler v02, rutas y recapturas de Unity | [Montaje-v02.md](../Montaje-v02.md) |
 | Estado y próximo paso | `output/intros/mashup/continuidad/ESTADO_ACTUAL.md` |
