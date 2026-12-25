@@ -2,6 +2,30 @@
 
 ## Para retomar
 
+**24/12/2026 · ChatGPT · Español subtitulado · En revisión por Marco.** [steam-candidato-4-ES · 75 s](../revisiones/steam-candidato-4/steam-candidato-4-ES.mp4) y [trailer-candidato-3-ES · 142,67 s](../revisiones/trailer-candidato-3/trailer-candidato-3-ES.mp4). Cada versión conserva el audio y la duración de su corte en inglés. Revisar la lectura del hackeo al inicio de Steam sin sonido.
+
+**24/12/2026 · ChatGPT · [steam-candidato-4](../revisiones/steam-candidato-4/steam-candidato-4.mp4) · Inglés · 75 s · En revisión.** Marco revisa si se entiende el hackeo en los primeros ocho segundos sin sonido. [Planos y mezcla](../revisiones/steam-candidato-4/README.md). El largo queda como [trailer-candidato-3](../revisiones/trailer-candidato-3/README.md). teaser-candidato-1 y microtrailer-candidato-1 tienen nombre reservado.
+
+**24/12/2026 · ChatGPT · 🟡 [Auditoría del Candidato 3 EN v04 y simulador](../revisiones/auditoria-en-v04/Mashup-EN-v04.html).** En revisión. La prueba de apertura ya está incluida en steam-candidato-4. La versión larga, los idiomas y las decisiones de arte siguen intactos.
+
+**24/12/2026 · Candidato 3 · [EN v04](../revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v04.mp4) · [ES v06](../revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v06.mp4).** El mapa lleva REAL WORLD LOCATIONS en inglés y LOCACIONES REALES en español con el estilo 1, sin recuadro.
+
+**24/12/2026 · Candidato 3 · [EN v03](../revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v03.mp4) · [ES v05](../revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v05.mp4).** Marco eligió el estilo 1 para los cuatro textos sobre gameplay. Se usan dos líneas en tinta crema sobre la escena, con la tipografía de la placa A y sin franja negra.
+
+**24/12/2026 · ChatGPT · 🟡 [Cinco estilos para los textos sobre gameplay](../revisiones/textos-c3-pruebas-v01/README.md).** Prueba independiente sobre la morgue en inglés. Marco eligió el estilo 1. Las placas A a pantalla completa siguen aprobadas.
+
+**24/12/2026 · Candidato 3 · [EN v02](../revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v02.mp4) · [ES v04](../revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v04.mp4).** Marco eligió las placas A de afiche de recital. Futura Condensed ExtraBold, tinta gastada sobre fondo petróleo y naranja reservado para LIVE y EN VIVO.
+
+**24/12/2026 · ChatGPT · 🟡 [Pruebas de placas A, B y C](../revisiones/placas-c3-pruebas-v01/README.md).** Comparación en el cierre de ES v03. Marco eligió A.
+
+**24/12/2026 · ChatGPT · [Candidato 3 en español v03](../revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v03.mp4).** Conservar en inglés el zócalo original de la televisión «KELIN DUMA ANNOUNCES NEW SINGLE» en ambas versiones. Se mantienen los subtítulos de G1.
+
+**24/12/2026 · ChatGPT · [Candidato 3 en español v02](../revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v02.mp4).** Usar siempre **#SAVETHEMUSIC** en ambos idiomas. En español conservar el afiche inicial con **COMING SOON** y los botones **SPEAK** y **READY** del intercomunicador. Mantener los subtítulos de la narración.
+
+**24/12/2026 · ChatGPT · Candidato 3.** [Inglés · estándar](../revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN.mp4) · [Español · subtitulada](../revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES.mp4). La versión estándar es la inglesa, sin placas bilingües ni subtítulos en español. La edición en español conserva las voces en inglés con subtítulos en español y traduce las placas, las opciones de diálogo y la charla escrita con la banda.
+
+**24/12/2026 · ChatGPT · 🟡 En revisión.** [MASHUP - CANDIDATO 3](../revisiones/mashup-candidato-3/MASHUP-CANDIDATO-3.mp4) · [Cierre](../revisiones/mashup-candidato-3/Cierre-telon-continuo.mp4). Acercamiento continuo a Cristian hasta 1,33×. Misma mezcla del candidato 2.
+
 **24/12/2026 · ChatGPT · 🟡 En revisión.** [MASHUP - CANDIDATO 2](../revisiones/mashup-candidato-2/MASHUP-CANDIDATO-2.mp4) · [Cierre opción A](../revisiones/mashup-candidato-2/Cierre-opcion-A.mp4). RECORD ONE SONG de 4,25 s, LIVE en silencio, público de 1 s, banda y reencuadre de Cristian. Candidato 1 conservado.
 
 **24/12/2026 · ChatGPT · 🟡 En revisión.** [MASHUP - CANDIDATO 1](../revisiones/mashup-candidato-1/MASHUP-CANDIDATO-1.mp4). Corte musical en LIVE y corrección de Wipi. [Prueba del telón](../revisiones/mashup-candidato-1/Prueba-telon.mp4) separada del candidato.
@@ -157,6 +181,11 @@
 
 | Paso | Estado | Resultado |
 |---|---|---|
+| steam-candidato-4 | En revisión | 75 s en inglés y en español subtitulado. Rayo al inicio y Wipi al final. |
+| Nombres de las cuatro piezas | Hecho | [Índice de versiones](../README.md). Teaser y microtráiler pendientes de montaje. |
+| Análisis de EN v04 | Hecho | Diagnóstico de ritmo, sonido y claridad para jugadores nuevos. Escenarios hipotéticos sin datos de audiencia. |
+| Candidato 3 · idiomas | En revisión | Inglés estándar y español subtitulado. |
+| Candidato 3 | En revisión | Plano continuo del telón. |
 | Candidato 2 | En revisión | Cierre A con público abreviado. |
 | Candidato 1 | En revisión | Comparar el cierre con la prueba del telón. |
 | Tráiler v12 | En revisión | Chiste del zurdo y música plena en la morgue. |
@@ -175,6 +204,22 @@
 
 ## Decisiones vigentes
 
+- El sufijo -ES identifica las versiones subtituladas con placas, interfaz y diálogo con la banda en español. Se conservan el arte inicial COMING SOON del largo, la TV de Kelin Duma, los botones del intercomunicador y #SAVETHEMUSIC.
+
+- Marco separó las piezas en trailer-candidato-3, steam-candidato-4, teaser-candidato-1 y microtrailer-candidato-1. Cada una mantiene su propia numeración. Inglés por defecto.
+
+- El mapa lleva REAL WORLD LOCATIONS en inglés y LOCACIONES REALES en español con el estilo 1, sin recuadro.
+
+- Marco eligió el estilo 1 para los cuatro textos sobre gameplay. Se usan dos líneas en tinta crema sobre la escena, con la tipografía de la placa A y sin franja negra.
+
+- Marco eligió las placas A de afiche de recital. Futura Condensed ExtraBold, tinta gastada sobre fondo petróleo y naranja reservado para LIVE y EN VIVO.
+
+- Conservar en inglés el zócalo original de la televisión «KELIN DUMA ANNOUNCES NEW SINGLE» en ambas versiones. (Marco, 24/12/2026).
+
+- Usar siempre **#SAVETHEMUSIC** en ambos idiomas. En español conservar el afiche inicial con **COMING SOON** y los botones **SPEAK** y **READY** del intercomunicador. Mantener los subtítulos de la narración. (Marco, 24/12/2026).
+
+- La versión estándar es la inglesa, sin placas bilingües ni subtítulos en español. La edición en español conserva las voces en inglés con subtítulos en español y traduce las placas, las opciones de diálogo y la charla escrita con la banda. (Marco, 24/12/2026).
+
 - Marco eligió la opción A y pidió quitar los dos últimos segundos del público y dejar que termine la canción.
 
 - Conservar MASHUP - CANDIDATO 1 como referencia. La prueba de miedo escénico queda aparte.
@@ -191,6 +236,26 @@
 - [Lista de tomas](tomas-borrador-04.md)
 
 ## Historial de cambios
+
+- 24/12/2026 · ChatGPT · Se exportó Steam en español con subtítulos ajustados para G1 y Hendrix. Se verificó el largo ES v06 y la coincidencia de las pistas de audio de ambos cortes con sus originales en inglés.
+
+- 24/12/2026 · ChatGPT · A partir de EN v04 se montó steam-candidato-4 para mostrar antes la interacción. [Lista de cortes](../revisiones/steam-candidato-4/planos.csv). Se conservaron EN v04 y ES v06 y se verificaron las copias de trailer-candidato-3.
+
+- 24/12/2026 · ChatGPT · Revisión editorial del EN v04. Se agregó el informe con simulador. Sin cambios de montaje ni nuevas aprobaciones.
+
+- 24/12/2026 · ChatGPT · Nuevo rótulo en el mapa. Se verificó el audio y el video fuera del mapa.
+
+- 24/12/2026 · ChatGPT · Estilo 1 integrado en ambos idiomas sobre la morgue, el hackeo y la llegada a Felipe Solá.
+
+- 24/12/2026 · ChatGPT · Cuatro placas A integradas en ambos idiomas. Audio y cuadros restantes verificados.
+
+- 24/12/2026 · ChatGPT · ES v03. Restaurado el plano de la televisión entre 5 y 8,5 s.
+
+- 24/12/2026 · ChatGPT · ES v02. Afiche, intercomunicador y hashtag originales. Audio verificado.
+
+- 24/12/2026 · ChatGPT · Dos ediciones del candidato 3 con audio idéntico y cartelería separada por idioma.
+
+- 24/12/2026 · ChatGPT · Candidato 3. Se retira la ampliación pixelada del telón.
 
 - 24/12/2026 · ChatGPT · Candidato 2. Cierre A con 3,5 s de caída del acorde, sin regreso al cielo ni narración final.
 

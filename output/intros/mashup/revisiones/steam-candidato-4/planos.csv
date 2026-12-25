@@ -1,0 +1,27 @@
+plano,inicio_steam,fin_exclusivo_steam,inicio_c3_en,fin_exclusivo_c3_en,duracion_cuadros,inicio_segundos,descripcion
+1,0,47,1205,1252,47,0.0,MP3 y botón del rayo
+2,47,74,1252,1279,27,1.958,Elegir el parlante con el cursor
+3,74,92,1313,1331,18,3.083,Cristian apunta
+4,92,114,1331,1353,22,3.833,Descarga
+5,114,141,1381,1408,27,4.75,Fin del rayo
+6,141,162,1434,1455,21,5.875,Notas en el parlante
+7,162,204,1474,1516,42,6.75,POINT. CLICK. ROCK.
+8,204,378,102,276,174,8.5,"Despertador, TV y piano"
+9,378,462,348,432,84,15.75,Cielo y expediente
+10,462,522,538,598,60,19.25,La oferta de Hendrix
+11,522,580,966,1024,58,21.75,La morgue
+12,580,632,2381,2433,52,24.167,Opciones de diálogo con la banda
+13,632,674,1524,1566,42,26.333,Interacción en la puerta
+14,674,914,1602,1842,240,28.083,Chofer y doce oyentes
+15,914,968,1842,1896,54,38.083,REAL WORLD LOCATIONS
+16,968,1019,2159,2210,51,40.333,Cristian abraza a Wipi
+17,1019,1078,2643,2702,59,42.458,Marcar el número
+18,1078,1150,2702,2774,72,44.917,Wipi llama al chofer
+19,1150,1294,2774,2918,144,47.917,Iglesia y órgano
+20,1294,1396,2918,3020,102,53.917,RECORD ONE SONG.
+21,1396,1416,3020,3040,20,58.167,LIVE.
+22,1416,1440,3040,3064,24,59.0,Público
+23,1440,1536,3064,3160,96,60.0,Telón
+24,1536,1632,3160,3256,96,64.0,Título
+25,1632,1776,3256,3400,144,68.0,Wipi
+26,1776,1800,3400,3424,24,74.0,#SAVETHEMUSIC

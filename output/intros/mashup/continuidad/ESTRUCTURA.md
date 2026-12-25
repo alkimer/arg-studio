@@ -1,7 +1,18 @@
 # INTRO-MASHUP · Dónde está cada cosa
 
+| Pieza | Archivo o estado |
+|---|---|
+| steam-candidato-4 | [Inglés · 75 s](../revisiones/steam-candidato-4/steam-candidato-4.mp4) · [Español](../revisiones/steam-candidato-4/steam-candidato-4-ES.mp4) · [Montaje](../revisiones/steam-candidato-4/README.md) |
+| trailer-candidato-3 | [Inglés · 142,67 s](../revisiones/trailer-candidato-3/trailer-candidato-3.mp4) · [Español](../revisiones/trailer-candidato-3/trailer-candidato-3-ES.mp4) |
+| teaser-candidato-1 | [Nombre reservado](../revisiones/teaser-candidato-1/README.md) |
+| microtrailer-candidato-1 | [Nombre reservado](../revisiones/microtrailer-candidato-1/README.md) |
+
+## Material anterior
+
 | Qué | Dónde |
 |---|---|
+| Candidato 3 · idiomas | [Inglés · estándar](../revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v04.mp4) · [Español · subtitulada](../revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v06.mp4) |
+| MASHUP - CANDIDATO 3 | [Telón continuo](../revisiones/mashup-candidato-3/README.md) |
 | MASHUP - CANDIDATO 2 · v15 | [Opción A](../revisiones/mashup-candidato-2/README.md) |
 | MASHUP - CANDIDATO 1 · v14 | [Montaje y prueba del telón](../revisiones/mashup-candidato-1/README.md) |
 | Tráiler v13 · G1 | [Montaje](../revisiones/trailer-maqueta-v13/README.md) |

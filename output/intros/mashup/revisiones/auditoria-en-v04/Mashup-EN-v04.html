@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="es-AR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Babosa · Prueba de montaje EN v04</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1819;color:#f9ecd0;font:16px/1.5 system-ui,sans-serif}main{margin:auto;width:min(1140px,92%);padding:32px 0 50px}
+h1,h2,strong,b{line-height:1.1}h1,h2{font-family:Impact,'Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:12px 0}h1{font-size:clamp(34px,5.4vw,76px)}h2{font-size:clamp(25px,3.5vw,40px)}
+header,section,footer{padding:22px 0;border-top:1px solid #385250}header{border-top:4px solid #fa8346}p{max-width:78ch;margin:10px 0 18px}small,footer,p{color:#c2d1ca}small,time,output,em{font:600 14px/1.3 ui-monospace,monospace;color:#ffa264}small{letter-spacing:.08em}a{color:#f5d2a6}
+.grid,.duo{display:grid;grid-template-columns:1.7fr 1fr;gap:24px}.duo{grid-template-columns:1fr 1fr}video{width:100%;aspect-ratio:16/9;background:#000;display:block}
+button,input{accent-color:#ff934e;cursor:pointer;font:inherit}button{background:transparent;color:inherit;border:1px solid #48635d;padding:8px 12px;border-radius:4px}button:hover,button[aria-pressed=true]{background:#f5dbaf;color:#172723}button[aria-pressed=true] time,button:hover time{color:#75381e}
+#chapters button{display:flex;text-align:left;align-items:center;gap:14px;border:0;border-bottom:1px solid #314542;width:100%}#chapters button:last-child{margin-bottom:12px}
+#note{color:#f8e1bf;margin:10px 0;min-height:3em}label{display:block;margin:12px 0}input[type=range]{width:100%;display:block;margin:12px 0}output{float:right;font-size:17px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.bar{height:10px;background:#24413f;border-radius:3px;margin:5px 0 16px}.bar i{display:block;background:#7ec3ae;height:100%;border-radius:3px}.bar:first-of-type i{background:#fc8b49}
+.card{padding:20px;background:#142928;border-radius:6px}.big{font-size:clamp(34px,4.7vw,64px);color:#ffa264;font-weight:800;line-height:1.15;display:block;margin-bottom:8px}
+#results{margin:16px 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}footer{font-size:14px}summary{cursor:pointer}button:focus-visible,input:focus-visible{outline:2px solid #f98}
+@media(max-width:780px){.grid,.duo{grid-template-columns:1fr;gap:16px}#chapters{display:grid;grid-template-columns:1fr 1fr}#chapters button{font-size:14px;padding:8px 4px;gap:6px}main{padding-top:14px}.card{padding:14px}#chapters button:last-child{margin-bottom:0}}
+.table{overflow-x:auto}table{border-collapse:collapse;font-size:15px;min-width:530px}td,th{border-bottom:1px solid #385250;text-align:left;vertical-align:top;padding:12px 10px}th{color:#ffa264}td:first-child{min-width:128px}article h2{margin-top:36px}article em{font:italic 1em system-ui;color:#ffe1af}article li{margin-bottom:12px}article p,article li{max-width:86ch}article p strong{color:#f9ecd0}nav{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:18px}</style>
+<main><header><small>LA BABOSA &nbsp; / &nbsp; CANDIDATO 3 &nbsp; / &nbsp; EN v04</small><h1>¿Cuándo se entiende el juego?</h1>
+<p>La primera elección clara llega a los <b>47,83 segundos</b>. Probá los primeros diez sin sonido y después saltá al MP3. ¿En cuál de los dos fragmentos sabés qué harías con el mouse?</p>
+<nav><a href="#informe">Leer el informe completo</a><a href="#modelos">Probar escenarios</a></nav><div class="grid"><div>
+<video id="film" preload="metadata" controls playsinline src="../mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v04.mp4"></video>
+<p id="note" aria-live="polite">Elegí una escena para ir al instante del montaje. El video original queda intacto.</p>
+<div class="row"><button id="ten">Ver 10 s sin sonido</button><button id="normal">Volver al inicio con sonido</button></div>
+</div><div id="chapters"></div></div></header>
+<section id="modelos"><small>01 &nbsp; / &nbsp; ATENCIÓN · HIPÓTESIS</small><h2>¿Quién llega a cada momento?</h2>
+<p>Imaginá que empezaron 1.000 personas. Mové el control para comparar públicos con distinta paciencia. Todos los momentos usan la misma curva hipotética.</p>
+<div class="duo"><div class="card"><label>El público se reduce a la mitad cada <output id="halfVal"></output><input type="range" id="half" min="10" max="120" value="30"></label>
+<p id="exposure"></p><details><summary>Cómo se calcula</summary><p>Quedan 1.000 × 2 elevado a (−segundos / intervalo). El modelo mantiene el mismo abandono relativo en toda la pieza. No contempla saltos ni el efecto del contenido sobre la atención. Es una prueba de sensibilidad.</p></details></div><div id="bars"></div></div></section>
+<section><small>02 &nbsp; / &nbsp; CAMPAÑA EXTERNA · HIPÓTESIS</small><h2>Más clics, ¿más jugadores?</h2>
+<p>Compará el efecto de atraer más gente o de llegar a quienes buscan una aventura gráfica. Las tasas de ejemplo son inventadas para experimentar. No hay métricas de público cargadas.</p>
+<div class="row" id="cases"><button>Referencia</button><button>Más curiosos</button><button>Más afinidad</button></div>
+<div class="duo" style="margin-top:16px"><div>
+<label>Inicios del video <output id="startsVal"></output><input type="range" id="starts" min="1000" max="200000" step="1000" value="10000"></label>
+<label>Visitas rastreables por inicio <output id="visVal"></output><input type="range" id="vis" min="0" max="10" step=".1" value="2"></label>
+<label>Altas por visita rastreable <output id="addVal"></output><input type="range" id="add" min="0" max="40" step=".5" value="15"></label>
+</div><div class="card" aria-live="polite"><small>RESULTADO HIPOTÉTICO</small>
+<div id="results"><div><b class="big" id="total"></b>altas en deseados</div><div><b class="big" id="rate"></b>por 1.000 inicios</div></div>
+<div id="cmp"></div></div></div>
+<p>Inicios × tasa de visitas rastreables × tasa de altas. Este cálculo es independiente de la curva de atención. Las listas de deseados por sí solas no permiten estimar ventas.</p></section>
+<article id="informe"><small>03 &nbsp; / &nbsp; INFORME EDITORIAL</small><h2>Mi apuesta</h2>
+<p><strong>Guardaría esta versión como tráiler de historia. Para el primer contacto en Steam probaría una segunda pieza de 70–75 segundos.</strong> La factura tiene momentos de nivel profesional. El mayor riesgo comercial es que un fan de las aventuras gráficas saltee el tráiler antes de descubrir que está hecho para él. Y que alguien enamorado de las cinemáticas espere una película interactiva o un juego de ritmo.</p>
+<p>La pregunta que vuelve a Cristian interesante es muy concreta. <strong>¿Cómo va a salvar la música en vivo un tipo que no se anima a salir a tocar?</strong> Los doce oyentes lo vuelven entrañable. La planta remata el chiste y, por un segundo, le quita el chiste de encima. Alguien de verdad quería escuchar esa banda. Ahí hay una razón para querer que Cristian se anime.</p>
+<p>La frase que probaría en la comunicación en inglés es <em>They had twelve monthly listeners. Now they have to save music.</em> La voz de G1 ya le da escala al desastre. Reservaría la humanidad para el chofer, Cristian y Wipi.</p>
+<h2>La oportunidad que falta en pantalla</h2>
+<p>En la morgue vemos que se puede cambiar lo que sale por un parlante. En el <a href="../../../../../gdd/historia_macro.md">diseño de la demo</a> hay una consecuencia mucho más poderosa. Al oír música que le importa, <strong>Papá recupera un recuerdo</strong>. En <a href="../../../../../gdd/DIALOGOS.md">los diálogos de Unity</a> figura «Papá escucha el parlante» y el cambio de estado de PapaRecuerda. En la v04 vemos el abrazo con Wipi, pero no se ve esa relación entre canción y memoria.</p>
+<p>Haría <strong>una sola captura nueva</strong> si se aprueba la prueba. Tres planos breves de la misma situación, con Papá absorto, el jugador eligiendo música y Papá reaccionando. Buscaría un cambio de mirada o una línea existente que solo pueda decir después. Ocultaría el nombre de la pista y la solución. Hay que verificar qué reacción resulta legible en la escena real. Evitar atribuir al rock de la morgue un efecto que en casa requiere otra canción. Si la reacción no se lee, usar la secuencia del teléfono, Wipi entreteniendo al chofer y Cristian aprovechando la distracción. Falta ver esta última consecuencia en el corte.</p>
+<p>Ese pequeño antes y después explicaría el Evento, la mecánica y por qué importa ganar. También ampliaría la invitación a quien jamás escuchó una banda de rock under argentina. Una canción que le devuelve algo a tu viejo se entiende en cualquier idioma.</p>
+<h2>Ritmo y puesta en escena</h2>
+<p>Marcas redondeadas al segundo. Revisé la pista del MP4 completo, cuadros de los distintos bloques y las entradas del montaje. Los juicios sobre espectadores son hipótesis.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tramo</th>
+<th>Qué funciona o se pierde</th>
+<th>Decisión de montaje que probaría</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00:00–00:08</td>
+<td>El afiche tiene identidad. En silencio se lee «Coming Soon» y vemos a un hombre, un celular y una estrella en TV. Cuesta saber qué olvidó el mundo. Con G1 sí se entiende.</td>
+<td>En la pieza corta abrir con el cursor, el MP3 y el parlante. Guardar el anuncio para el título final.</td>
+</tr>
+<tr>
+<td>00:08–00:21</td>
+<td>Piano, cielo, expediente, bolsa. El sello «Music Department» convierte la muerte en trámite. Es el primer chiste que vende el tono aun sin voz.</td>
+<td>Conservar el corte del golpe al cielo y la sequedad de la empleada. Dejar que se lea PIANO.</td>
+</tr>
+<tr>
+<td>00:21–00:39</td>
+<td>El encuadre del Bar 27 dura unos 17 s con escasa variación. La oferta inicial es clara. Banda, grabación, radio, antena y emisión compiten por memoria.</td>
+<td>En el largo mantendría el encargo completo. Sobre la voz de Hendrix insertaría el taller al mencionar la banda y el mapa al hablar del viaje a la radio. Volver a la guitarra antes de «Weren’t you left-handed?».</td>
+</tr>
+<tr>
+<td>00:39–01:01</td>
+<td>La entrada del rock sobre la resurrección es excelente. Luego se explica que Cristian tiene otra oportunidad cuando acabamos de verlo. La pantalla del MP3 muestra el tema al inicio mientras nosotros ya lo escuchábamos.</td>
+<td>Ganar tiempo en la explicación. Conservar el volumen, alinear el rayo con un acento y hacer que se vea bien el cambio en el parlante. En el corto, hacer nacer el riff del clic.</td>
+</tr>
+<tr>
+<td>01:01–01:17</td>
+<td>«POINT. CLICK. ROCK.» es una gran firma. La charla del chofer funciona por la pausa y la defensa indignada de Cristian.</td>
+<td>Adelantar la firma en la pieza de tienda. Conservar «monthly» y la pausa de «Clinically». Es un fracaso medible y muy gracioso.</td>
+</tr>
+<tr>
+<td>01:17–01:32</td>
+<td>El mapa, la estación y la luz dejan una identidad geográfica propia. La deuda con un amigo prepara el abrazo. En pantalla chica el amigo se distingue tarde.</td>
+<td>Conservar el recorrido real y poner a Wipi en un plano más legible antes del abrazo. Guardar su confesión.</td>
+</tr>
+<tr>
+<td>01:35–01:49</td>
+<td>En el taller pasan unos 14,3 s con poco cambio de encuadre. La voz cantada exige atención justo cuando toca leer las opciones y la respuesta de Jim.</td>
+<td>Dejar 5–7 s para una elección y una respuesta legible. En inglés «garden slug» tiene un trabajo extra porque el espectador quizá desconozca el significado de Babosa. Probar el chiste en celular.</td>
+</tr>
+<tr>
+<td>01:49–02:02</td>
+<td>Teléfono, llamada, iglesia y órgano recuperan velocidad. El enigma de las teclas queda insinuado.</td>
+<td>Dedicar a una consecuencia parte del tiempo ganado en el taller. Que se entienda qué logró Wipi con el teléfono. Mantener el misterio del órgano.</td>
+</tr>
+<tr>
+<td>02:02–02:12</td>
+<td>«RECORD ONE SONG.» deja morir el acorde. «LIVE.» en silencio, grito y público amortiguado detrás del telón. Se pasa de lo que exige el mundo a lo que siente Cristian.</td>
+<td>Proteger este ritmo. El rostro está oscuro y el gesto puede leerse como simple espera. Probar una mirada de medio segundo al telón cuando se habla de los doce, sin ampliar digitalmente ni explicar el miedo.</td>
+</tr>
+<tr>
+<td>02:12–02:23</td>
+<td>La púa, el título y el susurro forman un cierre memorable. Desde «twelve monthly listeners» pasó cerca de un minuto. Sin sonido se pierden ambas mitades.</td>
+<td>Testear subtítulos en inglés en las plataformas que lo permitan. Cuando haya ficha o demo pública, poner una sola acción durante el título. Conservar #SAVETHEMUSIC y la última cara de Wipi.</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Sonido e inglés</h2>
+<p>El MP4 mide 1920 × 1080, 24 fps, 3424 cuadros y 142,67 s. Medición EBU R128 sobre la mezcla estéreo final con FFmpeg. Integrado <strong>−15,8 LUFS</strong>, rango <strong>5,7 LU</strong>, pico verdadero <strong>−1,0 dBTP</strong>. Las cifras describen esta exportación. La inteligibilidad requiere escucharla también en parlantes chicos.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Pasaje</th>
+<th style="text-align: right;">Mediana de sonoridad momentánea de la mezcla</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Haz y resurrección, 38,84–47,83 s</td>
+<td style="text-align: right;">−15,2 LUFS</td>
+</tr>
+<tr>
+<td>MP3 y puntería, 47,83–55,46 s</td>
+<td style="text-align: right;">−14,9 LUFS</td>
+</tr>
+<tr>
+<td>Rayo hasta la charla, 55,46–66,75 s</td>
+<td style="text-align: right;">−15,4 LUFS</td>
+</tr>
+<tr>
+<td>Taller, 94,8–109 s</td>
+<td style="text-align: right;">−14,5 LUFS</td>
+</tr>
+<tr>
+<td>Telón, 127,67–131,67 s</td>
+<td style="text-align: right;">−26,0 LUFS</td>
+</tr>
+<tr>
+<td>Wipi, 135,67–141,67 s</td>
+<td style="text-align: right;">−21,2 LUFS</td>
+</tr>
+</tbody>
+</table></div>
+<p>Muestras cada 100 ms, descartados los primeros 300 ms de cada intervalo para reducir el arrastre de la ventana. La morgue se sostiene dentro de medio LU entre medianas. <strong>Dejaría el volumen como está.</strong> «LIVE.» dura 20 cuadros, unos 0,83 s. El silencio ya está haciendo su trabajo. Revisaría en un celular a bajo volumen que se entienda «one of the twelve» después del golpe del título.</p>
+<p>G1 funciona porque se toma en serio un mundo absurdo. La empleada suena burocrática, el chofer tiene malicia y la intimidad de Wipi cambia el registro. No sumaría otra voz. Si alguna vez se regraba el encargo, <em>Head to Kelin Duma’s radio station</em> es más natural para indicar un lugar que <em>Go to Kelin Duma’s radio</em>. <em>The antenna that caused the Event</em> es más directo que <em>the antenna behind the Event</em>. No es motivo para frenar esta versión.</p>
+<h2>Una prueba de 75 segundos · propuesta de tiempos, sin renderizar</h2>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Tiempo de destino</th>
+<th>Imagen y función</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00–07</td>
+<td>Elegir canción → apuntar → rayo y primer golpe de guitarra → POINT. CLICK. ROCK. Mostrar cursor real.</td>
+</tr>
+<tr>
+<td>07–16</td>
+<td>G1, teléfono, televisión, piano y expediente. Conservar «Death by piano».</td>
+</tr>
+<tr>
+<td>16–28</td>
+<td>Oferta y banda. Montar elecciones del taller y mapa sobre el encargo. Mantener radio y antena en el largo.</td>
+</tr>
+<tr>
+<td>28–38</td>
+<td>Chofer y doce oyentes. Dejar respirar la réplica.</td>
+</tr>
+<tr>
+<td>38–50</td>
+<td>Un problema que se resuelve jugando. Teléfono y distracción, o el recuerdo de Papá si hay una toma clara. Mostrar el resultado.</td>
+</tr>
+<tr>
+<td>50–55</td>
+<td>Iglesia y órgano. Cerrar sobre una pregunta visual.</td>
+</tr>
+<tr>
+<td>55–65</td>
+<td>Último acorde, RECORD ONE SONG, LIVE, público y telón.</td>
+</tr>
+<tr>
+<td>65–75</td>
+<td>Título, acción disponible y Wipi. Reservar el último instante para el hashtag.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Los tiempos son presupuesto de montaje. Habría que conformar las frases con sus audios y encontrar una sección musical continua con final natural. Evitar repetir un pedazo de canción para completar segundos. Antes de recortar el largo, probar solo los primeros diez segundos contra el comienzo actual.</p>
+<h2>Tres futuros para el mismo tráiler</h2>
+<p>Son hipótesis que se pueden refutar. No hubo público real ni se usaron estadísticas privadas de una tienda. Asumo que se evalúa Steam para PC.</p>
+<p><strong>1 · Se comparte el chiste, pocos quieren la demo.</strong> En redes circulan el piano y el zurdo. Suben las reproducciones, pero al preguntar qué harían con el mouse aparecen respuestas como «tocar la guitarra». Medir cuántos reconocen aventura gráfica sin opciones sugeridas. Si ocurre, adelantar la acción y mostrar una consecuencia.</p>
+<p><strong>2 · Se forma un público de aventuras.</strong> Los jugadores recuerdan el teléfono, los diálogos y a Wipi. La demo les permite deducir algo por sí mismos y quieren ver qué pasa con el grupo. Es la apuesta que priorizaría. El dato importante es cuántos prueban la demo y avanzan voluntariamente después del primer puzzle, segmentados por fuente cuando sea posible.</p>
+<p><strong>3 · Las bandas traen a su propia gente.</strong> Cada banda participante puede mostrar una captura auténtica de su tema dentro del MP3 y publicar su propio enlace. Es una vía de distribución que la mayoría de las aventuras no tiene. Probar con una banda que quiera participar. Distinguir escuchas y clics de listas de deseados y jugadores. Si solo atrae oyentes, orientar ese material a comunidad y conservar el corte de aventura para captar jugadores.</p>
+<h3>¿Cuánto cuesta esperar para mostrar el género?</h3>
+<p>Ejercicio de sensibilidad con 1000 inicios y abandono uniforme en términos relativos. Quedan 1000 × 2^(−tiempo/H) personas, donde H es el tiempo hipotético que tarda en irse la mitad del público restante. Es una manera de aislar la ubicación de una escena. No contempla saltos, repeticiones, cambios de interés o que un comienzo diferente pueda perder público.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>H supuesto</th>
+<th style="text-align: right;">A los 7 s, alternativa</th>
+<th style="text-align: right;">MP3 a 47,83 s</th>
+<th style="text-align: right;">Género a 61,42 s</th>
+<th style="text-align: right;">Wipi a 135,67 s</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>15 s</td>
+<td style="text-align: right;">724</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr>
+<td>30 s</td>
+<td style="text-align: right;">851</td>
+<td style="text-align: right;">331</td>
+<td style="text-align: right;">242</td>
+<td style="text-align: right;">44</td>
+</tr>
+<tr>
+<td>60 s</td>
+<td style="text-align: right;">922</td>
+<td style="text-align: right;">575</td>
+<td style="text-align: right;">492</td>
+<td style="text-align: right;">209</td>
+</tr>
+</tbody>
+</table></div>
+<p>La única conclusión robusta es la exposición que arriesga cada decisión tardía bajo esos supuestos. Ganar exposición puede sacrificar sorpresa. Hay que medir ambas.</p>
+<h3>La trampa de los clics</h3>
+<p>Escenarios independientes del modelo de atención, para campañas externas con 10.000 inicios comparables. Todas las tasas se eligieron para probar la lógica. Ninguna se atribuye al Candidato 3.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Supuesto</th>
+<th style="text-align: right;">Visitas rastreables por inicio</th>
+<th style="text-align: right;">Altas por visita rastreable</th>
+<th style="text-align: right;">Altas en deseados</th>
+<th style="text-align: right;">Altas por 1000 inicios</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Referencia hipotética</td>
+<td style="text-align: right;">2 %</td>
+<td style="text-align: right;">15 %</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr>
+<td>Más curiosidad, menos afinidad</td>
+<td style="text-align: right;">4 %</td>
+<td style="text-align: right;">6 %</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">2,4</td>
+</tr>
+<tr>
+<td>Más jugadores afines</td>
+<td style="text-align: right;">3 %</td>
+<td style="text-align: right;">15 %</td>
+<td style="text-align: right;">45</td>
+<td style="text-align: right;">4,5</td>
+</tr>
+</tbody>
+</table></div>
+<p>Con el doble de visitas se puede terminar un 20 % abajo. Con 4 % de visitas, el punto de empate con el primer caso es 7,5 % de altas por visita. Si una campaña aportara 3 altas por 1000 inicios harían falta unos 333.334 inicios para generar 1000 altas atribuibles, suponiendo que se mantenga el rendimiento. Es una meta ilustrativa, no un umbral de éxito. La distribución puede pesar más que otro retoque visual.</p>
+<p>Para proyectar ventas harían falta una meta de copias, horizonte, alcance real por canal, demanda previa, respuesta a la demo y datos del lanzamiento. Una relación entre ventas totales de primera semana y listas acumuladas mezcla ventas orgánicas con compras de quienes ya seguían el juego. El <a href="https://newsletter.gamediscover.co/p/the-state-of-steam-wishlist-conversions">estudio de GameDiscoverCo</a> ilustra la dispersión y sus muestras de juegos con muchas listas son distintas a un proyecto sin métricas informadas. No aplicaría ese promedio al juego.</p>
+<h2>Prueba que decide el próximo corte</h2>
+<ol>
+<li>Reclutar 20 angloparlantes sin contacto con el proyecto, mitad aficionados a aventuras y mitad jugadores de otros géneros. Dividir al azar dentro de cada grupo entre la apertura actual y una apertura con el MP3. Mismo dispositivo, diez segundos en silencio. Preguntar <em>What would you actually do in this game?</em> Registrar la primera respuesta textual. Diez por variante sirven para descubrir confusiones, no para declarar un ganador estadístico.</li>
+<li>Después, mostrarles el corte asignado con sonido y permitir que lo abandonen. Si llegan al final preguntar <em>Why hasn't Cristian gone on stage?</em> y <em>What did the plant mean by “one of the twelve”?</em> Registrar cuántos llegaron a cada pregunta. Al día siguiente pedir título y una escena sin dar pistas. Si recuerdan a Hendrix y olvidan a Cristian, el invitado se está llevando la película.</li>
+<li>Para una campaña externa, alternar las dos piezas entre públicos comparables con la misma miniatura, texto, enlace de destino y llamada a la acción. Usar enlaces UTM distintos por versión, no mezclar países ni canales en la comparación. Esperar al menos 72 h desde los últimos clics y contemplar la actualización del informe. Medir altas atribuidas por 1000 inicios, además de la retención y el número absoluto de altas. No asignar una conversión a una variante solo porque se vio en la propia ficha.</li>
+<li>Con la demo, observar si los jugadores entienden para qué sirve cambiar la música, si prueban otra canción y si eligen seguir. Si el corto consigue más clics pero menos altas por 1000, revisar la expectativa que generó. Si ambos atraen jugadores y estos dejan la demo en el mismo acertijo, investigar primero ese punto del juego.</li>
+</ol>
+<p><strong>Criterio editorial.</strong> Si la apertura jugable aclara el género y conserva interés por Cristian, usarla como primera pieza de tienda. Si el largo captura mejor al público objetivo por inicio, conservarlo y probar solo un adelanto de la mecánica. Mantener la firma visual elegida.</p>
+<h3>Fuentes</h3>
+<ul>
+<li><a href="https://partner.steamgames.com/doc/store/trailer">Steamworks · Tráilers</a>. Contexto de descubrimiento rápido o en silencio y prioridad a la perspectiva real del jugador.</li>
+<li><a href="https://partner.steamgames.com/doc/marketing/utm_analytics">Steamworks · UTM Analytics</a>. Ventana de atribución y límites de las visitas rastreables. Las altas atribuidas recogen solo parte del efecto.</li>
+<li><a href="../mashup-candidato-2/Tiempos-v15.md">Plan de tiempos anterior usado como referencia</a> y <a href="../mashup-candidato-3/idiomas/README.md">cambios del Candidato 3</a>. El juicio de imagen y audio corresponde al EN v04.</li>
+</ul></article><footer>🟡 Propuesta de revisión · 24/12/2026 · <a href="../../../../../gdd/opiniones/2026-12-24_mashup-c3-en-v04.md">Texto en Markdown</a> · <a href="https://partner.steamgames.com/doc/store/trailer">Steamworks y tráilers</a> · <a href="https://partner.steamgames.com/doc/marketing/utm_analytics">Atribución UTM</a></footer></main>
+<script>
+const el=id=>document.getElementById(id), f=el('film'), num=n=>n.toLocaleString('es-AR',{maximumFractionDigits:2});
+const scenes=[
+[0,'Afiche y G1','¿Qué entendés del Evento si no escuchás al narrador?'],
+[8.5,'Piano y expediente','El cielo funciona como una oficina. La empleada lleva el absurdo con total seriedad.'],
+[21.83,'El encargo','Fijate cuántas instrucciones escuchás antes de que cambie el plano. ¿Cuáles recordás?'],
+[36,'Chiste y riff','La guitarra tiene que quedar visible antes de la pregunta. El rock entra en la resurrección.'],
+[47.83,'Primera elección','Elegí el tema con la mirada. ¿Llegás a asociar lo que suena con lo que Cristian elige?'],
+[55.46,'El parlante','Se ve el rayo. El tema ya sonaba. ¿Cómo sabrías que el parlante cambió si sacáramos la placa?'],
+[61.42,'Point. Click. Rock.','La promesa de género llega pasado el minuto. Probarla al inicio en una pieza de tienda.'],
+[66.75,'Los doce','Escuchá la pausa del chofer. La respuesta de Cristian prepara el último plano.'],
+[94.83,'El taller','Intentá leer la respuesta de Jim con la canción y el video a tamaño de teléfono.'],
+[109.17,'Teléfono y órgano','La planta entretiene al chofer. ¿Qué puede hacer Cristian gracias a eso?'],
+[121.58,'Live y telón','La cola del acorde, veinte cuadros de silencio y el grito. ¿Se lee el miedo de Cristian?'],
+[135.67,'Wipi','¿Recordabas a los doce? ¿Se entiende el susurro después del golpe del título?']];
+let stop=false;
+function go(t,muted,limit,note,index){
+ stop=limit;f.muted=muted;f.currentTime=t;el('note').textContent=note;
+ [...el('chapters').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===index));
+ f.play().catch(()=>el('note').textContent='Abrí el HTML en el navegador desde la carpeta del proyecto para reproducir el MP4 local.')
+}
+scenes.forEach(([t,title,note],i)=>{let b=document.createElement('button');b.innerHTML='<time>'+String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0')+'</time>'+title;b.onclick=()=>go(t,false,false,note,i);el('chapters').append(b)});
+el('ten').onclick=()=>go(0,true,true,'Al terminar, explicá qué tipo de juego acabás de ver sin mirar los nombres de las escenas.',0);
+el('normal').onclick=()=>go(0,false,false,scenes[0][2],0);
+f.ontimeupdate=()=>{if(stop&&f.currentTime>=10){f.pause();stop=false;f.currentTime=10;el('note').textContent='¿Qué harías con el mouse? Probá ahora la primera elección, a los 47,83 segundos.'}};
+function attention(){const h=+el('half').value,s=t=>Math.round(1000*2**(-t/h));el('halfVal').textContent=h+' s';
+el('bars').innerHTML=[[7,'Propuesta · género'],[47.83,'MP3'],[61.42,'Género actual'],[135.67,'Wipi']].map(([t,w])=>'<output>'+num(s(t))+'</output>'+w+' · '+num(t)+' s<div class="bar"><i style="width:'+s(t)/10+'%"></i></div>').join('');
+el('exposure').textContent='Si el género se anunciara en el segundo 7 en vez de en el 61,42, unas '+num(s(7)-s(61.42))+' personas más llegarían a verlo en este modelo. Eso no implica que quieran comprar el juego.'}
+const presets=[[2,15],[4,6],[3,15]];
+function sales(){const [n,v,a]=['starts','vis','add'].map(k=>+el(k).value),rate=v*a/10;
+el('startsVal').textContent=num(n);el('visVal').textContent=num(v)+' %';el('addVal').textContent=num(a)+' %';el('total').textContent=num(Math.round(n*rate/1000));el('rate').textContent=num(rate);
+el('cmp').textContent=num(Math.round(n*v/100))+' visitas rastreables. '+(Math.abs(rate-3)<.00001?'Iguala la referencia de 3 altas por cada 1.000 inicios.':num(Math.abs(rate/3-1)*100)+' % '+(rate>3?'más':'menos')+' altas que la referencia a igual alcance.');
+[...el('cases').children].forEach((b,i)=>b.setAttribute('aria-pressed',v===presets[i][0]&&a===presets[i][1]))}
+[...el('cases').children].forEach((b,i)=>b.onclick=()=>{el('vis').value=presets[i][0];el('add').value=presets[i][1];sales()});
+el('half').oninput=attention;['starts','vis','add'].forEach(k=>el(k).oninput=sales);attention();sales();
+</script></html>

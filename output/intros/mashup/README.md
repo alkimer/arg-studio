@@ -1,5 +1,28 @@
 # Mashup (`mashup`)
 
+**Piezas vigentes · 24/12/2026** · Inglés por defecto. Cada formato tiene su propia carpeta y numeración.
+
+| Pieza | Archivo o estado |
+|---|---|
+| steam-candidato-4 | [Inglés · 75 s](revisiones/steam-candidato-4/steam-candidato-4.mp4) · [Español](revisiones/steam-candidato-4/steam-candidato-4-ES.mp4) · [Montaje](revisiones/steam-candidato-4/README.md) |
+| trailer-candidato-3 | [Inglés · 142,67 s](revisiones/trailer-candidato-3/trailer-candidato-3.mp4) · [Español](revisiones/trailer-candidato-3/trailer-candidato-3-ES.mp4) |
+| teaser-candidato-1 | [Nombre reservado](revisiones/teaser-candidato-1/README.md) |
+| microtrailer-candidato-1 | [Nombre reservado](revisiones/microtrailer-candidato-1/README.md) |
+
+## Historial y pautas de arte
+
+**Candidato 3 · 24/12/2026** · [Inglés · estándar](revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v04.mp4) · [Español · subtitulada](revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v06.mp4)
+
+Marco eligió las placas A de afiche de recital. Futura Condensed ExtraBold, tinta gastada sobre fondo petróleo y naranja reservado para LIVE y EN VIVO.
+
+Marco eligió el estilo 1 para los cuatro textos sobre gameplay. Se usan dos líneas en tinta crema sobre la escena, con la tipografía de la placa A y sin franja negra.
+
+El mapa lleva REAL WORLD LOCATIONS en inglés y LOCACIONES REALES en español con el estilo 1, sin recuadro.
+
+Usar siempre **#SAVETHEMUSIC** en ambos idiomas. En español conservar el afiche inicial con **COMING SOON** y los botones **SPEAK** y **READY** del intercomunicador. Conservar en inglés el zócalo original de la televisión «KELIN DUMA ANNOUNCES NEW SINGLE» en ambas versiones. Mantener los subtítulos de la narración.
+
+La versión estándar es la inglesa, sin placas bilingües ni subtítulos en español. La edición en español conserva las voces en inglés con subtítulos en español y traduce las placas, las opciones de diálogo y la charla escrita con la banda.
+
 🟡 Intro en trabajo, creada el 2026-12-19.
 
 | | |
