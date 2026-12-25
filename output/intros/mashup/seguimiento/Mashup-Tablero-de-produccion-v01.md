@@ -2,6 +2,10 @@
 
 ## Para retomar
 
+**25/12/2026 · ChatGPT · trailer-candidato-3 v05 · Prueba en revisión.** [Fragmento ES](../revisiones/trailer-candidato-3/prueba-disculpa-wipi-ES-v05.mp4) · [Fragmento EN](../revisiones/trailer-candidato-3/prueba-disculpa-wipi-EN-v05.mp4) · [Tráilers completos](../revisiones/trailer-candidato-3/README.md). Del mapa al interior de la casa. Wipi le habla a Cristian sin voz durante la placa de disculpa. Después se escucha «No hard feelings! All green, bro!» y se abrazan.
+
+**25/12/2026 · ChatGPT · trailer-candidato-3 v04 · Prueba en revisión.** [Fragmento ES · 14 s](../revisiones/trailer-candidato-3/prueba-mapa-wipi-ES-v04.mp4) · [Inglés](../revisiones/trailer-candidato-3/trailer-candidato-3-v04.mp4) · [Español](../revisiones/trailer-candidato-3/trailer-candidato-3-ES-v04.mp4). El mapa pasa al reencuentro con Wipi en 01:14,42. El corte omite 4 s de la estación incluida la frase de la disculpa. Comparar con v03 antes de elegir.
+
 **25/12/2026 · ChatGPT · trailer-candidato-3 v03 · En revisión por Marco.** [Inglés](../revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4) · [Español](../revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4) · 129,125 s. Revisar desde 01:25 el corte directo de la placa a la pregunta de Cristian. En Unity se actualizaron la opción 621 y la frase 602 en ambos idiomas. Steam sigue igual.
 
 **25/12/2026 · ChatGPT · trailer-candidato-3 v02 · En revisión por Marco.** [Inglés](../revisiones/trailer-candidato-3/trailer-candidato-3-v02.mp4) · [Español](../revisiones/trailer-candidato-3/trailer-candidato-3-ES-v02.mp4) · 135,67 s. Revisar desde 00:46 el corte directo de la camilla al rayo en 00:47,83. Se quitaron 7 s y se mantuvo la canción continua hasta el chofer. Steam conserva su montaje y sus fuentes.
@@ -185,6 +189,8 @@
 
 | Paso | Estado | Resultado |
 |---|---|---|
+| trailer-candidato-3 v05 | Prueba en revisión | [Reclamo y disculpa en casa](../revisiones/trailer-candidato-3/prueba-disculpa-wipi-ES-v05.mp4) · 128,125 s en total. |
+| trailer-candidato-3 v04 | Prueba en revisión | [Del mapa a Wipi](../revisiones/trailer-candidato-3/prueba-mapa-wipi-ES-v04.mp4) · comparar con v03. |
 | trailer-candidato-3 v03 | En revisión | [Pregunta directa a Jim y Frames](../revisiones/trailer-candidato-3/README.md) · 129,125 s. |
 | trailer-candidato-3 v02 | Versión anterior | [Camilla y rayo en ambos idiomas](../revisiones/trailer-candidato-3/README.md) · 135,67 s. |
 | steam-candidato-4 | En revisión | 75 s en inglés y en español subtitulado. Rayo al inicio y Wipi al final. |
@@ -246,6 +252,10 @@
 - [Lista de tomas](tomas-borrador-04.md)
 
 ## Historial de cambios
+
+- 25/12/2026 · ChatGPT · [Prueba v05](../revisiones/trailer-candidato-3/planos-v05.csv). Texto de disculpa sobre cuatro segundos de la captura larga sin voz. Se conserva la réplica y el abrazo.
+
+- 25/12/2026 · ChatGPT · [Prueba v04](../revisiones/trailer-candidato-3/planos-v04.csv). Se quitó la estación en ambos idiomas y se conservó el reencuentro completo. Steam y v03 siguen intactos.
 
 - 25/12/2026 · ChatGPT · [Corte v03](../revisiones/trailer-candidato-3/planos-v03.csv). Se eliminaron 157 cuadros en el taller y se actualizaron pregunta y opción de diálogo en Unity en español e inglés.
 

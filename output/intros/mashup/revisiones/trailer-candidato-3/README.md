@@ -1,6 +1,22 @@
 # trailer-candidato-3
 
-## v03 · 25/12/2026 · En revisión por Marco
+## v05 · 25/12/2026 · Prueba de la disculpa en casa
+
+[Fragmento ES](prueba-disculpa-wipi-ES-v05.mp4) · [Fragmento EN](prueba-disculpa-wipi-EN-v05.mp4) · [Inglés completo](trailer-candidato-3-v05.mp4) · [Español completo](trailer-candidato-3-ES-v05.mp4) · 02:08,125 · 1920 × 1080 · 24 fps
+
+El mapa corta directamente al interior en 01:14,42. Durante cuatro segundos se ve a Cristian agachado y a Wipi hablando. Solo suena la canción. El texto de la disculpa va abajo a la izquierda y se desvanece antes de volver al plano general en 01:18,42. Se conservan la voz de Wipi («No hard feelings! All green, bro!»), el subtítulo de la versión española y el abrazo. Sin estación. Los fragmentos de 13,92 s incluyen el final del mapa y la placa de la banda.
+
+[Montaje](montaje_v05.py) · [Planos](planos-v05.csv) · [Toma larga de Unity](../../../../cinematicas/cin_casa_reencuentro/grabacion/reencuentro-casa-v05.mp4), cuadros 540 a 635 inclusive, sin audio. La v03 aporta el resto de los planos, incluido el mismo abrazo de v04. Los 96 cuadros del reclamo sustituyen los 24 de espera de v04 y suman tres segundos netos. El audio de la réplica en adelante coincide con la mezcla original antes de codificar. Steam, Unity y los cortes previos siguen intactos.
+
+## v04 · 25/12/2026 · Prueba para comparar con v03
+
+[Fragmento ES de 14 s](prueba-mapa-wipi-ES-v04.mp4) · [Inglés completo](trailer-candidato-3-v04.mp4) · [Español completo](trailer-candidato-3-ES-v04.mp4) · 02:05,125 · 1920 × 1080 · 24 fps
+
+En 01:14,42 el mapa corta al reencuentro con Wipi. Esta prueba omite los 96 cuadros de la estación de Felipe Solá, el rótulo de ubicación y el texto de la disculpa. Se conservan la frase de Wipi, el abrazo y la placa de la banda. El fragmento empieza en 01:09,75 y termina antes del taller de Jim.
+
+[Montaje](montaje_v04.py) · [Planos](planos-v04.csv). Los 3003 cuadros de cada tráiler se copiaron de v03 sin recodificar. Se adelantó el inicio del segundo pasaje musical en la pista fuente bajo la voz del chofer para mantener la continuidad hasta LIVE. La mezcla sin comprimir desde el reencuentro coincide con v03. Steam y v03 quedan sin cambios.
+
+## v03 · 25/12/2026 · Referencia con estación
 
 [Inglés estándar](trailer-candidato-3-v03.mp4) · [Español subtitulado](trailer-candidato-3-ES-v03.mp4) · 02:09,125 · 1920 × 1080 · 24 fps
 

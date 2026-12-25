@@ -1,13 +1,17 @@
 # INTRO-MASHUP · Estado de continuidad
 
-Fecha y hora: 2026-12-25 11:22:09 -0300
+Fecha y hora: 2026-12-25 11:43:25 -0300
 IA anterior: ChatGPT
-Foco actual: trailer-candidato-3 v03 en inglés y español
-Próximo paso inmediato: Marco revisa el corte a la pregunta en el taller de Jim.
+Foco actual: trailer-candidato-3 v05 en inglés y español
+Próximo paso inmediato: Marco revisa la placa de la disculpa y la entrada de la voz de Wipi.
 
-**25/12/2026 · ChatGPT · trailer-candidato-3 v03 · En revisión por Marco.** [Inglés](../revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4) · [Español](../revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4) · 129,125 s. Revisar desde 01:25 el corte directo de la placa a la pregunta de Cristian. En Unity se actualizaron la opción 621 y la frase 602 en ambos idiomas. Steam sigue igual.
+**25/12/2026 · ChatGPT · trailer-candidato-3 v05 · Prueba en revisión.** [Fragmento ES](../revisiones/trailer-candidato-3/prueba-disculpa-wipi-ES-v05.mp4) · [Fragmento EN](../revisiones/trailer-candidato-3/prueba-disculpa-wipi-EN-v05.mp4) · [Tráilers completos](../revisiones/trailer-candidato-3/README.md). Del mapa al interior de la casa. Wipi le habla a Cristian sin voz durante la placa de disculpa. Después se escucha «No hard feelings! All green, bro!» y se abrazan.
 
 ## Historial
+
+**25/12/2026 · ChatGPT · trailer-candidato-3 v04 · Prueba en revisión.** [Fragmento ES · 14 s](../revisiones/trailer-candidato-3/prueba-mapa-wipi-ES-v04.mp4) · [Inglés](../revisiones/trailer-candidato-3/trailer-candidato-3-v04.mp4) · [Español](../revisiones/trailer-candidato-3/trailer-candidato-3-ES-v04.mp4). El mapa pasa al reencuentro con Wipi en 01:14,42. El corte omite 4 s de la estación incluida la frase de la disculpa. Comparar con v03 antes de elegir.
+
+**25/12/2026 · ChatGPT · trailer-candidato-3 v03 · En revisión por Marco.** [Inglés](../revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4) · [Español](../revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4) · 129,125 s. Revisar desde 01:25 el corte directo de la placa a la pregunta de Cristian. En Unity se actualizaron la opción 621 y la frase 602 en ambos idiomas. Steam sigue igual.
 
 **25/12/2026 · ChatGPT · trailer-candidato-3 v02 · En revisión por Marco.** [Inglés](../revisiones/trailer-candidato-3/trailer-candidato-3-v02.mp4) · [Español](../revisiones/trailer-candidato-3/trailer-candidato-3-ES-v02.mp4) · 135,67 s. Revisar desde 00:46 el corte directo de la camilla al rayo en 00:47,83. Se quitaron 7 s y se mantuvo la canción continua hasta el chofer. Steam conserva su montaje y sus fuentes.
 
