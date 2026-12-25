@@ -10,7 +10,7 @@ para cualquier IA que trabaje sobre arg-studio.
 |---|---|---|
 | **Registro de intros** | `output/intros/intros.json` | id, nombre, alias, .blend vigente, escena, carpetas |
 | **Documentos y scripts** | `output/intros/<id>/` (`README.md` = ficha, guion, `scripts/`) | el repo |
-| **Proyecto de Blender** | `~/Documents/BlenderProjects/intros/<id>/` (con su `media/`) | **Blender es la fuente de verdad** del texto en pantalla y del montaje |
+| **Proyecto de Blender** | `~/Documents/BlenderProjects/intros/<id>/` (con su `media/`) | Fuente del montaje cuando el motor es Blender |
 | **Exports** | `~/Documents/BlenderProjects/exports/<id>/` | nunca se pisan: llevan variante, idioma y fecha |
 
 Una IA que entra directo por `~/Documents/BlenderProjects/` no ve este repo: por eso ahí (y en su `intros/`) hay un
@@ -37,6 +37,12 @@ relativas y moverlos las rompe. El registro apunta a donde están.
 - Al retomar usá `python3 scripts/intro.py info "<nombre>"` y el encabezado del tablero indicado. Presentá una sola decisión a Marco. Al cerrar actualizá fecha, responsable, próximo paso, tareas y decisiones. Estados: Pendiente, En curso, En revisión, Hecho, Aprobado, Bloqueado y Reabierto. Solo Marco aprueba. Registrá el detalle por plano en su CSV.
 - Al revisar una decisión conservá la entrega anterior. Anotá fecha, paso, versión anterior y nueva, motivo y tareas o planos afectados en el historial, con lo reciente primero. Marcá Reabierto lo que necesite revisión. Mantené la última aprobación identificada hasta que Marco la sustituya. No vuelvas a aprobar por inferencia.
 - El tablero mantiene una ruta estable. Su versión indica el formato. Para actualizar la vista de navegador tras editar el tablero o el CSV ejecutá `/opt/anaconda3/bin/python3 scripts/tablero_intro_v01.py "<nombre>"`. No edites el HTML a mano. El comando con `--resumen` imprime solo el paso vigente y las rutas completas.
+
+## Revisiones con otros motores
+
+Todos los videos de montaje completos (Blender, FFmpeg u otro motor) y los fragmentos de revisión que se entregan al autor se registran en Intros al cerrar cada sesión. No confundir la fecha del último render de Blender con la última revisión de una pieza. Actualizar `historial_exports` en el registro con ruta, motor, origen y documento/script, e incluir el MP4 en `exports_anteriores` cuando esté fuera de la carpeta de exports. Si la intro tiene varias piezas, actualizar `piezas` con versión, EN/ES, motor, estado, planos, scripts y próximo paso. Una revisión posterior no implica aprobación.
+
+Registrar los insumos exactos (incluidos archivos externos, voz, música, fuentes tipográficas y capturas), parámetros y versión de herramientas. Conservar los originales y reconstruir en una carpeta nueva, comparar SHA-256 y documentar si coinciden. Para Mashup, consultar su [guía de reconstrucción](mashup/continuidad/REPRODUCCION.md) y el manifiesto. No usar el .blend histórico para reconstruir una edición de FFmpeg.
 
 ## Operaciones
 

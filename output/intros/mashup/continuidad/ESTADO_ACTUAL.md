@@ -1,9 +1,11 @@
 # INTRO-MASHUP · Estado de continuidad
 
-Fecha y hora: 2026-12-25 11:43:25 -0300
+Fecha y hora: 2026-12-25 18:55:22 -0300
 IA anterior: ChatGPT
-Foco actual: trailer-candidato-3 v05 en inglés y español
-Próximo paso inmediato: Marco revisa la placa de la disculpa y la entrada de la voz de Wipi.
+Foco actual: Steam candidato 4 y tráiler candidato 3 v05, registro web y reproducción exacta
+Próximo paso inmediato: Marco revisa v05 o pide corregir una pieza, partiendo de la revisión registrada en Intros.
+
+**25/12/2026 · ChatGPT · Traspaso de montaje.** El registro de Intros muestra las piezas, las versiones EN/ES, el historial y el motor. [Reconstrucción y dependencias](REPRODUCCION.md). Se reconstruyeron Steam candidato 4 y trailer-candidato-3 v05 con SHA-256 idéntico en ambas versiones y los dos fragmentos v05. No se regeneraron ni aprobaron los originales.
 
 **25/12/2026 · ChatGPT · trailer-candidato-3 v05 · Prueba en revisión.** [Fragmento ES](../revisiones/trailer-candidato-3/prueba-disculpa-wipi-ES-v05.mp4) · [Fragmento EN](../revisiones/trailer-candidato-3/prueba-disculpa-wipi-EN-v05.mp4) · [Tráilers completos](../revisiones/trailer-candidato-3/README.md). Del mapa al interior de la casa. Wipi le habla a Cristian sin voz durante la placa de disculpa. Después se escucha «No hard feelings! All green, bro!» y se abrazan.
 

@@ -2,11 +2,13 @@
 
 **Piezas vigentes · 25/12/2026** · Inglés por defecto. Cada formato tiene su propia carpeta y numeración.
 
+[Reconstrucción de las versiones, motor e insumos](continuidad/REPRODUCCION.md). Las últimas revisiones están en el registro de Intros, con Steam candidato 4 y tráiler candidato 3 v05 en revisión.
+
 | Pieza | Archivo o estado |
 |---|---|
 | steam-candidato-4 | [Inglés · 75 s](revisiones/steam-candidato-4/steam-candidato-4.mp4) · [Español](revisiones/steam-candidato-4/steam-candidato-4-ES.mp4) · [Montaje](revisiones/steam-candidato-4/README.md) |
-| trailer-candidato-3 | [Inglés v03 · 129,13 s](revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4) · [Español v03](revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4) · [Montaje](revisiones/trailer-candidato-3/README.md) |
-| trailer-candidato-3 · prueba de disculpa en casa | [Inglés v05 · 128,125 s](revisiones/trailer-candidato-3/trailer-candidato-3-v05.mp4) · [Español v05](revisiones/trailer-candidato-3/trailer-candidato-3-ES-v05.mp4) · [Fragmento ES](revisiones/trailer-candidato-3/prueba-disculpa-wipi-ES-v05.mp4) · [Fragmento EN](revisiones/trailer-candidato-3/prueba-disculpa-wipi-EN-v05.mp4) |
+| trailer-candidato-3 · referencia v03 | [Inglés v03 · 129,13 s](revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4) · [Español v03](revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4) · [Montaje](revisiones/trailer-candidato-3/README.md) |
+| trailer-candidato-3 · última revisión (v05) | [Inglés v05 · 128,125 s](revisiones/trailer-candidato-3/trailer-candidato-3-v05.mp4) · [Español v05](revisiones/trailer-candidato-3/trailer-candidato-3-ES-v05.mp4) · [Fragmento ES](revisiones/trailer-candidato-3/prueba-disculpa-wipi-ES-v05.mp4) · [Fragmento EN](revisiones/trailer-candidato-3/prueba-disculpa-wipi-EN-v05.mp4) |
 | trailer-candidato-3 · prueba sin estación | [Inglés v04 · 125,125 s](revisiones/trailer-candidato-3/trailer-candidato-3-v04.mp4) · [Español v04](revisiones/trailer-candidato-3/trailer-candidato-3-ES-v04.mp4) · [Fragmento ES](revisiones/trailer-candidato-3/prueba-mapa-wipi-ES-v04.mp4) |
 | teaser-candidato-1 | [Nombre reservado](revisiones/teaser-candidato-1/README.md) |
 | microtrailer-candidato-1 | [Nombre reservado](revisiones/microtrailer-candidato-1/README.md) |

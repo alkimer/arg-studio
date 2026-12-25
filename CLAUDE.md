@@ -113,6 +113,7 @@ El autor trabaja varias intros en paralelo (la **V2**, una de redes…) para des
 - Cada intro tiene lo suyo: docs y scripts en `output/intros/<id>/`, Blender en
   `BlenderProjects/intros/<id>/`, exports en `BlenderProjects/exports/<id>/`. La V2 es la excepción:
   sus .blend siguen sueltos en `BlenderProjects/` porque moverlos rompe sus rutas.
+- **Revisiones externas (FFmpeg, etc.):** registrar todas las entregas de cada pieza en Intros, con el motor, origen, EN/ES, fecha, pasos, dependencias y hashes. Ver el apartado Revisiones con otros motores de `output/intros/README.md`. No confundir .blend vigente con el último montaje.
 - **Export:** `python3 scripts/intro.py export <id>` o la pestaña **Intros** del visor. **Intro nueva:**
   `intro.py nueva`. **Variante nueva:** `intro.py variante`, nunca sobrescribir el .blend de otra.
 

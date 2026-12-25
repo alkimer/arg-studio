@@ -375,6 +375,12 @@ def _info(it: dict) -> str:
          f"  scripts:  {it.get('scripts_dir')}"]
     if it.get("nota"):
         l.append(f"  nota:     {it['nota']}")
+    for pieza in it.get("piezas", []):
+        l.append(f"  pieza:    {pieza['id']} · {pieza['revision']} · {pieza['estado']} · {pieza.get('motor', 'pendiente')}")
+        for idioma, ruta in pieza.get("videos", {}).items():
+            l.append(f"    {idioma}: {REPO / ruta}")
+        if pieza.get("receta"):
+            l.append(f"    reconstruir: scripts/reproducir_intro.py {pieza['receta']} --destino <carpeta nueva>")
     return "\n".join(l)
 
 

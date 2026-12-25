@@ -2,6 +2,8 @@
 
 ## Para retomar
 
+**25/12/2026 · ChatGPT · Registro y reconstrucción.** Steam candidato 4 y tráiler candidato 3 v05 son las últimas entregas independientes, en revisión. [Cómo reconstruir](../continuidad/REPRODUCCION.md). Ambos idiomas y los dos fragmentos v05 coincidieron por SHA-256 en una reconstrucción aislada. Todas las maquetas completas disponibles se incluyen en el historial web con su motor.
+
 **25/12/2026 · ChatGPT · trailer-candidato-3 v05 · Prueba en revisión.** [Fragmento ES](../revisiones/trailer-candidato-3/prueba-disculpa-wipi-ES-v05.mp4) · [Fragmento EN](../revisiones/trailer-candidato-3/prueba-disculpa-wipi-EN-v05.mp4) · [Tráilers completos](../revisiones/trailer-candidato-3/README.md). Del mapa al interior de la casa. Wipi le habla a Cristian sin voz durante la placa de disculpa. Después se escucha «No hard feelings! All green, bro!» y se abrazan.
 
 **25/12/2026 · ChatGPT · trailer-candidato-3 v04 · Prueba en revisión.** [Fragmento ES · 14 s](../revisiones/trailer-candidato-3/prueba-mapa-wipi-ES-v04.mp4) · [Inglés](../revisiones/trailer-candidato-3/trailer-candidato-3-v04.mp4) · [Español](../revisiones/trailer-candidato-3/trailer-candidato-3-ES-v04.mp4). El mapa pasa al reencuentro con Wipi en 01:14,42. El corte omite 4 s de la estación incluida la frase de la disculpa. Comparar con v03 antes de elegir.

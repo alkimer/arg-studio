@@ -1,0 +1,2042 @@
+{
+  "fecha": "2026-12-25",
+  "entorno": {
+    "ffmpeg": "ffmpeg version 8.1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "opencv": "4.9.0",
+    "pillow": "10.4.0"
+  },
+  "recetas": {
+    "trailer-candidato-3-v02": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-candidato-3",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v02.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v03.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3.mp4",
+        "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES.mp4"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v02.py",
+          "bytes": 6636,
+          "sha256": "ccea39262562065e19fb844128241a2af3b699532f75b44b0145d2d58cb30c34"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v03.py",
+          "bytes": 7695,
+          "sha256": "515b282c2897715a4574e5fb1063a75ee3a2ba71b9176875ae5f9281f0dec552"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+          "bytes": 5586,
+          "sha256": "d7b403ae7a2baa6a73477be0ad2f8d0fc599ed238838a9aea2e68ab714f3267f"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+          "bytes": 6824,
+          "sha256": "850f1b7a9e34fd712734520262007927a4cbe7d1594a4c3e70277a904cd4334a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3.mp4",
+          "bytes": 168039100,
+          "sha256": "47ef988b572a16a142cc64ee184fed2b7050c8ac6a1ae4d9628c549432292cdc"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES.mp4",
+          "bytes": 159655921,
+          "sha256": "d490d6c14985c32e59bb717596d668bfe6f846de8b27eaafcf4b731f91bbbab9"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-2/Base-v15.mov",
+          "bytes": 106422085,
+          "sha256": "dffc5bd03ba48a3a3a5421f6f824855b8f5880c417cad4eba8e86cd57ac6db0c"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/casting-narrador-v03/G1-voz.wav",
+          "bytes": 2880044,
+          "sha256": "061eb68e005edebb4771e93438d857af5113292534b492343516253d8ffe2a53"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3",
+          "bytes": 2115645,
+          "sha256": "6c5e94787cf4e0ea82a300a33e3c261c2cd1777a9218626b1f36d2e73e1cd1a7"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/textos_1.py",
+          "bytes": 5436,
+          "sha256": "5ec91f3a3bd04ca68814a9b2aeabbd84146628702166789de9ef50feb7b4d97a"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Futura.ttc",
+          "bytes": 465140,
+          "sha256": "c27c8cd547b6f4556a45867235136f3544f7183a709688aff9869cfd78c24da6"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/ray-v03.mp4",
+          "bytes": 5709814,
+          "sha256": "baa3ac6076285cc2284c938f145a52e9ecfd800c03de3a415bc9bd97e2421f36"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje_v02.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v02.mp4",
+          "bytes": 158287596,
+          "sha256": "10490fa5ce51c144a6a296b1ee50a7205f14634857383dab42493c3e14fc54b1"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v02.mp4",
+          "bytes": 166618951,
+          "sha256": "3410931ca2642a98b5aa76777fbdeb2083ff1bac6f777523663a8554d6532156"
+        }
+      ],
+      "verificacion": "Reconstrucción idéntica SHA256 en 2 MP4 el 25/12/2026"
+    },
+    "trailer-candidato-3-v03": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-candidato-3",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v02.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v03.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v02.mp4",
+        "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v02.mp4"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v02.py",
+          "bytes": 6636,
+          "sha256": "ccea39262562065e19fb844128241a2af3b699532f75b44b0145d2d58cb30c34"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v03.py",
+          "bytes": 7695,
+          "sha256": "515b282c2897715a4574e5fb1063a75ee3a2ba71b9176875ae5f9281f0dec552"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+          "bytes": 5586,
+          "sha256": "d7b403ae7a2baa6a73477be0ad2f8d0fc599ed238838a9aea2e68ab714f3267f"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+          "bytes": 6824,
+          "sha256": "850f1b7a9e34fd712734520262007927a4cbe7d1594a4c3e70277a904cd4334a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v02.mp4",
+          "bytes": 166618951,
+          "sha256": "3410931ca2642a98b5aa76777fbdeb2083ff1bac6f777523663a8554d6532156"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v02.mp4",
+          "bytes": 158287596,
+          "sha256": "10490fa5ce51c144a6a296b1ee50a7205f14634857383dab42493c3e14fc54b1"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-2/Base-v15.mov",
+          "bytes": 106422085,
+          "sha256": "dffc5bd03ba48a3a3a5421f6f824855b8f5880c417cad4eba8e86cd57ac6db0c"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/casting-narrador-v03/G1-voz.wav",
+          "bytes": 2880044,
+          "sha256": "061eb68e005edebb4771e93438d857af5113292534b492343516253d8ffe2a53"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3",
+          "bytes": 2115645,
+          "sha256": "6c5e94787cf4e0ea82a300a33e3c261c2cd1777a9218626b1f36d2e73e1cd1a7"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/textos_1.py",
+          "bytes": 5436,
+          "sha256": "5ec91f3a3bd04ca68814a9b2aeabbd84146628702166789de9ef50feb7b4d97a"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Futura.ttc",
+          "bytes": 465140,
+          "sha256": "c27c8cd547b6f4556a45867235136f3544f7183a709688aff9869cfd78c24da6"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/localizar.py",
+          "bytes": 10106,
+          "sha256": "be4d535c5ea0333944efd79d50eae30d2e4b9815093956ea39dc94e33896048c"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/ARG2026/UI/Fonts/Chunkfive.otf",
+          "bytes": 10916,
+          "sha256": "7d4ee123537b55fecd1b55c6d931e16136fb4b8710a065cc092a57cc9da3df98"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+          "bytes": 750984,
+          "sha256": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje_v03.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4",
+          "bytes": 156675619,
+          "sha256": "e9759c12bd987798aa66c7a6d31b53da3c328167a200fd5f42e39a9f4d8c8e54"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4",
+          "bytes": 164740230,
+          "sha256": "eff102d168e36e9c4dccd052d4ac3106fa33369acdf62cf8d4b7af3a84181937"
+        }
+      ],
+      "verificacion": "Reconstrucción idéntica SHA256 en 2 MP4 el 25/12/2026"
+    },
+    "trailer-candidato-3-v04": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-candidato-3",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v02.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v03.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4",
+        "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v02.py",
+          "bytes": 6636,
+          "sha256": "ccea39262562065e19fb844128241a2af3b699532f75b44b0145d2d58cb30c34"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v03.py",
+          "bytes": 7695,
+          "sha256": "515b282c2897715a4574e5fb1063a75ee3a2ba71b9176875ae5f9281f0dec552"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+          "bytes": 5586,
+          "sha256": "d7b403ae7a2baa6a73477be0ad2f8d0fc599ed238838a9aea2e68ab714f3267f"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+          "bytes": 6824,
+          "sha256": "850f1b7a9e34fd712734520262007927a4cbe7d1594a4c3e70277a904cd4334a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4",
+          "bytes": 164740230,
+          "sha256": "eff102d168e36e9c4dccd052d4ac3106fa33369acdf62cf8d4b7af3a84181937"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4",
+          "bytes": 156675619,
+          "sha256": "e9759c12bd987798aa66c7a6d31b53da3c328167a200fd5f42e39a9f4d8c8e54"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-2/Base-v15.mov",
+          "bytes": 106422085,
+          "sha256": "dffc5bd03ba48a3a3a5421f6f824855b8f5880c417cad4eba8e86cd57ac6db0c"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/casting-narrador-v03/G1-voz.wav",
+          "bytes": 2880044,
+          "sha256": "061eb68e005edebb4771e93438d857af5113292534b492343516253d8ffe2a53"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3",
+          "bytes": 2115645,
+          "sha256": "6c5e94787cf4e0ea82a300a33e3c261c2cd1777a9218626b1f36d2e73e1cd1a7"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/textos_1.py",
+          "bytes": 5436,
+          "sha256": "5ec91f3a3bd04ca68814a9b2aeabbd84146628702166789de9ef50feb7b4d97a"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Futura.ttc",
+          "bytes": 465140,
+          "sha256": "c27c8cd547b6f4556a45867235136f3544f7183a709688aff9869cfd78c24da6"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/exports/mashup/ARG intro mashup borrador 20_EN_subES_2026-12-23.mp4",
+          "bytes": 71508029,
+          "sha256": "5e55c50877e812350245799d1354e251b1fecdc3d09093351b26b09ed6382069"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje_v04.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/prueba-mapa-wipi-ES-v04.mp4",
+          "bytes": 21889861,
+          "sha256": "603d0edcb7ac0279bc770ee2effcff81d42f884309a209876dc46857344d0730"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v04.mp4",
+          "bytes": 153604165,
+          "sha256": "530b38cf43bd1986f97ea7b085c51b34d3a14ab6299fec14fcd1229000c8b401"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v04.mp4",
+          "bytes": 161664014,
+          "sha256": "019c4b3282f3740b43dfc6763a134b3707c7b2a6b5dc03935d79d43d3920c3fa"
+        }
+      ],
+      "verificacion": "Reconstrucción idéntica SHA256 en 3 MP4 el 25/12/2026"
+    },
+    "trailer-candidato-3-v05": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-candidato-3",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v02.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v03.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+        "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4",
+        "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v02.py",
+          "bytes": 6636,
+          "sha256": "ccea39262562065e19fb844128241a2af3b699532f75b44b0145d2d58cb30c34"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v03.py",
+          "bytes": 7695,
+          "sha256": "515b282c2897715a4574e5fb1063a75ee3a2ba71b9176875ae5f9281f0dec552"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+          "bytes": 5586,
+          "sha256": "d7b403ae7a2baa6a73477be0ad2f8d0fc599ed238838a9aea2e68ab714f3267f"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+          "bytes": 6824,
+          "sha256": "850f1b7a9e34fd712734520262007927a4cbe7d1594a4c3e70277a904cd4334a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4",
+          "bytes": 164740230,
+          "sha256": "eff102d168e36e9c4dccd052d4ac3106fa33369acdf62cf8d4b7af3a84181937"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4",
+          "bytes": 156675619,
+          "sha256": "e9759c12bd987798aa66c7a6d31b53da3c328167a200fd5f42e39a9f4d8c8e54"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-2/Base-v15.mov",
+          "bytes": 106422085,
+          "sha256": "dffc5bd03ba48a3a3a5421f6f824855b8f5880c417cad4eba8e86cd57ac6db0c"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/casting-narrador-v03/G1-voz.wav",
+          "bytes": 2880044,
+          "sha256": "061eb68e005edebb4771e93438d857af5113292534b492343516253d8ffe2a53"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3",
+          "bytes": 2115645,
+          "sha256": "6c5e94787cf4e0ea82a300a33e3c261c2cd1777a9218626b1f36d2e73e1cd1a7"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/textos_1.py",
+          "bytes": 5436,
+          "sha256": "5ec91f3a3bd04ca68814a9b2aeabbd84146628702166789de9ef50feb7b4d97a"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Futura.ttc",
+          "bytes": 465140,
+          "sha256": "c27c8cd547b6f4556a45867235136f3544f7183a709688aff9869cfd78c24da6"
+        },
+        {
+          "path": "output/cinematicas/cin_casa_reencuentro/grabacion/reencuentro-casa-v05.mp4",
+          "bytes": 22352024,
+          "sha256": "4a99e2a54555ae2860cad138fe938720cd6b184ceb5d0bf4ec7ed0881bde8508"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje_v05.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/prueba-disculpa-wipi-EN-v05.mp4",
+          "bytes": 22897945,
+          "sha256": "c71caa4001bafb71c567caa928eeb662200f57be2ebcb7eac755b0aaa79094d1"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/prueba-disculpa-wipi-ES-v05.mp4",
+          "bytes": 23264730,
+          "sha256": "4b43bf5182a51bd4cdc75569f215f5235986ac9db1a80d60552e5c784def11ec"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v05.mp4",
+          "bytes": 156191191,
+          "sha256": "ce8e996e25dbdfb81f358e01680e1a6fedc94a9bd90a8d1e97568756ac203c15"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v05.mp4",
+          "bytes": 164319170,
+          "sha256": "f2564709751459051b0d5dd6168bc173faf1ee6942167dda587e3642ca8ad745"
+        }
+      ],
+      "verificacion": "Reconstrucción idéntica SHA256 en los cuatro MP4 el 25/12/2026"
+    },
+    "steam-candidato-4": {
+      "carpeta": "output/intros/mashup/revisiones/steam-candidato-4",
+      "locales": [
+        "output/intros/mashup/revisiones/steam-candidato-4/montaje.py",
+        "output/intros/mashup/revisiones/steam-candidato-4/montaje_es.py"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/steam-candidato-4/montaje.py",
+          "bytes": 4969,
+          "sha256": "8fd1ec203b9a5e5f98138e11610e17a78546eada8e6c56b0957c8b7e47201d7e"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/steam-candidato-4/montaje_es.py",
+          "bytes": 3808,
+          "sha256": "5e6d355a98031ff1ab563d0b7595411c413eeebc1c2a66e0b45739d26d5f5195"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3.mp4",
+          "bytes": 168039100,
+          "sha256": "47ef988b572a16a142cc64ee184fed2b7050c8ac6a1ae4d9628c549432292cdc"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES.mp4",
+          "bytes": 159655921,
+          "sha256": "d490d6c14985c32e59bb717596d668bfe6f846de8b27eaafcf4b731f91bbbab9"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_B1.wav",
+          "bytes": 3840044,
+          "sha256": "bb0257814eda07d6ba9d749b0992a297ddbaac93858456db1bbba3b0d5a9ce29"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+          "bytes": 750984,
+          "sha256": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ],
+        [
+          "$PYTHON",
+          "-B",
+          "montaje_es.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/steam-candidato-4/steam-candidato-4-ES.mp4",
+          "bytes": 99948149,
+          "sha256": "d64b46fd43d4bc8a38adb7e21c74c2fdb564167bd0f8262a6330713f58f0e944"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/steam-candidato-4/steam-candidato-4.mp4",
+          "bytes": 102066319,
+          "sha256": "09d28c93dd1a781d0aa16431bfc30cee3386b4be538a64a0a8cc0eef56c91957"
+        }
+      ],
+      "verificacion": "Reconstrucción idéntica SHA256 en ambos MP4 el 25/12/2026"
+    },
+    "trailer-maqueta-v09": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-maqueta-v09",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-maqueta-v09/montaje.py",
+        "output/intros/mashup/revisiones/trailer-maqueta-v09/Base-sin-narrador-v09.mov",
+        "output/intros/mashup/revisiones/trailer-maqueta-v09/Voz-E-original.wav"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v09/montaje.py",
+          "bytes": 3147,
+          "sha256": "8cae0b3de2cdaf779ed41a110ebf537eede83af5e2da0f6c83322a77ccaf3758"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v09/Base-sin-narrador-v09.mov",
+          "bytes": 102455584,
+          "sha256": "595921b231f0fb672a37b14551c7641c2760fbd8cc7b80245bd2f21705768e5d"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v09/Voz-E-original.wav",
+          "bytes": 2688044,
+          "sha256": "4aa2753daed90805aef5b9872b9a9a8d5cff099285e1eddf6056823914a72fa5"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v09/La-Babosa-Trailer-Mashup-v09.mp4",
+          "bytes": 82499635,
+          "sha256": "68fc29cf688bc335c48b7c738396d34fc18537f59f0b681cdc97bc8ce32a29f1"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v09/Prueba-voz-E-v09.mp4",
+          "bytes": 25023485,
+          "sha256": "fdd0e72279cbd9d9d9ad207e7e172f3860f837450d8c3794d5506fe47e9a129d"
+        }
+      ],
+      "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+    },
+    "trailer-maqueta-v10": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-maqueta-v10",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-maqueta-v10/montaje.py"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v10/montaje.py",
+          "bytes": 1647,
+          "sha256": "239a9f1442bfb31a71fcb00c8369fd736e9696344b61673a45a9f44832d43524"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/casting-narrador-v03/G1-voz.wav",
+          "bytes": 2880044,
+          "sha256": "061eb68e005edebb4771e93438d857af5113292534b492343516253d8ffe2a53"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v09/Base-sin-narrador-v09.mov",
+          "bytes": 102455584,
+          "sha256": "595921b231f0fb672a37b14551c7641c2760fbd8cc7b80245bd2f21705768e5d"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v10/La-Babosa-Mashup-G1-v10.mp4",
+          "bytes": 82521426,
+          "sha256": "37593abf9dc885fcc9f31c74dac6a894b76265075f238664586b3956cb8b2321"
+        }
+      ],
+      "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+    },
+    "trailer-maqueta-v11": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-maqueta-v11",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-maqueta-v11/montaje.py",
+        "output/intros/mashup/revisiones/trailer-maqueta-v11/Base-v11.mov"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v11/montaje.py",
+          "bytes": 1425,
+          "sha256": "c71055d9ea7278a9580fdd2321bbafe908dc674fc43b6dadcd4c6221bd24b714"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v11/Base-v11.mov",
+          "bytes": 105044726,
+          "sha256": "1432189991926628cf9aa7e1f8b629673163508e3001405b9f3c6a1e0b9dc184"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/casting-narrador-v03/G1-voz.wav",
+          "bytes": 2880044,
+          "sha256": "061eb68e005edebb4771e93438d857af5113292534b492343516253d8ffe2a53"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v11/La-Babosa-Mashup-G1-v11.mp4",
+          "bytes": 84463838,
+          "sha256": "e0679bad6b59fa4675644e4edfcf9c0f1ef589f2cf5f929ccb1aadb4ccdc3258"
+        }
+      ],
+      "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+    },
+    "trailer-maqueta-v12": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-maqueta-v12",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-maqueta-v12/montaje.py",
+        "output/intros/mashup/revisiones/trailer-maqueta-v12/Base-v12.mov"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v12/montaje.py",
+          "bytes": 1427,
+          "sha256": "0a508c51066b5bbe3387cd09784f3cb2fa2d5d8e11e4696a50df9ee23bfe406f"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v12/Base-v12.mov",
+          "bytes": 107609934,
+          "sha256": "67d164bd22d56aab2a6b93721064fea09873308cc5c1c63bbbba4e70264c34ee"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/casting-narrador-v03/G1-voz.wav",
+          "bytes": 2880044,
+          "sha256": "061eb68e005edebb4771e93438d857af5113292534b492343516253d8ffe2a53"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v12/La-Babosa-Mashup-G1-v12.mp4",
+          "bytes": 86571124,
+          "sha256": "82dab8a13997cd70c8c68fc9fb55ba78226929d48e95fa9e49da78bdda63062c"
+        }
+      ],
+      "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+    },
+    "trailer-maqueta-v13": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-maqueta-v13",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-maqueta-v13/montaje.py",
+        "output/intros/mashup/revisiones/trailer-maqueta-v13/Base-v13.mov"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v13/montaje.py",
+          "bytes": 1427,
+          "sha256": "f1e126918403770b0cd183e04a7dcac72d44ff17fea781d1857bef0e2865bd01"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v13/Base-v13.mov",
+          "bytes": 113002607,
+          "sha256": "69feb86c7f5cb2ee003c21931290fe6c13ec70c2a0ff6bb11648543458d5d22b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/casting-narrador-v03/G1-voz.wav",
+          "bytes": 2880044,
+          "sha256": "061eb68e005edebb4771e93438d857af5113292534b492343516253d8ffe2a53"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v13/La-Babosa-Mashup-G1-v13.mp4",
+          "bytes": 91005958,
+          "sha256": "b9221c7f5c8fdccea983da0c42b74a9d9fc298c4b5151ffbc166356dd04a01da"
+        }
+      ],
+      "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+    },
+    "mashup-candidato-1": {
+      "carpeta": "output/intros/mashup/revisiones/mashup-candidato-1",
+      "locales": [
+        "output/intros/mashup/revisiones/mashup-candidato-1/montaje.py",
+        "output/intros/mashup/revisiones/mashup-candidato-1/Base-v14.mov"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-1/montaje.py",
+          "bytes": 1463,
+          "sha256": "d8725327079d59545b13fe4cbfa79ac3e4afddbf20022439ac6cf64b93e5f5fe"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-1/Base-v14.mov",
+          "bytes": 112847137,
+          "sha256": "edc1141d95cb3473cf625e5fb83834bdd32ce58d371fb7eb36dd34adce650d96"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/casting-narrador-v03/G1-voz.wav",
+          "bytes": 2880044,
+          "sha256": "061eb68e005edebb4771e93438d857af5113292534b492343516253d8ffe2a53"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-1/MASHUP-CANDIDATO-1.mp4",
+          "bytes": 90914517,
+          "sha256": "d46c462b474ea4192a9c9808160a8a8cb76d08fe37ca4ec7d633cf169657db5a"
+        }
+      ],
+      "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+    },
+    "mashup-candidato-2": {
+      "carpeta": "output/intros/mashup/revisiones/mashup-candidato-2",
+      "locales": [
+        "output/intros/mashup/revisiones/mashup-candidato-2/montaje.py",
+        "output/intros/mashup/revisiones/mashup-candidato-2/Base-v15.mov"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-2/montaje.py",
+          "bytes": 1378,
+          "sha256": "0d94bc7d0e19cbeb76ecea1876410becf4c7e7b34e1b57c52927117ead2f6c27"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-2/Base-v15.mov",
+          "bytes": 106422085,
+          "sha256": "dffc5bd03ba48a3a3a5421f6f824855b8f5880c417cad4eba8e86cd57ac6db0c"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/casting-narrador-v03/G1-voz.wav",
+          "bytes": 2880044,
+          "sha256": "061eb68e005edebb4771e93438d857af5113292534b492343516253d8ffe2a53"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-2/MASHUP-CANDIDATO-2.mp4",
+          "bytes": 84738783,
+          "sha256": "517ae200761861ddee1109799efa49ce0b530a238d81130cf5e91385350ac259"
+        }
+      ],
+      "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+    },
+    "trailer-maqueta-v01": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-maqueta-v01",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-maqueta-v01/montaje.py"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v01/montaje.py",
+          "bytes": 6999,
+          "sha256": "daeeb61a75cdc9275e60482a549eb76e0738786d5b9d1080b1f06101cea0f619"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/cierre-publico-telon-v02/Cierre-Mashup-Wipi-v02.mp4",
+          "bytes": 16168515,
+          "sha256": "f80a7136f8dcad091f801ae41f0de9b4e4c31fa4d36ebb575d37cc85af4539d9"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/exports/mashup/ARG intro mashup borrador 20_EN_subES_2026-12-23.mp4",
+          "bytes": 71508029,
+          "sha256": "5e55c50877e812350245799d1354e251b1fecdc3d09093351b26b09ed6382069"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/DIN Condensed Bold.ttf",
+          "bytes": 207744,
+          "sha256": "932b288911011a1910a42940ed1525f4a0e7a140177d5d27ee6aae4ed8bb1233"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+          "bytes": 750984,
+          "sha256": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0"
+        },
+        {
+          "path": "output/ui/rueda-acciones/rueda-punk-sin-texto.png",
+          "bytes": 2715367,
+          "sha256": "d2fbfb8bb7673fc375f44a29392253902f9cb3d2620c8a209a8e49c51128854d"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_B1.wav",
+          "bytes": 3840044,
+          "sha256": "bb0257814eda07d6ba9d749b0992a297ddbaac93858456db1bbba3b0d5a9ce29"
+        },
+        {
+          "path": "output/mapas/mapa_general/mapa-general-v2.png",
+          "bytes": 9034798,
+          "sha256": "cb5762ccf41eb4fc70c98e328352627785c229d7388dd98d27115376adf12ee6"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/ARG2026/Cinematicas/cin_llegada_estacion.mp4",
+          "bytes": 5820364,
+          "sha256": "44f0b8c9f111a5de83b3dd3890284289446d30fdace18769f3fc7d23d854ced6"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/05-G3-Frente-v01.mp4",
+          "bytes": 2253492,
+          "sha256": "2a2d7260f6c20b31fb62761d5aadb07ba46ac65506fb221351c76194be6867ae"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/voz_wipi_reencuentro.wav",
+          "bytes": 4000044,
+          "sha256": "9b6153813c53e7f21132dc31d9f7a15c20df2a8cbe7da85068b61f96e4620f5e"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/05-G6-Jim-v01.mp4",
+          "bytes": 2761447,
+          "sha256": "0044680ff7cf334a11ba59214f8adf808107ae29a56cec781971474cee1c4d91"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/ARG2026/UI/Telefono/telefono_publico_teclado.png",
+          "bytes": 3009622,
+          "sha256": "d231629099ffff588b2feec7c11f6a813d6081c310474f3dbc89f16c99126320"
+        },
+        {
+          "path": "output/ui/llamada_telefono/llamada-wipi-chofer.png",
+          "bytes": 1986122,
+          "sha256": "bce3e0e94b09e27fa545b2792410e49de8a0fe8f1d5282ccfc9bf87c9c65f522"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/05-G7-Iglesia-v01.mp4",
+          "bytes": 2445705,
+          "sha256": "7638e2ff569670c0c1ec2b16a6dc286969ceb6f6d89209a33dc0215862c0b11c"
+        },
+        {
+          "path": "output/escenarios/esc_iglesia_lopez_lecube/organo-minijuego-teclado-numerado-y-libro.png",
+          "bytes": 1906806,
+          "sha256": "bc9784d6fe815a891ad67e53fd5a589a9d982b1b4cfc0e363da42ed6462bff19"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3",
+          "bytes": 2115645,
+          "sha256": "6c5e94787cf4e0ea82a300a33e3c261c2cd1777a9218626b1f36d2e73e1cd1a7"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_placa_golpe.wav",
+          "bytes": 1344044,
+          "sha256": "c43a4bb6af3a005791f7bf495b214bf56c8988b6ea414ab75fbefbe211b46073"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v01/La-Babosa-Trailer-Mashup-v01.mp4",
+          "bytes": 73158205,
+          "sha256": "0c6f2fa89446bb7c5252ce4540532b12d3adacbc734504f1698673875126fdcb"
+        }
+      ],
+      "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+    },
+    "trailer-maqueta-v02": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-maqueta-v02",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-maqueta-v02/montaje.py",
+        "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/hack.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/ray.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/wheel.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/map.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/house.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/jim3.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/dial2.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/call4.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/church2.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/organ.mp4"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/montaje.py",
+          "bytes": 7340,
+          "sha256": "742bd60f3ea73d057a2df2b59db12fac7a3597c4682773bcd5d32640afe3ff3c"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/cierre-publico-telon-v02/Cierre-Mashup-Wipi-v02.mp4",
+          "bytes": 16168515,
+          "sha256": "f80a7136f8dcad091f801ae41f0de9b4e4c31fa4d36ebb575d37cc85af4539d9"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/exports/mashup/ARG intro mashup borrador 20_EN_subES_2026-12-23.mp4",
+          "bytes": 71508029,
+          "sha256": "5e55c50877e812350245799d1354e251b1fecdc3d09093351b26b09ed6382069"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/DIN Condensed Bold.ttf",
+          "bytes": 207744,
+          "sha256": "932b288911011a1910a42940ed1525f4a0e7a140177d5d27ee6aae4ed8bb1233"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+          "bytes": 750984,
+          "sha256": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/hack.mp4",
+          "bytes": 395168,
+          "sha256": "b6880d881a1471a24c7b2c4bff92a24a71b2eedc253186f6906b3970ef6aef6a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/ray.mp4",
+          "bytes": 4110545,
+          "sha256": "b53f4284b457993daeb24c7edb43901235f8afa178f01ae02f3dc854e6c0fa24"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/wheel.mp4",
+          "bytes": 1263153,
+          "sha256": "0143286d3559652b4560602c612f82786a9ca3971002cf15146f446c8626be53"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_B1.wav",
+          "bytes": 3840044,
+          "sha256": "bb0257814eda07d6ba9d749b0992a297ddbaac93858456db1bbba3b0d5a9ce29"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/map.mp4",
+          "bytes": 1320566,
+          "sha256": "e1f55143edb34bad4c7b8a59854ebbeb8ebc84b40d77e236f40f002cacaf49dd"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/ARG2026/Cinematicas/cin_llegada_estacion.mp4",
+          "bytes": 5820364,
+          "sha256": "44f0b8c9f111a5de83b3dd3890284289446d30fdace18769f3fc7d23d854ced6"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/house.mp4",
+          "bytes": 1709799,
+          "sha256": "2ba7e0158a519c3d537d6a5278a86447b0947898563778db7ec9ba0c249e9ee1"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/voz_wipi_reencuentro.wav",
+          "bytes": 4000044,
+          "sha256": "9b6153813c53e7f21132dc31d9f7a15c20df2a8cbe7da85068b61f96e4620f5e"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/jim3.mp4",
+          "bytes": 6167413,
+          "sha256": "d2921785df58c5b4ccd101d228868def02881711011ef247b988bf3450e6bc08"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/dial2.mp4",
+          "bytes": 2361770,
+          "sha256": "ec9450a7cd0197c06564cea255caadd956ad78d314349ffb45f61a930fda66db"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/call4.mp4",
+          "bytes": 3551998,
+          "sha256": "6c8e19547183b613875dbe70e34d166ff5c89a01abb3ac171363fdbfd799c05b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/church2.mp4",
+          "bytes": 1632398,
+          "sha256": "f673109de57cac97bd2115afa9eb5be2e554284b2b32e54f567ad8b7daabeb34"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/organ.mp4",
+          "bytes": 736137,
+          "sha256": "da094057ae5302484a1de109014d8b56b8426ee5c9701a996158bceb8200ae32"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3",
+          "bytes": 2115645,
+          "sha256": "6c5e94787cf4e0ea82a300a33e3c261c2cd1777a9218626b1f36d2e73e1cd1a7"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_placa_golpe.wav",
+          "bytes": 1344044,
+          "sha256": "c43a4bb6af3a005791f7bf495b214bf56c8988b6ea414ab75fbefbe211b46073"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/La-Babosa-Trailer-Mashup-v02.mp4",
+          "bytes": 80591851,
+          "sha256": "93e570761605157ac462c1edcef978fedefd7d79797d0daa362a1c2a21da0020"
+        }
+      ],
+      "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+    },
+    "trailer-maqueta-v03": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-maqueta-v03",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-maqueta-v03/montaje.py",
+        "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/ray-v03.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/wheel-v03.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/house-v03.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/jim-v03.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/dial-v03.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/call-v03.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/church-v03.mp4"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/montaje.py",
+          "bytes": 7492,
+          "sha256": "5e90590890d0ad74954c6b5cd2f331914bd2bd68b3e8b0f44533ccac749acd65"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/cierre-publico-telon-v02/Cierre-Mashup-Wipi-v02.mp4",
+          "bytes": 16168515,
+          "sha256": "f80a7136f8dcad091f801ae41f0de9b4e4c31fa4d36ebb575d37cc85af4539d9"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/exports/mashup/ARG intro mashup borrador 20_EN_subES_2026-12-23.mp4",
+          "bytes": 71508029,
+          "sha256": "5e55c50877e812350245799d1354e251b1fecdc3d09093351b26b09ed6382069"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/DIN Condensed Bold.ttf",
+          "bytes": 207744,
+          "sha256": "932b288911011a1910a42940ed1525f4a0e7a140177d5d27ee6aae4ed8bb1233"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+          "bytes": 750984,
+          "sha256": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/hack.mp4",
+          "bytes": 395168,
+          "sha256": "b6880d881a1471a24c7b2c4bff92a24a71b2eedc253186f6906b3970ef6aef6a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/ray-v03.mp4",
+          "bytes": 5709814,
+          "sha256": "baa3ac6076285cc2284c938f145a52e9ecfd800c03de3a415bc9bd97e2421f36"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/wheel-v03.mp4",
+          "bytes": 3040678,
+          "sha256": "96f5e9194a02a8ba5771f4cfabac7599c3b6a747dc077c22f898516f08962ad0"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_B1.wav",
+          "bytes": 3840044,
+          "sha256": "bb0257814eda07d6ba9d749b0992a297ddbaac93858456db1bbba3b0d5a9ce29"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/map.mp4",
+          "bytes": 1320566,
+          "sha256": "e1f55143edb34bad4c7b8a59854ebbeb8ebc84b40d77e236f40f002cacaf49dd"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/ARG2026/Cinematicas/cin_llegada_estacion.mp4",
+          "bytes": 5820364,
+          "sha256": "44f0b8c9f111a5de83b3dd3890284289446d30fdace18769f3fc7d23d854ced6"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/house-v03.mp4",
+          "bytes": 2559296,
+          "sha256": "b81d94212572f7ef78b5f5f078272d61fa7a3138c914164d370e5ad034d8011c"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/voz_wipi_reencuentro.wav",
+          "bytes": 4000044,
+          "sha256": "9b6153813c53e7f21132dc31d9f7a15c20df2a8cbe7da85068b61f96e4620f5e"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/jim-v03.mp4",
+          "bytes": 6078223,
+          "sha256": "e472b091b7581edb0fe4323c4a9ff137db1c03f35de4cc816d138279d0432dd7"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/dial-v03.mp4",
+          "bytes": 1199239,
+          "sha256": "cc49826b8b1d6c819693dae20d51e6b2134804864ad83d77bd9c041c0622bf47"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/call-v03.mp4",
+          "bytes": 3128582,
+          "sha256": "a0b84ebc4b360b41d32ca03e328370ca78f61bb968fa044dbdf304d8602bb36b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/church-v03.mp4",
+          "bytes": 1651468,
+          "sha256": "cd3692eaed8eab8fcc541a88686d1a47fd9653d76bc51dd506b9ff2d6469ef9b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/organ.mp4",
+          "bytes": 736137,
+          "sha256": "da094057ae5302484a1de109014d8b56b8426ee5c9701a996158bceb8200ae32"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3",
+          "bytes": 2115645,
+          "sha256": "6c5e94787cf4e0ea82a300a33e3c261c2cd1777a9218626b1f36d2e73e1cd1a7"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_placa_golpe.wav",
+          "bytes": 1344044,
+          "sha256": "c43a4bb6af3a005791f7bf495b214bf56c8988b6ea414ab75fbefbe211b46073"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/La-Babosa-Trailer-Mashup-v03.mp4",
+          "bytes": 78476735,
+          "sha256": "9da30f4353091a8e42c7ad053e9a993424111e4ab11598bb106b8a350e9454af"
+        }
+      ],
+      "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+    },
+    "trailer-maqueta-v04": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-maqueta-v04",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-maqueta-v04/montaje.py",
+        "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/house-v04.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/jim-v04.mp4",
+        "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/poster-v04.mp4"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/montaje.py",
+          "bytes": 7753,
+          "sha256": "17a5fd15028aa9c5201a850a20fa0f608e2127947500b0115ed8674135cb1960"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/cierre-publico-telon-v02/Cierre-Mashup-Wipi-v02.mp4",
+          "bytes": 16168515,
+          "sha256": "f80a7136f8dcad091f801ae41f0de9b4e4c31fa4d36ebb575d37cc85af4539d9"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/exports/mashup/ARG intro mashup borrador 20_EN_subES_2026-12-23.mp4",
+          "bytes": 71508029,
+          "sha256": "5e55c50877e812350245799d1354e251b1fecdc3d09093351b26b09ed6382069"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/DIN Condensed Bold.ttf",
+          "bytes": 207744,
+          "sha256": "932b288911011a1910a42940ed1525f4a0e7a140177d5d27ee6aae4ed8bb1233"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+          "bytes": 750984,
+          "sha256": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/hack.mp4",
+          "bytes": 395168,
+          "sha256": "b6880d881a1471a24c7b2c4bff92a24a71b2eedc253186f6906b3970ef6aef6a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/ray-v03.mp4",
+          "bytes": 5709814,
+          "sha256": "baa3ac6076285cc2284c938f145a52e9ecfd800c03de3a415bc9bd97e2421f36"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/wheel-v03.mp4",
+          "bytes": 3040678,
+          "sha256": "96f5e9194a02a8ba5771f4cfabac7599c3b6a747dc077c22f898516f08962ad0"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_B1.wav",
+          "bytes": 3840044,
+          "sha256": "bb0257814eda07d6ba9d749b0992a297ddbaac93858456db1bbba3b0d5a9ce29"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/map.mp4",
+          "bytes": 1320566,
+          "sha256": "e1f55143edb34bad4c7b8a59854ebbeb8ebc84b40d77e236f40f002cacaf49dd"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/ARG2026/Cinematicas/cin_llegada_estacion.mp4",
+          "bytes": 5820364,
+          "sha256": "44f0b8c9f111a5de83b3dd3890284289446d30fdace18769f3fc7d23d854ced6"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/house-v04.mp4",
+          "bytes": 1898197,
+          "sha256": "2bdfac2b78c168c35a16c6317d798d59f261485bfc9049704e06e8565fff8873"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/voz_wipi_reencuentro.wav",
+          "bytes": 4000044,
+          "sha256": "9b6153813c53e7f21132dc31d9f7a15c20df2a8cbe7da85068b61f96e4620f5e"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/jim-v04.mp4",
+          "bytes": 8886214,
+          "sha256": "265848559021aedd5b3e801ecc26b1d93899e7f776ba79283afac506ad9a3b3a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/dial-v03.mp4",
+          "bytes": 1199239,
+          "sha256": "cc49826b8b1d6c819693dae20d51e6b2134804864ad83d77bd9c041c0622bf47"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/call-v03.mp4",
+          "bytes": 3128582,
+          "sha256": "a0b84ebc4b360b41d32ca03e328370ca78f61bb968fa044dbdf304d8602bb36b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/church-v03.mp4",
+          "bytes": 1651468,
+          "sha256": "cd3692eaed8eab8fcc541a88686d1a47fd9653d76bc51dd506b9ff2d6469ef9b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/organ.mp4",
+          "bytes": 736137,
+          "sha256": "da094057ae5302484a1de109014d8b56b8426ee5c9701a996158bceb8200ae32"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/poster-v04.mp4",
+          "bytes": 5606493,
+          "sha256": "6fa28641759d8e468dcdd82f2ff58ba857c4b39450b208e2a9f942fb15f95fe9"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3",
+          "bytes": 2115645,
+          "sha256": "6c5e94787cf4e0ea82a300a33e3c261c2cd1777a9218626b1f36d2e73e1cd1a7"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_placa_golpe.wav",
+          "bytes": 1344044,
+          "sha256": "c43a4bb6af3a005791f7bf495b214bf56c8988b6ea414ab75fbefbe211b46073"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/La-Babosa-Trailer-Mashup-v04.mp4",
+          "bytes": 82832345,
+          "sha256": "3ebe6c290f985996fc86a302d7bc9e2ffdd171fe07a2f92345f9e7c1b0659fce"
+        }
+      ],
+      "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+    },
+    "trailer-maqueta-v05": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-maqueta-v05",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-maqueta-v05/montaje.py"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v05/montaje.py",
+          "bytes": 7717,
+          "sha256": "655ba80a273edc4c690ff189d0188346cbc7446110b2a6110f619df45e9419ed"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/cierre-publico-telon-v02/Cierre-Mashup-Wipi-v02.mp4",
+          "bytes": 16168515,
+          "sha256": "f80a7136f8dcad091f801ae41f0de9b4e4c31fa4d36ebb575d37cc85af4539d9"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/exports/mashup/ARG intro mashup borrador 20_EN_subES_2026-12-23.mp4",
+          "bytes": 71508029,
+          "sha256": "5e55c50877e812350245799d1354e251b1fecdc3d09093351b26b09ed6382069"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/DIN Condensed Bold.ttf",
+          "bytes": 207744,
+          "sha256": "932b288911011a1910a42940ed1525f4a0e7a140177d5d27ee6aae4ed8bb1233"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+          "bytes": 750984,
+          "sha256": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/poster-v04.mp4",
+          "bytes": 5606493,
+          "sha256": "6fa28641759d8e468dcdd82f2ff58ba857c4b39450b208e2a9f942fb15f95fe9"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/hack.mp4",
+          "bytes": 395168,
+          "sha256": "b6880d881a1471a24c7b2c4bff92a24a71b2eedc253186f6906b3970ef6aef6a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/ray-v03.mp4",
+          "bytes": 5709814,
+          "sha256": "baa3ac6076285cc2284c938f145a52e9ecfd800c03de3a415bc9bd97e2421f36"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/wheel-v03.mp4",
+          "bytes": 3040678,
+          "sha256": "96f5e9194a02a8ba5771f4cfabac7599c3b6a747dc077c22f898516f08962ad0"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_B1.wav",
+          "bytes": 3840044,
+          "sha256": "bb0257814eda07d6ba9d749b0992a297ddbaac93858456db1bbba3b0d5a9ce29"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/map.mp4",
+          "bytes": 1320566,
+          "sha256": "e1f55143edb34bad4c7b8a59854ebbeb8ebc84b40d77e236f40f002cacaf49dd"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/ARG2026/Cinematicas/cin_llegada_estacion.mp4",
+          "bytes": 5820364,
+          "sha256": "44f0b8c9f111a5de83b3dd3890284289446d30fdace18769f3fc7d23d854ced6"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/house-v04.mp4",
+          "bytes": 1898197,
+          "sha256": "2bdfac2b78c168c35a16c6317d798d59f261485bfc9049704e06e8565fff8873"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/voz_wipi_reencuentro.wav",
+          "bytes": 4000044,
+          "sha256": "9b6153813c53e7f21132dc31d9f7a15c20df2a8cbe7da85068b61f96e4620f5e"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/jim-v04.mp4",
+          "bytes": 8886214,
+          "sha256": "265848559021aedd5b3e801ecc26b1d93899e7f776ba79283afac506ad9a3b3a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/dial-v03.mp4",
+          "bytes": 1199239,
+          "sha256": "cc49826b8b1d6c819693dae20d51e6b2134804864ad83d77bd9c041c0622bf47"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/call-v03.mp4",
+          "bytes": 3128582,
+          "sha256": "a0b84ebc4b360b41d32ca03e328370ca78f61bb968fa044dbdf304d8602bb36b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/church-v03.mp4",
+          "bytes": 1651468,
+          "sha256": "cd3692eaed8eab8fcc541a88686d1a47fd9653d76bc51dd506b9ff2d6469ef9b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/organ.mp4",
+          "bytes": 736137,
+          "sha256": "da094057ae5302484a1de109014d8b56b8426ee5c9701a996158bceb8200ae32"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3",
+          "bytes": 2115645,
+          "sha256": "6c5e94787cf4e0ea82a300a33e3c261c2cd1777a9218626b1f36d2e73e1cd1a7"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_placa_golpe.wav",
+          "bytes": 1344044,
+          "sha256": "c43a4bb6af3a005791f7bf495b214bf56c8988b6ea414ab75fbefbe211b46073"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v05/La-Babosa-Trailer-Mashup-v05.mp4",
+          "bytes": 81375451,
+          "sha256": "2bcad1fc945f605c3a17e124d842133324c9aee00f1a502968dca7256fba119a"
+        }
+      ],
+      "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+    },
+    "trailer-maqueta-v06": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-maqueta-v06",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-maqueta-v06/montaje.py",
+        "output/intros/mashup/revisiones/trailer-maqueta-v06/capturas/jim6-v06.mp4"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v06/montaje.py",
+          "bytes": 7736,
+          "sha256": "af5c9091da7c2a6a18d975191f43e82ca047b784ad8f5dbcfb29c2c8c7b300c3"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/cierre-publico-telon-v02/Cierre-Mashup-Wipi-v02.mp4",
+          "bytes": 16168515,
+          "sha256": "f80a7136f8dcad091f801ae41f0de9b4e4c31fa4d36ebb575d37cc85af4539d9"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/exports/mashup/ARG intro mashup borrador 20_EN_subES_2026-12-23.mp4",
+          "bytes": 71508029,
+          "sha256": "5e55c50877e812350245799d1354e251b1fecdc3d09093351b26b09ed6382069"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/DIN Condensed Bold.ttf",
+          "bytes": 207744,
+          "sha256": "932b288911011a1910a42940ed1525f4a0e7a140177d5d27ee6aae4ed8bb1233"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+          "bytes": 750984,
+          "sha256": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/poster-v04.mp4",
+          "bytes": 5606493,
+          "sha256": "6fa28641759d8e468dcdd82f2ff58ba857c4b39450b208e2a9f942fb15f95fe9"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/hack.mp4",
+          "bytes": 395168,
+          "sha256": "b6880d881a1471a24c7b2c4bff92a24a71b2eedc253186f6906b3970ef6aef6a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/ray-v03.mp4",
+          "bytes": 5709814,
+          "sha256": "baa3ac6076285cc2284c938f145a52e9ecfd800c03de3a415bc9bd97e2421f36"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/wheel-v03.mp4",
+          "bytes": 3040678,
+          "sha256": "96f5e9194a02a8ba5771f4cfabac7599c3b6a747dc077c22f898516f08962ad0"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_B1.wav",
+          "bytes": 3840044,
+          "sha256": "bb0257814eda07d6ba9d749b0992a297ddbaac93858456db1bbba3b0d5a9ce29"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/map.mp4",
+          "bytes": 1320566,
+          "sha256": "e1f55143edb34bad4c7b8a59854ebbeb8ebc84b40d77e236f40f002cacaf49dd"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/ARG2026/Cinematicas/cin_llegada_estacion.mp4",
+          "bytes": 5820364,
+          "sha256": "44f0b8c9f111a5de83b3dd3890284289446d30fdace18769f3fc7d23d854ced6"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/house-v04.mp4",
+          "bytes": 1898197,
+          "sha256": "2bdfac2b78c168c35a16c6317d798d59f261485bfc9049704e06e8565fff8873"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/voz_wipi_reencuentro.wav",
+          "bytes": 4000044,
+          "sha256": "9b6153813c53e7f21132dc31d9f7a15c20df2a8cbe7da85068b61f96e4620f5e"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v06/capturas/jim6-v06.mp4",
+          "bytes": 5530970,
+          "sha256": "435ef86b49dad5f144dd3ee27e0c4e021305408d0956248143a0c7882aa12e57"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/dial-v03.mp4",
+          "bytes": 1199239,
+          "sha256": "cc49826b8b1d6c819693dae20d51e6b2134804864ad83d77bd9c041c0622bf47"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/call-v03.mp4",
+          "bytes": 3128582,
+          "sha256": "a0b84ebc4b360b41d32ca03e328370ca78f61bb968fa044dbdf304d8602bb36b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/church-v03.mp4",
+          "bytes": 1651468,
+          "sha256": "cd3692eaed8eab8fcc541a88686d1a47fd9653d76bc51dd506b9ff2d6469ef9b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/organ.mp4",
+          "bytes": 736137,
+          "sha256": "da094057ae5302484a1de109014d8b56b8426ee5c9701a996158bceb8200ae32"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3",
+          "bytes": 2115645,
+          "sha256": "6c5e94787cf4e0ea82a300a33e3c261c2cd1777a9218626b1f36d2e73e1cd1a7"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_placa_golpe.wav",
+          "bytes": 1344044,
+          "sha256": "c43a4bb6af3a005791f7bf495b214bf56c8988b6ea414ab75fbefbe211b46073"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v06/La-Babosa-Trailer-Mashup-v06.mp4",
+          "bytes": 79612457,
+          "sha256": "e9b6a780ffc85e8e4617012e49b1d91c017f7a8fe139c9aea56019377b09824c"
+        }
+      ],
+      "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+    },
+    "trailer-maqueta-v07": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-maqueta-v07",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-maqueta-v07/montaje.py",
+        "output/intros/mashup/revisiones/trailer-maqueta-v07/capturas/jim8-v07.mp4"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v07/montaje.py",
+          "bytes": 7736,
+          "sha256": "bb838d7ba5045e29a5e5b113d01248153566e3ef1c94573cf917e1f2fd930565"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/cierre-publico-telon-v02/Cierre-Mashup-Wipi-v02.mp4",
+          "bytes": 16168515,
+          "sha256": "f80a7136f8dcad091f801ae41f0de9b4e4c31fa4d36ebb575d37cc85af4539d9"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/exports/mashup/ARG intro mashup borrador 20_EN_subES_2026-12-23.mp4",
+          "bytes": 71508029,
+          "sha256": "5e55c50877e812350245799d1354e251b1fecdc3d09093351b26b09ed6382069"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/DIN Condensed Bold.ttf",
+          "bytes": 207744,
+          "sha256": "932b288911011a1910a42940ed1525f4a0e7a140177d5d27ee6aae4ed8bb1233"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+          "bytes": 750984,
+          "sha256": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/poster-v04.mp4",
+          "bytes": 5606493,
+          "sha256": "6fa28641759d8e468dcdd82f2ff58ba857c4b39450b208e2a9f942fb15f95fe9"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/hack.mp4",
+          "bytes": 395168,
+          "sha256": "b6880d881a1471a24c7b2c4bff92a24a71b2eedc253186f6906b3970ef6aef6a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/ray-v03.mp4",
+          "bytes": 5709814,
+          "sha256": "baa3ac6076285cc2284c938f145a52e9ecfd800c03de3a415bc9bd97e2421f36"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/wheel-v03.mp4",
+          "bytes": 3040678,
+          "sha256": "96f5e9194a02a8ba5771f4cfabac7599c3b6a747dc077c22f898516f08962ad0"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_B1.wav",
+          "bytes": 3840044,
+          "sha256": "bb0257814eda07d6ba9d749b0992a297ddbaac93858456db1bbba3b0d5a9ce29"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/map.mp4",
+          "bytes": 1320566,
+          "sha256": "e1f55143edb34bad4c7b8a59854ebbeb8ebc84b40d77e236f40f002cacaf49dd"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/ARG2026/Cinematicas/cin_llegada_estacion.mp4",
+          "bytes": 5820364,
+          "sha256": "44f0b8c9f111a5de83b3dd3890284289446d30fdace18769f3fc7d23d854ced6"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/house-v04.mp4",
+          "bytes": 1898197,
+          "sha256": "2bdfac2b78c168c35a16c6317d798d59f261485bfc9049704e06e8565fff8873"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/voz_wipi_reencuentro.wav",
+          "bytes": 4000044,
+          "sha256": "9b6153813c53e7f21132dc31d9f7a15c20df2a8cbe7da85068b61f96e4620f5e"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v07/capturas/jim8-v07.mp4",
+          "bytes": 5765907,
+          "sha256": "c7f7894ddd1d2a6c5f1971c7759c411ad02e0802df30ec6948691a325f7be65a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/dial-v03.mp4",
+          "bytes": 1199239,
+          "sha256": "cc49826b8b1d6c819693dae20d51e6b2134804864ad83d77bd9c041c0622bf47"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/call-v03.mp4",
+          "bytes": 3128582,
+          "sha256": "a0b84ebc4b360b41d32ca03e328370ca78f61bb968fa044dbdf304d8602bb36b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/church-v03.mp4",
+          "bytes": 1651468,
+          "sha256": "cd3692eaed8eab8fcc541a88686d1a47fd9653d76bc51dd506b9ff2d6469ef9b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/organ.mp4",
+          "bytes": 736137,
+          "sha256": "da094057ae5302484a1de109014d8b56b8426ee5c9701a996158bceb8200ae32"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3",
+          "bytes": 2115645,
+          "sha256": "6c5e94787cf4e0ea82a300a33e3c261c2cd1777a9218626b1f36d2e73e1cd1a7"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_placa_golpe.wav",
+          "bytes": 1344044,
+          "sha256": "c43a4bb6af3a005791f7bf495b214bf56c8988b6ea414ab75fbefbe211b46073"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v07/La-Babosa-Trailer-Mashup-v07.mp4",
+          "bytes": 79599010,
+          "sha256": "694501fc51d27a5b60935bcae06cdf06e6c44e3d19bdb2b12e1d29f81eb2fef2"
+        }
+      ],
+      "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+    },
+    "trailer-maqueta-v08": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-maqueta-v08",
+      "locales": [
+        "output/intros/mashup/revisiones/trailer-maqueta-v08/montaje.py",
+        "output/intros/mashup/revisiones/trailer-maqueta-v08/Voz-G-original.wav"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v08/montaje.py",
+          "bytes": 9860,
+          "sha256": "afa1026089ca8d5503104312d6321ad30982557ad571f938507995f57e5d1837"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/cierre-publico-telon-v02/Cierre-Mashup-Wipi-v02.mp4",
+          "bytes": 16168515,
+          "sha256": "f80a7136f8dcad091f801ae41f0de9b4e4c31fa4d36ebb575d37cc85af4539d9"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/exports/mashup/ARG intro mashup borrador 20_EN_subES_2026-12-23.mp4",
+          "bytes": 71508029,
+          "sha256": "5e55c50877e812350245799d1354e251b1fecdc3d09093351b26b09ed6382069"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/DIN Condensed Bold.ttf",
+          "bytes": 207744,
+          "sha256": "932b288911011a1910a42940ed1525f4a0e7a140177d5d27ee6aae4ed8bb1233"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+          "bytes": 750984,
+          "sha256": "d72db21f9242aedd6b917d8549ad5921766b24d5f8d0becfda2ff4c620b3c2e0"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/poster-v04.mp4",
+          "bytes": 5606493,
+          "sha256": "6fa28641759d8e468dcdd82f2ff58ba857c4b39450b208e2a9f942fb15f95fe9"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/hack.mp4",
+          "bytes": 395168,
+          "sha256": "b6880d881a1471a24c7b2c4bff92a24a71b2eedc253186f6906b3970ef6aef6a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/ray-v03.mp4",
+          "bytes": 5709814,
+          "sha256": "baa3ac6076285cc2284c938f145a52e9ecfd800c03de3a415bc9bd97e2421f36"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/wheel-v03.mp4",
+          "bytes": 3040678,
+          "sha256": "96f5e9194a02a8ba5771f4cfabac7599c3b6a747dc077c22f898516f08962ad0"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_B1.wav",
+          "bytes": 3840044,
+          "sha256": "bb0257814eda07d6ba9d749b0992a297ddbaac93858456db1bbba3b0d5a9ce29"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/map.mp4",
+          "bytes": 1320566,
+          "sha256": "e1f55143edb34bad4c7b8a59854ebbeb8ebc84b40d77e236f40f002cacaf49dd"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/ARG2026/Cinematicas/cin_llegada_estacion.mp4",
+          "bytes": 5820364,
+          "sha256": "44f0b8c9f111a5de83b3dd3890284289446d30fdace18769f3fc7d23d854ced6"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v04/capturas/house-v04.mp4",
+          "bytes": 1898197,
+          "sha256": "2bdfac2b78c168c35a16c6317d798d59f261485bfc9049704e06e8565fff8873"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/voz_wipi_reencuentro.wav",
+          "bytes": 4000044,
+          "sha256": "9b6153813c53e7f21132dc31d9f7a15c20df2a8cbe7da85068b61f96e4620f5e"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v07/capturas/jim8-v07.mp4",
+          "bytes": 5765907,
+          "sha256": "c7f7894ddd1d2a6c5f1971c7759c411ad02e0802df30ec6948691a325f7be65a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/dial-v03.mp4",
+          "bytes": 1199239,
+          "sha256": "cc49826b8b1d6c819693dae20d51e6b2134804864ad83d77bd9c041c0622bf47"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/call-v03.mp4",
+          "bytes": 3128582,
+          "sha256": "a0b84ebc4b360b41d32ca03e328370ca78f61bb968fa044dbdf304d8602bb36b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/church-v03.mp4",
+          "bytes": 1651468,
+          "sha256": "cd3692eaed8eab8fcc541a88686d1a47fd9653d76bc51dd506b9ff2d6469ef9b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v02/capturas/organ.mp4",
+          "bytes": 736137,
+          "sha256": "da094057ae5302484a1de109014d8b56b8426ee5c9701a996158bceb8200ae32"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/B5-cielo-bolsa-v01.mp4",
+          "bytes": 17628144,
+          "sha256": "919e11710823068367451e689d62c88c6146bdcc4be60dc135e966617f2a634b"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/StreamingAssets/Musica/[MGO]/I don't look back.mp3",
+          "bytes": 2115645,
+          "sha256": "6c5e94787cf4e0ea82a300a33e3c261c2cd1777a9218626b1f36d2e73e1cd1a7"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/son_placa_golpe.wav",
+          "bytes": 1344044,
+          "sha256": "c43a4bb6af3a005791f7bf495b214bf56c8988b6ea414ab75fbefbe211b46073"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v08/Voz-G-original.wav",
+          "bytes": 2688044,
+          "sha256": "e8b95440495cf9ffb4abe024b2b927ac67d7c23b45e8873ac726b45c15e4e1e9"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "montaje.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v08/La-Babosa-Trailer-Mashup-v08.mp4",
+          "bytes": 82504994,
+          "sha256": "a239a17654e81815f56abfedd90a829f1a4d512ea9038ffdeecfd72b9cc05aad"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v08/Prueba-voz-G-v08.mp4",
+          "bytes": 25033516,
+          "sha256": "c7b914e6e9e7746ab7909eb681d0ae99b0a643bc99786aaa897f06d66eb57f79"
+        }
+      ],
+      "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+    },
+    "mashup-candidato-3": {
+      "carpeta": "output/intros/mashup/revisiones/mashup-candidato-3",
+      "locales": [
+        "output/intros/mashup/revisiones/mashup-candidato-3/montaje.sh"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/montaje.sh",
+          "bytes": 1171,
+          "sha256": "6417e34d59b4a2298cead2c8f97f835faa02a9ab3157ce143ace1b32266bf21c"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-2/MASHUP-CANDIDATO-2.mp4",
+          "bytes": 84738783,
+          "sha256": "517ae200761861ddee1109799efa49ce0b530a238d81130cf5e91385350ac259"
+        },
+        {
+          "path": "output/intros/mashup/arte/panico-telon-alk-v01/panico-telon-publico-v03.mp4",
+          "bytes": 2598271,
+          "sha256": "c35e18685ba900a7e3bc5660eb6dd606b9d1356b85440e68fe7836a0bee5a026"
+        }
+      ],
+      "comandos": [
+        [
+          "bash",
+          "montaje.sh"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/MASHUP-CANDIDATO-3.mp4",
+          "bytes": 89022524,
+          "sha256": "2b4bfcb2633d88a8b92c2871c6c39fe745109f20abfa3a8f6377aa7be8515784"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/Cierre-telon-continuo.mp4",
+          "bytes": 15017613,
+          "sha256": "0bcdc38873ce1d1b1e1e2d2d79e8312832087126224c80c118adb8dc6cc442cb"
+        }
+      ],
+      "verificacion": "Receta registrada, pendiente de prueba independiente"
+    },
+    "c3-placas-a": {
+      "carpeta": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas",
+      "locales": [
+        "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/placas_a.py",
+        "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN.mp4",
+        "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v03.mp4"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/placas_a.py",
+          "bytes": 4384,
+          "sha256": "dc4da3505167d48f3aad1dd3da9322959af33f6b154fa3bcb39962161ce429bb"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN.mp4",
+          "bytes": 103343576,
+          "sha256": "42254a582d55e98f4cf112b21b8f54f88ab3e729d9fef001912815514a4c902d"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v03.mp4",
+          "bytes": 94981684,
+          "sha256": "e8c72e239d8639915e40c12fd2ab3ccacdbba7489090fc2619e6c0079844fae1"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Futura.ttc",
+          "bytes": 465140,
+          "sha256": "c27c8cd547b6f4556a45867235136f3544f7183a709688aff9869cfd78c24da6"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "placas_a.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v02.mp4",
+          "bytes": 166630885,
+          "sha256": "5f7f843c22ec7b50a933e123e475302bfdf9d97fe0703ee04631fffe0a31d7ba"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v04.mp4",
+          "bytes": 158278622,
+          "sha256": "428f257120fbef36a65f46ac019a6dc020bbc16ac0a093ea11ca4bbbf1539d6c"
+        }
+      ],
+      "verificacion": "Receta registrada, pendiente de prueba independiente"
+    },
+    "c3-textos-1": {
+      "carpeta": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas",
+      "locales": [
+        "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/textos_1.py",
+        "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v02.mp4",
+        "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v04.mp4"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/textos_1.py",
+          "bytes": 5436,
+          "sha256": "5ec91f3a3bd04ca68814a9b2aeabbd84146628702166789de9ef50feb7b4d97a"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v02.mp4",
+          "bytes": 166630885,
+          "sha256": "5f7f843c22ec7b50a933e123e475302bfdf9d97fe0703ee04631fffe0a31d7ba"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v04.mp4",
+          "bytes": 158278622,
+          "sha256": "428f257120fbef36a65f46ac019a6dc020bbc16ac0a093ea11ca4bbbf1539d6c"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Futura.ttc",
+          "bytes": 465140,
+          "sha256": "c27c8cd547b6f4556a45867235136f3544f7183a709688aff9869cfd78c24da6"
+        },
+        {
+          "path": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/media/borrador20/toma17-haz-kling-veo-v03.mp4",
+          "bytes": 10319616,
+          "sha256": "9eba90afa1c6c43f55cf4444e5c777c0197251525075352b071ccb668cb3d70b"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-maqueta-v03/capturas/ray-v03.mp4",
+          "bytes": 5709814,
+          "sha256": "baa3ac6076285cc2284c938f145a52e9ecfd800c03de3a415bc9bd97e2421f36"
+        },
+        {
+          "path": "/Users/marcoustarroz/UnityProjects/ARG2026/Assets/ARG2026/Cinematicas/cin_llegada_estacion.mp4",
+          "bytes": 5820364,
+          "sha256": "44f0b8c9f111a5de83b3dd3890284289446d30fdace18769f3fc7d23d854ced6"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "textos_1.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v03.mp4",
+          "bytes": 167961958,
+          "sha256": "17b2eeafc81f7ad2bae3a955aec0e32d991dd2f562c5e20ec6ba43867d7b761f"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v05.mp4",
+          "bytes": 159585186,
+          "sha256": "f7b7b92db6e3506d0e94da16f17e9c8f74d5e46f64202da48eeddfc71166c560"
+        }
+      ],
+      "verificacion": "Receta registrada, pendiente de prueba independiente"
+    },
+    "c3-mapa-1": {
+      "carpeta": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas",
+      "locales": [
+        "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/mapa_1.py",
+        "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v03.mp4",
+        "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v05.mp4",
+        "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/textos_1.py"
+      ],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/mapa_1.py",
+          "bytes": 2393,
+          "sha256": "4f20a3a740de289d52835def3aad72c6ec88017d0c2de593784cf71f1d274bfd"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v03.mp4",
+          "bytes": 167961958,
+          "sha256": "17b2eeafc81f7ad2bae3a955aec0e32d991dd2f562c5e20ec6ba43867d7b761f"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v05.mp4",
+          "bytes": 159585186,
+          "sha256": "f7b7b92db6e3506d0e94da16f17e9c8f74d5e46f64202da48eeddfc71166c560"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/textos_1.py",
+          "bytes": 5436,
+          "sha256": "5ec91f3a3bd04ca68814a9b2aeabbd84146628702166789de9ef50feb7b4d97a"
+        },
+        {
+          "path": "/System/Library/Fonts/Supplemental/Futura.ttc",
+          "bytes": 465140,
+          "sha256": "c27c8cd547b6f4556a45867235136f3544f7183a709688aff9869cfd78c24da6"
+        }
+      ],
+      "comandos": [
+        [
+          "$PYTHON",
+          "-B",
+          "mapa_1.py"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v04.mp4",
+          "bytes": 168039100,
+          "sha256": "47ef988b572a16a142cc64ee184fed2b7050c8ac6a1ae4d9628c549432292cdc"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v06.mp4",
+          "bytes": 159655921,
+          "sha256": "d490d6c14985c32e59bb717596d668bfe6f846de8b27eaafcf4b731f91bbbab9"
+        }
+      ],
+      "verificacion": "Receta registrada, pendiente de prueba independiente"
+    },
+    "trailer-candidato-3-original": {
+      "carpeta": "output/intros/mashup/revisiones/trailer-candidato-3",
+      "locales": [],
+      "entradas": [
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v04.mp4",
+          "bytes": 168039100,
+          "sha256": "47ef988b572a16a142cc64ee184fed2b7050c8ac6a1ae4d9628c549432292cdc"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v06.mp4",
+          "bytes": 159655921,
+          "sha256": "d490d6c14985c32e59bb717596d668bfe6f846de8b27eaafcf4b731f91bbbab9"
+        }
+      ],
+      "comandos": [
+        [
+          "cp",
+          "/Users/marcoustarroz/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v04.mp4",
+          "trailer-candidato-3.mp4"
+        ],
+        [
+          "cp",
+          "/Users/marcoustarroz/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v06.mp4",
+          "trailer-candidato-3-ES.mp4"
+        ]
+      ],
+      "salidas": [
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3.mp4",
+          "bytes": 168039100,
+          "sha256": "47ef988b572a16a142cc64ee184fed2b7050c8ac6a1ae4d9628c549432292cdc"
+        },
+        {
+          "path": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES.mp4",
+          "bytes": 159655921,
+          "sha256": "d490d6c14985c32e59bb717596d668bfe6f846de8b27eaafcf4b731f91bbbab9"
+        }
+      ],
+      "verificacion": "Copia de los dos originales localizada, SHA256 idéntico verificado"
+    }
+  }
+}

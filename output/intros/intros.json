@@ -30,7 +30,15 @@
         "output/intros/v2/guion_y_montaje.md"
       ],
       "nota": "Los .blend de la V2 se quedan sueltos en BlenderProjects: 72 tiras apuntan a intro_media/ con rutas relativas y moverlos las rompe. Sus scripts de montaje (*_blender.py) quedan en output/cinematicas/, de antes de este registro.",
-      "creada": "2026-11-02"
+      "creada": "2026-11-02",
+      "historial_exports": [
+        {
+          "patron": "/Users/marcoustarroz/Documents/BlenderProjects/exports/v2/ARG intro v2 parpadeos_EN_subES_2026-12-14.mp4",
+          "motor": "Blender",
+          "origen": "/Users/marcoustarroz/Documents/BlenderProjects/INTRO VERSION 2 - parpadeos.blend",
+          "doc": "output/intros/v2/README.md"
+        }
+      ]
     },
     {
       "id": "doce_oyentes",
@@ -50,7 +58,9 @@
       "escena": "Edit",
       "audio": "EN",
       "export_dir": "~/Documents/BlenderProjects/exports/doce_oyentes",
-      "exports_anteriores": [],
+      "exports_anteriores": [
+        "~/PycharmProjects/arg-studio/output/intros/doce_oyentes/revisiones/Doce-Oyentes-Maqueta-06.mp4"
+      ],
       "carpeta": "output/intros/doce_oyentes",
       "scripts_dir": "output/intros/doce_oyentes/scripts",
       "tablero": "seguimiento/Doce-Oyentes-Tablero-de-produccion-v01.md",
@@ -64,7 +74,58 @@
       ],
       "nota": "",
       "creada": "2026-12-14",
-      "desde": "v2"
+      "desde": "v2",
+      "historial_exports": [
+        {
+          "patron": "output/intros/doce_oyentes/revisiones/Doce-Oyentes-Maqueta-06.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/doce_oyentes/scripts/maqueta06.py",
+          "doc": "output/intros/doce_oyentes/README.md",
+          "script": "output/intros/doce_oyentes/scripts/maqueta06.py"
+        },
+        {
+          "patron": "/Users/marcoustarroz/Documents/BlenderProjects/exports/doce_oyentes/ARG intro doce_oyentes corte 05b_EN_subES_2026-12-16.mp4",
+          "motor": "Blender",
+          "origen": "/Users/marcoustarroz/Documents/BlenderProjects/intros/doce_oyentes/doce_oyentes - corte 05b.blend",
+          "doc": "output/intros/doce_oyentes/README.md"
+        },
+        {
+          "patron": "/Users/marcoustarroz/Documents/BlenderProjects/exports/doce_oyentes/ARG intro doce_oyentes corte 02_EN_subES_2026-12-14-2.mp4",
+          "motor": "Blender",
+          "origen": "/Users/marcoustarroz/Documents/BlenderProjects/intros/doce_oyentes/doce_oyentes - corte 02.blend",
+          "doc": "output/intros/doce_oyentes/README.md"
+        },
+        {
+          "patron": "/Users/marcoustarroz/Documents/BlenderProjects/exports/doce_oyentes/ARG intro doce_oyentes corte 02_EN_subES_2026-12-14.mp4",
+          "motor": "Blender",
+          "origen": "/Users/marcoustarroz/Documents/BlenderProjects/intros/doce_oyentes/doce_oyentes - corte 02.blend",
+          "doc": "output/intros/doce_oyentes/README.md"
+        },
+        {
+          "patron": "/Users/marcoustarroz/Documents/BlenderProjects/exports/doce_oyentes/ARG intro doce_oyentes corte 01_EN_subES_2026-12-14.mp4",
+          "motor": "Blender",
+          "origen": "/Users/marcoustarroz/Documents/BlenderProjects/intros/doce_oyentes/doce_oyentes - corte 01.blend",
+          "doc": "output/intros/doce_oyentes/README.md"
+        },
+        {
+          "patron": "/Users/marcoustarroz/Documents/BlenderProjects/exports/doce_oyentes/ARG intro doce_oyentes corte 05_EN_subES_2026-12-16.mp4",
+          "motor": "Blender",
+          "origen": "/Users/marcoustarroz/Documents/BlenderProjects/intros/doce_oyentes/doce_oyentes - corte 05.blend",
+          "doc": "output/intros/doce_oyentes/README.md"
+        },
+        {
+          "patron": "/Users/marcoustarroz/Documents/BlenderProjects/exports/doce_oyentes/ARG intro doce_oyentes corte 03_EN_subES_2026-12-16.mp4",
+          "motor": "Blender",
+          "origen": "/Users/marcoustarroz/Documents/BlenderProjects/intros/doce_oyentes/doce_oyentes - corte 03.blend",
+          "doc": "output/intros/doce_oyentes/README.md"
+        },
+        {
+          "patron": "/Users/marcoustarroz/Documents/BlenderProjects/exports/doce_oyentes/ARG intro doce_oyentes corte 06_EN_subES_2026-12-19.mp4",
+          "motor": "Blender",
+          "origen": "/Users/marcoustarroz/Documents/BlenderProjects/intros/doce_oyentes/doce_oyentes - corte 06.blend",
+          "doc": "output/intros/doce_oyentes/README.md"
+        }
+      ]
     },
     {
       "id": "mashup",
@@ -74,7 +135,7 @@
         "intro mashup"
       ],
       "estado": "activa",
-      "descripcion": "Mezcla de lo que a Marco le gusta de la intro original (V2) y de Doce oyentes. Nombre interno de trabajo.",
+      "descripcion": "Familia de tráilers de La Babosa. Steam (75 s), tráiler narrativo (128,125 s en la última revisión), teaser y microtráiler pendientes.",
       "blend_dir": "~/Documents/BlenderProjects/intros/mashup",
       "blend_patron": "*.blend",
       "prefijo_variante": "mashup - ",
@@ -82,19 +143,571 @@
       "escena": "Edit",
       "audio": "EN",
       "export_dir": "~/Documents/BlenderProjects/exports/mashup",
-      "exports_anteriores": [],
+      "exports_anteriores": [
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v01/La-Babosa-Trailer-Mashup-v01.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v02/La-Babosa-Trailer-Mashup-v02.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v03/La-Babosa-Trailer-Mashup-v03.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v04/La-Babosa-Trailer-Mashup-v04.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v05/La-Babosa-Trailer-Mashup-v05.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v06/La-Babosa-Trailer-Mashup-v06.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v07/La-Babosa-Trailer-Mashup-v07.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v08/La-Babosa-Trailer-Mashup-v08.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v09/La-Babosa-Trailer-Mashup-v09.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v10/La-Babosa-Mashup-G1-v10.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v11/La-Babosa-Mashup-G1-v11.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v12/La-Babosa-Mashup-G1-v12.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v13/La-Babosa-Mashup-G1-v13.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-1/MASHUP-CANDIDATO-1.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-2/MASHUP-CANDIDATO-2.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/MASHUP-CANDIDATO-3.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v02.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v03.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v04.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v02.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v03.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v04.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v05.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v06.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/steam-candidato-4/steam-candidato-4-ES.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/steam-candidato-4/steam-candidato-4.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/prueba-disculpa-wipi-EN-v05.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/prueba-disculpa-wipi-ES-v05.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/prueba-mapa-wipi-ES-v04.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v02.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v04.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v05.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v02.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v04.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v05.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-candidato-3/*.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/steam-candidato-4/*.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/teaser-candidato-1/*.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/microtrailer-candidato-1/*.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v*/La-Babosa-*.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-*/MASHUP-CANDIDATO-*.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-*.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v08/Prueba-voz-G-v08.mp4",
+        "~/PycharmProjects/arg-studio/output/intros/mashup/revisiones/trailer-maqueta-v09/Prueba-voz-E-v09.mp4"
+      ],
       "carpeta": "output/intros/mashup",
       "scripts_dir": "output/intros/mashup/scripts",
       "docs": [
         "output/intros/mashup/README.md",
+        "output/intros/mashup/continuidad/ESTADO_ACTUAL.md",
+        "output/intros/mashup/continuidad/REPRODUCCION.md",
+        "output/intros/mashup/continuidad/ESTRUCTURA.md",
+        "output/intros/mashup/revisiones/steam-candidato-4/README.md",
+        "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+        "output/intros/mashup/revisiones/teaser-candidato-1/README.md",
+        "output/intros/mashup/revisiones/microtrailer-candidato-1/README.md",
         "output/intros/mashup/intro-mashup-borrador20-documento.md",
         "output/intros/mashup/guion.md",
-        "output/intros/mashup/seguimiento/Mashup-Tablero-de-produccion-v01.md",
-        "output/intros/mashup/continuidad/ESTADO_ACTUAL.md"
+        "output/intros/mashup/seguimiento/Mashup-Tablero-de-produccion-v01.md"
       ],
-      "nota": "",
+      "nota": "El borrador 20 de Blender es la base histórica. Las maquetas y los candidatos posteriores se montan con FFmpeg y sus scripts en revisiones/. Trabajar sobre la pieza y su revisión indicada abajo. Steam tiene montaje independiente; no hereda automáticamente cambios del tráiler largo.",
       "creada": "2026-12-19",
-      "tablero": "seguimiento/Mashup-Tablero-de-produccion-v01.md"
+      "tablero": "seguimiento/Mashup-Tablero-de-produccion-v01.md",
+      "piezas": [
+        {
+          "id": "steam-candidato-4",
+          "nombre": "Steam",
+          "revision": "candidato 4",
+          "estado": "En revisión",
+          "fecha": "2026-12-24",
+          "duracion": 75.0,
+          "videos": {
+            "EN": "output/intros/mashup/revisiones/steam-candidato-4/steam-candidato-4.mp4",
+            "ES": "output/intros/mashup/revisiones/steam-candidato-4/steam-candidato-4-ES.mp4"
+          },
+          "doc": "output/intros/mashup/revisiones/steam-candidato-4/README.md",
+          "planos": "output/intros/mashup/revisiones/steam-candidato-4/planos.csv",
+          "scripts": [
+            "output/intros/mashup/revisiones/steam-candidato-4/montaje.py",
+            "output/intros/mashup/revisiones/steam-candidato-4/montaje_es.py"
+          ],
+          "proximo": "Revisar el hackeo de los primeros ocho segundos y decidir si trasladar algún ajuste del largo. Sin cambios posteriores al 24/12.",
+          "motor": "FFmpeg",
+          "receta": "steam-candidato-4",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA-256 · 25/12/2026"
+        },
+        {
+          "id": "trailer-candidato-3",
+          "nombre": "Tráiler narrativo",
+          "revision": "v05",
+          "estado": "En revisión",
+          "fecha": "2026-12-25",
+          "duracion": 128.125,
+          "videos": {
+            "EN": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v05.mp4",
+            "ES": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v05.mp4"
+          },
+          "fragmentos": {
+            "EN": "output/intros/mashup/revisiones/trailer-candidato-3/prueba-disculpa-wipi-EN-v05.mp4",
+            "ES": "output/intros/mashup/revisiones/trailer-candidato-3/prueba-disculpa-wipi-ES-v05.mp4"
+          },
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "planos": "output/intros/mashup/revisiones/trailer-candidato-3/planos-v05.csv",
+          "scripts": [
+            "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py"
+          ],
+          "proximo": "Marco revisa la disculpa sobre el reclamo mudo de Wipi, seguida de su réplica y abrazo. Mantener v03 y v04 para comparar.",
+          "motor": "FFmpeg",
+          "receta": "trailer-candidato-3-v05",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA-256 · 25/12/2026"
+        },
+        {
+          "id": "teaser-candidato-1",
+          "nombre": "Teaser",
+          "revision": "candidato 1",
+          "estado": "Pendiente",
+          "doc": "output/intros/mashup/revisiones/teaser-candidato-1/README.md",
+          "proximo": "Nombre reservado. Montaje pendiente."
+        },
+        {
+          "id": "microtrailer-candidato-1",
+          "nombre": "Microtráiler",
+          "revision": "candidato 1",
+          "estado": "Pendiente",
+          "doc": "output/intros/mashup/revisiones/microtrailer-candidato-1/README.md",
+          "proximo": "Nombre reservado. Montaje pendiente."
+        }
+      ],
+      "historial_exports": [
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v01/La-Babosa-Trailer-Mashup-v01.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v01/montaje.py",
+          "doc": "output/intros/mashup/revisiones/trailer-maqueta-v01/Montaje-v01.md",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v01/montaje.py",
+          "receta": "trailer-maqueta-v01",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v02/La-Babosa-Trailer-Mashup-v02.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v02/montaje.py",
+          "doc": "output/intros/mashup/revisiones/trailer-maqueta-v02/Montaje-v02.md",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v02/montaje.py",
+          "receta": "trailer-maqueta-v02",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v03/La-Babosa-Trailer-Mashup-v03.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v03/montaje.py",
+          "doc": "output/intros/mashup/revisiones/trailer-maqueta-v03/Montaje-v03.md",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v03/montaje.py",
+          "receta": "trailer-maqueta-v03",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v04/La-Babosa-Trailer-Mashup-v04.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v04/montaje.py",
+          "doc": "output/intros/mashup/revisiones/trailer-maqueta-v04/Montaje-v04.md",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v04/montaje.py",
+          "receta": "trailer-maqueta-v04",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v05/La-Babosa-Trailer-Mashup-v05.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v05/montaje.py",
+          "doc": "output/intros/mashup/revisiones/trailer-maqueta-v05/Montaje-v05.md",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v05/montaje.py",
+          "receta": "trailer-maqueta-v05",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v06/La-Babosa-Trailer-Mashup-v06.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v06/montaje.py",
+          "doc": "output/intros/mashup/revisiones/trailer-maqueta-v06/Montaje-v06.md",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v06/montaje.py",
+          "receta": "trailer-maqueta-v06",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v07/La-Babosa-Trailer-Mashup-v07.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v07/montaje.py",
+          "doc": "output/intros/mashup/revisiones/trailer-maqueta-v07/Montaje-v07.md",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v07/montaje.py",
+          "receta": "trailer-maqueta-v07",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v08/La-Babosa-Trailer-Mashup-v08.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v08/montaje.py",
+          "doc": "output/intros/mashup/revisiones/trailer-maqueta-v08/Montaje-v08.md",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v08/montaje.py",
+          "receta": "trailer-maqueta-v08",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos identificados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v09/La-Babosa-Trailer-Mashup-v09.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v09/montaje.py",
+          "doc": "output/intros/mashup/revisiones/trailer-maqueta-v09/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v09/montaje.py",
+          "receta": "trailer-maqueta-v09",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v10/La-Babosa-Mashup-G1-v10.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v10/montaje.py",
+          "doc": "output/intros/mashup/revisiones/trailer-maqueta-v10/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v10/montaje.py",
+          "receta": "trailer-maqueta-v10",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v11/La-Babosa-Mashup-G1-v11.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v11/montaje.py",
+          "doc": "output/intros/mashup/revisiones/trailer-maqueta-v11/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v11/montaje.py",
+          "receta": "trailer-maqueta-v11",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v12/La-Babosa-Mashup-G1-v12.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v12/montaje.py",
+          "doc": "output/intros/mashup/revisiones/trailer-maqueta-v12/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v12/montaje.py",
+          "receta": "trailer-maqueta-v12",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v13/La-Babosa-Mashup-G1-v13.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v13/montaje.py",
+          "doc": "output/intros/mashup/revisiones/trailer-maqueta-v13/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v13/montaje.py",
+          "receta": "trailer-maqueta-v13",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/mashup-candidato-1/MASHUP-CANDIDATO-1.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/mashup-candidato-1/montaje.py",
+          "doc": "output/intros/mashup/revisiones/mashup-candidato-1/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-1/montaje.py",
+          "receta": "mashup-candidato-1",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/mashup-candidato-2/MASHUP-CANDIDATO-2.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/mashup-candidato-2/montaje.py",
+          "doc": "output/intros/mashup/revisiones/mashup-candidato-2/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-2/montaje.py",
+          "receta": "mashup-candidato-2",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta e insumos registrados; reconstrucción independiente aún no realizada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/mashup-candidato-3/MASHUP-CANDIDATO-3.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/mashup-candidato-3/montaje.sh",
+          "doc": "output/intros/mashup/revisiones/mashup-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-3/montaje.sh",
+          "receta": "mashup-candidato-3",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta registrada, pendiente de prueba independiente"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v02.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/placas_a.py",
+          "doc": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/placas_a.py",
+          "receta": "c3-placas-a",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta registrada, pendiente de prueba independiente"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v03.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/textos_1.py",
+          "doc": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/textos_1.py",
+          "receta": "c3-textos-1",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta registrada, pendiente de prueba independiente"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN-v04.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/mapa_1.py",
+          "doc": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/mapa_1.py",
+          "receta": "c3-mapa-1",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta registrada, pendiente de prueba independiente"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-EN.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/localizar.py",
+          "doc": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/localizar.py",
+          "verificacion": "MP4 conservado; la revisión exacta del script de localización no está certificada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v02.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/localizar.py",
+          "doc": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/localizar.py",
+          "verificacion": "MP4 conservado; la revisión exacta del script de localización no está certificada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v03.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/localizar.py",
+          "doc": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/localizar.py",
+          "verificacion": "MP4 conservado; la revisión exacta del script de localización no está certificada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v04.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/placas_a.py",
+          "doc": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/placas_a.py",
+          "receta": "c3-placas-a",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta registrada, pendiente de prueba independiente"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v05.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/textos_1.py",
+          "doc": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/textos_1.py",
+          "receta": "c3-textos-1",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta registrada, pendiente de prueba independiente"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES-v06.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/mapa_1.py",
+          "doc": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/mapa_1.py",
+          "receta": "c3-mapa-1",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta registrada, pendiente de prueba independiente"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/MASHUP-CANDIDATO-3-ES.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/localizar.py",
+          "doc": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/localizar.py",
+          "verificacion": "MP4 conservado; la revisión exacta del script de localización no está certificada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/steam-candidato-4/steam-candidato-4-ES.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/steam-candidato-4/montaje_es.py",
+          "doc": "output/intros/mashup/revisiones/steam-candidato-4/README.md",
+          "script": "output/intros/mashup/revisiones/steam-candidato-4/montaje_es.py",
+          "receta": "steam-candidato-4",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA256 en ambos MP4 el 25/12/2026"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/steam-candidato-4/steam-candidato-4.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/steam-candidato-4/montaje.py",
+          "doc": "output/intros/mashup/revisiones/steam-candidato-4/README.md",
+          "script": "output/intros/mashup/revisiones/steam-candidato-4/montaje.py",
+          "receta": "steam-candidato-4",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA256 en ambos MP4 el 25/12/2026"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-candidato-3/prueba-disculpa-wipi-EN-v05.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+          "receta": "trailer-candidato-3-v05",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA256 en los cuatro MP4 el 25/12/2026"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-candidato-3/prueba-disculpa-wipi-ES-v05.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+          "receta": "trailer-candidato-3-v05",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA256 en los cuatro MP4 el 25/12/2026"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-candidato-3/prueba-mapa-wipi-ES-v04.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+          "receta": "trailer-candidato-3-v04",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA256 en 3 MP4 el 25/12/2026"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v02.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v02.py",
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v02.py",
+          "receta": "trailer-candidato-3-v02",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA256 en 2 MP4 el 25/12/2026"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v03.py",
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v03.py",
+          "receta": "trailer-candidato-3-v03",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA256 en 2 MP4 el 25/12/2026"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v04.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+          "receta": "trailer-candidato-3-v04",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA256 en 3 MP4 el 25/12/2026"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES-v05.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+          "receta": "trailer-candidato-3-v05",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA256 en los cuatro MP4 el 25/12/2026"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-ES.mp4",
+          "motor": "FFmpeg",
+          "origen": "Copia idéntica del candidato 3 localizado (EN v04 o ES v06).",
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/mapa_1.py",
+          "receta": "trailer-candidato-3-original",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Copia idéntica SHA256 verificada"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v02.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v02.py",
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v02.py",
+          "receta": "trailer-candidato-3-v02",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA256 en 2 MP4 el 25/12/2026"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v03.py",
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v03.py",
+          "receta": "trailer-candidato-3-v03",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA256 en 2 MP4 el 25/12/2026"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v04.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v04.py",
+          "receta": "trailer-candidato-3-v04",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA256 en 3 MP4 el 25/12/2026"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3-v05.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/trailer-candidato-3/montaje_v05.py",
+          "receta": "trailer-candidato-3-v05",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Reconstrucción idéntica SHA256 en los cuatro MP4 el 25/12/2026"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-candidato-3/trailer-candidato-3.mp4",
+          "motor": "FFmpeg",
+          "origen": "Copia idéntica del candidato 3 localizado (EN v04 o ES v06).",
+          "doc": "output/intros/mashup/revisiones/trailer-candidato-3/README.md",
+          "script": "output/intros/mashup/revisiones/mashup-candidato-3/idiomas/mapa_1.py",
+          "receta": "trailer-candidato-3-original",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Copia idéntica SHA256 verificada"
+        },
+        {
+          "patron": "/Users/marcoustarroz/Documents/BlenderProjects/exports/mashup/ARG intro mashup borrador 20_EN_subES_2026-12-23.mp4",
+          "motor": "Blender",
+          "origen": "/Users/marcoustarroz/Documents/BlenderProjects/intros/mashup/mashup - borrador 20.blend",
+          "doc": "output/intros/mashup/README.md"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v08/Prueba-voz-G-v08.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v08/montaje.py",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v08/montaje.py",
+          "receta": "trailer-maqueta-v08",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta registrada; reconstrucción independiente pendiente"
+        },
+        {
+          "patron": "output/intros/mashup/revisiones/trailer-maqueta-v09/Prueba-voz-E-v09.mp4",
+          "motor": "FFmpeg",
+          "origen": "output/intros/mashup/revisiones/trailer-maqueta-v09/montaje.py",
+          "script": "output/intros/mashup/revisiones/trailer-maqueta-v09/montaje.py",
+          "receta": "trailer-maqueta-v09",
+          "reproduccion": "output/intros/mashup/continuidad/REPRODUCCION.md",
+          "verificacion": "Receta registrada; reconstrucción independiente pendiente"
+        }
+      ]
     }
   ]
 }

@@ -256,6 +256,22 @@ const EN = {
   "Descartar {x}": "Discard {x}", "falta el motivo": "the reason is missing", "borrar comentario": "delete comment", "Comentario…": "Comment…",
   "Todavía no hay lecciones. La primera vez que algo salga mal, anotalo acá.":
     "No lessons yet. The first time something goes wrong, write it down here.",
+  // intros
+  "Lo último que se trabajó": "Latest work", "Todas las intros": "All intros", "Último cambio": "Last change",
+  "hoy": "today", "ayer": "yesterday", "hace {n} días": "{n} days ago", "Último montaje": "Latest cut",
+  "Sin video todavía": "No video yet", "Archivo no disponible": "File not available", "Fragmento": "Clip",
+  "Mostrar en Finder": "Show in Finder", "Reconstruir": "Rebuild", "Planos": "Shots", "Script": "Script",
+  "Próximo paso": "Next step", "Archivos relacionados": "Related files", "abrir {x} →": "open {x} →",
+  "Última versión de cada pieza": "Latest version of each piece", "Última versión": "Latest version",
+  "Sin montar todavía": "Not edited yet", "Para retomar": "Where to pick up",
+  "Entradas anteriores ({n})": "Earlier entries ({n})", "Abrir el tablero completo": "Open the full board",
+  "Datos y carpetas": "Details and folders", "Principales": "Main", "Ficha de la intro": "Intro sheet", "raíz": "root",
+  "Otras revisiones": "Other revisions", "Exports de Blender": "Blender exports", "{n} video(s)": "{n} video(s)",
+  "Versiones anteriores ({n})": "Earlier versions ({n})", "Otras variantes ({n})": "Other variants ({n})", "Buscar por nombre o carpeta…": "Search by name or folder…",
+  "{n} archivo(s)": "{n} file(s)", "se muestran los primeros {n}": "showing the first {n}",
+  "Resumen": "Overview", "Videos": "Videos", "Archivos": "Files",
+  "activa": "active", "descartada": "discarded", "en pausa": "on hold", "elegida": "chosen", "En revisión": "In review", "En curso": "In progress",
+  "Aprobado": "Approved", "Hecho": "Done", "Bloqueado": "Blocked", "Reabierto": "Reopened", "Pendiente": "Pending",
 };
 
 // ── Errores visibles. Una promesa rechazada sin catch falla en silencio y la UI
@@ -280,9 +296,12 @@ function mostrarError(msg, detalle) {
   } catch (_) { /* si no se puede loguear, al menos ya se ve en pantalla */ }
 }
 window.addEventListener("error", (e) => mostrarError(e.message, e.error && e.error.stack));
-window.addEventListener("unhandledrejection", (e) =>
+window.addEventListener("unhandledrejection", (e) => {
+  // Las extensiones del navegador (MetaMask…) también caen acá: no son errores del visor.
+  if (/(chrome|moz|safari-web)-extension:/.test(e.reason && e.reason.stack || "")) return;
   mostrarError("promesa rechazada: " + (e.reason && e.reason.message || e.reason),
-               e.reason && e.reason.stack));
+               e.reason && e.reason.stack);
+});
 
 const api = async (m, ruta, body) => {
   let r;
@@ -2341,7 +2360,7 @@ function barraExport(e) {
   if (!e) return el("div", { class: "sub" }, t("Todavía no se exportó desde acá."));
   const pct = e.progreso || 0;
   const cab = e.estado === "renderizando" ? t("Exportando {v}… {p} %", { v: e.variante, p: pct })
-            : e.estado === "listo" ? t("✓ Último export: {v}", { v: e.variante })
+            : e.estado === "listo" ? t("✓ Último render de Blender: {v}", { v: e.variante })
             : t("✗ El último export falló ({v})", { v: e.variante });
   return el("div", { class: `intro-export est-${e.estado}` },
     el("div", {}, el("strong", {}, cab), " ", el("span", { class: "sub" }, fechaCorta(e.inicio))),
@@ -2353,54 +2372,216 @@ function barraExport(e) {
       t("⚠ {n} clip(s) con la ruta rota en el .blend: salen en negro.", { n: e.rutas_rotas.length })) : null);
 }
 
+// ── piezas visuales de Intros
+// Cada intro tiene un color propio (por su orden en el registro), que se repite en la portada
+// y en su ficha. El estado va aparte: punto de color + palabra.
+const COLORES_INTRO = ["#3b82f6", "#0d9488", "#a855f7", "#db2777", "#c2700c", "#64748b"];
+const colorIntro = (intros, it) => COLORES_INTRO[Math.max(0, intros.indexOf(it)) % COLORES_INTRO.length];
+const TONO_ESTADO = { "activa": "good", "en pausa": "warning", "elegida": "accent", "descartada": "ink-3",
+  "En revisión": "warning", "En curso": "accent", "Aprobado": "good", "Hecho": "good",
+  "Bloqueado": "critical", "Reabierto": "serious", "Pendiente": "ink-3" };
+const pastilla = (estado) => el("span", { class: "in-estado", style: `--tono:var(--${TONO_ESTADO[estado] || "ink-3"})` }, t(estado));
+const archivoDe = (ruta) => ruta.split("/").pop();
+const verArchivo = (ruta) => `/file?path=${encodeURIComponent(ruta)}`;
+
+function haceCuanto(iso) {
+  if (!iso) return "—";
+  const dia = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  const f = new Date(iso.length === 10 ? iso + "T12:00" : iso);
+  const n = Math.round((dia(new Date()) - dia(f)) / 864e5);
+  const hora = iso.length > 10 ? " " + iso.slice(11, 16) : "";
+  if (n <= 0) return t("hoy") + hora;
+  if (n === 1) return t("ayer") + hora;
+  return n < 30 ? t("hace {n} días", { n }) : iso.slice(0, 10);
+}
+
+const exportDe = (it, ruta) => it.exports.find((e) => e.ruta === ruta || e.ruta.endsWith("/" + ruta));
+const fichaExport = (it, x) => (it.historial_exports || []).find((h) => x.ruta === h.patron || x.ruta.endsWith("/" + h.patron));
+const motorExport = (it, x) => fichaExport(it, x)?.motor
+  || (x.ruta.startsWith(it.export_dir_abs + "/") ? "Blender" : t("Motor por verificar"));
+
+// Lo último de una intro, siempre con la misma forma: sus piezas registradas (la más reciente
+// primero) o, si no tiene, su último export.
+function piezasDe(it) {
+  const fecha = (p) => Object.values(p.videos || {}).map((r) => exportDe(it, r)?.fecha || "").sort().pop() || p.fecha || "";
+  if ((it.piezas || []).length)
+    return it.piezas.map((p) => ({ ...p, cuando: fecha(p) })).sort((a, b) => b.cuando.localeCompare(a.cuando));
+  const x = it.exports.find((e) => !e.en_curso);
+  if (!x) return [];
+  const f = fichaExport(it, x) || {};
+  return [{ id: it.id, nombre: t("Último montaje"), revision: archivoDe(x.ruta).replace(/\.mp4$/, ""), cuando: x.fecha,
+            motor: motorExport(it, x), videos: { [it.audio || "EN"]: x.ruta }, doc: f.doc, scripts: f.script ? [f.script] : [] }];
+}
+const ultimoMovimiento = (it) => [it.exports.find((e) => !e.en_curso)?.fecha, it.variantes[0]?.modificado]
+  .filter(Boolean).sort().pop() || it.creada || "";
+
+// Los montajes arrancan en negro: la miniatura muestra un cuadro de más adelante y, al darle
+// play, el video empieza desde el principio.
+function videoIntro(it, x, attrs = {}) {
+  const v = el("video", { preload: "metadata", playsinline: "", ...attrs,
+    src: `/api/intro_video?id=${encodeURIComponent(it.id)}&path=${encodeURIComponent(x.ruta)}` });
+  if (attrs.autoplay == null) {
+    let muestra = null;
+    v.addEventListener("loadedmetadata", () => { if (v.paused) v.currentTime = muestra = v.duration * .3; }, { once: true });
+    v.addEventListener("play", () => {
+      if (muestra != null && Math.abs(v.currentTime - muestra) < .5) v.currentTime = 0;
+    }, { once: true });
+  }
+  return v;
+}
+function miniatura(it, p) {
+  const x = p && Object.values(p.videos || {}).map((r) => exportDe(it, r)).find(Boolean);
+  return el("div", { class: "in-mini" }, x ? videoIntro(it, x, { muted: "", tabindex: "-1" })
+    : el("span", {}, t("Sin video todavía")));
+}
+
+// Los enlaces relativos de un .md apuntan a archivos del repo: los .md se abren en la pestaña
+// Documentos; el resto, en otra pestaña del navegador.
+function enlazarMd(nodo, rutaDoc, abrirDoc) {
+  for (const a of nodo.querySelectorAll("a[href]")) {
+    const h = a.getAttribute("href");
+    if (/^([a-z]+:|#|\/)/i.test(h)) continue;
+    let rel;
+    try { rel = decodeURIComponent(new URL(h, "http://x/" + encodeURI(rutaDoc)).pathname.slice(1)); } catch { continue; }
+    if (rel.endsWith(".md") && rel.startsWith("output/intros/")) {
+      a.removeAttribute("target");
+      a.addEventListener("click", (e) => { e.preventDefault(); abrirDoc(rel); });
+    }
+    a.setAttribute("href", verArchivo(rel));
+  }
+  return nodo;
+}
+
 async function vistaIntros() {
   pararPoll();
   const m = $("#main");
-  m.textContent = "";
   const r = await api("GET", "/api/intros");
-  if (r.error) return;
-  m.append(el("div", { class: "card" },
+  if (r.error || location.hash !== "#/intros") return;
+  m.textContent = "";
+  const nueva = el("div", { class: "card", hidden: "" }, el("h2", {}, t("Nueva intro")), formNuevaIntro(r.intros));
+  m.append(el("div", { class: "in-titulo" },
     el("h2", {}, t("Intros")),
-    el("div", { class: "sub", style: "margin-bottom:10px" },
-      t("Cada intro va por separado: su .blend vigente y sus variantes, sus documentos y scripts en output/intros/<id>/, y sus exports en BlenderProjects/exports/<id>/. Así se trabaja en varias en paralelo sin que se pisen. Registro: output/intros/intros.json.")),
-    el("details", {},
-      el("summary", { style: "cursor:pointer;font-weight:600;margin-bottom:8px" }, `+ ${t("Nueva intro")}`),
-      formNuevaIntro(r.intros))));
-  for (const it of r.intros) {
-    const ult = it.exports.find((x) => !x.en_curso);
-    m.append(el("div", { class: `card banda intro-tarjeta est-${it.estado.replace(/\s+/g, "-")}`,
-                         onclick: () => irA(`#/intros/${it.id}`) },
-      el("div", { class: "lec-cab" },
-        el("span", { class: "lec-id" }, it.id),
-        el("span", { class: "lec-titulo" }, it.nombre),
-        el("span", { class: "chip" }, t(it.estado)),
-        el("span", { class: "sp" }, el("button", { class: "primary" }, t("abrir →")))),
-      it.descripcion ? el("p", {}, it.descripcion) : null,
-      el("div", { class: "banda-datos" },
-        el("p", {}, `${t("Blender vigente")}: `, el("code", {}, it.blend_vigente || "—"),
-          ` · ${t("{n} variante(s)", { n: it.variantes.length })}`),
-        el("p", {}, `${t("Último export")}: `, ult ? `${ult.archivo} (${fechaCorta(ult.fecha)})` : "—")),
-      it.export_estado && it.export_estado.estado === "renderizando" ? barraExport(it.export_estado) : null));
+    el("button", { onclick: () => { nueva.hidden = !nueva.hidden; } }, `+ ${t("Nueva intro")}`)), nueva);
+
+  // Lo más reciente de todas las intros, arriba de todo.
+  const orden = [...r.intros].sort((a, b) =>
+    (a.estado === "descartada") - (b.estado === "descartada") || ultimoMovimiento(b).localeCompare(ultimoMovimiento(a)));
+  const candidatas = orden.filter((i) => i.estado !== "descartada")
+    .flatMap((it) => piezasDe(it).filter((p) => p.cuando && p.videos).map((p) => ({ it, p })))
+    .sort((a, b) => b.p.cuando.localeCompare(a.p.cuando));
+  if (candidatas.length) {
+    const { it, p } = candidatas[0];
+    m.append(el("section", { class: "in-ultimo", style: `--c:${colorIntro(r.intros, it)}` },
+      panelPieza(it, p, { abrirDoc: (ruta) => { docPedido = ruta; irA(`#/intros/${it.id}/docs`); },
+        antes: el("div", { class: "in-antetitulo" }, t("Lo último que se trabajó"), " · ", el("strong", {}, it.nombre)),
+        despues: el("button", { class: "primary", onclick: () => irA(`#/intros/${it.id}`) }, t("abrir {x} →", { x: it.nombre })) })));
   }
-  if (r.intros.some((x) => x.export_estado && x.export_estado.estado === "renderizando"))
-    pollIntro = setTimeout(() => { if (location.hash === "#/intros") vistaIntros(); }, 4000);
+
+  m.append(el("h3", { class: "in-sub" }, t("Todas las intros")));
+  const grilla = el("div", { class: "in-grilla" });
+  for (const it of orden) {
+    const ps = piezasDe(it);
+    grilla.append(el("a", { class: `in-tarjeta${it.estado === "descartada" ? " apagada" : ""}`, href: `#/intros/${it.id}`,
+                            style: `--c:${colorIntro(r.intros, it)}` },
+      miniatura(it, ps.find((p) => p.videos)),
+      el("div", { class: "in-cuerpo" },
+        el("div", { class: "in-cab" }, el("strong", {}, it.nombre), pastilla(it.estado)),
+        el("div", { class: "in-fecha" }, `${t("Último cambio")}: ${haceCuanto(ultimoMovimiento(it))}`),
+        it.descripcion ? el("p", { class: "in-desc" }, it.descripcion) : null,
+        (it.piezas || []).length ? el("ul", { class: "in-piezas" }, ps.map((p) =>
+          el("li", {}, el("span", {}, p.nombre, " ", el("small", {}, p.revision)), pastilla(p.estado)))) : null,
+        it.export_estado && it.export_estado.estado === "renderizando" ? barraExport(it.export_estado) : null)));
+  }
+  m.append(grilla);
+  if (r.intros.some((x) => x.export_estado && x.export_estado.estado === "renderizando")) {
+    // Solo se repinta si no hay un video en marcha ni un formulario abierto.
+    const seguir = () => {
+      if (location.hash !== "#/intros") return;
+      if (!nueva.hidden || [...m.querySelectorAll("video")].some((v) => !v.paused)) pollIntro = setTimeout(seguir, 4000);
+      else vistaIntros();
+    };
+    pollIntro = setTimeout(seguir, 4000);
+  }
 }
 
+// Una pieza con todo lo suyo: video EN/ES, estado, próximo paso y archivos relacionados.
+function panelPieza(it, p, { abrirDoc, antes, despues }) {
+  const opciones = [...Object.entries(p.videos || {}).map(([k, ruta]) => ({ k, ruta })),
+    ...Object.entries(p.fragmentos || {}).map(([k, ruta]) => ({ k: `${t("Fragmento")} ${k}`, ruta }))];
+  const marco = el("div", { class: "in-video" });
+  const selector = el("div", { class: "in-selector", role: "group" });
+  const elegir = (o, tocar) => {
+    const x = exportDe(it, o.ruta);
+    marco.textContent = "";
+    marco.append(x ? videoIntro(it, x, tocar ? { controls: "", autoplay: "" } : { controls: "" })
+      : el("span", {}, t("Archivo no disponible")));
+    selector.textContent = "";
+    selector.append(...opciones.map((q) => el("button", { "aria-pressed": String(q === o), title: archivoDe(q.ruta),
+      onclick: () => elegir(q, true) }, q.k)));
+    if (x) selector.append(el("button", { class: "in-finder", title: x.ruta,
+      onclick: () => abrirEnMac(it.id, "export", x.ruta) }, t("Mostrar en Finder")));
+  };
+  if (opciones.length) elegir(opciones[0], false);
+  else marco.append(el("span", {}, t("Sin video todavía")));
+
+  const rel = [
+    p.doc && [t("Notas"), "doc", p.doc], p.reproduccion && [t("Reconstruir"), "doc", p.reproduccion],
+    p.planos && [t("Planos"), "datos", p.planos], ...(p.scripts || []).map((s) => [t("Script"), "script", s]),
+  ].filter(Boolean);
+  const meta = [p.duracion != null ? minSeg(p.duracion) : null, p.motor, haceCuanto(p.cuando || p.fecha)];
+  return el("div", { class: "in-panel" },
+    el("div", {}, marco, selector),
+    el("div", { class: "in-info" }, antes || null,
+      el("div", { class: "in-cab" }, el("h3", {}, p.nombre), p.estado ? pastilla(p.estado) : null),
+      el("div", { class: "in-version" }, p.revision),
+      el("div", { class: "in-fecha" }, meta.filter(Boolean).join(" · ")),
+      p.proximo ? el("div", { class: "in-proximo" }, el("b", {}, t("Próximo paso")), p.proximo) : null,
+      rel.length ? el("div", { class: "in-rel" }, el("b", {}, t("Archivos relacionados")),
+        rel.map(([lbl, tipo, ruta]) => el("a", { href: verArchivo(ruta), target: "_blank", title: ruta,
+          onclick: (e) => { if (ruta.endsWith(".md")) { e.preventDefault(); abrirDoc(ruta); } } },
+          el("span", { class: `in-tipo t-${tipo}` }, lbl), el("span", {}, archivoDe(ruta))))) : null,
+      p.verificacion ? el("div", { class: "in-fecha" }, `✓ ${p.verificacion}`) : null,
+      despues ? el("div", {}, despues) : null));
+}
+
+// Documentos: índice a la izquierda (los del registro arriba, el resto por carpeta), lectura a la derecha.
 function visorDoc(it, rutas) {
-  const card = el("div", { class: "card" }, el("h2", {}, t("Documentos")));
-  const barraDocs = el("div", { class: "row", style: "margin-bottom:9px" });
+  const indice = el("nav", { class: "in-indice" });
   const barra = el("div", { class: "row", style: "margin-bottom:9px" });
   const cuerpo = el("div");
   const aviso = el("span", { class: "saved" });
-  let actual = rutas[0], md = "", modo = "render";
+  const nodo = el("div", { class: "card in-docs" }, indice, el("div", { class: "in-lectura" }, barra, cuerpo));
+  let actual = null, md = "", modo = "render";
+  // Hay decenas de README.md: el nombre útil es el de su carpeta.
+  const nombre = (p) => {
+    const partes = p.replace(it.carpeta + "/", "").split("/");
+    const f = partes.pop();
+    return f === "README.md" ? (partes.length ? partes.pop() : t("Ficha de la intro")) : f.replace(/\.md$/, "");
+  };
+  const enlace = (p) => el("button", { "data-doc": p, title: p, onclick: () => cargarDoc(p) }, nombre(p));
+  const principales = rutas.filter((p) => (it.docs || []).includes(p));
+  const grupos = new Map();
+  for (const p of rutas.filter((x) => !principales.includes(x))) {
+    const partes = p.replace(it.carpeta + "/", "").split("/");
+    const g = partes.length > 1 ? partes[0] : t("raíz");
+    grupos.set(g, [...(grupos.get(g) || []), p]);
+  }
+  if (principales.length) indice.append(el("b", {}, t("Principales")), ...principales.map(enlace));
+  for (const [g, ps] of grupos)
+    indice.append(el("details", {}, el("summary", {}, `${g} (${ps.length})`), ...ps.map(enlace)));
+
   const pintar = () => {
-    barraDocs.textContent = ""; barra.textContent = ""; cuerpo.textContent = "";
-    for (const p of rutas) barraDocs.append(el("button", { "aria-current": String(p === actual),
-      onclick: () => cargarDoc(p) }, p.split("/").pop()));
+    barra.textContent = ""; cuerpo.textContent = "";
+    for (const b of indice.querySelectorAll("button")) {
+      const es = b.dataset.doc === actual;
+      b.setAttribute("aria-current", String(es));
+      if (es && b.closest("details")) b.closest("details").open = true;
+    }
     const tab = (id, lbl) => el("button", { "aria-current": String(modo === id), onclick: () => { modo = id; pintar(); } }, lbl);
     barra.append(tab("render", t("Renderizado")), tab("texto", t("Texto")), tab("editar", t("Editar")),
-      el("code", { class: "sub" }, actual));
-    if (modo === "render") cuerpo.append(el("div", { class: "md-render", html: mdRender(md || t("*(vacía)*")) }));
+      el("code", { class: "in-ruta" }, actual));
+    if (modo === "render")
+      cuerpo.append(enlazarMd(el("div", { class: "md-render", html: mdRender(md || t("*(vacía)*")) }), actual, cargarDoc));
     else if (modo === "texto") cuerpo.append(el("pre", { class: "md" }, md));
     else {
       const ta = el("textarea", { style: "min-height:420px" });
@@ -2419,38 +2600,34 @@ function visorDoc(it, rutas) {
     if (r.error) return;
     actual = p; md = r.markdown; modo = "render"; aviso.textContent = ""; pintar();
   };
-  card.append(barraDocs, barra, cuerpo);
-  if (rutas.length) cargarDoc(actual); else cuerpo.append(el("div", { class: "sub" }, t("Sin documentos.")));
-  return { card, cargarDoc };
+  if (!rutas.length) cuerpo.append(el("div", { class: "sub" }, t("Sin documentos.")));
+  return { nodo, cargarDoc, abierto: () => actual };
 }
 
-async function vistaIntro(id) {
+let docPedido = null;      // documento que otra vista pidió abrir al entrar a la ficha
+const PESTANAS_INTRO = ["resumen", "videos", "blender", "docs", "archivos"];
+
+async function vistaIntro(id, pestana) {
   pararPoll();
   const m = $("#main");
   const r = await api("GET", "/api/intros");
-  if (r.error) return;
+  if (r.error || location.hash.split("/")[2] !== id) return;
   const it = r.intros.find((x) => x.id === id);
   m.textContent = "";
   if (!it) { m.append(el("div", { class: "card" }, t("No existe la intro {x}.", { x: id }))); return; }
-  const recargar = () => vistaIntro(id);
+  let activa = PESTANAS_INTRO.includes(pestana) ? pestana : "resumen";
+  const recargar = () => vistaIntro(id, activa);
+  const piezas = piezasDe(it);
 
   // ── cabecera y datos editables
-  const cab = el("div", { class: "card" });
+  const cab = el("div", { class: "in-encabezado" });
   const pintarCab = () => {
     cab.textContent = "";
-    cab.append(el("div", { class: "lec-cab" },
-      el("button", { onclick: () => irA("#/intros") }, t("← volver")),
-      el("span", { class: "lec-id" }, it.id),
-      el("span", { class: "lec-titulo" }, it.nombre),
-      el("span", { class: "chip" }, t(it.estado)),
-      el("span", { class: "sp" }, el("button", { onclick: editar }, t("editar")))),
-      it.descripcion ? el("p", {}, it.descripcion) : null,
-      el("p", { class: "sub" }, `${t("Se la nombra como")}: ${(it.alias || []).map((a) => `«${a}»`).join(", ")}`),
-      it.nota ? el("p", { class: "banda-notas" }, it.nota) : null,
-      el("div", { class: "row" },
-        el("button", { onclick: () => abrirEnMac(it.id, "repo") }, t("📁 carpeta del repo")),
-        el("button", { onclick: () => abrirEnMac(it.id, "carpeta_blender") }, t("📁 carpeta de Blender")),
-        el("button", { onclick: () => abrirEnMac(it.id, "exports") }, t("📁 carpeta de exports"))));
+    cab.append(
+      el("button", { onclick: () => irA("#/intros") }, `← ${t("Intros")}`),
+      el("h2", {}, it.nombre), pastilla(it.estado),
+      el("span", { class: "in-fecha" }, `${t("Último cambio")}: ${haceCuanto(ultimoMovimiento(it))}`),
+      el("button", { class: "sp", onclick: editar }, t("editar")));
   };
   const editar = () => {
     const i = {
@@ -2463,12 +2640,12 @@ async function vistaIntro(id) {
     for (const k of Object.keys(i)) i[k].value = k === "alias" ? (it.alias || []).join(", ") : (it[k] || "");
     const aviso = el("span", { class: "saved" });
     cab.textContent = "";
-    cab.append(el("div", { class: "banda-form" },
+    cab.append(el("div", { class: "banda-form", style: "flex:1" },
       el("div", { class: "campos" }, campo(t("Nombre"), i.nombre), campo(t("Estado"), i.estado),
         campo(t("Escena del montaje"), i.escena), campo(t("Idioma del audio"), i.audio),
         el("div", { class: "ancho2" }, campo(t("Alias (separados por comas)"), i.alias))),
       campo(t("Descripción"), i.descripcion), campo(t("Notas"), i.nota),
-      el("div", { class: "row" },
+      el("div", { class: "row", style: "margin-top:8px" },
         el("button", { class: "primary", onclick: async () => {
           const datos = Object.fromEntries(Object.entries(i).map(([k, n]) => [k, n.value]));
           const x = await api("PUT", "/api/intro", { id: it.id, datos });
@@ -2479,14 +2656,105 @@ async function vistaIntro(id) {
   };
   pintarCab();
 
-  // ── export
-  const cExp = el("div", { class: "card" }, el("h2", {}, t("Exportar")));
+  // ── documentos
+  const mds = [...new Set([...(it.docs || []), ...it.archivos.map((a) => a.path).filter((p) => p.endsWith(".md"))])];
+  const docs = visorDoc(it, mds);
+  const abrirDoc = (ruta) => { docs.cargarDoc(ruta); mostrar("docs"); window.scrollTo({ top: 0 }); };
+
+  // ── resumen: qué es lo último, qué sigue y qué archivos lo componen
+  const resumen = el("div");
+  if (it.descripcion) resumen.append(el("p", { class: "in-bajada" }, it.descripcion));
+  const conVideo = piezas.filter((p) => p.videos), sinVideo = piezas.filter((p) => !p.videos);
+  if (conVideo.length > 1) resumen.append(el("h3", { class: "in-sub" }, t("Última versión de cada pieza")));
+  for (const p of conVideo) resumen.append(el("section", { class: "in-ultimo" }, panelPieza(it, p, { abrirDoc })));
+  if (!piezas.length) resumen.append(el("div", { class: "card" }, t("Todavía no hay exports.")));
+  if (sinVideo.length) resumen.append(el("h3", { class: "in-sub" }, t("Sin montar todavía")),
+    el("div", { class: "card in-pendientes" }, sinVideo.map((p) => el("div", {},
+      el("strong", {}, p.nombre), pastilla(p.estado), el("span", { class: "in-fecha" }, p.proximo || ""),
+      p.doc ? el("button", { onclick: () => abrirDoc(p.doc) }, t("Notas")) : null))));
+  if (it.tablero) {
+    const ruta = `${it.carpeta}/${it.tablero}`;
+    const caja = el("div", { class: "card" }, el("h2", {}, t("Para retomar")));
+    resumen.append(caja);
+    api("GET", `/api/intro_doc?path=${encodeURIComponent(ruta)}`).then((d) => {
+      const seccion = ((d.markdown || "").split(/^## Para retomar\s*$/m)[1] || "").split(/^## /m)[0].trim();
+      const bloques = seccion.split(/\n\s*\n/).filter(Boolean);
+      const parte = (bs) => enlazarMd(el("div", { class: "in-md", html: mdRender(bs.join("\n\n")) }), ruta, abrirDoc);
+      if (bloques.length) caja.append(parte(bloques.slice(0, 1)));
+      if (bloques.length > 1) caja.append(el("details", {},
+        el("summary", {}, t("Entradas anteriores ({n})", { n: bloques.length - 1 })), parte(bloques.slice(1))));
+      caja.append(el("button", { style: "margin-top:8px", onclick: () => abrirDoc(ruta) }, t("Abrir el tablero completo")));
+    });
+  }
+  resumen.append(el("details", { class: "card" }, el("summary", {}, t("Datos y carpetas")),
+    it.nota ? el("p", { class: "banda-notas" }, it.nota) : null,
+    el("p", { class: "in-fecha" }, `${t("Se la nombra como")}: ${(it.alias || []).map((a) => `«${a}»`).join(", ")}`),
+    el("p", { class: "in-fecha" }, `${t("Scripts de montaje")}: `, el("code", {}, it.scripts_dir)),
+    el("div", { class: "row" },
+      el("button", { onclick: () => abrirEnMac(it.id, "repo") }, t("📁 carpeta del repo")),
+      el("button", { onclick: () => abrirEnMac(it.id, "carpeta_blender") }, t("📁 carpeta de Blender")),
+      el("button", { onclick: () => abrirEnMac(it.id, "exports") }, t("📁 carpeta de exports")))));
+
+  // ── videos: agrupados por entrega, la más nueva primero
+  const videos = el("div");
+  const reproductor = el("div", { class: "card in-repro", hidden: "" });
+  videos.append(reproductor);
+  const verExport = (x) => {
+    reproductor.hidden = false;
+    reproductor.textContent = "";
+    reproductor.append(el("div", { class: "in-cab" }, el("strong", {}, x.archivo),
+      el("button", { onclick: () => { reproductor.textContent = ""; reproductor.hidden = true; } }, t("cerrar"))),
+      videoIntro(it, x, { controls: "", autoplay: "" }));
+    reproductor.scrollIntoView({ behavior: "smooth", block: "center" });
+  };
+  const actuales = new Set(piezas.flatMap((p) => [...Object.values(p.videos || {}), ...Object.values(p.fragmentos || {})])
+    .map((ruta) => exportDe(it, ruta)).filter(Boolean));
+  const entregas = new Map();
+  for (const x of it.exports) {
+    const g = x.ruta.match(/\/revisiones\/([^/]+)\//)?.[1] || (x.anterior ? t("Otras revisiones") : t("Exports de Blender"));
+    entregas.set(g, [...(entregas.get(g) || []), x]);
+  }
+  const filaVideo = (x) => {
+    const f = fichaExport(it, x);
+    return el("div", { class: `intro-fila${actuales.has(x) ? " vigente" : ""}` },
+      el("div", {}, el("span", { class: "nombre" }, x.archivo),
+        actuales.has(x) ? el("span", { class: "in-ahora" }, t("Última versión")) : null,
+        f ? el("details", { class: "in-fecha" }, el("summary", {}, t("Origen del montaje")),
+          el("div", { style: "overflow-wrap:anywhere" }, f.origen),
+          f.verificacion ? el("div", {}, f.verificacion) : null,
+          f.script ? el("a", { target: "_blank", href: verArchivo(f.script) }, t("Ver script")) : null,
+          f.receta ? el("div", {}, el("code", {}, `/opt/anaconda3/bin/python3 scripts/reproducir_intro.py ${f.receta} --destino /tmp/${f.receta}-reconstruido`)) : null) : null),
+      el("span", { class: "in-fecha" }, `${motorExport(it, x)} · ${fechaCorta(x.fecha)} · ${x.mb} MB${x.en_curso ? " · " + t("renderizando") : ""}`),
+      el("span", { class: "sp" },
+        x.en_curso ? null : el("button", { onclick: () => verExport(x) }, t("▶ ver")),
+        el("button", { onclick: () => abrirEnMac(it.id, "export", x.ruta) }, "Finder")));
+  };
+  for (const [g, xs] of entregas) {
+    const pieza = (it.piezas || []).find((p) => p.id === g);
+    const vigente = xs.some((x) => actuales.has(x));
+    videos.append(el("details", { class: `card in-entrega${vigente ? " actual" : ""}`, ...(vigente ? { open: "" } : {}) },
+      el("summary", {}, el("strong", {}, pieza ? pieza.nombre : g), pieza ? el("code", {}, g) : null,
+        el("span", { class: "in-fecha" }, `${t("{n} video(s)", { n: xs.length })} · ${haceCuanto(xs[0].fecha)}`)),
+      ...(() => {
+        const nuevas = xs.filter((x) => actuales.has(x)), viejas = xs.filter((x) => !actuales.has(x));
+        if (!nuevas.length || !viejas.length) return xs.map(filaVideo);
+        return [...nuevas.map(filaVideo), el("details", { class: "in-mas" },
+          el("summary", {}, t("Versiones anteriores ({n})", { n: viejas.length })), viejas.map(filaVideo))];
+      })()));
+  }
+  if (!it.exports.length) videos.append(el("div", { class: "card" }, t("Todavía no hay exports.")));
+
+  // ── Blender: export y variantes
+  const blender = el("div");
+  const cExp = el("div", { class: "card" }, el("h2", {}, t((it.piezas || []).length ? "Exportar base de Blender" : "Exportar")));
   const selVar = el("select", {}, it.variantes.map((v) =>
     el("option", { value: v.archivo }, `${v.vigente ? "★ " : ""}${v.variante} · ${fechaCorta(v.modificado)}`)));
   const estadoBox = el("div");
   const renderando = it.export_estado && it.export_estado.estado === "renderizando";
+  if ((it.piezas || []).length) cExp.append(el("div", { class: "msg warn" },
+    t("El montaje y la aprobación de cada pieza se siguen por separado. El .blend de base no contiene las revisiones de FFmpeg.")));
   cExp.append(
-    el("div", { class: "sub", style: "margin-bottom:8px" },
+    el("div", { class: "in-fecha", style: "margin-bottom:8px" },
       t("Renderiza la escena del montaje sin abrir la interfaz de Blender y verifica duración, resolución y audio. El nombre lleva variante, idioma (según los subtítulos activos en el .blend) y fecha; nunca pisa un export anterior.")),
     el("div", { class: "row" }, selVar,
       el("button", { class: "primary", disabled: renderando || !it.variantes.length ? "" : null, onclick: async () => {
@@ -2500,30 +2768,8 @@ async function vistaIntro(id) {
     estadoBox);
   estadoBox.append(barraExport(it.export_estado));
 
-  // ── exports
-  const cExports = el("div", { class: "card" }, el("h2", {}, t("Exports ({n})", { n: it.exports.length })),
-    el("div", { class: "sub", style: "margin-bottom:8px" }, it.export_dir_abs));
-  const reproductor = el("div", { style: "margin-bottom:8px" });
-  cExports.append(reproductor);
-  for (const x of it.exports) {
-    cExports.append(el("div", { class: "intro-fila" },
-      el("span", { class: "nombre" }, x.archivo),
-      el("span", { class: "sub" }, `${fechaCorta(x.fecha)} · ${x.mb} MB${x.anterior ? " · " + t("carpeta anterior") : ""}${x.en_curso ? " · " + t("renderizando") : ""}`),
-      el("span", { class: "sp" },
-        x.en_curso ? null : el("button", { onclick: () => {
-          reproductor.textContent = "";
-          reproductor.append(el("div", { class: "sub" }, x.archivo),
-            el("video", { controls: "", autoplay: "", style: "width:100%;max-height:60vh;background:#000",
-              src: `/api/intro_video?id=${encodeURIComponent(it.id)}&path=${encodeURIComponent(x.ruta)}` }));
-          cExports.scrollIntoView({ behavior: "smooth", block: "start" });
-        } }, t("▶ ver")),
-        el("button", { onclick: () => abrirEnMac(it.id, "export", x.ruta) }, t("Finder")))));
-  }
-  if (!it.exports.length) cExports.append(el("div", { class: "sub" }, t("Todavía no hay exports.")));
-
-  // ── variantes
   const cVar = el("div", { class: "card" }, el("h2", {}, t("Variantes en Blender ({n})", { n: it.variantes.length })),
-    el("div", { class: "sub", style: "margin-bottom:8px" }, it.blend_dir_abs));
+    el("div", { class: "in-fecha", style: "margin-bottom:8px" }, it.blend_dir_abs));
   const nomVar = el("input", { type: "text", placeholder: t("nombre de la variante nueva") });
   const avisoVar = el("span", { class: "saved" });
   cVar.append(el("div", { class: "row", style: "margin-bottom:8px" }, nomVar,
@@ -2533,44 +2779,91 @@ async function vistaIntro(id) {
       if (x.error) { avisoVar.style.color = "var(--critical)"; avisoVar.textContent = x.error; return; }
       recargar();
     } }, t("+ nueva variante desde la vigente")), avisoVar));
-  for (const v of it.variantes) {
-    cVar.append(el("div", { class: `intro-fila${v.vigente ? " vigente" : ""}` },
-      el("span", { class: "nombre" }, `${v.vigente ? "★ " : ""}${v.variante}`),
-      el("span", { class: "sub" }, `${fechaCorta(v.modificado)} · ${v.archivo}`),
-      el("span", { class: "sp" },
-        v.vigente ? el("span", { class: "chip" }, t("vigente")) : el("button", { onclick: async () => {
-          const x = await api("PUT", "/api/intro_vigente", { id: it.id, archivo: v.archivo });
-          if (!x.error) recargar();
-        } }, t("marcar vigente")),
-        el("button", { onclick: () => abrirEnMac(it.id, "blend", v.archivo) }, t("abrir en Blender")))));
-  }
+  const filaVar = (v) => el("div", { class: `intro-fila${v.vigente ? " vigente" : ""}` },
+    el("div", {}, el("span", { class: "nombre" }, v.variante),
+      v.vigente ? el("span", { class: "in-ahora" }, t("vigente")) : null),
+    el("span", { class: "in-fecha" }, `${fechaCorta(v.modificado)} · ${v.archivo}`),
+    el("span", { class: "sp" },
+      v.vigente ? null : el("button", { onclick: async () => {
+        const x = await api("PUT", "/api/intro_vigente", { id: it.id, archivo: v.archivo });
+        if (!x.error) recargar();
+      } }, t("marcar vigente")),
+      el("button", { onclick: () => abrirEnMac(it.id, "blend", v.archivo) }, t("abrir en Blender"))));
+  const viejas = it.variantes.filter((v) => !v.vigente);
+  cVar.append(...it.variantes.filter((v) => v.vigente).map(filaVar));
+  if (viejas.length) cVar.append(el("details", { class: "in-mas" },
+    el("summary", {}, t("Otras variantes ({n})", { n: viejas.length })), viejas.map(filaVar)));
   if (!it.variantes.length) cVar.append(el("div", { class: "sub" },
     t("Sin .blend todavía. Guardá el primero en la carpeta de Blender y marcalo vigente.")));
+  blender.append(cExp, cVar);
 
-  // ── documentos y carpeta
-  const mds = [...new Set([...(it.docs || []), ...it.archivos.map((a) => a.path).filter((p) => p.endsWith(".md"))])];
-  const docs = visorDoc(it, mds);
-  const cArch = el("div", { class: "card" }, el("h2", {}, t("Carpeta {x}", { x: it.carpeta })));
-  for (const a of it.archivos) {
-    cArch.append(el("div", { class: "intro-fila" },
-      a.path.endsWith(".md")
-        ? el("a", { href: "javascript:void 0", onclick: () => { docs.cargarDoc(a.path); docs.card.scrollIntoView({ behavior: "smooth" }); } }, a.path)
-        : el("a", { href: `/file?path=${encodeURIComponent(a.path)}`, target: "_blank" }, a.path),
-      el("span", { class: "sub" }, `${a.kb} KB`)));
+  // ── archivos: por carpeta. Una intro puede tener miles, así que cada carpeta se llena al abrirla.
+  const archivos = el("div", { class: "card" });
+  const buscar = el("input", { type: "search", class: "in-buscar", placeholder: t("Buscar por nombre o carpeta…") });
+  const lista = el("div");
+  const filaArch = (a, base) => el("div", { class: "in-arch" },
+    el("a", { href: verArchivo(a.path), target: "_blank", title: a.path,
+      onclick: (e) => { if (a.path.endsWith(".md")) { e.preventDefault(); abrirDoc(a.path); } } }, a.path.slice(base.length + 1)),
+    el("span", { class: "in-fecha" }, a.kb > 1024 ? `${(a.kb / 1024).toFixed(1)} MB` : `${a.kb} KB`));
+  const TOPE = 200;
+  const carpeta = (nombre, ruta, xs) => {
+    const d = el("details", { class: "in-carpeta" },
+      el("summary", {}, `📁 ${nombre}`, el("span", { class: "in-fecha" }, t("{n} archivo(s)", { n: xs.length }))));
+    d.addEventListener("toggle", () => { if (d.open && d.children.length === 1) d.append(arbol(xs, ruta)); });
+    return d;
+  };
+  const arbol = (xs, base) => {
+    const caja = el("div", { class: "in-rama" }), subs = new Map(), sueltos = [];
+    for (const a of xs) {
+      const resto = a.path.slice(base.length + 1).split("/");
+      if (resto.length > 1) subs.set(resto[0], [...(subs.get(resto[0]) || []), a]);
+      else sueltos.push(a);
+    }
+    for (const [n, ys] of subs) caja.append(carpeta(n, `${base}/${n}`, ys));
+    caja.append(...sueltos.map((a) => filaArch(a, base)));
+    return caja;
+  };
+  const pintarArch = () => {
+    const q = buscar.value.trim().toLowerCase();
+    lista.textContent = "";
+    if (!q) { lista.append(arbol(it.archivos, it.carpeta)); return; }
+    const xs = it.archivos.filter((a) => a.path.slice(it.carpeta.length).toLowerCase().includes(q));
+    lista.append(el("div", { class: "in-fecha" }, t("{n} archivo(s)", { n: xs.length }) +
+      (xs.length > TOPE ? " · " + t("se muestran los primeros {n}", { n: TOPE }) : "")),
+      ...xs.slice(0, TOPE).map((a) => filaArch(a, it.carpeta)));
+  };
+  buscar.addEventListener("input", pintarArch);
+  archivos.append(el("div", { class: "row", style: "margin-bottom:8px" }, buscar, el("code", { class: "in-ruta" }, it.carpeta)), lista);
+  pintarArch();
+
+  // ── pestañas
+  const paneles = { resumen, videos, blender, docs: docs.nodo, archivos };
+  const rotulos = { resumen: t("Resumen"), videos: `${t("Videos")} · ${it.exports.length}`, blender: `Blender · ${it.variantes.length}`,
+    docs: `${t("Documentos")} · ${mds.length}`, archivos: `${t("Archivos")} · ${it.archivos.length}` };
+  const tira = el("div", { class: "in-pestanas" }, PESTANAS_INTRO.map((k) =>
+    el("button", { "data-p": k, onclick: () => mostrar(k) }, rotulos[k])));
+  function mostrar(k) {
+    activa = k;
+    for (const [n, nodo] of Object.entries(paneles)) {
+      nodo.hidden = n !== k;
+      if (n !== k) for (const v of nodo.querySelectorAll("video")) v.pause();
+    }
+    for (const b of tira.children) b.setAttribute("aria-current", String(b.dataset.p === k));
+    if (k === "docs" && !docs.abierto() && mds.length && !docPedido) docs.cargarDoc(mds[0]);
+    // Sin sumar historial: «atrás» vuelve a la portada, no a la pestaña anterior.
+    history.replaceState(null, "", `#/intros/${id}${k === "resumen" ? "" : "/" + k}`);
   }
-  cArch.append(el("div", { class: "sub", style: "margin-top:8px" },
-    `${t("Scripts de montaje")}: ${it.scripts_dir}`));
-
-  m.append(cab, el("div", { class: "det" },
-    el("div", {}, cExp, cExports, cVar),
-    el("div", {}, docs.card, cArch)));
+  m.append(el("div", { class: "in-ficha", style: `--c:${colorIntro(r.intros, it)}` }, cab, tira, ...Object.values(paneles)));
+  mostrar(activa);
+  if (docPedido) { const d = docPedido; docPedido = null; abrirDoc(d); }
 
   if (renderando) {
+    const aca = () => location.hash.split("/")[2] === id;
     const seguir = async () => {
-      if (location.hash !== `#/intros/${id}`) return;
+      if (!aca()) return;
       const x = await api("GET", "/api/intros");
       const y = x.intros && x.intros.find((z) => z.id === id);
-      if (!y) return;
+      if (!y || !aca()) return;
       if (!y.export_estado || y.export_estado.estado !== "renderizando") return recargar();
       estadoBox.textContent = ""; estadoBox.append(barraExport(y.export_estado));
       pollIntro = setTimeout(seguir, 3000);
@@ -2860,7 +3153,7 @@ async function vistaReproductor(aviso) {
 //   #/lecciones
 //   #/bandas
 //   #/canciones
-//   #/intros  ·  #/intros/v2
+//   #/intros  ·  #/intros/v2  ·  #/intros/v2/videos (blender, docs, archivos)
 //   #/reproductor
 
 const irA = (hash) => {
@@ -2894,7 +3187,7 @@ function ruta() {
   if (p[0] === "bandas") { marcar("bandas"); return vistaBandas(); }
   if (p[0] === "canciones") { marcar("canciones"); return vistaCanciones(); }
   if (p[0] === "reproductor") { marcar("reproductor"); return vistaReproductor(); }
-  if (p[0] === "intros") { marcar("intros"); return p[1] ? vistaIntro(p[1]) : vistaIntros(); }
+  if (p[0] === "intros") { marcar("intros"); return p[1] ? vistaIntro(p[1], p[2]) : vistaIntros(); }
   pararPoll();
   marcar("panel");
   return panel();
