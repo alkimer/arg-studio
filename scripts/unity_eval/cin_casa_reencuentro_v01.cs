@@ -101,6 +101,18 @@ System.Func<AC.Marker, bool, AC.ActionTeleport> Llevar = (m, camara) => {
   var a = UnityEngine.ScriptableObject.CreateInstance<AC.ActionTeleport>(); a.isPlayer = true; a.teleporter = m; a.snapCamera = camara; a.copyRotation = false; return a; };
 System.Func<AC.RenderLock, AC.ActionCharRender> Escala = lk => {
   var a = UnityEngine.ScriptableObject.CreateInstance<AC.ActionCharRender>(); a.isPlayer = true; a.renderLock_scale = lk; a.scale = 145; return a; };
+// cámara fija de cerca para el final: 2,2× sobre los dos; la cara de Kelin en la tele queda fuera
+AC.GameCamera2D general = null, cerca = null;
+foreach (var x in UnityEngine.Object.FindObjectsByType<AC.GameCamera2D>(UnityEngine.FindObjectsInactive.Include)) { if (x.name == "NavCam") general = x; if (x.name == "Cam reencuentro cerca") cerca = x; }
+if (general == null) return sb + "falta NavCam";
+if (cerca == null) {
+  var gc = UnityEngine.Object.Instantiate(general.gameObject, general.transform.parent); gc.name = "Cam reencuentro cerca"; cerca = gc.GetComponent<AC.GameCamera2D>();
+  foreach (var cid in gc.GetComponents<AC.ConstantID>()) { cid.constantID = 0; cid.AssignInitialValue(true); } }
+cerca.lockHorizontal = cerca.lockVertical = true; cerca.targetIsPlayer = false; cerca.target = null;
+cerca.transform.position = new UnityEngine.Vector3(1.3f, -0.45f, general.transform.position.z);
+cerca.GetComponent<UnityEngine.Camera>().orthographicSize = general.GetComponent<UnityEngine.Camera>().orthographicSize / 2.2f;
+System.Func<AC._Camera, float, AC.ActionCamera> Camara = (cam, t) => {
+  var a = UnityEngine.ScriptableObject.CreateInstance<AC.ActionCamera>(); a.linkedCamera = cam; a.transitionTime = t; a.moveMethod = AC.MoveMethod.Smooth; return a; };
 // 1. a oscuras: Cristian recién entrado, mirando a Papá; Wipi ya girada hacia él
 A(Fundido(AC.FadeType.fadeOut, true, 0f), true);
 A(Anim(wipi, "WipiGiradaIzqIdle"), false);
@@ -150,14 +162,24 @@ A(Anim(wipi, "WipiNoHardFeelings"), false);
 A(Esperar(69f / 24f), true);
 A(Anim(null, "Abrazo_DR"), false);
 A(Anim(wipi, "WipiMacetaAbrazo"), false);   // Wipi queda solo como maceta detrás del abrazo: su sombra sigue
-// 5. el fundido a negro arranca en el último 1,2 s del abrazo y «This time, I'm coming with you» entra a mitad del
-//    fundido (la cara de Wipi está tapada por el brazo de Cristian: no se ve una boca quieta hablando, ni queda el
-//    último cuadro del abrazo congelado); vuelve el juego con Cristian parado al lado de Wipi
-A(Esperar(121f / 24f - 1.2f), true);
-A(Fundido(AC.FadeType.fadeOut, false, 1.2f), false);
-A(Esperar(0.6f), true);
-A(Habla(wipi, lConVos, "Esta vez voy con vos.", false), false);
-A(Esperar(dConVos + 0.5f), true);
+// 5. 25/12 (Marco): «¿no es mejor que se acerque a ellos la cámara y le diga eso mirándolo?». La cámara se acerca durante el
+//    abrazo, se separan (cuadros 73→0 del abrazo; el 0 es el del bucle en cuclillas), Wipi se lo dice mirándolo, Cristian
+//    le sostiene la mirada y recién ahí funde a negro. Clips: scripts/unity_eval/importar_final_reencuentro_v01.cs
+A(Esperar(1.5f), true);
+A(Camara(cerca, 6f), false);
+A(Esperar(121f / 24f - 1.5f), true);
+A(Anim(null, "Abrazo_DR_Soltar"), false);
+A(Anim(wipi, "WipiMacetaSoltar"), false);
+A(Esperar(74f / 24f), true);
+A(Anim(null, "Cuclillas_DR"), false);
+A(Habla(wipi, lConVos, "Esta vez voy con vos.", false), false);   // el audio trae 0,69 s de silencio antes de la voz
+A(Anim(wipi, "WipiMeVoyConVos"), false);
+A(Esperar(70f / 24f), true);
+A(Anim(wipi, "WipiGiradaIzqIdle"), false);
+A(Esperar(0.9f), true);
+A(Fundido(AC.FadeType.fadeOut, false, 1.2f), true);
+A(Esperar(0.3f), true);
+A(Camara(general, 0f), true);
 A(Idle(null), true);
 A(Idle(wipi), true);
 A(Escala(AC.RenderLock.Release), true);

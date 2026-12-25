@@ -115,7 +115,7 @@ El bidón de la vereda se puede agarrar antes de entrar (ver paso 12). En ese ca
 
 📗 **El beat** (autor, 26 de noviembre de 2026): Wipi cree que a Cristian también lo tomó el Evento. En la charla se da cuenta de que no, y se alegra. Recién ahí Cristian le cuenta que es una larga historia, que tiene que recuperar a su vieja banda y que necesita instrumentos.
 
-> **Wipi** — Mirá quién volvió. El que se fue y me dejó acá… Igual sin rencores. ¡ALL GREEN! 📗
+> ~~**Wipi** — Mirá quién volvió. El que se fue y me dejó acá… Igual sin rencores. ¡ALL GREEN!~~ *(sacada, 2026-12-25)*
 >
 > **Wipi**, bajando el humo — Aunque… vos también venís con el bocho lavado, ¿no? Como todos. A ver, decime: ¿quién es Kelin Duma?
 

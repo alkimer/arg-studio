@@ -1,6 +1,6 @@
 # cin_casa_reencuentro — primer ingreso a la casa de los padres (Unity, en tiempo real, 2026-12-23)
 
-🟡 Propuesto, para que Marco lo revise en Unity.
+✅ v05 aprobada por Marco sobre el video (25/12/2026).
 
 Pedido de Marco (23/12/2026): «una animación más larga que se va a usar en el juego la primera vez que entra a la casa de
 sus padres: entra, saluda a su papá que está sentado (ya intenté hacer este video con Flow pero quedó mal, así que hacelo
@@ -10,11 +10,11 @@ con animación en Unity como hiciste este último abrazo) y luego se acerca a Wi
 Decisiones de Marco (23/12):
 - Saludo simple a Papá: «Hey, Dad!» y Papá contesta sin sacar la vista de la tele. Sin abrazo, sin clip de Kling.
 - Van todas las líneas, también «This time, I'm coming with you».
-- Final: fundido a negro y vuelve el juego con Cristian parado.
+- ~~Final: fundido a negro con la última línea encima.~~ Desde el 25/12 (v05): la cámara se acerca, se separan, Wipi lo dice mirándolo y recién ahí funde a negro.
 - Cutscene en tiempo real, no video.
 - La versión del mashup es el corte corto: `reencuentro-juego-corto-v07.mp4` (antes v06), ver `output/intros/mashup/`.
 
-## Qué pasa (≈ 39 s, v04)
+## Qué pasa (≈ 44,6 s, v05)
 
 | t | Cristian | Papá | Wipi |
 |---|---|---|---|
@@ -25,8 +25,12 @@ Decisiones de Marco (23/12):
 | 16,7 | levanta la cabeza hacia ella | | (v04: el cuerpo se mueve de corrido y solo se sincroniza la boca) arranca el reclamo: «You moved to Bahía Blanca. You took your guitars. You even took the extension cord. And you left me here.» |
 | 26,2 | la mira | | «No hard feelings! All green, bro!» |
 | 29,1 | el abrazo, 0,3 s después de la voz | | |
-| 33,0 | funde a negro; «This time, I'm coming with you.» entra a mitad del fundido | | |
-| 37,6 | vuelve el juego: Cristian parado al lado de Wipi | | Wipi normal; arranca su bucle de fumar |
+| 31,0 | la cámara se acerca a los dos, 6 s, hasta 2,2× | | |
+| 34,6 | se separan (el abrazo al revés, cuadros 73→0) y quedan mirándose | | |
+| 37,7 | en cuclillas, la mira | | «This time, I'm coming with you.», mirándolo, con la boca sincronizada (`WipiMeVoyConVos`) |
+| 40,6 | le sostiene la mirada 0,9 s | | |
+| 41,5 | funde a negro, ya sin voz | | |
+| 43,1 | vuelve el juego con la cámara general: Cristian parado al lado de Wipi | | Wipi normal; arranca su bucle de fumar |
 
 ## En Unity
 - Cutscene «Reencuentro en casa: primera vez» en `_Cutscenes` de CasaPadresCristianInterior. La arma
@@ -64,7 +68,20 @@ Decisiones de Marco (23/12):
 
 ## Revisión
 
-### v04, 23/12/2026: `grabacion/reencuentro-casa-v04.mp4` (39,0 s)
+### v05, 25/12/2026: `grabacion/reencuentro-casa-v05.mp4` (44,6 s) · ✅ aprobada por Marco (25/12)
+Marco: «luego de abrazar a Wipi se pone la pantalla en negro y le dice "This time I am coming with you", ¿no es mejor que
+se acerque a ellos la cámara y le diga eso mirándolo?».
+- Cámara `Cam reencuentro cerca` (GameCamera2D fija, copia de NavCam) a 2,2×; la cara de Kelin en la tele queda fuera. Con
+  1,6× la tele competía con ellos.
+- Separación sin gasto: `Abrazo_DR_Soltar` y `WipiMacetaSoltar`, cuadros 73→0 del abrazo. Boca: `lipsync_wipi_v03.py`
+  (70 cuadros). Los importa `scripts/unity_eval/importar_final_reencuentro_v01.cs`.
+- Sprites limpiados para verlos de cerca, sobre los mismos archivos: borde violeta del abrazo
+  (`borde_violeta_abrazo_v01.py`) y puntitos claros por alfa casi nulo (`borde_transparente_v01.py`), los dos en
+  `output/intros/mashup/scripts/`.
+- `verificar_bocas_v01.py`: 0 problemas; la línea nueva, 0,86. Lo anterior al abrazo no cambió.
+- Sin subtítulos en la grabación: los pone AC en el juego.
+
+### v04 (superada por la v05), 23/12/2026: `grabacion/reencuentro-casa-v04.mp4` (39,0 s)
 Corrección de Marco a la v03: «Wipi al hablar hace como unos movimientos epilépticos con las manos ramas… ¿no podés
 sincronizar la boca nomás, pero que el cuerpo se mueva natural?».
 - **Causa:** el lipsync v02 (`output/intros/mashup/scripts/lipsync_wipi_v02.py`) elegía cuadros enteros del bucle de
@@ -143,6 +160,6 @@ Verificado antes de entregar:
   abriendo la boca sin hablar. La revisión de la v01 no midió las bocas: por eso existe `verificar_bocas_v01.py`.
 
 ## Pendiente
-- Que Marco lo pruebe en Unity y guarde la escena.
-- La primera charla con Wipi («Wipi: Hablar», línea 372) sigue abriendo con «Mirá quién volvió. El que se fue y me dejó
-  acá… Igual sin rencores. ¡ALL GREEN!», que ahora repite lo que se dice en la cutscene. No se tocó.
+- Ver en Play los subtítulos con la cámara cerca.
+- ✅ 25/12: la primera charla con Wipi («Wipi: Hablar») ya no abre con «Mirá quién volvió…» (línea 372), que repetía la
+  cinemática. Arranca por el traje roto (`scripts/unity_eval/wipi_primera_charla_sin_saludo_v01.cs`).

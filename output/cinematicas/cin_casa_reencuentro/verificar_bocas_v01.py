@@ -80,7 +80,7 @@ class Bocas:
     def wipi(self, s):
         if s in self.w:
             return float(self.w[s])
-        if s.startswith(("wipi_te_fuiste_v03_", "wipi_no_hard_feelings_v03_")):
+        if s.startswith(("wipi_te_fuiste_v03_", "wipi_no_hard_feelings_v03_", "wipi_me_voy_con_vos_v03_")):
             # 23/12 (4): lipsync v03 (cuerpo en ida y vuelta, boca pegada); se mide la boca del cuadro compuesto
             if s not in self.cache:
                 im = np.asarray(Image.open(SP / s.rsplit("_", 1)[0] / f"{s}.png").convert("RGBA")).astype(np.float32)

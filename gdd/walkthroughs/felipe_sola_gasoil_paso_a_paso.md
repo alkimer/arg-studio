@@ -32,7 +32,7 @@
 ## Living
 
 7. Al entrar: Papá mira a Kelin Duma en la tele, Wipi en su maceta (Papá está tan hipnotizado con la tele que ni registra el traje roto de Cristian).
-8. `Hablar` con Wipi. 📗 — **Wipi:** *«Mirá quién volvió. El que se fue y me dejó acá… Igual sin rencores. ¡ALL GREEN!»* y repara enseguida en su aspecto: *«¿Y ese traje todo roto, hermano? ¿De dónde venís?»* *(autor, 2026-12-13; ~~«¿Y ese traje roto y con manchas de sangre?…»~~)* — **Cristian:** *«Me cayó un piano encima. Gajes del oficio.»*
+8. `Hablar` con Wipi. 📗 — **Wipi:** ~~«Mirá quién volvió. El que se fue y me dejó acá… Igual sin rencores. ¡ALL GREEN!»~~ *(sacada por el autor, 2026-12-25: repetía la cinemática del reencuentro)* repara en su aspecto: *«¿Y ese traje todo roto, hermano? ¿De dónde venís?»* *(autor, 2026-12-13; ~~«¿Y ese traje roto y con manchas de sangre?…»~~)* — **Cristian:** *«Me cayó un piano encima. Gajes del oficio.»*
    Wipi cree que a Cristian también le borró la memoria el Evento y lo prueba: 📗 *«Tranqui, peor está el mundo: el Evento les borró la memoria a todos. Por las dudas, una prueba: ¿cuántos guitarristas hacen falta para cambiar una lamparita?»* *(autor, 2026-11-30: sin «Che» y sin Charly García, que es muy local; la prueba tiene que entenderse en cualquier país.)*
 9. **Cristian:** 📗 *«Cinco. Uno la cambia y los otros cuatro dicen que ellos la hubieran cambiado mejor.»*
    **Wipi:** 📗 *«¡Humo blanco, hermano! Listo, sos vos: acá ya nadie se acuerda de un solo músico.»* / *«En esta casa fui el único que se acordaba de la música. Casi pierdo la cordura escuchando a Kelin las 24 horas del día. Pensé que me quedaba solo para siempre con tu papá y la tele.»* *(autor, 2026-12-13)* *(Acá se tacha el paso 1 de la servilleta, `ServilletaPaso1`.)*

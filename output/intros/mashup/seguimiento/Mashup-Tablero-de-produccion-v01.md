@@ -2,6 +2,10 @@
 
 ## Para retomar
 
+**25/12/2026 · ChatGPT · trailer-candidato-3 v03 · En revisión por Marco.** [Inglés](../revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4) · [Español](../revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4) · 129,125 s. Revisar desde 01:25 el corte directo de la placa a la pregunta de Cristian. En Unity se actualizaron la opción 621 y la frase 602 en ambos idiomas. Steam sigue igual.
+
+**25/12/2026 · ChatGPT · trailer-candidato-3 v02 · En revisión por Marco.** [Inglés](../revisiones/trailer-candidato-3/trailer-candidato-3-v02.mp4) · [Español](../revisiones/trailer-candidato-3/trailer-candidato-3-ES-v02.mp4) · 135,67 s. Revisar desde 00:46 el corte directo de la camilla al rayo en 00:47,83. Se quitaron 7 s y se mantuvo la canción continua hasta el chofer. Steam conserva su montaje y sus fuentes.
+
 **24/12/2026 · ChatGPT · Español subtitulado · En revisión por Marco.** [steam-candidato-4-ES · 75 s](../revisiones/steam-candidato-4/steam-candidato-4-ES.mp4) y [trailer-candidato-3-ES · 142,67 s](../revisiones/trailer-candidato-3/trailer-candidato-3-ES.mp4). Cada versión conserva el audio y la duración de su corte en inglés. Revisar la lectura del hackeo al inicio de Steam sin sonido.
 
 **24/12/2026 · ChatGPT · [steam-candidato-4](../revisiones/steam-candidato-4/steam-candidato-4.mp4) · Inglés · 75 s · En revisión.** Marco revisa si se entiende el hackeo en los primeros ocho segundos sin sonido. [Planos y mezcla](../revisiones/steam-candidato-4/README.md). El largo queda como [trailer-candidato-3](../revisiones/trailer-candidato-3/README.md). teaser-candidato-1 y microtrailer-candidato-1 tienen nombre reservado.
@@ -181,6 +185,8 @@
 
 | Paso | Estado | Resultado |
 |---|---|---|
+| trailer-candidato-3 v03 | En revisión | [Pregunta directa a Jim y Frames](../revisiones/trailer-candidato-3/README.md) · 129,125 s. |
+| trailer-candidato-3 v02 | Versión anterior | [Camilla y rayo en ambos idiomas](../revisiones/trailer-candidato-3/README.md) · 135,67 s. |
 | steam-candidato-4 | En revisión | 75 s en inglés y en español subtitulado. Rayo al inicio y Wipi al final. |
 | Nombres de las cuatro piezas | Hecho | [Índice de versiones](../README.md). Teaser y microtráiler pendientes de montaje. |
 | Análisis de EN v04 | Hecho | Diagnóstico de ritmo, sonido y claridad para jugadores nuevos. Escenarios hipotéticos sin datos de audiencia. |
@@ -203,6 +209,10 @@
 | 04 · Rehacer tomas | En curso | tomas-borrador-04.md |
 
 ## Decisiones vigentes
+
+- En el tráiler largo, después de la placa de reunir a la banda, pasar directamente a «¿Se acuerdan de nuestra banda, La Babosa?». Mantener la respuesta de Jim.
+
+- En el tráiler largo, pasar de Cristian levantándose al disparo contra el parlante. Omitir la selección del tema en el MP3.
 
 - El sufijo -ES identifica las versiones subtituladas con placas, interfaz y diálogo con la banda en español. Se conservan el arte inicial COMING SOON del largo, la TV de Kelin Duma, los botones del intercomunicador y #SAVETHEMUSIC.
 
@@ -236,6 +246,10 @@
 - [Lista de tomas](tomas-borrador-04.md)
 
 ## Historial de cambios
+
+- 25/12/2026 · ChatGPT · [Corte v03](../revisiones/trailer-candidato-3/planos-v03.csv). Se eliminaron 157 cuadros en el taller y se actualizaron pregunta y opción de diálogo en Unity en español e inglés.
+
+- 25/12/2026 · ChatGPT · [Corte v02 del tráiler largo](../revisiones/trailer-candidato-3/planos-v02.csv) en inglés y español. Se ajustó la entrada del chofer y se verificó la sincronía del cierre.
 
 - 24/12/2026 · ChatGPT · Se exportó Steam en español con subtítulos ajustados para G1 y Hendrix. Se verificó el largo ES v06 y la coincidencia de las pistas de audio de ambos cortes con sus originales en inglés.
 

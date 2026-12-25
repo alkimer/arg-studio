@@ -49,7 +49,7 @@
 
 | # | Opción | Aparece cuando | Al elegirla |
 |---|---|---|---|
-| 1 | ¿Se acuerdan de La Babosa? | siempre | — |
+| 1 | ¿Se acuerdan de nuestra banda, La Babosa? | siempre | — |
 | 2 | ¿Eso de abajo de la pata es una bomba? | NO `BombaDeJimCambiada` y NO `JimVioBomba` y NO `SabeDelCombustibleAmbulancia` (lo prende *Jim y Frames: Hablar*); se apaga en Jim y Frames: Hablar, Opción Jim: la bomba | `JimVioBomba` = sí; apaga opción 2 *(si `JimVioBomba`)* |
 | 3 | Jim, necesito esa bomba. | NO `BombaDeJimCambiada` y NO `JimPidioCalza` y `SabeDelCombustibleAmbulancia` (lo prende *Jim y Frames: Hablar*); se apaga en Jim y Frames: Hablar, Opción Jim: necesito la bomba | `JimPidioCalza` = sí; apaga opción 3 *(si `JimPidioCalza`)* |
 | 4 | ¿Y el teléfono de la vereda? | siempre | — |

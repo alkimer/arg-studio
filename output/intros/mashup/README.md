@@ -1,11 +1,11 @@
 # Mashup (`mashup`)
 
-**Piezas vigentes · 24/12/2026** · Inglés por defecto. Cada formato tiene su propia carpeta y numeración.
+**Piezas vigentes · 25/12/2026** · Inglés por defecto. Cada formato tiene su propia carpeta y numeración.
 
 | Pieza | Archivo o estado |
 |---|---|
 | steam-candidato-4 | [Inglés · 75 s](revisiones/steam-candidato-4/steam-candidato-4.mp4) · [Español](revisiones/steam-candidato-4/steam-candidato-4-ES.mp4) · [Montaje](revisiones/steam-candidato-4/README.md) |
-| trailer-candidato-3 | [Inglés · 142,67 s](revisiones/trailer-candidato-3/trailer-candidato-3.mp4) · [Español](revisiones/trailer-candidato-3/trailer-candidato-3-ES.mp4) |
+| trailer-candidato-3 | [Inglés v03 · 129,13 s](revisiones/trailer-candidato-3/trailer-candidato-3-v03.mp4) · [Español v03](revisiones/trailer-candidato-3/trailer-candidato-3-ES-v03.mp4) · [Montaje](revisiones/trailer-candidato-3/README.md) |
 | teaser-candidato-1 | [Nombre reservado](revisiones/teaser-candidato-1/README.md) |
 | microtrailer-candidato-1 | [Nombre reservado](revisiones/microtrailer-candidato-1/README.md) |
 
