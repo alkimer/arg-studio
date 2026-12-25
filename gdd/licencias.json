@@ -221,6 +221,78 @@
       "alerta": null,
       "nota": "Regenerados el 2026-12-14 con la cuenta ya en plan Starter (mismos prompts, eleven_text_to_sound_v3). Las tomas del plan gratis se descartaron: según el centro de ayuda de ElevenLabs, lo generado fuera de una suscripción paga no pasa a tener uso comercial aunque después se pague. La 5.ª pisada es la 3.ª con el tono bajado 5 %. Eco agregado con scripts/reverb_iglesia.py (respuesta al impulso sintética, propia).",
       "sha256": null
+    },
+    {
+      "id": "LIC-010",
+      "fecha": "2026-12-25",
+      "tipo": "fuente",
+      "titulo": "Permanent Marker",
+      "autor": "Font Diner",
+      "autor_url": null,
+      "fuente": "Google Fonts",
+      "url": "https://fonts.google.com/specimen/Permanent+Marker",
+      "licencia": "Apache License 2.0",
+      "licencia_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "atribucion_obligatoria": true,
+      "uso_comercial": true,
+      "texto_creditos": "Permanent Marker font — Copyright (c) 2010 Font Diner, Inc. (Apache License 2.0)",
+      "archivo_original": "ARG2026/Assets/ARG2026/UI/Fonts/PermanentMarker-Regular.ttf",
+      "usado_en": [
+        "MezcladoraUI: cintas de los canales"
+      ],
+      "modificado": false,
+      "estado": "ok",
+      "alerta": null,
+      "nota": "Licencia leída del METADATA.pb de google/fonts. Hay que incluir el texto de la licencia con el juego.",
+      "sha256": "28f82c8a7943cb8e9d599f8554da1d4fc75dbcf69b9885ad6c0611d20c6946c5"
+    },
+    {
+      "id": "LIC-011",
+      "fecha": "2026-12-25",
+      "tipo": "fuente",
+      "titulo": "Bebas Neue",
+      "autor": "Ryoichi Tsunekawa (The Bebas Neue Project Authors)",
+      "autor_url": "https://github.com/dharmatype/Bebas-Neue",
+      "fuente": "Google Fonts",
+      "url": "https://fonts.google.com/specimen/Bebas+Neue",
+      "licencia": "SIL Open Font License 1.1",
+      "licencia_url": "https://openfontlicense.org",
+      "atribucion_obligatoria": true,
+      "uso_comercial": true,
+      "texto_creditos": "Bebas Neue font — Copyright 2019 The Bebas Neue Project Authors (SIL OFL 1.1)",
+      "archivo_original": "ARG2026/Assets/ARG2026/UI/Fonts/BebasNeue-Regular.ttf",
+      "usado_en": [
+        "MezcladoraUI y botón MENU de AmplificadorUI"
+      ],
+      "modificado": false,
+      "estado": "ok",
+      "alerta": null,
+      "nota": "Licencia leída del METADATA.pb de google/fonts. Hay que incluir el texto de la licencia con el juego.",
+      "sha256": "08e4623805102d819f58601e46e345648846075e363b2ceb23313c2d1c83ec73"
+    },
+    {
+      "id": "LIC-012",
+      "fecha": "2026-12-25",
+      "tipo": "imagen",
+      "titulo": "Arte del menú mezcladora: consola y piezas (generado, plan Starter)",
+      "autor": "Generado con ElevenLabs (gpt-image-2.5-sunburst)",
+      "autor_url": null,
+      "fuente": "ElevenLabs",
+      "url": "https://elevenlabs.io/app/flows/gFh6VbVurKw6wI7NLgN9",
+      "licencia": "ElevenLabs — plan Starter (suscripción paga): licencia comercial",
+      "licencia_url": "https://elevenlabs.io/terms-of-use",
+      "atribucion_obligatoria": false,
+      "uso_comercial": true,
+      "texto_creditos": null,
+      "archivo_original": "output/ui/menu_mixer/fuente/",
+      "usado_en": [
+        "ARG2026/Assets/ARG2026/UI/Mezcladora/"
+      ],
+      "modificado": true,
+      "estado": "ok",
+      "alerta": null,
+      "nota": "Recortado con output/ui/menu_mixer/fuente/armar.py.",
+      "sha256": null
     }
   ]
 }

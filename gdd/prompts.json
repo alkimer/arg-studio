@@ -8564,5 +8564,53 @@
         "output/intros/mashup/arte/reencuentro-wipi-juego-v02/videos/abrazo-DR-kling-v02.mp4"
       ]
     }
+  ],
+  "ui_menu_mixer": [
+    {
+      "id": "ui_menu_mixer__propuesta",
+      "fecha": "2026-12-25",
+      "etiqueta": "propuesta",
+      "herramienta": "elevenlabs",
+      "modelo": "gpt-image-2.5-sunburst",
+      "parametros": "16:9, referencia: 3_deslizando_opciones.png",
+      "prompt": "Turn this rough game pause menu mockup into polished final art for a hand-painted, semi-realistic 2D point-and-click adventure game. Keep the exact layout, the straight frontal view, the darkened living room behind, and the small amplifier strip at the top unchanged. The large panel is a vintage 1970s analog mixing console matching that amplifier: worn black tolex edges, aged silver trim, weathered dark brushed metal faceplate, small mounting screws in the four corners. Five channel strips separated by engraved grooves, each with a strip of worn cream masking tape with hand-lettered marker text, reading exactly, left to right: CONTINUAR, OPCIONES, GUARDAR, CARGAR, SALIR. Under each tape: two small black skirted knobs, two small square buttons labeled M and S, then one long vertical fader slot with ivory tick marks and a slim LED ladder on its right. Fader caps are chunky ribbed aged aluminium with a dark center line. All faders rest at the very bottom except OPCIONES, which is raised to about 60 percent with its green LEDs lit up to that height. The SALIR fader cap is red. A subtle green painted bracket marks the top of every fader slot. Remove the translucent ghost fader and keep the round arrow cursor on the raised fader. Right master section: the warm backlit VU meter on top, below it a green phosphor display reading exactly \"OPCIONES\" and in smaller text \"Seguí subiendo...\", below that a round speaker grille filling the empty space, and at the bottom the engraved letters ARG. Moody amber firelight from the right, faint teal reflections. No other text, no brand logos.",
+      "estado": "generado",
+      "nota": "🟡 propuesta del menú de pausa como consola de mezcla",
+      "job": "hDlxGRpv38mwDrPFAsw4",
+      "costo": "216 créditos (US$ 0,04)",
+      "imagenes": [
+        "output/ui/menu_mixer/6_arte_final_propuesto.png"
+      ]
+    },
+    {
+      "id": "ui_menu_mixer__consola_vacia",
+      "fecha": "2026-12-25",
+      "etiqueta": "consola-vacia",
+      "herramienta": "elevenlabs",
+      "modelo": "gpt-image-2.5-sunburst",
+      "parametros": "16:9, 2K, fondo transparente; referencia: 6_arte_final_propuesto.png",
+      "prompt": "Extract only the empty housing of the large mixing console from this image as an isolated game asset, seen perfectly straight from the front, filling almost the whole canvas width. Keep exactly its style: worn black tolex outer edge with metal corner protectors, thin aged silver inner trim, four small corner screws, and one single continuous faceplate of weathered dark brushed metal with subtle even scratches. The faceplate must be completely empty and uniform: no channel dividers, no faders, no slots, no knobs, no buttons, no tapes, no text, no meter, no display, no speaker. Even neutral lighting with no light gradient. Nothing else in the picture: no living room, no small amplifier, no shadow. Fully transparent background outside the console.",
+      "estado": "generado",
+      "job": "andXq6s3g08MERbre21s",
+      "costo": "259 créditos (US$ 0,05)",
+      "imagenes": [
+        "output/ui/menu_mixer/fuente/consola.png"
+      ]
+    },
+    {
+      "id": "ui_menu_mixer__piezas",
+      "fecha": "2026-12-25",
+      "etiqueta": "piezas",
+      "herramienta": "elevenlabs",
+      "modelo": "gpt-image-2.5-sunburst",
+      "parametros": "16:9, 2K, fondo transparente; referencia: 6_arte_final_propuesto.png",
+      "prompt": "Create a sprite sheet of the separate loose parts of this mixing console, in exactly the same hand-painted style, each part isolated, seen perfectly straight from the front, large, with wide empty gaps between parts, no overlaps, no cast shadows, on a fully transparent background. Two rows. Top row, left to right: (1) a blank strip of worn cream masking tape with torn ends and no text; (2) the ribbed aged aluminium fader cap with one dark HORIZONTAL center line; (3) the same fader cap in red with one dark HORIZONTAL center line; (4) a blank dark square push button, unlit, no letter; (5) the same blank square push button glowing amber, no letter. Bottom row, left to right: (6) the round metal speaker grille with its ring; (7) the rectangular display with its worn metal frame and an empty dark green screen, no text; (8) a wide rectangular glossy red push button, no text; (9) the same red push button pressed in and brightly lit from inside, no text; (10) one small black skirted knob with a cream pointer line pointing straight up. No text or letters anywhere.",
+      "estado": "generado",
+      "job": "6Y6BIB3wgvSYXtqiiYV8",
+      "costo": "259 créditos (US$ 0,05)",
+      "imagenes": [
+        "output/ui/menu_mixer/fuente/piezas.png"
+      ]
+    }
   ]
 }
