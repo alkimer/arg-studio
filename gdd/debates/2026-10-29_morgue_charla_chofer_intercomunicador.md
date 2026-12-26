@@ -13,7 +13,7 @@
 - 📗 `npc_chofer_ambulancia`: no lleva pasajeros (reglamento, seguro); está **peleado con el camillero**; el
   smartwatch le avisa; no le mira la cara a nadie.
 - 📗 El camillero: **existe solo en boca del chofer** (no es personaje: se borró del registro el 2026-11-03). Acá está encerrado en el baño fumando.
-- 🟢 **El destino es Felipe Solá** (el autor, 2026-11-13; antes López Lecube, 2026-10-27), con **Juan Pérez**. La planilla se corrigió: la fila de Juan (28372505, TODAY) dice Felipe Sola.
+- 🟢 **El destino es Felipe Solá** (el autor, 2026-11-13; antes López Lecube, 2026-10-27), con **Juan Pérez**. La planilla se corrigió: la fila de Juan (08123456, TODAY) dice Felipe Sola.
 - 📗 *(Actualizado por el autor, 2026-11-29)* Se eliminó el «registro oficinista» (*"en principio"*, *"planilla de Excel"*): Cristian ya recuperó la memoria en el BAR 27 y mantiene un solo tono en todo el juego. En Unity (`Intercomunicador_Hablar.asset`), el intercomunicador roto distorsiona su voz como «voz de lata», justificando además por qué el chofer no lo reconoce por la voz en la estación de Felipe Solá. *(El texto de abajo conserva el borrador original del 2026-10-29 como historial.)*
 
 ## Cómo se juega

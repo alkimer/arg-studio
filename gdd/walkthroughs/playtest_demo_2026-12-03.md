@@ -16,8 +16,8 @@
 ## 1. El camino feliz, tal como se jugó
 
 ### Morgue
-1. `Examinar` la ficha de la camilla propia → «PB : #37». `Examinar` la ficha de la camilla de al lado (DNI 28372505).
-2. `Examinar` la planilla de traslados → el traslado de **hoy** es el 28372505 a Felipe Solá.
+1. `Examinar` la ficha de la camilla propia → «PB : #37». `Examinar` la ficha de la camilla de al lado (DNI 08123456).
+2. `Examinar` la planilla de traslados → el traslado de **hoy** es el 08123456 a Felipe Solá.
 3. `Usar` la cajonera → número **37** → MP3, billetera, mapa, servilleta del BAR 27 («Paso uno: ir a Felipe Solá y hablar con Wipi»).
 4. `Usar` la ficha de al lado y `Usar` la propia → las dos al inventario. `Usar` la ficha de Pérez con la camilla.
 5. `Usar` el intercomunicador → HABLAR → «¿Cómo que no ve nunca a nadie?» (explica plataforma, chip, luz y READY). Eso habilita `Empujar` la camilla.
@@ -68,7 +68,7 @@
 |---|---|---|
 | T1 | Frente, `Mirar` rueda | Sale en **inglés** con el juego en español: «♪ Watching the wheels... ♪ Sorry, Lennon: these ones haven't gone round in years.» La línea 1163 tiene el texto inglés en los dos idiomas. |
 | T2 | Morgue, ficha propia | «Name: Cristian Gutierrez , ID 32.535.662 PB : #37» — mezcla inglés y espacios sueltos. |
-| T3 | Morgue, ficha de al lado | El papel dice **Juan** Perez, pero el ítem y el hotspot se llaman «Ficha camilla **Jose** Perez». Además: «un  número Id :  28372505», «no sé **que** será eso..». |
+| T3 | Morgue, ficha de al lado | El papel dice **Juan** Perez, pero el ítem y el hotspot se llaman «Ficha camilla **Jose** Perez». Además: «un  número Id :  08123456», «no sé **que** será eso..». |
 | T4 | Morgue | «Esto puede servirme..» (doble punto), la misma frase para las dos fichas. |
 | T5 | Etiquetas de hotspot | Se ve el nombre interno: «ficha-camilla-derecha-cristian-gutierrez», «intercomunicador» en minúscula, «puerta estacion» (hotspot duplicado de «Puerta de la oficina» en la estación). |
 | T6 | Living, Papá | Argentinismos en una escena con voseo neutro: «**Che**, hijo», «Me mato **laburando**», «**Bárbaro**», «**nene**». (A Wipi ya se le sacó el «Che».) |
@@ -111,7 +111,7 @@
 | L8 | «Esto me va a servir.» | `Agarrar` la madera (979). |
 | L11 | Paso a paso arreglado. | `felipe_sola_gasoil_paso_a_paso.md`: revisión del 2026-12-03 arriba y pasos 11, 15, 16, 24, 28 y 35. |
 | T1 | **Se mantiene en inglés.** | Sin cambios. |
-| T2–T4 | Juan Pérez y erratas. | Fichas: «Tiene un nombre, Juan Pérez, un número de documento, 28372505, y «PB»… Ni idea de qué será eso.» (130/154) y «Nombre: Cristian Gutiérrez. DNI 32.535.662. PB: #37.» (131); «Esto puede servirme.» (164/165). Ítem interno `Ficha camilla Juan Perez`, hotspot `ficha-camilla-izquierda-juan-perez` (el nombre visible ya era «Ficha de camilla: Juan Pérez»). |
+| T2–T4 | Juan Pérez y erratas. | Fichas: «Tiene un nombre, Juan Pérez, un número de documento, 08123456, y «PB»… Ni idea de qué será eso.» (130/154) y «Nombre: Cristian Gutiérrez. DNI 32.535.662. PB: #37.» (131); «Esto puede servirme.» (164/165). Ítem interno `Ficha camilla Juan Perez`, hotspot `ficha-camilla-izquierda-juan-perez` (el nombre visible ya era «Ficha de camilla: Juan Pérez»). |
 | T5 | Sin nombres internos. | Hotspots con nombre visible: Cajonera, Intercomunicador, Ficha (la propia) y Puerta de la estación. Revisados todos los hotspots e ítems de las 10 escenas. |
 | T6 | Papá sin argentinismos. | «Hijo… ¿y a vos cómo te está yendo…?», «Muy bien, pa. Me mato trabajando.», «unas ganas enormes…», «Qué humor tenés, hijo.» (403–406). |
 | T7, T8, T11 | Erratas. | «Si aparece el que trasladaba.» (240); el «hoy» repetido se borró de la imagen `UI/ItemGrande/cartel_referencia_historica_grande.png`; «vivís a doscientos kilómetros del mar» (573). |

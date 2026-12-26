@@ -3,7 +3,7 @@ Tool: built-in image_gen, transparent_background=true.
 Left card prompt:
 Use case: stylized-concept. Create ONE standalone game sprite: a hospital stretcher identification card in a thin battered dark green-gray metal card holder, for the LEFT stretcher in the reference scene. Reference image is STYLE AND LIGHTING ONLY; do not reproduce the room. Horizontal aged off-white paper form, three readable lines, worn corners, subtle stains, hand-painted 2D adventure game texture and dark irregular painted contours matching reference. Mostly frontal, slight perspective matching foot end of stretcher seen in reference, readable closeup, entire holder visible with generous transparent margin. Subtle amber light from left and cold teal green shade from right. Authentic utilitarian hospital object, restrained wear, no decorative symbols, no toe-tag cord, no clipboard. Exact text, dark legible typewriter letters, ONLY these three lines:
 Name: Jose Perez
-ID: 28.372.505
+ID: 08.123.456
 PB: #12
 No other text, no title, no watermark. Genuine alpha transparent background, no backdrop, no ground shadow. Output only the isolated card holder and paper, no stretcher or people.
 

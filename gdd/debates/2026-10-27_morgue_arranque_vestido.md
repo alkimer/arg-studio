@@ -29,7 +29,7 @@
 |---|---|---|
 | Forense | **Ya lo revisó** | **Todavía no** |
 | Cuerpo | Desnudo, tapado con la sábana, el pie afuera | **Vestido**, con el traje del accidente |
-| Etiqueta en el dedo gordo | *"Juan Perez — DNI 28372505"* | **No tiene**: todavía no lo procesaron |
+| Etiqueta en el dedo gordo | *"Juan Perez — DNI 08123456"* | **No tiene**: todavía no lo procesaron |
 | Papel pegado a la camilla | El suyo (canon, nodo 4) | El suyo, **con el número del cajón** |
 
 📌 **El contraste explica solo por qué Cristian está vestido.** El hospital no se olvidó de desvestirlo:
@@ -51,7 +51,7 @@ Es la línea canon del blureado, ahora como guiño: le dice al jugador que el ju
 
 | Paso | Acción | Resultado |
 |------|--------|-----------|
-| — | **Mirar** el pie de Juan Pérez *(acá es opcional; es la llave del nodo 2)* | *"Juan Perez. DNI 28372505. A este ya lo revisó el forense. A mí todavía no… y prefiero que siga así."* |
+| — | **Mirar** el pie de Juan Pérez *(acá es opcional; es la llave del nodo 2)* | *"Juan Perez. DNI 08123456. A este ya lo revisó el forense. A mí todavía no… y prefiero que siga así."* |
 | 1 | **Mirar** el papel de su camilla | *"Gutiérrez, Cristian. Pendiente forense. Pertenencias: cajón 14."* |
 | 2 | **Mirar** los cajones de pertenencias | Diez, numerados. Sin el número habría que abrir los diez |
 | 3 | **Abrir** el cajón **14** | Una **bolsa de pertenencias con precinto del hospital** |
@@ -86,9 +86,9 @@ fecha**. Tiene varias filas, y para encontrar la que importa hay que llevar el D
 
 | Paso | Acción | Resultado |
 |------|--------|-----------|
-| 1 | **Mirar** la etiqueta del pie de Juan Pérez | *"Juan Perez. DNI 28372505."* |
-| 2 | **Mirar** la planilla del escritorio | Primer plano: varias filas de DNI, destino y fecha. Una dice **28372505 — LOPEZ LECUBE — TODAY** |
-| 3 | *(automático, si ya miró la etiqueta)* | *"28372505… el de al lado. A ese lo llevan hoy a López Lecube."* |
+| 1 | **Mirar** la etiqueta del pie de Juan Pérez | *"Juan Perez. DNI 08123456."* |
+| 2 | **Mirar** la planilla del escritorio | Primer plano: varias filas de DNI, destino y fecha. Una dice **08123456 — LOPEZ LECUBE — TODAY** |
+| 3 | *(automático, si ya miró la etiqueta)* | *"08123456… el de al lado. A ese lo llevan hoy a López Lecube."* |
 | 4 | **Mirar** la servilleta del BAR 27 | *"López Lecube. Eso lo leí hoy."* Objetivo: **irse en el traslado de Juan Pérez** |
 
 📌 **Si mira la planilla antes que la etiqueta**, Cristian dice *"Un montón de números. Ninguno me suena."*
@@ -110,7 +110,7 @@ por qué está vestido, y le recuerda al jugador que su turno va a llegar.
 | `pz_la_ropa` | → `descartado`, nota: *"R22: Cristian arranca vestido, porque el forense todavía no lo revisó. Lo reemplaza pz_las_pertenencias"* |
 | `pz_las_pertenencias` | Nuevo, `aprobado` |
 | `item_etiqueta_cristian` | → `descartado`, nota: *"R22: no lo procesó el forense, así que no tiene etiqueta. El número del cajón está en el papel de la camilla"* |
-| `item_etiqueta_juan_perez` | Se rehabilita como **prop de escena** que solo se mira (no se coge): *"Juan Perez — DNI 28372505"* |
+| `item_etiqueta_juan_perez` | Se rehabilita como **prop de escena** que solo se mira (no se coge): *"Juan Perez — DNI 08123456"* |
 | `pz_leer_la_planilla` | Nota nueva: cruzar el DNI de la etiqueta con la planilla (DNI, destino, fecha) |
 | `item_llaves_casa` | La nota cambia de *"cajón 14"* a *"bolsa de pertenencias del cajón 14"* |
 | `item_servilleta` | La nota cambia de *"en el pantalón"* a *"en la bolsa con precinto"* |

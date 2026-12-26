@@ -93,7 +93,7 @@ siempre en «…y «PB: #12»… Ni idea de qué será eso.». Ninguna consulta 
 
 **Cómo se corrige:**
 - En las tres listas, un *Variable: Check* de `Cajon37Vaciado` antes de la frase. Si está activa:
-  «Tiene un nombre, Juan Pérez, un DNI, 28372505, y «PB: #12»: el número de su cajón.» (y si además
+  «Tiene un nombre, Juan Pérez, un DNI, 08123456, y «PB: #12»: el número de su cajón.» (y si además
   `Cajon12Vaciado`: «…el cajón que ya le revolví. Perdón, Juan.»).
 - Lo mismo para la ficha de Cristian: si `Cajon37Vaciado`, «PB: #37. Mi cajón. Ya lo vacié.».
 - Re-gather de textos y traducción EN/ES (las líneas nuevas van en los dos idiomas).
@@ -298,7 +298,7 @@ cambios del autor sin guardar.
 |---|---|---|
 | 1 | Morgue: hijo nuevo `Ficha Juan en camilla derecha` (sprite de Juan) bajo la ficha de la camilla. `Camilla derecha: poner ficha 1` (las dos ramas, camilla vacía y cambiazo) apaga el sprite de Cristian y prende el de Juan; `Ficha Cristian Gutierrez: Use` apaga los dos (*affect children*). `ficha-camilla-izquierda-jose-perez.png` y su `_sel` ahora dicen **«Juan Perez»**: retoque sobre el original, con la «a» de «Name» y «u»/«n» en Courier Bold con la tinta del papel. | ✅ Cambiazo: queda visible Juan y la de Cristian pasa al bolsillo |
 | 2 | `Examinar_ficha-*` (inventario) nombran el número: «Mi ficha de la morgue: «PB: #37»…» / «La ficha del finado Pérez: «PB: #12»…». Y el punto 10 hace que Examinar se encuentre. | ✅ |
-| 3 | Si `Cajon37Vaciado`: en la camilla, «Juan Pérez, DNI 28372505, «PB: #12». Ahora lo entiendo: PB es el número de su cajón.»; en el inventario, «…«PB: #37»: el cajón donde guardaron mis cosas…» y «…«PB: #12»: el número de su cajón…». | ✅ |
+| 3 | Si `Cajon37Vaciado`: en la camilla, «Juan Pérez, DNI 08123456, «PB: #12». Ahora lo entiendo: PB es el número de su cajón.»; en el inventario, «…«PB: #37»: el cajón donde guardaron mis cosas…» y «…«PB: #12»: el número de su cajón…». | ✅ |
 | 4 | Acción propia de AC **`Object: Check parlante con MP3`** (`Scripts/AccionesAC/ActionParlanteSuena.cs`, lee `ParlanteHackeable.EstaHackeado`) al principio de `Parlante1_woofer_ondas: Mirar` (morgue) y `Parlante2: Mirar` (pasillo de Jim), con frase nueva si suena el MP3. Living: `Parlante: Examinar` consulta `ParlantePapaHackeado`. | ✅ Morgue, en las dos ramas. Pasillo y living no se probaron en Play. |
 | 5 | Cristian dice la opción antes de la respuesta en Morgue 1, 3 y 6, y en Papá 0 (tango) y 1 («Nada, pa», con la variante «Seguí escuchando música real» si `TeleApagada`). **Agregado después:** las dos opciones de pista de Wipi (prefab `WipiHUD`, listas `WipiHUD_Pista` y `WipiHUD_PistaOtra`), «¿Qué hago ahora?» y «Dame otra pista.», que arrancaban con Wipi. Las confirmaciones de esas pistas ya arrancaban con Cristian. | ✅ Morgue 3 y la pista de Wipi |
 | 6 | Estación: el primer saludo dice «Llegaste tarde: ahora atiendo la estación. Doble turno.». «Necesito gasoil» se prende solo con `PapaPrestoCamioncito` (*Variable: Check* + *Toggle option* en `Chofer: Hablar`). La opción 6 pasa a **«¿Doble turno?»** («De día llevo muertos y de noche les cargo combustible a los vivos…»). | ✅ Con y sin camioneta |
