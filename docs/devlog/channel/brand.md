@@ -9,7 +9,7 @@
 
 ## El juego
 
-- **Nombre público:** **La Babosa — a rock'n'roll point & click**
+- **Nombre público:** **La Babosa: save the music** · descripción: *a rock'n'roll point & click*
 - Se descartó "A Rock Game" para el público: en inglés suena a "un juego de piedras" y "ARG"
   ya significa *alternate reality game*.
 - Premisa para textos públicos: un mundo donde el rock fue borrado de la memoria; un viejo líder

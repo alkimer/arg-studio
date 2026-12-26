@@ -160,7 +160,7 @@ cabeza a las manos.
 
 1. **El verbo temático como caracterización.** La bota no agrega funcionalidad: agrega personaje.
    Un cuarto verbo que solo tenga sentido para *este* protagonista enseña quién es sin una línea de
-   diálogo — y el primer puzzle del juego puede ser justamente enseñarlo. *(Para ARG: un verbo
+   diálogo — y el primer puzzle del juego puede ser justamente enseñarlo. *(Para La Babosa: un verbo
    propio de músico — **tocar / escuchar** — haría exactamente ese trabajo, y encaja con el loop de
    devolver memoria con canciones.)*
 2. **Vaciar el inventario al cerrar cada tramo.** Es la forma más barata y más brutal de garantizar

@@ -275,7 +275,7 @@ simpatías que necesita una comedia irreverente.
 
 1. **Un mecanismo que multiplique el grafo sin multiplicar el arte.** Las tres épocas de DOTT sacan
    ≈48 pantallas de ≈17 plantas, y triplican los usos posibles de cada objeto sin agrandar el
-   inventario. Para el demo de ARG: buscar **un eje que reutilice los 6 escenarios en más de un
+   inventario. Para el demo de La Babosa: buscar **un eje que reutilice los 6 escenarios en más de un
    estado** (antes/después de un evento, sobrio/no, vivo/muerto) antes de dibujar el séptimo
    escenario. Es la palanca de producción más barata que existe en el género.
 2. **Un "verbo escondido" que no ocupe lugar en la barra.** DOTT tiene 9 verbos visibles y uno
@@ -291,7 +291,7 @@ simpatías que necesita una comedia irreverente.
    Esto vale más que acortar la cadena.
 5. **El fair play por construcción, no por vigilancia.** El quick-flush del Chron-o-John hace que sea
    *imposible* dejar un objeto del lado equivocado. En vez de testear que no haya dead ends, DOTT
-   diseñó un mecanismo que los vuelve inexpresables. Para ARG: si va a haber viajes o cambios de
+   diseñó un mecanismo que los vuelve inexpresables. Para La Babosa: si va a haber viajes o cambios de
    escenario irreversibles, **construir el equivalente del quick-flush** en vez de confiar en el QA.
 6. **La advertencia, no solo el ejemplo.** Grossman dice que se pasaron de no-lineales y produjeron
    "parálisis de elección". Para un demo de 20–30 minutos esto es crítico: **abrir 2–3 objetivos

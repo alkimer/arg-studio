@@ -1,4 +1,4 @@
-# ARG — A Rock Game
+# La Babosa: save the music
 
 Aventura gráfica point & click estilo LucasArts. Unity + Adventure Creator.
 
@@ -72,7 +72,7 @@ Para que Cristian no pregunte por algo que todavía no sabe (pasó con el tango 
 
 ## Lecciones aprendidas, Manual de Adventure Creator y Unity CLI
 
-- **`docs/ADVENTURE_CREATOR.md` es lectura obligatoria** antes de diseñar puzzles, preparar assets de sprites/escenarios para Unity, tocar interfaces o proponer scripts en C#. Resume el manual oficial de Adventure Creator (v1.82.0) aplicado a ARG para que ninguna IA reinvente sistemas que ya vienen hechos en el paquete (Managers, barra de 9 verbos, `Sorting Map`, `NavMesh 2D`, `Sprites Unity`, `ActionLists`, componentes `Remember`, etc.).
+- **`docs/ADVENTURE_CREATOR.md` es lectura obligatoria** antes de diseñar puzzles, preparar assets de sprites/escenarios para Unity, tocar interfaces o proponer scripts en C#. Resume el manual oficial de Adventure Creator (v1.82.0) aplicado a La Babosa para que ninguna IA reinvente sistemas que ya vienen hechos en el paquete (Managers, barra de 9 verbos, `Sorting Map`, `NavMesh 2D`, `Sprites Unity`, `ActionLists`, componentes `Remember`, etc.).
 - **Al interactuar con Unity Editor usar `unity-cli` (NO el servidor MCP viejo de `com.unity.ai.assistant`)** — directiva oficial de Unity (`https://docs.unity.com/en-us/unity-cli/replace-mcp-server-unity-cli`, adoptada por el autor el 2026-11-30):
   - Unity deprecó el servidor MCP embebido en `com.unity.ai.assistant` y lo reemplazó por **Unity CLI** (`unity-cli`) apoyado en el paquete **`com.unity.pipeline`**.
   - **Como agente con acceso a terminal**, preferir siempre comandos directos de consola (`unity command ...` y `unity command script eval --code "..."`) en lugar de pasar por una capa MCP: son más rápidos, deterministas y gastan menos tokens.

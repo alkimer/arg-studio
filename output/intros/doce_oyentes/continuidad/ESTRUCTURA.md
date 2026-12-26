@@ -1,6 +1,6 @@
 # INTRO-12 OYENTES · Mapa local
 
-**Abrí esta carpeta como proyecto** para trabajar en la intro de La Babosa en ARG — A Rock Game, `doce_oyentes` (también «12 oyentes» o «propuesta A»). Los cuatro archivos de relevo se mantienen juntos en `/Users/marcoustarroz/PycharmProjects/arg-studio/output/intros/doce_oyentes/continuidad`. Los originales de producción conservan sus rutas.
+**Abrí esta carpeta como proyecto** para trabajar en la intro de La Babosa: save the music, `doce_oyentes` (también «12 oyentes» o «propuesta A»). Los cuatro archivos de relevo se mantienen juntos en `/Users/marcoustarroz/PycharmProjects/arg-studio/output/intros/doce_oyentes/continuidad`. Los originales de producción conservan sus rutas.
 
 | En esta raíz | Para qué sirve |
 | --- | --- |

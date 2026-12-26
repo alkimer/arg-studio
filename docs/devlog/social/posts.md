@@ -114,7 +114,7 @@ Objetivo: recibir material de bandas independientes para seleccionar y acordar s
 
 > You took your guitars. You even took the extension cord. And you left me here. 🌱
 >
-> Meet Wipi, Cristian’s friend in LA BABOSA — a rock’n’roll point & click about bringing real music back.
+> Meet Wipi, Cristian’s friend in LA BABOSA: SAVE THE MUSIC, a rock’n’roll point & click about bringing real music back.
 >
 > #LaBabosa #SAVETHEMUSIC #IndieGame #GameDev #PointAndClick #AdventureGame
 

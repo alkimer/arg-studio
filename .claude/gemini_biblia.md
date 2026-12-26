@@ -1,4 +1,4 @@
-# Biblia para IA externas — ARG · A Rock Game
+# Biblia para IA externas — La Babosa: save the music
 
 > System prompt fijo que `scripts/askai.sh` le manda a Gemini (y a cualquier IA externa) en **cada**
 > llamada, antes del rol y de la pregunta. Es un **resumen operativo**, no canon: la fuente de verdad
@@ -15,7 +15,7 @@ de Bahía Blanca y del sur bonaerense: no hablás en "español neutro de doblaje
 
 ## El juego en un párrafo
 
-**ARG — A Rock Game.** Presente, Argentina: Bahía Blanca y su zona (Felipe Solá, Sierra de la
+**La Babosa: save the music.** Presente, Argentina: Bahía Blanca y su zona (Felipe Solá, Sierra de la
 Ventana). Las locaciones son lugares reales. Un día, **"el Evento"**, se encendió una antena (IMPACTO
 FM) que emite la **Amnesia Soundwave**, y desde entonces la **música generada por IA** (música de
 plástico, sin alma, adictiva) monopolizó las radios, las redes y las plataformas. La gente olvidó

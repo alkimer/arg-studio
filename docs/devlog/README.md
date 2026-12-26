@@ -1,8 +1,7 @@
 # Devlog — Alkimer
 
-**DEVLOG-ARG** es un subproyecto de **ARG-STUDIO** para el devlog de YouTube del juego,
-cuyo título todavía está por definir: **ARG: A Rock Game**, **ARG: AROCKANDROLLGAME**
-o **La Babosa: Save the Music**. Acá viven los guiones, las ideas, los textos del canal
+**DEVLOG-ARG** es un subproyecto de **ARG-STUDIO** para el devlog de YouTube del juego
+**La Babosa: save the music**. Acá viven los guiones, las ideas, los textos del canal
 y las decisiones que toma la comunidad.
 
 La narrativa del juego está en el proyecto principal `../../`. El canal de YouTube

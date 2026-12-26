@@ -89,7 +89,7 @@ make a game.
 **Pantalla:** fragmentos de la intro del juego (40–60 s en total, no entera), intercalados con planos de
 la casa: un disco viejo, una púa, la viola, un cuaderno con bocetos.
 
-**ES:** El juego se llama La Babosa. Es un point & click, como los de LucasArts con los que crecí. Pasa
+**ES:** El juego se llama La Babosa: save the music. Es un point & click, como los de LucasArts con los que crecí. Pasa
 en un mundo donde un día, el Evento, todos se olvidaron de la música. De la música real, la que hace
 gente de carne y hueso. Lo que quedó es música generada, adictiva, perfecta… de plástico.
 El protagonista es Tocho. Un oficinista triste, que no sabe por qué está triste. Lo que no
@@ -99,7 +99,7 @@ sabe es que antes del Evento era el líder de una banda… y que nunca se animó
 juego, Tocho tiene un día muy, muy malo. Dos: que el mundo se haya olvidado de la música no es casualidad.
 Alguien tiene la culpa. Quién… lo van a descubrir jugando.
 
-**EN:** The game is called La Babosa. It's a point & click, like the LucasArts games I grew up with. It's
+**EN:** The game is called La Babosa: save the music. It's a point & click, like the LucasArts games I grew up with. It's
 set in a world where one day, the Event, everyone forgot about music. Real music, the kind made by
 actual people. What's left is generated music: addictive, perfect… plastic.
 The main character is Tocho. A sad office worker, and he doesn't know why he's sad. What he doesn't

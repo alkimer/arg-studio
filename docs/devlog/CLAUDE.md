@@ -13,7 +13,8 @@ algo no funciona.
 ## Identidad del canal
 
 - **Canal:** Alkimer — handle `@alkimer80` en YouTube, Instagram, TikTok, X y Bluesky.
-- **Nombre público del juego:** **La Babosa — a rock'n'roll point & click.** No usar "A Rock Game"
+- **Nombre público del juego:** **La Babosa: save the music** ("a rock'n'roll point & click" es la
+  descripción, no parte del nombre). No usar "A Rock Game"
   ni "ARG" en textos públicos (en inglés suena a "juego de piedras" y ARG es *alternate reality game*).
 - **Anonimato:** el autor es **Alkimer**. Nunca su nombre real, su empresa actual, su ciudad ni datos
   de sus hijos en guiones, posts, descripciones o en pantalla.

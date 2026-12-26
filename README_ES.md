@@ -2,7 +2,7 @@
 
 > 🇬🇧 [English version](README.md)
 
-Estudio de diseño para **ARG**, una aventura gráfica Point & Click estilo LucasArts
+Estudio de diseño para **La Babosa: save the music**, una aventura gráfica Point & Click estilo LucasArts
 (Unity + plugin *Adventure Creator*).
 
 Esto no es el juego: es el **taller donde se diseña**. Un repo de documentos, más un equipo de

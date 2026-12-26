@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for your interest in **ARG — A Rock Game**. This is an author-driven project: the story and
+Thanks for your interest in **La Babosa: save the music**. This is an author-driven project: the story and
 the game design are decided by one person, so the way to help depends on what you want to touch.
 
 ## Welcome contributions

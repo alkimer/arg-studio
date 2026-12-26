@@ -179,7 +179,7 @@ reintentable sin castigo**: fallar solo devuelve al jugador al barril.
 ## Qué robarle a este juego
 
 1. **El objetivo se enuncia por diálogo antes del primer puzzle.** Costo cero, y compra veinte
-   minutos de paciencia del jugador. *Aplicación directa al demo de ARG: Kurt puede dar la misión
+   minutos de paciencia del jugador. *Aplicación directa al demo de La Babosa: Kurt puede dar la misión
    completa en el bar antes de que el jugador toque nada, y el hospital arranca con objetivo claro.*
 2. **Tres objetivos paralelos, no una cadena.** La regla operativa es: **si el jugador se atasca,
    tiene que tener otro lado a dónde ir**. Con seis escenarios esto significa abrir dos o tres

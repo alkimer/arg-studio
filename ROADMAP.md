@@ -1,6 +1,6 @@
 # Roadmap
 
-> Where **ARG — A Rock Game** and its design studio are going next. Updated 2026-12-01.
+> Where **La Babosa: save the music** and its design studio are going next. Updated 2026-12-01.
 >
 > ✅ done · 🚧 in progress · 📋 planned
 

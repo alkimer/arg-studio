@@ -1,4 +1,4 @@
-# Cómo maneja una IA el Unity de ARG (unity-cli)
+# Cómo maneja una IA el Unity de La Babosa (unity-cli)
 
 > Guía para cualquier IA con terminal (Claude Code, Codex, Gemini CLI…) que tenga que leer o cambiar
 > el proyecto Unity `~/UnityProjects/ARG2026` (Unity 6 + Adventure Creator 1.82). Es lo que usó Claude
@@ -61,7 +61,7 @@ y, por reflection, solo los campos interesantes (`messageText`, `lineID`, `varia
 `invID`, `hotspot`, `marker`, `speaker`…) más los `endings` (`Continue`, `Stop`, `→N`). Lo mismo para
 hotspots: `useButtons` (iconID + interaction), `invButtons` (invID + interaction), `walkToMarker`.
 
-IDs de verbo (iconos) en ARG: 0 Usar, 1 Hablar, 2 Mirar, 3 Empujar, 4 Examinar, 5 Agarrar, 6 Ir.
+IDs de verbo (iconos) en La Babosa: 0 Usar, 1 Hablar, 2 Mirar, 3 Empujar, 4 Examinar, 5 Agarrar, 6 Ir.
 
 ## 5. Recetas de Adventure Creator
 

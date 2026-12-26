@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="docs/showcase/banner.jpg" alt="ARG — A Rock Game: the Isaura gas station in Felipe Solá at golden hour" width="100%">
+  <img src="docs/showcase/banner.jpg" alt="La Babosa: save the music: the Isaura gas station in Felipe Solá at golden hour" width="100%">
 </p>
 
 <h1 align="center">arg-studio</h1>
 
 <p align="center">
-  <b>The design studio behind <i>ARG — A Rock Game</i>, a LucasArts-style point & click comedy adventure.</b><br>
+  <b>The design studio behind <i>La Babosa: save the music</i>, a LucasArts-style point & click comedy adventure.</b><br>
   An AI writers' room, a consistency engine and an art pipeline — with a human author holding the pen.
 </p>
 
@@ -69,7 +69,7 @@ is read from here as text.
 
 **Who it's for**
 
-- **The author** (and future collaborators) designing *ARG*: one place where the story, puzzles,
+- **The author** (and future collaborators) designing *La Babosa*: one place where the story, puzzles,
   characters, art and prompts stay consistent with each other.
 - **Indie developers making narrative or adventure games** who want a working example of an
   AI-assisted design pipeline where the human stays in charge of canon.
@@ -155,7 +155,7 @@ puzzles, in three months of work.
 
 ## A multi-AI crew, with one human in charge
 
-ARG is built by **several AIs working on the same repository**, each in a defined role, and none of
+La Babosa is built by **several AIs working on the same repository**, each in a defined role, and none of
 them can write canon. They share one rulebook (`CLAUDE.md` / `AGENTS.md`), one source of truth
 (`gdd/entidades.json` + the Unity scenes) and one gatekeeper (`validar.py`). The author approves.
 
@@ -209,7 +209,7 @@ flowchart LR
 
 ## How we make the images and the voices
 
-Every visual and every voice in ARG is **directed by the author and produced by AI tools**, through
+Every visual and every voice in La Babosa is **directed by the author and produced by AI tools**, through
 pipelines that keep the style consistent and the origin of each file traceable.
 
 ### Images: from the art bible to a sprite in Unity

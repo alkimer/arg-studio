@@ -4,7 +4,7 @@ Análisis de aventuras gráficas clásicas, para calibrar el alcance y la dificu
 
 | Fichero | Qué es |
 |---------|--------|
-| `benchmark.md` | **La tabla comparada. Es el entregable.** Incluye siempre las filas de ARG al final |
+| `benchmark.md` | **La tabla comparada. Es el entregable.** Incluye siempre las filas de La Babosa al final |
 | `<juego_id>.md` | Una ficha por juego, con esquema fijo. Las escribe `agente-referencias` |
 
 **Material de partida** (guías, PDFs, transcripciones descargadas a mano) va en

@@ -32,7 +32,7 @@ function ponerIdioma(lang, repintar = true) {
   IDIOMA = lang === "en" ? "en" : "es";
   try { localStorage.setItem("idioma", IDIOMA); } catch (_) { /* sin storage: dura la sesión */ }
   document.documentElement.lang = IDIOMA;
-  document.title = t("La Babosa: Save the music · GDD");
+  document.title = t("La Babosa: save the music · GDD");
   for (const n of document.querySelectorAll("[data-t]")) n.textContent = t(n.dataset.t);
   for (const n of document.querySelectorAll("[data-t-title]")) n.title = t(n.dataset.tTitle);
   for (const b of document.querySelectorAll("button[data-idioma]"))
@@ -42,7 +42,7 @@ function ponerIdioma(lang, repintar = true) {
 
 const EN = {
   // encabezado y navegación
-  "La Babosa: Save the music · GDD": "La Babosa: Save the music · GDD",
+  "La Babosa: save the music · GDD": "La Babosa: save the music · GDD",
   "cargando…": "loading…",
   "Panel": "Dashboard", "Mapas": "Maps", "Escenarios": "Scenes", "Personajes": "Characters",
   "Items": "Items", "Puzzles": "Puzzles", "Cinemáticas": "Cutscenes", "Pendientes": "To do",

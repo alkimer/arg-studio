@@ -2,7 +2,7 @@
 
 > 📌 **LECTURA OBLIGATORIA ANTES DE DISEÑAR PUZZLES, ESCRIBIR SCRIPTS DE UNITY, PREPARAR ASSETS O TOCAR INTERFACES.**
 >
-> Este documento resume la arquitectura oficial de **Adventure Creator (AC) v1.82.0** (por Chris Burton) aplicada directamente a **ARG — A Rock Game**. Su propósito es **evitar que cualquier IA invente código a medida, duplique sistemas que ya vienen integrados en AC, o proponga mecánicas incompatibles con cómo funciona el paquete por dentro.**
+> Este documento resume la arquitectura oficial de **Adventure Creator (AC) v1.82.0** (por Chris Burton) aplicada directamente a **La Babosa: save the music**. Su propósito es **evitar que cualquier IA invente código a medida, duplique sistemas que ya vienen integrados en AC, o proponga mecánicas incompatibles con cómo funciona el paquete por dentro.**
 
 ---
 
@@ -30,7 +30,7 @@ El error número uno de una IA al trabajar con Unity es escribir un `MonoBehavio
 
 ## 2. Atención: "2D" vs "2.5D" en la jerga de Adventure Creator
 
-En el GDD de ARG a veces se habla de *"composición 2.5D"* para referirse a fondos ilustrados con profundidad visual donde caminan sprites 2D. **Cuidado con confundir eso con el modo técnico `2.5D` de Adventure Creator:**
+En el GDD de La Babosa a veces se habla de *"composición 2.5D"* para referirse a fondos ilustrados con profundidad visual donde caminan sprites 2D. **Cuidado con confundir eso con el modo técnico `2.5D` de Adventure Creator:**
 
 - En Adventure Creator, **`2.5D`** significa **personajes 3D** (modelos Skinned Mesh con Mecanim) caminando sobre fondos pre-renderizados con mallas 3D invisibles (`GameCamera 2.5D`, `BackgroundImage`).
 - Nuestro juego (**fondos 2D ilustrados + personajes en sprites 2D**) usa en Adventure Creator:
@@ -64,9 +64,9 @@ AC exige que existan en Unity:
 
 ---
 
-## 4. Sistema de Interacción de ARG en Adventure Creator (Barra de 9 Verbos + Modo Instrumento)
+## 4. Sistema de Interacción de La Babosa en Adventure Creator (Barra de 9 Verbos + Modo Instrumento)
 
-Según la constitución del juego (`gdd/historia_macro.md` → **el Sistema de interacción**), ARG usa la **barra de 9 verbos estilo LucasArts / Thimbleweed Park** (*Abrir, Cerrar, Dar, Coger, Mirar, Empujar, Tirar, Hablar con, Usar*), más verbos efímeros puntuales (ej. *Golpear* en las gavetas) y el **Modo Instrumento** (donde la barra de verbos se reemplaza por la interfaz de Ritmo o Melodía).
+Según la constitución del juego (`gdd/historia_macro.md` → **el Sistema de interacción**), el juego usa la **barra de 9 verbos estilo LucasArts / Thimbleweed Park** (*Abrir, Cerrar, Dar, Coger, Mirar, Empujar, Tirar, Hablar con, Usar*), más verbos efímeros puntuales (ej. *Golpear* en las gavetas) y el **Modo Instrumento** (donde la barra de verbos se reemplaza por la interfaz de Ritmo o Melodía).
 
 ### 4.1. Configuración exacta en AC (Cero código custom)
 - **Movement method:** `Point And Click` (clic directo en el `NavMesh` hace caminar al personaje sin verbo *"Ir a"*).

@@ -291,34 +291,34 @@ RtMI tiene **cuatro capas** de ayuda, cada una opcional y ninguna castigada:
 1. **Poné el libro de pistas DENTRO del inventario, y hacé que un personaje te lo dé como si fuera un
    objeto mágico.** El mecanismo que importa no es el hint system: es que **el juego se ríe de su
    propio hint system al entregarlo**. Eso le quita la vergüenza al jugador de usarlo, y la vergüenza
-   es la única razón por la que la gente prefiere abrir YouTube. Para ARG: **Palito o Kurt entrega "el
+   es la única razón por la que la gente prefiere abrir YouTube. Para La Babosa: **Palito o Kurt entrega "el
    cuaderno" en el demo, con un chiste de que consultarlo te hace menos rockero.** Costo: un objeto de
    inventario y quince líneas.
 2. **Lista de tareas con tecla dedicada, enseñada en el tutorial de forma diegética.** RtMI no
    introduce la lista cuando se pone difícil (Parte IV): la introduce en el prólogo, como la lista de
-   caprichos de un chico en un parque, cuando **no hace falta**. Para ARG: la lista de tareas del demo
+   caprichos de un chico en un parque, cuando **no hace falta**. Para La Babosa: la lista de tareas del demo
    debería aparecer en el **Hospital Penna** —"cosas que necesitás para que te den el alta"— aunque en
    ese momento sean tres y obvias. Cuando el juego completo tenga cinco amnésicos abiertos a la vez,
    la UI ya va a ser vieja.
 3. **La receta exacta del modo fácil: mismos objetivos, menos pasos internos.** Los 19 sub-objetivos
    son idénticos en Casual y en Hard; lo que se recorta es el **relleno de cada puzzle** (+24 % de
-   pasos en Hard, +50 % en el acto más grande). Traducido: **cada puzzle de ARG debería diseñarse con
+   pasos en Hard, +50 % en el acto más grande). Traducido: **cada puzzle de La Babosa debería diseñarse con
    un "núcleo" y un "anillo" separados.** El núcleo es el beat narrativo y va siempre; el anillo es
    investigación extra que se enciende o se apaga. Concreto: si el escape del Penna es "conseguí tus
    efectos personales", el núcleo es *pedirlos*; el anillo es *tener que averiguar el número de ficha
    cruzando dos carteles del pasillo*. Un flag, dos versiones, cero cambios de guion.
 4. **Multi-solución barata donde no cuesta nada.** Cuatro cabezas de trapeador válidas. No son cuatro
    puzzles: es **un** puzzle con cuatro llaves aceptadas, y cuadruplica la chance de que el jugador
-   tropiece solo con la respuesta. Para ARG: los objetos que le devuelven la memoria a un miembro de
+   tropiece solo con la respuesta. Para La Babosa: los objetos que le devuelven la memoria a un miembro de
    la banda deberían aceptar **varios** disparadores válidos (el póster, la foto, la púa, la canción),
    no uno canónico. Es la mejora de tasa de éxito más barata que existe.
 5. **Calibrá la profundidad de cadena contra tus herramientas de orientación, no contra tu ego.** RtMI
    se permite una cadena de 18 pasos **solo en la Parte IV**, y solo porque tiene viaje rápido + lista
    de tareas + libro de pistas. En la Parte I —el tramo tamaño-demo— la cadena más larga es de **12
-   pasos** con dos objetivos abiertos y una sola isla. **Para el demo de ARG, con seis escenarios y
+   pasos** con dos objetivos abiertos y una sola isla. **Para el demo de La Babosa, con seis escenarios y
    sin ninguna de esas tres herramientas todavía, el techo honesto es 4–6 pasos por cadena.**
 6. **El error no debe costar animación.** La crítica más dura que recibió RtMI es que puzzles de
-   ensayo y error tienen animaciones no salteables. Regla para ARG, que además coincide con la
+   ensayo y error tienen animaciones no salteables. Regla para La Babosa, que además coincide con la
    restricción R9 de presupuesto: **si un puzzle admite reintento, el reintento tiene que costar cero
    segundos de cutscene.**
 

@@ -1,6 +1,6 @@
 # Instrucciones para cualquier IA que trabaje en este repo
 
-Este proyecto (ARG — A Rock Game) lo trabajan varias IA. Las reglas están en **`CLAUDE.md`**: leelo
+Este proyecto (La Babosa: save the music) lo trabajan varias IA. Las reglas están en **`CLAUDE.md`**: leelo
 entero antes de tocar nada. Lo mínimo:
 
 1. **La biblia es `gdd/historia_macro.md`.** Si algo no está ahí, no es canon.

@@ -1,4 +1,4 @@
-# Historia Macro — ARG: A Rock Game
+# Historia Macro — La Babosa: save the music
 
 > **Estado (2026-12-01): esta es la biblia.** Si algo no está escrito acá, no es canon. Las secciones
 > 1 a 8 se llenaron el 2026-12-01 por pedido del autor, moviendo **solo lo aprobado** (📗/🟢) desde
@@ -447,6 +447,7 @@ siguen en pie:
 
 ## 12. Decisiones
 
+- 2026-12-26 — **Nombre del juego (autor):** se llama **La Babosa: save the music**. Reemplaza a «ARG: A Rock Game» en todos los documentos vigentes, los textos públicos y el juego. `arg-studio` y `ARG2026` quedan solo como nombres técnicos del repo y del proyecto de Unity.
 - 2026-12-26 — **Cristian gigante en la morgue, corregido (autor):** traía trabada la escala de 145 % del reencuentro en el living. El OnStart de cada escena ahora suelta la escala antes de todo; los Sorting Map no cambiaron. Ver `L-013`.
 - 2026-12-25 — **Menú de pausa = consola de mezcla (autor):** cada canal es una opción y se elige subiendo su fader hasta arriba. Va en inglés en los dos idiomas. El amplificador del HUD queda siempre visible, el botón MENU reemplaza a la perilla REVERB y la aguja del vúmetro se mueve con la música. Arte y maquetas en `output/ui/menu_mixer/`.
 - 2026-12-25 — **Taller de Jim (autor).** En el juego y en el tráiler, Cristian pregunta a Jim y Frames «¿Se acuerdan de nuestra banda, La Babosa?» / «Do you guys remember our band, La Babosa?». En CasaJimInterior coinciden la opción 621 y la línea 602. La respuesta de Jim se mantiene.

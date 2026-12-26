@@ -1,7 +1,7 @@
 # Benchmark de aventuras gráficas
 
 Tabla comparada de juegos de referencia. **Este es el entregable**: sirve para calibrar el alcance
-y la dificultad de ARG contra clásicos del género.
+y la dificultad de La Babosa contra clásicos del género.
 
 Fichas completas en esta misma carpeta. Las escribe `agente-referencias`.
 
@@ -16,8 +16,8 @@ Fichas completas en esta misma carpeta. Las escribe `agente-referencias`.
 | **Day of the Tentacle** | 1993 | ≈48 (17 plantas) 🟡 | ≈48 🟡 | **1,0** /pantalla · 2,8 /planta 🟡 | **8–9** 🟡 | ≈60 (3 inventarios) 🟡 | 9 🟢 | 2–3 h con guía · ≈7 h a ciegas 🟢 | **0** 🟢 |
 | **Full Throttle** | 1995 | ≈32 🟡 | ≈45 🟡 | **1,4** 🟡 | 7–8 🟡 | **23** 🟢 | **4** 🟢 | 2–4 h 🟠 | 0 🟡 |
 | **Thimbleweed Park** | 2017 | 120 rooms 🟢 | ≈45 objetivos 🟡 | 0,4 🟠 | 🔴 (chart publicado borroneado) | 🔴 | 9 🟢 | ≈10 h casual · ≈20 h hard 🟠 | **0** 🟢 |
-| **ARG — MODO DEMO** *(objetivo)* | 2026 | **6** 🟢 | **12** 🟠 | **2,0** 🟠 | **4** 🟠 | **10** 🟠 | **5** 🟠 | 20–30 min 🟠 | **0** — política |
-| **ARG — juego completo** | — | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 5 🟠 | 🔴 | **0** — política |
+| **La Babosa — MODO DEMO** *(objetivo)* | 2026 | **6** 🟢 | **12** 🟠 | **2,0** 🟠 | **4** 🟠 | **10** 🟠 | **5** 🟠 | 20–30 min 🟠 | **0** — política |
+| **La Babosa — juego completo** | — | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 5 🟠 | 🔴 | **0** — política |
 
 ## Cómo se calibró el demo
 
@@ -64,7 +64,7 @@ de arte de fondo — antes de personajes, animación y programación.
 
 - **Un cuarto de Full Throttle no es puzzle, es acción.** Eso explica a la vez su brevedad percibida
   y la crítica de "puzzles demasiado simples": la dificultad se mudó de la cabeza a las manos. Si
-  ARG mete minijuegos musicales, hay que vigilar esa proporción.
+  La Babosa mete minijuegos musicales, hay que vigilar esa proporción.
 - **Day of the Tentacle tiene 48 escenarios pero solo 17 plantas**, revestidas tres veces. Es el
   precedente exacto del BAR 27 con 4 estados: **un escenario repintado vale como varios**.
 - **Monkey Island resuelve la mayoría de sus cadenas en 2–3 pasos** y guarda las largas para el
