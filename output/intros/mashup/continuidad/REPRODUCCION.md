@@ -1,5 +1,7 @@
 # Reconstrucción de Mashup
 
+> **26/12/2026 · Limpieza pedida por Marco.** Se retiraron del disco los MP4 y las bases MOV de las maquetas v01–v13, de los candidatos 1 y 2, de los idiomas intermedios del candidato 3 y del tráiler v02. Sus recetas ya no se pueden verificar contra la entrega original. Se conservan Steam c4, tráiler v05, v04 y v03, el candidato 3 original EN/ES, `MASHUP-CANDIDATO-3.mp4`, `Base-v15.mov` y las capturas. Los MOV siguen en el historial de git (LFS).
+
 25/12/2026. Las entregas se conservan donde fueron creadas. El registro de Intros indica el motor y las fuentes de cada exportación. El proyecto Blender borrador 20 es una fuente histórica, mientras que los candidatos posteriores tienen sus propios scripts.
 
 ## Versiones actuales
