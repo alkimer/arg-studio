@@ -121,6 +121,7 @@ Cómo se monta una escena jugable en AC (sección 1.6 del Manual) y cómo se con
 5. **`Sorting Map` (Escala y Orden de Profundidad):**
    - En 2D plano, todos los sprites están a la misma distancia de la cámara. El **`Sorting Map`** divide la pantalla en franjas verticales (`Areas`), definiendo para cada una el **`Order in Layer`** y el **`Scale %`** (interpolado linealmente o por `Animation Curve`).
    - Como nuestro juego tiene perspectiva forzada estilo *Day of the Tentacle* (primer plano grande y fondo que se encoge rápido), el `Sorting Map` (o su modo `Animation Curve`) es **el componente que hace que Cristian se achique al caminar hacia el fondo**.
+   - ⚠️ **Escala trabada entre escenas (`L-013`):** si una lista fija la escala con `Character: Change rendering` y la escena cambia antes del *Release*, Cristian sigue con esa escala en la siguiente. El `OnStart` de **toda** escena, también las nuevas, empieza con `Change rendering` → Player, Scale: *Release*.
    - Para que la caminata vertical no parezca más rápida que la horizontal por la perspectiva, ajustar el slider **`Vertical movement factor`** (ej. `0.7`) en el `Settings Manager` o en el `Scene Manager`.
 6. **Cámaras 2D y Parallax:**
    - Siempre se usa **`GameCamera 2D`** (nunca toques la `MainCamera` directamente).

@@ -656,6 +656,37 @@ def val_escenas_duplicadas() -> None:
                 f"Control: limpiala dejando la tanda original (ver la memoria escenas-fantasma-recarga-dominio).")
 
 
+def val_escala_suelta() -> None:
+    """El OnStart de cada escena tiene que empezar soltando la escala de Cristian (L-013).
+
+    AC 1.82 no suelta la escala fijada con Change rendering al cambiar de escena:
+    Cristian llegaba a la morgue con el 145 % del living (2026-12-26).
+    """
+    try:
+        import dialogos
+        escenas = dialogos.ASSETS / "ARG2026" / "Scenes"
+    except Exception:
+        return
+    if not escenas.exists():
+        return
+    for f in sorted(escenas.glob("*.unity")):
+        docs = {}
+        for d in re.split(r"^--- !u!", f.read_text(encoding="utf-8", errors="ignore"), flags=re.M):
+            m = re.match(r"\d+ &(-?\d+)", d)
+            if m:
+                docs[m.group(1)] = d
+        inicio = next((m.group(1) for d in docs.values()
+                       if (m := re.search(r"^  cutsceneOnStart: \{fileID: (-?\d+)", d, re.M))), None)
+        if inicio is None:
+            continue  # no es una escena de AC
+        m = re.search(r"^  actions:\n  - \{fileID: (-?\d+)", docs.get(inicio, ""), re.M)
+        primera = docs.get(m.group(1), "") if m else ""
+        if not all(re.search(p, primera, re.M) for p in
+                   (r"^  renderLock_scale: 2$", r"^  isPlayer: 1$", r"^  isEnabled: 1$")):
+            avi(f"Unity: el OnStart de {f.name} no empieza con «Change rendering» → Player, Scale: Release. "
+                f"Cristian puede llegar con la escala de otra escena (L-013).")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="Valida el GDD y regenera los índices.")
     ap.add_argument("--check", action="store_true", help="solo valida, no escribe")
@@ -678,6 +709,7 @@ def main() -> int:
     val_meta(reg)
     val_versionado_prompts()
     val_escenas_duplicadas()
+    val_escala_suelta()
 
     # Diálogos de Unity (opcional: solo si el proyecto de Unity está en esta máquina).
     dlg = None

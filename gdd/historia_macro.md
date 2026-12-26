@@ -447,6 +447,7 @@ siguen en pie:
 
 ## 12. Decisiones
 
+- 2026-12-26 — **Cristian gigante en la morgue, corregido (autor):** traía trabada la escala de 145 % del reencuentro en el living. El OnStart de cada escena ahora suelta la escala antes de todo; los Sorting Map no cambiaron. Ver `L-013`.
 - 2026-12-25 — **Menú de pausa = consola de mezcla (autor):** cada canal es una opción y se elige subiendo su fader hasta arriba. Va en inglés en los dos idiomas. El amplificador del HUD queda siempre visible, el botón MENU reemplaza a la perilla REVERB y la aguja del vúmetro se mueve con la música. Arte y maquetas en `output/ui/menu_mixer/`.
 - 2026-12-25 — **Taller de Jim (autor).** En el juego y en el tráiler, Cristian pregunta a Jim y Frames «¿Se acuerdan de nuestra banda, La Babosa?» / «Do you guys remember our band, La Babosa?». En CasaJimInterior coinciden la opción 621 y la línea 602. La respuesta de Jim se mantiene.
 - 2026-12-23 — **Primer ingreso a la casa de los padres (autor):** cutscene de AC en tiempo real, con los sprites del juego. Cristian entra y saluda a Papá («Hey, Dad!»); Papá contesta sentado, sin sacar la vista de la tele. Cristian se agacha junto a Wipi, que le hace el reclamo de Bahía Blanca, «No hard feelings! All green, bro!» y el abrazo (el mismo que el del mashup), y «This time, I'm coming with you» ~~con fundido a negro~~ (final cambiado el 2026-12-25). Reemplaza al video viejo de la puerta. Voces en inglés con subtítulos EN/ES. Ver `output/cinematicas/cin_casa_reencuentro/trabajos.md`.
